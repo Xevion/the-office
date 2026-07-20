@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import SeasonList from '@/components/layout/SeasonList.vue';
-import { ref } from 'vue';
+import Footer from '@/components/layout/Footer.vue';
+import { ref, watch } from 'vue';
 import logoSrc from '@/assets/logo.svg';
 import SearchBar from '@/components/layout/SearchBar.vue';
 
@@ -10,11 +11,19 @@ const toggleSidebar = () => {
   sidebarOpen.value = !sidebarOpen.value;
 };
 
+const closeSidebar = () => {
+  sidebarOpen.value = false;
+};
+
+const route = useRoute();
+watch(() => route.fullPath, closeSidebar);
+
 const headings = [
-  { href: '/' },
+  { name: 'Home', href: '/' },
   { name: 'Episodes', href: '/episodes' },
   { name: 'Characters', href: '/characters' },
   { name: 'Seasons', href: '/seasons' },
+  { name: 'About', href: '/about' },
 ];
 </script>
 
@@ -43,7 +52,7 @@ const headings = [
 
           <!-- Logo/Brand -->
           <div class="flex">
-            <img :src="logoSrc" alt="The Office Logo" class="mr-6 h-full max-w-[225px] py-4" >
+            <img :src="logoSrc" alt="The Office Logo" class="mr-6 h-full max-w-[225px] py-4" />
           </div>
         </div>
 
@@ -70,7 +79,10 @@ const headings = [
 
     <div class="mt-24 flex">
       <!-- Sidebar -->
-      <div class="pl-8">
+      <div
+        class="fixed top-24 bottom-0 left-0 z-30 w-[300px] transform overflow-y-auto bg-gray-50 pl-8 transition-transform duration-200 ease-in-out lg:static lg:top-0 lg:z-auto lg:w-auto lg:translate-x-0 lg:overflow-visible lg:bg-transparent"
+        :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'"
+      >
         <SeasonList />
       </div>
 
@@ -78,13 +90,15 @@ const headings = [
       <div
         v-if="sidebarOpen"
         class="bg-opacity-50 fixed inset-0 z-20 bg-black lg:hidden"
-        @click="toggleSidebar"
+        @click="closeSidebar"
       />
 
       <!-- Main Content -->
-      <main class="col-span-8 lg:ml-0">
+      <main class="min-w-0 flex-1">
         <NuxtPage />
       </main>
     </div>
+
+    <Footer />
   </div>
 </template>
