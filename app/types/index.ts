@@ -1,0 +1,102 @@
+export type ImageVariant = 'full' | 'thumbnail';
+export type PortraitVariant = 'face' | 'face_thumb' | 'full' | 'full_thumb';
+
+export interface CharacterAppearance {
+  name: string;
+  appearances: number;
+}
+
+export type CharacterAppearances = Record<string, CharacterAppearance>;
+
+export interface EpisodeListItem {
+  seasonNumber: number;
+  episodeNumber: number;
+  slug: string;
+  title: string;
+  description: string;
+}
+
+export interface SeasonListItem {
+  seasonNumber: number;
+  episodeCount: number;
+  firstEpisode: EpisodeListItem | null;
+}
+
+export interface SeasonDetail {
+  seasonNumber: number;
+  episodeCount: number;
+  episodes: EpisodeListItem[];
+}
+
+export interface SpokenQuote {
+  isAnnotated: false;
+  speaker: string;
+  text: string;
+  character: string;
+}
+
+/** Multi-speaker line: `speaker` holds `{slug}` placeholders resolved through `characters`. */
+export interface AnnotatedQuote {
+  isAnnotated: true;
+  speaker: string;
+  text: string;
+  characters: Record<string, string>;
+}
+
+export type Quote = SpokenQuote | AnnotatedQuote;
+
+export interface Scene {
+  quotes: Quote[];
+}
+
+export type Episode = EpisodeListItem & {
+  characters: CharacterAppearances;
+  scenes: Scene[];
+};
+
+export interface EpisodeNeighbor {
+  slug: string;
+  title: string;
+  seasonNumber: number;
+  episodeNumber: number;
+}
+
+export interface EpisodeDetail {
+  episode: Episode;
+  previous: EpisodeNeighbor | null;
+  next: EpisodeNeighbor | null;
+  /** Speaker slugs that resolve to a real character; a speaker is a link iff it is a key here. */
+  speakerIndex: Record<string, string>;
+}
+
+export interface CharacterListEntry {
+  slug: string;
+  name: string;
+  actor: string;
+  appearances: number;
+  hasPortrait: boolean;
+}
+
+export type CharacterProfile = CharacterListEntry & {
+  summary: string;
+};
+
+export interface CharacterEpisodeAppearance {
+  slug: string;
+  title: string;
+  seasonNumber: number;
+  episodeNumber: number;
+  appearances: number;
+}
+
+export interface CharacterDetail {
+  character: CharacterProfile;
+  episodes: CharacterEpisodeAppearance[];
+}
+
+export interface SiteStats {
+  seasons: number;
+  episodes: number;
+  quotes: number;
+  characters: number;
+}
