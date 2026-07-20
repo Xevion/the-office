@@ -1,62 +1,61 @@
-<!-- <template>
-  <div>
-    <BBreadcrumb :items="breadcrumbs" />
-    <BCard>
-      <h3>What is this?</h3>
-      <p>
-        This app is a quote viewing and searching app centered around the hit workplace comedy and
-        sitcom 'The Office'. I made it in order to learn Vue, API creation and a variety of
-        techniques and frameworks. Since inception, it's evolved and improved from something simple
-        to a passion project where I have poured a great deal of work into.
-      </p>
-      <h3>How does it work?</h3>
-      <p>Most of the UI is self-explanatory and designed to be easy to use.</p>
-      <ul>
-        <li>You can select episodes with the drop-down based selector on the left.</li>
-        <li>You can search for quotes with the search bar at the top left.</li>
-        <li>
-          You can browse characters by clicking the 'Characters' link at the top or by finding and
-          clicking on individual characters inside the episodes themselves.
-        </li>
-      </ul>
-      <h3>I found an error in the quotes, how can I help fix it?</h3>
-      <p>
-        Currently, this part of the application is rather difficult to explain the workings of.
-        There will be a system in place to explain how errors can be amended and taken care of, but
-        that will be explained and added later once I have time. For now, please open a new issue on
-        <a href="https://github.com/Xevion/the-office/issues/new">the github</a>.
-      </p>
-    </BCard>
-  </div>
-</template>
+<script setup lang="ts">
+import Breadcrumb from '@/components/common/Breadcrumb.vue';
 
-<script lang="ts">
-import { defineComponent } from 'vue'
-import { BBreadcrumb } from 'bootstrap-vue-next'
-
-export default defineComponent({
-  name: 'AboutComponent',
-
-  components: {
-    BBreadcrumb,
-  },
-
-  computed: {
-    breadcrumbs() {
-      return [
-        { text: 'Home', to: { name: 'Home' } },
-        { text: 'About', active: true },
-      ]
-    },
-  },
-})
+const breadcrumbs = [{ text: 'Home', to: '/' }, { text: 'About' }];
 </script>
 
-<style scoped></style> -->
-
-<script setup lang="ts"></script>
 <template>
   <div>
-    <h1>About</h1>
+    <Breadcrumb :items="breadcrumbs" />
+    <div class="mx-auto max-w-3xl px-4 py-6">
+      <h1 class="font-display text-3xl text-gray-900">About</h1>
+
+      <section class="mt-6">
+        <h2 class="font-display text-xl text-gray-900">What is this?</h2>
+        <p class="mt-2 text-gray-600">
+          This site is a searchable archive of quotes and episode information from The Office (US).
+          It started as a project to learn Vue and API design, and it has stuck around as something
+          I keep coming back to and improving.
+        </p>
+      </section>
+
+      <section class="mt-6">
+        <h2 class="font-display text-xl text-gray-900">How does it work?</h2>
+        <p class="mt-2 text-gray-600">
+          Browse seasons and episodes from the sidebar or the
+          <NuxtLink to="/episodes" class="text-blue-600 hover:underline">episodes page</NuxtLink>,
+          look up a character on the
+          <NuxtLink to="/characters" class="text-blue-600 hover:underline">characters page</NuxtLink
+          >, or use the search bar to find a specific quote.
+        </p>
+      </section>
+
+      <section class="mt-6">
+        <h2 class="font-display text-xl text-gray-900">Data and credits</h2>
+        <p class="mt-2 text-gray-600">
+          Quote data comes from
+          <a href="https://www.officequotes.net/" class="text-blue-600 hover:underline"
+            >officequotes.net</a
+          >. Episode descriptions come from
+          <a href="https://www.imdb.com/" class="text-blue-600 hover:underline">imdb.com</a>.
+          Neither site is affiliated with this project.
+        </p>
+      </section>
+
+      <section class="mt-6">
+        <h2 class="font-display text-xl text-gray-900">Source and issues</h2>
+        <p class="mt-2 text-gray-600">
+          The code for this site is on
+          <a href="https://github.com/Xevion/the-office" class="text-blue-600 hover:underline"
+            >GitHub</a
+          >. Found a wrong or missing quote? Open an
+          <a
+            href="https://github.com/Xevion/the-office/issues/new"
+            class="text-blue-600 hover:underline"
+            >issue</a
+          >.
+        </p>
+      </section>
+    </div>
   </div>
 </template>
