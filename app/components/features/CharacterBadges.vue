@@ -1,38 +1,24 @@
+<script setup lang="ts">
+import type { CharacterAppearances } from '@/types';
+
+defineProps<{
+  characters: CharacterAppearances;
+}>();
+</script>
+
 <template>
-  <div v-if="characters" class="pt-2" :fluid="true">
-    <BButton
-      v-for="(character, character_id) in characters"
-      :id="`character-${character_id}`"
-      :key="character.name"
-      squared
-      class="character-button mx-2 my-1"
-      size="sm"
-      :title="`${character.appearances} Quote${character.appearances > 1 ? 's' : ''}`"
-      :to="{ name: 'Character', params: { character: character_id } }"
+  <div class="flex flex-wrap gap-2 pt-2">
+    <NuxtLink
+      v-for="(character, slug) in characters"
+      :key="slug"
+      :to="`/characters/${slug}`"
+      :title="`${character.appearances} ${character.appearances === 1 ? 'line' : 'lines'}`"
+      class="inline-flex items-center gap-1.5 rounded-md bg-gray-100 px-2.5 py-1 text-sm text-gray-800 transition-colors hover:bg-gray-200"
     >
       {{ character.name }}
-      <BBadge class="ml-1">
+      <span class="rounded bg-gray-300/70 px-1.5 py-0.5 text-xs tabular-nums">
         {{ character.appearances }}
-      </BBadge>
-    </BButton>
+      </span>
+    </NuxtLink>
   </div>
 </template>
-
-<script lang="ts">
-import { defineComponent } from 'vue';
-import { BButton, BBadge } from 'bootstrap-vue-next';
-
-export default defineComponent({
-  components: {
-    BButton,
-    BBadge,
-  },
-
-  props: {
-    characters: {
-      type: Object,
-      required: true,
-    },
-  },
-});
-</script>

@@ -1,109 +1,22 @@
-<template>
-  <div class="outer-footer">
-    <footer class="inner-footer">
-      <BContainer>
-        <BRow style="text-align: center">
-          <ul>
-            <li>
-              <a href="https://github.com/Xevion/the-office">GitHub</a>
-            </li>
-            <li>
-              <a :href="latestCommitUrl">Latest Commit</a>
-            </li>
-            <li>
-              <a href="https://github.com/Xevion/the-office/issues/new">Report Issues</a>
-            </li>
-            <li>
-              <a href="https://xevion.dev">Xevion.dev</a>
-            </li>
-          </ul>
-        </BRow>
-        <p v-if="buildTimeString !== null" class="build-time" :title="buildISOString">
-          built on {{ buildTimeString }}
-        </p>
-      </BContainer>
-    </footer>
-  </div>
-</template>
-
-<script lang="ts">
-import { BContainer, BRow } from 'bootstrap-vue-next';
-import { defineComponent } from 'vue';
-
-export default defineComponent({
-  name: 'FooterComponent',
-
-  components: {
-    BContainer,
-    BRow,
-  },
-
-  props: {
-    buildMoment: { type: Object, default: null },
-  },
-
-  computed: {
-    buildTimeString() {
-      return this.buildMoment.format('MMM Do, YYYY [at] h:mm A zz');
-    },
-    buildISOString() {
-      return this.buildMoment.toISOString();
-    },
-    latestCommitUrl() {
-      return `https://github.com/Xevion/the-office/commit/${import.meta.env.VUE_APP_GIT_HASH}`;
-    },
-  },
-});
+<script setup lang="ts">
+const links = [
+  { name: 'GitHub', href: 'https://github.com/Xevion/the-office' },
+  { name: 'Report Issues', href: 'https://github.com/Xevion/the-office/issues/new' },
+  { name: 'Xevion.dev', href: 'https://xevion.dev' },
+];
 </script>
 
-<style lang="scss" scoped>
-.outer-footer {
-  height: 100px;
-  width: 100%;
-  position: absolute;
-  left: 0;
-  bottom: 0;
-}
-
-.inner-footer {
-  margin: 0 auto;
-  height: 100%;
-  color: #6d6d6d;
-
-  .build-time {
-    text-align: center;
-    padding-top: 0.7em;
-    opacity: 0.3;
-    font-size: 0.85em;
-    margin-bottom: 0;
-  }
-
-  ul {
-    padding: 0;
-    list-style: none;
-    line-height: 1.6;
-    font-size: 14px;
-    display: table;
-    margin: 0 auto;
-
-    li {
-      &:not(:last-child)::after {
-        padding: 0 0.6em;
-        content: '|';
-      }
-
-      display: inline;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-      opacity: 0.6;
-
-      &:hover {
-        opacity: 0.8;
-      }
-    }
-  }
-}
-</style>
+<template>
+  <footer class="mt-16 border-t border-gray-200 py-8 text-sm text-gray-500">
+    <ul class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+      <li v-for="(link, index) in links" :key="link.href" class="flex items-center gap-x-3">
+        <span v-if="index !== 0" aria-hidden="true" class="text-gray-300">|</span>
+        <a :href="link.href" class="transition-opacity hover:text-gray-700">{{ link.name }}</a>
+      </li>
+    </ul>
+    <p class="mt-4 text-center text-xs text-gray-400">
+      Quote data courtesy of
+      <a href="https://www.officequotes.net/" class="hover:text-gray-600">officequotes.net</a>
+    </p>
+  </footer>
+</template>
