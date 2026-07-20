@@ -1,112 +1,69 @@
-<!-- <template>
-  <div>
-    <BBreadcrumb :items="breadcrumbs" />
-    <BCard v-if="ready">
-      <BListGroup>
-        <BListGroupItem v-for="episode in season.episodes" :key="episode.episodeNumber">
-          <BRow align-v="start" align-content="start">
-            <BCol cols="5" md="4" lg="4" xl="3">
-              <BImg
-                fluid-grow
-                class="px-2"
-                width="200"
-                height="200"
-                blank-width="200"
-                blank-height="200"
-                :src="getUrl(episode.episodeNumber, episode.seasonNumber)"
-                :blank-src="getUrl(episode.episodeNumber, episode.seasonNumber, true)"
-              />
-            </BCol>
-            <BCol>
-              <h4>
-                {{ episode.title }}
-                <NuxtLink
-                  class="no-link"
-                  :to="getEpisodeRoute(episode.seasonNumber, episode.episodeNumber)"
-                >
-                  <b-icon class="h6" icon="caret-right-fill" />
-                </NuxtLink>
-              </h4>
-              <p class="pl-3">
-                {{ episode.description }}
-              </p>
-            </BCol>
-          </BRow>
-        </BListGroupItem>
-      </BListGroup>
-    </BCard>
-  </div>
-</template>
+<script setup lang="ts">
+import Breadcrumb from '@/components/common/Breadcrumb.vue';
+import { episodeImage } from '@/lib/utils';
+import type { SeasonDetail } from '@/types';
+import { computed } from 'vue';
 
-<style lang="scss" scoped>
-@use 'sass:color';
-@use '@/scss/_variables.scss' as *;
+const route = useRoute();
+const idParam = route.params.id;
+const seasonNumber = Number(Array.isArray(idParam) ? idParam[0] : idParam);
 
-h4 {
-  .b-icon {
-    font-size: 0.9rem;
-    vertical-align: middle !important;
-    position: relative;
-    top: 3px;
-    color: #007fe0;
-    &:hover {
-      color: color.adjust(#007fe0, $lightness: -10%);
-    }
-  }
+if (!Number.isInteger(seasonNumber)) {
+  throw createError({ statusCode: 404, statusMessage: 'Season not found' });
 }
-</style>
 
-<script lang="ts">
-import { defineComponent } from 'vue'
-import { BBreadcrumb, BImg } from 'bootstrap-vue-next'
+const { data } = await useFetch<SeasonDetail>(() => `/api/seasons/${seasonNumber}`, {
+  key: () => `season:${seasonNumber}`,
+});
 
-export default defineComponent({
-  name: 'SeasonComponent',
+if (!data.value) {
+  throw createError({ statusCode: 404, statusMessage: 'Season not found' });
+}
 
-  components: {
-    BBreadcrumb,
-    BImg,
-  },
+const season = computed(() => data.value!);
 
-  computed: {
-    ready() {
-      return this.$store.getters.checkPreloaded('episodes')
-    },
-    breadcrumbs() {
-      return [
-        {
-          text: 'Home',
-          to: { name: 'Home' },
-        },
-        {
-          text: `Season ${this.$route.params.season}`,
-          active: true,
-        },
-      ]
-    },
-    season() {
-      return this.$store.state.quoteData[this.$route.params.season - 1]
-    },
-  },
+useSeoMeta({
+  title: `Season ${seasonNumber} - The Office`,
+  description: () =>
+    `All ${season.value.episodeCount} episodes from Season ${seasonNumber} of The Office.`,
+});
+</script>
 
-  methods: {
-    getEpisodeRoute(s, e) {
-      return { name: 'Episode', params: { season: s, episode: e } }
-    },
-    getUrl(episode, season, thumbnail = false) {
-      episode = episode.toString().padStart(2, '0')
-      season = season.toString().padStart(2, '0')
-      const filename = thumbnail ? 'thumbnail.jpeg' : 'full.jpeg'
-
-      return `/img/${season}/${episode}/${filename}`
-    },
-  },
-})
-</script> -->
-
-<script setup lang="ts"></script>
 <template>
   <div>
-    <h1>About</h1>
+    <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: `Season ${seasonNumber}` }]" />
+    <div class="mx-auto max-w-4xl px-4 py-6">
+      <h1 class="font-display text-3xl text-gray-900">Season {{ seasonNumber }}</h1>
+      <p class="mt-1 text-sm text-gray-500">
+        {{ season.episodeCount }} {{ season.episodeCount === 1 ? 'episode' : 'episodes' }}
+      </p>
+
+      <div class="mt-6 flex flex-col gap-4">
+        <NuxtLink
+          v-for="episode in season.episodes"
+          :key="episode.slug"
+          :to="`/episode/${episode.slug}`"
+          class="flex gap-4 overflow-hidden rounded-lg border border-gray-200 bg-white p-3 transition-shadow hover:shadow-md sm:p-4"
+        >
+          <div class="aspect-video w-28 shrink-0 overflow-hidden rounded-md bg-gray-100 sm:w-48">
+            <img
+              :src="episodeImage(episode.seasonNumber, episode.episodeNumber, 'thumbnail')"
+              :alt="episode.title"
+              class="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
+          <div class="flex min-w-0 flex-col gap-1">
+            <span class="text-xs font-medium text-gray-400 tabular-nums">
+              Episode {{ episode.episodeNumber }}
+            </span>
+            <span class="font-display text-lg text-gray-900">{{ episode.title }}</span>
+            <p class="line-clamp-2 text-sm text-gray-500 sm:line-clamp-3">
+              {{ episode.description }}
+            </p>
+          </div>
+        </NuxtLink>
+      </div>
+    </div>
   </div>
 </template>
