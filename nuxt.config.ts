@@ -5,7 +5,7 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   site: {
-    url: 'the-office.xevion.dev',
+    url: 'https://the-office.xevion.dev',
     name: 'The Office',
   },
   css: ['~/assets/tailwind.css', '@fontsource-variable/roboto-slab', '@fontsource/open-sans'],
