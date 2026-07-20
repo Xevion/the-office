@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite';
+import { ensureQuoteSearchIndex } from './server/utils/searchIndex';
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -13,6 +14,11 @@ export default defineNuxtConfig({
     prerender: {
       crawlLinks: true,
       routes: ['/sitemap.xml', '/robots.txt'],
+    },
+  },
+  hooks: {
+    'build:before': () => {
+      ensureQuoteSearchIndex(process.cwd());
     },
   },
   vite: {
