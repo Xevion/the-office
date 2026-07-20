@@ -1,169 +1,107 @@
 <script setup lang="ts">
-// import QuoteList from '@/components/features/QuoteList.vue';
-// import CharacterBadges from '@/components/features/CharacterBadges.vue';
-// import Skeleton from '@/components/common/Skeleton.vue';
-import Breadcrumb from '@/components/common/Breadcrumb.vue';
 import { computed } from 'vue';
+import Breadcrumb from '@/components/common/Breadcrumb.vue';
+import CharacterBadges from '@/components/features/CharacterBadges.vue';
+import QuoteList from '@/components/features/QuoteList.vue';
+import { episodeImage } from '@/lib/utils';
+import type { EpisodeDetail } from '@/types';
 
-import episodes from '@/../public/json/episodes.json';
-import { slugify } from '@/lib/utils';
+const route = useRoute();
 
-const { params } = useRoute();
-const episodeSlug = params.id;
-
-const episode = computed(() => {
-  return (
-    episodes
-      .flatMap((season) => season.map((episode) => episode))
-      .find((episode) => slugify(episode?.title ?? '') === episodeSlug) ?? null
-  );
+const { data } = await useFetch<EpisodeDetail>(() => `/api/episodes/${route.params.id}`, {
+  key: () => `episode:${route.params.id}`,
 });
 
+if (!data.value) throw createError({ statusCode: 404, statusMessage: 'Episode not found' });
+
+const episode = computed(() => data.value?.episode ?? null);
+
 const breadcrumbs = computed(() => {
+  const current = episode.value;
+  if (!current) return [{ text: 'Home', to: '/' }];
   return [
     { text: 'Home', to: '/' },
-    { text: `Season ${episode.value?.seasonNumber}`, to: `/season/${episode.value?.seasonNumber}` },
-    {
-      text: `Episode ${episode.value?.episodeNumber}`,
-      to: `/episode/${episode.value?.episodeNumber}`,
-    },
+    { text: `Season ${current.seasonNumber}`, to: `/season/${current.seasonNumber}` },
+    { text: current.title },
   ];
 });
 
-// export default defineComponent({
-//   name: 'EpisodeComponent',
+const hasCharacters = computed(() => Object.keys(episode.value?.characters ?? {}).length > 0);
 
-//   components: {
-//     QuoteList,
-//     CharacterBadges,
-//     Skeleton,
-//     BBreadcrumb,
-//   },
-
-//   computed: {
-//     episode() {
-//       return this.$store.getters.getEpisode(this.params.season, this.params.episode);
-//     },
-//     // Shorthand - literally useless, why does everything to have such long prefixes in dot notation
-//     params() {
-//       return this.$route.params;
-//     },
-//     ready() {
-//       return this.$store.getters.isFetched(this.params.season, this.params.episode);
-//     },
-//     breadcrumbs() {
-//       return [
-//         {
-//           text: 'Home',
-//           to: {
-//             name: 'Home',
-//           },
-//         },
-//         {
-//           text: `Season ${this.$route.params.season}`,
-//           to: {
-//             name: 'Season',
-//             season: this.$route.params.season,
-//           },
-//         },
-//         {
-//           text: `Episode ${this.$route.params.episode}`,
-//           to: {
-//             name: 'Episode',
-//             season: this.$route.params.season,
-//             episode: this.$route.params.episode,
-//           },
-//           active: true,
-//         },
-//       ];
-//     },
-//   },
-
-//   watch: {
-//     // When route changes, fetch data for current Episode route
-//     $route() {
-//       nextTick(() => {
-//         this.fetch();
-//       });
-//     },
-//   },
-
-//   created() {
-//     // When page loads directly on this Episode initially, fetch data
-//     this.fetch();
-//   },
-
-//   methods: {
-//     async fetch() {
-//       // Fetch the episode, then scroll - already fetched episode should scroll immediately
-//       this.$store
-//         .dispatch(types.FETCH_EPISODE, { season: this.params.season, episode: this.params.episode })
-//         .then(() => {
-//           // Force update, as for some reason it doesn't update naturally. I hate it too.
-//           this.$forceUpdate();
-
-//           // Scroll down to quote
-//           if (this.$route.hash) {
-//             nextTick(() => {
-//               const section = document.getElementById(this.$route.hash.substring(1));
-//               this.$scrollTo(section, 500, { easing: 'ease-in' });
-//             });
-//           }
-//         });
-//     },
-//   },
-// });
+useSeoMeta({
+  title: () => (episode.value ? `${episode.value.title} | The Office Quotes` : 'The Office Quotes'),
+  description: () => episode.value?.description ?? '',
+  ogTitle: () => episode.value?.title ?? '',
+  ogDescription: () => episode.value?.description ?? '',
+  ogImage: () =>
+    episode.value ? episodeImage(episode.value.seasonNumber, episode.value.episodeNumber) : '',
+});
 </script>
 
 <template>
-  <div class="h-full w-full p-4">
+  <div v-if="data && episode" class="w-full pb-12">
     <Breadcrumb :items="breadcrumbs" />
-    <!-- <BCard v-else class="breadcrumb-skeleton mb-3">
-      <Skeleton style="width: 40%" />
-    </BCard> -->
-    <!-- <BCard class="mb-4">
-      <template v-if="ready">
-        <h3 class="card-title">"{{ episode.title }}"</h3>
-        <span>{{ episode.description }}</span>
-        <CharacterBadges v-if="episode && episode.characters" :characters="episode.characters" />
-      </template>
-      <template v-else>
-        <Skeleton style="width: 30%" />
-        <Skeleton style="width: 70%; height: 60%" />
-        <Skeleton style="width: 45%; height: 60%" />
-        <Skeleton style="width: 69%; height: 40%" />
-      </template>
-    </BCard> -->
-    <!-- <div v-if="ready">
-      <BCard
-        v-for="(scene, sceneIndex) in episode.scenes"
-        :key="`scene-${sceneIndex}`"
-        class="mb-1"
-        body-class="p-0"
-      >
-        <BCardText class="my-2">
-          <QuoteList :quotes="scene.quotes" :scene-index="sceneIndex" />
-          <span
-            v-if="scene.deleted"
-            class="mt-n2 text-muted deleted-scene mb-4 pl-2"
-            :footer="`Deleted Scene ${scene.deleted}`"
-          >
-            Deleted Scene {{ scene.deleted }}
+
+    <div class="mx-auto max-w-4xl px-4 py-6">
+      <header class="overflow-hidden rounded-lg border border-gray-200 bg-white">
+        <div class="sm:flex">
+          <img
+            :src="episodeImage(episode.seasonNumber, episode.episodeNumber)"
+            :alt="episode.title"
+            loading="lazy"
+            class="h-48 w-full object-cover sm:h-auto sm:w-72 sm:shrink-0"
+          />
+          <div class="p-5">
+            <p class="text-sm font-medium tracking-wide text-blue-600 uppercase">
+              Season {{ episode.seasonNumber }}, Episode {{ episode.episodeNumber }}
+            </p>
+            <h1 class="font-display mt-1 text-3xl text-gray-900">{{ episode.title }}</h1>
+            <p v-if="episode.description" class="mt-3 text-gray-700">
+              {{ episode.description }}
+            </p>
+            <CharacterBadges v-if="hasCharacters" :characters="episode.characters" class="mt-4" />
+          </div>
+        </div>
+      </header>
+
+      <div class="mt-6 space-y-4">
+        <section
+          v-for="(scene, sceneIndex) in episode.scenes"
+          :key="sceneIndex"
+          class="overflow-hidden rounded-lg border border-gray-200 bg-white py-2"
+        >
+          <QuoteList
+            :quotes="scene.quotes"
+            :scene-index="sceneIndex"
+            :speaker-index="data.speakerIndex"
+          />
+        </section>
+      </div>
+
+      <nav class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-between">
+        <NuxtLink
+          v-if="data.previous"
+          :to="`/episode/${data.previous.slug}`"
+          class="rounded-lg border border-gray-200 bg-white px-4 py-3 transition-colors hover:border-blue-300"
+        >
+          <span class="block text-xs text-gray-500">
+            Previous: S{{ data.previous.seasonNumber }}E{{ data.previous.episodeNumber }}
           </span>
-        </BCardText>
-      </BCard>
-    </div> -->
+          <span class="font-medium text-blue-600">{{ data.previous.title }}</span>
+        </NuxtLink>
+        <span v-else />
+
+        <NuxtLink
+          v-if="data.next"
+          :to="`/episode/${data.next.slug}`"
+          class="rounded-lg border border-gray-200 bg-white px-4 py-3 transition-colors hover:border-blue-300 sm:text-right"
+        >
+          <span class="block text-xs text-gray-500">
+            Next: S{{ data.next.seasonNumber }}E{{ data.next.episodeNumber }}
+          </span>
+          <span class="font-medium text-blue-600">{{ data.next.title }}</span>
+        </NuxtLink>
+      </nav>
+    </div>
   </div>
 </template>
-
-<style lang="scss">
-.card-title {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 500;
-}
-
-.deleted-scene {
-  font-size: 0.75em;
-  line-height: 12px;
-}
-</style>
