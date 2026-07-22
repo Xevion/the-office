@@ -7,13 +7,15 @@ import {
   statSync,
   writeFileSync,
 } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { Charset, Index } from 'flexsearch';
+// Relative import: nuxt.config.ts loads this under jiti, before the @/ alias resolves.
 import type { Quote, Scene } from '../../app/types';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 3;
+export const SEARCH_FORMAT = 4;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -32,6 +34,8 @@ export type SearchEpisodeTuple = [string, string, number, number, number];
 export interface SearchManifest {
   format: number;
   stamp: string;
+  /** Directory holding the term and doc artifacts, so document ids can never span two builds. */
+  build: string;
   quotes: number;
   docBlock: number;
   docBlocks: number;
@@ -160,9 +164,11 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   const files = sourceFiles(jsonDir);
   const stamp = sourceStamp(files);
+  const build = createHash('sha256').update(stamp).digest('hex').slice(0, 12);
+  const buildDir = join(outDir, build);
   if (existsSync(manifestPath)) {
     const existing = JSON.parse(readFileSync(manifestPath, 'utf8')) as Partial<SearchManifest>;
-    if (existing.stamp === stamp) {
+    if (existing.stamp === stamp && existing.build === build && existsSync(buildDir)) {
       return {
         outDir,
         files: 0,
@@ -228,14 +234,14 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   let termShardBytes = 0;
   bins.forEach((bin, i) => {
-    termShardBytes += writeJson(join(outDir, 't', `${i}.json`), bin.entries);
+    termShardBytes += writeJson(join(buildDir, 't', `${i}.json`), bin.entries);
   });
 
   const docBlocks = Math.ceil(docs.length / DOC_BLOCK);
   let docBlockBytes = 0;
   for (let i = 0; i < docBlocks; i += 1) {
     docBlockBytes += writeJson(
-      join(outDir, 'd', `${i}.json`),
+      join(buildDir, 'd', `${i}.json`),
       docs.slice(i * DOC_BLOCK, (i + 1) * DOC_BLOCK),
     );
   }
@@ -243,6 +249,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   const manifest: SearchManifest = {
     format: SEARCH_FORMAT,
     stamp,
+    build,
     quotes: docs.length,
     docBlock: DOC_BLOCK,
     docBlocks,
