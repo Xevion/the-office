@@ -95,6 +95,8 @@ export interface CharacterEpisodeAppearance {
 export interface CharacterDetail {
   character: CharacterProfile;
   episodes: CharacterEpisodeAppearance[];
+  /** Total episodes per season number, so a season header can read "X of Y episodes". */
+  seasonEpisodeCounts: Record<number, number>;
 }
 
 export interface SiteStats {

@@ -284,7 +284,12 @@ export function getCharacter(slug: string): CharacterDetail | null {
     }))
     .sort((a, b) => a.seasonNumber - b.seasonNumber || a.episodeNumber - b.episodeNumber);
 
-  return { character, episodes };
+  const seasonEpisodeCounts: Record<number, number> = {};
+  manifest().forEach((season, index) => {
+    seasonEpisodeCounts[index + 1] = season.filter((entry) => entry !== null).length;
+  });
+
+  return { character, episodes, seasonEpisodeCounts };
 }
 
 let statsCache: SiteStats | undefined;

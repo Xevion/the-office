@@ -63,7 +63,13 @@ useSeoMeta({
 
       <div class="mt-10 flex flex-col gap-8">
         <div v-for="[seasonNumber, episodes] in episodesBySeason" :key="seasonNumber">
-          <h2 class="font-display text-xl text-gray-800">Season {{ seasonNumber }}</h2>
+          <div class="flex items-baseline justify-between gap-4">
+            <h2 class="font-display text-xl text-gray-800">Season {{ seasonNumber }}</h2>
+            <span class="text-sm text-gray-400 tabular-nums">
+              Appears in {{ episodes.length }} of
+              {{ data!.seasonEpisodeCounts[seasonNumber] }} episodes
+            </span>
+          </div>
           <ul class="mt-3 divide-y divide-gray-200 rounded-lg border border-gray-200 bg-white">
             <li v-for="episode in episodes" :key="episode.slug">
               <NuxtLink
