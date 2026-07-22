@@ -15,15 +15,15 @@ import type { Quote, Scene } from '../../app/types';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 4;
+export const SEARCH_FORMAT = 5;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
 const SPLIT_THRESHOLD = 60_000;
-const ENCODER_NAME = 'Normalize';
+const ENCODER_NAME = 'LatinAdvanced';
 
 export interface SearchIndexConfig {
-  tokenize: 'strict';
+  tokenize: 'forward';
   resolution: number;
   encoder: typeof ENCODER_NAME;
 }
@@ -79,7 +79,7 @@ function slugify(text: string): string {
 }
 
 export function searchIndexConfig(): SearchIndexConfig {
-  return { tokenize: 'strict', resolution: 3, encoder: ENCODER_NAME };
+  return { tokenize: 'forward', resolution: 3, encoder: ENCODER_NAME };
 }
 
 function newIndex(): Index {

@@ -16,15 +16,18 @@ interface TextSegment {
 const WORD_BOUNDARY = /([^\p{L}\p{N}']+)/u;
 
 const segments = computed<TextSegment[]>(() => {
-  const wanted = new Set(props.terms);
-  if (wanted.size === 0) return [{ text: props.result.text, matched: false }];
+  if (props.terms.length === 0) return [{ text: props.result.text, matched: false }];
+
+  /** Prefix-aware to mirror the forward index: a query term matches any word it prefixes. */
+  const matches = (token: string) =>
+    props.terms.some((term) => token.startsWith(term) || term.startsWith(token));
 
   return props.result.text
     .split(WORD_BOUNDARY)
     .filter((part) => part.length > 0)
     .map((part) => ({
       text: part,
-      matched: encodeSearchTerms(part).some((token) => wanted.has(token)),
+      matched: encodeSearchTerms(part).some(matches),
     }));
 });
 </script>

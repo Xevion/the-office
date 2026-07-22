@@ -43,7 +43,7 @@ interface Manifest {
   docBlock: number;
   docBlocks: number;
   termShards: number;
-  config: { tokenize: 'strict'; resolution: number; encoder: 'Normalize' };
+  config: { tokenize: 'forward'; resolution: number; encoder: 'LatinAdvanced' };
   speakers: string[];
   episodes: EpisodeTuple[];
   routes: Record<string, number>;
