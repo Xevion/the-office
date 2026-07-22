@@ -15,7 +15,7 @@ import type { Quote, Scene } from '../../app/types';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 6;
+export const SEARCH_FORMAT = 7;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -31,6 +31,9 @@ export interface SearchIndexConfig {
 /** `[slug, title, seasonNumber, episodeNumber, quoteCount]` */
 export type SearchEpisodeTuple = [string, string, number, number, number];
 
+/** `[slug, name, appearances]`, so a name query can resolve to a character page. */
+export type SearchCharacterTuple = [string, string, number];
+
 export interface SearchManifest {
   format: number;
   stamp: string;
@@ -45,6 +48,7 @@ export interface SearchManifest {
   config: SearchIndexConfig;
   speakers: string[];
   episodes: SearchEpisodeTuple[];
+  characters: SearchCharacterTuple[];
   /** Term prefix (3 chars, else 2) to term-shard number. A missing prefix means zero matches. */
   routes: Record<string, number>;
 }
@@ -290,6 +294,13 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   const fuzzy = buildFuzzy(docs);
   const fuzzyBytes = writeJson(join(buildDir, 'fuzzy.json'), fuzzy);
 
+  const characterRecords = JSON.parse(
+    readFileSync(join(jsonDir, 'characters.json'), 'utf8'),
+  ) as Record<string, { name: string; appearances: number }>;
+  const characters: SearchCharacterTuple[] = Object.entries(characterRecords)
+    .map(([slug, record]) => [slug, record.name, record.appearances] as SearchCharacterTuple)
+    .sort((a, b) => b[2] - a[2]);
+
   const manifest: SearchManifest = {
     format: SEARCH_FORMAT,
     stamp,
@@ -302,6 +313,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     config: searchIndexConfig(),
     speakers,
     episodes,
+    characters,
     routes,
   };
   const manifestBytes = writeJson(manifestPath, manifest);
