@@ -43,10 +43,17 @@ interface Manifest {
   docBlock: number;
   docBlocks: number;
   termShards: number;
+  fuzzyTerms: number;
   config: { tokenize: 'forward'; resolution: number; encoder: 'LatinAdvanced' };
   speakers: string[];
   episodes: EpisodeTuple[];
   routes: Record<string, number>;
+}
+
+interface FuzzyArtifact {
+  terms: string[];
+  freq: number[];
+  grams: Record<string, number[]>;
 }
 
 const DEFAULT_LIMIT = 25;
@@ -65,6 +72,8 @@ const loadedShards = new Set<number>();
 const shardPromises = new Map<number, Promise<void>>();
 const docBlocks = new Map<number, DocTuple[]>();
 const docPromises = new Map<number, Promise<DocTuple[]>>();
+let fuzzy: FuzzyArtifact | null = null;
+let fuzzyPromise: Promise<FuzzyArtifact> | null = null;
 
 function root(): string {
   return `${base.endsWith('/') ? base : `${base}/`}_search/`;
@@ -153,6 +162,92 @@ export function encodeSearchTerms(value: string): string[] {
   return [...new Set(encoder.encode(value))].filter(Boolean);
 }
 
+async function loadFuzzy(loaded: Manifest): Promise<FuzzyArtifact | null> {
+  if (loaded.fuzzyTerms === 0) return null;
+  if (fuzzy) return fuzzy;
+  if (!fuzzyPromise) {
+    fuzzyPromise = fetchJson<FuzzyArtifact>(buildAsset(loaded, 'fuzzy.json'), 'fuzzy.json')
+      .then((data) => (fuzzy = data))
+      .catch((cause: unknown) => {
+        fuzzyPromise = null;
+        throw cause;
+      });
+  }
+  return fuzzyPromise;
+}
+
+/** Space-padded 3-grams, matching the artifact builder so overlap scores line up. */
+function trigramsOf(term: string): Set<string> {
+  const padded = `  ${term} `;
+  const grams = new Set<string>();
+  for (let i = 0; i < padded.length - 2; i += 1) grams.add(padded.slice(i, i + 3));
+  return grams;
+}
+
+function editDistance(a: string, b: string): number {
+  const dp = Array.from({ length: a.length + 1 }, (_, i) => i);
+  for (let j = 1; j <= b.length; j += 1) {
+    let prev = dp[0]!;
+    dp[0] = j;
+    for (let i = 1; i <= a.length; i += 1) {
+      const tmp = dp[i]!;
+      dp[i] = Math.min(dp[i]! + 1, dp[i - 1]! + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = tmp;
+    }
+  }
+  return dp[a.length]!;
+}
+
+/** Nearest vocabulary term by trigram overlap, tie-broken by edit distance and commonness. */
+function correctTerm(fz: FuzzyArtifact, quotes: number, term: string): string | null {
+  const queryGrams = trigramsOf(term);
+  const shared = new Map<number, number>();
+  for (const gram of queryGrams) {
+    const list = fz.grams[gram];
+    if (!list) continue;
+    for (const idx of list) shared.set(idx, (shared.get(idx) ?? 0) + 1);
+  }
+
+  let best: string | null = null;
+  let bestScore = -Infinity;
+  for (const [idx, overlap] of shared) {
+    const candidate = fz.terms[idx]!;
+    if (Math.abs(candidate.length - term.length) > 3) continue;
+    const dice = (2 * overlap) / (queryGrams.size + trigramsOf(candidate).size);
+    if (dice < 0.3) continue;
+    if (editDistance(term, candidate) > 2) continue;
+    const score = dice + (fz.freq[idx]! / quotes) * 0.1;
+    if (score > bestScore) {
+      bestScore = score;
+      best = candidate;
+    }
+  }
+  return best;
+}
+
+/** Returns corrected terms only if at least one term changed; null means nothing to retry. */
+async function correctTerms(loaded: Manifest, terms: string[]): Promise<string[] | null> {
+  const fz = await loadFuzzy(loaded).catch(() => null);
+  if (!fz) return null;
+  let changed = false;
+  const corrected = terms.map((term) => {
+    if (fz.terms.includes(term)) return term;
+    const fix = correctTerm(fz, loaded.quotes, term);
+    if (fix && fix !== term) changed = true;
+    return fix ?? term;
+  });
+  return changed ? corrected : null;
+}
+
+async function ensureShards(loaded: Manifest, terms: string[]): Promise<void> {
+  const wanted = new Set<number>();
+  for (const term of terms) {
+    const shard = shardFor(loaded.routes, term);
+    if (shard !== null && !loadedShards.has(shard)) wanted.add(shard);
+  }
+  if (wanted.size > 0) await Promise.all([...wanted].map((shard) => loadShard(loaded, shard)));
+}
+
 async function runSearch(query: string, limit: number): Promise<QuoteSearchResponse> {
   const loaded = await loadManifest();
   if (!encoder || !index) return { results: [], terms: [], stale: false };
@@ -160,24 +255,26 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
   const terms = [...new Set(encoder.encode(query))].filter(Boolean);
   if (terms.length === 0) return { results: [], terms: [], stale: false };
 
-  const wanted = new Set<number>();
-  let routable = 0;
-  for (const term of terms) {
-    const shard = shardFor(loaded.routes, term);
-    if (shard === null) continue;
-    routable += 1;
-    if (!loadedShards.has(shard)) wanted.add(shard);
-  }
-  if (routable === 0) return { results: [], terms, stale: false };
-  if (wanted.size > 0) {
-    await Promise.all([...wanted].map((shard) => loadShard(loaded, shard)));
-  }
-
+  await ensureShards(loaded, terms);
+  let effectiveTerms = terms;
   let ids = index.search(query, { limit }) as number[];
   if (ids.length === 0 && terms.length > 1) {
     ids = index.search(query, { limit, suggest: true }) as number[];
   }
-  if (ids.length === 0) return { results: [], terms, stale: false };
+
+  if (ids.length === 0) {
+    const corrected = await correctTerms(loaded, terms);
+    if (corrected) {
+      await ensureShards(loaded, corrected);
+      const retry = corrected.join(' ');
+      ids = index.search(retry, { limit }) as number[];
+      if (ids.length === 0 && corrected.length > 1) {
+        ids = index.search(retry, { limit, suggest: true }) as number[];
+      }
+      if (ids.length > 0) effectiveTerms = corrected;
+    }
+  }
+  if (ids.length === 0) return { results: [], terms: effectiveTerms, stale: false };
 
   const blocks = new Set<number>();
   for (const id of ids) {
@@ -235,7 +332,7 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
     ];
   });
 
-  return { results, terms, stale: false };
+  return { results, terms: effectiveTerms, stale: false };
 }
 
 const EMPTY: QuoteSearchResponse = { results: [], terms: [], stale: false };

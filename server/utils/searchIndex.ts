@@ -9,13 +9,13 @@ import {
 } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
-import { Charset, Index } from 'flexsearch';
+import { Charset, Encoder, Index } from 'flexsearch';
 // Relative import: nuxt.config.ts loads this under jiti, before the @/ alias resolves.
 import type { Quote, Scene } from '../../app/types';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 5;
+export const SEARCH_FORMAT = 6;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -40,6 +40,8 @@ export interface SearchManifest {
   docBlock: number;
   docBlocks: number;
   termShards: number;
+  /** Vocabulary size of the trigram fuzzy artifact; 0 means no fuzzy fallback was built. */
+  fuzzyTerms: number;
   config: SearchIndexConfig;
   speakers: string[];
   episodes: SearchEpisodeTuple[];
@@ -50,6 +52,17 @@ export interface SearchManifest {
 /** `[episodeIndex, sceneIndex, quoteIndex, speakerIndex, text]` */
 export type SearchDocTuple = [number, number, number, number, string];
 
+/**
+ * Trigram spell-correction vocabulary, loaded only when a query returns nothing.
+ * `grams` maps a padded 3-gram to the indices in `terms` that contain it; `freq`
+ * is each term's document count, used to bias correction toward common words.
+ */
+export interface FuzzyArtifact {
+  terms: string[];
+  freq: number[];
+  grams: Record<string, number[]>;
+}
+
 export interface SearchBuildResult {
   outDir: string;
   files: number;
@@ -57,6 +70,7 @@ export interface SearchBuildResult {
   manifestBytes: number;
   termShardBytes: number;
   docBlockBytes: number;
+  fuzzyBytes: number;
   quotes: number;
   terms: number;
   elapsedMs: number;
@@ -95,6 +109,32 @@ function newIndex(): Index {
 function resolveSpeaker(quote: Quote): string {
   if (!quote.isAnnotated) return quote.speaker;
   return quote.speaker.replace(/{([^}]+)}/g, (_, slug: string) => quote.characters[slug] ?? slug);
+}
+
+/** Space-padded 3-grams so word boundaries participate in the overlap score. */
+export function trigramsOf(term: string): string[] {
+  const padded = `  ${term} `;
+  const grams: string[] = [];
+  for (let i = 0; i < padded.length - 2; i += 1) grams.push(padded.slice(i, i + 3));
+  return grams;
+}
+
+function buildFuzzy(docs: SearchDocTuple[]): FuzzyArtifact {
+  const encoder = new Encoder(Charset[ENCODER_NAME]);
+  const freqByTerm = new Map<string, number>();
+  for (const doc of docs) {
+    for (const token of new Set(encoder.encode(doc[4]))) {
+      if (!token) continue;
+      freqByTerm.set(token, (freqByTerm.get(token) ?? 0) + 1);
+    }
+  }
+  const terms = [...freqByTerm.keys()];
+  const freq = terms.map((term) => freqByTerm.get(term)!);
+  const grams: Record<string, number[]> = {};
+  terms.forEach((term, index) => {
+    for (const gram of new Set(trigramsOf(term))) (grams[gram] ??= []).push(index);
+  });
+  return { terms, freq, grams };
 }
 
 function sourceFiles(jsonDir: string): string[] {
@@ -176,6 +216,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
         manifestBytes: 0,
         termShardBytes: 0,
         docBlockBytes: 0,
+        fuzzyBytes: 0,
         quotes: existing.quotes ?? 0,
         terms: 0,
         elapsedMs: Date.now() - started,
@@ -246,6 +287,9 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     );
   }
 
+  const fuzzy = buildFuzzy(docs);
+  const fuzzyBytes = writeJson(join(buildDir, 'fuzzy.json'), fuzzy);
+
   const manifest: SearchManifest = {
     format: SEARCH_FORMAT,
     stamp,
@@ -254,6 +298,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     docBlock: DOC_BLOCK,
     docBlocks,
     termShards: TERM_SHARDS,
+    fuzzyTerms: fuzzy.terms.length,
     config: searchIndexConfig(),
     speakers,
     episodes,
@@ -263,11 +308,12 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   return {
     outDir,
-    files: 1 + TERM_SHARDS + docBlocks,
-    totalBytes: manifestBytes + termShardBytes + docBlockBytes,
+    files: 2 + TERM_SHARDS + docBlocks,
+    totalBytes: manifestBytes + termShardBytes + docBlockBytes + fuzzyBytes,
     manifestBytes,
     termShardBytes,
     docBlockBytes,
+    fuzzyBytes,
     quotes: docs.length,
     terms: map.length,
     elapsedMs: Date.now() - started,
