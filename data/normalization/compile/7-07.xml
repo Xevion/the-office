@@ -2015,9 +2015,9 @@
         <Quote>
             <QuoteText>Oh, trying to sleep.</QuoteText>
             <Speaker>
-                <SpeakerText annotated="false">Carla Fern</SpeakerText>
+                <SpeakerText annotated="false">Carla</SpeakerText>
                 <Characters>
-                    <Character type="recurring">carla-fern</Character>
+                    <Character type="background">carla</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2276,7 +2276,7 @@
             </Speaker>
         </Quote>
         <Quote>
-            <QuoteText>[to Pam] So that was lunch, eh? Mcpherson troop, let's haul out. Rendezvous at Friendly's.</QuoteText>
+            <QuoteText>[to Pam] So that was lunch, eh? McPherson troop, let's haul out. Rendezvous at Friendly's.</QuoteText>
             <Speaker>
                 <SpeakerText annotated="false">Doug</SpeakerText>
                 <Characters>
@@ -2433,9 +2433,9 @@
         <Quote>
             <QuoteText>Are you okay, sir?</QuoteText>
             <Speaker>
-                <SpeakerText annotated="false">Carla Fern</SpeakerText>
+                <SpeakerText annotated="false">Carla</SpeakerText>
                 <Characters>
-                    <Character type="recurring">carla-fern</Character>
+                    <Character type="background">carla</Character>
                 </Characters>
             </Speaker>
         </Quote>

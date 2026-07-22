@@ -127,7 +127,7 @@ def truth():
 
     logger.debug(f"{len(speakers)} unique speakers identified.")
 
-    if not os.path.exists(speaker_mapping_path):
+    if not os.path.exists(ConstantPaths.SPEAKER_MAPPING):
         root = etree.Element("SpeakerMappings")
 
         for speaker, count in sorted(speakers.items(), key=lambda item: item[1], reverse=True):

@@ -621,6 +621,8 @@
                 </Characters>
             </Speaker>
         </Quote>
+    </Scene>
+    <Scene>
         <Quote>
             <QuoteText>They're a descriptive people.</QuoteText>
             <Speaker>
@@ -630,6 +632,8 @@
                 </Characters>
             </Speaker>
         </Quote>
+    </Scene>
+    <Scene>
         <Quote>
             <QuoteText>[approaches and hugs Dwight] I see you started without me.</QuoteText>
             <Speaker>
@@ -878,7 +882,16 @@
     </Scene>
     <Scene>
         <Quote>
-            <QuoteText>[after Dwight opens coffin and begins firing into it] That's it for me. [exits]</QuoteText>
+            <QuoteText>[after Dwight opens coffin and begins firing into it]</QuoteText>
+            <Speaker>
+                <SpeakerText annotated="false">None</SpeakerText>
+                <Characters>
+                    <Character type="meta">none</Character>
+                </Characters>
+            </Speaker>
+        </Quote>
+        <Quote>
+            <QuoteText>That's it for me. [exits]</QuoteText>
             <Speaker>
                 <SpeakerText annotated="false">Oscar</SpeakerText>
                 <Characters>
