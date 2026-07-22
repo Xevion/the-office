@@ -10,6 +10,10 @@ export default defineNuxtConfig({
     name: 'The Office',
   },
   css: ['~/assets/tailwind.css', '@fontsource-variable/roboto-slab', '@fontsource/open-sans'],
+  routeRules: {
+    '/_search/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
+    '/_search/manifest.json': { headers: { 'cache-control': 'no-cache' } },
+  },
   nitro: {
     prerender: {
       crawlLinks: true,
@@ -30,8 +34,8 @@ export default defineNuxtConfig({
     '@nuxt/eslint',
     '@nuxt/image',
     'shadcn-nuxt',
-    '@pinia/nuxt',
     '@nuxtjs/sitemap',
+    '@pinia/nuxt',
   ],
   shadcn: {
     prefix: '',
