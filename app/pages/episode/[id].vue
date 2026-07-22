@@ -28,6 +28,25 @@ const breadcrumbs = computed(() => {
 
 const hasCharacters = computed(() => Object.keys(episode.value?.characters ?? {}).length > 0);
 
+/** Width the speaker column needs for most lines, ignoring outlier multi-speaker annotations. */
+const speakerWidth = computed(() => {
+  const current = episode.value;
+  if (!current) return null;
+  const lengths: number[] = [];
+  for (const scene of current.scenes) {
+    for (const quote of scene.quotes) {
+      const name = quote.isAnnotated
+        ? quote.speaker.replace(/{([^}]+)}/g, (_, slug: string) => quote.characters[slug] ?? slug)
+        : quote.speaker;
+      lengths.push(name.length);
+    }
+  }
+  if (lengths.length === 0) return null;
+  lengths.sort((a, b) => a - b);
+  const percentile = lengths[Math.floor(lengths.length * 0.85)] ?? lengths[lengths.length - 1]!;
+  return `${Math.min(Math.max(percentile + 1, 6), 14)}ch`;
+});
+
 useSeoMeta({
   title: () => (episode.value ? `${episode.value.title} | The Office Quotes` : 'The Office Quotes'),
   description: () => episode.value?.description ?? '',
@@ -74,6 +93,7 @@ useSeoMeta({
             :quotes="scene.quotes"
             :scene-index="sceneIndex"
             :speaker-index="data.speakerIndex"
+            :speaker-width="speakerWidth"
           />
         </section>
       </div>

@@ -7,6 +7,7 @@ const props = defineProps<{
   quotes: Quote[];
   sceneIndex: number;
   speakerIndex: Record<string, string>;
+  speakerWidth?: string | null;
 }>();
 
 interface Segment {
@@ -97,7 +98,11 @@ async function onCopy(event: MouseEvent) {
 </script>
 
 <template>
-  <ul class="divide-y divide-gray-100" @click="onCopy">
+  <ul
+    class="divide-y divide-gray-100"
+    :style="{ '--speaker-w': speakerWidth ?? '10rem' }"
+    @click="onCopy"
+  >
     <li
       v-for="row in rows"
       :id="row.id"
@@ -108,7 +113,7 @@ async function onCopy(event: MouseEvent) {
         row.annotated ? 'border-l-2 border-blue-200 bg-gray-50/60' : '',
       ]"
     >
-      <div class="shrink-0 text-sm font-semibold sm:w-40 sm:pt-px sm:text-right">
+      <div class="shrink-0 text-sm font-semibold sm:w-[var(--speaker-w)] sm:pt-px sm:text-right">
         <DynamicSpeaker
           v-if="row.annotated"
           :speaker="row.speaker"
