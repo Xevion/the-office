@@ -210,7 +210,7 @@ ResultOptions.props = [
       :aria-activedescendant="activeOptionId"
       autocomplete="off"
       placeholder="Quotes, characters, episodes..."
-      class="w-72 rounded-lg border border-gray-400 py-2 pr-4 pl-10 outline-none focus:border-transparent focus:ring-2 focus:ring-blue-500"
+      class="w-72 rounded-lg border border-gray-200 bg-white py-2 pr-4 pl-10 text-sm text-gray-800 shadow-sm transition-colors outline-none placeholder:text-gray-400 focus:border-blue-400 focus:ring-1 focus:ring-blue-400"
       @input="handleInput"
       @focus="handleFocus"
       @keydown="handleKeydown"
@@ -264,7 +264,7 @@ ResultOptions.props = [
             :aria-activedescendant="activeOptionIdMobile"
             autocomplete="off"
             placeholder="Quotes, characters, episodes..."
-            class="w-full rounded-lg border border-gray-300 py-2 pr-4 pl-10 outline-none focus:border-transparent focus:ring-2 focus:ring-blue-500"
+            class="w-full rounded-lg border border-gray-200 bg-white py-2 pr-4 pl-10 text-sm text-gray-800 shadow-sm transition-colors outline-none placeholder:text-gray-400 focus:border-blue-400 focus:ring-1 focus:ring-blue-400"
             @input="handleInput"
             @keydown="handleKeydown"
           />
