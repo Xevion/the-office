@@ -14,9 +14,5 @@ const links = [
         <a :href="link.href" class="transition-opacity hover:text-gray-700">{{ link.name }}</a>
       </li>
     </ul>
-    <p class="mt-4 text-center text-xs text-gray-400">
-      Quote data courtesy of
-      <a href="https://www.officequotes.net/" class="hover:text-gray-600">officequotes.net</a>
-    </p>
   </footer>
 </template>
