@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue';
+import { computed, h, nextTick, ref, watch } from 'vue';
+import type { FunctionalComponent } from 'vue';
 import { useDebounceFn } from '@vueuse/core';
 import { Loader2Icon, SearchIcon, XIcon } from 'lucide-vue-next';
 import type { QuoteSearchResult } from '@/composables/useQuoteSearch';
@@ -63,6 +64,10 @@ function selectResult(result: QuoteSearchResult) {
   void router.push(result.href);
 }
 
+function setActive(index: number) {
+  activeIndex.value = index;
+}
+
 function submitQuery() {
   const trimmed = query.value.trim();
   if (!trimmed) return;
@@ -118,6 +123,76 @@ const activeOptionIdMobile = computed(() =>
   activeIndex.value >= 0 ? `search-option-mobile-${activeIndex.value}` : undefined,
 );
 const showDropdown = computed(() => open.value && query.value.trim() !== '');
+
+interface ResultOptionsProps {
+  idPrefix: string;
+  pending: boolean;
+  results: QuoteSearchResult[];
+  activeIndex: number;
+  query: string;
+  selectResult: (result: QuoteSearchResult) => void;
+  setActive: (index: number) => void;
+}
+
+/** The single source of truth for dropdown option rows, shared by desktop and mobile. */
+const ResultOptions: FunctionalComponent<ResultOptionsProps> = (props) => {
+  if (props.pending) {
+    return h('li', { class: 'flex items-center gap-2 px-4 py-3 text-sm text-gray-500' }, [
+      h(Loader2Icon, { class: 'size-4 animate-spin' }),
+      'Searching...',
+    ]);
+  }
+
+  if (props.results.length > 0) {
+    return props.results.map((result, index) =>
+      h(
+        'li',
+        {
+          key: result.id,
+          id: `${props.idPrefix}-${index}`,
+          role: 'option',
+          'aria-selected': index === props.activeIndex,
+          class: [
+            'cursor-pointer px-4 py-2',
+            index === props.activeIndex ? 'bg-blue-50' : 'hover:bg-gray-50',
+          ],
+          onMousedown: (event: MouseEvent) => {
+            event.preventDefault();
+            props.selectResult(result);
+          },
+          onMouseenter: () => props.setActive(index),
+        },
+        [
+          h('p', { class: 'truncate text-sm text-gray-800' }, result.text),
+          h(
+            'p',
+            { class: 'mt-0.5 truncate text-xs text-gray-500' },
+            `${result.speaker} - S${result.seasonNumber}E${result.episodeNumber} ${result.episodeTitle}`,
+          ),
+        ],
+      ),
+    );
+  }
+
+  if (props.query.trim() !== '') {
+    return h(
+      'li',
+      { class: 'px-4 py-3 text-sm text-gray-500' },
+      `No quotes found for "${props.query}".`,
+    );
+  }
+
+  return null;
+};
+ResultOptions.props = [
+  'idPrefix',
+  'pending',
+  'results',
+  'activeIndex',
+  'query',
+  'selectResult',
+  'setActive',
+];
 </script>
 
 <template>
@@ -150,30 +225,15 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
       role="listbox"
       class="absolute z-50 mt-2 w-full overflow-hidden rounded-lg border border-gray-200 bg-white shadow-lg"
     >
-      <li v-if="pending" class="flex items-center gap-2 px-4 py-3 text-sm text-gray-500">
-        <Loader2Icon class="size-4 animate-spin" />
-        Searching...
-      </li>
-      <template v-else-if="results.length > 0">
-        <li
-          v-for="(result, index) in results"
-          :id="`search-option-${index}`"
-          :key="result.id"
-          role="option"
-          :aria-selected="index === activeIndex"
-          class="cursor-pointer px-4 py-2"
-          :class="index === activeIndex ? 'bg-blue-50' : 'hover:bg-gray-50'"
-          @mousedown.prevent="selectResult(result)"
-          @mouseenter="activeIndex = index"
-        >
-          <p class="truncate text-sm text-gray-800">{{ result.text }}</p>
-          <p class="mt-0.5 truncate text-xs text-gray-500">
-            {{ result.speaker }} - S{{ result.seasonNumber }}E{{ result.episodeNumber }}
-            {{ result.episodeTitle }}
-          </p>
-        </li>
-      </template>
-      <li v-else class="px-4 py-3 text-sm text-gray-500">No quotes found.</li>
+      <ResultOptions
+        id-prefix="search-option"
+        :pending="pending"
+        :results="results"
+        :active-index="activeIndex"
+        :query="query"
+        :select-result="selectResult"
+        :set-active="setActive"
+      />
     </ul>
   </div>
 
@@ -227,31 +287,15 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
         role="listbox"
         class="flex-1 divide-y divide-gray-100 overflow-y-auto"
       >
-        <li v-if="pending" class="flex items-center gap-2 px-4 py-3 text-sm text-gray-500">
-          <Loader2Icon class="size-4 animate-spin" />
-          Searching...
-        </li>
-        <template v-else-if="results.length > 0">
-          <li
-            v-for="(result, index) in results"
-            :id="`search-option-mobile-${index}`"
-            :key="result.id"
-            role="option"
-            :aria-selected="index === activeIndex"
-            class="px-4 py-3"
-            :class="index === activeIndex ? 'bg-blue-50' : ''"
-            @mousedown.prevent="selectResult(result)"
-          >
-            <p class="text-sm text-gray-800">{{ result.text }}</p>
-            <p class="mt-0.5 text-xs text-gray-500">
-              {{ result.speaker }} - S{{ result.seasonNumber }}E{{ result.episodeNumber }}
-              {{ result.episodeTitle }}
-            </p>
-          </li>
-        </template>
-        <li v-else-if="query.trim()" class="px-4 py-3 text-sm text-gray-500">
-          No quotes found for "{{ query }}".
-        </li>
+        <ResultOptions
+          id-prefix="search-option-mobile"
+          :pending="pending"
+          :results="results"
+          :active-index="activeIndex"
+          :query="query"
+          :select-result="selectResult"
+          :set-active="setActive"
+        />
       </ul>
     </div>
   </Teleport>
