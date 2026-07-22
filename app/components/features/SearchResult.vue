@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { encodeSearchTerms } from '@/composables/useQuoteSearch';
+import QuotePosition from '@/components/features/QuotePosition.vue';
 import type { QuoteSearchResult } from '@/composables/useQuoteSearch';
 
 const props = defineProps<{
@@ -56,8 +57,11 @@ const segments = computed<TextSegment[]>(() => {
         {{ line.speaker }}: {{ line.text }}
       </span>
     </p>
-    <div class="mt-2 flex items-center justify-end text-xs text-gray-400">
-      S{{ result.seasonNumber }}E{{ result.episodeNumber }} {{ result.episodeTitle }}
+    <div class="mt-2 flex items-center justify-between gap-3 text-xs text-gray-400">
+      <span class="min-w-0 truncate">
+        S{{ result.seasonNumber }}E{{ result.episodeNumber }} {{ result.episodeTitle }}
+      </span>
+      <QuotePosition :minutes="result.minutesIn" class="shrink-0" />
     </div>
   </NuxtLink>
 </template>

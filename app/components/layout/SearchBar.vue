@@ -1,19 +1,29 @@
 <script setup lang="ts">
-import { computed, h, nextTick, ref, watch } from 'vue';
-import type { FunctionalComponent } from 'vue';
+import { computed, nextTick, ref, watch } from 'vue';
 import { useDebounceFn } from '@vueuse/core';
-import { Loader2Icon, SearchIcon, XIcon } from 'lucide-vue-next';
-import type { QuoteSearchResult } from '@/composables/useQuoteSearch';
+import { SearchIcon, XIcon } from 'lucide-vue-next';
+import SearchDropdown from '@/components/features/SearchDropdown.vue';
+import type { EntityResult, QuoteSearchResult } from '@/composables/useQuoteSearch';
 
 const router = useRouter();
 const { load, search, pending } = useQuoteSearch();
 
 const query = ref('');
+const characters = ref<EntityResult[]>([]);
+const episodes = ref<EntityResult[]>([]);
 const results = ref<QuoteSearchResult[]>([]);
+const terms = ref<string[]>([]);
 const open = ref(false);
 const mobileOpen = ref(false);
 const activeIndex = ref(-1);
 const mobileInput = ref<HTMLInputElement | null>(null);
+
+/** Hrefs in the order the dropdown renders them, so arrow keys traverse every option. */
+const navHrefs = computed(() => [
+  ...characters.value.map((c) => c.href),
+  ...episodes.value.map((e) => e.href),
+  ...results.value.map((r) => r.href),
+]);
 
 let warmedUp = false;
 function warmUp() {
@@ -22,10 +32,21 @@ function warmUp() {
   void load();
 }
 
+function clearResults() {
+  characters.value = [];
+  episodes.value = [];
+  results.value = [];
+  terms.value = [];
+  activeIndex.value = -1;
+}
+
 const runSearch = useDebounceFn(async (term: string) => {
   const response = await search(term, { limit: 8 });
   if (response.stale) return;
+  characters.value = response.characters;
+  episodes.value = response.episodes;
   results.value = response.results;
+  terms.value = response.terms;
   activeIndex.value = -1;
 }, 200);
 
@@ -36,8 +57,7 @@ function handleInput(event: Event) {
   const trimmed = value.trim();
   open.value = true;
   if (!trimmed) {
-    results.value = [];
-    activeIndex.value = -1;
+    clearResults();
     return;
   }
   void runSearch(trimmed);
@@ -57,11 +77,11 @@ function handleFocusOut(event: FocusEvent) {
   }
 }
 
-function selectResult(result: QuoteSearchResult) {
+function navigate(href: string) {
   open.value = false;
   mobileOpen.value = false;
   activeIndex.value = -1;
-  void router.push(result.href);
+  void router.push(href);
 }
 
 function setActive(index: number) {
@@ -77,20 +97,21 @@ function submitQuery() {
 }
 
 function handleKeydown(event: KeyboardEvent) {
+  const count = navHrefs.value.length;
   if (event.key === 'ArrowDown') {
-    if (results.value.length === 0) return;
+    if (count === 0) return;
     event.preventDefault();
     open.value = true;
-    activeIndex.value = (activeIndex.value + 1) % results.value.length;
+    activeIndex.value = (activeIndex.value + 1) % count;
   } else if (event.key === 'ArrowUp') {
-    if (results.value.length === 0) return;
+    if (count === 0) return;
     event.preventDefault();
     open.value = true;
-    activeIndex.value = activeIndex.value <= 0 ? results.value.length - 1 : activeIndex.value - 1;
+    activeIndex.value = activeIndex.value <= 0 ? count - 1 : activeIndex.value - 1;
   } else if (event.key === 'Enter') {
     event.preventDefault();
-    const active = activeIndex.value >= 0 ? results.value[activeIndex.value] : undefined;
-    if (active) selectResult(active);
+    const href = activeIndex.value >= 0 ? navHrefs.value[activeIndex.value] : undefined;
+    if (href) navigate(href);
     else submitQuery();
   } else if (event.key === 'Escape' && (open.value || mobileOpen.value)) {
     event.preventDefault();
@@ -123,76 +144,6 @@ const activeOptionIdMobile = computed(() =>
   activeIndex.value >= 0 ? `search-option-mobile-${activeIndex.value}` : undefined,
 );
 const showDropdown = computed(() => open.value && query.value.trim() !== '');
-
-interface ResultOptionsProps {
-  idPrefix: string;
-  pending: boolean;
-  results: QuoteSearchResult[];
-  activeIndex: number;
-  query: string;
-  selectResult: (result: QuoteSearchResult) => void;
-  setActive: (index: number) => void;
-}
-
-/** The single source of truth for dropdown option rows, shared by desktop and mobile. */
-const ResultOptions: FunctionalComponent<ResultOptionsProps> = (props) => {
-  if (props.pending) {
-    return h('li', { class: 'flex items-center gap-2 px-4 py-3 text-sm text-gray-500' }, [
-      h(Loader2Icon, { class: 'size-4 animate-spin' }),
-      'Searching...',
-    ]);
-  }
-
-  if (props.results.length > 0) {
-    return props.results.map((result, index) =>
-      h(
-        'li',
-        {
-          key: result.id,
-          id: `${props.idPrefix}-${index}`,
-          role: 'option',
-          'aria-selected': index === props.activeIndex,
-          class: [
-            'cursor-pointer px-4 py-2',
-            index === props.activeIndex ? 'bg-blue-50' : 'hover:bg-gray-50',
-          ],
-          onMousedown: (event: MouseEvent) => {
-            event.preventDefault();
-            props.selectResult(result);
-          },
-          onMouseenter: () => props.setActive(index),
-        },
-        [
-          h('p', { class: 'truncate text-sm text-gray-800' }, result.text),
-          h(
-            'p',
-            { class: 'mt-0.5 truncate text-xs text-gray-500' },
-            `${result.speaker} - S${result.seasonNumber}E${result.episodeNumber} ${result.episodeTitle}`,
-          ),
-        ],
-      ),
-    );
-  }
-
-  if (props.query.trim() !== '') {
-    return h(
-      'li',
-      { class: 'px-4 py-3 text-sm text-gray-500' },
-      `No quotes found for "${props.query}".`,
-    );
-  }
-
-  return null;
-};
-ResultOptions.props = [
-  'idPrefix',
-  'pending',
-  'results',
-  'activeIndex',
-  'query',
-  'selectResult',
-  'setActive',
-];
 </script>
 
 <template>
@@ -225,14 +176,17 @@ ResultOptions.props = [
       role="listbox"
       class="absolute z-50 mt-2 w-full overflow-hidden rounded-lg border border-gray-200 bg-white shadow-lg"
     >
-      <ResultOptions
+      <SearchDropdown
         id-prefix="search-option"
         :pending="pending"
-        :results="results"
+        :characters="characters"
+        :episodes="episodes"
+        :quotes="results"
+        :terms="terms"
         :active-index="activeIndex"
         :query="query"
-        :select-result="selectResult"
-        :set-active="setActive"
+        @select="navigate"
+        @set-active="setActive"
       />
     </ul>
   </div>
@@ -287,14 +241,17 @@ ResultOptions.props = [
         role="listbox"
         class="flex-1 divide-y divide-gray-100 overflow-y-auto"
       >
-        <ResultOptions
+        <SearchDropdown
           id-prefix="search-option-mobile"
           :pending="pending"
-          :results="results"
+          :characters="characters"
+          :episodes="episodes"
+          :quotes="results"
+          :terms="terms"
           :active-index="activeIndex"
           :query="query"
-          :select-result="selectResult"
-          :set-active="setActive"
+          @select="navigate"
+          @set-active="setActive"
         />
       </ul>
     </div>

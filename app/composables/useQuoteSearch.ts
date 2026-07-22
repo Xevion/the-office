@@ -1,5 +1,6 @@
 import { computed, readonly, ref } from 'vue';
 import type { Encoder, Index } from 'flexsearch';
+import { formatCount } from '@/lib/utils';
 
 export interface ContextLine {
   speaker: string;
@@ -17,12 +18,24 @@ export interface QuoteSearchResult {
   speaker: string;
   text: string;
   href: string;
+  /** Rough minutes into the episode, estimated from the line's position and dialogue density. */
+  minutesIn: number;
   before: ContextLine[];
   after: ContextLine[];
 }
 
+/** A character or episode matched by name, shown above quote results. */
+export interface EntityResult {
+  kind: 'character' | 'episode';
+  href: string;
+  title: string;
+  meta: string;
+}
+
 export interface QuoteSearchResponse {
   results: QuoteSearchResult[];
+  characters: EntityResult[];
+  episodes: EntityResult[];
   /** Encoded query terms, the only form that can be compared against encoded quote tokens. */
   terms: string[];
   /** True when a newer query started before this one resolved; the caller must discard it. */
@@ -34,6 +47,7 @@ export interface QuoteSearchOptions {
 }
 
 type EpisodeTuple = [string, string, number, number, number];
+type CharacterTuple = [string, string, number];
 type DocTuple = [number, number, number, number, string];
 
 interface Manifest {
@@ -47,6 +61,7 @@ interface Manifest {
   config: { tokenize: 'forward'; resolution: number; encoder: 'LatinAdvanced' };
   speakers: string[];
   episodes: EpisodeTuple[];
+  characters: CharacterTuple[];
   routes: Record<string, number>;
 }
 
@@ -59,6 +74,8 @@ interface FuzzyArtifact {
 const DEFAULT_LIMIT = 25;
 const MAX_LIMIT = 100;
 const CONTEXT_LINES = 2;
+/** Rough series-wide dialogue pace, used to turn a line's index into an estimated timestamp. */
+const AVG_EPISODE_MINUTES = 22;
 
 const manifest = ref<Manifest | null>(null);
 const ready = computed(() => manifest.value !== null);
@@ -248,12 +265,92 @@ async function ensureShards(loaded: Manifest, terms: string[]): Promise<void> {
   if (wanted.size > 0) await Promise.all([...wanted].map((shard) => loadShard(loaded, shard)));
 }
 
+let episodeBaseIds: number[] | null = null;
+
+/** Global id of each episode's first quote; quotes are indexed in episode order. */
+function episodeBases(loaded: Manifest): number[] {
+  if (episodeBaseIds) return episodeBaseIds;
+  const bases = new Array<number>(loaded.episodes.length);
+  let running = 0;
+  for (let i = 0; i < loaded.episodes.length; i += 1) {
+    bases[i] = running;
+    running += loaded.episodes[i]![4];
+  }
+  episodeBaseIds = bases;
+  return bases;
+}
+
+const ENTITY_LIMIT = 3;
+
+/** Ranks a name against a raw query: exact > prefix > word-start > substring. */
+function nameScore(name: string, query: string): number {
+  const lower = name.toLowerCase();
+  if (lower === query) return 4;
+  if (lower.startsWith(query)) return 3;
+  if (lower.split(/\s+/).some((word) => word.startsWith(query))) return 2;
+  if (lower.includes(query)) return 1;
+  return 0;
+}
+
+function matchEntities(
+  loaded: Manifest,
+  rawQuery: string,
+): {
+  characters: EntityResult[];
+  episodes: EntityResult[];
+} {
+  const query = rawQuery.trim().toLowerCase();
+  if (query.length < 2) return { characters: [], episodes: [] };
+
+  const characters = loaded.characters
+    .map(([slug, name, appearances]) => ({
+      slug,
+      name,
+      appearances,
+      score: nameScore(name, query),
+    }))
+    .filter((c) => c.score > 0)
+    .sort((a, b) => b.score - a.score || b.appearances - a.appearances)
+    .slice(0, ENTITY_LIMIT)
+    .map<EntityResult>((c) => ({
+      kind: 'character',
+      href: `/characters/${c.slug}`,
+      title: c.name,
+      meta: `${formatCount(c.appearances)} lines`,
+    }));
+
+  const episodes = loaded.episodes
+    .map(([slug, title, seasonNumber, episodeNumber]) => ({
+      slug,
+      title,
+      seasonNumber,
+      episodeNumber,
+      score: nameScore(title, query),
+    }))
+    .filter((e) => e.score > 0)
+    .sort(
+      (a, b) =>
+        b.score - a.score || a.seasonNumber - b.seasonNumber || a.episodeNumber - b.episodeNumber,
+    )
+    .slice(0, ENTITY_LIMIT)
+    .map<EntityResult>((e) => ({
+      kind: 'episode',
+      href: `/episode/${e.slug}`,
+      title: e.title,
+      meta: `S${e.seasonNumber}E${e.episodeNumber}`,
+    }));
+
+  return { characters, episodes };
+}
+
 async function runSearch(query: string, limit: number): Promise<QuoteSearchResponse> {
   const loaded = await loadManifest();
-  if (!encoder || !index) return { results: [], terms: [], stale: false };
+  const entities = matchEntities(loaded, query);
+  const empty = { results: [], ...entities, terms: [] as string[], stale: false };
+  if (!encoder || !index) return empty;
 
   const terms = [...new Set(encoder.encode(query))].filter(Boolean);
-  if (terms.length === 0) return { results: [], terms: [], stale: false };
+  if (terms.length === 0) return empty;
 
   await ensureShards(loaded, terms);
   let effectiveTerms = terms;
@@ -274,7 +371,10 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
       if (ids.length > 0) effectiveTerms = corrected;
     }
   }
-  if (ids.length === 0) return { results: [], terms: effectiveTerms, stale: false };
+  if (ids.length === 0) return { ...empty, ...entities, terms: effectiveTerms };
+
+  const bases = episodeBases(loaded);
+  const quotesPerMinute = loaded.quotes / (loaded.episodes.length * AVG_EPISODE_MINUTES);
 
   const blocks = new Set<number>();
   for (const id of ids) {
@@ -314,6 +414,7 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
     const [episodeIndex, sceneIndex, quoteIndex, speakerIndex, text] = doc;
     const episode = loaded.episodes[episodeIndex];
     if (!episode) return [];
+    const minutesIn = Math.round((id - bases[episodeIndex]!) / quotesPerMinute);
     return [
       {
         id,
@@ -325,6 +426,7 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
         quoteIndex,
         speaker: loaded.speakers[speakerIndex] ?? '',
         text,
+        minutesIn,
         href: `/episode/${episode[0]}#q-${sceneIndex}-${quoteIndex}`,
         before: collectContext(id, episodeIndex, sceneIndex, -1).reverse(),
         after: collectContext(id, episodeIndex, sceneIndex, 1),
@@ -332,10 +434,16 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
     ];
   });
 
-  return { results, terms: effectiveTerms, stale: false };
+  return { results, ...entities, terms: effectiveTerms, stale: false };
 }
 
-const EMPTY: QuoteSearchResponse = { results: [], terms: [], stale: false };
+const EMPTY: QuoteSearchResponse = {
+  results: [],
+  characters: [],
+  episodes: [],
+  terms: [],
+  stale: false,
+};
 
 export function useQuoteSearch() {
   base = useRuntimeConfig().app.baseURL || '/';
