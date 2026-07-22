@@ -34,7 +34,13 @@ const segments = computed<TextSegment[]>(() => {
     :to="result.href"
     class="block rounded-lg border border-gray-200 bg-white p-4 transition-colors hover:border-blue-300 hover:shadow-sm"
   >
-    <p class="text-gray-800">
+    <p v-if="result.before.length > 0" class="space-y-0.5">
+      <span v-for="(line, index) in result.before" :key="index" class="block text-sm text-gray-400">
+        {{ line.speaker }}: {{ line.text }}
+      </span>
+    </p>
+    <p class="text-gray-800" :class="{ 'mt-1': result.before.length > 0 }">
+      <span class="font-medium text-gray-700">{{ result.speaker }}: </span>
       <template v-for="(segment, index) in segments" :key="index">
         <mark v-if="segment.matched" class="rounded-sm bg-amber-200 px-0.5 text-inherit">{{
           segment.text
@@ -42,11 +48,13 @@ const segments = computed<TextSegment[]>(() => {
         <template v-else>{{ segment.text }}</template>
       </template>
     </p>
-    <div class="mt-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-sm">
-      <span class="font-medium text-gray-700">{{ result.speaker }}</span>
-      <span class="text-xs text-gray-400">
-        S{{ result.seasonNumber }}E{{ result.episodeNumber }} {{ result.episodeTitle }}
+    <p v-if="result.after.length > 0" class="mt-1 space-y-0.5">
+      <span v-for="(line, index) in result.after" :key="index" class="block text-sm text-gray-400">
+        {{ line.speaker }}: {{ line.text }}
       </span>
+    </p>
+    <div class="mt-2 flex items-center justify-end text-xs text-gray-400">
+      S{{ result.seasonNumber }}E{{ result.episodeNumber }} {{ result.episodeTitle }}
     </div>
   </NuxtLink>
 </template>

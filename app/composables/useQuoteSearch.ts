@@ -1,6 +1,11 @@
 import { computed, readonly, ref } from 'vue';
 import type { Encoder, Index } from 'flexsearch';
 
+export interface ContextLine {
+  speaker: string;
+  text: string;
+}
+
 export interface QuoteSearchResult {
   id: number;
   episodeSlug: string;
@@ -12,6 +17,8 @@ export interface QuoteSearchResult {
   speaker: string;
   text: string;
   href: string;
+  before: ContextLine[];
+  after: ContextLine[];
 }
 
 export interface QuoteSearchResponse {
@@ -44,6 +51,7 @@ interface Manifest {
 
 const DEFAULT_LIMIT = 25;
 const MAX_LIMIT = 100;
+const CONTEXT_LINES = 2;
 
 const manifest = ref<Manifest | null>(null);
 const ready = computed(() => manifest.value !== null);
@@ -53,7 +61,6 @@ let base = '/';
 let manifestPromise: Promise<Manifest> | null = null;
 let encoder: Encoder | null = null;
 let index: Index | null = null;
-const termEntries: unknown[] = [];
 const loadedShards = new Set<number>();
 const shardPromises = new Map<number, Promise<void>>();
 const docBlocks = new Map<number, DocTuple[]>();
@@ -114,7 +121,8 @@ async function loadShard(loaded: Manifest, shard: number): Promise<void> {
   if (!promise) {
     promise = fetchJson<unknown[]>(buildAsset(loaded, `t/${shard}.json`), `t/${shard}.json`).then(
       (entries) => {
-        termEntries.push(...entries);
+        /** FlexSearch 0.8 merges '1.map' imports, so only this shard's entries need importing. */
+        index?.import('1.map', JSON.stringify(entries));
         loadedShards.add(shard);
       },
     );
@@ -163,7 +171,6 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
   if (routable === 0) return { results: [], terms, stale: false };
   if (wanted.size > 0) {
     await Promise.all([...wanted].map((shard) => loadShard(loaded, shard)));
-    index.import('1.map', JSON.stringify(termEntries));
   }
 
   let ids = index.search(query, { limit }) as number[];
@@ -172,11 +179,40 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
   }
   if (ids.length === 0) return { results: [], terms, stale: false };
 
-  const blocks = new Set(ids.map((id) => Math.floor(id / loaded.docBlock)));
+  const blocks = new Set<number>();
+  for (const id of ids) {
+    for (let n = id - CONTEXT_LINES; n <= id + CONTEXT_LINES; n += 1) {
+      if (n < 0 || n >= loaded.quotes) continue;
+      blocks.add(Math.floor(n / loaded.docBlock));
+    }
+  }
   await Promise.all([...blocks].map((block) => loadDocBlock(loaded, block)));
 
+  const docAt = (docId: number): DocTuple | undefined => {
+    if (docId < 0 || docId >= loaded.quotes) return undefined;
+    return docBlocks.get(Math.floor(docId / loaded.docBlock))?.[docId % loaded.docBlock];
+  };
+
+  /** Walks away from `id` one step at a time, stopping at the first doc outside the same scene. */
+  const collectContext = (
+    id: number,
+    episodeIndex: number,
+    sceneIndex: number,
+    direction: -1 | 1,
+  ): ContextLine[] => {
+    const lines: ContextLine[] = [];
+    for (let step = 1; step <= CONTEXT_LINES; step += 1) {
+      const neighbor = docAt(id + direction * step);
+      if (!neighbor) break;
+      const [nEpisodeIndex, nSceneIndex, , nSpeakerIndex, nText] = neighbor;
+      if (nEpisodeIndex !== episodeIndex || nSceneIndex !== sceneIndex) break;
+      lines.push({ speaker: loaded.speakers[nSpeakerIndex] ?? '', text: nText });
+    }
+    return lines;
+  };
+
   const results = ids.flatMap<QuoteSearchResult>((id) => {
-    const doc = docBlocks.get(Math.floor(id / loaded.docBlock))?.[id % loaded.docBlock];
+    const doc = docAt(id);
     if (!doc) return [];
     const [episodeIndex, sceneIndex, quoteIndex, speakerIndex, text] = doc;
     const episode = loaded.episodes[episodeIndex];
@@ -193,6 +229,8 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
         speaker: loaded.speakers[speakerIndex] ?? '',
         text,
         href: `/episode/${episode[0]}#q-${sceneIndex}-${quoteIndex}`,
+        before: collectContext(id, episodeIndex, sceneIndex, -1).reverse(),
+        after: collectContext(id, episodeIndex, sceneIndex, 1),
       },
     ];
   });
