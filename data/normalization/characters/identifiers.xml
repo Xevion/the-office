@@ -902,7 +902,7 @@
     <Speaker annotated="true">
         <RawText>Voice of Thomas Dean</RawText>
         <AnnotatedText>Voice of {Thomas Dean}</AnnotatedText>
-        <Character type="background">thomas-dean</Character>
+        <Character type="null">thomas-dean</Character>
     </Speaker>
     <Speaker annotated="false">
         <RawText>DunMiff/sys</RawText>
@@ -928,7 +928,7 @@
     </Speaker>
     <Speaker annotated="false">
         <RawText>Voice #2 on phone</RawText>
-        <Character type="background">voice-on-phone</Character>
+        <Character type="null">voice-on-phone</Character>
     </Speaker>
     <Speaker annotated="false">
         <RawText>Nick</RawText>
@@ -1208,7 +1208,7 @@
     </Speaker>
     <Speaker annotated="false">
         <RawText>Pete</RawText>
-        <Character type="background">pete</Character>
+        <Character type="recurring">pete</Character>
     </Speaker>
     <Speaker annotated="true">
         <RawText>Holly &amp; Darryl</RawText>
@@ -1790,7 +1790,7 @@
     </Speaker>
     <Speaker annotated="false">
         <RawText>Clark</RawText>
-        <Character type="background">clark</Character>
+        <Character type="recurring">clark</Character>
     </Speaker>
     <Speaker annotated="false">
         <RawText>Isabelle</RawText>
@@ -3112,5 +3112,25 @@
     <Speaker annotated="false">
         <RawText>Minister</RawText>
         <Character type="background">minister</Character>
+    </Speaker>
+    <Speaker annotated="false">
+        <RawText>Diane Kelly</RawText>
+        <Character type="recurring">diane-kelly</Character>
+    </Speaker>
+    <Speaker annotated="false">
+        <RawText>Lester</RawText>
+        <Character type="recurring">lester</Character>
+    </Speaker>
+    <Speaker annotated="false">
+        <RawText>Deposition Reporter</RawText>
+        <Character type="recurring">deposition-reporter</Character>
+    </Speaker>
+    <Speaker annotated="false">
+        <RawText>Council</RawText>
+        <Character type="background">council</Character>
+    </Speaker>
+    <Speaker annotated="false">
+        <RawText>Employees</RawText>
+        <Character type="meta">employees</Character>
     </Speaker>
 </SpeakerList>

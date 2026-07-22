@@ -231,7 +231,7 @@
     "kendall": "background",
     "guy-in-audience": "background",
     "tom": "background",
-    "pete": "background",
+    "pete": "recurring",
     "mother": "background",
     "alex": "background",
     "customer": "background",
@@ -336,7 +336,7 @@
     "hospital-employee": "background",
     "kathy": "background",
     "dale": "background",
-    "clark": "background",
+    "clark": "recurring",
     "isabelle": "background",
     "reid": "background",
     "night-cleaning-crew": "background",
@@ -563,7 +563,7 @@
     "stripper": "background",
     "moderator": "background",
     "joan": "background",
-    "minister": "background",
+    "minister": "background", "diane-kelly": "recurring", "lester": "recurring", "deposition-reporter": "recurring", "council": "background", "employees": "meta",
     "william-halpert": "background",
     "william-beesly": "background"
 }

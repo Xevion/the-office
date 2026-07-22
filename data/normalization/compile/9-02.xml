@@ -184,7 +184,7 @@
     </Scene>
     <Scene>
         <Quote>
-            <QuoteText>[at the Halpert residence as Cece twirls in the front yard, exiting front door] Pam, we gotta go. Cece, go back inside. Grandma's got breakfast, OK? [to camera] We are going to Roy's wedding. Yep, Roy. I think the only weird thing about going to your wife's ex-fiancé's wedding on a weekday at eight AM is that it's your wife's ex-fiancé.</QuoteText>
+            <QuoteText>[at the Halpert residence as Cece twirls in the front yard, exiting front door] Pam, we gotta go. Cece, go back inside. Grandma's got breakfast, OK? [to camera] We are going to Roy's wedding. Yep, Roy. I think the only weird thing about going to your wife's ex-fiancÃ©'s wedding on a weekday at eight AM is that it's your wife's ex-fiancÃ©.</QuoteText>
             <Speaker>
                 <SpeakerText annotated="false">Jim</SpeakerText>
                 <Characters>
@@ -262,7 +262,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -280,7 +280,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -298,7 +298,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -316,7 +316,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -325,7 +325,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -334,7 +334,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -352,7 +352,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -491,7 +491,7 @@
             </Speaker>
         </Quote>
         <Quote>
-            <QuoteText>Uh, my ex-fiancé.</QuoteText>
+            <QuoteText>Uh, my ex-fiancÃ©.</QuoteText>
             <Speaker>
                 <SpeakerText annotated="false">Jim</SpeakerText>
                 <Characters>
@@ -903,7 +903,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -921,7 +921,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -930,7 +930,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -939,7 +939,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -957,7 +957,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -975,7 +975,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -993,7 +993,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1004,7 +1004,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1447,7 +1447,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1465,7 +1465,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1474,7 +1474,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1483,7 +1483,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1501,7 +1501,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1519,7 +1519,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1530,7 +1530,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1913,7 +1913,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -1922,7 +1922,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2184,7 +2184,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2202,7 +2202,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2220,7 +2220,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2238,7 +2238,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2323,7 +2323,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2341,7 +2341,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2359,7 +2359,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2377,7 +2377,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2386,7 +2386,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2433,7 +2433,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2460,7 +2460,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2478,7 +2478,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2505,7 +2505,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Clark</SpeakerText>
                 <Characters>
-                    <Character type="background">clark</Character>
+                    <Character type="recurring">clark</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -2541,7 +2541,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Pete</SpeakerText>
                 <Characters>
-                    <Character type="background">pete</Character>
+                    <Character type="recurring">pete</Character>
                 </Characters>
             </Speaker>
         </Quote>

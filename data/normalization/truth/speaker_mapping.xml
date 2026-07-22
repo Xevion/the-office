@@ -3139,4 +3139,28 @@
         <Source>Carol Stills</Source>
         <Destination>Carrol</Destination>
     </Mapping>
+    <Mapping count="18">
+        <Source>Diane Kelly</Source>
+        <Destination>Diane Kelly</Destination>
+    </Mapping>
+    <Mapping count="10">
+        <Source>Diane</Source>
+        <Destination>Diane Kelly</Destination>
+    </Mapping>
+    <Mapping count="26">
+        <Source>Lester</Source>
+        <Destination>Lester</Destination>
+    </Mapping>
+    <Mapping count="3">
+        <Source>Deposition Reporter</Source>
+        <Destination>Deposition Reporter</Destination>
+    </Mapping>
+    <Mapping count="1">
+        <Source>Council</Source>
+        <Destination>Council</Destination>
+    </Mapping>
+    <Mapping count="1">
+        <Source>Employees</Source>
+        <Destination>Employees</Destination>
+    </Mapping>
 </SpeakerMappings>

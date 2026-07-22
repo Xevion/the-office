@@ -549,7 +549,7 @@
             <Speaker>
                 <SpeakerText annotated="true">Voice of {Thomas Dean}</SpeakerText>
                 <Characters>
-                    <Character type="background">thomas-dean</Character>
+                    <Character type="null">thomas-dean</Character>
                 </Characters>
             </Speaker>
         </Quote>
@@ -4617,7 +4617,7 @@
             <Speaker>
                 <SpeakerText annotated="false">Voice #2 on phone</SpeakerText>
                 <Characters>
-                    <Character type="background">voice-on-phone</Character>
+                    <Character type="null">voice-on-phone</Character>
                 </Characters>
             </Speaker>
         </Quote>
