@@ -113,6 +113,7 @@ async function onCopy(event: MouseEvent) {
           v-if="row.annotated"
           :speaker="row.speaker"
           :characters="row.characters"
+          :speaker-index="speakerIndex"
           class="text-gray-500 italic"
         />
         <NuxtLink v-else-if="row.href" :to="row.href" class="text-blue-700 hover:underline">

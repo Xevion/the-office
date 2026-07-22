@@ -4,6 +4,7 @@ import { computed } from 'vue';
 const props = defineProps<{
   speaker: string;
   characters: Record<string, string>;
+  speakerIndex: Record<string, string>;
 }>();
 
 type Segment = { slug: string; name: string } | { text: string };
@@ -16,7 +17,8 @@ const segments = computed<Segment[]>(() =>
       if (!part.startsWith('{')) return { text: part };
       const slug = part.slice(1, -1);
       const name = props.characters[slug];
-      return name ? { slug, name } : { text: slug };
+      if (!name) return { text: slug };
+      return slug in props.speakerIndex ? { slug, name } : { text: name };
     }),
 );
 </script>
