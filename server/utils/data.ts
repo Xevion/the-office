@@ -12,6 +12,7 @@ import type {
   EpisodeNeighbor,
   Scene,
   SeasonDetail,
+  SeasonEpisode,
   SeasonListItem,
   SiteStats,
 } from '@/types';
@@ -38,8 +39,7 @@ interface EpisodeAddress {
   episode: number;
 }
 
-/** Kept in sync with slugify() in app/lib/utils.ts; this module must stay dependency-free so
- * nuxt.config.ts can import it under jiti. */
+/** Kept in sync with slugify() in app/lib/utils.ts and server/utils/searchIndex.ts. */
 function slugify(text: string): string {
   return text
     .toLowerCase()
@@ -100,8 +100,11 @@ function toListItem(summary: EpisodeSummary): EpisodeListItem {
     episodeNumber: summary.episodeNumber,
     slug: slugify(summary.title),
     title: summary.title,
-    description: summary.description,
   };
+}
+
+function toSeasonEpisode(summary: EpisodeSummary): SeasonEpisode {
+  return { ...toListItem(summary), description: summary.description };
 }
 
 let episodeListCache: EpisodeListItem[] | undefined;
@@ -156,7 +159,7 @@ export function getSeason(seasonNumber: number): SeasonDetail | null {
   const episodes = seasons[seasonNumber - 1]!.filter(
     (entry): entry is EpisodeSummary => entry !== null,
   )
-    .map(toListItem)
+    .map(toSeasonEpisode)
     .sort((a, b) => a.episodeNumber - b.episodeNumber);
   return { seasonNumber, episodeCount: episodes.length, episodes };
 }
@@ -220,9 +223,11 @@ function buildSpeakerIndex(scenes: Scene[]): Record<string, string> {
   const index: Record<string, string> = {};
   for (const scene of scenes) {
     for (const quote of scene.quotes) {
-      if (quote.isAnnotated) continue;
-      const record = characters[quote.character];
-      if (record) index[quote.character] = record.name;
+      const slugs = quote.isAnnotated ? Object.keys(quote.characters) : [quote.character];
+      for (const slug of slugs) {
+        const record = characters[slug];
+        if (record) index[slug] = record.name;
+      }
     }
   }
   return index;
@@ -238,7 +243,7 @@ function buildDetail(address: EpisodeAddress): EpisodeDetail | null {
   );
 
   const episode: Episode = {
-    ...toListItem(file),
+    ...toSeasonEpisode(file),
     characters: file.characters,
     scenes: file.scenes,
   };
@@ -254,17 +259,6 @@ function buildDetail(address: EpisodeAddress): EpisodeDetail | null {
 export function getEpisodeBySlug(slug: string): EpisodeDetail | null {
   const address = slugIndex().get(slug);
   return address ? buildDetail(address) : null;
-}
-
-export function getEpisodeByNumber(
-  seasonNumber: number,
-  episodeNumber: number,
-): EpisodeDetail | null {
-  const known = getEpisodeList().some(
-    (item) => item.seasonNumber === seasonNumber && item.episodeNumber === episodeNumber,
-  );
-  if (!known) return null;
-  return buildDetail({ season: seasonNumber, episode: episodeNumber });
 }
 
 export function getCharacter(slug: string): CharacterDetail | null {
@@ -313,26 +307,4 @@ export function getStats(): SiteStats {
     };
   }
   return statsCache;
-}
-
-export function getPrerenderRoutes(): string[] {
-  const seasons = getSeasons().map((season) => season.seasonNumber);
-  const episodes = getEpisodeList().map((item) => item.slug);
-  const characters = getCharacters().map((entry) => entry.slug);
-
-  return [
-    '/episodes',
-    '/seasons',
-    '/characters',
-    ...seasons.map((n) => `/season/${n}`),
-    ...episodes.map((slug) => `/episode/${slug}`),
-    ...characters.map((slug) => `/characters/${slug}`),
-    '/api/stats',
-    '/api/seasons',
-    '/api/episodes',
-    '/api/characters',
-    ...seasons.map((n) => `/api/seasons/${n}`),
-    ...episodes.map((slug) => `/api/episodes/${slug}`),
-    ...characters.map((slug) => `/api/characters/${slug}`),
-  ];
 }

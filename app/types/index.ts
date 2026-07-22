@@ -13,6 +13,9 @@ export interface EpisodeListItem {
   episodeNumber: number;
   slug: string;
   title: string;
+}
+
+export interface SeasonEpisode extends EpisodeListItem {
   description: string;
 }
 
@@ -25,7 +28,7 @@ export interface SeasonListItem {
 export interface SeasonDetail {
   seasonNumber: number;
   episodeCount: number;
-  episodes: EpisodeListItem[];
+  episodes: SeasonEpisode[];
 }
 
 export interface SpokenQuote {
@@ -49,7 +52,7 @@ export interface Scene {
   quotes: Quote[];
 }
 
-export type Episode = EpisodeListItem & {
+export type Episode = SeasonEpisode & {
   characters: CharacterAppearances;
   scenes: Scene[];
 };
