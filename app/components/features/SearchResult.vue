@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { computed } from 'vue';
+import { encodeSearchTerms } from '@/composables/useQuoteSearch';
 import type { QuoteSearchResult } from '@/composables/useQuoteSearch';
 
 const props = defineProps<{
   result: QuoteSearchResult;
-  query: string;
+  terms: string[];
 }>();
 
 interface TextSegment {
@@ -12,21 +13,18 @@ interface TextSegment {
   matched: boolean;
 }
 
-function escapeRegExp(value: string): string {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-}
+const WORD_BOUNDARY = /([^\p{L}\p{N}']+)/u;
 
 const segments = computed<TextSegment[]>(() => {
-  const terms = [...new Set(props.query.trim().split(/\s+/).filter(Boolean))];
-  if (terms.length === 0) return [{ text: props.result.text, matched: false }];
+  const wanted = new Set(props.terms);
+  if (wanted.size === 0) return [{ text: props.result.text, matched: false }];
 
-  const pattern = new RegExp(`(${terms.map(escapeRegExp).join('|')})`, 'gi');
   return props.result.text
-    .split(pattern)
+    .split(WORD_BOUNDARY)
     .filter((part) => part.length > 0)
     .map((part) => ({
       text: part,
-      matched: terms.some((term) => term.toLowerCase() === part.toLowerCase()),
+      matched: encodeSearchTerms(part).some((token) => wanted.has(token)),
     }));
 });
 </script>

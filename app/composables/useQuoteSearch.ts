@@ -14,6 +14,14 @@ export interface QuoteSearchResult {
   href: string;
 }
 
+export interface QuoteSearchResponse {
+  results: QuoteSearchResult[];
+  /** Encoded query terms, the only form that can be compared against encoded quote tokens. */
+  terms: string[];
+  /** True when a newer query started before this one resolved; the caller must discard it. */
+  stale: boolean;
+}
+
 export interface QuoteSearchOptions {
   limit?: number;
 }
@@ -23,6 +31,7 @@ type DocTuple = [number, number, number, number, string];
 
 interface Manifest {
   format: number;
+  build: string;
   quotes: number;
   docBlock: number;
   docBlocks: number;
@@ -37,8 +46,6 @@ const DEFAULT_LIMIT = 25;
 const MAX_LIMIT = 100;
 
 const manifest = ref<Manifest | null>(null);
-const pending = ref(false);
-const error = ref<string | null>(null);
 const ready = computed(() => manifest.value !== null);
 const totalQuotes = computed(() => manifest.value?.quotes ?? 0);
 
@@ -52,18 +59,23 @@ const shardPromises = new Map<number, Promise<void>>();
 const docBlocks = new Map<number, DocTuple[]>();
 const docPromises = new Map<number, Promise<DocTuple[]>>();
 
-function asset(path: string): string {
-  return `${base.endsWith('/') ? base : `${base}/`}_search/${path}`;
+function root(): string {
+  return `${base.endsWith('/') ? base : `${base}/`}_search/`;
 }
 
-async function fetchJson<T>(path: string): Promise<T> {
-  const response = await fetch(asset(path));
+async function fetchJson<T>(url: string, label: string): Promise<T> {
+  const response = await fetch(url);
   if (!response.ok) {
     throw new Error(
-      `Search asset ${path} unavailable (${response.status}). Run a build to generate it.`,
+      `Search asset ${label} unavailable (${response.status}). Run a build to generate it.`,
     );
   }
   return (await response.json()) as T;
+}
+
+/** Term and doc artifacts live under the build hash so a stale block cannot answer a fresh manifest. */
+function buildAsset(loaded: Manifest, path: string): string {
+  return `${root()}${loaded.build}/${path}`;
 }
 
 async function loadManifest(): Promise<Manifest> {
@@ -71,7 +83,7 @@ async function loadManifest(): Promise<Manifest> {
   if (!manifestPromise) {
     manifestPromise = (async () => {
       const [loaded, flexsearch] = await Promise.all([
-        fetchJson<Manifest>('manifest.json'),
+        fetchJson<Manifest>(`${root()}manifest.json`, 'manifest.json'),
         import('flexsearch'),
       ]);
       encoder = new flexsearch.Encoder(flexsearch.Charset[loaded.config.encoder]);
@@ -96,48 +108,61 @@ function shardFor(routes: Record<string, number>, term: string): number | null {
   return routes[term.slice(0, 3)] ?? routes[term.slice(0, 2)] ?? null;
 }
 
-async function loadShard(shard: number): Promise<void> {
+async function loadShard(loaded: Manifest, shard: number): Promise<void> {
   if (loadedShards.has(shard)) return;
   let promise = shardPromises.get(shard);
   if (!promise) {
-    promise = fetchJson<unknown[]>(`t/${shard}.json`).then((entries) => {
-      termEntries.push(...entries);
-      loadedShards.add(shard);
-    });
+    promise = fetchJson<unknown[]>(buildAsset(loaded, `t/${shard}.json`), `t/${shard}.json`).then(
+      (entries) => {
+        termEntries.push(...entries);
+        loadedShards.add(shard);
+      },
+    );
     shardPromises.set(shard, promise);
   }
   await promise;
 }
 
-async function loadDocBlock(block: number): Promise<DocTuple[]> {
+async function loadDocBlock(loaded: Manifest, block: number): Promise<DocTuple[]> {
   const cached = docBlocks.get(block);
   if (cached) return cached;
   let promise = docPromises.get(block);
   if (!promise) {
-    promise = fetchJson<DocTuple[]>(`d/${block}.json`).then((docs) => {
-      docBlocks.set(block, docs);
-      return docs;
-    });
+    promise = fetchJson<DocTuple[]>(buildAsset(loaded, `d/${block}.json`), `d/${block}.json`).then(
+      (docs) => {
+        docBlocks.set(block, docs);
+        return docs;
+      },
+    );
     docPromises.set(block, promise);
   }
   return promise;
 }
 
-async function runSearch(query: string, limit: number): Promise<QuoteSearchResult[]> {
-  const loaded = await loadManifest();
-  if (!encoder || !index) return [];
+/** Folds a raw string the way the index did, so highlighting can match what retrieval matched. */
+export function encodeSearchTerms(value: string): string[] {
+  if (!encoder) return [];
+  return [...new Set(encoder.encode(value))].filter(Boolean);
+}
 
-  const terms = [...new Set(encoder.encode(query))];
-  if (terms.length === 0) return [];
+async function runSearch(query: string, limit: number): Promise<QuoteSearchResponse> {
+  const loaded = await loadManifest();
+  if (!encoder || !index) return { results: [], terms: [], stale: false };
+
+  const terms = [...new Set(encoder.encode(query))].filter(Boolean);
+  if (terms.length === 0) return { results: [], terms: [], stale: false };
 
   const wanted = new Set<number>();
+  let routable = 0;
   for (const term of terms) {
     const shard = shardFor(loaded.routes, term);
-    if (shard === null) return [];
+    if (shard === null) continue;
+    routable += 1;
     if (!loadedShards.has(shard)) wanted.add(shard);
   }
+  if (routable === 0) return { results: [], terms, stale: false };
   if (wanted.size > 0) {
-    await Promise.all([...wanted].map(loadShard));
+    await Promise.all([...wanted].map((shard) => loadShard(loaded, shard)));
     index.import('1.map', JSON.stringify(termEntries));
   }
 
@@ -145,12 +170,12 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchResul
   if (ids.length === 0 && terms.length > 1) {
     ids = index.search(query, { limit, suggest: true }) as number[];
   }
-  if (ids.length === 0) return [];
+  if (ids.length === 0) return { results: [], terms, stale: false };
 
   const blocks = new Set(ids.map((id) => Math.floor(id / loaded.docBlock)));
-  await Promise.all([...blocks].map(loadDocBlock));
+  await Promise.all([...blocks].map((block) => loadDocBlock(loaded, block)));
 
-  return ids.flatMap<QuoteSearchResult>((id) => {
+  const results = ids.flatMap<QuoteSearchResult>((id) => {
     const doc = docBlocks.get(Math.floor(id / loaded.docBlock))?.[id % loaded.docBlock];
     if (!doc) return [];
     const [episodeIndex, sceneIndex, quoteIndex, speakerIndex, text] = doc;
@@ -171,39 +196,52 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchResul
       },
     ];
   });
+
+  return { results, terms, stale: false };
 }
+
+const EMPTY: QuoteSearchResponse = { results: [], terms: [], stale: false };
 
 export function useQuoteSearch() {
   base = useRuntimeConfig().app.baseURL || '/';
 
+  const pending = ref(false);
+  const error = ref<string | null>(null);
+  let latest = 0;
+
   async function load(): Promise<void> {
     if (import.meta.server) return;
+    const token = (latest += 1);
     pending.value = true;
     error.value = null;
     try {
       await loadManifest();
     } catch (cause) {
-      error.value = cause instanceof Error ? cause.message : String(cause);
+      if (token === latest) error.value = cause instanceof Error ? cause.message : String(cause);
     } finally {
-      pending.value = false;
+      if (token === latest) pending.value = false;
     }
   }
 
   async function search(
     query: string,
     options: QuoteSearchOptions = {},
-  ): Promise<QuoteSearchResult[]> {
-    if (import.meta.server || query.trim().length === 0) return [];
+  ): Promise<QuoteSearchResponse> {
+    if (import.meta.server || query.trim().length === 0) return EMPTY;
     const limit = Math.min(Math.max(options.limit ?? DEFAULT_LIMIT, 1), MAX_LIMIT);
+    const token = (latest += 1);
     pending.value = true;
     error.value = null;
     try {
-      return await runSearch(query, limit);
+      const response = await runSearch(query, limit);
+      if (token !== latest) return { ...EMPTY, stale: true };
+      return response;
     } catch (cause) {
+      if (token !== latest) return { ...EMPTY, stale: true };
       error.value = cause instanceof Error ? cause.message : String(cause);
-      return [];
+      return EMPTY;
     } finally {
-      pending.value = false;
+      if (token === latest) pending.value = false;
     }
   }
 

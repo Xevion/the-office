@@ -17,11 +17,15 @@ function queryParam(): string {
 
 const query = ref(queryParam());
 const results = ref<QuoteSearchResult[]>([]);
+const terms = ref<string[]>([]);
 const hasSearched = ref(false);
 
 async function runSearch(term: string) {
   hasSearched.value = true;
-  results.value = await search(term, { limit: 30 });
+  const response = await search(term, { limit: 30 });
+  if (response.stale) return;
+  results.value = response.results;
+  terms.value = response.terms;
 }
 
 const debouncedSearch = useDebounceFn(runSearch, 250);
@@ -107,7 +111,7 @@ useSeoMeta({
             v-for="result in results"
             :key="result.id"
             :result="result"
-            :query="query"
+            :terms="terms"
           />
         </div>
       </div>

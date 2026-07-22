@@ -22,7 +22,9 @@ function warmUp() {
 }
 
 const runSearch = useDebounceFn(async (term: string) => {
-  results.value = await search(term, { limit: 8 });
+  const response = await search(term, { limit: 8 });
+  if (response.stale) return;
+  results.value = response.results;
   activeIndex.value = -1;
 }, 200);
 
