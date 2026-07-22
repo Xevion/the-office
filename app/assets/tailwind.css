@@ -123,6 +123,11 @@
   body {
     @apply bg-background text-foreground;
   }
+  /* American Typewriter ships no kerning pairs, so glyphs like the 'as' in "Season" collide. */
+  .font-display {
+    font-kerning: normal;
+    letter-spacing: 0.02em;
+  }
 }
 
 @font-face {
