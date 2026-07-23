@@ -1,9 +1,8 @@
 /**
  * Mechanical converter: compiled episode XML -> data/episodes/SS-EE.jsonl.
  *
- * Also emits the characters.toml / episodes.toml slice needed to load the
- * converted episode(s). Dialogue text is copied verbatim from `<QuoteText>`
- * and only split at `[...]` bracket boundaries - never reworded or trimmed.
+ * Dialogue text is copied verbatim from `<QuoteText>` and only split at
+ * `[...]` bracket boundaries - never reworded or trimmed.
  *
  * Usage: node scripts/convert-episode.ts <season>-<episode> [<season>-<episode> ...]
  *   e.g. node scripts/convert-episode.ts 1-01
@@ -12,17 +11,9 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
-import { stringify as stringifyToml } from 'smol-toml';
 
 import {
-  charactersFileSchema,
-  episodesFileSchema,
   jsonlRecordSchema,
-  type CharacterProfileRecord,
-  type CharacterType,
-  type CharactersFile,
-  type EpisodeMetaRecord,
-  type EpisodesFile,
   type JsonlRecord,
   type LineRecord,
   type SayRecord,
@@ -34,17 +25,6 @@ const repoRoot = join(__dirname, '..');
 const dataDir = join(repoRoot, 'data');
 const normalizationDir = join(dataDir, 'normalization');
 const compileDir = join(normalizationDir, 'compile');
-
-interface CharacterDescription {
-  name: string;
-  summary?: string;
-  actor?: string;
-}
-
-interface EpisodeDescription {
-  title: string;
-  description: string;
-}
 
 export interface ParsedCharacter {
   slug: string;
@@ -89,18 +69,6 @@ interface RawScene {
 
 interface RawDocument {
   SceneList: { Scene: RawScene[] };
-}
-
-function loadJson<T>(path: string): T {
-  return JSON.parse(readFileSync(path, 'utf-8')) as T;
-}
-
-function capitalizeWord(word: string): string {
-  return word.length === 0 ? word : word[0].toUpperCase() + word.slice(1);
-}
-
-function titleCaseFromSlug(slug: string): string {
-  return slug.split('-').map(capitalizeWord).join(' ');
 }
 
 function parseCharacterElements(
@@ -219,65 +187,6 @@ function writeJsonl(records: JsonlRecord[], outPath: string): void {
   writeFileSync(outPath, lines.join('\n') + '\n', 'utf-8');
 }
 
-function collectSlugs(scenes: ParsedScene[]): Set<string> {
-  const slugs = new Set<string>();
-  for (const scene of scenes) {
-    for (const quote of scene.quotes) {
-      for (const character of quote.characters) {
-        slugs.add(character.slug);
-      }
-    }
-  }
-  return slugs;
-}
-
-function buildCharactersFile(
-  slugs: Iterable<string>,
-  descriptions: Record<string, CharacterDescription>,
-  types: Record<string, string>,
-): CharactersFile {
-  const file: CharactersFile = {};
-  for (const slug of [...slugs].sort()) {
-    const type = types[slug];
-    if (!type) {
-      throw new Error(`No character type for slug "${slug}" in data/normalization/truth/meta.json`);
-    }
-
-    const description = descriptions[slug];
-    const profile: CharacterProfileRecord = {
-      name: description?.name ?? titleCaseFromSlug(slug),
-      type: type as CharacterType,
-    };
-    if (description?.actor) profile.actor = description.actor;
-    if (description?.summary) profile.summary = description.summary;
-
-    file[slug] = profile;
-  }
-  return file;
-}
-
-function buildEpisodeMeta(
-  season: number,
-  episode: number,
-  episodeDescriptions: EpisodeDescription[][],
-): EpisodeMetaRecord {
-  const seasonEpisodes = episodeDescriptions[season - 1];
-  if (!seasonEpisodes) {
-    throw new Error(`No season ${season} in data/normalization/episode_descriptions.json`);
-  }
-  const meta = seasonEpisodes[episode - 1];
-  if (!meta) {
-    throw new Error(
-      `No episode ${episode} in season ${season} of data/normalization/episode_descriptions.json`,
-    );
-  }
-  return { title: meta.title, season, number: episode, description: meta.description };
-}
-
-function writeToml(file: object, outPath: string): void {
-  writeFileSync(outPath, stringifyToml(file) + '\n', 'utf-8');
-}
-
 interface EpisodeKey {
   season: number;
   episode: number;
@@ -311,20 +220,7 @@ function main(): void {
 
   const episodeKeys = args.map(parseEpisodeArg);
 
-  const characterDescriptions = loadJson<Record<string, CharacterDescription>>(
-    join(normalizationDir, 'character_descriptions.json'),
-  );
-  const characterTypes = loadJson<Record<string, string>>(
-    join(normalizationDir, 'truth', 'meta.json'),
-  );
-  const episodeDescriptions = loadJson<EpisodeDescription[][]>(
-    join(normalizationDir, 'episode_descriptions.json'),
-  );
-
-  const allSlugs = new Set<string>();
-  const episodesFile: EpisodesFile = {};
-
-  for (const { season, episode, key, sourceStem } of episodeKeys) {
+  for (const { key, sourceStem } of episodeKeys) {
     const xmlPath = join(compileDir, `${sourceStem}.xml`);
     const scenes = parseEpisodeXml(xmlPath);
     const records = buildJsonlRecords(scenes);
@@ -332,19 +228,7 @@ function main(): void {
     const outPath = join(dataDir, 'episodes', `${key}.jsonl`);
     writeJsonl(records, outPath);
     console.log(`Wrote ${records.length} records to ${outPath}`);
-
-    for (const slug of collectSlugs(scenes)) allSlugs.add(slug);
-    episodesFile[key] = buildEpisodeMeta(season, episode, episodeDescriptions);
   }
-
-  const charactersFile = buildCharactersFile(allSlugs, characterDescriptions, characterTypes);
-  charactersFileSchema.parse(charactersFile);
-  writeToml(charactersFile, join(dataDir, 'characters.toml'));
-  console.log(`Wrote ${Object.keys(charactersFile).length} characters to data/characters.toml`);
-
-  episodesFileSchema.parse(episodesFile);
-  writeToml(episodesFile, join(dataDir, 'episodes.toml'));
-  console.log(`Wrote ${Object.keys(episodesFile).length} episodes to data/episodes.toml`);
 }
 
 // Only run when executed directly (`node scripts/convert-episode.ts ...`), not when

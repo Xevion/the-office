@@ -9,7 +9,7 @@ const repoRoot = fileURLToPath(new URL('../../../../', import.meta.url));
 const dataDir = join(repoRoot, 'data');
 
 describe('loadOffice', () => {
-  it('loads the 01-01 slice without throwing', () => {
+  it('loads full metadata plus the 01-01 dialogue without throwing', () => {
     expect(() => loadOffice(dataDir)).not.toThrow();
   });
 
@@ -19,9 +19,23 @@ describe('loadOffice', () => {
     expect(office.episodeBySlug('pilot')).toBeDefined();
   });
 
-  it('lists exactly one loaded episode', () => {
+  it('lists every episode from metadata', () => {
     const office = loadOffice(dataDir);
-    expect(office.episodes().length).toBe(1);
+    expect(office.episodes().length).toBe(186);
+  });
+
+  it('exposes dialogue for only the 01-01 slice and loads the rest as metadata', () => {
+    const office = loadOffice(dataDir);
+    const pad2 = (n: number) => String(n).padStart(2, '0');
+    const withDialogue = office
+      .episodes()
+      .filter(
+        (e) => office.episode(`${pad2(e.seasonNumber)}-${pad2(e.episodeNumber)}`)!.quoteCount() > 0,
+      );
+    expect(withDialogue.length).toBe(1);
+    expect(office.episode('04-08')).toBeDefined();
+    expect(office.episode('04-08')!.quoteCount()).toBe(0);
+    expect(office.episode('04-08')!.scenes()).toEqual([]);
   });
 });
 
@@ -29,8 +43,8 @@ describe('office.characters()', () => {
   const office = loadOffice(dataDir);
   const characters = office.characters();
 
-  it('has exactly 15 roster entries', () => {
-    expect(characters.length).toBe(15);
+  it('has exactly 93 roster entries', () => {
+    expect(characters.length).toBe(93);
   });
 
   it('is sorted by appearances desc, then name asc', () => {
@@ -68,31 +82,46 @@ describe('derivations', () => {
   });
 
   it('computes site-wide stats for the slice', () => {
-    expect(office.stats()).toEqual({ seasons: 1, episodes: 1, quotes: 273, characters: 15 });
+    expect(office.stats()).toEqual({ seasons: 9, episodes: 186, quotes: 273, characters: 93 });
   });
 });
 
-describe('referential integrity', () => {
-  it('resolves every who id in 01-01 to a roster character', () => {
-    const raw = readFileSync(join(dataDir, 'episodes', '01-01.jsonl'), 'utf8');
-    const records: JsonlRecord[] = raw
-      .split('\n')
-      .filter((line) => line.trim().length > 0)
-      .map(parseJsonlLine);
+describe('accessor tolerance and referential integrity', () => {
+  const office = loadOffice(dataDir);
+  const records: JsonlRecord[] = readFileSync(join(dataDir, 'episodes', '01-01.jsonl'), 'utf8')
+    .split('\n')
+    .filter((line) => line.trim().length > 0)
+    .map(parseJsonlLine);
+  const whoSlugs = new Set<string>();
+  for (const record of records) {
+    if (isSceneHeader(record)) continue;
+    (Array.isArray(record.who) ? record.who : [record.who]).forEach((s) => whoSlugs.add(s));
+  }
 
-    const slugs = new Set<string>();
+  it('tolerates dialogue speakers absent from the 93-character roster', () => {
+    expect(whoSlugs.has('man')).toBe(true);
+    expect(whoSlugs.has('documentary-crew-member')).toBe(true);
+    expect(office.character('michael')).toBeDefined();
+    expect(office.character('man')).toBeUndefined();
+    expect(office.character('documentary-crew-member')).toBeUndefined();
+    const quotes = office
+      .episode('01-01')!
+      .scenes()
+      .flatMap((scene) => scene.quotes);
+    expect(quotes.length).toBeGreaterThan(0);
+    for (const quote of quotes) expect(quote.speaker.length).toBeGreaterThan(0);
+  });
+
+  it('every roster character quoteCount equals its manual line tally', () => {
+    const manual = new Map<string, number>();
     for (const record of records) {
       if (isSceneHeader(record)) continue;
-      const who = Array.isArray(record.who) ? record.who : [record.who];
-      who.forEach((slug) => slugs.add(slug));
+      for (const slug of Array.isArray(record.who) ? record.who : [record.who]) {
+        manual.set(slug, (manual.get(slug) ?? 0) + 1);
+      }
     }
-
-    expect(slugs.has('documentary-crew-member')).toBe(true);
-    expect(slugs.has('man')).toBe(true);
-
-    const office = loadOffice(dataDir);
-    for (const slug of slugs) {
-      expect(office.character(slug)).toBeDefined();
+    for (const entry of office.characters()) {
+      expect(office.character(entry.slug)!.lineCount()).toBe(manual.get(entry.slug) ?? 0);
     }
   });
 });

@@ -1,18 +1,271 @@
+[aj]
+name = "A.J."
+type = "recurring"
+actor = "Rob Huebel"
+summary = "A.J. is Holly Flax's boyfriend and coworker at the Dunder Mifflin Nashua branch. He accompanies Holly to the Dunder Mifflin company picnic, unsettling Michael, who is still in love with her; Holly later gives A.J. an ultimatum to propose or end the relationship."
+
+[andy]
+name = "Andy Bernard"
+type = "main"
+actor = "Ed Helms"
+summary = "Andy joined the sales staff at Dunder Mifflin after spending time at the Stamford Branch before it was closed due to downsizing. Andy did later become manager of Dunder Mifflin for a time, but for most of the series he acts as a salesman. His early appearances displayed him as a one-upping suckup employee with a tendency to loose one's temper. Andy is also unusually talented when it comes to singing, often boasting of his education at Cornell University in a capella group."
+
 [angela]
 name = "Angela Martin"
 type = "main"
 actor = "Angela Kinsey"
 summary = "Angela is one of the lead accountants in The Office who has a tremendous affection for cats and tends to be a bit judgmental. Her no nonsense approach to how things should be done in the office appeals to Dwight."
 
-[documentary-crew-member]
-name = "Documentary Crew Member"
-type = "background"
+[ben-franklin]
+name = "Ben Franklin"
+type = "recurring"
+actor = "Andy Daly"
+summary = "Also known as Gordon, he acts as the male entertainment for Phyllis's bachelorette party."
+
+[ben-nugent]
+name = "Ben Nugent"
+type = "recurring"
+actor = "Lester Lewis"
+summary = "Never appearing on screen, Ben is the salesman Michael attempts to steal away from Karen after discovering he planned to leave the Scranton branch for Utica."
+
+[bert]
+name = "Bert"
+type = "recurring"
+actor = "David Mazouz"
+summary = "Bert California is Robert California's teenage son, who appears when Robert brings him to the office in \"Spooked.\" Initially standoffish, he bonds with Dwight over a shared love of the video game StarCraft and a mutual fascination with natural disasters."
+
+[billy]
+name = "Billy"
+type = "recurring"
+actor = "Ed Helms"
+summary = "Billy the Bartender is a character in Michael's amateur film \"Threat Level Midnight,\" played on-screen by Andy Bernard. He comforts Michael Scarn at his bar after the death of Scarn's wife, delivering his lines in an exaggerated accent."
+
+[billy-merchant]
+name = "Billy Merchant"
+type = "recurring"
+actor = "Mark York"
+summary = "The building manager for the Scranton business park."
+
+[bob-vance]
+name = "Bob Vance"
+type = "recurring"
+actor = "Bobby Ray Shafer"
+summary = "Bob Vance owns Vance Refrigeration, a company housed in the same business park as Dunder Mifflin, and is Phyllis's husband. He is best known for introducing himself with his full \"Bob Vance, Vance Refrigeration\" catchphrase whenever he appears, a running gag throughout the series."
+
+[brian]
+name = "Brian Wittle"
+type = "recurring"
+actor = "Chris Diamantopoulos"
+summary = "Brian Wittle is a boom operator for the documentary crew filming the office, present since before the series began. He develops unspoken feelings for Pam, comforting her during her separation from Jim and later intervening when a warehouse worker assaults her, an act that gets him fired from the crew."
+
+[broccoli-rob]
+name = "Broccoli Robb"
+type = "recurring"
+actor = "Stephen Colbert"
+summary = "Broccoli Rob is Andy Bernard's old rival from his Here Comes Treble days at Cornell, appearing via video chat during the group's office visit. He needles Andy by claiming Andy's old nickname \"Boner Champ\" and upstaging his signature song, prompting Erin to finally cut off the call."
+
+[captain-jack]
+name = "Captain Jack"
+type = "recurring"
+actor = "Rob Riggle"
+summary = "Captain Jack is the gruff captain of the boat Michael charters for the office outing in \"Booze Cruise.\" A Gulf War Navy veteran, he repeatedly clashes with Michael, who keeps trying to undermine his authority and take over as captain."
+
+[carla-fern]
+name = "Carla Fern"
+type = "recurring"
+actor = "Roseanne Barr"
+summary = "Carla Fern is the talent agent Andy Bernard hires in the final season after a video of him playing banjo goes viral online. She represents Andy in his brief pursuit of fame, though her guidance does little to steer him toward the stardom he imagines."
+
+[carrol]
+name = "Carrol Stills"
+type = "recurring"
+actor = "Nancy Carrell"
+summary = "Carol Stills is the real estate agent who sells Michael his condo and becomes his girlfriend in Season 2. Their relationship ends abruptly when Michael, in a fit of jealousy, Photoshops his own face over her ex-husband in a family photo, and Carol breaks up with him just hours before the office Christmas party."
+
+[cathy]
+name = "Cathy Simms"
+type = "recurring"
+actor = "Lindsey Broad"
+summary = "Cathy Simms temporarily fills in as Dunder Mifflin Scranton's receptionist while Pam is on maternity leave in the eighth season. She develops feelings for Jim and attempts to seduce him during a business trip to Florida, straining his marriage to Pam."
+
+[cece]
+name = "Cece"
+type = "recurring"
+actor = "Mia Cavolic, then Bailey and Sienna Strull"
+summary = "Jim and Pam's first child"
+
+[charles]
+name = "Charles Miner"
+type = "recurring"
+actor = "Idris Elba"
+summary = "Charles Miner is the new Northeast Region Vice President who takes over Ryan Howard's corporate position after the fourth season. His stern, no-nonsense management style clashes with Michael's, and he cancels Michael's fifteenth-anniversary party and disbands the Party Planning Committee, prompting Michael to quit and start the Michael Scott Paper Company. He is fired once David Wallace buys out Michael's new company and reinstates him as Scranton's manager."
+
+[cindy]
+name = "Cindy"
+type = "recurring"
+actor = "Brittany Ishibashi "
+summary = "Cindy is a waitress at the Benihana restaurant where Michael and Andy take the office for Michael's birthday in \"A Benihana Christmas.\" Michael brings her back as his date but, unable to tell her apart from another waitress he also invited, marks her arm with a Sharpie to keep track."
+
+[clark]
+name = "Clark Green"
+type = "recurring"
+actor = "Clark Duke"
+summary = "Clark Green joins the Scranton branch as a customer service representative alongside Pete Miller in the show's final season. His close resemblance to Dwight earns him the nickname \"Dwight Jr.,\" and Dwight eventually promotes him to junior salesman after failing to find anyone else qualified for the job."
+
+[concierge-marie]
+name = "Concierge Marie"
+type = "recurring"
+actor = "Wendi McLendon-Covey"
+summary = "Concierge Marie is the concierge at a hotel in Winnipeg where Michael, Andy, and Oscar stay during a Dunder Mifflin business trip. Still reeling from his breakup with Holly, Michael becomes infatuated with her over the course of the stay."
+
+[creed]
+name = "Creed Bratton"
+type = "main"
+actor = "Creed Bratton"
+summary = "Creed is ostensibly in charge of quality control for Dunder Mifflin paper. Creed is a highly unusual among the employees of Dunder Mifflin, showing a questionable history and affiliation with a complete lack of morals."
+
+[darryl]
+name = "Darryl Philbin"
+type = "main"
+actor = "Craig Robinson"
+summary = "Darryl Philbin is a warehouse worker at Dunder Mifflin who becomes the head of the warehouse. He is respected by his colleagues for his cool and collected demeanor, strong work ethic, and intelligence. Darryl's laid-back personality and sense of humor also make him a well-liked character in the show."
+
+[david-brent]
+name = "David Brent"
+type = "recurring"
+actor = "Ricky Gervais"
+summary = "David Brent is the regional manager of the Slough branch of Wernham Hogg in the original British version of The Office, the character Michael Scott is loosely based on. He makes a brief cameo in \"The Seminar,\" crossing paths with Michael outside a conference hotel elevator."
+
+[david-wallace]
+name = "David Wallace"
+type = "main"
+actor = "Andy Buckley"
+summary = "David Wallace is the chief financial officer of Dunder Mifflin and later becomes CEO after purchasing the company from Sabre. He is generally a fair and reasonable executive who genuinely likes Michael, even after firing him during a round of corporate downsizing. After a failed business venture leaves him broke, he rebounds by co-founding a successful company and eventually buys Dunder Mifflin outright."
+
+[deangelo]
+name = "Deangelo Vickers"
+type = "main"
+actor = "Will Ferrell"
+summary = "DeAngelo Vickers is Michael Scott's immediate replacement as regional manager of the Scranton branch. Awkward, incompetent, and prone to playing favorites with a clique of young male employees he calls his \"inner circle,\" his brief tenure as manager comes to an end after a Nerf-basketball injury leaves him hospitalized."
+
+[deposition-reporter]
+name = "Deposition Reporter"
+type = "recurring"
+summary = "The deposition reporter transcribes and periodically reads back testimony during Jan's wrongful termination deposition, including Michael's repeated attempts to stall by asking to use the bathroom."
+
+[devon]
+name = "Devon White"
+type = "recurring"
+actor = "Devon Abner"
+summary = "Devon White works in supplier relations at Dunder Mifflin Scranton and is largely a background presence until \"Halloween,\" when corporate forces Michael to lay someone off. After Creed manipulates Michael into believing Devon is the weaker employee, Michael fires him, making Devon the first person let go at the Scranton branch; Devon storms out and smashes a pumpkin on Michael's car."
+
+[diane-kelly]
+name = "Diane Kelly"
+type = "recurring"
+actor = "Holly Maples"
+summary = "Diane Kelly is Dunder Mifflin's chief legal counsel, brought in to prepare Michael and cross-examine him during Jan's wrongful termination deposition. Sharp and unsparing, she methodically picks apart Michael's inconsistent testimony about the timeline of his relationship with Jan."
+
+[donna]
+name = "Donna Newton"
+type = "recurring"
+actor = "Amy Pietz"
+summary = "Donna Newton manages Sid & Dexter, the bar where the Scranton staff hold their happy hour. She and Michael begin a flirtatious affair and become a couple before Michael learns she is married; guilt-ridden, he eventually breaks it off."
 
 [dwight]
 name = "Dwight Schrute"
 type = "main"
 actor = "Rainn Wilson"
 summary = "Dwight is unofficially the assistant (to the) regional manager at Dunder Mifflin. Dwight is extremely passionate about paper and is constantly trying to impress Michael. Dwight is also the leading salesman in the Scranton office."
+
+[erin]
+name = "Erin Hannon"
+type = "main"
+actor = "Ellie Kemper"
+summary = "Erin Hannon replaces Pam Beasley (Halpert) as the receptionist at Dunder Mifflin Scranton. Erin is cheerful and loves being a receptionist. She is typically positive and supportive of Michael which she demonstrates in the \"Nepotism\" scene. Erin could be described as the employee who is the least likely to quit her job in search of a better opportunity because she is very content at Dunder Mifflin."
+
+[ernesto]
+name = "Ernesto"
+type = "recurring"
+actor = "Eduardo Antonio Garcia "
+summary = "Ernesto runs a food truck that caters to jurors outside the Lackawanna County courthouse. Dwight brings him into the office to prove that Jim has been lying about being on jury duty, since Ernesto recognizes Toby but not Jim."
+
+[esther]
+name = "Esther Bruegger"
+type = "recurring"
+actor = "Nora Kirkpatrick"
+summary = "Esther Bruegger is a young woman from Dwight's Schrute farm community, and his distant cousin, whom he begins dating while overseeing the family farm. She is a talented accordion player and craftswoman who dreams of a simple domestic life with Dwight, but he ultimately breaks up with her to propose to Angela."
+
+[fannie]
+name = "Fannie Schrute"
+type = "recurring"
+actor = "Majandra Delfino"
+summary = "Fannie Schrute is Dwight's younger sister, who fled the Schrute family beet farm for city life in Boston but returns, divorced and with a young son, during Dwight's stint running the farm. She is more cynical and worldly than Dwight, clashing with him over how to modernize the family business."
+
+[frank]
+name = "Frank"
+type = "recurring"
+actor = "Brad William Henke"
+summary = "Frank is a Dunder Mifflin warehouse worker who secretly vandalizes Pam's office mural by spray-painting cartoon butts on it. After Pam, Dwight, and Nellie track him down, Pam and Dwight retaliate by defacing his truck with washable paint."
+
+[gabe]
+name = "Gabe Lewis"
+type = "main"
+actor = "Zach Woods"
+summary = "After Dunder Mifflin was taken over by Sabre Corporation, Gabe was assigned by the corporate headquarters to report on the activities at Scranton."
+
+[gil]
+name = "Gil"
+type = "recurring"
+actor = "Tom W. Chick"
+summary = "Oscar Martinez's boyfriend in the early seasons of the office. The two travel "
+
+[hank]
+name = "Hank"
+type = "recurring"
+actor = "Hugh Dane"
+summary = "The security guard."
+
+[helene]
+name = "Helene Beesly"
+type = "main"
+actor = "Linda Purl"
+summary = "Helene Beesly is Pam's mother, who appears periodically throughout the series. Her relationship with Pam grows strained after Helene begins dating Michael following an encounter at Pam and Jim's wedding, an arrangement that makes for considerable awkwardness in the office."
+
+[here-comes-treble]
+name = "Here Comes Treble"
+type = "recurring"
+actor = "The Hullabahoos (University of Virginia)"
+summary = "Here Comes Treble is Andy Bernard's old Cornell University a cappella group, whose current roster performs at the office Halloween party at Andy's invitation. The visit exposes how out of touch Andy has become with the group and reignites his rivalry with former member Broccoli Rob. The group is portrayed on-screen by the real-life University of Virginia a cappella group the Hullabahoos."
+
+[hide]
+name = "Hidetoshi Hasegawa"
+type = "recurring"
+actor = "Hidetoshi Imura"
+summary = "Hidetoshi Hasegawa, known as Hide, is a warehouse worker at the Dunder Mifflin Scranton warehouse, hired by Darryl after arriving in America with no money or English. A former heart surgeon in Japan, he fled the country after a Yakuza boss died during one of his operations. Hide briefly quits after winning the office lottery pool, then returns to the warehouse after losing his winnings on a failed energy-drink investment."
+
+[holly]
+name = "Holly Flax"
+type = "main"
+actor = "Amy Ryan"
+summary = "Holly Flax is the human resources representative who eventually replaces Toby at the Scranton branch. She shares Michael's odd sense of humor and love of pranks, and the two quickly hit it off, though corporate and Holly's on-off boyfriend AJ initially complicate their romance. Holly and Michael reconnect in the later seasons, get engaged, and move together to Colorado."
+
+[irene]
+name = "Irene"
+type = "recurring"
+actor = "Georgia Engel"
+summary = "Irene is an elderly widow in Tallahassee whom Erin works for as a maid while staying in Florida. She takes Erin in, offers her guidance, and helps her get her job back at the Sabre store after Erin runs away from Andy."
+
+[jada]
+name = "Jada Philbin"
+type = "recurring"
+actor = "Taylar Hollomon"
+summary = "The daughter of Darryl and Justine (divorced)."
+
+[jake]
+name = "Jake Palmer"
+type = "recurring"
+actor = "Spencer Daniels"
+summary = "Meredith's son."
 
 [jan]
 name = "Jan Levinson"
@@ -26,21 +279,119 @@ type = "main"
 actor = "John Krakinski"
 summary = "Jim is also in sales and is considered to be one of the \"heroes\" of the show because of his laid back attitude and ability to get along with people. During the course of the series, Jim marries Pam Beasley and subsequently becomes quite motivated to succeed as a paper salesman. There are many instances in The Office where Jim spends very little time attempting to increase his paper sales instead spending considerable time trying to win the affections of Pam. Jim also spends an inordinate amount of time playing tricks on Dwight or entertaining his co-workers which he primarily does to entertain Pam."
 
+[jo]
+name = "Jo Bennett"
+type = "main"
+actor = "Kathy Bates"
+summary = "Jo Bennett is the folksy, no-nonsense CEO of Sabre, the company that acquires Dunder Mifflin. Stubborn and set in her ways but generally well-meaning, she steps down as CEO in favor of Robert California, a decision she comes to regret as his erratic leadership drives Sabre into trouble. She eventually returns to liquidate the failing company and sell Dunder Mifflin back to David Wallace."
+
+[josh]
+name = "Josh Porter"
+type = "recurring"
+actor = "Charles Esten"
+summary = "The Stamford Branch's manager who ends up leveraging his pending promotion to Dunder Mifflin Northeast to win a job offer at Staples."
+
+[karen]
+name = "Karen Filippelli"
+type = "main"
+actor = "Rashida Jones"
+summary = "Karen Filippelli is a sales representative who works alongside Jim at the Stamford branch and later transfers to Scranton after the branches merge. She and Jim date for a time, but she senses his lingering feelings for Pam and eventually leaves both Jim and Scranton behind, later becoming regional manager of the Utica branch."
+
+[katy]
+name = "Katy"
+type = "recurring"
+actor = "Amy Adams"
+summary = "Katy Moore is a traveling handbag saleswoman who sets up shop in the Dunder Mifflin conference room in the Season 1 finale, \"Hot Girl.\" Michael and Dwight both awkwardly try to win her attention, but she instead starts dating Jim, a brief relationship that ends by \"Booze Cruise\" once Jim admits his feelings for Pam."
+
+[kelly]
+name = "Kelly Kapoor"
+type = "main"
+actor = "Mindy Kaling"
+summary = "Kelly Kapoor is in charge of customer relations at Dunder Mifflin Scranton. She is a very competent employee but she is extremely talkative and a bit of a gossip. She enjoys talking about trivial matters such as celebrity gossip and could certainly be accused of being obsessed about getting married (particularly to her on again off again boyfriend Ryan)."
+
 [kevin]
 name = "Kevin Malone"
 type = "main"
 actor = "Brian Baumgartner"
 summary = "Kevin is the third accountant in the office and he is less adept at accounting than one might expect. Kevin was given his job by Michael despite being under qualified and that helps to explain why he occasionally becomes confused about fairly simple concepts."
 
-[man]
-name = "Man"
-type = "background"
+[lester]
+name = "Lester Schneider"
+type = "recurring"
+actor = "Patrick O'Connor"
+summary = "Lester Schneider is Jan Levinson's attorney, who questions Michael during her wrongful termination deposition against Dunder Mifflin. Michael repeatedly mishears his name as \"Schneider\" throughout the proceedings."
+
+[lonny]
+name = "Lonny"
+type = "recurring"
+actor = "Patrice O'Neal"
+summary = "Lonny is a warehouse worker at the Scranton branch who has little patience for Michael, whom he mockingly calls \"Hasselhoff.\" A natural leader among the warehouse staff and a strong basketball player, he pushes for the warehouse crew to unionize over the pay gap between them and the office employees."
+
+[madge]
+name = "Madge"
+type = "recurring"
+actor = "Karly Rothenburg"
+summary = "Madge Madsen, nicknamed \"Pudge\" after Michael repeatedly gets her name wrong, is a Dunder Mifflin Scranton warehouse worker. She appears sporadically across the series and is among the group of warehouse employees who win the lottery and quit together in Season 8."
+
+[martin]
+name = "Martin"
+type = "recurring"
+actor = "Wayne Wilderson"
+summary = "Martin Nash works in supplier relations at the Stamford branch and is one of the employees transferred to Scranton after the branch merger. His past conviction for insider trading comes to light in \"The Convict,\" prompting Michael to treat him with exaggerated suspicion, and he soon quits."
+
+[melvina]
+name = "Melvina Whitaker"
+type = "recurring"
+actor = "Beth Grant"
+summary = "Melvina Whitaker was Dwight's childhood babysitter and later his girlfriend, whom he brings as his date to Michael's dinner party. She reappears years later interviewing for the warehouse's junior salesman position, still describing Dwight fondly as a former lover."
+
+[meredith]
+name = "Meredith Palmer"
+type = "main"
+actor = "Kate Flannery"
+summary = "Meredith is in \"supplier relations\" for Dunder Mifflin although she is seldom shown working on the show. Meredith spends most of her time playing solitaire on her computer. "
 
 [michael]
 name = "Michael Scott"
 type = "main"
 actor = "Steve Carell"
 summary = "Michael is the regional manager of Dunder Mifflin Paper Company in Scranton, Pennsylvania. Michael thinks of himself as an extremely capable boss who can handle any problem efficiently. In reality, Scott is ill-equipped to handle most of the problems that arise at Dunder Mifflin. Michael loves to host conference room meetings where typically very little is accomplished but he gets to be the center of attention. "
+
+[mose]
+name = "Mose Schrute"
+type = "recurring"
+actor = "Michael Schur"
+summary = "Mose Schrute is Dwight's reclusive cousin who lives and works with him on Schrute Farms, raising beets and running the farm's bed-and-breakfast operation. Raised in isolation with strict, quasi-Amish customs, Mose is deeply unfamiliar with the outside world and is considered Dwight's best friend."
+
+[mr-brown]
+name = "Mr. Brown"
+type = "recurring"
+actor = "Larry Wilmore"
+summary = "Mr. Brown is a representative from Diversity Today who is sent to lead a diversity training seminar at Dunder Mifflin after Michael's offensive Chris Rock impression prompts a corporate mandate. He struggles to keep the session on track as Michael repeatedly hijacks it to prove his own diversity credentials. He later returns to conduct a similar sensitivity training at the Stamford branch."
+
+[mr-figaro]
+name = "Nick Figaro"
+type = "recurring"
+actor = "Allan Wasserman"
+summary = "Nick Figaro is Michael's boss at the Lipophedrine Diet Pill Company, where Michael takes a night job selling diet pills over the phone to make extra money. He is unimpressed with Michael's disorganized, distracted approach to the work."
+
+[nate]
+name = "Nate Nickerson"
+type = "recurring"
+actor = "Mark Proksch"
+summary = "Nate Nickerson is a warehouse worker introduced when Dwight hires him from a group of day laborers to remove a hornet's nest from the parking lot. He later joins the Dunder Mifflin warehouse staff full-time and becomes a loyal, if not especially sharp, sidekick to Dwight, eventually interviewing for the junior salesman position in the final season."
+
+[nellie]
+name = "Nellie Bertram"
+type = "main"
+actor = "Catherine Tate"
+summary = "Nellie Bertram is a brash, eccentric British executive who first appears interviewing to replace Michael Scott as regional manager before later returning to take over as Scranton's manager. Pushy and unapologetically self-interested, she frequently clashes with Andy, whose job she effectively takes, but gradually warms up to and befriends most of the rest of the office."
+
+[nick]
+name = "Nick"
+type = "recurring"
+actor = "Nelson Franklin"
+summary = "Nick is the eighth IT guy hired to service the Scranton branch after Sabre's takeover. Frustrated that the staff can never remember his name and treat him with general disrespect, he resigns in the Season 6 finale to teach computer skills to inner-city kids."
 
 [oscar]
 name = "Oscar Gutierrez"
@@ -54,11 +405,59 @@ type = "main"
 actor = "Jenna Fischer"
 summary = "Pam is the secretary at Dunder Mifflin and tries to keep Michael somewhat focused on work and being productive. Pam is unaware of Jim's romantic interest in her during the early seasons of the show."
 
+[pete]
+name = "Pete Miller"
+type = "recurring"
+actor = "Jake Lacy"
+summary = "Pete Miller is a customer service representative hired at the Scranton branch in the later seasons, alongside Clark Green. Good-natured and easygoing, his resemblance to a young Jim earns him the nickname \"New Jim\" from his coworkers. He grows close to Erin, and the two eventually get together after her breakup with Andy."
+
+[phillip]
+name = "Phillip Schrute"
+type = "recurring"
+actor = "Vince and Evan Edwards"
+summary = "Philip Schrute is the son of Dwight and Angela, born out of Angela's marriage to Senator Lipton but later revealed to be Dwight's biological child. Dwight and Angela raise him together after her divorce, and he appears as a baby in the show's final season."
+
 [phyllis]
 name = "Phyllis Lapin"
 type = "main"
 actor = "Phyllis Smith"
 summary = "Phyllis is also a Dunder Mifflin salesperson. While Phyllis is typically very laid back and quiet she is very protective of her position in the company and her sales commissions."
+
+[randy]
+name = "Randy"
+type = "recurring"
+actor = "Randy Cordray"
+summary = "Randy is the captain of the Maid of the Mist boat who officiates Jim and Pam's wedding ceremony at Niagara Falls in \"Niagara.\""
+
+[ravi]
+name = "Ravi"
+type = "recurring"
+actor = " Sendhil Ramamurthy"
+summary = "Dr. Ravi Patel is a pediatrician who treats Jim and Pam's children. Jim and Pam set him up with Kelly to keep access to his practice, and the two hit it off, eventually getting engaged and moving to Ohio together. Kelly ultimately leaves him for Ryan shortly before their wedding."
+
+[robert]
+name = "Robert California"
+type = "main"
+actor = "James Spader"
+summary = "Robert California is a strange, magnetic businessman who is hired to be the new Scranton branch manager but instead talks his way into replacing Jo Bennett as CEO of Sabre on his very first day. Enigmatic and unpredictable, he alternates between charming and unsettling the Scranton staff during his visits and eventually drives Sabre into financial ruin before departing after David Wallace buys back Dunder Mifflin."
+
+[robert-dunder]
+name = "Robert Dunder"
+type = "recurring"
+actor = "John Houston Ingle"
+summary = "Robert Dunder is the co-founder of Dunder Mifflin Paper Company, along with Robert Mifflin. He is shown only in a photograph and brief video address in \"Dunder Mifflin Infinity,\" where his rambling, somewhat senile remarks amuse the Scranton staff."
+
+[rolando]
+name = "Rolando"
+type = "recurring"
+actor = "Adam Jamal Craig"
+summary = "Rolando is the receptionist at Dunder Mifflin's Utica branch. He appears in \"Branch Wars\" when Michael, Dwight, and Jim disguise themselves and infiltrate Utica to prank Karen Filippelli, and gets his own revenge by planting a can of tuna fish in their car."
+
+[rolf]
+name = "Rolf Ahl"
+type = "recurring"
+actor = "James Urbaniak"
+summary = "One of Dwight's friends."
 
 [roy]
 name = "Roy Anderson"
@@ -72,15 +471,87 @@ type = "main"
 actor = "B.J. Novak"
 summary = "Ryan Howard is a former temp and later, a Dunder Mifflin employee who rises through the ranks to become the Vice President of Northeast Sales. He is portrayed as ambitious, driven, and at times, manipulative, willing to do whatever it takes to advance his career. Ryan's character undergoes significant changes throughout the series, from an eager and optimistic intern to a jaded and egotistical executive, making him a complex and dynamic character in the show."
 
+[senator-lipton]
+name = "Rob Lipton"
+type = "recurring"
+actor = "Jack Coleman "
+summary = "Robert \"Rob\" Lipton is a Pennsylvania state senator who becomes romantically involved with Angela, marrying her after her split from Dwight. He is later revealed to be having a secret affair with Oscar, and eventually comes out as gay publicly during Dwight and Angela's wedding, ending both relationships. Dwight is later revealed to be the biological father of Angela's baby, Philip, not the Senator."
+
+[sensei-billy]
+name = "Sensei Billy"
+type = "recurring"
+actor = "Michael Imperioli"
+summary = "Sensei Billy runs the Scranton karate dojo where Dwight trains for years, finally awarding him his long-sought black belt. He finds Dwight's intensity exhausting but respects his dedication, noting that few students spend as much time and money pursuing the belt as Dwight has."
+
+[sherri]
+name = "Sherri"
+type = "recurring"
+actor = "Lisa Malone"
+summary = "Jan's secretary"
+
 [stanley]
 name = "Stanley Hudson"
 type = "main"
 actor = "Leslie David Baker"
 summary = "Stanley is a fairly successful salesman who resents spending time in an office where he typically is not productive. Stanley tolerates Michael's long and typically pointless conference room meetings by spending his time completing crossword puzzles. "
 
+[sweeney-todd]
+name = "Sweeney Todd"
+type = "recurring"
+actor = "Robert Mammana"
+summary = "Sweeney Todd is the title role in the Scranton community theater production of the musical of the same name, played by Robert Mammana. Andy Bernard performs alongside him in the ensemble as Anthony Hope in the episode \"Andy's Play,\" hoping his performance will win back Erin."
+
+[sylvia]
+name = "Sylvia"
+type = "recurring"
+actor = "Peggy Stewart"
+summary = "Pam Beesly's grandmother"
+
+[toby]
+name = "Toby Flenderson"
+type = "main"
+actor = "Paul Lieberstein"
+summary = "Toby is the head of human resources and he and Michael do not get along well. Toby frequently tries (with little success) to prevent Michael from violating corporate policy. As a result, Michael develops a strong grudge against Toby."
+
 [todd-packer]
 name = "Todd Packer"
 type = "main"
 actor = "David Koechner"
 summary = "Todd Packer is a traveling salesman for Dunder Mifflin and Michael's self-proclaimed best friend, known for his crude, offensive sense of humor. Most of the office finds him obnoxious and dreads his visits, but Michael is usually the only one laughing at his jokes. He later returns looking for a desk job in Scranton, a stint that briefly displaces Dwight from his own desk."
+
+[trevor]
+name = "Trevor Bortmen"
+type = "recurring"
+actor = "Chris Gethard"
+summary = "Trevor Bortmen is a friend of Dwight's whom Dwight and Angela hire as a hitman to intimidate Oscar over his affair with Senator Lipton. The plan goes awry when Oscar wrestles away his lead pipe, and Trevor flees. He later returns to interview for the warehouse's junior salesman position."
+
+[uncle-al]
+name = "Uncle Al"
+type = "recurring"
+actor = "George Ives"
+summary = "Uncle Al is Phyllis's elderly uncle who attends her wedding to Bob Vance. Dwight, suspecting he's a wedding crasher, interrogates him and has him removed after Al fails to answer due to his dementia; Michael later apologizes to him after being kicked out of the reception himself."
+
+[val]
+name = "Val Johnson"
+type = "recurring"
+actor = "Ameenah Kaplan"
+summary = "Hired after the old warehouse crew quits, Val is the warehouse foreman and has a relationship with Darryl after she breaks up with her initial boyfriend, Brandon."
+
+[vikram]
+name = "Vikram"
+type = "recurring"
+actor = "Ranjit Chowdhry"
+summary = "Vikram is a telemarketing salesman who works alongside Michael when Michael takes a second job to make extra money, outselling him with a calm, unflappable demeanor that Michael tries to emulate. He claims to have once been a surgeon in India. Michael later recruits him to work at the Michael Scott Paper Company."
+
+[walter]
+name = "Walter Bernard Sr."
+type = "recurring"
+actor = "Stephen Collins, ?"
+summary = "Andrew Bernard's father."
+
+[walter-jr]
+name = "Walter Bernard Jr."
+type = "recurring"
+actor = "Josh Groban"
+summary = "Andrew Bernard's younger brother."
 

@@ -60,7 +60,9 @@ function readEpisodesFile(dataDir: string): EpisodesFile {
 
 function readEpisodeJsonl(dataDir: string, key: string): JsonlRecord[] {
   const fileName = `${key}.jsonl`;
-  const raw = readFileSync(join(dataDir, 'episodes', fileName), 'utf8');
+  const filePath = join(dataDir, 'episodes', fileName);
+  if (!existsSync(filePath)) return [];
+  const raw = readFileSync(filePath, 'utf8');
   const records: JsonlRecord[] = [];
   raw.split('\n').forEach((line, index) => {
     if (line.trim().length === 0) return;
