@@ -1,0 +1,332 @@
+// Relative import: office/*.ts sits three levels under repo root, and this
+// module is consumed under jiti before the @/ alias resolves.
+import type {
+  CharacterAppearances,
+  CharacterDetail,
+  CharacterEpisodeAppearance,
+  CharacterListEntry,
+  CharacterProfile,
+  EpisodeDetail,
+  EpisodeListItem,
+  EpisodeNeighbor,
+  Quote,
+  Scene,
+  SeasonEpisode,
+} from '../../../app/types';
+import {
+  isSceneHeader,
+  type CharacterProfileRecord,
+  type CharactersFile,
+  type JsonlRecord,
+  type LineRecord,
+  type SayRecord,
+} from './schema';
+import type { RawEpisode, RawOffice } from './load';
+
+/** Kept in sync with slugify() in app/lib/utils.ts, server/utils/data.ts, and server/utils/searchIndex.ts. */
+export function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/ /g, '-')
+    .replace(/[^\w-]+/g, '');
+}
+
+/** Lazily computes `compute()` once and caches the result for the life of the closure. */
+export function memo<T>(compute: () => T): () => T {
+  let cached: T | undefined;
+  let has = false;
+  return () => {
+    if (!has) {
+      cached = compute();
+      has = true;
+    }
+    return cached as T;
+  };
+}
+
+/** Flattens `say` back to the original dialogue text, restoring bracket syntax for acts. */
+export function flattenSay(say: SayRecord): string {
+  if (typeof say === 'string') return say;
+  return say
+    .map((segment) => (typeof segment === 'string' ? segment : `[${segment.act}]`))
+    .join('');
+}
+
+export function whoSlugs(line: LineRecord): string[] {
+  return typeof line.who === 'string' ? [line.who] : line.who;
+}
+
+function titleCaseSlug(slug: string): string {
+  return slug
+    .split('-')
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(' ');
+}
+
+function rosterName(characters: CharactersFile, slug: string): string {
+  return characters[slug]?.name ?? titleCaseSlug(slug);
+}
+
+function lineToQuote(characters: CharactersFile, line: LineRecord): Quote {
+  const text = flattenSay(line.say);
+  if (typeof line.who === 'string') {
+    return {
+      isAnnotated: false,
+      speaker: rosterName(characters, line.who),
+      text,
+      character: line.who,
+    };
+  }
+  return {
+    isAnnotated: true,
+    speaker: line.as ?? line.who.map((slug) => rosterName(characters, slug)).join(' and '),
+    text,
+    characters: Object.fromEntries(line.who.map((slug) => [slug, rosterName(characters, slug)])),
+  };
+}
+
+/** Groups a jsonl record stream into legacy `Scene[]`; deleted scenes are included. */
+export function buildScenes(characters: CharactersFile, records: JsonlRecord[]): Scene[] {
+  const scenes: Scene[] = [];
+  let current: Scene | undefined;
+  for (const record of records) {
+    if (isSceneHeader(record)) {
+      current = { quotes: [] };
+      scenes.push(current);
+      continue;
+    }
+    if (!current) {
+      current = { quotes: [] };
+      scenes.push(current);
+    }
+    current.quotes.push(lineToQuote(characters, record));
+  }
+  return scenes;
+}
+
+export function episodeQuoteCount(episode: RawEpisode): number {
+  let count = 0;
+  for (const record of episode.records) {
+    if (!isSceneHeader(record)) count += 1;
+  }
+  return count;
+}
+
+function countCharacterLinesInEpisode(episode: RawEpisode, slug: string): number {
+  let count = 0;
+  for (const record of episode.records) {
+    if (isSceneHeader(record)) continue;
+    if (whoSlugs(record).includes(slug)) count += 1;
+  }
+  return count;
+}
+
+export function countCharacterLines(episodes: RawEpisode[], slug: string): number {
+  return episodes.reduce(
+    (total, episode) => total + countCharacterLinesInEpisode(episode, slug),
+    0,
+  );
+}
+
+/** Legacy episode character list: filtered to main/recurring, counted per-episode. */
+export function episodeAppearances(
+  characters: CharactersFile,
+  episode: RawEpisode,
+): CharacterAppearances {
+  const counts = new Map<string, number>();
+  for (const record of episode.records) {
+    if (isSceneHeader(record)) continue;
+    for (const slug of whoSlugs(record)) {
+      counts.set(slug, (counts.get(slug) ?? 0) + 1);
+    }
+  }
+  const result: CharacterAppearances = {};
+  for (const [slug, count] of counts) {
+    const profile = characters[slug];
+    if (!profile || (profile.type !== 'main' && profile.type !== 'recurring')) continue;
+    result[slug] = { name: profile.name, appearances: count };
+  }
+  return result;
+}
+
+export function buildSpeakerIndex(
+  characters: CharactersFile,
+  episode: RawEpisode,
+): Record<string, string> {
+  const index: Record<string, string> = {};
+  for (const record of episode.records) {
+    if (isSceneHeader(record)) continue;
+    for (const slug of whoSlugs(record)) {
+      const profile = characters[slug];
+      if (profile) index[slug] = profile.name;
+    }
+  }
+  return index;
+}
+
+export function toListItem(episode: RawEpisode): EpisodeListItem {
+  return {
+    seasonNumber: episode.meta.season,
+    episodeNumber: episode.meta.number,
+    slug: slugify(episode.meta.title),
+    title: episode.meta.title,
+  };
+}
+
+export function toSeasonEpisode(episode: RawEpisode): SeasonEpisode {
+  return { ...toListItem(episode), description: episode.meta.description };
+}
+
+function toNeighbor(episode: RawEpisode | undefined): EpisodeNeighbor | null {
+  if (!episode) return null;
+  const item = toListItem(episode);
+  return {
+    slug: item.slug,
+    title: item.title,
+    seasonNumber: item.seasonNumber,
+    episodeNumber: item.episodeNumber,
+  };
+}
+
+export function toListEntry(
+  slug: string,
+  profile: CharacterProfileRecord,
+  appearances: number,
+): CharacterListEntry {
+  return {
+    slug,
+    name: profile.name,
+    actor: profile.actor ?? '',
+    appearances,
+    hasPortrait: profile.portrait !== undefined,
+  };
+}
+
+function toProfile(
+  slug: string,
+  profile: CharacterProfileRecord,
+  appearances: number,
+): CharacterProfile {
+  return { ...toListEntry(slug, profile, appearances), summary: profile.summary ?? '' };
+}
+
+function characterEpisodeAppearance(
+  episode: RawEpisode,
+  appearances: number,
+): CharacterEpisodeAppearance {
+  const item = toListItem(episode);
+  return {
+    slug: item.slug,
+    title: item.title,
+    seasonNumber: item.seasonNumber,
+    episodeNumber: item.episodeNumber,
+    appearances,
+  };
+}
+
+export function seasonEpisodeCounts(episodes: RawEpisode[]): Record<number, number> {
+  const counts: Record<number, number> = {};
+  for (const episode of episodes) {
+    counts[episode.meta.season] = (counts[episode.meta.season] ?? 0) + 1;
+  }
+  return counts;
+}
+
+export interface CharacterView {
+  profile(): CharacterProfile;
+  lineCount(): number;
+  appearances(): number;
+  episodes(): CharacterEpisodeAppearance[];
+  firstAppearance(): EpisodeListItem | null;
+  lastAppearance(): EpisodeListItem | null;
+  detail(): CharacterDetail;
+}
+
+export function createCharacterView(raw: RawOffice, slug: string): CharacterView {
+  const profileRecord = raw.characters[slug];
+  if (!profileRecord) throw new Error(`Unknown character slug "${slug}"`);
+
+  const lineCount = memo(() => countCharacterLines(raw.episodes, slug));
+
+  const episodeAppearanceList = memo((): CharacterEpisodeAppearance[] =>
+    raw.episodes
+      .map((episode) => ({ episode, count: countCharacterLinesInEpisode(episode, slug) }))
+      .filter(({ count }) => count > 0)
+      .map(({ episode, count }) => characterEpisodeAppearance(episode, count))
+      .sort((a, b) => a.seasonNumber - b.seasonNumber || a.episodeNumber - b.episodeNumber),
+  );
+
+  const profile = memo(() => toProfile(slug, profileRecord, lineCount()));
+
+  const toEpisodeListItem = (entry: CharacterEpisodeAppearance): EpisodeListItem => ({
+    slug: entry.slug,
+    title: entry.title,
+    seasonNumber: entry.seasonNumber,
+    episodeNumber: entry.episodeNumber,
+  });
+
+  const firstAppearance = memo((): EpisodeListItem | null => {
+    const list = episodeAppearanceList();
+    return list.length > 0 ? toEpisodeListItem(list[0]!) : null;
+  });
+
+  const lastAppearance = memo((): EpisodeListItem | null => {
+    const list = episodeAppearanceList();
+    return list.length > 0 ? toEpisodeListItem(list[list.length - 1]!) : null;
+  });
+
+  const detail = memo(
+    (): CharacterDetail => ({
+      character: profile(),
+      episodes: episodeAppearanceList(),
+      seasonEpisodeCounts: seasonEpisodeCounts(raw.episodes),
+    }),
+  );
+
+  return {
+    profile,
+    lineCount,
+    appearances: lineCount,
+    episodes: episodeAppearanceList,
+    firstAppearance,
+    lastAppearance,
+    detail,
+  };
+}
+
+export interface EpisodeView {
+  meta(): SeasonEpisode;
+  quoteCount(): number;
+  scenes(): Scene[];
+  appearances(): CharacterAppearances;
+  speakerIndex(): Record<string, string>;
+  detail(): EpisodeDetail;
+}
+
+export interface EpisodeNeighbors {
+  previous: RawEpisode | undefined;
+  next: RawEpisode | undefined;
+}
+
+export function createEpisodeView(
+  raw: RawOffice,
+  episode: RawEpisode,
+  neighbors: EpisodeNeighbors,
+): EpisodeView {
+  const meta = memo(() => toSeasonEpisode(episode));
+  const quoteCount = memo(() => episodeQuoteCount(episode));
+  const scenes = memo(() => buildScenes(raw.characters, episode.records));
+  const appearances = memo(() => episodeAppearances(raw.characters, episode));
+  const speakerIndex = memo(() => buildSpeakerIndex(raw.characters, episode));
+
+  const detail = memo(
+    (): EpisodeDetail => ({
+      episode: { ...meta(), characters: appearances(), scenes: scenes() },
+      previous: toNeighbor(neighbors.previous),
+      next: toNeighbor(neighbors.next),
+      speakerIndex: speakerIndex(),
+    }),
+  );
+
+  return { meta, quoteCount, scenes, appearances, speakerIndex, detail };
+}
