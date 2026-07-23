@@ -141,3 +141,11 @@ export function loadOffice(dataDir: string = defaultDataDir()): Office {
 
   return { character, characters, episode, episodeBySlug, episodes, season, seasons, stats };
 }
+
+let singleton: Office | undefined;
+
+/** Process-wide accessor over the default data dir, parsed once and shared across API handlers. */
+export function office(): Office {
+  if (!singleton) singleton = loadOffice();
+  return singleton;
+}

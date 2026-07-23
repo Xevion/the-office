@@ -1,3 +1,3 @@
-import { getStats } from '~~/server/utils/data';
+import { office } from '~~/server/utils/office';
 
-export default defineEventHandler(() => getStats());
+export default defineEventHandler(() => office().stats());

@@ -1,3 +1,3 @@
-import { getCharacters } from '~~/server/utils/data';
+import { office } from '~~/server/utils/office';
 
-export default defineEventHandler(() => getCharacters());
+export default defineEventHandler(() => office().characters());

@@ -4,7 +4,7 @@
  *
  * Usage: node scripts/build-entities.ts
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { stringify as stringifyToml } from 'smol-toml';
@@ -47,9 +47,20 @@ function pad2(n: number): string {
   return String(n).padStart(2, '0');
 }
 
+/** Character slugs with an existing portrait directory under public/img. */
+function portraitSlugs(): Set<string> {
+  const imgDir = join(repoRoot, 'public', 'img');
+  return new Set(
+    readdirSync(imgDir, { withFileTypes: true })
+      .filter((entry) => entry.isDirectory() && !/^\d{2}$/.test(entry.name))
+      .map((entry) => entry.name),
+  );
+}
+
 function buildCharactersFile(
   descriptions: Record<string, CharacterDescription>,
   types: Record<string, string | null>,
+  portraits: Set<string>,
 ): CharactersFile {
   const file: CharactersFile = {};
   for (const slug of Object.keys(descriptions).sort()) {
@@ -61,6 +72,7 @@ function buildCharactersFile(
     const profile: CharacterProfileRecord = { name: description.name, type };
     if (description.actor) profile.actor = description.actor;
     if (description.summary) profile.summary = description.summary;
+    if (portraits.has(slug)) profile.portrait = { src: `/img/${slug}/full.jpeg` };
 
     file[slug] = profile;
   }
@@ -96,7 +108,7 @@ function main(): void {
     join(normalizationDir, 'episode_descriptions.json'),
   );
 
-  const charactersFile = buildCharactersFile(descriptions, types);
+  const charactersFile = buildCharactersFile(descriptions, types, portraitSlugs());
   charactersFileSchema.parse(charactersFile);
   writeToml(charactersFile, join(dataDir, 'characters.toml'));
   console.log(`Wrote ${Object.keys(charactersFile).length} characters to data/characters.toml`);

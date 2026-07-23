@@ -10,8 +10,10 @@ import {
 import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { Charset, Encoder, Index } from 'flexsearch';
-// Relative import: nuxt.config.ts loads this under jiti, before the @/ alias resolves.
-import type { Quote, Scene } from '../../app/types';
+// Relative imports: nuxt.config.ts loads this under jiti, before the @/ alias resolves.
+import type { Quote } from '../../app/types';
+import { loadOffice } from './office';
+import { defaultDataDir } from './office/load';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
@@ -81,20 +83,7 @@ export interface SearchBuildResult {
   skipped: boolean;
 }
 
-interface EpisodeSummary {
-  seasonNumber: number;
-  episodeNumber: number;
-  title: string;
-}
-
-type EpisodeFile = EpisodeSummary & { scenes: Scene[] };
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/ /g, '-')
-    .replace(/[^\w-]+/g, '');
-}
+const pad2 = (n: number): string => String(n).padStart(2, '0');
 
 export function searchIndexConfig(): SearchIndexConfig {
   return { tokenize: 'forward', resolution: 3, encoder: ENCODER_NAME };
@@ -141,12 +130,12 @@ function buildFuzzy(docs: SearchDocTuple[]): FuzzyArtifact {
   return { terms, freq, grams };
 }
 
-function sourceFiles(jsonDir: string): string[] {
-  const files: string[] = [];
-  for (const season of readdirSync(jsonDir).filter((name) => /^\d{2}$/.test(name))) {
-    for (const name of readdirSync(join(jsonDir, season))) {
-      if (name.endsWith('.json')) files.push(join(jsonDir, season, name));
-    }
+/** Source files whose mtime+size compose the incremental-build stamp. */
+function sourceFiles(dataDir: string): string[] {
+  const files = [join(dataDir, 'characters.toml'), join(dataDir, 'episodes.toml')];
+  const episodesDir = join(dataDir, 'episodes');
+  for (const name of readdirSync(episodesDir)) {
+    if (name.endsWith('.jsonl')) files.push(join(episodesDir, name));
   }
   return files.sort();
 }
@@ -202,11 +191,11 @@ function groupTerms(map: [string, unknown][]): TermGroup[] {
 
 export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   const started = Date.now();
-  const jsonDir = resolve(publicDir, 'json');
+  const dataDir = defaultDataDir();
   const outDir = resolve(publicDir, SEARCH_DIR);
   const manifestPath = join(outDir, 'manifest.json');
 
-  const files = sourceFiles(jsonDir);
+  const files = sourceFiles(dataDir);
   const stamp = sourceStamp(files);
   const build = createHash('sha256').update(stamp).digest('hex').slice(0, 12);
   const buildDir = join(outDir, build);
@@ -229,17 +218,18 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     }
   }
 
+  const office = loadOffice(dataDir);
   const index = newIndex();
   const episodes: SearchEpisodeTuple[] = [];
   const docs: SearchDocTuple[] = [];
   const speakers: string[] = [];
   const speakerIds = new Map<string, number>();
 
-  for (const path of files) {
-    const file = JSON.parse(readFileSync(path, 'utf8')) as EpisodeFile;
+  for (const item of office.episodes()) {
+    const view = office.episode(`${pad2(item.seasonNumber)}-${pad2(item.episodeNumber)}`)!;
     const episodeIndex = episodes.length;
     let count = 0;
-    file.scenes.forEach((scene, sceneIndex) => {
+    view.scenes().forEach((scene, sceneIndex) => {
       scene.quotes.forEach((quote, quoteIndex) => {
         const speaker = resolveSpeaker(quote);
         let speakerId = speakerIds.get(speaker);
@@ -252,7 +242,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
         count += 1;
       });
     });
-    episodes.push([slugify(file.title), file.title, file.seasonNumber, file.episodeNumber, count]);
+    episodes.push([item.slug, item.title, item.seasonNumber, item.episodeNumber, count]);
   }
 
   const exported: Record<string, string> = {};
@@ -294,11 +284,9 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   const fuzzy = buildFuzzy(docs);
   const fuzzyBytes = writeJson(join(buildDir, 'fuzzy.json'), fuzzy);
 
-  const characterRecords = JSON.parse(
-    readFileSync(join(jsonDir, 'characters.json'), 'utf8'),
-  ) as Record<string, { name: string; appearances: number }>;
-  const characters: SearchCharacterTuple[] = Object.entries(characterRecords)
-    .map(([slug, record]) => [slug, record.name, record.appearances] as SearchCharacterTuple)
+  const characters: SearchCharacterTuple[] = office
+    .characters()
+    .map((c) => [c.slug, c.name, c.appearances] as SearchCharacterTuple)
     .sort((a, b) => b[2] - a[2]);
 
   const manifest: SearchManifest = {

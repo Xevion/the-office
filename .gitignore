@@ -26,3 +26,5 @@ logs
 build/
 # Generated search index
 public/_search
+# Legacy Python-pipeline output, replaced by the data/ source of truth
+public/json

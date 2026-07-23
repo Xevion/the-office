@@ -23,7 +23,7 @@ import {
 } from './schema';
 import type { RawEpisode, RawOffice } from './load';
 
-/** Kept in sync with slugify() in app/lib/utils.ts, server/utils/data.ts, and server/utils/searchIndex.ts. */
+/** Kept in sync with slugify() in app/lib/utils.ts. */
 export function slugify(text: string): string {
   return text
     .toLowerCase()

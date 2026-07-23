@@ -1,3 +1,3 @@
-import { getEpisodeList } from '~~/server/utils/data';
+import { office } from '~~/server/utils/office';
 
-export default defineEventHandler(() => getEpisodeList());
+export default defineEventHandler(() => office().episodes());
