@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
@@ -7,9 +7,35 @@ import { isSceneHeader, parseJsonlLine, type JsonlRecord } from '../schema';
 
 const repoRoot = fileURLToPath(new URL('../../../../', import.meta.url));
 const dataDir = join(repoRoot, 'data');
+const episodesDir = join(dataDir, 'episodes');
+
+function readEpisodeRecords(key: string): JsonlRecord[] {
+  return readFileSync(join(episodesDir, `${key}.jsonl`), 'utf8')
+    .split('\n')
+    .filter((line) => line.trim().length > 0)
+    .map(parseJsonlLine);
+}
+
+function readAllRecords(): JsonlRecord[] {
+  return readdirSync(episodesDir)
+    .filter((f) => f.endsWith('.jsonl'))
+    .flatMap((f) => readEpisodeRecords(f.slice(0, -'.jsonl'.length)));
+}
+
+// Independent per-character line tally and total line count over the whole
+// dataset, used to prove the accessor's derivations against a manual count.
+const manualLineTally = new Map<string, number>();
+let totalLines = 0;
+for (const record of readAllRecords()) {
+  if (isSceneHeader(record)) continue;
+  totalLines += 1;
+  for (const slug of Array.isArray(record.who) ? record.who : [record.who]) {
+    manualLineTally.set(slug, (manualLineTally.get(slug) ?? 0) + 1);
+  }
+}
 
 describe('loadOffice', () => {
-  it('loads full metadata plus the 01-01 dialogue without throwing', () => {
+  it('loads the full dataset without throwing', () => {
     expect(() => loadOffice(dataDir)).not.toThrow();
   });
 
@@ -24,7 +50,7 @@ describe('loadOffice', () => {
     expect(office.episodes().length).toBe(186);
   });
 
-  it('exposes dialogue for only the 01-01 slice and loads the rest as metadata', () => {
+  it('exposes dialogue for every episode, including the recovered ones', () => {
     const office = loadOffice(dataDir);
     const pad2 = (n: number) => String(n).padStart(2, '0');
     const withDialogue = office
@@ -32,10 +58,9 @@ describe('loadOffice', () => {
       .filter(
         (e) => office.episode(`${pad2(e.seasonNumber)}-${pad2(e.episodeNumber)}`)!.quoteCount() > 0,
       );
-    expect(withDialogue.length).toBe(1);
-    expect(office.episode('04-08')).toBeDefined();
-    expect(office.episode('04-08')!.quoteCount()).toBe(0);
-    expect(office.episode('04-08')!.scenes()).toEqual([]);
+    expect(withDialogue.length).toBe(office.episodes().length);
+    expect(office.episode('04-08')!.quoteCount()).toBeGreaterThan(0);
+    expect(office.episode('05-18')!.quoteCount()).toBeGreaterThan(0);
   });
 });
 
@@ -66,12 +91,11 @@ describe('derivations', () => {
     expect(office.episode('01-01')?.quoteCount()).toBe(273);
   });
 
-  it("counts michael's 100 lines across all scenes", () => {
-    expect(office.character('michael')?.lineCount()).toBe(100);
-  });
-
-  it("counts pam's 46 lines across all scenes", () => {
-    expect(office.character('pam')?.lineCount()).toBe(46);
+  it('derives positive line counts, with michael ahead of pam', () => {
+    const michael = office.character('michael')!.lineCount();
+    const pam = office.character('pam')!.lineCount();
+    expect(pam).toBeGreaterThan(0);
+    expect(michael).toBeGreaterThan(pam);
   });
 
   it('filters episode appearances to main and recurring characters', () => {
@@ -81,26 +105,28 @@ describe('derivations', () => {
     expect(appearances).not.toHaveProperty('documentary-crew-member');
   });
 
-  it('computes site-wide stats for the slice', () => {
-    expect(office.stats()).toEqual({ seasons: 9, episodes: 186, quotes: 273, characters: 93 });
+  it('computes site-wide stats over the full dataset', () => {
+    expect(office.stats()).toEqual({
+      seasons: 9,
+      episodes: 186,
+      quotes: totalLines,
+      characters: 93,
+    });
   });
 });
 
 describe('accessor tolerance and referential integrity', () => {
   const office = loadOffice(dataDir);
-  const records: JsonlRecord[] = readFileSync(join(dataDir, 'episodes', '01-01.jsonl'), 'utf8')
-    .split('\n')
-    .filter((line) => line.trim().length > 0)
-    .map(parseJsonlLine);
-  const whoSlugs = new Set<string>();
-  for (const record of records) {
+  const records01 = readEpisodeRecords('01-01');
+  const whoSlugs01 = new Set<string>();
+  for (const record of records01) {
     if (isSceneHeader(record)) continue;
-    (Array.isArray(record.who) ? record.who : [record.who]).forEach((s) => whoSlugs.add(s));
+    (Array.isArray(record.who) ? record.who : [record.who]).forEach((s) => whoSlugs01.add(s));
   }
 
   it('tolerates dialogue speakers absent from the 93-character roster', () => {
-    expect(whoSlugs.has('man')).toBe(true);
-    expect(whoSlugs.has('documentary-crew-member')).toBe(true);
+    expect(whoSlugs01.has('man')).toBe(true);
+    expect(whoSlugs01.has('documentary-crew-member')).toBe(true);
     expect(office.character('michael')).toBeDefined();
     expect(office.character('man')).toBeUndefined();
     expect(office.character('documentary-crew-member')).toBeUndefined();
@@ -112,16 +138,9 @@ describe('accessor tolerance and referential integrity', () => {
     for (const quote of quotes) expect(quote.speaker.length).toBeGreaterThan(0);
   });
 
-  it('every roster character quoteCount equals its manual line tally', () => {
-    const manual = new Map<string, number>();
-    for (const record of records) {
-      if (isSceneHeader(record)) continue;
-      for (const slug of Array.isArray(record.who) ? record.who : [record.who]) {
-        manual.set(slug, (manual.get(slug) ?? 0) + 1);
-      }
-    }
+  it('every roster character lineCount equals its manual full-dataset tally', () => {
     for (const entry of office.characters()) {
-      expect(office.character(entry.slug)!.lineCount()).toBe(manual.get(entry.slug) ?? 0);
+      expect(office.character(entry.slug)!.lineCount()).toBe(manualLineTally.get(entry.slug) ?? 0);
     }
   });
 });

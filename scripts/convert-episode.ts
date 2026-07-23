@@ -7,7 +7,7 @@
  * Usage: node scripts/convert-episode.ts <season>-<episode> [<season>-<episode> ...]
  *   e.g. node scripts/convert-episode.ts 1-01
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
@@ -64,7 +64,7 @@ interface RawQuote {
 interface RawScene {
   '@_deleted'?: string;
   '@_deleted_scene'?: string;
-  Quote: RawQuote[];
+  Quote?: RawQuote[];
 }
 
 interface RawDocument {
@@ -84,6 +84,7 @@ export function parseEpisodeXml(xmlPath: string): ParsedScene[] {
     ignoreAttributes: false,
     attributeNamePrefix: '@_',
     trimValues: false,
+    parseTagValue: false,
     isArray: (name) => name === 'Scene' || name === 'Quote' || name === 'Character',
   });
 
@@ -91,7 +92,7 @@ export function parseEpisodeXml(xmlPath: string): ParsedScene[] {
 
   return doc.SceneList.Scene.map((scene) => ({
     deletedIndex: scene['@_deleted'] === 'true' ? Number(scene['@_deleted_scene']) : null,
-    quotes: scene.Quote.map((quote) => ({
+    quotes: (scene.Quote ?? []).map((quote) => ({
       text: quote.QuoteText,
       annotated: quote.Speaker.SpeakerText['@_annotated'] === 'true',
       speakerText: quote.Speaker.SpeakerText['#text'],
@@ -211,13 +212,26 @@ function parseEpisodeArg(arg: string): EpisodeKey {
   };
 }
 
+/** Every compiled source stem (e.g. "1-01"), sorted by season then episode. */
+function discoverAllStems(): string[] {
+  return readdirSync(compileDir)
+    .filter((name) => name.endsWith('.xml'))
+    .map((name) => name.slice(0, -'.xml'.length))
+    .sort((a, b) => {
+      const [as, ae] = a.split('-').map(Number);
+      const [bs, be] = b.split('-').map(Number);
+      return as - bs || ae - be;
+    });
+}
+
 function main(): void {
-  const args = process.argv.slice(2);
-  if (args.length === 0) {
-    console.error('Usage: node scripts/convert-episode.ts <season>-<episode> [...]');
+  const rawArgs = process.argv.slice(2);
+  if (rawArgs.length === 0) {
+    console.error('Usage: node scripts/convert-episode.ts <--all | <season>-<episode> [...]>');
     process.exit(1);
   }
 
+  const args = rawArgs.includes('--all') ? discoverAllStems() : rawArgs;
   const episodeKeys = args.map(parseEpisodeArg);
 
   for (const { key, sourceStem } of episodeKeys) {

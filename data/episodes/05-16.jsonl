@@ -1,0 +1,339 @@
+{"scene":1}
+{"who":"phone-salesman","say":"Hi."}
+{"who":"pam","say":"Good morning, can I help you?"}
+{"who":"phone-salesman","say":"Yes, I'm from Techstar about a new phone system for you.   I was wondering if I could talk to Michael Scott."}
+{"who":"pam","say":"I'm sorry, he's not in right now."}
+{"who":"phone-salesman","say":"Really? He's never around when I come by."}
+{"who":"pam","say":"Shoot."}
+{"scene":2}
+{"who":"pam","say":["They have new phone systems now that can ring directly to a salesman, or someone presses star and they go to accounting, basically 95% of my job.  But I'd like to see a machine that puts out candy for everyone. ",{"act":"realizing"}," Vending machine."]}
+{"scene":3}
+{"who":"phone-salesman","say":"How about I make an appointment to come back?  That way, I know he'll be here."}
+{"who":"pam","say":"That is a great idea."}
+{"who":"phone-salesman","say":"Great."}
+{"who":"pam","say":[{"act":"while leafing through Michael's appointment book and seeing nothing but free time"}," Um, oh boy, let's see, he's really..."]}
+{"who":"jim","say":[{"act":"approaching Reception"}," Michael Scott, manager.  Hi, how are ya?"]}
+{"who":"pam","say":"There he is!"}
+{"who":"phone-salesman","say":"Oh, hi! Great."}
+{"who":"jim","say":"Nice to meet you, yeah.  Whew!  I can assure you we don't need a new system though.  Happy with ours."}
+{"who":"michael","say":[{"act":"coming out from his office"}," Hello, may I help you?"]}
+{"who":"jim","say":"Jimbo!"}
+{"who":"michael","say":"...Jim."}
+{"who":"jim","say":[{"act":"impersonating Fonzie"},"  Ayyyy!"]}
+{"who":"michael","say":"Ayyyy!"}
+{"who":"pam","say":"Ayyyy!"}
+{"who":"michael","say":"Ayyyy!"}
+{"who":"jim","say":"Ayyyy!"}
+{"who":"dwight","say":[{"act":"running from his desk"}," Ayyyy!"]}
+{"who":["jim","pam","michael","dwight"],"as":"{jim}, {pam}, {michael} and {dwight}","say":"Ayyyy!"}
+{"who":"phone-salesman","say":"Ok.  I'm, uh, I'll be going."}
+{"who":["jim","pam","michael","dwight"],"as":"{jim}, {pam}, {michael} and {dwight}","say":"Ayyyy!"}
+{"who":"michael","say":[{"act":"laughing"}," What was that?"]}
+{"who":"pam","say":"That was funny."}
+{"who":"michael","say":"That was funny.  Let's go do it to somebody else.   Ayyyy!"}
+{"scene":4}
+{"who":"michael","say":"Oh, look at that.  Cupids and hearts. Really shoving our faces in it this year.  You doin OK, bud?"}
+{"who":"kevin","say":"I miss Stacy."}
+{"who":"michael","say":"Yeah, I hear ya.   It's been four months since I was with Holly, and she was way hotter then Stacy.  So if you think you're hurting..."}
+{"who":"kevin","say":"I can't even imagine."}
+{"scene":5}
+{"who":"pam","say":"This is our first and only Valentine's Day as fiances."}
+{"who":"jim","say":"You're only engaged once.  Well present company excluded, but."}
+{"who":"pam","say":"Really, Jim?  On Cupid's birthday?"}
+{"who":"jim","say":["Yeah.  ",{"act":"Jim leans in for a kiss but Pam turns away"},"  She's fine."]}
+{"scene":6}
+{"who":"kelly","say":["So, I received my first Valentine from a secret admirer.  ",{"act":"Kelly opens the envelope"}," Roses are red, violets are blue, it's time for your dental cleaning, and maybe a check-up too."]}
+{"scene":7}
+{"who":"michael","say":["Oh, wow look at those.  How nice for you.  Up there, front and center, beautiful.  I think they would look better right here.  ",{"act":"Michael takes the flowers from Pam's desk and puts them on the ground off to the side"},"  They're very pretty and I wouldn't want them to fall.  ",{"act":"Kevin groans"}]}
+{"scene":8}
+{"who":"michael","say":"Just about everyone in this office is single right now.   Including me.  And everyone is experiencing an incredible amount of emotional pain.  Especially me, because of my great capacity for emotion, and it is my first Valentine's Day since Holly, so I think that I am well qualified to understand that these people need to be protected from having love shoved into their faces."}
+{"scene":9}
+{"who":"michael","say":"Pam, really, they're back?"}
+{"who":"pam","say":"I can't see them when they're on the floor"}
+{"who":"jim","say":"They're for her to look at, Michael."}
+{"who":"michael","say":"Can I have a word with you, Jim?"}
+{"who":"jim","say":"Yes, let's have a word."}
+{"who":"michael","say":"Yes, um, Jim.  Today is a very difficult day for a lot of people in this office."}
+{"who":"jim","say":"Oh, I'm sorry."}
+{"who":"michael","say":"Yeah.  And the sexy looks between you and Pam, the general sexiness, the flowers, it's creating a bit of a hostile work environment."}
+{"who":"jim","say":"I understand that."}
+{"who":"dwight","say":"So sexy it becomes hostile."}
+{"who":"michael","say":"Mm-hmm."}
+{"who":"jim","say":"Uh, I actually thought we were keeping it pretty low-key."}
+{"who":"michael","say":"Well, if you guys insist on having your own private little love fest-"}
+{"who":"jim","say":"We do."}
+{"who":"michael","say":"-that none of us can be a part of-"}
+{"who":"pam","say":"You can't be a part of our relationship, Michael."}
+{"who":"michael","say":[{"act":"gesturing Pam to be quiet"}," -then, we, are gonna have our own private Valentine's Day party."]}
+{"who":"jim","say":"That sounds fun."}
+{"who":"michael","say":"So suck it.   Hey everybody, I just invited Jim to suck it, and I am cordially inviting all of you to a special convention, a lonely heart's convention, this afternoon. Singles only."}
+{"who":"dwight","say":"Yeah, deal with it Pam!"}
+{"who":"michael","say":"So we may not have someone in our lives that we love, but we do have each other."}
+{"scene":10}
+{"who":"dwight","say":"Having trouble finding a vein?"}
+{"who":"blood-drive-worker","say":"Yup, a little."}
+{"who":"dwight","say":["How about now? ",{"act":"Dwight untenses his arm"}]}
+{"scene":11}
+{"who":"dwight","say":["I train my major blood vessels to retract into my body on command.  Also, I can retract my penis up into itself. ",{"act":"pauses, then nods signaling that he performed the feat"}]}
+{"scene":12}
+{"who":"michael","say":"I am about to give blood.  The gift of everlasting life, the transfer of my bodily fluids, oh wow, that's a big needle, that --"}
+{"who":"blood-drive-worker","say":"You're gonna need to lie down right over here."}
+{"who":"michael","say":"Okay.  Hello."}
+{"who":"girl","say":"Hi, I cant talk right now.  I'm sorry."}
+{"who":"michael","say":"Oh, OK."}
+{"who":"girl","say":"Whew, I'm really nervous."}
+{"who":"michael","say":"Yeah, me too."}
+{"who":"girl","say":"Yeah, when I get nervous I sort of clam up."}
+{"who":"michael","say":"Oh, well, that's fine."}
+{"who":"girl","say":"Whew, it's better for me just to be quiet, yeah."}
+{"who":"michael","say":"Yeah, can I point something out to you?"}
+{"who":"girl","say":"Sure."}
+{"who":"michael","say":"You're actually talking a lot."}
+{"who":"girl","say":"Sorry, it's the other thing I do when I get really nervous."}
+{"who":"michael","say":"Okay, here we go."}
+{"who":"blood-drive-worker","say":"Alright, here we go."}
+{"who":"michael","say":["Oh, God. ",{"act":"Michael clears his throat"}]}
+{"who":"blood-drive-worker","say":"Just relax."}
+{"who":"michael","say":["Yup, I'm good, whew.  Wow, I feel like a human juicebox. ",{"act":"Blood Girl laughs"}," Hawaiian blood punch."]}
+{"who":"girl","say":"Oh, that's gross."}
+{"who":"michael","say":"Type O-Ocean Spray."}
+{"who":"girl","say":"God, stop.  Stop it."}
+{"scene":13}
+{"who":"phyllis","say":["Hey, why don't you guys come have lunch with Bob and me?  We'll take all afternoon. ",{"act":"whispering"}," Michael is terrified of bob."]}
+{"who":"pam","say":"What do you think?"}
+{"who":"jim","say":"I have a lot of work to do this afternoon.  Those mines aren't gonna sweep themselves."}
+{"who":"pam","say":"We're in."}
+{"scene":14}
+{"who":"michael","say":"Yick."}
+{"who":"girl","say":"What?"}
+{"who":"michael","say":"I looked at the bag."}
+{"who":"girl","say":"Ew."}
+{"who":"michael","say":"I looked straight at the bag."}
+{"who":"girl","say":"That's not good."}
+{"who":"michael","say":"Could you distract me for a second, just talk about things that don't have blood in them?"}
+{"who":"girl","say":["Well, ok... bags! ",{"act":"Michael is taken aback"}," Alright, that was bad."]}
+{"who":"michael","say":"That was mean."}
+{"who":"girl","say":"Um, a hat."}
+{"who":"michael","say":"A hat."}
+{"who":"girl","say":"A hat with no blood in it?"}
+{"who":"michael","say":"That is full of soup."}
+{"who":"girl","say":"You're cute."}
+{"who":"michael","say":"What?"}
+{"who":"blood-drive-worker","say":"You're done."}
+{"who":"michael","say":"Oh, already."}
+{"who":"girl","say":"Ah, we did it!"}
+{"who":"michael","say":["Whew, wow I was so nervous about this I don't think I ate for three days. ",{"act":"Michael passes out"}]}
+{"who":"girl","say":"Is he OK?"}
+{"scene":15}
+{"who":"michael","say":[{"act":"ccming to"}," Oh my God, how long was I out?  ",{"act":"Michael looks over where Blood Girl was and sees Hank"}]}
+{"who":"hank","say":"What?"}
+{"who":"michael","say":"Excuse me, waitress, where did the lady go?"}
+{"who":"blood-drive-worker","say":"Oh.  She left."}
+{"who":"michael","say":"OK.  Oh, wait a second, wait a second, that's hers.   This is hers, she left her glove.  I need her name if I'm gonna return her glove."}
+{"who":"blood-drive-worker","say":["I'm sorry sir we can't give out that information. ",{"act":"Michael sighs"}]}
+{"scene":16}
+{"who":"meredith","say":[{"act":"seeing Kelly tear a paper heart in half"}," What are you doing?"]}
+{"who":"kelly","say":"Decorating."}
+{"who":"meredith","say":["I'll help. ",{"act":"Meredith tears the wings off of a Cupid"},"  Now it's just a stupid baby."]}
+{"who":"kelly","say":"Yeah, thanks."}
+{"scene":17}
+{"who":"phyllis","say":"It is so nice to go out with another couple."}
+{"who":"pam","say":"Anything to get out of that office."}
+{"who":"phyllis","say":"I know"}
+{"who":"bob","say":"I honestly don't know how you can work with that jackass, that other jackass, and that new jackass."}
+{"who":"phyllis","say":"He's talking about Michael, Dwight, and Andy."}
+{"who":"jim","say":"Oh yeah, I understood."}
+{"scene":18}
+{"who":"michael","say":["Well here we all are.  Alone but together.  No flowers for us. ",{"act":"in a Mexican accent"}," Relationships, we don't need no stinking relationships.   I think we should all go around and tell our worst relationship story, and then get past it, just blow through it, yeah? Kelly, what about Ryan?  He treated you pretty terribly, yeah?"]}
+{"who":"kelly","say":"Well, his heart was in the right place."}
+{"who":"michael","say":["Yeah, but now his heart is in Thailand along with the rest of his body having random sex. ",{"act":"Kelly looks hurt"},"  Okay, sorry, let's, who else?  Oscar."]}
+{"who":"oscar","say":"I don't think so."}
+{"who":"michael","say":"Come on, I'm sure there's something you need to get off your chest."}
+{"who":"oscar","say":"I can't."}
+{"who":"michael","say":"If you wanna just, anything? Are you sure?  I'm sure whatever you did it wasn't your fault.  OK well, who else?"}
+{"scene":19}
+{"who":"bob","say":["Everyone here who's bowled a 280 please raise your hand. ",{"act":"Bob does so"}]}
+{"who":"jim","say":"No way, a 280?"}
+{"who":"pam","say":"Wow,  that's impressive."}
+{"who":"phyllis","say":"Okay. Now everyone here who's bowled under 70 raise their hand."}
+{"who":"jim","say":"Yikes."}
+{"who":"phyllis","say":["Come on, Bob.  Raise your hand. ",{"act":"Bob does so reluctantly"}]}
+{"who":"jim","say":"No.  Bob, no. No!"}
+{"who":"pam","say":"What?"}
+{"who":"bob","say":"One time. You love bringing up that one time, don't you?"}
+{"who":"phyllis","say":"Yes I do."}
+{"who":"pam","say":"Jim uses a 6 pound ball."}
+{"who":"jim","say":"That is a lie, that is a lie."}
+{"who":"pam","say":"Yes, he bowled 5 frames with this pink sparkly thing until a little girl had to ask for her ball back."}
+{"who":"jim","say":"But! That girl must've had monstrous hands because the holes fit."}
+{"who":"pam","say":"No, you just have little dainty fingers."}
+{"who":"bob","say":"Oh yeah.  You can always model ladies' jewelry."}
+{"who":"jim","say":"Nobody asked, Bob!"}
+{"scene":20}
+{"who":"oscar","say":"Do you risk telling him how you feel?  Do you say something that you can barely admit to yourself?"}
+{"who":"angela","say":"Oh God, what did you do?  I mean, not that I approve of any of it but..."}
+{"who":"oscar","say":"I was stupid, I told him."}
+{"who":"kevin","say":"Was he in to you in like a gay way?"}
+{"who":"michael","say":"Moron, if he was there wouldn't be a story."}
+{"who":"oscar","say":["He told me he wasn't gay. ",{"act":"everyone groans"}]}
+{"who":"michael","say":"Really sad."}
+{"who":"oscar","say":"I'm not done yet."}
+{"who":"michael","say":"Oh my God."}
+{"who":"kevin","say":["A week later a friend of mine calls me up, and he says \"I just saw him in a gay bar in Kansas City.\" ",{"act":"everybody groans except for Michael who looks pleasantly surprised"}]}
+{"who":"michael","say":"Well then it's a happy ending, because he was gay. You should call him!"}
+{"who":"angela","say":"My worst breakup was actually two breakups.  Two different men. I was in love with both of them and when things went bad they had a duel over me."}
+{"who":"oscar","say":"Yeah, Dwight and Andy.  We were here."}
+{"who":"angela","say":"No, this was years ago when I was living in Ohio.   John Mark and John David."}
+{"who":"oscar","say":"Angela, you had two sets of different men actually duel over you?"}
+{"who":"angela","say":"I guess I have.  Huh."}
+{"who":"michael","say":"Alright who's next?  Where's Andy?"}
+{"who":"oscar","say":"He's on one of his honeymoons."}
+{"who":"michael","say":"What?"}
+{"who":"oscar","say":"He made non-refundable deposits on his honeymoons, so he's just knocking them off one at a time.  I think today he's hot air ballooning and later he's got a couple's massage."}
+{"who":"kevin","say":"My worst breakup was with Stacy.  It was a Sunday morning, we were reading the paper, and I said \"Oh my God, I think the Eagles could clinch the NFC East!\" and she said that we're done."}
+{"who":"michael","say":"You know what guys? I don't think we need to do this."}
+{"who":"dwight","say":"You're right.  OK everyone,  back to work."}
+{"who":"michael","say":"No, no, no, no.  I mean have this kind of party. I look around and I see all these beautiful people who are alone on Valentine's, and I think that there are other single people out there too.  We just need to find them.  There's a girl out there for all of us maybe even in this office park.  There has to be a way to get all these lonely people together."}
+{"who":"dwight","say":"A net? a giant net?"}
+{"who":"michael","say":"No.  Not a giant net."}
+{"who":"dwight","say":"What do you have in mind?"}
+{"who":"michael","say":"I was thinking maybe like a mixer."}
+{"who":"dwight","say":"Oh God, that's a terrible idea."}
+{"who":"michael","say":"Old fashioned meet market --"}
+{"who":"dwight","say":"No."}
+{"who":"michael","say":"-- I don't think it is."}
+{"who":"dwight","say":"Lonely people mixing with one another?  Breeding? Creating an even lonelier generation?  Ha, you're not allowing natural selection to do its work.  Pssh.  You're like the guy who invented the seat belt."}
+{"scene":21}
+{"who":"michael","say":"These people need love and I am going to get it for them  Who cares if we sell a little bit less paper today?  A great boss cares more about the happiness of his employees then anything else.  I am going to be cupid, and I am going to shoot my sparrow at unsuspecting victims, and they are going to get hit and say \"I'm in love I was hit by cupid's sparrow.\"  Funny little bird, but he gets the job done."}
+{"scene":22}
+{"who":"michael","say":"Hey."}
+{"who":"dwight","say":"Hey.  No movement."}
+{"who":"michael","say":"Ah, still early."}
+{"who":"dwight","say":"Eh, its not that early."}
+{"who":"michael","say":[{"act":"sighs"}," So how you holding up?"]}
+{"who":"dwight","say":"I'm ok.  Feel a little lopsided because of all the blood they took out of my right side."}
+{"who":"michael","say":"No.  No, I meant about being single today."}
+{"who":"dwight","say":"Oh.  Meh."}
+{"who":"michael","say":"Meh, exactly.  Eh."}
+{"who":"dwight","say":"Eh."}
+{"who":"michael","say":"Oh, here we go."}
+{"who":"dwight","say":"Hello."}
+{"who":"michael","say":["Hello. ",{"act":"two women, a blonde and a redhead, enter the office.  Michael and Dwight walk towards them and Dwight extends his hand to the redhead"}]}
+{"who":"dwight","say":["Dwight K. Schrute. Why don't you introduce me to your little friend? ",{"act":"Dwight immediately breaks the handshake with the redhead and turns to the blonde"},"  Hi, Dwight."]}
+{"who":"michael","say":["Babe alert! ",{"act":"to the redhead"},"  Hello, I'm Michael Scott, welcome to our little shindig."]}
+{"who":"lynn","say":"Oh, hi! I'm Lynn."}
+{"who":"michael","say":"Lynn, follow me, come on in.  For you we have one of our top people Kevin Malone.  Kevin, come out here show your beautiful self."}
+{"who":"kevin","say":"Hello."}
+{"who":"lynn","say":"Hi."}
+{"who":"michael","say":[{"act":"after a short pause"}," So run with the ball! Run with it, Kev.  ",{"act":"after another pause"}," Where you from?"]}
+{"who":"kevin","say":"I'm from here!"}
+{"who":"michael","say":"Yeah, OK.  Well, he only gets better."}
+{"who":"kevin","say":"Thank you, Michael."}
+{"scene":23}
+{"who":"dwight","say":"I can untie any knot.  I'm serious.  Name a knot, any knot.  Go ahead."}
+{"who":"girl","say":"I- I- believe you."}
+{"who":"dwight","say":"You shouldn't believe everything you hear.  In fact, there are many knots that I cannot untie.  So where does a woman as charming as yourself find herself employed on a day such as today."}
+{"who":"girl","say":"Um, I work at a place that does catalogs for community colleges and small businesses."}
+{"who":"dwight","say":"You must use a lot of paper."}
+{"who":"girl","say":"Oh God tons of it ."}
+{"scene":24}
+{"who":"pam","say":"What's the rule about eating when people are in the bathroom?"}
+{"who":"jim","say":"I think if you ordered hot food you're allowed to eat."}
+{"who":"pam","say":["Oh, damn. ",{"act":"Pam looks down at her salad"}," They've been in there for like ten minutes."]}
+{"who":"jim","say":"Look at that.  Bob ordered hot food."}
+{"who":"pam","say":"Yes.  And I think they gave him too many fries."}
+{"who":"jim","say":["We should help him out. ",{"act":"Jim and Pam each take a French fry, eat it, and then look toward the bathroom"}]}
+{"scene":25}
+{"who":"kevin","say":"At the Circle Drive-In they show old movies.  It's really cool."}
+{"who":"lynn","say":"That does sound cool."}
+{"who":"kevin","say":["I used to go there with my fiance ",{"act":"Lynn is taken aback"},". Before she left me ",{"act":"Lynn shows pity"},".   No, I mean, before I left her ",{"act":"Lynn looks confused"},".  She left me.   ",{"act":"Kevin walks away dejected"}]}
+{"scene":26}
+{"who":"kevin","say":"I think I blew it.  It all happened so fast.   So... fast."}
+{"scene":27}
+{"who":"michael","say":"So, Eric.  You mentioned before that you are in tool and dye repair."}
+{"who":"eric","say":"I am."}
+{"who":"michael","say":"Meredith recently had a total hysterectomy, so that's sort of a repair.  Alright, I'll let you guys talk."}
+{"scene":28}
+{"who":"michael","say":["It's going very well.  People are mixing, a lot of hope.  Cause that's what you hate to see, when hope gets crushed. ",{"act":"Michael suddenly turns to look at the open entrance door"}," Sorry, thought I heard somebody coming in.  Um, so ",{"act":"looking at his watch"}," it's not too late."]}
+{"scene":29}
+{"who":"dwight","say":"...and the kind of discounts we're talking about are not... hold on - Michael, Why do you keep looking at the front door?"}
+{"who":"michael","say":"No reason."}
+{"who":"dwight","say":"Is somebody after you?"}
+{"who":"oscar","say":"Why do you always go to that?  Has anyone ever been after anyone in this office?"}
+{"who":"dwight","say":"Hey, it just takes one!"}
+{"who":"michael","say":"Nobody's after me, I just, I met a woman when I was giving blood and I thought she might come by."}
+{"who":"kelly","say":"You met a woman when you were giving blood?  That is so romantic."}
+{"who":"michael","say":"It's not a big deal really, I just, you know met somebody, we hardly talked, I picked up her glove so I was hoping I could give it back to her."}
+{"who":"kelly","say":"Oh my God, that makes it even more romantic.  This is like a modern day Enchanted, it's like a fairy tale."}
+{"who":"meredith","say":"She could be your soul mate."}
+{"who":"dwight","say":"Oh, not likely.  3 billion woman on the planet, most of them live in Asia so the numbers just don't add up."}
+{"who":"oscar","say":"It's possible."}
+{"who":"kelly","say":"She could be."}
+{"who":"michael","say":"Believe me its nothing.  I hardly even talked to her we just, we were lying there next to each other, I think our blood bags touched."}
+{"who":"kelly","say":["Aww. ",{"act":"Michael grins sheepishly"}]}
+{"scene":30}
+{"who":"jim","say":"Here they come."}
+{"who":"pam","say":[{"act":"looking up from her pilfering of Bob's food"}," What?"]}
+{"who":"jim","say":"No, just kidding.  Seriously though, that's enough."}
+{"who":"pam","say":"Well, you should cover it with the broccoli."}
+{"who":"jim","say":"Oh great, I have to cover?"}
+{"who":"pam","say":"Do you think they dined and dashed?"}
+{"who":"jim","say":"Well they didn't dine so, yeah, maybe they just dashed."}
+{"who":"pam","say":"I thought we were having a nice time."}
+{"who":"jim","say":"We were."}
+{"who":"pam","say":"Yeah."}
+{"scene":31}
+{"who":"jim","say":[{"act":"emerging from the Men's room"}," Empty."]}
+{"who":"pam","say":[{"act":"exiting the Ladies' room"}," Mine too. ",{"act":"Pam and Jim notice the Handicapped stall and walk towards it.  Putting their ears to the door they hear Mr. and Mrs. Vance being intimate"}]}
+{"who":"jim","say":"Oh boy."}
+{"who":"pam","say":"My God."}
+{"who":"jim","say":"OK."}
+{"scene":32}
+{"who":"girl","say":["Is this the party? ",{"act":"everyone turns to Michael wanting to know if this is Blood Girl"}]}
+{"who":"michael","say":"Nah. [everyone groans and Girl turns around and walks away."}
+{"scene":33}
+{"who":"bob","say":"OK then."}
+{"who":"jim","say":"So..."}
+{"who":"bob","say":"Where were we?"}
+{"who":"phyllis","say":[{"act":"out of breath"}," Bowling."]}
+{"who":"pam","say":"Yep, that, yeah."}
+{"who":"bob","say":"You didn't eat much there Jimbo."}
+{"who":"jim","say":"Oh initially I did."}
+{"who":"bob","say":"Want some meat?"}
+{"who":"phyllis","say":"Oh sure, a little piece.  Ooh, no mushroom though."}
+{"who":"bob","say":"Forgot."}
+{"who":"phyllis","say":["Yeah, thank you. ",{"act":"As Phyllis enjoys Bob's meat, Jim and Pam look knowingly into the camera"}]}
+{"scene":34}
+{"who":"kevin","say":"Hey, I'm sorry we did not have a chance to talk more.  I get very nervous talking to pretty girls.  Seriously, feel how sweaty my hand is."}
+{"who":"lynn","say":"That's really sweaty."}
+{"who":"kevin","say":"Are you on email?"}
+{"who":"lynn","say":["Oh, yeah. ",{"act":"gives Kevin her card"}]}
+{"who":"kevin","say":"Cool. Bye."}
+{"who":"lynn","say":"Bye, Kevin."}
+{"scene":35}
+{"who":"kevin","say":"Good Valentine's."}
+{"scene":36}
+{"who":"dwight","say":"So basically, the greater volume you decide to buy in, the greater discount we can give you."}
+{"who":"girl","say":["OK. ",{"act":"Blonde stands up to leave"}]}
+{"who":"dwight","say":"OK, what's up?"}
+{"who":"girl","say":"Look, I'm gonna go..."}
+{"who":"dwight","say":"Oh-oh-oh before you go, I'd just love to get a firm commitment on this.  You know maybe sign-"}
+{"who":"girl","say":"Look, we already have a paper supplier."}
+{"who":"dwight","say":"OK.  Well, thanks for wasting my time tonight, idiot.  God!"}
+{"who":"michael","say":"Hey, you don't deserve her."}
+{"who":"dwight","say":"Thanks, Michael."}
+{"scene":37}
+{"who":"michael","say":"Hey, if anybody wants to go..."}
+{"who":"oscar","say":"We can stay a little longer."}
+{"who":"michael","say":["Really? ",{"act":"everybody signifies their agreement, and Kelly gives Michael a piece of cake"},"  Oh, thanks."]}
+{"who":"kelly","say":"Michael, it's time."}
+{"who":"michael","say":"You know what, you guys, you guys can get out I'm gonna soldier on a little bit."}
+{"who":"oscar","say":"Come on, we'll all go."}
+{"who":"michael","say":[{"act":"after some encouragement"}," OK."]}
+{"scene":38}
+{"who":"michael","say":"Four months ago, I dated a woman named Holly and, um, this is actually the first time that I've even considered getting back into that arena again.  You know what, sometimes it's not about whether Cinderella gets her slipper back, but it's about the fact that the prince even picked up the slipper at all.   There's a lot of princesses out there.  You know, they have all different sizes and shapes of feet and hands so I think, I think my odds are pretty good."}
+{"scene":39}
+{"who":"stanley","say":"Pardon me, may I have a chocolate chip cookie?  I gave blood earlier and I'm still feeling woozy."}
+{"who":"blood-drive-worker","say":["Of course. ",{"act":"noticing Stanley's arm"}," That's weird.  You got a cotton ball and tape and we've been using Band-Aids."]}
+{"who":"stanley","say":[{"act":"backing out of the bloodmobile"}," I, uh-oh I feel so woozy I just ",{"act":"to Phyllis"}," Band-Aids."]}
+{"who":"phyllis","say":"Damn."}
