@@ -7,7 +7,7 @@ A static site for browsing episode scripts and quotes from NBC's "The Office".
 - [Nuxt 4](https://nuxt.com/) (Vue 3, `<script setup lang="ts">`)
 - Tailwind CSS v4
 - [@nuxt/ui](https://ui.nuxt.com/) and shadcn-vue components
-- [FlexSearch](https://github.com/nextapps-de/flexsearch) for client-side quote search (planned, not yet wired up)
+- [FlexSearch](https://github.com/nextapps-de/flexsearch) for client-side quote search
 - Built and deployed as a fully static site via `nuxt generate`
 
 ## Running locally
@@ -29,16 +29,31 @@ pnpm generate
 
 ## Data
 
-All episode, quote, and character data lives under `public/json/` as static JSON, read at build time:
+Everything the site shows comes from three hand-editable sources under `data/`:
 
-- `public/json/episodes.json` - episode summaries across 9 seasons, including per-episode character appearance counts. There are 186 slots, two of which are null (season 4 episode 8 and season 5 episode 18), so 184 episodes have data.
-- `public/json/{season}/{episode}.json` - full scene and quote data for a single episode, zero-padded (e.g. `public/json/01/01.json`). The two null episodes have no file.
-- `public/json/characters.json` - all 90 characters with name, actor, summary, and appearance count.
-- `public/json/character/{slug}.json` - the same data for a single character.
+- `characters.toml` - one table per character slug: name, type, actor, summary, portrait and speaker color.
+- `episodes.toml` - one table per episode, keyed by zero-padded season and number (`"01-05"`): title and description.
+- `episodes/{season}-{episode}.jsonl` - the dialogue, one record per line.
+
+A dialogue file holds two kinds of record. A scene header starts each scene, and carries `deleted` when the scene was cut:
+
+```json
+{ "scene": 53, "deleted": 13 }
+```
+
+A line names its speaker (`who`, a slug or a list of slugs) and what they say. `say` is a string, or a list that mixes speech with stage directions. `as` overrides the displayed name:
+
+```json
+{ "who": "kevin", "as": "{kevin}'s Computer", "say": [{ "act": "monkey noises" }] }
+```
+
+The schemas live in `server/utils/office/schema.ts`, and every file is validated on load. Counts, appearances and neighbors are computed by the accessor in `server/utils/office/`, never stored.
 
 Episode and character images live under `public/img/`.
 
-Search over quotes and episodes is planned but not implemented yet.
+## Search
+
+The search index is built from the same data into `public/_search/` whenever Nuxt starts or builds, and is rebuilt when a data file changes. The browser loads only the shards a query needs.
 
 ## Credit
 

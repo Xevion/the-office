@@ -19,12 +19,6 @@ export default defineNuxtConfig({
       crawlLinks: true,
       routes: ['/sitemap.xml', '/robots.txt'],
     },
-    typescript: {
-      // scripts/convert-episode.ts imports with a `.ts` extension so it can run
-      // directly via `node scripts/convert-episode.ts`; the server tsconfig
-      // typechecks it transitively through the office test suite's import.
-      tsConfig: { compilerOptions: { allowImportingTsExtensions: true } },
-    },
   },
   hooks: {
     'build:before': () => {
