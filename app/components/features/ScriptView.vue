@@ -121,6 +121,8 @@ const items = computed<Item[]>(() => {
 const route = useRoute();
 const highlightId = ref<string | null>(null);
 const copiedId = ref<string | null>(null);
+/** The line or scene last tapped, whose link shows on screens that cannot hover. */
+const tappedId = ref<string | null>(null);
 
 let highlightTimer: ReturnType<typeof setTimeout> | undefined;
 let copyTimer: ReturnType<typeof setTimeout> | undefined;
@@ -142,9 +144,10 @@ onBeforeUnmount(() => {
   clearTimeout(copyTimer);
 });
 
-async function onCopy(event: MouseEvent) {
-  const trigger = (event.target as HTMLElement | null)?.closest<HTMLElement>('[data-quote]');
-  const id = trigger?.dataset.quote;
+async function onClick(event: MouseEvent) {
+  const target = event.target as HTMLElement | null;
+  tappedId.value = target?.closest('.sc-line, .sc-slug')?.id ?? null;
+  const id = target?.closest<HTMLElement>('[data-quote]')?.dataset.quote;
   if (!id || !navigator.clipboard) return;
   await navigator.clipboard.writeText(`${window.location.origin}${route.path}#${id}`);
   copiedId.value = id;
@@ -156,13 +159,13 @@ async function onCopy(event: MouseEvent) {
 </script>
 
 <template>
-  <div class="sc-script" @click="onCopy">
+  <div class="sc-script" @click="onClick">
     <template v-for="item in items" :key="item.key">
       <div
         v-if="item.kind === 'sep'"
         :id="item.id"
         class="sc-slug"
-        :class="{ deleted: item.deleted, quiet: item.quiet }"
+        :class="{ deleted: item.deleted, quiet: item.quiet, tapped: item.id === tappedId }"
         data-scene-sep
       >
         <span v-if="item.quiet" class="sr-only">Scene {{ item.number }}</span>
@@ -202,7 +205,7 @@ async function onCopy(event: MouseEvent) {
         v-else
         :id="item.id"
         class="sc-line group"
-        :class="{ highlighted: item.id === highlightId }"
+        :class="{ highlighted: item.id === highlightId, tapped: item.id === tappedId }"
         data-line
         :data-who="item.who"
         :data-len="item.len"
@@ -468,8 +471,11 @@ a.sc-name:hover {
     gap: 0.1rem 0.8rem;
   }
   .sc-rail {
-    grid-column: 1 / -1;
     text-align: left;
+  }
+  .sc-body {
+    grid-row: 2;
+    grid-column: 1 / -1;
   }
   .sc-direction {
     padding-left: 0.5rem;
@@ -485,9 +491,20 @@ a.sc-name:hover {
   }
 }
 
-@media (max-width: 34rem), (hover: none) {
-  .sc-copy {
-    opacity: 0.7;
+/* A hidden link must not catch the tap that is meant to reveal it. */
+@media (hover: none) {
+  .sc-copy:not(:focus-visible),
+  .sc-slug-link:not(:focus-visible) {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .sc-line.tapped {
+    background: color-mix(in oklch, var(--sc-muted) 6%, transparent);
+  }
+  .sc-line.tapped .sc-copy,
+  .sc-slug.tapped .sc-slug-link {
+    opacity: 1;
+    pointer-events: auto;
   }
 }
 </style>
