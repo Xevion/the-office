@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import SeasonList from '@/components/layout/SeasonList.vue';
+import SiteSidebar from '@/components/layout/SiteSidebar.vue';
 import Footer from '@/components/layout/Footer.vue';
 import { ref, watch } from 'vue';
 import logoSrc from '@/assets/logo.svg';
@@ -35,6 +35,10 @@ const headings = [
       <div class="flex w-full items-center justify-between">
         <div class="flex items-center space-x-4">
           <button
+            type="button"
+            :aria-label="sidebarOpen ? 'Close menu' : 'Open menu'"
+            :aria-expanded="sidebarOpen"
+            aria-controls="site-sidebar"
             class="text-ink-muted hover:bg-hover hover:text-ink focus:ring-link rounded-md p-2 focus:ring-2 focus:outline-none focus:ring-inset lg:hidden"
             @click="toggleSidebar"
           >
@@ -76,25 +80,15 @@ const headings = [
       </div>
     </header>
 
-    <div class="mt-24 flex">
-      <div
-        class="bg-page fixed top-24 bottom-0 left-0 z-30 w-[300px] transform overflow-y-auto pl-8 transition-transform duration-200 ease-in-out lg:static lg:top-0 lg:z-auto lg:w-auto lg:translate-x-0 lg:overflow-visible lg:bg-transparent"
-        :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'"
-      >
-        <SeasonList />
+    <div class="flex pt-24">
+      <SiteSidebar v-model:open="sidebarOpen" :links="headings" />
+
+      <div class="flex min-h-[calc(100vh-6rem)] min-w-0 flex-1 flex-col">
+        <main class="flex-1">
+          <NuxtPage />
+        </main>
+        <Footer :links="headings" />
       </div>
-
-      <div
-        v-if="sidebarOpen"
-        class="fixed inset-0 z-20 bg-black/50 lg:hidden"
-        @click="closeSidebar"
-      />
-
-      <main class="min-w-0 flex-1">
-        <NuxtPage />
-      </main>
     </div>
-
-    <Footer />
   </div>
 </template>
