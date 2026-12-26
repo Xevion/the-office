@@ -5,9 +5,10 @@ const props = defineProps<{
   speaker: string;
   characters: Record<string, string>;
   speakerIndex: Record<string, string>;
+  colors: Record<string, string>;
 }>();
 
-type Segment = { slug: string; name: string } | { text: string };
+type Segment = { slug: string; name: string; link: boolean } | { text: string };
 
 const segments = computed<Segment[]>(() =>
   props.speaker
@@ -18,22 +19,40 @@ const segments = computed<Segment[]>(() =>
       const slug = part.slice(1, -1);
       const name = props.characters[slug];
       if (!name) return { text: slug };
-      return slug in props.speakerIndex ? { slug, name } : { text: name };
+      return { slug, name, link: slug in props.speakerIndex };
     }),
 );
 </script>
 
 <template>
   <span>
-    <template v-for="(segment, index) in segments" :key="index">
-      <NuxtLink
-        v-if="'slug' in segment"
+    <template v-for="(segment, index) in segments" :key="index"
+      ><NuxtLink
+        v-if="'slug' in segment && segment.link"
         :to="`/characters/${segment.slug}`"
-        class="font-semibold text-blue-700 hover:underline"
-      >
-        {{ segment.name }}
-      </NuxtLink>
-      <span v-else>{{ segment.text }}</span>
-    </template>
+        class="sc-name speaker-ink"
+        :style="{ '--speaker': colors[segment.slug] }"
+        >{{ segment.name }}</NuxtLink
+      ><span
+        v-else-if="'slug' in segment"
+        class="sc-name speaker-ink"
+        :style="{ '--speaker': colors[segment.slug] }"
+        >{{ segment.name }}</span
+      ><span v-else class="sc-conj">{{ segment.text }}</span></template
+    >
   </span>
 </template>
+
+<style scoped>
+.sc-name {
+  font-weight: 700;
+  text-decoration: none;
+}
+a.sc-name:hover {
+  text-decoration: underline;
+}
+.sc-conj {
+  color: var(--sc-faint);
+  font-weight: 400;
+}
+</style>

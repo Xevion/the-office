@@ -47,6 +47,32 @@ function pad2(n: number): string {
   return String(n).padStart(2, '0');
 }
 
+/**
+ * Hand-picked speaker hues for the core cast, the fast "who's talking" cue in
+ * the script view. Light-mode values; everyone else falls back to neutral.
+ * Kept deliberately small so the colors stay distinguishable.
+ */
+const COLORS: Record<string, string> = {
+  michael: '#2f6fb0',
+  dwight: '#8a7414',
+  jim: '#2f8f76',
+  pam: '#c0507e',
+  andy: '#7a5aa8',
+  kevin: '#b06a2e',
+  angela: '#9a4f86',
+  oscar: '#1f8296',
+  ryan: '#4657a6',
+  kelly: '#cc4a54',
+  erin: '#d38a3a',
+  stanley: '#6f5a3a',
+  creed: '#6f7a34',
+  meredith: '#b0563f',
+  jan: '#a5385e',
+  toby: '#5f7a88',
+  holly: '#3f9a70',
+  darryl: '#3a6f9a',
+};
+
 /** Character slugs with an existing portrait directory under public/img. */
 function portraitSlugs(): Set<string> {
   const imgDir = join(repoRoot, 'public', 'img');
@@ -72,6 +98,7 @@ function buildCharactersFile(
     const profile: CharacterProfileRecord = { name: description.name, type };
     if (description.actor) profile.actor = description.actor;
     if (description.summary) profile.summary = description.summary;
+    if (COLORS[slug]) profile.color = COLORS[slug];
     if (portraits.has(slug)) profile.portrait = { src: `/img/${slug}/full.jpeg` };
 
     file[slug] = profile;

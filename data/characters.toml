@@ -9,6 +9,7 @@ name = "Andy Bernard"
 type = "main"
 actor = "Ed Helms"
 summary = "Andy joined the sales staff at Dunder Mifflin after spending time at the Stamford Branch before it was closed due to downsizing. Andy did later become manager of Dunder Mifflin for a time, but for most of the series he acts as a salesman. His early appearances displayed him as a one-upping suckup employee with a tendency to loose one's temper. Andy is also unusually talented when it comes to singing, often boasting of his education at Cornell University in a capella group."
+color = "#7a5aa8"
 
 [andy.portrait]
 src = "/img/andy/full.jpeg"
@@ -18,6 +19,7 @@ name = "Angela Martin"
 type = "main"
 actor = "Angela Kinsey"
 summary = "Angela is one of the lead accountants in The Office who has a tremendous affection for cats and tends to be a bit judgmental. Her no nonsense approach to how things should be done in the office appeals to Dwight."
+color = "#9a4f86"
 
 [angela.portrait]
 src = "/img/angela/full.jpeg"
@@ -129,6 +131,7 @@ name = "Creed Bratton"
 type = "main"
 actor = "Creed Bratton"
 summary = "Creed is ostensibly in charge of quality control for Dunder Mifflin paper. Creed is a highly unusual among the employees of Dunder Mifflin, showing a questionable history and affiliation with a complete lack of morals."
+color = "#6f7a34"
 
 [creed.portrait]
 src = "/img/creed/full.jpeg"
@@ -138,6 +141,7 @@ name = "Darryl Philbin"
 type = "main"
 actor = "Craig Robinson"
 summary = "Darryl Philbin is a warehouse worker at Dunder Mifflin who becomes the head of the warehouse. He is respected by his colleagues for his cool and collected demeanor, strong work ethic, and intelligence. Darryl's laid-back personality and sense of humor also make him a well-liked character in the show."
+color = "#3a6f9a"
 
 [darryl.portrait]
 src = "/img/darryl/full.jpeg"
@@ -191,6 +195,7 @@ name = "Dwight Schrute"
 type = "main"
 actor = "Rainn Wilson"
 summary = "Dwight is unofficially the assistant (to the) regional manager at Dunder Mifflin. Dwight is extremely passionate about paper and is constantly trying to impress Michael. Dwight is also the leading salesman in the Scranton office."
+color = "#8a7414"
 
 [dwight.portrait]
 src = "/img/dwight/full.jpeg"
@@ -200,6 +205,7 @@ name = "Erin Hannon"
 type = "main"
 actor = "Ellie Kemper"
 summary = "Erin Hannon replaces Pam Beasley (Halpert) as the receptionist at Dunder Mifflin Scranton. Erin is cheerful and loves being a receptionist. She is typically positive and supportive of Michael which she demonstrates in the \"Nepotism\" scene. Erin could be described as the employee who is the least likely to quit her job in search of a better opportunity because she is very content at Dunder Mifflin."
+color = "#d38a3a"
 
 [erin.portrait]
 src = "/img/erin/full.jpeg"
@@ -269,6 +275,7 @@ name = "Holly Flax"
 type = "main"
 actor = "Amy Ryan"
 summary = "Holly Flax is the human resources representative who eventually replaces Toby at the Scranton branch. She shares Michael's odd sense of humor and love of pranks, and the two quickly hit it off, though corporate and Holly's on-off boyfriend AJ initially complicate their romance. Holly and Michael reconnect in the later seasons, get engaged, and move together to Colorado."
+color = "#3f9a70"
 
 [holly.portrait]
 src = "/img/holly/full.jpeg"
@@ -296,6 +303,7 @@ name = "Jan Levinson"
 type = "main"
 actor = "Melora Hardin"
 summary = "Jan Levinson is Michael's boss as Vice President of Northeast Sales at Dunder Mifflin corporate, and later becomes his on-again, off-again girlfriend. Their relationship grows increasingly dysfunctional as Jan is fired from the company and moves into Michael's condo, becoming controlling and volatile. She and Michael eventually have a daughter together via a surrogate before their relationship ends for good."
+color = "#a5385e"
 
 [jan.portrait]
 src = "/img/jan/full.jpeg"
@@ -305,6 +313,7 @@ name = "Jim Halpert"
 type = "main"
 actor = "John Krakinski"
 summary = "Jim is also in sales and is considered to be one of the \"heroes\" of the show because of his laid back attitude and ability to get along with people. During the course of the series, Jim marries Pam Beasley and subsequently becomes quite motivated to succeed as a paper salesman. There are many instances in The Office where Jim spends very little time attempting to increase his paper sales instead spending considerable time trying to win the affections of Pam. Jim also spends an inordinate amount of time playing tricks on Dwight or entertaining his co-workers which he primarily does to entertain Pam."
+color = "#2f8f76"
 
 [jim.portrait]
 src = "/img/jim/full.jpeg"
@@ -341,6 +350,7 @@ name = "Kelly Kapoor"
 type = "main"
 actor = "Mindy Kaling"
 summary = "Kelly Kapoor is in charge of customer relations at Dunder Mifflin Scranton. She is a very competent employee but she is extremely talkative and a bit of a gossip. She enjoys talking about trivial matters such as celebrity gossip and could certainly be accused of being obsessed about getting married (particularly to her on again off again boyfriend Ryan)."
+color = "#cc4a54"
 
 [kelly.portrait]
 src = "/img/kelly/full.jpeg"
@@ -350,6 +360,7 @@ name = "Kevin Malone"
 type = "main"
 actor = "Brian Baumgartner"
 summary = "Kevin is the third accountant in the office and he is less adept at accounting than one might expect. Kevin was given his job by Michael despite being under qualified and that helps to explain why he occasionally becomes confused about fairly simple concepts."
+color = "#b06a2e"
 
 [kevin.portrait]
 src = "/img/kevin/full.jpeg"
@@ -389,6 +400,7 @@ name = "Meredith Palmer"
 type = "main"
 actor = "Kate Flannery"
 summary = "Meredith is in \"supplier relations\" for Dunder Mifflin although she is seldom shown working on the show. Meredith spends most of her time playing solitaire on her computer. "
+color = "#b0563f"
 
 [meredith.portrait]
 src = "/img/meredith/full.jpeg"
@@ -398,6 +410,7 @@ name = "Michael Scott"
 type = "main"
 actor = "Steve Carell"
 summary = "Michael is the regional manager of Dunder Mifflin Paper Company in Scranton, Pennsylvania. Michael thinks of himself as an extremely capable boss who can handle any problem efficiently. In reality, Scott is ill-equipped to handle most of the problems that arise at Dunder Mifflin. Michael loves to host conference room meetings where typically very little is accomplished but he gets to be the center of attention. "
+color = "#2f6fb0"
 
 [michael.portrait]
 src = "/img/michael/full.jpeg"
@@ -446,6 +459,7 @@ name = "Oscar Gutierrez"
 type = "main"
 actor = "Oscar Nuñez"
 summary = "Oscar is the other lead accountant in the office. Oscar and Angela frequently disagree about what is acceptable office behavior. "
+color = "#1f8296"
 
 [oscar.portrait]
 src = "/img/oscar/full.jpeg"
@@ -455,6 +469,7 @@ name = "Pam Beasley"
 type = "main"
 actor = "Jenna Fischer"
 summary = "Pam is the secretary at Dunder Mifflin and tries to keep Michael somewhat focused on work and being productive. Pam is unaware of Jim's romantic interest in her during the early seasons of the show."
+color = "#c0507e"
 
 [pam.portrait]
 src = "/img/pam/full.jpeg"
@@ -527,6 +542,7 @@ name = "Ryan Howard"
 type = "main"
 actor = "B.J. Novak"
 summary = "Ryan Howard is a former temp and later, a Dunder Mifflin employee who rises through the ranks to become the Vice President of Northeast Sales. He is portrayed as ambitious, driven, and at times, manipulative, willing to do whatever it takes to advance his career. Ryan's character undergoes significant changes throughout the series, from an eager and optimistic intern to a jaded and egotistical executive, making him a complex and dynamic character in the show."
+color = "#4657a6"
 
 [ryan.portrait]
 src = "/img/ryan/full.jpeg"
@@ -554,6 +570,7 @@ name = "Stanley Hudson"
 type = "main"
 actor = "Leslie David Baker"
 summary = "Stanley is a fairly successful salesman who resents spending time in an office where he typically is not productive. Stanley tolerates Michael's long and typically pointless conference room meetings by spending his time completing crossword puzzles. "
+color = "#6f5a3a"
 
 [stanley.portrait]
 src = "/img/stanley/full.jpeg"
@@ -575,6 +592,7 @@ name = "Toby Flenderson"
 type = "main"
 actor = "Paul Lieberstein"
 summary = "Toby is the head of human resources and he and Michael do not get along well. Toby frequently tries (with little success) to prevent Michael from violating corporate policy. As a result, Michael develops a strong grudge against Toby."
+color = "#5f7a88"
 
 [toby.portrait]
 src = "/img/toby/full.jpeg"

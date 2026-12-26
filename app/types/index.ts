@@ -38,7 +38,7 @@ export interface SpokenQuote {
   character: string;
 }
 
-/** Multi-speaker line: `speaker` holds `{slug}` placeholders resolved through `characters`. */
+/** Several speakers or a custom label; `{slug}` in `speaker` resolves through `characters`. */
 export interface AnnotatedQuote {
   isAnnotated: true;
   speaker: string;
@@ -49,6 +49,11 @@ export interface AnnotatedQuote {
 export type Quote = SpokenQuote | AnnotatedQuote;
 
 export interface Scene {
+  /** 1-based position in the episode. */
+  number: number;
+  /** deleted_scene index when this scene is a cut/superfan scene, else absent. */
+  deleted?: number;
+  loc?: string;
   quotes: Quote[];
 }
 
@@ -70,6 +75,8 @@ export interface EpisodeDetail {
   next: EpisodeNeighbor | null;
   /** Speaker slugs that resolve to a real character; a speaker is a link iff it is a key here. */
   speakerIndex: Record<string, string>;
+  /** Speaker slug -> hand-picked hue, only for characters that have one. */
+  colors: Record<string, string>;
 }
 
 export interface CharacterListEntry {

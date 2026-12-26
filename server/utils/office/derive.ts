@@ -85,23 +85,41 @@ function lineToQuote(characters: CharactersFile, line: LineRecord): Quote {
   };
 }
 
-/** Groups a jsonl record stream into legacy `Scene[]`; deleted scenes are included. */
+/** Groups a jsonl record stream into `Scene[]`, carrying the header fields; deleted scenes are included. */
 export function buildScenes(characters: CharactersFile, records: JsonlRecord[]): Scene[] {
   const scenes: Scene[] = [];
   let current: Scene | undefined;
   for (const record of records) {
     if (isSceneHeader(record)) {
-      current = { quotes: [] };
+      current = { number: record.scene, quotes: [] };
+      if (record.deleted !== undefined) current.deleted = record.deleted;
+      if (record.loc !== undefined) current.loc = record.loc;
       scenes.push(current);
       continue;
     }
     if (!current) {
-      current = { quotes: [] };
+      current = { number: scenes.length + 1, quotes: [] };
       scenes.push(current);
     }
     current.quotes.push(lineToQuote(characters, record));
   }
   return scenes;
+}
+
+/** Speaker slug -> hand-picked hue, for episode speakers whose profile defines one. */
+export function buildColorIndex(
+  characters: CharactersFile,
+  episode: RawEpisode,
+): Record<string, string> {
+  const index: Record<string, string> = {};
+  for (const record of episode.records) {
+    if (isSceneHeader(record)) continue;
+    for (const slug of whoSlugs(record)) {
+      const color = characters[slug]?.color;
+      if (color) index[slug] = color;
+    }
+  }
+  return index;
 }
 
 export function episodeQuoteCount(episode: RawEpisode): number {
@@ -318,6 +336,7 @@ export function createEpisodeView(
   const scenes = memo(() => buildScenes(raw.characters, episode.records));
   const appearances = memo(() => episodeAppearances(raw.characters, episode));
   const speakerIndex = memo(() => buildSpeakerIndex(raw.characters, episode));
+  const colors = memo(() => buildColorIndex(raw.characters, episode));
 
   const detail = memo(
     (): EpisodeDetail => ({
@@ -325,6 +344,7 @@ export function createEpisodeView(
       previous: toNeighbor(neighbors.previous),
       next: toNeighbor(neighbors.next),
       speakerIndex: speakerIndex(),
+      colors: colors(),
     }),
   );
 
