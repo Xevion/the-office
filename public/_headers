@@ -1,5 +1,16 @@
+/*
+  Content-Security-Policy: base-uri 'self'; frame-ancestors 'none'; object-src 'none'
+  Permissions-Policy: camera=(), geolocation=(), microphone=()
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+
 /_nuxt/*
   Cache-Control: public, max-age=31536000, immutable
+
+/_nuxt/builds/latest.json
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
 
 /_search/:build/*
   Cache-Control: public, max-age=31536000, immutable

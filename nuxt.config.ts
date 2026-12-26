@@ -34,13 +34,10 @@ export default defineNuxtConfig({
     // A stacking context for the app, so dialogs teleported to the body stay above the header.
     rootAttrs: { class: 'isolate' },
   },
-  routeRules: {
-    '/seasons': { redirect: '/episodes' },
-  },
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ['/sitemap.xml', '/robots.txt', '/seasons'],
+      routes: ['/', '/sitemap.xml'],
     },
   },
   hooks: {
