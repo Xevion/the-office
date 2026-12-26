@@ -29,14 +29,12 @@ I already have a lot of data in the `data/` directory from the first iteration o
 As I see it, there are a couple of options:
 
 1. A SQL database as the mutable, queryable, living document, which persists to Typesense, and can be exported into JSON as the source of truth within the repository.
-
    - Requires another service to be running, increasing cost and complexity.
    - More flexible in terms of editing interface, but requires a lot of engineering effort to implement.
    - The ideas and improvements I create here could transfer to a more generic project in the future.
    - Potentially, I could run with Cloudflare D1 as a mostly-idle database, I would fit within the free tier limits, and after initial development, the costs would be nil. I only need SQLite, and low-latency is my biggest concern.
 
 2. The repository itself continues to be the source of truth storing XML or JSON file-based data, and the development server is used to mutate the data on-disk. The production site is statically generated from this.
-
    - Simpler to implement, requires some effort, and is still somewhat flexible.
    - More effort long-term, but short-term would be more likely to reach the goal of a working site.
    - I really don't like the idea of manually editing XML or JSON files though, and I'm also not sure how I would want to go about editing files with a GUI.
