@@ -112,8 +112,8 @@
 {"who":"pam","say":"I just wanted to see you!"}
 {"who":"jim","say":"That's so great!"}
 {"who":"darryl","say":"Damn! Jim, you got a real Facebook energy going on here man. You Zuckerberged this place out!"}
-{"who":"jim","say":["It's pretty great, right? I mean, we're coming along... ",{"act":"to coworker"}," Hey, Wade, we gotta just push up Dennis's timeline"]}
-{"who":"wade","say":"Okay"}
+{"who":"jim","say":["It's pretty great, right? I mean, we're coming along... ",{"act":"to coworker"}," Hey, Wade, we gotta just push up Dennis's timeline."]}
+{"who":"wade","say":"Okay."}
 {"who":"jim","say":[{"act":"back to Pam"}," Actually, you know what? Give me one second, okay? Make yourselves at home."]}
 {"scene":15}
 {"who":"dwight","say":"...But I think that all of your concerns will be answered when you see the brochure that Clark's getting out of my car. He's a good boy, does whatever I say."}
@@ -183,7 +183,7 @@
 {"scene":20}
 {"who":"athlead-employee","say":"...So definitely looking to expand our market, but for now we're just concentrating on athletes that are popular here in the northeast. Of course, that's not a mandate."}
 {"who":"darryl","say":["\"Mandate\"- Always think of two men on a date. ",{"act":"awkward moment"}," I have gay friends... I have one gay friend. ",{"act":"to Jim"}," Oscar?"]}
-{"who":"jim","say":"Mm-hm"}
+{"who":"jim","say":"Mm-hm."}
 {"who":"athlead-employee","say":"Alright, so what makes you think you'd be a good fit here?"}
 {"who":"darryl","say":[{"act":"freezes"}," Ummm... ",{"act":"a moment later"}," Alright. Obviously y'all look really busy, and uh, I don't want to waste your time anymore. Sorry, I just uhh... Obviously I'm not qualified to be here man, I'm... I'm a warehouse manager, you know..."]}
 {"who":"athlead-employee","say":"Darryl, I was a newspaper editor."}

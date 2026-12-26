@@ -35,7 +35,7 @@
 {"who":"dwight","say":"And you'll compare the times?"}
 {"who":"pam","say":"Yeah. Are you ready?"}
 {"who":"dwight","say":"No, my groin..."}
-{"who":"pam","say":"Set"}
+{"who":"pam","say":"Set."}
 {"who":"dwight","say":"...is really tight."}
 {"who":"pam","say":"Go!"}
 {"who":"dwight","say":["I can't... ",{"act":"starts running"}]}
@@ -88,7 +88,7 @@
 {"who":"kevin","say":"Michael, I didn't get a gift bag."}
 {"who":"michael","say":"Well, they're just for guests. If there are any left over, you can buy one later."}
 {"who":"hannah","say":"My bag's mostly pencils."}
-{"who":"michael","say":["Wh..and coupons... to various hot spots around Scranton. ",{"act":"to Tony"}," All right! Let me show you to your area, sir. Come on, big guy."]}
+{"who":"michael","say":["Wh... and coupons... to various hot spots around Scranton. ",{"act":"to Tony"}," All right! Let me show you to your area, sir. Come on, big guy."]}
 {"who":"kevin","say":"Can I have your pencils?"}
 {"who":"hannah","say":"No."}
 {"who":"pam","say":"Hi!"}
@@ -131,7 +131,7 @@
 {"who":"pam","say":"It's really good to see you."}
 {"who":"jim","say":"You, too."}
 {"scene":19}
-{"who":"jim","mode":"talking-head","say":"Where do I stand with Pam? Um... no idea. I mean, we're friends. Always have been friends. Um... .that is where we stand."}
+{"who":"jim","mode":"talking-head","say":"Where do I stand with Pam? Um... no idea. I mean, we're friends. Always have been friends. Um... that is where we stand."}
 {"scene":20}
 {"who":"dwight","say":"Well, well, well. Look what the cat dragged in from Stamford."}
 {"who":"jim","say":"Hey, Dwight."}
@@ -264,7 +264,7 @@
 {"who":"video","say":[{"act":"Lazy Scranton video continues"}]}
 {"who":"michael","say":"You like coal mines and you wanna see 'em, Well, check it out, yo, the Anthracite Museum! Plenty of space in the parking lot,"}
 {"who":"dwight","say":"But the little cars go in the compact spot"}
-{"who":["michael","dwight"],"as":"{michael} and {dwight}","say":"Spot, spot, spot, spot ..."}
+{"who":["michael","dwight"],"as":"{michael} and {dwight}","say":"Spot, spot, spot, spot..."}
 {"scene":35}
 {"who":"michael","say":[{"act":"on video in background"}," Spot. Scranton. What? The Electric City. Scranton.What? The Electric City. Scranton. What?"]}
 {"who":"michael","mode":"talking-head","say":"Well, so far, I think it is killin'. I thought it would either be an 'A' or an 'A+' but I completely forgot that there's an 'A++'."}
@@ -328,7 +328,7 @@
 {"who":"phyllis","say":"What smell?"}
 {"who":"karen","say":"Must be an... air freshener plugged in somewhere. It smells like a funeral home."}
 {"who":"phyllis","say":"Oh, I'll help you find it."}
-{"who":"karen","say":"Oh, you know. Never... .never mind."}
+{"who":"karen","say":"Oh, you know. Never... never mind."}
 {"who":"phyllis","say":"What is it?"}
 {"who":"karen","say":"I... I... I, uh, think I'm just allergic to your perfume."}
 {"who":"phyllis","say":"My perfume?"}
@@ -489,7 +489,7 @@
 {"who":"karen","manner":"off camera","say":"I'm at the grocery store buying a corkscrew to give myself a lobotomy."}
 {"who":"jim","say":[{"act":"laughs"}," What's wrong? You didn't have a good first day?"]}
 {"who":"karen","say":"Oh my god! Hey! You want to meet at Cooper's in an hour? I need a drink."}
-{"who":"jim","say":["Yeah. Sure. Sounds good. I... . ",{"act":"sees Pam in rearview mirror"}," Hey! You know what? Can I give you a call right back?"]}
+{"who":"jim","say":["Yeah. Sure. Sounds good. I... ",{"act":"sees Pam in rearview mirror"}," Hey! You know what? Can I give you a call right back?"]}
 {"who":"karen","say":"Yeah."}
 {"who":"jim","say":"Ok, thanks."}
 {"who":"karen","say":"Ok."}
@@ -504,7 +504,7 @@
 {"who":"pam","say":"What do you mean?"}
 {"who":"jim","say":"I just think I should tell you that... I've sort of started seeing someone. And uh..."}
 {"who":"pam","say":"Oh. That's totally cool. You can do whatever you want."}
-{"who":"jim","say":"O..ok. Um..good."}
+{"who":"jim","say":"O... ok. Um... good."}
 {"who":"pam","say":"We're friends. We'll always be friends."}
 {"who":"jim","say":"Right."}
 {"who":"pam","say":"It's good to have you back."}
@@ -565,7 +565,7 @@
 {"who":"pam","say":"He's one of our salesmen."}
 {"who":"jim","say":"Seems like a nice enough guy."}
 {"who":"pam","say":"Oh very."}
-{"who":"jim","say":["What about, uh.. ",{"act":"points at Meredith"}]}
+{"who":"jim","say":["What about, uh... ",{"act":"points at Meredith"}]}
 {"who":"pam","say":"Hmm, that is... Janet Fenstermaker."}
 {"who":"jim","say":"Really?"}
 {"who":"pam","say":[{"act":"Pam nods head"}," You should say hi. Use her full name."]}
@@ -610,7 +610,7 @@
 {"scene":69,"deleted":8}
 {"who":"hannah","say":[{"act":"pushing back desk item"}," Here you go."]}
 {"who":"meredith","say":"That was in your way?"}
-{"who":"hannah","say":"Um"}
+{"who":"hannah","say":"Um..."}
 {"who":"meredith","say":"Sorry."}
 {"who":"hannah","say":["Yeah, I mean my stuff's coming over, but umm... is this...is this yours? ",{"act":"holds up travel mug"}]}
 {"who":"meredith","say":[{"act":"takes mug"}," Yes."]}

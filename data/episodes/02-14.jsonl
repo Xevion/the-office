@@ -40,7 +40,7 @@
 {"who":"michael","say":"What is it?"}
 {"who":"kevin","say":["Michael. ",{"act":"tapping on door"}]}
 {"who":"michael","say":"What is it? No, just tell me what it is."}
-{"who":"kevin","say":[{"act":"pounding on door"}," Michael, I ... I ... I gotta get outta here. I can't hold my breath that long."]}
+{"who":"kevin","say":[{"act":"pounding on door"}," Michael, I... I... I gotta get outta here. I can't hold my breath that long."]}
 {"who":"pam","say":"Open the door up!"}
 {"scene":8}
 {"who":"kevin","say":"It smelled terrible."}
@@ -72,9 +72,9 @@
 {"who":"pam","say":[{"act":"giggles at Roy"}]}
 {"who":"michael","say":[{"act":"sitting at Jim's desk"}," Hey Jim. I thought that we would be desk buddies while they changed my carpet."]}
 {"who":"jim","say":"That might be a little difficult with the one computer."}
-{"who":"michael","say":"Oh... It's ..."}
+{"who":"michael","say":"Oh... It's..."}
 {"who":"jim","say":"But there's definitely a desk open in the back."}
-{"who":"michael","manner":"reluctantly","say":"Yeah ..."}
+{"who":"michael","manner":"reluctantly","say":"Yeah..."}
 {"who":"jim","say":"...which I guess I'll be taking."}
 {"who":"michael","say":"No, no, no! Seriously, I don't mind sharing."}
 {"who":"jim","say":"No, no, no, seriously, I'll be in the back."}
@@ -163,7 +163,7 @@
 {"scene":31}
 {"who":"michael","mode":"talking-head","say":"You know what? I am beginning to think that what happened to my carpet was an act of terrorism against the office. The only thing that makes any sense."}
 {"scene":32}
-{"who":"dwight","manner":"on the phone","say":["Hello, am I the 107th caller? ",{"act":"hangs up, dials again"}," Hello, Rock 107. Am I the 107th caller? ",{"act":"hangs up and dials again"}," Hell , Rock 107. Am I the 107th caller? ",{"act":"hangs up and begins to dial again"}," I'm totally gonna win us that box set."]}
+{"who":"dwight","manner":"on the phone","say":["Hello, am I the 107th caller? ",{"act":"hangs up, dials again"}," Hello, Rock 107. Am I the 107th caller? ",{"act":"hangs up and dials again"}," Hello, Rock 107. Am I the 107th caller? ",{"act":"hangs up and begins to dial again"}," I'm totally gonna win us that box set."]}
 {"who":"michael","say":"Stop."}
 {"who":"dwight","say":"Jethro Tull..."}
 {"who":"michael","say":["Stop it. ",{"act":"Dwight hangs up"}," Stop. It. ",{"act":"Dwight beings to dial"}," Don't. Don't."]}
@@ -190,7 +190,7 @@
 {"who":"oscar","say":"It's just that we're really swamped over here, Michael."}
 {"who":"michael","say":"Oh, and I'm not? Why would you say that? Because I'm having fun? You guys just are workin' for the weekend, aren't you? I'm workin' for the week.\n\nSales team, listen to me. This is what we're gonna do. I'm gonna up the ante a little bit literally. Right here, I'm gonna put a crisp one hundred dollar bill. The person with the most sales at the end of the day gets to keep the cash. Sound good?"}
 {"who":"dwight","say":"Yeah!"}
-{"who":"michael","say":[{"act":"counting cash"}," Seventy, eighty, one, two three. Eighty-three dollars. Still a lotta money and I'm going to ... ",{"act":"moves money after seeing workmen walk by"}," ... I'm gonna leave it right over here where everybody can see it. I will be taking Jim's clients today because he is not here and out of sight, out of the contest. Let's see who winds up with the cash, shall we?"]}
+{"who":"michael","say":[{"act":"counting cash"}," Seventy, eighty, one, two three. Eighty-three dollars. Still a lotta money and I'm going to... ",{"act":"moves money after seeing workmen walk by"}," ... I'm gonna leave it right over here where everybody can see it. I will be taking Jim's clients today because he is not here and out of sight, out of the contest. Let's see who winds up with the cash, shall we?"]}
 {"who":"phyllis","say":"You're gonna compete against us?"}
 {"who":"michael","say":"Oh, it is on, Phyllis, it is so on!"}
 {"who":"dwight","say":"It is so on!"}
@@ -201,7 +201,7 @@
 {"who":"darryl","say":[{"act":"walking by with new carpet"}," What... What's that? Whatcha doing?"]}
 {"who":"michael","say":[{"act":"stops dance"}," Nothing."]}
 {"who":"roy","manner":"laughing","say":"I think he's dancing."}
-{"who":"michael","say":"No. Just ..."}
+{"who":"michael","say":"No. Just..."}
 {"who":"darryl","say":"That was definitely not dancing."}
 {"who":"michael","say":"You know what, guys? It's none of your concern. It was official business, so just..."}
 {"who":"darryl","say":"Paper business."}
@@ -223,7 +223,7 @@
 {"who":"dwight","say":"But you're the one who picked today."}
 {"who":"michael","say":"I am a victim of a hate crime. Stanley knows what I'm talkin' about."}
 {"who":"stanley","say":"That's not what a hate crime is."}
-{"who":"michael","say":["Well I hated it! A lot! Okay, I... you know what? If the guilty person would just come forward and take their punishment, we'd be done . ",{"act":"no one comes forward"}," Very well. Then you are all punished."]}
+{"who":"michael","say":["Well I hated it! A lot! Okay, I... you know what? If the guilty person would just come forward and take their punishment, we'd be done. ",{"act":"no one comes forward"}," Very well. Then you are all punished."]}
 {"who":"pam","say":"What's our punishment?"}
 {"who":"michael","say":["You're all on a time out. Just sit there quietly. ",{"act":"phone rings, Phyllis reaches to answer"}," No. NO! ",{"act":"phone continues to ring"}]}
 {"scene":42}
@@ -232,7 +232,7 @@
 {"who":"jim","say":"Nothing much. Let me ask you something. It's actually little awkward."}
 {"who":"ryan","say":"What?"}
 {"who":"jim","say":"What do you think of Kelly?"}
-{"who":"ryan","say":["I don't know. Depends if you like a little junk in ... ",{"act":"notices camera"}," Umm... She's really cool."]}
+{"who":"ryan","say":["I don't know. Depends if you like a little junk in... ",{"act":"notices camera"}," Umm... She's really cool."]}
 {"who":"jim","say":"Are you interested in her?"}
 {"who":"ryan","say":"Yeah, totally."}
 {"who":"jim","say":"Really?"}
@@ -308,7 +308,7 @@
 {"scene":52}
 {"who":"pam","say":[{"act":"voicemail message for Jim"}," Sudoku. Level moderate. 18 minutes. Suck on that, Halpert."]}
 {"scene":53}
-{"who":"pam","say":[{"act":"voicemail message for Jim"}," I'll transfer you. Dunder Mifflin, this is Pam. Hold, please. Dunder Mifflin, this is ... okay, sorry. Michael was standing at my desk, and I needed to be busy or who knows what would've happened, so thank you."]}
+{"who":"pam","say":[{"act":"voicemail message for Jim"}," I'll transfer you. Dunder Mifflin, this is Pam. Hold, please. Dunder Mifflin, this is... okay, sorry. Michael was standing at my desk, and I needed to be busy or who knows what would've happened, so thank you."]}
 {"scene":54}
 {"who":"pam","say":[{"act":"voicemail message for Jim"}," Hey, what's that word we made up when you have a thing stuck in your shoe? Anyway, I have a thing stuck in my shoe."]}
 {"scene":55}

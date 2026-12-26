@@ -105,7 +105,7 @@
 {"who":"dwight","say":"No way."}
 {"who":"pam","say":[{"act":"whispers on bluetooth"}," Good luck."]}
 {"who":"jim","say":"Thanks."}
-{"who":"dwight","say":"I didn't say anything"}
+{"who":"dwight","say":"I didn't say anything."}
 {"who":"pam","say":"I love you."}
 {"who":"jim","say":"I love you, too."}
 {"who":"dwight","say":"What do you think I am saying to you?!"}
@@ -133,7 +133,7 @@
 {"who":"michael","say":"I agree."}
 {"who":"jim","say":"Yeah."}
 {"who":"michael","say":["So let's see what we can find out from reading. ",{"act":"reads"}," Jim Halpert is smudge and arrogant."]}
-{"who":"jim","say":"I think you mean smug"}
+{"who":"jim","say":"I think you mean smug."}
 {"who":"michael","say":[{"act":"points at Jim"}," Arrogance."]}
 {"who":"jim","say":"Michael, I'm just trying to --"}
 {"who":"michael","say":"And there's our smudgeness."}
@@ -204,11 +204,11 @@
 {"who":"michael","say":["... ",{"act":"whispers"}," It's a million-dollar sale."]}
 {"scene":20}
 {"who":"andy","say":"So it's called the Shangri-La Tent. It's two stories, heated and has a bridal suite for my bridal sweet. It's just really simple, really tasteful."}
-{"who":"angela","say":"I don't want to be married in a tent like a hobo"}
+{"who":"angela","say":"I don't want to be married in a tent like a hobo."}
 {"who":"andy","say":"Hobos live in trains."}
 {"who":"angela","say":"Nana Mimi can't be in canvas that long."}
 {"who":"andy","say":"Well, Nana Mim -- Ahh. OK, look. This tent is awesome. And it's in high demand, so I really think we should put a deposit down now."}
-{"who":"angela","say":"OK fine you can have your tent, but only if it's in a field, a hand-plowed field"}
+{"who":"angela","say":"OK fine you can have your tent, but only if it's in a field, a hand-plowed field."}
 {"who":"andy","say":"Done and done-er."}
 {"who":"angela","say":"There has to be a barn that's old enough that you can see the stars through the roof slats when you lay on your back. And antique tools to look at when you roll over."}
 {"who":"andy","say":"Do you have a specific place in mind?"}
@@ -222,7 +222,7 @@
 {"who":"jim","say":"OK, what are you --"}
 {"who":"dwight","say":["Shh. ",{"act":"turns radio up loud, playing \"Centerfold.\""}," They might be listening to us."]}
 {"who":"jim","say":"What's that?"}
-{"who":"dwight","say":"They might be listening to us"}
+{"who":"dwight","say":"They might be listening to us."}
 {"who":"jim","say":"Who's they?"}
 {"who":"dwight","say":"Customer service might be monitoring this conversation."}
 {"who":"jim","say":"In this car?"}
@@ -382,7 +382,7 @@
 {"who":"pam","say":"Because they have a great design program, and I wanted to see if I was any good at it. And I wanted to work on my art, too."}
 {"who":"alex","say":"Right. And that's why I think that you should stay here. Because I mean, you -- really you just got here, you know? You can't do New York in three months. You know, it has everything. It has -- all the opportunity is here. All the -- the whole art scene is in New York. You know, it would be nuts to go back to Scranton without getting to fully experience it."}
 {"who":"pam","say":"Jim's in Scranton."}
-{"who":"alex","say":"I know. But all I'm saying is, if there's even a teeny, tiny part of you that really wants to be an artist, then I think you should stay here, because you don't want to wake up in 50 years and look back and wonder what could have been. And that is the end of my speech. I planned it all. Anyway ... I will see you tomorrow."}
+{"who":"alex","say":"I know. But all I'm saying is, if there's even a teeny, tiny part of you that really wants to be an artist, then I think you should stay here, because you don't want to wake up in 50 years and look back and wonder what could have been. And that is the end of my speech. I planned it all. Anyway... I will see you tomorrow."}
 {"who":"pam","say":"I'll see you tomorrow."}
 {"who":"alex","say":["OK. ",{"act":"Pam and Jim look worried"}]}
 {"scene":36}
@@ -401,7 +401,7 @@
 {"who":"andy","say":"Um, what are we talking price wise?"}
 {"who":"dwight","say":"You already said deal."}
 {"who":"angela","say":"Pay him whatever he wants."}
-{"who":"andy","say":["Can't argue with that. Dwight ... ",{"act":"takes Angela's hand"}," You are going to make us so happy. ",{"act":"Dwight and Angela grin at each other"}]}
+{"who":"andy","say":["Can't argue with that. Dwight... ",{"act":"takes Angela's hand"}," You are going to make us so happy. ",{"act":"Dwight and Angela grin at each other"}]}
 {"scene":38,"deleted":1}
 {"who":"meredith","say":"Come on, how did you propose? Spill it. Were you wasted?"}
 {"who":"michael","say":"How did I propose, let me see... well, I drove her up to Nashua, and I had the ring, a big 10-carat diamond; it was beautiful. And I got down on my hands and knees, and a shooting star crossed overhead, and it just lit up the diamond like a shooting star. And we were in a restaurant, and I put the diamond into a cheeseburger."}
@@ -420,7 +420,7 @@
 {"who":"pam","say":"Tell him you'd like to go with him."}
 {"who":"jim","say":"We should take a look at those surveys."}
 {"scene":40,"deleted":1}
-{"who":"michael","mode":"talking-head","say":"Why are surveys important? Okay, hypothetical: A man wants to buy 500 reams of....carrots. And, so he's like \"What do I do? Where do I go? Do I go to the insensitive carrot supplier, the insensitive carrot salesman? Or do I go to the nice carrot salesman, who will maybe charge a few cents more per ream of carrot, but guarantee next-day delivery on your carrots? Most companies need their carrots the next day.\n\nNow, substitute paper for carrots, and that is why surveys are important.\""}
+{"who":"michael","mode":"talking-head","say":"Why are surveys important? Okay, hypothetical: A man wants to buy 500 reams of... carrots. And, so he's like \"What do I do? Where do I go? Do I go to the insensitive carrot supplier, the insensitive carrot salesman? Or do I go to the nice carrot salesman, who will maybe charge a few cents more per ream of carrot, but guarantee next-day delivery on your carrots? Most companies need their carrots the next day.\n\nNow, substitute paper for carrots, and that is why surveys are important.\""}
 {"scene":41,"deleted":2}
 {"who":"michael","say":["Great marks, Phyllis. ",{"act":"Phyllis walks out of Michael's office smiling"}]}
 {"who":"phyllis","to":"stanley","say":"Hey, I did good too!"}
@@ -458,7 +458,7 @@
 {"who":"dwight","mode":"talking-head","say":["It's good to be paranoid. People need to be more paranoid. Case in point, JFK. If I had been JFK, I would have seen all three gunmen. I would have pulled out my concealed Luger and fired first. Man in book depository, BOOM! Grassy knoll, BOOM! Fake Jackie, BOOM! ",{"act":"pretends to kiss, then shoot imaginary person to his left"}," Then I shoot myself, so I don't change history and create a paradox. BOOM! But right at the last minute, ",{"act":"contorts head sideways"}," I twist out of the way of the bullet. Nice try, history. Better luck next year."]}
 {"scene":50,"deleted":3}
 {"who":"jim","mode":"talking-head","say":"So, as it turns out, Dwight is right. How bizarre."}
-{"who":"pam","mode":"talking-head","say":[{"act":"in Jim's ear"}," I wonder what else Dwight's been right about...."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"in Jim's ear"}," I wonder what else Dwight's been right about..."]}
 {"scene":51,"deleted":3}
 {"who":"dwight","mode":"talking-head","say":"Major pharmaceuticals do not want you to know that beet juice has medicinal value both as an aphrodisiac and a laxative."}
 {"who":"dwight","mode":"talking-head","say":"The Scranton Zoning Board has a strong bias against beet farmers. The mayor is in the pocket of Big Lettuce."}

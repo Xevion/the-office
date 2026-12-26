@@ -12,7 +12,7 @@
 {"who":"angela","say":"I didn't get mine yet."}
 {"who":"pam","say":"Uh..."}
 {"scene":4}
-{"who":"pam","mode":"talking-head","say":"There are a few people I decided not to invite, and that might make things kind of awkward but ... it's my wedding. And I don't want anyone there who has called me a hussy."}
+{"who":"pam","mode":"talking-head","say":"There are a few people I decided not to invite, and that might make things kind of awkward but... it's my wedding. And I don't want anyone there who has called me a hussy."}
 {"scene":5}
 {"who":"michael","mode":"talking-head","say":"Yes, thanks, Fantastic Sam's. Adult Cut Plus. Comes with a shampoo and blow dry. We're doing I.D. photos today. Gotta represent."}
 {"scene":6}
@@ -81,7 +81,7 @@
 {"who":"oscar","say":"Fine."}
 {"who":"angela","say":"But, it..."}
 {"who":"michael","say":[{"act":"claps his hands twice"}," It is done!"]}
-{"who":"pam","say":"Win"}
+{"who":"pam","say":"Win."}
 {"scene":13}
 {"who":"photographer","say":[{"act":"snaps a photo of Creed, then Creed turns to the side for a profile shot"}," No, you're all good."]}
 {"who":"creed","say":["Great. ",{"act":"gets up and leaves"}]}
@@ -119,10 +119,10 @@
 {"scene":22}
 {"who":"michael","say":["How many of you have at one time gone to Toby to complain about another employee? ",{"act":"looks at all the employees, most of whom raise their hands"}," And... did you get what you wanted, or were you merely listened to, you forget about your problem, and you move on? ",{"act":"employees mumble \"merely listen to and forgotten...\" "}," That is outrageous! I love this place... and it pains me to see all of the negativity festering... ",{"act":"sighs"}," Okay, today we are going to get everything out of these files and into the open, where it can be resolved. Alright, how about the Phyllis/Angela dispute?"]}
 {"who":"angela","say":"You already did me."}
-{"who":"michael","say":["That's what she said. ",{"act":"Jim mouths these words along with Michael"}," The thing is, Angela... you are in here an awful lot. You have complained about everybody in the office, except Dwight, which is odd because everyone else has had run ins with Dwight. Toby, by the way, what does \"redacted\" mean? There is a file full of complaints in here marked \"redacted\"... ?"]}
+{"who":"michael","say":["That's what she said. ",{"act":"Jim mouths these words along with Michael"}," The thing is, Angela... you are in here an awful lot. You have complained about everybody in the office, except Dwight, which is odd because everyone else has had run ins with Dwight. Toby, by the way, what does \"redacted\" mean? There is a file full of complaints in here marked \"redacted\"...?"]}
 {"who":"toby","say":"Yeah, it just means whoever complained came to me later and withdrew it, so I took their name off."}
 {"who":"michael","say":"Oh, ok. There were a bunch of complaints about Dwight that were put in the redacted file about six months ago."}
-{"who":"dwight","say":"Whoa.. wha... wait. If someone has a problem with me, why would they withdraw it six months ago?"}
+{"who":"dwight","say":"Whoa... wha... wait. If someone has a problem with me, why would they withdraw it six months ago?"}
 {"who":"pam","say":[{"act":"notices Angela's intense concern"}," Um... let's move on. I volunteer. Did anyone have a problem with me?"]}
 {"who":"michael","say":["All right, Pamela. Come on down! Let's do it! And ",{"act":"looks through the file"},"... okay. Just one complaint. Actually, it has been withdrawn. So that is no help to us. Next."]}
 {"who":"pam","say":"Wait, what did it say?"}
@@ -305,7 +305,7 @@
 {"scene":55}
 {"who":"michael","mode":"talking-head","say":"It was really hard getting a good picture of fifteen people. He would not give me a good discount. And eight tries added up."}
 {"scene":56}
-{"who":"michael","mode":"talking-head","say":[{"act":"flashback the photo being taken"}," One, two..",{"act":"flash goes off"}," Didn't say three, did I?"]}
+{"who":"michael","mode":"talking-head","say":[{"act":"flashback the photo being taken"}," One, two... ",{"act":"flash goes off"}," Didn't say three, did I?"]}
 {"scene":57}
 {"who":"michael","mode":"talking-head","say":"But, I'm sort of an expert at Photoshop, so it turned out fine in the end. When people work together, there is going to be conflict. You can't outrun your problems."}
 {"scene":58}

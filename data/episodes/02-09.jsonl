@@ -65,7 +65,7 @@
 {"who":"jim","say":[{"act":"humming"}]}
 {"who":"pam","say":"Uhhh, ew, ew, ew... Maybe?"}
 {"scene":10}
-{"who":"pam","mode":"talking-head","say":["It's like squishing a spider under a book. It's gonna be really gross but I have to look and make sure that it's really dead. Sooo... ",{"act":"to camera guys"}," If you guys see anything... ?"]}
+{"who":"pam","mode":"talking-head","say":["It's like squishing a spider under a book. It's gonna be really gross but I have to look and make sure that it's really dead. Sooo... ",{"act":"to camera guys"}," If you guys see anything...?"]}
 {"scene":11}
 {"who":"pam","say":"Hey, Dwight, um, my friend is kinda into these two girls that he works with."}
 {"who":"dwight","say":"Nice."}
@@ -75,7 +75,7 @@
 {"scene":12}
 {"who":"dwight","mode":"talking-head","say":"I think one of the greatest things about modern America is the computerization of medical records. As a volunteer sheriff, I can look up anyone's psychiatric records or surgical histories. Yeast infections. There are a huge number of yeast infections in this county. Probably because we are down river from that old bread factory."}
 {"scene":13}
-{"who":"michael","say":["Meredith has an E-vite from Jim. Barbeque at Jim's tonight. Tonight? Wonder where my e-vitation is. Click on guest list. Angela, Stanley, Oscar, Meredith, Phyllis, Kevin, Creed. Must be... .",{"act":"scrolls down list"}," No."]}
+{"who":"michael","say":["Meredith has an E-vite from Jim. Barbeque at Jim's tonight. Tonight? Wonder where my e-vitation is. Click on guest list. Angela, Stanley, Oscar, Meredith, Phyllis, Kevin, Creed. Must be... ",{"act":"scrolls down list"}," No."]}
 {"scene":14}
 {"who":"pam","say":"Hey, Angela-"}
 {"who":"angela","say":"Hi."}
@@ -131,7 +131,7 @@
 {"who":"michael","say":"Almost quittin' time."}
 {"who":"jim","say":"Yup, it's, uh, four o'clock."}
 {"who":"michael","say":"One more hour. Take care of anything you forgot to do. Hey, you know, I don't know if you have any plans tonight, but if ya don't, we could hang out."}
-{"who":"jim","say":"Oh, um... .I can't."}
+{"who":"jim","say":"Oh, um... I can't."}
 {"who":"michael","say":"You have plans."}
 {"who":"jim","say":"Uh hmm, definitely."}
 {"who":"michael","say":"I do, too. I do, too."}
@@ -169,7 +169,7 @@
 {"who":"dwight","say":"Battlestar Galactica."}
 {"who":"michael","say":"That's, whatever stupid show you want-"}
 {"who":"dwight","say":"I can't-"}
-{"who":"michael","say":"To watch tonight"}
+{"who":"michael","say":"To watch tonight."}
 {"who":"dwight","say":"Tonight."}
 {"who":"michael","say":"We're watching it."}
 {"who":"dwight","say":"Unfortunately, I've got plans. I have to go to practice. Soccer practice."}
@@ -215,7 +215,7 @@
 {"who":"improv-teacher","say":"Stop, stop, ok, stop."}
 {"who":"michael","say":"Boom! Boom!"}
 {"who":"improv-teacher","say":"You shot me, great. Now stop."}
-{"who":"michael","say":"Why"}
+{"who":"michael","say":"Why?"}
 {"who":"improv-teacher","say":"You can't just shoot everyone in the scene."}
 {"who":"michael","say":"Well, if you hadn't stopped the scene, you would have seen where it was going."}
 {"who":"improv-teacher","say":"Ok, what about the scene they set up?"}
@@ -251,7 +251,7 @@
 {"who":"michael","say":"I'm in."}
 {"who":"improv-teacher","say":"You wanna go over the rules one more time?"}
 {"who":"michael","say":"No, no, no. I'm looking in my wallet for money so you can tell me my fortune."}
-{"who":"bill","say":"I promise it's worth it . Ooo, I can see you walking out of here and you're thrilled with your reading."}
+{"who":"bill","say":"I promise it's worth it. Ooo, I can see you walking out of here and you're thrilled with your reading."}
 {"who":"michael","say":["What are you... ",{"act":"whispers to Bill"}]}
 {"who":"improv-teacher","say":"Michael, what did you tell him?"}
 {"who":"michael","say":"Nothing."}

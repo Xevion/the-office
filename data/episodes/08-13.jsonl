@@ -379,7 +379,7 @@
 {"who":"jim","say":"Ok, ok, ok."}
 {"who":"stanley","say":"I know what you can do Jim. Take those black licorice, then go get some of those red licorice, take 'em in your hand, roll 'em up real tight..."}
 {"who":"jim","say":"\"And shove it up my butt.\""}
-{"who":"stanley","say":"Dammit Jim! You stole my afternoons, now you stole my line! It's not \"shove it up your butt\" it's....I'll kill you! I'll kill you dead!"}
+{"who":"stanley","say":"Dammit Jim! You stole my afternoons, now you stole my line! It's not \"shove it up your butt\" it's... I'll kill you! I'll kill you dead!"}
 {"who":"darryl","say":"Eat it."}
 {"who":"jim","say":"I'm not gonna eat it."}
 {"who":"darryl","say":"Eat. It."}
@@ -388,7 +388,7 @@
 {"scene":40,"deleted":1}
 {"who":"jim","manner":"on the phone","say":"They hate me, Pam."}
 {"who":"pam","say":"They don't hate you."}
-{"who":"jim","say":"No, it's bad. Darryl canceled go-karting...."}
+{"who":"jim","say":"No, it's bad. Darryl canceled go-karting..."}
 {"who":"pam","say":"When were you going go-karting with Darryl?"}
 {"who":"jim","say":"It's a lunch thing."}
 {"who":"pam","say":"Alright. Just don't worry, we'll figure this out."}
@@ -407,8 +407,8 @@
 {"who":"officer-foley","say":"Uh, no."}
 {"who":"darryl","say":"You hired your actor friend to come here as a cop?"}
 {"who":"andy","say":"That is so offensive and ridiculous. I-"}
-{"who":"darryl","say":["So if I started singing \"Down By the Old Mill Stream\", you couldn't join me in a three part harmony. ",{"act":"Andy and Officer Foley shake their heads no, Darryl begins singing"}," Down by the, down by the, down by the...."]}
+{"who":"darryl","say":["So if I started singing \"Down By the Old Mill Stream\", you couldn't join me in a three part harmony. ",{"act":"Andy and Officer Foley shake their heads no, Darryl begins singing"}," Down by the, down by the, down by the..."]}
 {"who":["andy","darryl","officer-foley"],"as":"{andy}, {darryl} & {officer-foley}","manner":"singing","say":["Old mill stream. When I first met you, down by the old mill stream ",{"act":"Andy & Foley hold \"stream\""}]}
 {"who":"darryl","say":[{"act":"Low singing"}," Old, mill, stream."]}
-{"who":"andy","say":"Ho hah!....oh, shoot."}
+{"who":"andy","say":"Ho hah!... oh, shoot."}
 {"who":"darryl","say":"Mm hmm."}

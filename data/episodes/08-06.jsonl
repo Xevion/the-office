@@ -39,7 +39,7 @@
 {"who":"andy","say":"They're both Kevin. Oscar is the Sex and the City gang and Angela, if you can picture..."}
 {"who":"robert","say":"Andrew sometimes I feel like you don't know me at all."}
 {"who":"andy","say":"I would agree with that."}
-{"who":"robert","say":"Simply...end the mistakes"}
+{"who":"robert","say":"Simply...end the mistakes."}
 {"who":"andy","say":"End the mistakes, easy-"}
 {"who":"robert","say":"When I come back next week and this report shows me no mistakes, we can talk about names, all day. Our favorite names, silly made up names, normal names said in a silly voice. Wouldn't that be nice?"}
 {"who":"andy","say":"I would like that."}
@@ -77,7 +77,7 @@
 {"who":"toby","say":"Who are you seeing? That's gr..."}
 {"who":"gabe","say":"Whom I'm seeing is Val from down in the warehouse."}
 {"who":"toby","say":"Oh."}
-{"who":"gabe","say":["I'm not technically seeing her, but uh I've seen her, with the eyes and uh there was attraction. In at least one direction. So..",{"act":"holds up fist"}]}
+{"who":"gabe","say":["I'm not technically seeing her, but uh I've seen her, with the eyes and uh there was attraction. In at least one direction. So... ",{"act":"holds up fist"}]}
 {"who":"toby","say":"You know I don't have to do the paperwork unless you're actually dating."}
 {"who":"gabe","say":"Ok, but once this starts, it's going to be moving fast. It's going to be hot and heavy and I don't want a bunch of bureaucratic red tape wrapped around my jock. You know?"}
 {"who":"toby","say":"But I mean...uh have you talked to her? Is sh..."}
@@ -121,7 +121,7 @@
 {"scene":19}
 {"who":"warehouse-crew","say":"First. Second."}
 {"who":"darryl","say":"It's not a race."}
-{"who":"warehouse-crew","say":"Thirrrr....third."}
+{"who":"warehouse-crew","say":"Thirrrr... third."}
 {"who":"darryl","say":"Who knows what the belt is for?"}
 {"who":"gabe","say":"It's for protecting my ass. When you suckers lift more than you can handle. Sup, I'm Gabe. Corporate. Continue. Don't be nervous."}
 {"who":"darryl","say":"Apparently we have a visitor. Gabe, everyone."}
@@ -361,13 +361,13 @@
 {"who":"jim","say":"Well, that is... because you didn't realize that... I was left-handed."}
 {"scene":50,"deleted":3}
 {"who":"darryl","say":"What are you doing here, Gabe?"}
-{"who":"gabe","say":"Well Darryl, considering that I basically own the place, I'm just chillin' at mi casa. This is me, in repose..I suppose."}
+{"who":"gabe","say":"Well Darryl, considering that I basically own the place, I'm just chillin' at mi casa. This is me, in repose... I suppose."}
 {"scene":51,"deleted":3}
 {"who":"gabe","mode":"talking-head","say":"You know, there's this expression: Bro's before Ho's. And what that's short for is brothers before whores. Uh, I don't buy that. I would throw any brother under the bus for any whore. Woman."}
 {"scene":52,"deleted":4}
 {"who":"andy","say":"Robert, do you wanna smoke pipes during our meeting?"}
 {"who":"robert","say":"Let's wait, until we have something to smoke about."}
-{"who":"andy","say":["Yes. Of course. ",{"act":"whispers"}," Erin..",{"act":"throws pipes at Erin"}]}
+{"who":"andy","say":["Yes. Of course. ",{"act":"whispers"}," Erin... ",{"act":"throws pipes at Erin"}]}
 {"who":"dwight","say":"Hey, Andy."}
 {"who":"andy","say":"Yeah?"}
 {"who":"dwight","say":"Maybe I could sit in on this one with you? You know, that way I can cover you in case you need to urinate or you just want another opinion, or defecate..."}

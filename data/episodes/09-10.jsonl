@@ -30,7 +30,7 @@
 {"who":"worker","say":"Jim, limo's here."}
 {"who":"jim","say":"Uh, you know what, I gotta hop off because my, uh, taxi is here to take me to the meeting."}
 {"who":"pam","say":"Oh, call me later!"}
-{"who":"jim","say":"Ok"}
+{"who":"jim","say":"Ok."}
 {"who":"pam","say":"Good luck!"}
 {"who":"jim","say":"Thanks!"}
 {"who":"pam","say":"Love you."}
@@ -83,7 +83,7 @@
 {"who":"oscar","mode":"talking-head","say":"I wash my hands at least six times a day. Toilet seat covers? Yes, thank you, even when I pee. Apparently, none of that is protection enough. Not when it comes to Meredith."}
 {"scene":20}
 {"who":"phyllis","say":"What are you wearing?"}
-{"who":"dwight","say":["It's a Hazmat suit. That stands for hazardous materials men's suit wearing. If you rent more than four times a year, it just makes sense to buy. Is there anyone else here that is lice free? ",{"act":"Phyllis, Kevin, Darryl. and Nellie raise their hands"}," Excellent. Do you have your own hazmat suits?"]}
+{"who":"dwight","say":["It's a Hazmat suit. That stands for hazardous materials men's suit wearing. If you rent more than four times a year, it just makes sense to buy. Is there anyone else here that is lice free? ",{"act":"Phyllis, Kevin, Darryl, and Nellie raise their hands"}," Excellent. Do you have your own hazmat suits?"]}
 {"who":"nellie","say":"No."}
 {"who":"kevin","say":"No."}
 {"who":"dwight","say":"Renters. Ok, I'm gonna need you to gather your belongings, retreat to the warehouse, conduct your business there until the infected have been deloused. Let's get going. I'm gonna stay here and fight. If you don't hear from me by lunch, call me. I might want lunch."}
@@ -187,7 +187,7 @@
 {"who":"dwight","say":[{"act":"swings the scissors around and puts them into his pocket, putting a hole in his Hazmat suit"}," Oh God, oh no. No. No. No! No! No! No! No!"]}
 {"who":"erin","say":"Okay, it's easier with a buddy, so everybody pair up."}
 {"who":"angela","say":"Oscar, do you want to be my partner?"}
-{"who":"oscar","say":"Yeah, yeah, sure. I'd love to.."}
+{"who":"oscar","say":"Yeah, yeah, sure. I'd love to..."}
 {"who":"creed","say":"Hey, uh, mayo buddy, five dollar tip, you unclog my ears. Okay?"}
 {"who":"erin","say":"Oh, Creed, I'm so sorry. I'm...I'm already partners with Pete, right Pete?"}
 {"who":"pete","say":"Uh, yeah. We promised each other if we ever got lice, we'd buddy up. Sorry, man."}

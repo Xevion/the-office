@@ -49,13 +49,13 @@
 {"who":"michael","say":"Oh."}
 {"who":"andy","say":"I hope I get to work with you someday again."}
 {"who":"michael","say":"Me too, me too. Is this wine?"}
-{"who":"andy","say":"Ah... busted. Yes"}
+{"who":"andy","say":"Ah... busted. Yes."}
 {"who":"michael","say":"I already have wine."}
 {"who":"andy","say":"Oh."}
 {"scene":10}
 {"who":"isaac","say":[{"act":"interviewee enters office"}," Hello."]}
 {"who":"pam","say":"Hi."}
-{"who":"isaac","say":"Isaac Silby here for the interview"}
+{"who":"isaac","say":"Isaac Silby here for the interview."}
 {"who":"pam","say":"Uh, yes. Please have a seat. It'll be a few minutes."}
 {"who":"isaac","say":["Thank you. ",{"act":"to Michael"}," You interviewing too?"]}
 {"who":"michael","say":"Hmm?"}
@@ -102,7 +102,7 @@
 {"who":"michael","say":[{"act":"sighs"}," What am I going to do? Uh... ",{"act":"chuckles"},"."]}
 {"scene":21}
 {"who":"michael","say":"PSST! PSST!"}
-{"who":"jim","say":"Yeah... .you want me to come in your office? Oh."}
+{"who":"jim","say":"Yeah... you want me to come in your office? Oh."}
 {"scene":22}
 {"who":"michael","say":"Okay, oh okay, okay. Close your eyes."}
 {"who":"jim","say":"I would prefer not to."}
@@ -155,9 +155,9 @@
 {"who":"michael","say":"Can't I take some paper and just tape over it with transparent tape?"}
 {"who":"pam","say":"Yeah. Good."}
 {"who":"michael","say":"Thank you very much."}
-{"who":"pam","say":"Mmm-hmm"}
+{"who":"pam","say":"Mmm-hmm."}
 {"scene":26}
-{"who":"kelly","say":"So that is why I have to leave at 5:00 on Tuesday, it's to pick up my little sisters from school. We're really tight. We're like the Kardashians.."}
+{"who":"kelly","say":"So that is why I have to leave at 5:00 on Tuesday, it's to pick up my little sisters from school. We're really tight. We're like the Kardashians..."}
 {"who":"charles","say":"You know, you can run this stuff by Toby."}
 {"who":"kelly","say":["Yeah I don't like talking... ",{"act":"knock on door"}]}
 {"who":"charles","say":"Come in..."}
@@ -178,11 +178,11 @@
 {"who":"michael","say":"Yeah."}
 {"who":"andy","say":"In this climate?"}
 {"who":"michael","say":"Yeah. In all climates. It's going to be worldwide. And I'm looking for some talented salesmen to join me. That's where you come in."}
-{"who":"andy","say":["Ehh... ",{"act":"in accent"}," well it's a very intriguing concept, isn't it? Um... hmmm..",{"act":"makes weird noises to stall, Dwight enters"}," Michael is starting his own paper company. What do you think about that?"]}
+{"who":"andy","say":["Ehh... ",{"act":"in accent"}," well it's a very intriguing concept, isn't it? Um... hmmm... ",{"act":"makes weird noises to stall, Dwight enters"}," Michael is starting his own paper company. What do you think about that?"]}
 {"who":"dwight","say":"Your own paper company."}
-{"who":"michael","say":"Can you believe it? Well, we'll see, we'll see. It's just a, just a nugget of an idea right now so"}
+{"who":"michael","say":"Can you believe it? Well, we'll see, we'll see. It's just a, just a nugget of an idea right now so..."}
 {"who":"dwight","say":"Right..."}
-{"who":"michael","say":"Potential, lots of potential. yes."}
+{"who":"michael","say":"Potential, lots of potential. Yes."}
 {"who":"dwight","say":"What a courageous venture."}
 {"who":"michael","say":"It's... it's very courageous, very exciting. Um..."}
 {"who":"dwight","say":"Location is hard for me, with the farm and the responsibilities..."}

@@ -9,7 +9,7 @@
 {"who":"kelly","say":"The last thing that we want is any kind of drama."}
 {"who":"pam","say":"Wait. Can you back up? What's the story?"}
 {"who":"kelly","say":"We were having a beautiful weekend in the Poconos. We were making love, constantly. We saw the sunrise. Ryan was crying a lot."}
-{"who":"ryan","say":"It's not irrelevant. Details"}
+{"who":"ryan","say":"It's not irrelevant. Details."}
 {"who":"kelly","say":"And in the morning we walked by a chapel and we stopped, suddenly, and Ryan said..."}
 {"who":["ryan","kelly"],"as":"{ryan} and {kelly}","say":"I don't think I should be married to you anymore."}
 {"who":"kevin","say":"What?"}
@@ -206,7 +206,7 @@
 {"who":"pam","say":"Oh! Ok."}
 {"who":"darryl","say":"Send me one too."}
 {"who":"andy","say":"Yeah, yeah. Put me on that."}
-{"who":"phyllis","say":"C.C"}
+{"who":"phyllis","say":"C.C."}
 {"who":"kevin","say":"Ditto."}
 {"scene":17}
 {"who":"michael","say":"Hello. I would like a hot dog please. Now, I don't have any money so here is what I would like to do. I leave you here with my watch, and I come back later to pay for the hot dog."}
@@ -266,7 +266,7 @@
 {"who":"gabe","say":"Oh, come on. My rules could not possibly have been that oppressive."}
 {"who":"darryl","say":["You crushed our spirits, Gabe. Congrats. You're a big man, huh? Take a lot to destroy the creativity of a whole group of people. ",{"act":"notification tone"}," ",{"act":"laughter"}]}
 {"who":"gabe","say":"Hey..."}
-{"who":"stanley","manner":"whispering","say":"Click the \"x\""}
+{"who":"stanley","manner":"whispering","say":"Click the \"x.\""}
 {"who":"phyllis","manner":"whispering","say":"I'm clicking!"}
 {"who":"stanley","say":"In the box."}
 {"who":"phyllis","say":"I am clicking."}

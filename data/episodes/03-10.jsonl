@@ -36,7 +36,7 @@
 {"who":"pam","say":"I would like it off my desk."}
 {"who":"dwight","say":"Oh Pam. Take a chill pill."}
 {"scene":4}
-{"who":"michael","say":[{"act":"Riding a bicycle down the hallway and singing"}," Deck the halls with boughs of holly. Fa la la la la la la la la. ",{"act":"Struggling to stay on"}," 'Tis the ... ack. ",{"act":"expletive"}," Hey! ",{"act":"to Pam"}," I would like a nice slice of Christmas Pam. Side of candied Pams. And perhaps, some Pam-chops, with mint..."]}
+{"who":"michael","say":[{"act":"Riding a bicycle down the hallway and singing"}," Deck the halls with boughs of holly. Fa la la la la la la la la. ",{"act":"Struggling to stay on"}," 'Tis the... ack. ",{"act":"expletive"}," Hey! ",{"act":"to Pam"}," I would like a nice slice of Christmas Pam. Side of candied Pams. And perhaps, some Pam-chops, with mint..."]}
 {"who":"pam","say":"Can I help you, Michael?"}
 {"who":"michael","say":"I'm looking for the toy drive box."}
 {"who":"pam","say":"It's behind you."}
@@ -70,7 +70,7 @@
 {"who":"michael","say":["Turn around, turn around. Come on. ",{"act":"making a body turning gesture"}]}
 {"who":"carol","say":"Get outta here."}
 {"who":"michael","say":"No, you get outta here."}
-{"who":"andy","say":"Michael"}
+{"who":"andy","say":"Michael."}
 {"who":"michael","say":"Yes."}
 {"who":"andy","say":"If I may say. She's even prettier that you described her."}
 {"who":"dwight","say":[{"act":"standing up"}," Oh, ouch. Michael, I don't think there is anything wrong with the way you described her."]}
@@ -94,7 +94,7 @@
 {"who":"jim","mode":"talking-head","say":["It's a bold move, to Photoshop yourself into a picture with your girlfriend and her kids on a ski trip with their real father. But then again, Michael's a bold guy. ",{"act":"Towards unseen cameraman"}," Is bold the right word?"]}
 {"scene":10}
 {"who":"carol","say":"I think you're a really sweet guy."}
-{"who":"michael","say":"OK"}
+{"who":"michael","say":"OK."}
 {"who":"carol","say":["But, um, I don't know how to deal with, with this thing ",{"act":"waves Christmas card"},". And, and the proposal. And I don't think things are going to work out with us."]}
 {"who":"michael","say":["No, no no no Ok, OK, You know what, you're not thinking straight. You know what you need? You need to think this through in ",{"act":"making drum noise"}," Jamaica's largest fresh water pool."]}
 {"who":"carol","say":"What are you talking about?"}
@@ -121,7 +121,7 @@
 {"who":"jim","say":"It just feels a little bit, like..."}
 {"who":"pam","say":["No, I get it, of course. OK. ",{"act":"holds out hand for folder. Jim gives Pam back the folder."}]}
 {"scene":12}
-{"who":"jim","mode":"talking-head","say":"I feel like there's a chance for me to start over. And if I fall back into the same kind of things I used to do., then ... what am I doing?"}
+{"who":"jim","mode":"talking-head","say":"I feel like there's a chance for me to start over. And if I fall back into the same kind of things I used to do, then... what am I doing?"}
 {"scene":13}
 {"who":"michael","say":"I'd like everybody's attention. Christmas is canceled."}
 {"who":"stanley","say":"You can't cancel a holiday."}
@@ -144,7 +144,7 @@
 {"who":"michael","say":[{"act":"moves a little"}," Thanks. How did you push away the bad thoughts?"]}
 {"who":"pam","say":"Like what?"}
 {"who":"michael","say":"Like maybe, the real reason they left was because there were things they wanted you to do in bed, that were, foreign, and scary?"}
-{"who":"pam","say":"Well.. um I, I don't..."}
+{"who":"pam","say":"Well... um I, I don't..."}
 {"who":"michael","say":"And not that you didn't want to try them. Some wine may have helped. Do you know what I'm referring to?"}
 {"who":"pam","say":"I don't need to know."}
 {"who":"dwight","say":"Michael. Sorry to interrupt. Uh, It appears we're one bathrobe short."}
@@ -159,11 +159,11 @@
 {"who":"angela","say":"Phyllis, I need you to pick up green streamers at lunch."}
 {"who":"phyllis","say":"I thought you said green was whorish."}
 {"who":"angela","say":"No, orange is whorish."}
-{"who":"karen","say":["Uh, so I had a couple of ideas to make the Stamford people feel more at home. Each year we have a Christmas raffle ... ",{"act":"Phyllis and Pam nod their heads in agreement"},"."]}
+{"who":"karen","say":["Uh, so I had a couple of ideas to make the Stamford people feel more at home. Each year we have a Christmas raffle... ",{"act":"Phyllis and Pam nod their heads in agreement"},"."]}
 {"who":"angela","say":"It would never work here."}
-{"who":"karen","say":"Ok ... um, another idea was karaoke ..."}
+{"who":"karen","say":"Ok... um, another idea was karaoke..."}
 {"who":"angela","say":"No."}
-{"who":"karen","say":"A Christmas drinking game ..."}
+{"who":"karen","say":"A Christmas drinking game..."}
 {"who":"meredith","say":"Yes."}
 {"who":"angela","say":"God help you."}
 {"who":"karen","say":"What?"}
@@ -188,7 +188,7 @@
 {"who":"pam","say":"Hey, Karen. Sorry about that meeting today, that was really crazy."}
 {"who":"karen","say":"Yeah, right? I'm so glad you said that. Because, I don't know how those meetings usually go."}
 {"who":"pam","say":"Um, usually like that."}
-{"who":"karen","say":"Does anyone ever stand up to Angela or..?"}
+{"who":"karen","say":"Does anyone ever stand up to Angela or...?"}
 {"who":"pam","say":["I think one of her cats did once. She came in with scratches all over her face. ",{"act":"both laugh"}]}
 {"who":"karen","say":"Right."}
 {"who":"pam","say":"Um, I really liked your karaoke idea."}
@@ -231,7 +231,7 @@
 {"who":"andy","say":"Yeah, but I'm number three."}
 {"who":"dwight","say":["Ah, no. ",{"act":"to Pam and Karen"}," You must turn over to me all Christmas decorations and party paraphernalia immediately that will be returned to you on January fourth."]}
 {"who":"jim","say":"OK, I think I can help here."}
-{"who":"dwight","say":"Ok, good"}
+{"who":"dwight","say":"Ok, good."}
 {"who":"jim","say":"As ranking number two, I am starting a committee to determine the validity of the two committees and I am the sole member. The committee will act on this now."}
 {"who":"dwight","say":"OK, this is stupid."}
 {"who":"jim","say":["Could you please keep it down? ",{"act":"interrupted Dwight"}," I'm in session. I've determined that this committee is valid. ",{"act":"Pam and Karen cheer."}]}
@@ -254,7 +254,7 @@
 {"who":"jim","say":["OK. ",{"act":"to Ryan"}," Wow, thanks for taking all the excuses, dude."]}
 {"who":"ryan","say":["Doctor appointment, car trouble, plantar warts, granddad fought in World War II. Use your head, man. I keep mine in here. ",{"act":"Holds up blackberry."}," Look alive, Halpert. Welcome back."]}
 {"scene":26}
-{"who":"michael","mode":"talking-head","say":"Bros before hos. Why? Because your bros are always there for you. They have got your back after your ho rips your heart out for no good reason. And you were nothing but great to your ho and you told her she was the only ho for you. And that she was better than all the other hos in the world. And then ... and then suddenly she's not yo' ho no mo'."}
+{"who":"michael","mode":"talking-head","say":"Bros before hos. Why? Because your bros are always there for you. They have got your back after your ho rips your heart out for no good reason. And you were nothing but great to your ho and you told her she was the only ho for you. And that she was better than all the other hos in the world. And then... and then suddenly she's not yo' ho no mo'."}
 {"scene":27}
 {"who":"andy","say":["So she looks really hot, so I said, \"You look hotter than usual today.\" ",{"act":"to waitress"}," Thank you. Michael ",{"act":"gesturing to sit down."}," Head of the table."]}
 {"who":"dwight","say":["Get out Jim. ",{"act":"Dwight tries to sit between Andy and Jim"}," Actually, um... ",{"act":"to two other people at the table"}," Sir, I'm going to need take this chair."]}
@@ -320,8 +320,8 @@
 {"who":"andy","say":["You made her laugh. Yes! She totally digs us. ",{"act":"referring to what chef is doing"}," Watch, watch, watch, watch. ",{"act":"Onions smoke up"}," Heh, heh? What did I tell 'ya?"]}
 {"who":"michael","say":"You're right. That's good."}
 {"scene":37}
-{"who":"pam","say":"Hello everyone. We would just like to announce that our party is starting now in the break room. So... you can come by... ."}
-{"who":"angela","say":["I have a very important announcement to make... about... your paychecks. Umm... Your paychecks will be arriving as scheduled on Friday. And they will be in the correct amount that they are normally in... Please stand by for a very important announcement... refer..",{"act":"starts to leave office"}," for further regarding your paycheck! ",{"act":"runs outside"}]}
+{"who":"pam","say":"Hello everyone. We would just like to announce that our party is starting now in the break room. So... you can come by..."}
+{"who":"angela","say":["I have a very important announcement to make... about... your paychecks. Umm... Your paychecks will be arriving as scheduled on Friday. And they will be in the correct amount that they are normally in... Please stand by for a very important announcement... refer... ",{"act":"starts to leave office"}," for further regarding your paycheck! ",{"act":"runs outside"}]}
 {"scene":38}
 {"who":"angela","say":[{"act":"on cell phone to Dwight"}," I need to know if I can start the party?"]}
 {"who":"dwight","say":["Michael! Hey! Over here, Michael! ",{"act":"waves down Michael with a napkin and whistles to get attention"}]}
@@ -428,7 +428,7 @@
 {"who":"angela","say":["You can't have it ",{"act":"takes back toy"}," I don't walk into your house and steal your Hello Kitty backpack."]}
 {"who":"michael","say":"Shhh... Shut it! C'mon! Party."}
 {"who":"dwight","say":["Hey! It's Angela! ",{"act":"Angela slams door shut, but not before Kevin sneaks out"}," Hey!"]}
-{"who":"michael","say":"We're going to ..."}
+{"who":"michael","say":"We're going to..."}
 {"scene":51}
 {"who":"kevin","manner":"singing","say":"I want you to know. That I'm happy for you. I wish nothing but..."}
 {"scene":52}
@@ -446,7 +446,7 @@
 {"who":"angela","say":["I've had the worse day here ",{"act":"turns up Nutcracker music on the stereo. Sighs. Dwight reaches for and holds Angela's hand"}]}
 {"who":"karen","say":[{"act":"Karen and Pam enter"}," Dwight, you won the raffle! ",{"act":"holds out gift"}]}
 {"who":"dwight","say":"No... way! Yeah!"}
-{"who":"karen","say":["Open it! Open it ! Open it! ",{"act":"Dwight rips open present. Angela is upset and Pam notices"}]}
+{"who":"karen","say":["Open it! Open it! Open it! ",{"act":"Dwight rips open present. Angela is upset and Pam notices"}]}
 {"who":"dwight","say":"Oh."}
 {"who":"karen","say":"Do you like it?"}
 {"who":"dwight","say":"Walkie-talkies."}
@@ -489,7 +489,7 @@
 {"who":"cindy","say":"Oh."}
 {"who":"michael","say":"Oh, good. That felt good. Let's go. Party."}
 {"scene":61}
-{"who":"creed","manner":"singing","say":"Spinnin' n reelin with love. Give it the time, I might come back down. But it feels so good. My feet don't touch the ground. Wha..wha..wild. Wha..wha..wild. Well everybody knows, I'm crazy about 'ya..."}
+{"who":"creed","manner":"singing","say":"Spinnin' n reelin with love. Give it the time, I might come back down. But it feels so good. My feet don't touch the ground. Wha... wha... wild. Wha... wha... wild. Well everybody knows, I'm crazy about 'ya..."}
 {"scene":62}
 {"who":"dwight","manner":"into walkie-talkie","say":"Monkey, this is Possum. Do you copy?"}
 {"who":"angela","say":[{"act":"into another walkie-talkie"}," Copy, Possum. What's your twenty?"]}
@@ -531,7 +531,7 @@
 {"scene":67}
 {"who":"michael","mode":"talking-head","say":"I totally rebounded. Someone else shoots and I take the ball and I score. Well, I guess I didn't score and I'm not sure who's actually shooting, but, whatever. Doesn't matter. It's all good. Or as my ex might say. Domo arigato, Mr. Scott-o."}
 {"scene":68}
-{"who":"angela","say":[{"act":"singing, with Dwight holding up microphone"}," Little baby, parum pum pum pum. I am a poor boy too, parum pum pum pum. I have no gift to bring, parum pum pum pum. That's fit to give our King, parum pum pum pum.."]}
+{"who":"angela","say":[{"act":"singing, with Dwight holding up microphone"}," Little baby, parum pum pum pum. I am a poor boy too, parum pum pum pum. I have no gift to bring, parum pum pum pum. That's fit to give our King, parum pum pum pum..."]}
 {"scene":69}
 {"who":"michael","manner":"on the phone","say":"Yes, I just wanted to see if, uh you would like to come to Jamaica with me. There's this resort called Sandals. Really? OK. All right. I promise you won't be disappointed. Umm, It's all-inclusive..."}
 {"scene":70}
@@ -597,7 +597,7 @@
 {"who":"kelly","say":"Hello, Ryan."}
 {"who":"ryan","say":["Merry Christmas. ",{"act":"hands over a gift"}]}
 {"who":"kelly","say":"Oh, thank you. Do you always get presents for your ex-girlfriends?"}
-{"who":"ryan","say":"Okay, we're never technically... um is there.. Is there a problem?"}
+{"who":"ryan","say":"Okay, we're never technically... um is there... Is there a problem?"}
 {"who":"kelly","say":"Well, I didn't get you anything, because you have treated me inconsiderately, and I'm not gonna stand for that anymore."}
 {"who":"ryan","say":["Um That's... That's fair. I'm sorry. Merry Christmas. ",{"act":"Ryan starts walking away."}]}
 {"who":"kelly","say":[{"act":"running after him"}," Wait, Ryan, you're not mean. You're adorable. I'm so sorry. I got you a present, too. But then when I got to work, I didn't see anything on my desk from you, so I threw it away. And then Asuncion took the trash out, that's why I think it's in the dumpster. I'm so sorry. I'm the worst. ",{"act":"Kelly hugs Ryan"}]}

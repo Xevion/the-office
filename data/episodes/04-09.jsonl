@@ -76,7 +76,7 @@
 {"who":"michael","say":["It's actually a lot bigger than it seems. Look at this. ",{"act":"Lies down"}]}
 {"who":"jan","say":"See, he fits perfectly."}
 {"scene":7}
-{"who":"michael","say":["I finally broke down and bought myself a plasma TV. Check it out. ",{"act":"reveals a tiny TV"}," I actually hung this on the wall myself. I want to show you something . A lot of people in the room, need more space? ",{"act":"moves TV back a couple inches"}," Voila, right in the wall."]}
+{"who":"michael","say":["I finally broke down and bought myself a plasma TV. Check it out. ",{"act":"reveals a tiny TV"}," I actually hung this on the wall myself. I want to show you something. A lot of people in the room, need more space? ",{"act":"moves TV back a couple inches"}," Voila, right in the wall."]}
 {"who":"jim","say":"Wow."}
 {"who":"michael","say":"Sometimes I will just stand here and watch television for hours. I love it, I love this TV. Oh and I also built this table."}
 {"who":"jim","say":"What is that chestnut?"}
@@ -271,7 +271,7 @@
 {"who":"jim","say":"It's getting late."}
 {"who":"michael","say":"You know what guys, she'll be out of the bathroom soon."}
 {"scene":20}
-{"who":"jim","say":[{"act":"Jim and Pam head out the door and there are policemen at the door"}," Of course"]}
+{"who":"jim","say":[{"act":"Jim and Pam head out the door and there are policemen at the door"}," Of course."]}
 {"who":"dwight","say":["Get out of my way, I'll take care of this. OK.",{"act":"to police"}," Uhhh what seems to be the problem officers?"]}
 {"who":"officer","say":"Not now Dwight, We got a call about a disturbance?"}
 {"who":"michael","say":"Nope. Nope. Nothing disturbing here. Just a couple of friends having an awesome dinner party."}
@@ -286,7 +286,7 @@
 {"who":"officer","say":"Sir, do you have any other place you can stay? Maybe with one of your friends here?"}
 {"who":"dwight","say":[{"act":"puts his hand on the Officer's shoulder"}," Michael can come home with me."]}
 {"who":"michael","say":"Jim? Pam?"}
-{"who":"jim","say":"Oh... my apartment's on fire"}
+{"who":"jim","say":"Oh... my apartment's on fire."}
 {"who":"pam","manner":"whispering","say":"Flooded."}
 {"who":"jim","say":"Flooded."}
 {"who":"dwight","say":["You people. ",{"act":"to Michael"}," Come on. You're sleeping with me."]}

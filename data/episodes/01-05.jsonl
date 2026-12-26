@@ -155,7 +155,7 @@
 {"who":"dwight","say":"You sure?"}
 {"who":"michael","say":"Yes. Uh, Pam? You kind of have your foot in both camps, why don't you do the uh, jump ball OK?"}
 {"who":"roy","say":"Don't listen to him Pam. Trust me, tip it my way or you're sleeping in the car."}
-{"who":"michael","say":["Stanley! What? You gotta be kidding me! !?! ",{"act":"Roy steals the ball, and goes for a lay up"}," Oh... Here we go! ",{"act":"Lonny shoots and makes it"}," Who's on him? Somebody get him!"]}
+{"who":"michael","say":["Stanley! What? You gotta be kidding me!?! ",{"act":"Roy steals the ball, and goes for a lay up"}," Oh... Here we go! ",{"act":"Lonny shoots and makes it"}," Who's on him? Somebody get him!"]}
 {"who":"teammates","say":"Yeah!"}
 {"who":"roy","say":"That's what I'm talking about."}
 {"who":"michael","say":["Yeah, yeah, yeah. Over here, over here. ",{"act":"Jim saves the ball from going out of bounds and passes to Michael"}," Here we go. Three! ",{"act":"Shoots and misses"}," Let's go to the zone! We're going to zone!"]}
@@ -313,7 +313,7 @@
 {"who":"todd-packer","manner":"on the phone","say":"Bergerstein!"}
 {"who":"michael","say":"It's not a Jewish joke, so don't worry."}
 {"who":"todd-packer","manner":"on the phone","say":"I want my money back you greedy Hebrew. Bergerstein!"}
-{"who":"michael","say":[{"act":"clears throat"}," No, hey, hey , hey. You know what I just wanted to remind you about the game today. One 'o clock. Big game, big game."]}
+{"who":"michael","say":[{"act":"clears throat"}," No, hey, hey, hey. You know what I just wanted to remind you about the game today. One 'o clock. Big game, big game."]}
 {"who":"todd-packer","say":[{"act":"sounds sick on the phone"}," I can't make it."]}
 {"who":"michael","say":"Mmm. No, you said you could man. We're counting on ya. You know you're playing point guard."}
 {"who":"todd-packer","manner":"on the phone","say":"I... I'm not coming."}

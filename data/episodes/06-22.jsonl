@@ -115,7 +115,7 @@
 {"who":"jim","say":"That's interesting. Wow, it's a little early for ice cream, don't you think?"}
 {"who":"michael","say":"It's never too early for ice cream, Jim. But we didn't have any ice cream, so this is mayonnaise and black olives."}
 {"who":"pam","say":"Oh!..."}
-{"who":"jim","say":"Oh, my God"}
+{"who":"jim","say":"Oh, my God."}
 {"who":"michael","say":["It's comfort food, all right? ",{"act":"disgustedly"}," God."]}
 {"who":"jim","say":"You know Michael, this whole Donna thing is gonna be okay, you just... stop beating yourself up."}
 {"who":"michael","say":"I know. Well, I hope you're right. We'll see what Dwight says."}
@@ -295,7 +295,7 @@
 {"who":"michael","say":"I need to say, \"What the hell is that? What the hell is that?\""}
 {"who":"pam","say":"Okay. Look at this, look at this. Baby picture."}
 {"who":"michael","say":"No, God! No, no, oh, my God!"}
-{"who":"pam","manner":"in a baby voice","say":"Hi, Michael, hi, Michael"}
+{"who":"pam","manner":"in a baby voice","say":"Hi, Michael, hi, Michael."}
 {"who":"michael","say":[{"act":"calms down"}," Okay. Okay. Okay."]}
 {"scene":37}
 {"who":"gabe","to":"andy","say":["I talked to corporate. Turns out there have been 12 reports of faulty printers. Out of 400,000. ",{"act":"smiles"}," We've investigated. Every time it's been user error. They block the vents or something, I don't know. That's why we have the fine print. Thank you for bringing this to our attention. So I'd like to reward you for that. ",{"act":"pulls out gift card"}," That's god for five bucks at Dunkin' Donuts. Any Dunkin' Donuts. ",{"act":"Andy looks over at Darryl and Darryl motions for Andy to go to him"}]}
@@ -327,7 +327,7 @@
 {"who":"andy","say":["Higher? Okay. ",{"act":"speaking slightly higher"}," Recently certain events have come to my attention..."]}
 {"who":"darryl","say":["Higher. ",{"act":"motions with hand to go up more"}]}
 {"who":"andy","say":"Make it higher? Okay."}
-{"who":"darryl","say":"Mm-hmm"}
+{"who":"darryl","say":"Mm-hmm."}
 {"who":"andy","say":[{"act":"high-pitched"}," I have come to the conclusion that the Sabre corporation..."]}
 {"who":"darryl","say":["One more, yeah. ",{"act":"Again motions to go even higher"}]}
 {"who":"andy","say":[{"act":"higher"}," May be overlooking certain safety regulations. At the danger... ",{"act":"printer starts smoking and explodes"}," ah! ",{"act":"speaking lower"}," It's working. ",{"act":"in normal voice"}," It's... I knew it!"]}

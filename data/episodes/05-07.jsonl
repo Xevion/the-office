@@ -86,7 +86,7 @@
 {"who":"andy","say":["Oh boy. ",{"act":"follows Oscar back to coach"}]}
 {"who":"michael","say":[{"act":"whisper"}," Hey... guys, check it out. My own personal DVD player and 20 movies."]}
 {"who":"oscar","manner":"whispering","say":"Andy brought one too."}
-{"who":"andy","manner":"loudly","say":"Harry and the Hendersons"}
+{"who":"andy","manner":"loudly","say":"Harry and the Hendersons."}
 {"who":"michael","say":"Shhhh! Keep it down."}
 {"who":"oscar","say":["I made egg salad sandwiches. Do you want one? ",{"act":"holds up sandwich"}]}
 {"who":"michael","say":["Could you have picked something stinkier to bring on a plane? ",{"act":"Andy laughs"}," My God, Oscar. Really? Do you have a bag of baby poop in there too, to share with everybody? No, I will be ordering my own food, thank you very much."]}
@@ -261,7 +261,7 @@
 {"who":"jim","say":"I'm gonna grab a cup of coffee."}
 {"who":"dwight","say":"It's totally unrealistic. There are no lines in the parking lot."}
 {"scene":27}
-{"who":"andy","say":"Oscar"}
+{"who":"andy","say":"Oscar."}
 {"who":"oscar","say":"Hey."}
 {"who":"andy","say":"That was fun last night."}
 {"who":"oscar","say":"Yeah, it was."}
@@ -281,7 +281,7 @@
 {"who":"oscar","say":["Good morning, Michael. ",{"act":"Michael approaches table"}," Are you ready for the meeting?"]}
 {"who":"michael","say":"Slept like a baby."}
 {"scene":28}
-{"who":"kelly","say":"Mmmm.... mmm. This can't happen again."}
+{"who":"kelly","say":"Mmmm... mmm. This can't happen again."}
 {"who":"ryan","say":"This has to happen again. Darryl can't happen again. Look at me. Do you want me to do more push-ups?"}
 {"who":"kelly","say":"Yeah."}
 {"who":"ryan","say":"Okay. You have to break up with Darryl. I already typed out a text message for you. All you have to do is press \"send\"."}
@@ -308,7 +308,7 @@
 {"who":"oscar","say":"What is first base with Angela?"}
 {"who":"andy","say":["I get to kiss her forehead. ",{"act":"looks at Oscar"}," I had a good time hanging out this weekend."]}
 {"who":"oscar","say":"I had a good time too."}
-{"who":"andy","say":"Wingman for life. W.M.F.L"}
+{"who":"andy","say":"Wingman for life. W.M.F.L."}
 {"who":"oscar","say":"Thank you."}
 {"who":"andy","say":"You up for a chest bump?"}
 {"who":"oscar","say":"No."}
@@ -343,7 +343,7 @@
 {"who":"kevin","say":["You did it, man. ",{"act":"fist bumps Jim"}," Day one. Congrats."]}
 {"who":"jim","say":"Thanks man."}
 {"scene":35}
-{"who":"pam","say":["I'm coming back the wrong way. ",{"act":"smiles at Jim across the parking lot"}," It's not because of you. I don't like graphic design. That's it. ",{"act":"laughs"}," Stop smiling. I really didn't like it. It's just designing logos and stuff.... and I miss Scranton. But it is not because I missed you. I just really wanted to come home... and I know you said to come home the right way, but you can't tell me what to do. Got it?"]}
+{"who":"pam","say":["I'm coming back the wrong way. ",{"act":"smiles at Jim across the parking lot"}," It's not because of you. I don't like graphic design. That's it. ",{"act":"laughs"}," Stop smiling. I really didn't like it. It's just designing logos and stuff... and I miss Scranton. But it is not because I missed you. I just really wanted to come home... and I know you said to come home the right way, but you can't tell me what to do. Got it?"]}
 {"who":"jim","say":"I missed you."}
 {"who":"pam","say":["I missed you too. ",{"act":"Jim kisses her"}]}
 {"who":"dwight","say":"You're back."}

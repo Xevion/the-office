@@ -33,7 +33,7 @@
 {"who":"dwight","say":"What?"}
 {"who":"andy","say":"I think you're going to like it."}
 {"who":"dwight","say":"You can't tantalize me."}
-{"who":"andy","say":["Oooh, maybe I can. ",{"act":"slowly"}," I got an email... from corporate....that told me that..."]}
+{"who":"andy","say":["Oooh, maybe I can. ",{"act":"slowly"}," I got an email... from corporate... that told me that..."]}
 {"who":"dwight","say":["OK. ",{"act":"looks at watch and leaves"}]}
 {"who":"andy","say":["That...",{"act":"quickly"}," you got a promotion! ",{"act":"Dwight turns back"}," Right? I mean that's not the kinda thing you wanna read quietly at your desk."]}
 {"who":"dwight","say":"If you make me head of sales one more time, I swear."}
@@ -73,7 +73,7 @@
 {"who":"nate","say":"I love it too Val. It's it's really itchy, uh but to be fair my head is constantly itching so I can't really peg it on the hat."}
 {"who":"darryl","say":[{"act":"noticing all the warehouse workers wearing homemade beanies"}," Wow. It's like the nation of Islam down here."]}
 {"who":"val","say":"I like to knit, don't hate. And who's that for?"}
-{"who":"darryl","say":"Oh, this is a gift, for....my man Nate here."}
+{"who":"darryl","say":"Oh, this is a gift, for... my man Nate here."}
 {"who":"nate","say":"What?"}
 {"who":"darryl","say":"Yeah."}
 {"who":"nate","say":"Darryl, you shouldn't have."}
@@ -161,7 +161,7 @@
 {"scene":18}
 {"who":"andy","say":"Guys! Guys! Guys!"}
 {"who":"group","say":"Stop it!"}
-{"who":"andy","say":"Guys.."}
+{"who":"andy","say":"Guys..."}
 {"who":"ryan","say":"Stop. Stop it Andy."}
 {"who":"oscar","say":"...Andy."}
 {"who":"andy","say":"Dudes...the dudes who are going to Florida were picked by Dwight and me."}
@@ -177,7 +177,7 @@
 {"who":"andy","say":"No no no no."}
 {"who":"dwight","say":"Two to three hours..."}
 {"who":"andy","say":"Nope."}
-{"who":"dwight","say":"Come up with a statement in the next hour...."}
+{"who":"dwight","say":"Come up with a statement in the next hour..."}
 {"who":"andy","say":"Thirty minutes!"}
 {"who":"creed","say":"I'm out."}
 {"scene":19}
@@ -190,7 +190,7 @@
 {"who":"jim","say":["Really did ",{"act":"Text bleep"}," He responded L-O-L."]}
 {"who":"erin","say":[{"act":"laughs exaggeratedly"}]}
 {"scene":20}
-{"who":"phyllis","say":"I have a new swimsuit I need to break in...."}
+{"who":"phyllis","say":"I have a new swimsuit I need to break in..."}
 {"who":"meredith","say":"I am..."}
 {"who":"dwight","say":"I have already picked my team: Darryl, Oscar, Angela, Phyllis and Toby and that is the team that I am taking. What's that? It's not up to me? I only have influence? Well, that's all Baltzer Gladfielder had and no one eats owls for Thanksgiving."}
 {"scene":21}
@@ -220,13 +220,13 @@
 {"who":"erin","say":"I do. I really do. I think it would be a nice way to clear my head."}
 {"who":"dwight","say":"You know I don't think it's a good idea for you to clear your head any more than it has been already. I think you need a workplace where the burdens of everyday life keep you tethered to reality."}
 {"who":"erin","say":"Either or. But if you can find someone to fill in, I would love to go."}
-{"who":"andy","say":"Well it wouldn't be hard to find someone to fill in.."}
+{"who":"andy","say":"Well it wouldn't be hard to find someone to fill in..."}
 {"who":"erin","say":"Really? Oh, great. Good, ahem, good."}
 {"scene":26}
 {"who":"jim","say":"Now, is it too dark to say that Cece's having an operation?"}
 {"who":"pam","say":"I think you need to go to Florida."}
 {"who":"jim","say":"I think you're right."}
-{"who":"pam","say":"It's only for three weeks, you know with my mom and sister at the house it'll be.."}
+{"who":"pam","say":"It's only for three weeks, you know with my mom and sister at the house it'll be..."}
 {"who":"jim","say":"Total nightmare."}
 {"who":"pam","say":"I was going to say good because I'll have all the help I need?"}
 {"who":"jim","say":"Yeah, that's what I'm saying. They're incredibly helpful, you're lucky to have them. I mean with them there, you probably won't even know I'm gone."}
@@ -247,9 +247,9 @@
 {"who":"dwight","say":"Oh my god."}
 {"who":"jim","say":"Hey, quick question: Do you shower at night or in the morning? Cause I wanna shower when you're showering. Save some water."}
 {"scene":28}
-{"who":"andy","say":"OK, listen up everyone, here's who's going to Florida: Kathy.."}
+{"who":"andy","say":"OK, listen up everyone, here's who's going to Florida: Kathy..."}
 {"who":"dwight","say":"What?"}
-{"who":"andy","say":"....Stanley.."}
+{"who":"andy","say":"... Stanley..."}
 {"who":"dwight","say":"No."}
 {"who":"andy","say":"...Ryan..."}
 {"who":"dwight","say":"No!"}
@@ -282,7 +282,7 @@
 {"who":"nate","say":"Yeah, you know I, I felt really terrible that you got me these lovely gloves and I didn't get you anything..."}
 {"who":"darryl","say":"It's cool really."}
 {"who":"nate","say":["No, it's anything but cool. Now I haven't really had time to go out and buy you anything, but uh, here goes. ",{"act":"Hands Darryl pink slips of paper"}]}
-{"who":"darryl","say":"\"This coupon entitles you to one free tickle monster attack\""}
+{"who":"darryl","say":"\"This coupon entitles you to one free tickle monster attack.\""}
 {"who":"nate","say":"Yeah, they're Nate coupons. Or Nate-pons. And they're all different. Cash that one in and I will bring you a stick of gum, anytime, any place. I'll find you."}
 {"who":"darryl","say":["Thanks. ",{"act":"to Val"}," Nice flowers."]}
 {"who":"val","say":"Thanks, they're from my mom."}
@@ -297,7 +297,7 @@
 {"scene":35}
 {"who":"dwight","say":"Ok, Florida team, let's reconvene."}
 {"scene":36}
-{"who":"erin","mode":"talking-head","say":"I'm going to Florida.....and I'm not coming back."}
+{"who":"erin","mode":"talking-head","say":"I'm going to Florida... and I'm not coming back."}
 {"scene":37}
 {"who":"dwight","say":"So Sabre has set up a conference room for our use while we're at corporate."}
 {"who":"jim","say":"So, what is this special project?"}

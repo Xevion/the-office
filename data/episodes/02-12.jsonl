@@ -125,7 +125,7 @@
 {"who":"pam","say":"No."}
 {"who":"michael","say":"Pam, please? I have Country Crock."}
 {"who":"pam","say":"No."}
-{"who":"michael","say":"Uh, ow. Ryan! ... Ryaaaaan ... RYYYYAN!"}
+{"who":"michael","say":"Uh, ow. Ryan! ... Ryaaaaan... RYYYYAN!"}
 {"scene":11}
 {"who":"dwight","say":"These covers are totally indestructible."}
 {"who":"pam","say":"Really?"}
@@ -189,8 +189,8 @@
 {"who":"michael","say":"I don't think so, no."}
 {"who":"kelly","say":"Yeah, he's dancing on a piano with Robert Loggia."}
 {"who":"michael","say":["He grew into a man overnight. Rare disability, still works. ",{"act":"sigh"}," A crossword puzzle Stanley, seriously, are you learning nothing here?"]}
-{"who":"stanley","say":"Uh hmmmm... ."}
-{"who":"michael","say":"What you mean uh hmmm... ?"}
+{"who":"stanley","say":"Uh hmmmm..."}
+{"who":"michael","say":"What you mean uh hmmm...?"}
 {"who":"stanley","say":"I mean I'm learning nothing."}
 {"who":"michael","say":"Ok."}
 {"who":"billy-merchant","say":"Michael Scott, I'm looking for Michael Scott."}
@@ -198,7 +198,7 @@
 {"who":"billy-merchant","say":"Great."}
 {"who":"michael","say":"This, ladies and gentlemen, is our special guest."}
 {"who":"billy-merchant","say":"Sorry I'm late. Someone parked in the handicapped parking space."}
-{"who":"billy-merchant","say":"Hey everyone, I'm Billy Merchant, you may have seen me around here before, I'm the properties manager of this office park"}
+{"who":"billy-merchant","say":"Hey everyone, I'm Billy Merchant, you may have seen me around here before, I'm the properties manager of this office park."}
 {"who":"michael","say":"You are so brave. You are so brave."}
 {"who":"billy-merchant","say":"Thank you. Actually, I've been meaning to come by here for a long time..."}
 {"who":"michael","say":"But it's hard for you! Right? Because you're in a wheelchair."}
@@ -218,7 +218,7 @@
 {"scene":20}
 {"who":"billy-merchant","say":"So, there are just a couple things I want to remind everybody of..."}
 {"who":"michael","say":"Ok..."}
-{"who":"billy-merchant","say":["First is parking. You can't block the freight entrance with your car, even if your blinkers are on. Does anybody have any questions? ",{"act":"to Dwight, whose arms is raised"}," Yes. Yeah? yes..."]}
+{"who":"billy-merchant","say":["First is parking. You can't block the freight entrance with your car, even if your blinkers are on. Does anybody have any questions? ",{"act":"to Dwight, whose arms is raised"}," Yes. Yeah? Yes..."]}
 {"who":"pam","say":"Dwight, you have your hand up."}
 {"who":"michael","say":"Ignore him. You know what? We're not that different, you and I. When I clamped my foot into a non-stick..."}
 {"who":"billy-merchant","say":"You know what Michael?"}
@@ -270,7 +270,7 @@
 {"who":"jim","say":[{"act":"Dwight falls onto the couch"}," Stop, stop, stop, stop."]}
 {"who":"dwight","say":["Tired... ",{"act":"Jim grabs spray bottle from planter"}]}
 {"who":"jim","say":"You can't lay down."}
-{"who":"dwight","say":"Want to take a rake... ."}
+{"who":"dwight","say":"Want to take a rake..."}
 {"who":"jim","say":["Wake up. ",{"act":"sprays Dwight"}]}
 {"who":"dwight","say":"Ahh!"}
 {"who":"pam","say":"Dwight, here, let me help you Dwight."}
@@ -352,7 +352,7 @@
 {"who":"dwight","say":"Hi Michael!"}
 {"who":"michael","say":"Hi Dwight."}
 {"scene":33}
-{"who":"dwight","say":"Ahhh. Mweehaa"}
+{"who":"dwight","say":"Ahhh. Mweehaa."}
 {"who":"michael","say":"Doctor, what is more serious, a head injury or a foot injury?"}
 {"who":"doctor","say":"A head injury."}
 {"who":"michael","say":"Well, you don't have all the information. The foot has been fairly severely burned and healed quickly, very quickly, actually like suspiciously quickly."}

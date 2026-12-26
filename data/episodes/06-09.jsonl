@@ -73,7 +73,7 @@
 {"who":"jim","say":"That's it."}
 {"who":"michael","say":"Monkey pee all over you."}
 {"who":"jim","say":"That rhymes, so what have we on the docket today?"}
-{"who":"michael","say":"We have a monthly staff meeting"}
+{"who":"michael","say":"We have a monthly staff meeting."}
 {"who":"jim","say":["Alright, let's conference room it up! ",{"act":"everyone is now in the conference room"}," Here's the deal guys. There is no new information as of yet, so I suggest we all just keep working."]}
 {"scene":12}
 {"who":"jim","mode":"talking-head","say":"Sure I'm a little nervous, but doing our work will make us feel better. I only slack off when things are good."}
@@ -288,7 +288,7 @@
 {"who":"dwight","say":"I have crossbows."}
 {"who":"michael","say":"We'll put down our weaponry on the count of three, you ready?"}
 {"who":"dwight","say":"OK, I'm ready."}
-{"who":"michael","say":["One, two, three.. ",{"act":"all scream"}]}
+{"who":"michael","say":["One, two, three... ",{"act":"all scream"}]}
 {"scene":50}
 {"who":"jim","mode":"talking-head","say":"Andy revealed himself to be a double agent. At which point Dwight felt comfortable revealing that he also was double agent. And then Michael announced to everybody that - get this- he was a double agent. Oh, and it is 6:00."}
 {"scene":51}

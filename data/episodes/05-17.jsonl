@@ -6,7 +6,7 @@
 {"who":"pam","say":"I'm on the phone."}
 {"who":"michael","say":"I know you are. Knock, knock."}
 {"who":"pam","manner":"on the phone","say":"You can fax it over. Yeah, 5-7-0-5-5-5-0-1-"}
-{"who":"michael","say":[{"act":"at same time as Pam"}," 4-9-1-7-4-5-1"]}
+{"who":"michael","say":[{"act":"at same time as Pam"}," 4-9-1-7-4-5-1."]}
 {"who":"pam","say":["0-1-7-5. Thank you. Bye, bye. ",{"act":"to Michael"}," It really makes us look unprofessional."]}
 {"who":"michael","say":["They would never know it was me doing it. Here we go, Knock, knock. ",{"act":"Dwight walks over"}]}
 {"who":"pam","say":[{"act":"sighs"}," Who's there?"]}
@@ -43,7 +43,7 @@
 {"who":"dwight","say":"No way, it's the KGB."}
 {"who":"jim","say":"Ding dong."}
 {"who":"dwight","say":"I'm not answering that. You answer it."}
-{"who":"michael","say":"I'm not gonna answer it"}
+{"who":"michael","say":"I'm not gonna answer it."}
 {"who":"dwight","say":["I'm not gonna answer it, it's the KGB. ",{"act":"Jim slaps Dwight"}]}
 {"who":"jim","say":["The KGB will wait for no one! ",{"act":"Michael laughs"}]}
 {"who":"dwight","say":"It's true."}
@@ -120,7 +120,7 @@
 {"scene":11}
 {"who":"michael","mode":"talking-head","say":["My golden ticket idea? OK. Why would anyone think that this is my golden ticket idea? There is a one in 13 chance that this could be anybody's golden ticket idea. ",{"act":"sighs"}," That... ",{"act":"sighs"}]}
 {"scene":12}
-{"who":"pam","say":["Dunder Mifflin, this is Pam. Oh hi ,David. ",{"act":"Michael shakes his head to Pam"}," No, I'm sorry he's not back from the Civil Rights rally. I'll have him call you the minute he gets back from the Lincoln Memorial."]}
+{"who":"pam","say":["Dunder Mifflin, this is Pam. Oh hi, David. ",{"act":"Michael shakes his head to Pam"}," No, I'm sorry he's not back from the Civil Rights rally. I'll have him call you the minute he gets back from the Lincoln Memorial."]}
 {"scene":13}
 {"who":"pam","mode":"talking-head","say":"When Michael's skirting a phone call, he gave me a list of places to say he is. 'Stopping a fight in the parking lot. ' 'An Obama fashion show. ' Whatever... that is. Or 'trapped in an oil painting.' I'm gonna save that one."}
 {"scene":14}

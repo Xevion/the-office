@@ -63,7 +63,7 @@
 {"who":"kevin","say":"I bet you were."}
 {"who":"pam","say":"Angela?"}
 {"who":"oscar","say":[{"act":"whispers to Kevin"}," Subtle."]}
-{"who":"kevin","say":"What"}
+{"who":"kevin","say":"What?"}
 {"who":"pam","to":"angela","say":"Are you coming?"}
 {"who":"angela","say":"I can't, Sprinkles is sick."}
 {"scene":12}
@@ -163,7 +163,7 @@
 {"who":"michael","say":"Cause you know what they say in the Bible about forgiveness? Forgiveness is next to Godliness."}
 {"who":"angela","say":"No, that's not. That's next to cleanliness."}
 {"who":"michael","say":"Well, just shhhh... just just..."}
-{"who":"meredith","say":"You cracked my pelvis"}
+{"who":"meredith","say":"You cracked my pelvis."}
 {"who":"michael","say":"Look, I just... I don't understand what is preventing you from laughing this off and giving me a big hug."}
 {"who":"meredith","say":"You're not forgiven."}
 {"who":"michael","say":["Come on. ",{"act":"starts to climb onto the bed with Meredith"}]}
@@ -361,7 +361,7 @@
 {"who":"jim","say":"Yeah."}
 {"who":"michael","say":"Yep."}
 {"who":"dwight","say":"Well I don't know, on the other hand it does leave less money for bat birth control."}
-{"who":"jim","say":"Bat birth control"}
+{"who":"jim","say":"Bat birth control."}
 {"who":"dwight","say":"Wait, this money is going to bat birth control, right Michael, that's what you told me when I contributed."}
 {"who":"michael","say":"You didn't contribute very much. I was also hoping to hand the giant check to a rabies doctor. And how's that been going?"}
 {"who":"pam","say":"Not well. A doctor won't come out to collect a check for $700.00, or $500.00 if we go with the giant check."}
@@ -378,7 +378,7 @@
 {"who":"pam","say":["Michael, 5k means 5 kilometers, not 5 thousand miles. ",{"act":"knocks"}]}
 {"who":"michael","say":"Come in."}
 {"who":"pam","say":"Hey."}
-{"who":"michael","say":"Hey, hey, hey"}
+{"who":"michael","say":"Hey, hey, hey."}
 {"who":"pam","say":"Oh my God."}
 {"who":"michael","say":"What are you doing?"}
 {"who":"pam","say":"You said come in!"}
