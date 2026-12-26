@@ -42,7 +42,6 @@ export default defineNuxtConfig({
     '@nuxt/image',
     'shadcn-nuxt',
     '@nuxtjs/sitemap',
-    '@pinia/nuxt',
   ],
   image: {
     dir: 'assets/images',
