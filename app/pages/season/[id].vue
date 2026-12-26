@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Breadcrumb from '@/components/common/Breadcrumb.vue';
-import AppImage from '@/components/common/AppImage.vue';
+import EpisodeRow from '@/components/features/EpisodeRow.vue';
 import type { SeasonDetail } from '@/types';
 import { computed } from 'vue';
 
@@ -9,7 +9,7 @@ const idParam = route.params.id;
 const seasonNumber = Number(Array.isArray(idParam) ? idParam[0] : idParam);
 
 if (!Number.isInteger(seasonNumber)) {
-  throw createError({ statusCode: 404, statusMessage: 'Season not found' });
+  throw createError({ statusCode: 404, statusMessage: 'Season not found', fatal: true });
 }
 
 const { data } = await useFetch<SeasonDetail>(() => `/api/seasons/${seasonNumber}`, {
@@ -17,21 +17,28 @@ const { data } = await useFetch<SeasonDetail>(() => `/api/seasons/${seasonNumber
 });
 
 if (!data.value) {
-  throw createError({ statusCode: 404, statusMessage: 'Season not found' });
+  throw createError({ statusCode: 404, statusMessage: 'Season not found', fatal: true });
 }
 
 const season = computed(() => data.value!);
 
-useSeoMeta({
-  title: `Season ${seasonNumber} - The Office`,
+usePageMeta({
+  title: `Season ${seasonNumber}`,
   description: () =>
-    `All ${season.value.episodeCount} episodes from Season ${seasonNumber} of The Office.`,
+    `All ${season.value.episodeCount} episodes from season ${seasonNumber} of The Office (US).`,
+  image: { ref: season.value.episodes[0]!.still, shape: 'wide' },
 });
 </script>
 
 <template>
   <div>
-    <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: `Season ${seasonNumber}` }]" />
+    <Breadcrumb
+      :items="[
+        { text: 'Home', to: '/' },
+        { text: 'Episodes', to: '/episodes' },
+        { text: `Season ${seasonNumber}` },
+      ]"
+    />
     <div class="mx-auto max-w-4xl px-4 py-6">
       <p class="eyebrow">
         {{ season.episodeCount }} {{ season.episodeCount === 1 ? 'episode' : 'episodes' }}
@@ -39,30 +46,7 @@ useSeoMeta({
       <h1 class="page-title mt-1">Season {{ seasonNumber }}</h1>
 
       <div class="divide-rule border-rule mt-6 flex flex-col divide-y border-y">
-        <NuxtLink
-          v-for="episode in season.episodes"
-          :key="episode.slug"
-          :to="`/episode/${episode.slug}`"
-          class="group hover:bg-hover flex gap-4 px-2 py-4 transition-colors sm:gap-6"
-        >
-          <AppImage
-            :image="episode.still"
-            :alt="episode.title"
-            sizes="192px"
-            class="aspect-video w-28 shrink-0 self-start rounded-md sm:w-48"
-          />
-          <div class="flex min-w-0 flex-col gap-1">
-            <span class="text-ink-faint text-sm tabular-nums">
-              Episode {{ episode.episodeNumber }}
-            </span>
-            <span class="font-display text-ink group-hover:text-link text-xl">{{
-              episode.title
-            }}</span>
-            <p class="prose-read line-clamp-2 sm:line-clamp-3">
-              {{ episode.description }}
-            </p>
-          </div>
-        </NuxtLink>
+        <EpisodeRow v-for="episode in season.episodes" :key="episode.slug" :episode="episode" />
       </div>
     </div>
   </div>
