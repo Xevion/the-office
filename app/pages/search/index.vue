@@ -7,82 +7,119 @@ import SearchResult from '@/components/features/SearchResult.vue';
 import { formatCount } from '@/lib/utils';
 import type { EntityResult, QuoteSearchResult } from '@/composables/useQuoteSearch';
 
+const PAGE_SIZE = 30;
+
 const route = useRoute();
 const router = useRouter();
-const { load, search, pending, error, ready, totalQuotes } = useQuoteSearch();
+const { load, search, pending, error, ready, totalQuotes, speakerOptions } = useQuoteSearch();
 
-function queryParam(): string {
-  const value = route.query.q;
+function param(name: string): string {
+  const value = route.query[name];
   return typeof value === 'string' ? value : '';
 }
 
-const query = ref(queryParam());
+// Filled in from the URL once mounted, because the page is built without a query string.
+const query = ref('');
+const who = ref('');
+const season = ref(0);
+const limit = ref(PAGE_SIZE);
+
 const results = ref<QuoteSearchResult[]>([]);
+const total = ref(0);
+const seasonCounts = ref<Record<number, number>>({});
 const characters = ref<EntityResult[]>([]);
 const episodes = ref<EntityResult[]>([]);
 const terms = ref<string[]>([]);
-const hasSearched = ref(false);
+/** True once results on screen belong to a finished search, so refining never blanks the page. */
+const settled = ref(false);
 
-const entities = computed(() => [...characters.value, ...episodes.value]);
+const active = computed(() => query.value.trim() !== '' || who.value !== '');
+const entities = computed(() =>
+  who.value || season.value ? [] : [...characters.value, ...episodes.value],
+);
+const seasons = Array.from({ length: 9 }, (_, i) => i + 1);
 
-async function runSearch(term: string) {
-  hasSearched.value = true;
-  const response = await search(term, { limit: 30 });
+async function runSearch() {
+  if (!active.value) return;
+  const response = await search(query.value.trim(), {
+    limit: limit.value,
+    who: who.value || undefined,
+    season: season.value || undefined,
+  });
   if (response.stale) return;
   results.value = response.results;
+  total.value = response.total;
+  seasonCounts.value = response.seasonCounts;
   characters.value = response.characters;
   episodes.value = response.episodes;
   terms.value = response.terms;
+  settled.value = true;
 }
 
-const debouncedSearch = useDebounceFn(runSearch, 250);
+const searchSoon = useDebounceFn(runSearch, 250);
 
-watch(query, (value) => {
-  const trimmed = value.trim();
-  if (queryParam() !== trimmed) {
-    void router.replace({ query: { ...route.query, q: trimmed || undefined } });
-  }
-  if (!trimmed) {
-    results.value = [];
-    characters.value = [];
-    episodes.value = [];
-    hasSearched.value = false;
+function syncUrl() {
+  const next = {
+    q: query.value.trim() || undefined,
+    who: who.value || undefined,
+    season: season.value ? String(season.value) : undefined,
+  };
+  if (
+    next.q === route.query.q &&
+    next.who === route.query.who &&
+    next.season === route.query.season
+  )
     return;
-  }
-  void debouncedSearch(trimmed);
+  void router.replace({ query: next });
+}
+
+watch(query, () => {
+  limit.value = PAGE_SIZE;
+  syncUrl();
+  if (!active.value) settled.value = false;
+  void searchSoon();
 });
 
-watch(
-  () => route.query.q,
-  () => {
-    const fromRoute = queryParam();
-    if (fromRoute !== query.value) query.value = fromRoute;
-  },
-);
+watch([who, season], () => {
+  limit.value = PAGE_SIZE;
+  syncUrl();
+  if (!active.value) settled.value = false;
+  void runSearch();
+});
 
-function onEnter() {
-  const trimmed = query.value.trim();
-  if (trimmed) void runSearch(trimmed);
+function readUrl() {
+  if (param('q') !== query.value.trim()) query.value = param('q');
+  who.value = param('who');
+  season.value = Number(param('season')) || 0;
+}
+
+watch(() => route.query, readUrl);
+
+function showMore() {
+  limit.value += PAGE_SIZE;
+  void runSearch();
 }
 
 onMounted(() => {
-  void load();
-  const trimmed = query.value.trim();
-  if (trimmed) void runSearch(trimmed);
+  readUrl();
+  void load().then(runSearch);
 });
 
-const showEmptyPrompt = computed(() => !hasSearched.value && query.value.trim() === '');
-const showNoResults = computed(
-  () =>
-    hasSearched.value &&
-    query.value.trim() !== '' &&
-    results.value.length === 0 &&
-    entities.value.length === 0,
+const speakerName = computed(
+  () => speakerOptions.value.find(({ slug }) => slug === who.value)?.name ?? who.value,
 );
+const noResults = computed(() => {
+  const wanted = [
+    query.value.trim() && `"${query.value.trim()}"`,
+    who.value && `by ${speakerName.value}`,
+    season.value && `in season ${season.value}`,
+  ];
+  return `No quotes match ${wanted.filter(Boolean).join(' ')}.`;
+});
 
-useSeoMeta({
-  title: 'Search - The Office',
-  description: 'Search every quote from The Office.',
+usePageMeta({
+  title: 'Search',
+  description: 'Search every quote from The Office (US) by words, speaker and season.',
 });
 </script>
 
@@ -95,27 +132,60 @@ useSeoMeta({
       <input
         v-model="query"
         type="search"
+        aria-label="Search quotes"
         placeholder="Search quotes..."
         class="border-rule focus:border-link focus:ring-link mt-4 w-full rounded-lg border px-4 py-3 text-base focus:ring-1 focus:outline-none"
-        @keydown.enter="onEnter"
+        @keydown.enter="runSearch"
       />
 
-      <div v-if="showEmptyPrompt" class="text-ink-muted mt-12 text-center">
-        <p v-if="ready">Search across {{ formatCount(totalQuotes) }} quotes from every episode.</p>
-        <p v-else>Search quotes from every episode of The Office.</p>
+      <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-3 text-sm">
+        <select
+          v-model="who"
+          aria-label="Speaker"
+          class="border-rule bg-surface text-ink focus:border-link focus:ring-link rounded-lg border px-3 py-2 focus:ring-1 focus:outline-none"
+        >
+          <option value="">Anyone</option>
+          <option v-if="who && !ready" :value="who">{{ who }}</option>
+          <option v-for="option in speakerOptions" :key="option.slug" :value="option.slug">
+            {{ option.name }}
+          </option>
+        </select>
+
+        <fieldset class="flex flex-wrap items-center gap-1">
+          <legend class="sr-only">Season</legend>
+          <label v-for="number in [0, ...seasons]" :key="number" class="season-chip">
+            <input v-model="season" type="radio" name="season" :value="number" class="sr-only" />
+            <template v-if="number === 0">All seasons</template>
+            <template v-else>
+              <span class="sr-only">Season</span>{{ number }}
+              <span v-if="settled && active" class="text-xs opacity-75">
+                {{ formatCount(seasonCounts[number] ?? 0) }}
+              </span>
+            </template>
+          </label>
+        </fieldset>
       </div>
 
-      <div v-else-if="pending" class="text-ink-muted mt-8 text-center text-sm">Searching...</div>
+      <div v-if="!active" class="text-ink-muted mt-12 text-center">
+        <p v-if="ready">
+          Search across {{ formatCount(totalQuotes) }} quotes, or pick a speaker to read everything
+          they say.
+        </p>
+        <p v-else>Search quotes from every episode of The Office.</p>
+      </div>
 
       <div v-else-if="error" class="text-rose mt-8 text-center text-sm">
         {{ error }}
       </div>
 
-      <div v-else-if="showNoResults" class="text-ink-muted mt-8 text-center text-sm">
-        No quotes match "{{ query }}".
-      </div>
+      <div v-else-if="!settled" class="text-ink-muted mt-8 text-center text-sm">Searching...</div>
 
-      <div v-else class="mt-6 space-y-6">
+      <div
+        v-else
+        class="mt-6 space-y-6 transition-opacity"
+        :class="{ 'opacity-60': pending }"
+        :aria-busy="pending"
+      >
         <div v-if="entities.length > 0" class="grid gap-2 sm:grid-cols-2">
           <NuxtLink
             v-for="entity in entities"
@@ -130,9 +200,12 @@ useSeoMeta({
           </NuxtLink>
         </div>
 
-        <div v-if="results.length > 0">
-          <p class="text-ink-muted mb-3 text-sm">
-            {{ formatCount(results.length) }} {{ results.length === 1 ? 'quote' : 'quotes' }}
+        <div>
+          <p class="text-ink-muted mb-3 text-sm" role="status">
+            <template v-if="total === 0">{{ noResults }}</template>
+            <template v-else>
+              {{ formatCount(total) }} {{ total === 1 ? 'quote' : 'quotes' }}
+            </template>
           </p>
           <div class="space-y-3">
             <SearchResult
@@ -142,8 +215,40 @@ useSeoMeta({
               :terms="terms"
             />
           </div>
+          <button
+            v-if="results.length < total"
+            type="button"
+            class="border-rule bg-surface text-ink hover:border-link mt-4 w-full cursor-pointer rounded-lg border px-4 py-3 text-sm transition-colors"
+            @click="showMore"
+          >
+            Show more ({{ formatCount(total - results.length) }} left)
+          </button>
         </div>
       </div>
     </div>
   </div>
 </template>
+
+<style scoped>
+.season-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.375rem;
+  color: var(--sc-muted);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.season-chip:hover {
+  background: var(--sc-hover);
+  color: var(--sc-ink);
+}
+.season-chip:has(input:checked) {
+  background: var(--sc-link-soft);
+  color: var(--sc-link);
+}
+.season-chip:has(input:focus-visible) {
+  outline: 2px solid var(--sc-link);
+}
+</style>

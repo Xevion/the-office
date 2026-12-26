@@ -1,9 +1,13 @@
 import { computed, readonly, ref } from 'vue';
 import type { Encoder, Index } from 'flexsearch';
+import { countBySeason, decodeIds, filterBySeason } from '@/lib/searchFilters';
+import type { EpisodeRange } from '@/lib/searchFilters';
 import { formatCount } from '@/lib/utils';
 
 export interface ContextLine {
   speaker: string;
+  /** The speaker's hand-picked hue, when they have one. */
+  color?: string;
   text: string;
 }
 
@@ -16,6 +20,7 @@ export interface QuoteSearchResult {
   sceneIndex: number;
   quoteIndex: number;
   speaker: string;
+  color?: string;
   text: string;
   href: string;
   /** Rough minutes into the episode, estimated from the line's position and dialogue density. */
@@ -34,6 +39,10 @@ export interface EntityResult {
 
 export interface QuoteSearchResponse {
   results: QuoteSearchResult[];
+  /** Matches after every filter, of which `results` is the first page. */
+  total: number;
+  /** Matches per season, ignoring the season filter itself. */
+  seasonCounts: Record<number, number>;
   characters: EntityResult[];
   episodes: EntityResult[];
   /** Encoded query terms, the only form that can be compared against encoded quote tokens. */
@@ -44,10 +53,18 @@ export interface QuoteSearchResponse {
 
 export interface QuoteSearchOptions {
   limit?: number;
+  /** Character slug; on its own, with an empty query, lists everything they say. */
+  who?: string;
+  season?: number;
+}
+
+export interface SpeakerOption {
+  slug: string;
+  name: string;
 }
 
 type EpisodeTuple = [string, string, number, number, number];
-type CharacterTuple = [string, string, number];
+type CharacterTuple = [string, string, number, string | null];
 type DocTuple = [number, number, number, number, string];
 
 interface Manifest {
@@ -72,7 +89,9 @@ interface FuzzyArtifact {
 }
 
 const DEFAULT_LIMIT = 25;
-const MAX_LIMIT = 100;
+const MAX_LIMIT = 1000;
+/** Cap on loose matches, where any one word of the query is enough. */
+const SUGGEST_LIMIT = 100;
 const CONTEXT_LINES = 2;
 /** Rough series-wide dialogue pace, used to turn a line's index into an estimated timestamp. */
 const AVG_EPISODE_MINUTES = 22;
@@ -80,6 +99,19 @@ const AVG_EPISODE_MINUTES = 22;
 const manifest = ref<Manifest | null>(null);
 const ready = computed(() => manifest.value !== null);
 const totalQuotes = computed(() => manifest.value?.quotes ?? 0);
+const speakerOptions = computed<SpeakerOption[]>(() =>
+  (manifest.value?.characters ?? [])
+    .map(([slug, name]) => ({ slug, name }))
+    .sort((a, b) => a.name.localeCompare(b.name)),
+);
+const colorByName = computed(
+  () =>
+    new Map(
+      (manifest.value?.characters ?? []).flatMap(([, name, , color]) =>
+        color ? [[name, color] as const] : [],
+      ),
+    ),
+);
 
 let base = '/';
 let manifestPromise: Promise<Manifest> | null = null;
@@ -89,6 +121,7 @@ const loadedShards = new Set<number>();
 const shardPromises = new Map<number, Promise<void>>();
 const docBlocks = new Map<number, DocTuple[]>();
 const docPromises = new Map<number, Promise<DocTuple[]>>();
+const speakerIds = new Map<string, Promise<number[]>>();
 let fuzzy: FuzzyArtifact | null = null;
 let fuzzyPromise: Promise<FuzzyArtifact> | null = null;
 
@@ -169,6 +202,22 @@ async function loadDocBlock(loaded: Manifest, block: number): Promise<DocTuple[]
       },
     );
     docPromises.set(block, promise);
+  }
+  return promise;
+}
+
+/** Ids of every line a character speaks; empty for a slug the index does not know. */
+async function loadSpeakerIds(loaded: Manifest, slug: string): Promise<number[]> {
+  if (!loaded.characters.some(([known]) => known === slug)) return [];
+  let promise = speakerIds.get(slug);
+  if (!promise) {
+    promise = fetchJson<number[]>(buildAsset(loaded, `w/${slug}.json`), `w/${slug}.json`)
+      .then(decodeIds)
+      .catch((cause: unknown) => {
+        speakerIds.delete(slug);
+        throw cause;
+      });
+    speakerIds.set(slug, promise);
   }
   return promise;
 }
@@ -265,19 +314,18 @@ async function ensureShards(loaded: Manifest, terms: string[]): Promise<void> {
   if (wanted.size > 0) await Promise.all([...wanted].map((shard) => loadShard(loaded, shard)));
 }
 
-let episodeBaseIds: number[] | null = null;
+let episodeRanges: EpisodeRange[] | null = null;
 
-/** Global id of each episode's first quote; quotes are indexed in episode order. */
-function episodeBases(loaded: Manifest): number[] {
-  if (episodeBaseIds) return episodeBaseIds;
-  const bases = new Array<number>(loaded.episodes.length);
-  let running = 0;
-  for (let i = 0; i < loaded.episodes.length; i += 1) {
-    bases[i] = running;
-    running += loaded.episodes[i]![4];
-  }
-  episodeBaseIds = bases;
-  return bases;
+/** The quote ids each episode covers; quotes are indexed in episode order. */
+function rangesOf(loaded: Manifest): EpisodeRange[] {
+  if (episodeRanges) return episodeRanges;
+  let start = 0;
+  episodeRanges = loaded.episodes.map(([, , season, , count]) => {
+    const range = { season, start, end: start + count };
+    start = range.end;
+    return range;
+  });
+  return episodeRanges;
 }
 
 const ENTITY_LIMIT = 3;
@@ -343,37 +391,57 @@ function matchEntities(
   return { characters, episodes };
 }
 
-async function runSearch(query: string, limit: number): Promise<QuoteSearchResponse> {
-  const loaded = await loadManifest();
-  const entities = matchEntities(loaded, query);
-  const empty = { results: [], ...entities, terms: [] as string[], stale: false };
-  if (!encoder || !index) return empty;
-
+/** Every quote id matching the text, best first, with the terms that produced the match. */
+async function matchText(
+  loaded: Manifest,
+  query: string,
+): Promise<{ ids: number[]; terms: string[] }> {
+  if (!encoder || !index) return { ids: [], terms: [] };
   const terms = [...new Set(encoder.encode(query))].filter(Boolean);
-  if (terms.length === 0) return empty;
+  if (terms.length === 0) return { ids: [], terms };
+
+  const attempt = (text: string, words: number): number[] => {
+    const exact = index!.search(text, { limit: loaded.quotes }) as number[];
+    if (exact.length > 0 || words < 2) return exact;
+    return index!.search(text, { limit: SUGGEST_LIMIT, suggest: true }) as number[];
+  };
 
   await ensureShards(loaded, terms);
-  let effectiveTerms = terms;
-  let ids = index.search(query, { limit }) as number[];
-  if (ids.length === 0 && terms.length > 1) {
-    ids = index.search(query, { limit, suggest: true }) as number[];
-  }
+  const ids = attempt(query, terms.length);
+  if (ids.length > 0) return { ids, terms };
 
-  if (ids.length === 0) {
-    const corrected = await correctTerms(loaded, terms);
-    if (corrected) {
-      await ensureShards(loaded, corrected);
-      const retry = corrected.join(' ');
-      ids = index.search(retry, { limit }) as number[];
-      if (ids.length === 0 && corrected.length > 1) {
-        ids = index.search(retry, { limit, suggest: true }) as number[];
-      }
-      if (ids.length > 0) effectiveTerms = corrected;
+  const corrected = await correctTerms(loaded, terms);
+  if (!corrected) return { ids, terms };
+  await ensureShards(loaded, corrected);
+  const retried = attempt(corrected.join(' '), corrected.length);
+  return retried.length > 0 ? { ids: retried, terms: corrected } : { ids, terms };
+}
+
+async function runSearch(
+  query: string,
+  { limit, who, season }: QuoteSearchOptions & { limit: number },
+): Promise<QuoteSearchResponse> {
+  const loaded = await loadManifest();
+  const entities = matchEntities(loaded, query);
+  const ranges = rangesOf(loaded);
+
+  const hasText = query.trim().length > 0;
+  const text = hasText ? await matchText(loaded, query) : { ids: [], terms: [] };
+  let matches = text.ids;
+  if (who) {
+    const spoken = await loadSpeakerIds(loaded, who);
+    if (hasText) {
+      const allowed = new Set(spoken);
+      matches = matches.filter((id) => allowed.has(id));
+    } else {
+      matches = spoken;
     }
   }
-  if (ids.length === 0) return { ...empty, ...entities, terms: effectiveTerms };
+  const seasonCounts = countBySeason(matches, ranges);
+  if (season) matches = filterBySeason(matches, ranges, season);
+  const total = matches.length;
+  const ids = matches.slice(0, limit);
 
-  const bases = episodeBases(loaded);
   const quotesPerMinute = loaded.quotes / (loaded.episodes.length * AVG_EPISODE_MINUTES);
 
   const blocks = new Set<number>();
@@ -403,7 +471,8 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
       if (!neighbor) break;
       const [nEpisodeIndex, nSceneIndex, , nSpeakerIndex, nText] = neighbor;
       if (nEpisodeIndex !== episodeIndex || nSceneIndex !== sceneIndex) break;
-      lines.push({ speaker: loaded.speakers[nSpeakerIndex] ?? '', text: nText });
+      const speaker = loaded.speakers[nSpeakerIndex] ?? '';
+      lines.push({ speaker, color: colorByName.value.get(speaker), text: nText });
     }
     return lines;
   };
@@ -414,7 +483,8 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
     const [episodeIndex, sceneIndex, quoteIndex, speakerIndex, text] = doc;
     const episode = loaded.episodes[episodeIndex];
     if (!episode) return [];
-    const minutesIn = Math.round((id - bases[episodeIndex]!) / quotesPerMinute);
+    const minutesIn = Math.round((id - ranges[episodeIndex]!.start) / quotesPerMinute);
+    const speaker = loaded.speakers[speakerIndex] ?? '';
     return [
       {
         id,
@@ -424,7 +494,8 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
         episodeNumber: episode[3],
         sceneIndex,
         quoteIndex,
-        speaker: loaded.speakers[speakerIndex] ?? '',
+        speaker,
+        color: colorByName.value.get(speaker),
         text,
         minutesIn,
         href: `/episode/${episode[0]}#q-${sceneIndex}-${quoteIndex}`,
@@ -434,11 +505,13 @@ async function runSearch(query: string, limit: number): Promise<QuoteSearchRespo
     ];
   });
 
-  return { results, ...entities, terms: effectiveTerms, stale: false };
+  return { results, total, seasonCounts, ...entities, terms: text.terms, stale: false };
 }
 
 const EMPTY: QuoteSearchResponse = {
   results: [],
+  total: 0,
+  seasonCounts: {},
   characters: [],
   episodes: [],
   terms: [],
@@ -470,13 +543,13 @@ export function useQuoteSearch() {
     query: string,
     options: QuoteSearchOptions = {},
   ): Promise<QuoteSearchResponse> {
-    if (import.meta.server || query.trim().length === 0) return EMPTY;
+    if (import.meta.server || (query.trim().length === 0 && !options.who)) return EMPTY;
     const limit = Math.min(Math.max(options.limit ?? DEFAULT_LIMIT, 1), MAX_LIMIT);
     const token = (latest += 1);
     pending.value = true;
     error.value = null;
     try {
-      const response = await runSearch(query, limit);
+      const response = await runSearch(query, { ...options, limit });
       if (token !== latest) return { ...EMPTY, stale: true };
       return response;
     } catch (cause) {
@@ -493,6 +566,7 @@ export function useQuoteSearch() {
     pending: readonly(pending),
     error: readonly(error),
     totalQuotes,
+    speakerOptions,
     load,
     search,
   };

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { encodeSearchTerms } from '@/composables/useQuoteSearch';
+import SpeakerName from '@/components/features/SpeakerName.vue';
 import QuotePosition from '@/components/features/QuotePosition.vue';
 import type { QuoteSearchResult } from '@/composables/useQuoteSearch';
 
@@ -40,11 +41,11 @@ const segments = computed<TextSegment[]>(() => {
   >
     <div class="font-read grid gap-x-5 gap-y-1 sm:grid-cols-[8.5rem_1fr]">
       <template v-for="(line, index) in result.before" :key="`b-${index}`">
-        <span class="text-ink-faint font-sans text-sm sm:text-right">{{ line.speaker }}</span>
+        <SpeakerName :line="line" class="text-sm sm:text-right" />
         <span class="text-ink-faint text-sm">{{ line.text }}</span>
       </template>
 
-      <span class="text-ink font-sans font-semibold sm:text-right">{{ result.speaker }}</span>
+      <SpeakerName :line="result" class="font-semibold sm:text-right" />
       <span class="text-ink">
         <template v-for="(segment, index) in segments" :key="index">
           <mark v-if="segment.matched" class="bg-mark rounded-sm px-0.5 text-inherit">{{
@@ -55,7 +56,7 @@ const segments = computed<TextSegment[]>(() => {
       </span>
 
       <template v-for="(line, index) in result.after" :key="`a-${index}`">
-        <span class="text-ink-faint font-sans text-sm sm:text-right">{{ line.speaker }}</span>
+        <SpeakerName :line="line" class="text-sm sm:text-right" />
         <span class="text-ink-faint text-sm">{{ line.text }}</span>
       </template>
     </div>

@@ -12,12 +12,13 @@ import { dirname, join, resolve } from 'node:path';
 import { Charset, Encoder, Index } from 'flexsearch';
 // Relative imports: nuxt.config.ts loads this under jiti, before the @/ alias resolves.
 import type { Quote } from '../../app/types';
+import { encodeIds } from '../../app/lib/searchFilters';
 import { loadOffice } from './office';
 import { defaultDataDir } from './office/load';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 9;
+export const SEARCH_FORMAT = 10;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -33,8 +34,8 @@ export interface SearchIndexConfig {
 /** `[slug, title, seasonNumber, episodeNumber, quoteCount]` */
 export type SearchEpisodeTuple = [string, string, number, number, number];
 
-/** `[slug, name, appearances]`, so a name query can resolve to a character page. */
-export type SearchCharacterTuple = [string, string, number];
+/** `[slug, name, appearances, color]`, for name matches, speaker filters and name colors. */
+export type SearchCharacterTuple = [string, string, number, string | null];
 
 export interface SearchManifest {
   format: number;
@@ -224,6 +225,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   const docs: SearchDocTuple[] = [];
   const speakers: string[] = [];
   const speakerIds = new Map<string, number>();
+  const idsBySlug = new Map<string, number[]>();
 
   for (const item of office.episodes()) {
     const view = office.episode(`${pad2(item.seasonNumber)}-${pad2(item.episodeNumber)}`)!;
@@ -238,6 +240,12 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
           speakerIds.set(speaker, speakerId);
         }
         const text = quote.manner ? `[${quote.manner}] ${quote.text}` : quote.text;
+        const slugs = quote.isAnnotated ? Object.keys(quote.characters) : [quote.character];
+        for (const slug of slugs) {
+          const ids = idsBySlug.get(slug);
+          if (ids) ids.push(docs.length);
+          else idsBySlug.set(slug, [docs.length]);
+        }
         index.add(docs.length, text);
         docs.push([episodeIndex, sceneIndex, quoteIndex, speakerId, text]);
         count += 1;
@@ -287,8 +295,14 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   const characters: SearchCharacterTuple[] = office
     .characters()
-    .map((c) => [c.slug, c.name, c.appearances] as SearchCharacterTuple)
+    .map((c): SearchCharacterTuple => [c.slug, c.name, c.appearances, c.color])
     .sort((a, b) => b[2] - a[2]);
+
+  let speakerBytes = 0;
+  for (const [slug] of characters) {
+    const ids = idsBySlug.get(slug) ?? [];
+    speakerBytes += writeJson(join(buildDir, 'w', `${slug}.json`), encodeIds(ids));
+  }
 
   const manifest: SearchManifest = {
     format: SEARCH_FORMAT,
@@ -309,8 +323,8 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   return {
     outDir,
-    files: 2 + TERM_SHARDS + docBlocks,
-    totalBytes: manifestBytes + termShardBytes + docBlockBytes + fuzzyBytes,
+    files: 2 + TERM_SHARDS + docBlocks + characters.length,
+    totalBytes: manifestBytes + termShardBytes + docBlockBytes + fuzzyBytes + speakerBytes,
     manifestBytes,
     termShardBytes,
     docBlockBytes,
