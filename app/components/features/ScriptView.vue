@@ -2,7 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { VideoIcon } from '@lucide/vue';
 import DynamicSpeaker from '@/components/features/DynamicSpeaker.vue';
-import { isLongQuote, toParagraphs } from '@/lib/paragraphs';
+import { toParagraphs } from '@/lib/paragraphs';
 import type { Segment } from '@/lib/paragraphs';
 import type { Scene } from '@/types';
 
@@ -42,8 +42,6 @@ interface LineItem {
   interview: boolean;
   /** First line of a talking head, which carries the marker for the run. */
   interviewStart: boolean;
-  /** A long quote that is the only one in its scene, set apart from dialogue. */
-  speech: boolean;
 }
 
 interface DirectionItem {
@@ -82,7 +80,6 @@ const items = computed<Item[]>(() => {
         quotes.every((quote) => quote.mode === 'talking-head'),
     });
     let inInterview = false;
-    const alone = quotes.length === 1;
     scene.entries.forEach((quote, quoteIndex) => {
       if ('direction' in quote) {
         list.push({
@@ -116,7 +113,6 @@ const items = computed<Item[]>(() => {
         len: quote.text.length,
         interview,
         interviewStart,
-        speech: alone && isLongQuote(quote.text),
       });
     });
   });
@@ -209,7 +205,7 @@ async function onCopy(event: MouseEvent) {
         v-else
         :id="item.id"
         class="sc-line group"
-        :class="{ highlighted: item.id === highlightId, speech: item.speech }"
+        :class="{ highlighted: item.id === highlightId }"
         data-line
         :data-who="item.who"
         :data-len="item.len"
@@ -411,7 +407,7 @@ a.sc-name:hover {
   color: var(--sc-ink);
 }
 .sc-body p + p {
-  margin-top: 0.4rem;
+  margin-top: 0.55rem;
 }
 .sc-bar {
   position: absolute;
@@ -421,24 +417,6 @@ a.sc-name:hover {
   opacity: 0.55;
 }
 
-.sc-line.speech {
-  grid-template-columns: 1fr auto;
-  padding-block: 0.6rem;
-  padding-left: calc(var(--sc-speaker-w) + 1.9rem);
-}
-.sc-line.speech .sc-rail {
-  grid-column: 1 / -1;
-  padding: 0 0 0.3rem;
-  text-align: left;
-}
-.sc-line.speech .sc-body {
-  max-width: 34rem;
-  font-size: 1.08rem;
-  line-height: 1.7;
-}
-.sc-line.speech .sc-body p + p {
-  margin-top: 0.8rem;
-}
 .sc-to {
   margin-right: 0.6em;
   font-family: var(--sc-label);
@@ -491,8 +469,7 @@ a.sc-name:hover {
     grid-column: 1 / -1;
     text-align: left;
   }
-  .sc-direction,
-  .sc-line.speech {
+  .sc-direction {
     padding-left: 0.5rem;
   }
   .sc-interview {
