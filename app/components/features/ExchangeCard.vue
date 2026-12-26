@@ -96,19 +96,11 @@ onMounted(() => {
   prepareNext();
 });
 
-/** First names for the cast, whose slugs are their first names; others stay whole. */
-function shortName(slug: string, name: string): string {
-  const first = name.split(' ')[0]!;
-  return first.toLowerCase() === slug ? first : name;
-}
-
 function speakerOf(quote: Quote) {
-  const characters = quote.isAnnotated ? quote.characters : { [quote.character]: quote.speaker };
+  if (quote.isAnnotated) return { speaker: quote.speaker, characters: quote.characters };
   return {
-    speaker: quote.isAnnotated ? quote.speaker : `{${quote.character}}`,
-    characters: Object.fromEntries(
-      Object.entries(characters).map(([slug, name]) => [slug, shortName(slug, name)]),
-    ),
+    speaker: `{${quote.character}}`,
+    characters: { [quote.character]: quote.speaker },
   };
 }
 

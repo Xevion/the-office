@@ -28,6 +28,7 @@ import type {
 } from './schema';
 import { toImageRef } from './images';
 import type { ImageMetaFile } from './images';
+import { buildLabels } from './labels';
 import type { RawEpisode, RawOffice } from './load';
 
 export function slugify(text: string): string {
@@ -433,7 +434,10 @@ export function createCharacterView(raw: RawOffice, slug: string): CharacterView
 export interface EpisodeView {
   meta(): SeasonEpisode;
   quoteCount(): number;
+  /** Scenes with speakers under their short script labels. */
   scenes(): Scene[];
+  /** Scenes with speakers under their full names, for lines read out of context. */
+  fullNameScenes(): Scene[];
   appearances(): CharacterAppearances;
   speakerIndex(): Record<string, string>;
   detail(): EpisodeDetail;
@@ -451,7 +455,12 @@ export function createEpisodeView(
 ): EpisodeView {
   const meta = memo(() => toSeasonEpisode(raw.images, episode));
   const quoteCount = memo(() => episodeQuoteCount(episode));
-  const scenes = memo(() => buildScenes({ ...raw.speakers, ...raw.characters }, episode.records));
+  const scenes = memo(() =>
+    buildScenes(buildLabels(raw.speakers, raw.characters), episode.records),
+  );
+  const fullNameScenes = memo(() =>
+    buildScenes({ ...raw.speakers, ...raw.characters }, episode.records),
+  );
   const appearances = memo(() => episodeAppearances(raw.characters, episode));
   const speakerIndex = memo(() => buildSpeakerIndex(raw.characters, episode));
   const colors = memo(() => buildColorIndex(raw.characters, episode));
@@ -471,5 +480,5 @@ export function createEpisodeView(
     colors: colors(),
   }));
 
-  return { meta, quoteCount, scenes, appearances, speakerIndex, detail };
+  return { meta, quoteCount, scenes, fullNameScenes, appearances, speakerIndex, detail };
 }

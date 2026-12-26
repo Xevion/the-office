@@ -39,6 +39,10 @@ describe('speaker artifacts', () => {
     expect(together).toBe(true);
   });
 
+  it('names speakers in full, unlike the scripts', () => {
+    expect(manifest.speakers[docAt(idsOf('hide')[0]!)[3]]).toBe('Hidetoshi Hasegawa');
+  });
+
   it('narrows and counts matches by season', () => {
     let start = 0;
     const ranges = manifest.episodes.map(([, , season, , count]): EpisodeRange => {

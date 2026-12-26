@@ -167,7 +167,7 @@ describe('legacy-DTO adapter', () => {
     expect(quote.isAnnotated).toBe(false);
     if (quote.isAnnotated) return;
     expect(quote.character).toBe('michael');
-    expect(quote.speaker).toBe('Michael Scott');
+    expect(quote.speaker).toBe('Michael');
     expect(quote.manner).toBe('on the phone');
     expect(quote.text).toBe(
       "Yes, I'd like to speak to your office manager, please. Yes, hello. This is Michael Scott. I am the Regional Manager of Dunder Mifflin Paper Products. Just wanted to talk to you manager-a-manger.",

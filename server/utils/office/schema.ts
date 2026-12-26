@@ -15,6 +15,8 @@ export const characterProfileSchema = z
     type: characterTypeSchema,
     actor: z.string().min(1).optional(),
     full_name: z.string().optional(),
+    /** Label in scripts, where the default would be unclear or is not what they go by. */
+    short_name: z.string().min(1).optional(),
     role: z.string().optional(),
     aliases: z.array(z.string()).optional(),
     summary: z.string().optional(),

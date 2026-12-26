@@ -233,7 +233,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     const view = office.episode(`${pad2(item.seasonNumber)}-${pad2(item.episodeNumber)}`)!;
     const episodeIndex = episodes.length;
     let count = 0;
-    view.scenes().forEach((scene, sceneIndex) => {
+    view.fullNameScenes().forEach((scene, sceneIndex) => {
       scene.entries.forEach((quote, quoteIndex) => {
         if ('direction' in quote) return;
         const speaker = resolveSpeaker(quote);

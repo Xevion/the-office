@@ -51,7 +51,7 @@ const credits = computed(() => {
 
 const hasCharacters = computed(() => Object.keys(episode.value?.characters ?? {}).length > 0);
 
-/** Width the speaker column needs for most lines, ignoring outlier multi-speaker annotations. */
+/** Width the speaker column needs for nearly every line, so only rare long labels wrap. */
 const speakerWidth = computed(() => {
   const current = episode.value;
   if (!current) return null;
@@ -67,8 +67,8 @@ const speakerWidth = computed(() => {
   }
   if (lengths.length === 0) return null;
   lengths.sort((a, b) => a - b);
-  const percentile = lengths[Math.floor(lengths.length * 0.85)] ?? lengths[lengths.length - 1]!;
-  return `${Math.min(Math.max(percentile + 1, 6), 14)}ch`;
+  const percentile = lengths[Math.floor(lengths.length * 0.97)] ?? lengths[lengths.length - 1]!;
+  return `${Math.min(Math.max(percentile + 1, 8), 14)}ch`;
 });
 
 usePageMeta({

@@ -55,6 +55,12 @@ describe('loading rejects broken data', () => {
     expect(() => loadFixture(records)).toThrow(message);
   });
 
+  it('rejects two people labelled alike in one episode', () => {
+    const speakers = 'other-jim = { name = "Jim", type = "background" }';
+    const records = [{ scene: 1 }, { who: 'jim', say: 'Hi.' }, { who: 'other-jim', say: 'Hi.' }];
+    expect(() => loadFixture(records, speakers)).toThrow(/"jim" and "other-jim".*"Jim"/);
+  });
+
   it('rejects a slug declared both as a character and as a minor speaker', () => {
     const speakers = 'jim = { name = "Jim", type = "background" }';
     expect(() => loadFixture([{ scene: 1 }, { who: 'jim', say: 'Hi.' }], speakers)).toThrow(

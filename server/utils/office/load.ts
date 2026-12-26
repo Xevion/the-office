@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path';
 import { parse as parseToml } from 'smol-toml';
 import { readImageMeta } from './images';
 import type { ImageMetaFile } from './images';
+import { buildLabels, labelClash } from './labels';
 import {
   charactersFileSchema,
   episodesFileSchema,
@@ -142,6 +143,12 @@ export function loadOfficeData(dataDir: string): RawOffice {
   const episodes: RawEpisode[] = Object.entries(episodesFile)
     .map(([key, meta]) => ({ key, meta, records: readEpisodeJsonl(dataDir, key, known) }))
     .sort((a, b) => a.meta.season - b.meta.season || a.meta.number - b.meta.number);
+
+  const labels = buildLabels(speakers, characters);
+  for (const { key, records } of episodes) {
+    const clash = labelClash(labels, records);
+    if (clash) throw new Error(`Invalid ${key}.jsonl: ${clash}`);
+  }
 
   return { dataDir, images: readImageMeta(dirname(dataDir)), characters, speakers, episodes };
 }

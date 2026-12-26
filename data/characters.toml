@@ -164,6 +164,7 @@ focus = { x = 0.68, y = 0.5 }
 
 [charles]
 name = "Charles Miner"
+short_name = "Charles"
 type = "recurring"
 actor = "Idris Elba"
 summary = "Charles Miner is the new Northeast Region Vice President who takes over Ryan Howard's corporate position after the fourth season. His stern, no-nonsense management style clashes with Michael's, and he cancels Michael's fifteenth-anniversary party and disbands the Party Planning Committee, prompting Michael to quit and start the Michael Scott Paper Company. He is fired once David Wallace buys out Michael's new company and reinstates him as Scranton's manager."
@@ -184,6 +185,7 @@ focus = { x = 0.48, y = 0.5 }
 
 [clark]
 name = "Clark Green"
+short_name = "Clark"
 type = "recurring"
 actor = "Clark Duke"
 summary = "Clark Green joins the Scranton branch as a customer service representative alongside Pete Miller in the show's final season. His close resemblance to Dwight earns him the nickname \"Dwight Jr.,\" and Dwight eventually promotes him to junior salesman after failing to find anyone else qualified for the job."
@@ -246,6 +248,7 @@ focus = { x = 0.73, y = 0.5 }
 
 [david-wallace]
 name = "David Wallace"
+short_name = "David Wallace"
 type = "main"
 actor = "Andy Buckley"
 summary = "David Wallace is the chief financial officer of Dunder Mifflin and later becomes CEO after purchasing the company from Sabre. He is generally a fair and reasonable executive who genuinely likes Michael, even after firing him during a round of corporate downsizing. After a failed business venture leaves him broke, he rebounds by co-founding a successful company and eventually buys Dunder Mifflin outright."
@@ -435,6 +438,7 @@ focus = { x = 0.68, y = 0.5 }
 
 [helene]
 name = "Helene Beesly"
+short_name = "Helene Beesly"
 type = "main"
 actor = "Linda Purl"
 summary = "Helene Beesly is Pam's mother, who appears periodically throughout the series. Her relationship with Pam grows strained after Helene begins dating Michael following an encounter at Pam and Jim's wedding, an arrangement that makes for considerable awkwardness in the office."
@@ -452,6 +456,7 @@ summary = "Here Comes Treble is Andy Bernard's old Cornell University a cappella
 
 [hide]
 name = "Hidetoshi Hasegawa"
+short_name = "Hide"
 type = "recurring"
 actor = "Hidetoshi Imura"
 summary = "Hidetoshi Hasegawa, known as Hide, is a warehouse worker at the Dunder Mifflin Scranton warehouse, hired by Darryl after arriving in America with no money or English. A former heart surgeon in Japan, he fled the country after a Yakuza boss died during one of his operations. Hide briefly quits after winning the office lottery pool, then returns to the warehouse after losing his winnings on a failed energy-drink investment."
@@ -721,6 +726,7 @@ focus = { x = 0.5, y = 0.3 }
 
 [mose]
 name = "Mose Schrute"
+short_name = "Mose"
 type = "recurring"
 actor = "Michael Schur"
 summary = "Mose Schrute is Dwight's reclusive cousin who lives and works with him on Schrute Farms, raising beets and running the farm's bed-and-breakfast operation. Raised in isolation with strict, quasi-Amish customs, Mose is deeply unfamiliar with the outside world and is considered Dwight's best friend."
@@ -751,6 +757,7 @@ focus = { x = 0.9, y = 0.5 }
 
 [nate]
 name = "Nate Nickerson"
+short_name = "Nate"
 type = "recurring"
 actor = "Mark Proksch"
 summary = "Nate Nickerson is a warehouse worker introduced when Dwight hires him from a group of day laborers to remove a hornet's nest from the parking lot. He later joins the Dunder Mifflin warehouse staff full-time and becomes a loyal, if not especially sharp, sidekick to Dwight, eventually interviewing for the junior salesman position in the final season."
@@ -804,6 +811,7 @@ focus = { x = 0.5, y = 0.1 }
 
 [pete]
 name = "Pete Miller"
+short_name = "Pete"
 type = "recurring"
 actor = "Jake Lacy"
 summary = "Pete Miller is a customer service representative hired at the Scranton branch in the later seasons, alongside Clark Green. Good-natured and easygoing, his resemblance to a young Jim earns him the nickname \"New Jim\" from his coworkers. He grows close to Erin, and the two eventually get together after her breakup with Andy."
@@ -902,6 +910,7 @@ focus = { x = 0.55, y = 0.5 }
 
 [roy]
 name = "Roy Anderson"
+short_name = "Roy"
 type = "recurring"
 actor = "David Denman"
 summary = "Roy Anderson works in the Dunder Mifflin Scranton warehouse and is Pam's fiancé during the show's early seasons. Blue-collar, loud, and largely unaware of Pam's growing unhappiness, he neglects their relationship until she finally calls off their long engagement. Roy later struggles to move on, briefly clashing with Jim before eventually finding his own way forward."
@@ -923,6 +932,7 @@ focus = { x = 0.5, y = 0.1 }
 
 [senator-lipton]
 name = "Rob Lipton"
+short_name = "Senator Lipton"
 type = "recurring"
 actor = "Jack Coleman"
 summary = "Robert \"Rob\" Lipton is a Pennsylvania state senator who becomes romantically involved with Angela, marrying her after her split from Dwight. He is later revealed to be having a secret affair with Oscar, and eventually comes out as gay publicly during Dwight and Angela's wedding, ending both relationships. Dwight is later revealed to be the biological father of Angela's baby, Philip, not the Senator."
@@ -1000,6 +1010,7 @@ src = "/characters/toby.webp"
 
 [todd-packer]
 name = "Todd Packer"
+short_name = "Packer"
 type = "main"
 actor = "David Koechner"
 summary = "Todd Packer is a traveling salesman for Dunder Mifflin and Michael's self-proclaimed best friend, known for his crude, offensive sense of humor. Most of the office finds him obnoxious and dreads his visits, but Michael is usually the only one laughing at his jokes. He later returns looking for a desk job in Scranton, a stint that briefly displaces Dwight from his own desk."
@@ -1061,6 +1072,7 @@ focus = { x = 0.84, y = 0.5 }
 
 [val]
 name = "Val Johnson"
+short_name = "Val"
 type = "recurring"
 actor = "Ameenah Kaplan"
 summary = "Hired after the old warehouse crew quits, Val is the warehouse foreman and has a relationship with Darryl after she breaks up with her initial boyfriend, Brandon."
