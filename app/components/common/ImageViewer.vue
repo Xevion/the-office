@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, ref } from 'vue';
-import { XIcon } from 'lucide-vue-next';
+import { XIcon } from '@lucide/vue';
 import type { ImageRef } from '@/types';
 
 // The link and the teleported dialog are two roots, so attributes need a target.

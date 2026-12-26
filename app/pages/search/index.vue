@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from 'vue';
 import { useDebounceFn } from '@vueuse/core';
-import { FilmIcon, UserIcon } from 'lucide-vue-next';
+import { FilmIcon, UserIcon } from '@lucide/vue';
 import Breadcrumb from '@/components/common/Breadcrumb.vue';
 import SearchResult from '@/components/features/SearchResult.vue';
 import { formatCount } from '@/lib/utils';

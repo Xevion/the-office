@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { FilmIcon, Loader2Icon, MessageSquareIcon, UserIcon } from 'lucide-vue-next';
+import { FilmIcon, Loader2Icon, MessageSquareIcon, UserIcon } from '@lucide/vue';
 import { buildSnippet } from '@/lib/snippet';
 import QuotePosition from '@/components/features/QuotePosition.vue';
 import type { EntityResult, QuoteSearchResult } from '@/composables/useQuoteSearch';

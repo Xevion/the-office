@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue';
 import { onKeyStroke, useDebounceFn } from '@vueuse/core';
-import { SearchIcon, XIcon } from 'lucide-vue-next';
+import { SearchIcon, XIcon } from '@lucide/vue';
 import SearchDropdown from '@/components/features/SearchDropdown.vue';
 import type { EntityResult, QuoteSearchResult } from '@/composables/useQuoteSearch';
 

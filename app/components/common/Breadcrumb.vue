@@ -1,37 +1,27 @@
 <script setup lang="ts">
-import {
-  Breadcrumb,
-  BreadcrumbList,
-  BreadcrumbItem,
-  BreadcrumbLink,
-  BreadcrumbSeparator,
-} from '@/components/ui/breadcrumb';
-import type { HTMLAttributes } from 'vue';
-import { computed } from 'vue';
+import { ChevronRightIcon } from '@lucide/vue';
 
-const lastIndex = computed(() => props.items.length - 1);
-
-const props = defineProps<
-  {
-    items: { text: string; to?: string }[];
-  } & { class?: HTMLAttributes['class'] }
->();
+defineProps<{ items: { text: string; to?: string }[] }>();
 </script>
 
 <template>
-  <Breadcrumb :class="cn('bg-sunken w-full px-4 py-3', props.class)">
-    <BreadcrumbList>
+  <nav aria-label="Breadcrumb" class="bg-sunken w-full px-4 py-3">
+    <ol class="text-ink-muted flex flex-wrap items-center gap-1.5 text-sm break-words sm:gap-2.5">
       <template v-for="(item, index) in items" :key="item.text">
-        <BreadcrumbSeparator v-if="index !== 0" />
-        <BreadcrumbItem>
-          <BreadcrumbLink class="text-ink-muted" as-child>
-            <NuxtLink v-if="index !== lastIndex" :to="item.to">
-              {{ item.text }}
-            </NuxtLink>
-            <span v-else>{{ item.text }}</span>
-          </BreadcrumbLink>
-        </BreadcrumbItem>
+        <li v-if="index !== 0" aria-hidden="true">
+          <ChevronRightIcon class="size-3.5" />
+        </li>
+        <li>
+          <NuxtLink
+            v-if="index !== items.length - 1"
+            :to="item.to"
+            class="hover:text-ink transition-colors"
+          >
+            {{ item.text }}
+          </NuxtLink>
+          <span v-else aria-current="page">{{ item.text }}</span>
+        </li>
       </template>
-    </BreadcrumbList>
-  </Breadcrumb>
+    </ol>
+  </nav>
 </template>

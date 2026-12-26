@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { ClockIcon } from 'lucide-vue-next';
+import { ClockIcon } from '@lucide/vue';
 
 const props = defineProps<{ minutes: number }>();
 

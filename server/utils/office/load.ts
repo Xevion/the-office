@@ -40,7 +40,7 @@ function readCharactersFile(dataDir: string): CharactersFile {
   try {
     return charactersFileSchema.parse(parsed);
   } catch (error) {
-    throw new Error(`Invalid ${path}: ${(error as Error).message}`);
+    throw new Error(`Invalid ${path}: ${(error as Error).message}`, { cause: error });
   }
 }
 
@@ -50,7 +50,7 @@ function readEpisodesFile(dataDir: string): EpisodesFile {
   try {
     return episodesFileSchema.parse(parsed);
   } catch (error) {
-    throw new Error(`Invalid ${path}: ${(error as Error).message}`);
+    throw new Error(`Invalid ${path}: ${(error as Error).message}`, { cause: error });
   }
 }
 
@@ -65,7 +65,9 @@ function readEpisodeJsonl(dataDir: string, key: string): JsonlRecord[] {
     try {
       records.push(parseJsonlLine(line));
     } catch (error) {
-      throw new Error(`Invalid ${fileName}:${index + 1}: ${(error as Error).message}`);
+      throw new Error(`Invalid ${fileName}:${index + 1}: ${(error as Error).message}`, {
+        cause: error,
+      });
     }
   });
   return records;

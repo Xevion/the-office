@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue';
-import { ShuffleIcon } from 'lucide-vue-next';
+import { ShuffleIcon } from '@lucide/vue';
 import DynamicSpeaker from '@/components/features/DynamicSpeaker.vue';
 import type { Exchange, Quote } from '@/types';
 

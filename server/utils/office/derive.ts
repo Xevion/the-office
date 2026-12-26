@@ -28,7 +28,6 @@ import { toImageRef } from './images';
 import type { ImageMetaFile } from './images';
 import type { RawEpisode, RawOffice } from './load';
 
-/** Kept in sync with slugify() in app/lib/utils.ts. */
 export function slugify(text: string): string {
   return text
     .toLowerCase()
@@ -394,14 +393,12 @@ export function createCharacterView(raw: RawOffice, slug: string): CharacterView
     return list.length > 0 ? toEpisodeListItem(list[list.length - 1]!) : null;
   });
 
-  const detail = memo(
-    (): CharacterDetail => ({
-      character: profile(),
-      episodes: episodeAppearanceList(),
-      seasonEpisodeCounts: seasonEpisodeCounts(raw.episodes),
-      companions: findCompanions(raw, slug),
-    }),
-  );
+  const detail = memo((): CharacterDetail => ({
+    character: profile(),
+    episodes: episodeAppearanceList(),
+    seasonEpisodeCounts: seasonEpisodeCounts(raw.episodes),
+    companions: findCompanions(raw, slug),
+  }));
 
   return {
     profile,
@@ -440,15 +437,13 @@ export function createEpisodeView(
   const speakerIndex = memo(() => buildSpeakerIndex(raw.characters, episode));
   const colors = memo(() => buildColorIndex(raw.characters, episode));
 
-  const detail = memo(
-    (): EpisodeDetail => ({
-      episode: { ...meta(), characters: appearances(), scenes: scenes() },
-      previous: toNeighbor(neighbors.previous),
-      next: toNeighbor(neighbors.next),
-      speakerIndex: speakerIndex(),
-      colors: colors(),
-    }),
-  );
+  const detail = memo((): EpisodeDetail => ({
+    episode: { ...meta(), characters: appearances(), scenes: scenes() },
+    previous: toNeighbor(neighbors.previous),
+    next: toNeighbor(neighbors.next),
+    speakerIndex: speakerIndex(),
+    colors: colors(),
+  }));
 
   return { meta, quoteCount, scenes, appearances, speakerIndex, detail };
 }

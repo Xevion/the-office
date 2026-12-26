@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
-import { SearchIcon } from 'lucide-vue-next';
+import { SearchIcon } from '@lucide/vue';
 import AppImage from '@/components/common/AppImage.vue';
 import CharacterPortrait from '@/components/features/CharacterPortrait.vue';
 import ExchangeCard from '@/components/features/ExchangeCard.vue';

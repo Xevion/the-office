@@ -140,14 +140,12 @@ export function loadOffice(dataDir: string = defaultDataDir()): Office {
     return { seasonNumber, episodeCount: seasonEpisodes.length, episodes: seasonEpisodes };
   }
 
-  const stats = memo(
-    (): SiteStats => ({
-      seasons: seasons().length,
-      episodes: raw.episodes.length,
-      quotes: raw.episodes.reduce((total, ep) => total + episodeQuoteCount(ep), 0),
-      characters: characters().length,
-    }),
-  );
+  const stats = memo((): SiteStats => ({
+    seasons: seasons().length,
+    episodes: raw.episodes.length,
+    quotes: raw.episodes.reduce((total, ep) => total + episodeQuoteCount(ep), 0),
+    characters: characters().length,
+  }));
 
   const exchanges = (count: number) => pickExchanges(raw.episodes.map(episodeView), count);
 

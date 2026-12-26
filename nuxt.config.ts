@@ -18,6 +18,8 @@ export default defineNuxtConfig({
   ],
   app: {
     head: { htmlAttrs: { lang: 'en' } },
+    // A stacking context for the app, so dialogs teleported to the body stay above the header.
+    rootAttrs: { class: 'isolate' },
   },
   routeRules: {
     '/seasons': { redirect: '/episodes' },
@@ -35,25 +37,21 @@ export default defineNuxtConfig({
       await ensureImageMeta(process.cwd());
       ensureQuoteSearchIndex(process.cwd());
     },
+    // Nuxt Image also publishes its source folder, whose subfolders would shadow page URLs.
+    'nitro:init': (nitro) => {
+      nitro.options.publicAssets = nitro.options.publicAssets.filter(
+        ({ dir }) => !dir.endsWith('assets/images'),
+      );
+    },
   },
   vite: {
     plugins: [tailwindcss()],
   },
-  modules: [
-    '@nuxt/test-utils',
-    '@nuxt/ui',
-    '@nuxt/eslint',
-    '@nuxt/image',
-    'shadcn-nuxt',
-    '@nuxtjs/sitemap',
-  ],
+  modules: ['@nuxtjs/color-mode', '@nuxt/eslint', '@nuxt/image', '@nuxtjs/sitemap'],
+  colorMode: { classSuffix: '', disableTransition: true },
   image: {
     dir: 'assets/images',
     quality: 75,
-  },
-  shadcn: {
-    prefix: '',
-    componentDir: './app/components/ui',
   },
   typescript: {
     typeCheck: true,

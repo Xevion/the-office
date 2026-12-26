@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
-import { SearchIcon } from 'lucide-vue-next';
+import { SearchIcon } from '@lucide/vue';
 import type { NuxtError } from '#app';
 import Footer from '@/components/layout/Footer.vue';
 import SiteHeader from '@/components/layout/SiteHeader.vue';

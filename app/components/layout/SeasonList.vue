@@ -1,13 +1,7 @@
 <script setup lang="ts">
 import SeasonListItem from '@/components/layout/SeasonListItem.vue';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/components/ui/accordion';
 import { useEpisodesBySeason } from '@/composables/useEpisodesBySeason';
-import { cn } from '@/lib/utils';
+import { ChevronDownIcon } from '@lucide/vue';
 import { computed, nextTick, onMounted, ref, watch } from 'vue';
 
 const route = useRoute();
@@ -28,12 +22,12 @@ const activeSeasonNumber = computed(() => {
   return episode?.seasonNumber ?? null;
 });
 
-const openSeason = ref<string | undefined>(undefined);
+const openSeason = ref<number | null>(null);
 
 watch(
   activeSeasonNumber,
   (seasonNumber) => {
-    if (seasonNumber !== null) openSeason.value = `season-${seasonNumber}`;
+    if (seasonNumber !== null) openSeason.value = seasonNumber;
   },
   { immediate: true },
 );
@@ -51,55 +45,104 @@ function revealActive() {
   panel.scrollTop += row.top - view.top - view.height / 3;
 }
 
-// Waits out the accordion's opening animation, which moves the rows.
-const ACCORDION_MS = 250;
+// Waits out the opening animation, which moves the rows.
+const OPEN_MS = 250;
 function revealAfterOpen() {
-  void nextTick(() => setTimeout(revealActive, ACCORDION_MS));
+  void nextTick(() => setTimeout(revealActive, OPEN_MS));
 }
 onMounted(revealAfterOpen);
 watch(() => route.path, revealAfterOpen);
+
+function toggle(seasonNumber: number) {
+  openSeason.value = openSeason.value === seasonNumber ? null : seasonNumber;
+}
+
+/** Up, Down, Home and End move between season headings. */
+function moveFocus(event: KeyboardEvent) {
+  const headings = [...(root.value?.querySelectorAll<HTMLElement>('h3 button') ?? [])];
+  const at = headings.indexOf(event.currentTarget as HTMLElement);
+  const count = headings.length;
+  const next = { ArrowDown: at + 1, ArrowUp: at - 1 + count, Home: 0, End: count - 1 }[event.key];
+  if (next === undefined) return;
+  event.preventDefault();
+  headings[next % count]?.focus();
+}
 </script>
 
 <template>
   <nav ref="root" aria-labelledby="sidebar-seasons">
     <h2 id="sidebar-seasons" class="eyebrow px-3 pb-2">Seasons</h2>
-    <Accordion v-model="openSeason" type="single" collapsible class="font-display">
-      <AccordionItem
-        v-for="season in seasons"
-        :key="season.seasonNumber"
-        :value="`season-${season.seasonNumber}`"
-        class="border-b-0"
-      >
-        <AccordionTrigger
-          :class="
-            cn(
-              'hover:bg-hover cursor-pointer items-center gap-2 rounded-md px-3 py-2 text-base hover:no-underline',
-              activeSeasonNumber === season.seasonNumber ? 'text-link' : 'text-ink',
-            )
-          "
+    <div v-for="season in seasons" :key="season.seasonNumber" class="font-display">
+      <h3>
+        <button
+          :id="`sidebar-season-${season.seasonNumber}`"
+          type="button"
+          :aria-expanded="openSeason === season.seasonNumber"
+          :aria-controls="`sidebar-episodes-${season.seasonNumber}`"
+          class="hover:bg-hover focus-visible:ring-link flex w-full cursor-pointer items-center gap-2 rounded-md px-3 py-2 text-left text-base font-medium outline-none focus-visible:ring-2 focus-visible:ring-inset"
+          :class="activeSeasonNumber === season.seasonNumber ? 'text-link' : 'text-ink'"
+          @click="toggle(season.seasonNumber)"
+          @keydown="moveFocus"
         >
           <span class="flex-1">Season {{ season.seasonNumber }}</span>
           <span class="text-ink-muted font-sans text-xs tabular-nums">
             {{ season.episodes.length }}
             <span class="sr-only">episodes</span>
           </span>
-        </AccordionTrigger>
-        <AccordionContent class="border-rule mt-1 mb-3 ml-4 border-l pb-0">
-          <NuxtLink
-            :to="`/season/${season.seasonNumber}`"
-            class="season-row font-sans"
-            :aria-current="currentSeasonPage === season.seasonNumber ? 'page' : undefined"
-            :class="{ active: currentSeasonPage === season.seasonNumber }"
-          >
-            Season overview
-          </NuxtLink>
-          <SeasonListItem
-            v-for="episode in season.episodes"
-            :key="episode.slug"
-            :episode="episode"
+          <ChevronDownIcon
+            class="text-ink-muted size-4 shrink-0 transition-transform duration-200"
+            :class="{ 'rotate-180': openSeason === season.seasonNumber }"
           />
-        </AccordionContent>
-      </AccordionItem>
-    </Accordion>
+        </button>
+      </h3>
+      <Transition name="fold">
+        <div
+          v-if="openSeason === season.seasonNumber"
+          :id="`sidebar-episodes-${season.seasonNumber}`"
+          role="region"
+          :aria-labelledby="`sidebar-season-${season.seasonNumber}`"
+          class="fold"
+        >
+          <div class="min-h-0 overflow-hidden text-sm">
+            <div class="border-rule mt-1 mb-3 ml-4 border-l">
+              <NuxtLink
+                :to="`/season/${season.seasonNumber}`"
+                class="season-row font-sans"
+                :aria-current="currentSeasonPage === season.seasonNumber ? 'page' : undefined"
+                :class="{ active: currentSeasonPage === season.seasonNumber }"
+              >
+                Season overview
+              </NuxtLink>
+              <SeasonListItem
+                v-for="episode in season.episodes"
+                :key="episode.slug"
+                :episode="episode"
+              />
+            </div>
+          </div>
+        </div>
+      </Transition>
+    </div>
   </nav>
 </template>
+
+<style scoped>
+.fold {
+  display: grid;
+  grid-template-rows: 1fr;
+}
+.fold-enter-active,
+.fold-leave-active {
+  transition: grid-template-rows 0.2s ease-out;
+}
+.fold-enter-from,
+.fold-leave-to {
+  grid-template-rows: 0fr;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fold-enter-active,
+  .fold-leave-active {
+    transition: none;
+  }
+}
+</style>

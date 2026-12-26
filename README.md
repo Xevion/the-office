@@ -6,7 +6,6 @@ A static site for browsing episode scripts and quotes from NBC's "The Office".
 
 - [Nuxt 4](https://nuxt.com/) (Vue 3, `<script setup lang="ts">`)
 - Tailwind CSS v4
-- [@nuxt/ui](https://ui.nuxt.com/) and shadcn-vue components
 - [FlexSearch](https://github.com/nextapps-de/flexsearch) for client-side quote search
 - Built and deployed as a fully static site via `nuxt generate`
 
