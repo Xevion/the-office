@@ -341,17 +341,28 @@ function isShortExchange(scene: Scene, quotes: Quote[]): boolean {
   if (new Set(quotes.map((quote) => quote.speaker)).size < 2) return false;
   const lengths = quotes.map((quote) => quote.text.length);
   const total = lengths.reduce((sum, length) => sum + length, 0);
-  return total >= 140 && total <= 420 && Math.max(...lengths) <= 180;
+  return total >= 140 && total <= 340 && Math.max(...lengths) <= 180;
+}
+
+function speakerSlugs(quotes: Quote[]): string[] {
+  return quotes.flatMap((quote) =>
+    quote.isAnnotated ? Object.keys(quote.characters) : [quote.character],
+  );
 }
 
 /** `count` short scenes, evenly spaced through the show so every season is represented. */
 export function pickExchanges(episodes: EpisodeView[], count: number): Exchange[] {
   const all = episodes.flatMap((view) => {
-    const { slug, title, seasonNumber, episodeNumber } = view.meta();
+    const { slug, title, seasonNumber, episodeNumber, still } = view.meta();
     const episode = { slug, title, seasonNumber, episodeNumber };
     return view.scenes().flatMap((scene, sceneIndex) => {
       const quotes = scene.entries.filter(isQuote);
-      return isShortExchange(scene, quotes) ? [{ episode, sceneIndex, quotes }] : [];
+      if (!isShortExchange(scene, quotes)) return [];
+      const pages = view.speakerIndex();
+      const speakerIndex = Object.fromEntries(
+        speakerSlugs(quotes).flatMap((slug) => (pages[slug] ? [[slug, pages[slug]]] : [])),
+      );
+      return [{ episode, still, sceneIndex, quotes, speakerIndex }];
     });
   });
   if (all.length <= count) return all;

@@ -294,8 +294,16 @@ describe('exchanges', () => {
     }
   });
 
-  it('points at the scene it was taken from', () => {
-    for (const { episode, sceneIndex, quotes } of exchanges) {
+  it('links only speakers who have a character page', () => {
+    const linked = exchanges.flatMap((e) => Object.keys(e.speakerIndex));
+    expect(linked).toContain('michael');
+    for (const slug of linked) expect(office.character(slug)).toBeDefined();
+  });
+
+  it('points at the scene and episode still it was taken from', () => {
+    for (const { episode, still, sceneIndex, quotes } of exchanges) {
+      const { episodes } = office.season(episode.seasonNumber)!;
+      expect(still).toEqual(episodes.find(({ slug }) => slug === episode.slug)!.still);
       expect(office.episodeBySlug(episode.slug)!.scenes()[sceneIndex]!.entries).toEqual(quotes);
     }
   });

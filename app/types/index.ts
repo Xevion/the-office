@@ -155,9 +155,12 @@ export interface CharacterDetail {
 /** A short whole scene, small enough to quote on its own. */
 export interface Exchange {
   episode: EpisodeListItem;
+  still: ImageRef;
   /** 0-based, matching the `#q-{scene}-{quote}` anchors on the episode page. */
   sceneIndex: number;
   quotes: Quote[];
+  /** Speakers with a page of their own, slug -> name. */
+  speakerIndex: Record<string, string>;
 }
 
 export interface HomeData {
