@@ -43,6 +43,8 @@ export interface QuoteSearchResponse {
   total: number;
   /** Matches per season, ignoring the season filter itself. */
   seasonCounts: Record<number, number>;
+  /** Matches per `cast` slug, ignoring the speaker filter itself; empty unless asked for. */
+  speakerCounts: Record<string, number>;
   characters: EntityResult[];
   episodes: EntityResult[];
   /** Encoded query terms, the only form that can be compared against encoded quote tokens. */
@@ -56,15 +58,21 @@ export interface QuoteSearchOptions {
   /** Character slug; on its own, with an empty query, lists everything they say. */
   who?: string;
   season?: number;
+  /** Also count matches for each of the `cast`. */
+  countSpeakers?: boolean;
 }
 
 export interface SpeakerOption {
   slug: string;
   name: string;
+  /** Short name used in scripts, often just the first name. */
+  label: string;
+  lines: number;
+  color?: string;
 }
 
 type EpisodeTuple = [string, string, number, number, number];
-type CharacterTuple = [string, string, number, string | null];
+type CharacterTuple = [string, string, number, string | null, string];
 type DocTuple = [number, number, number, number, string];
 
 interface Manifest {
@@ -92,7 +100,9 @@ const DEFAULT_LIMIT = 25;
 const MAX_LIMIT = 1000;
 /** Cap on loose matches, where any one word of the query is enough. */
 const SUGGEST_LIMIT = 100;
-const CONTEXT_LINES = 2;
+const CONTEXT_LINES = 1;
+/** The biggest parts, offered as one-tap filters. */
+const CAST_SIZE = 12;
 /** Rough series-wide dialogue pace, used to turn a line's index into an estimated timestamp. */
 const AVG_EPISODE_MINUTES = 22;
 
@@ -101,8 +111,17 @@ const ready = computed(() => manifest.value !== null);
 const totalQuotes = computed(() => manifest.value?.quotes ?? 0);
 const speakerOptions = computed<SpeakerOption[]>(() =>
   (manifest.value?.characters ?? [])
-    .map(([slug, name]) => ({ slug, name }))
+    .map(([slug, name, lines, color, label]) => ({
+      slug,
+      name,
+      label,
+      lines,
+      color: color ?? undefined,
+    }))
     .sort((a, b) => a.name.localeCompare(b.name)),
+);
+const cast = computed(() =>
+  [...speakerOptions.value].sort((a, b) => b.lines - a.lines).slice(0, CAST_SIZE),
 );
 const colorByName = computed(
   () =>
@@ -417,9 +436,26 @@ async function matchText(
   return retried.length > 0 ? { ids: retried, terms: corrected } : { ids, terms };
 }
 
+/** Lines each of the cast speaks, among `allowed` or, when null, all of them. */
+async function countByCast(
+  loaded: Manifest,
+  allowed: Set<number> | null,
+  season: number | undefined,
+): Promise<Record<string, number>> {
+  const counts = await Promise.all(
+    cast.value.map(async ({ slug }) => {
+      const spoken = await loadSpeakerIds(loaded, slug);
+      const shared = allowed ? spoken.filter((id) => allowed.has(id)) : spoken;
+      const kept = season ? filterBySeason(shared, rangesOf(loaded), season) : shared;
+      return [slug, kept.length] as const;
+    }),
+  );
+  return Object.fromEntries(counts);
+}
+
 async function runSearch(
   query: string,
-  { limit, who, season }: QuoteSearchOptions & { limit: number },
+  { limit, who, season, countSpeakers }: QuoteSearchOptions & { limit: number },
 ): Promise<QuoteSearchResponse> {
   const loaded = await loadManifest();
   const entities = matchEntities(loaded, query);
@@ -427,6 +463,9 @@ async function runSearch(
 
   const hasText = query.trim().length > 0;
   const text = hasText ? await matchText(loaded, query) : { ids: [], terms: [] };
+  const speakerCounts = countSpeakers
+    ? await countByCast(loaded, hasText ? new Set(text.ids) : null, season)
+    : {};
   let matches = text.ids;
   if (who) {
     const spoken = await loadSpeakerIds(loaded, who);
@@ -505,13 +544,22 @@ async function runSearch(
     ];
   });
 
-  return { results, total, seasonCounts, ...entities, terms: text.terms, stale: false };
+  return {
+    results,
+    total,
+    seasonCounts,
+    speakerCounts,
+    ...entities,
+    terms: text.terms,
+    stale: false,
+  };
 }
 
 const EMPTY: QuoteSearchResponse = {
   results: [],
   total: 0,
   seasonCounts: {},
+  speakerCounts: {},
   characters: [],
   episodes: [],
   terms: [],
@@ -567,6 +615,7 @@ export function useQuoteSearch() {
     error: readonly(error),
     totalQuotes,
     speakerOptions,
+    cast,
     load,
     search,
   };

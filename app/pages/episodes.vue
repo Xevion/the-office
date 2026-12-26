@@ -43,7 +43,9 @@ usePageMeta({
       <div class="filter-bar">
         <input
           v-model="query"
-          type="search"
+          type="text"
+          enterkeyhint="search"
+          autocomplete="off"
           aria-label="Filter episodes"
           placeholder="Filter by title or description..."
           class="border-rule bg-surface text-ink placeholder:text-ink-faint focus:border-link focus:ring-link w-full rounded-lg border px-3 py-2 text-sm focus:ring-1 focus:outline-none sm:w-72"

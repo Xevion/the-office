@@ -81,7 +81,9 @@ useSeoMeta({
           />
           <input
             v-model="query"
-            type="search"
+            type="text"
+            enterkeyhint="search"
+            autocomplete="off"
             aria-label="Search quotes, episodes and characters"
             class="border-rule bg-surface text-ink focus:border-link focus:ring-link w-full rounded-lg border py-2.5 pr-3 pl-10 focus:ring-1 focus:outline-none"
           />

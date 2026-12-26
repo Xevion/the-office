@@ -115,6 +115,8 @@ export interface Portrait extends ImageRef {
 export interface CharacterListEntry {
   slug: string;
   name: string;
+  /** Short name used in scripts, often just the first name. */
+  label: string;
   actor: string;
   appearances: number;
   portrait: Portrait | null;

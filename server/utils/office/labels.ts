@@ -1,16 +1,17 @@
 import type { People } from './derive';
 import { isLine } from './schema';
-import type { CharactersFile, JsonlRecord, SpeakersFile } from './schema';
+import type { CharacterProfileRecord, CharactersFile, JsonlRecord, SpeakersFile } from './schema';
 
-/**
- * Short names for scripts, where the surrounding scene says who is meant.
- *
- * A `short_name` wins, then main characters go by first name, and everyone else keeps their name.
- */
+/** A `short_name` wins, then main characters go by first name, and everyone else keeps their name. */
+export function labelOf({ name, short_name, type }: CharacterProfileRecord): string {
+  return short_name ?? (type === 'main' ? name.split(' ')[0]! : name);
+}
+
+/** Short names for scripts, where the surrounding scene says who is meant. */
 export function buildLabels(speakers: SpeakersFile, characters: CharactersFile): People {
   const labels: People = { ...speakers };
-  for (const [slug, { name, short_name, type }] of Object.entries(characters)) {
-    labels[slug] = { name: short_name ?? (type === 'main' ? name.split(' ')[0]! : name) };
+  for (const [slug, profile] of Object.entries(characters)) {
+    labels[slug] = { name: labelOf(profile) };
   }
   return labels;
 }

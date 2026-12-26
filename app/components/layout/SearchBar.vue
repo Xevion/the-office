@@ -1,276 +1,65 @@
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue';
-import { onKeyStroke, useDebounceFn } from '@vueuse/core';
-import { SearchIcon, XIcon } from '@lucide/vue';
-import SearchDropdown from '@/components/features/SearchDropdown.vue';
-import type { EntityResult, QuoteSearchResult } from '@/composables/useQuoteSearch';
+import { computed, ref } from 'vue';
+import { onKeyStroke } from '@vueuse/core';
+import { SearchIcon } from '@lucide/vue';
+import SearchPalette from '@/components/features/SearchPalette.vue';
 
-const router = useRouter();
-const { load, search, pending } = useQuoteSearch();
+const route = useRoute();
+const palette = ref<InstanceType<typeof SearchPalette> | null>(null);
 
-const query = ref('');
-const characters = ref<EntityResult[]>([]);
-const episodes = ref<EntityResult[]>([]);
-const results = ref<QuoteSearchResult[]>([]);
-const terms = ref<string[]>([]);
-const open = ref(false);
-const mobileOpen = ref(false);
-const activeIndex = ref(-1);
-const mobileInput = ref<HTMLInputElement | null>(null);
-const desktopInput = ref<HTMLInputElement | null>(null);
-
-/** Hrefs in the order the dropdown renders them, so arrow keys traverse every option. */
-const navHrefs = computed(() => [
-  ...characters.value.map((c) => c.href),
-  ...episodes.value.map((e) => e.href),
-  ...results.value.map((r) => r.href),
-]);
-
-let warmedUp = false;
-function warmUp() {
-  if (warmedUp) return;
-  warmedUp = true;
-  void load();
-}
-
-function clearResults() {
-  characters.value = [];
-  episodes.value = [];
-  results.value = [];
-  terms.value = [];
-  activeIndex.value = -1;
-}
-
-const runSearch = useDebounceFn(async (term: string) => {
-  const response = await search(term, { limit: 8 });
-  if (response.stale) return;
-  characters.value = response.characters;
-  episodes.value = response.episodes;
-  results.value = response.results;
-  terms.value = response.terms;
-  activeIndex.value = -1;
-}, 200);
-
-function handleInput(event: Event) {
-  warmUp();
-  const value = (event.target as HTMLInputElement).value;
-  query.value = value;
-  const trimmed = value.trim();
-  open.value = true;
-  if (!trimmed) {
-    clearResults();
-    return;
-  }
-  void runSearch(trimmed);
-}
-
-function handleFocus() {
-  warmUp();
-  if (query.value.trim()) open.value = true;
-}
-
-function handleFocusOut(event: FocusEvent) {
-  const container = event.currentTarget as HTMLElement;
-  const next = event.relatedTarget as Node | null;
-  if (!next || !container.contains(next)) {
-    open.value = false;
-    activeIndex.value = -1;
-  }
-}
-
-function navigate(href: string) {
-  open.value = false;
-  mobileOpen.value = false;
-  activeIndex.value = -1;
-  void router.push(href);
-}
-
-function setActive(index: number) {
-  activeIndex.value = index;
-}
-
-function submitQuery() {
-  const trimmed = query.value.trim();
-  if (!trimmed) return;
-  open.value = false;
-  mobileOpen.value = false;
-  void router.push({ path: '/search', query: { q: trimmed } });
-}
-
-function handleKeydown(event: KeyboardEvent) {
-  const count = navHrefs.value.length;
-  if (event.key === 'ArrowDown') {
-    if (count === 0) return;
-    event.preventDefault();
-    open.value = true;
-    activeIndex.value = (activeIndex.value + 1) % count;
-  } else if (event.key === 'ArrowUp') {
-    if (count === 0) return;
-    event.preventDefault();
-    open.value = true;
-    activeIndex.value = activeIndex.value <= 0 ? count - 1 : activeIndex.value - 1;
-  } else if (event.key === 'Enter') {
-    event.preventDefault();
-    const href = activeIndex.value >= 0 ? navHrefs.value[activeIndex.value] : undefined;
-    if (href) navigate(href);
-    else submitQuery();
-  } else if (event.key === 'Escape' && (open.value || mobileOpen.value)) {
-    event.preventDefault();
-    open.value = false;
-    mobileOpen.value = false;
-    activeIndex.value = -1;
-    (event.target as HTMLElement).blur();
-  }
-}
-
-function openMobile() {
-  warmUp();
-  mobileOpen.value = true;
-}
+/** The search page has a field of its own. */
+const redundant = computed(() => route.path.replace(/\/$/, '') === '/search');
 
 onKeyStroke('/', (event) => {
   const target = event.target as HTMLElement;
-  if (event.ctrlKey || event.metaKey || event.altKey) return;
+  if (redundant.value || event.ctrlKey || event.metaKey || event.altKey) return;
   if (target.closest('input, textarea, select, [contenteditable], dialog')) return;
   event.preventDefault();
-  if (desktopInput.value?.offsetParent) desktopInput.value.focus();
-  else openMobile();
+  palette.value?.open();
 });
-
-function closeMobile() {
-  mobileOpen.value = false;
-  open.value = false;
-  activeIndex.value = -1;
-}
-
-watch(mobileOpen, (value) => {
-  if (value) void nextTick(() => mobileInput.value?.focus());
-});
-
-const activeOptionId = computed(() =>
-  activeIndex.value >= 0 ? `search-option-${activeIndex.value}` : undefined,
-);
-const activeOptionIdMobile = computed(() =>
-  activeIndex.value >= 0 ? `search-option-mobile-${activeIndex.value}` : undefined,
-);
-const showDropdown = computed(() => open.value && query.value.trim() !== '');
 </script>
 
 <template>
-  <div class="relative hidden md:block" @focusout="handleFocusOut">
-    <input
-      id="search-input"
-      ref="desktopInput"
-      :value="query"
-      type="text"
-      role="combobox"
-      aria-autocomplete="list"
-      aria-haspopup="listbox"
-      aria-label="Search quotes, characters, and episodes"
-      :aria-expanded="showDropdown"
-      aria-controls="search-listbox"
-      :aria-activedescendant="activeOptionId"
-      autocomplete="off"
-      placeholder="Quotes, characters, episodes..."
-      class="border-rule bg-surface text-ink placeholder:text-ink-faint focus:border-link focus:ring-link w-72 rounded-lg border py-2 pr-4 pl-10 text-sm shadow-sm transition-colors outline-none focus:ring-1"
-      @input="handleInput"
-      @focus="handleFocus"
-      @keydown="handleKeydown"
-    />
-    <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-      <SearchIcon class="text-ink-muted size-5" />
-    </div>
-    <kbd
-      v-if="query === ''"
-      aria-hidden="true"
-      class="border-rule text-ink-muted pointer-events-none absolute top-1/2 right-2.5 -translate-y-1/2 rounded border px-1.5 font-sans text-xs leading-5 [input:focus~&]:hidden"
-      >/</kbd
-    >
-
-    <ul
-      v-if="showDropdown"
-      id="search-listbox"
-      role="listbox"
-      class="border-rule bg-surface absolute z-50 mt-2 w-full overflow-hidden rounded-lg border shadow-lg"
-    >
-      <SearchDropdown
-        id-prefix="search-option"
-        :pending="pending"
-        :characters="characters"
-        :episodes="episodes"
-        :quotes="results"
-        :terms="terms"
-        :active-index="activeIndex"
-        :query="query"
-        @select="navigate"
-        @set-active="setActive"
-      />
-    </ul>
-  </div>
-
-  <button
-    type="button"
-    aria-label="Search"
-    class="text-ink-muted hover:bg-hover hover:text-ink rounded-md p-2 md:hidden"
-    @click="openMobile"
-  >
-    <SearchIcon class="size-6" />
-  </button>
-
-  <Teleport to="body">
-    <div v-if="mobileOpen" class="bg-surface fixed inset-0 z-50 flex flex-col md:hidden">
-      <div class="border-rule flex items-center gap-2 border-b px-4 py-3">
-        <div class="relative flex-1">
-          <input
-            id="search-input-mobile"
-            ref="mobileInput"
-            :value="query"
-            type="text"
-            role="combobox"
-            aria-autocomplete="list"
-            aria-haspopup="listbox"
-            aria-label="Search quotes, characters, and episodes"
-            :aria-expanded="query.trim() !== ''"
-            aria-controls="search-listbox-mobile"
-            :aria-activedescendant="activeOptionIdMobile"
-            autocomplete="off"
-            placeholder="Quotes, characters, episodes..."
-            class="border-rule bg-surface text-ink placeholder:text-ink-faint focus:border-link focus:ring-link w-full rounded-lg border py-2 pr-4 pl-10 text-sm shadow-sm transition-colors outline-none focus:ring-1"
-            @input="handleInput"
-            @keydown="handleKeydown"
-          />
-          <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-            <SearchIcon class="text-ink-muted size-5" />
-          </div>
-        </div>
-        <button
-          type="button"
-          aria-label="Close search"
-          class="text-ink-muted hover:bg-hover shrink-0 rounded-md p-2"
-          @click="closeMobile"
-        >
-          <XIcon class="size-6" />
-        </button>
-      </div>
-
-      <ul
-        id="search-listbox-mobile"
-        role="listbox"
-        class="divide-rule flex-1 divide-y overflow-y-auto"
+  <!-- Keeps its space when hidden, so the navigation does not shift. -->
+  <div :class="{ invisible: redundant }">
+    <button type="button" class="trigger" aria-label="Search" @click="palette?.open()">
+      <SearchIcon class="size-6 md:size-5" aria-hidden="true" />
+      <span class="hidden md:inline">Search</span>
+      <kbd
+        aria-hidden="true"
+        class="border-rule ml-auto hidden rounded border px-1.5 font-sans text-xs leading-5 md:inline"
+        >/</kbd
       >
-        <SearchDropdown
-          id-prefix="search-option-mobile"
-          :pending="pending"
-          :characters="characters"
-          :episodes="episodes"
-          :quotes="results"
-          :terms="terms"
-          :active-index="activeIndex"
-          :query="query"
-          @select="navigate"
-          @set-active="setActive"
-        />
-      </ul>
-    </div>
-  </Teleport>
+    </button>
+    <SearchPalette ref="palette" />
+  </div>
 </template>
+
+<style scoped>
+.trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: var(--sc-muted);
+  cursor: pointer;
+}
+.trigger:hover {
+  color: var(--sc-ink);
+}
+.trigger:focus-visible {
+  outline: 2px solid var(--sc-link);
+}
+@media (min-width: 48rem) {
+  .trigger {
+    width: 13rem;
+    padding: 0.45rem 0.6rem 0.45rem 0.75rem;
+    border: 1px solid var(--sc-rule);
+    font-size: 0.95rem;
+  }
+  .trigger:hover {
+    border-color: color-mix(in oklch, var(--sc-muted) 45%, var(--sc-rule));
+  }
+}
+</style>

@@ -18,7 +18,7 @@ import { defaultDataDir } from './office/load';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 12;
+export const SEARCH_FORMAT = 13;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -34,8 +34,8 @@ export interface SearchIndexConfig {
 /** `[slug, title, seasonNumber, episodeNumber, quoteCount]` */
 export type SearchEpisodeTuple = [string, string, number, number, number];
 
-/** `[slug, name, appearances, color]`, for name matches, speaker filters and name colors. */
-export type SearchCharacterTuple = [string, string, number, string | null];
+/** `[slug, name, appearances, color, label]`, for name matches, speaker filters and name colors. */
+export type SearchCharacterTuple = [string, string, number, string | null, string];
 
 export interface SearchManifest {
   format: number;
@@ -300,7 +300,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   const characters: SearchCharacterTuple[] = office
     .characters()
-    .map((c): SearchCharacterTuple => [c.slug, c.name, c.appearances, c.color])
+    .map((c): SearchCharacterTuple => [c.slug, c.name, c.appearances, c.color, c.label])
     .sort((a, b) => b[2] - a[2]);
 
   let speakerBytes = 0;

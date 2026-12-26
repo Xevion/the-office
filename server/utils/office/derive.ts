@@ -28,7 +28,7 @@ import type {
 } from './schema';
 import { toImageRef } from './images';
 import type { ImageMetaFile } from './images';
-import { buildLabels } from './labels';
+import { buildLabels, labelOf } from './labels';
 import type { RawEpisode, RawOffice } from './load';
 
 export function slugify(text: string): string {
@@ -268,6 +268,7 @@ export function toListEntry(
   return {
     slug,
     name: profile.name,
+    label: labelOf(profile),
     actor: profile.actor ?? '',
     appearances,
     portrait: profile.portrait

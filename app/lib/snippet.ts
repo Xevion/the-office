@@ -21,8 +21,8 @@ const IS_WORD = /[\p{L}\p{N}']/u;
  */
 export function buildSnippet(text: string, terms: string[], maxChars = 100): Snippet {
   const parts = text.split(WORD_BOUNDARY).filter((part) => part.length > 0);
-  const matches = (token: string) =>
-    terms.some((term) => token.startsWith(term) || term.startsWith(token));
+  // The index matches a term against the start of each word, never the other way around.
+  const matches = (token: string) => terms.some((term) => token.startsWith(term));
   const isMatch = (part: string) => IS_WORD.test(part) && encodeSearchTerms(part).some(matches);
 
   const matched = terms.length > 0 ? parts.map(isMatch) : parts.map(() => false);

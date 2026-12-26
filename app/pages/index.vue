@@ -40,7 +40,9 @@ usePageMeta({
           />
           <input
             v-model="query"
-            type="search"
+            type="text"
+            enterkeyhint="search"
+            autocomplete="off"
             name="q"
             aria-label="Search quotes"
             placeholder="Bears, beets..."
