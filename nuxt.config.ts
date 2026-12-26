@@ -8,7 +8,7 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   site: {
     url: 'https://the-office.xevion.dev',
-    name: 'The Office',
+    name: 'The Office Quotes',
   },
   css: [
     '~/assets/tailwind.css',
@@ -17,7 +17,20 @@ export default defineNuxtConfig({
     '@fontsource-variable/source-serif-4/wght-italic.css',
   ],
   app: {
-    head: { htmlAttrs: { lang: 'en' } },
+    head: {
+      htmlAttrs: { lang: 'en' },
+      link: [
+        { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
+        { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' },
+        { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+        { rel: 'manifest', href: '/site.webmanifest' },
+      ],
+      meta: [
+        { name: 'theme-color', content: '#ffffff', media: '(prefers-color-scheme: light)' },
+        { name: 'theme-color', content: '#161a21', media: '(prefers-color-scheme: dark)' },
+      ],
+    },
     // A stacking context for the app, so dialogs teleported to the body stay above the header.
     rootAttrs: { class: 'isolate' },
   },

@@ -9,7 +9,6 @@ interface PageMeta {
   image?: { ref: ImageRef; shape: 'wide' | 'tall' };
 }
 
-const SITE_NAME = 'The Office Quotes';
 const DEFAULT_IMAGE: NonNullable<PageMeta['image']> = {
   ref: { src: '/episodes/01-01.jpg' },
   shape: 'wide',
@@ -18,13 +17,13 @@ const DEFAULT_IMAGE: NonNullable<PageMeta['image']> = {
 /** Page title, description and link preview. Call during setup: the image needs Nuxt's context. */
 export function usePageMeta({ title, description, image: given }: PageMeta) {
   const image = given ?? DEFAULT_IMAGE;
-  const { url } = useSiteConfig();
+  const { url, name } = useSiteConfig();
   const address = new URL(useRoute().path, url).href;
   const size = image.shape === 'wide' ? { width: 1200, height: 630 } : { width: 800 };
   const preview = useImage()(image.ref.src, { ...size, fit: 'cover', format: 'jpeg' });
   const fullTitle = () => {
     const page = toValue(title);
-    return page === SITE_NAME ? page : `${page} - ${SITE_NAME}`;
+    return page === name ? page : `${page} - ${name}`;
   };
 
   useHead({ link: [{ rel: 'canonical', href: address }] });
@@ -33,7 +32,7 @@ export function usePageMeta({ title, description, image: given }: PageMeta) {
     description,
     ogTitle: title,
     ogDescription: description,
-    ogSiteName: SITE_NAME,
+    ogSiteName: name,
     ogType: 'website',
     // Previews are fetched from other sites, so both addresses have to be absolute.
     ogUrl: address,
