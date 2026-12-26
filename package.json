@@ -6,6 +6,7 @@
   "scripts": {
     "preinstall": "npx -y only-allow pnpm",
     "build": "nuxt build",
+    "deploy": "nuxt generate && wrangler deploy",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",

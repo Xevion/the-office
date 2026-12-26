@@ -7,7 +7,7 @@ A static site for browsing episode scripts and quotes from NBC's "The Office".
 - [Nuxt 4](https://nuxt.com/) (Vue 3, `<script setup lang="ts">`)
 - Tailwind CSS v4
 - [FlexSearch](https://github.com/nextapps-de/flexsearch) for client-side quote search
-- Built and deployed as a fully static site via `nuxt generate`
+- Built as a fully static site via `nuxt generate`, served by Cloudflare Workers static assets
 
 ## Running locally
 
@@ -25,6 +25,14 @@ pnpm generate
 ```
 
 `pnpm build` produces a Node server build instead; the deployed site uses the static `generate` output.
+
+To build and deploy it (after `wrangler login`):
+
+```
+pnpm run deploy
+```
+
+CI also deploys each push to `master` once every check passes, but only if the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets are set. `wrangler.jsonc` sets the domain and routing, and `public/_headers` sets the caching.
 
 ## Data
 

@@ -23,8 +23,6 @@ export default defineNuxtConfig({
   },
   routeRules: {
     '/seasons': { redirect: '/episodes' },
-    '/_search/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
-    '/_search/manifest.json': { headers: { 'cache-control': 'no-cache' } },
   },
   nitro: {
     prerender: {

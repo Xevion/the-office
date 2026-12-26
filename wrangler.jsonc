@@ -1,0 +1,16 @@
+{
+  "name": "the-office",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./.output/public",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+  "routes": [
+    { "pattern": "the-office.xevion.dev", "custom_domain": true },
+    { "pattern": "theoffice.xevion.dev", "custom_domain": true },
+    { "pattern": "office.xevion.dev", "custom_domain": true },
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+}
