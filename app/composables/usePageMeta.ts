@@ -19,7 +19,7 @@ const DEFAULT_IMAGE: NonNullable<PageMeta['image']> = {
 export function usePageMeta({ title, description, image: given }: PageMeta) {
   const image = given ?? DEFAULT_IMAGE;
   const { url } = useSiteConfig();
-  const route = useRoute();
+  const address = new URL(useRoute().path, url).href;
   const size = image.shape === 'wide' ? { width: 1200, height: 630 } : { width: 800 };
   const preview = useImage()(image.ref.src, { ...size, fit: 'cover', format: 'jpeg' });
   const fullTitle = () => {
@@ -27,6 +27,7 @@ export function usePageMeta({ title, description, image: given }: PageMeta) {
     return page === SITE_NAME ? page : `${page} - ${SITE_NAME}`;
   };
 
+  useHead({ link: [{ rel: 'canonical', href: address }] });
   useSeoMeta({
     title: fullTitle,
     description,
@@ -35,7 +36,7 @@ export function usePageMeta({ title, description, image: given }: PageMeta) {
     ogSiteName: SITE_NAME,
     ogType: 'website',
     // Previews are fetched from other sites, so both addresses have to be absolute.
-    ogUrl: new URL(route.path, url).href,
+    ogUrl: address,
     ogImage: new URL(preview, url).href,
     twitterCard: image.shape === 'wide' ? 'summary_large_image' : 'summary',
   });
