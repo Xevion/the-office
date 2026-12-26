@@ -2,6 +2,8 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { VideoIcon } from '@lucide/vue';
 import DynamicSpeaker from '@/components/features/DynamicSpeaker.vue';
+import { isLongQuote, toParagraphs } from '@/lib/paragraphs';
+import type { Segment } from '@/lib/paragraphs';
 import type { Scene } from '@/types';
 
 const props = defineProps<{
@@ -10,11 +12,6 @@ const props = defineProps<{
   colors: Record<string, string>;
   speakerWidth?: string | null;
 }>();
-
-interface Seg {
-  text: string;
-  act: boolean;
-}
 
 interface SeparatorItem {
   kind: 'sep';
@@ -35,10 +32,12 @@ interface LineItem {
   who: string;
   color: string | undefined;
   to: string | null;
-  segments: Seg[];
+  paragraphs: Segment[][];
   len: number;
   /** First line of a talking head, which carries the marker for the run. */
   interviewStart: boolean;
+  /** A long quote that is the only one in its scene, set apart from dialogue. */
+  speech: boolean;
 }
 
 interface DirectionItem {
@@ -57,14 +56,6 @@ function sceneLabel(scene: Scene): string {
 
 const listFormat = new Intl.ListFormat('en-US');
 
-function segmentize(text: string): Seg[] {
-  if (!text.includes('[')) return [{ text, act: false }];
-  return text
-    .split(/(\[[^\]]*\])/)
-    .filter((part) => part.length > 0)
-    .map((part) => ({ text: part, act: part.startsWith('[') }));
-}
-
 const items = computed<Item[]>(() => {
   const list: Item[] = [];
   props.scenes.forEach((scene, sceneIndex) => {
@@ -76,6 +67,7 @@ const items = computed<Item[]>(() => {
       deleted: scene.deleted !== undefined,
     });
     let inInterview = false;
+    const alone = scene.entries.filter((entry) => !('direction' in entry)).length === 1;
     scene.entries.forEach((quote, quoteIndex) => {
       if ('direction' in quote) {
         list.push({
@@ -105,17 +97,10 @@ const items = computed<Item[]>(() => {
         who: slugs.join(' '),
         color: props.colors[primary],
         to: quote.to ? listFormat.format(quote.to) : null,
-        segments: [
-          ...(quote.manner
-            ? [
-                { text: `[${quote.manner}]`, act: true },
-                { text: ' ', act: false },
-              ]
-            : []),
-          ...segmentize(quote.text),
-        ],
+        paragraphs: toParagraphs(quote.manner ? `[${quote.manner}] ${quote.text}` : quote.text),
         len: quote.text.length,
         interviewStart,
+        speech: alone && isLongQuote(quote.text),
       });
     });
   });
@@ -183,7 +168,7 @@ async function onCopy(event: MouseEvent) {
         v-else
         :id="item.id"
         class="sc-line group"
-        :class="{ highlighted: item.id === highlightId }"
+        :class="{ highlighted: item.id === highlightId, speech: item.speech }"
         data-line
         :data-who="item.who"
         :data-len="item.len"
@@ -218,13 +203,15 @@ async function onCopy(event: MouseEvent) {
           }}</span>
         </div>
 
-        <p class="sc-body">
-          <span v-if="item.to" class="sc-to">to {{ item.to }}</span>
-          <template v-for="(segment, index) in item.segments" :key="index"
-            ><span v-if="segment.act" class="sc-act">{{ segment.text.slice(1, -1) }}</span
-            ><template v-else>{{ segment.text }}</template></template
-          >
-        </p>
+        <div class="sc-body">
+          <p v-for="(segments, at) in item.paragraphs" :key="at">
+            <span v-if="item.to && at === 0" class="sc-to">to {{ item.to }}</span>
+            <template v-for="(segment, index) in segments" :key="index"
+              ><span v-if="segment.act" class="sc-act">{{ segment.text.slice(1, -1) }}</span
+              ><template v-else>{{ segment.text }}</template></template
+            >
+          </p>
+        </div>
 
         <a
           :href="`#${item.id}`"
@@ -338,9 +325,32 @@ a.sc-name:hover {
 
 .sc-body {
   min-width: 0;
+  max-width: 37rem;
   font-size: 1.02rem;
   line-height: 1.6;
   color: var(--sc-ink);
+}
+.sc-body p + p {
+  margin-top: 0.4rem;
+}
+
+.sc-line.speech {
+  grid-template-columns: 1fr auto;
+  padding-block: 0.6rem;
+  padding-left: calc(var(--sc-speaker-w) + 1.9rem);
+}
+.sc-line.speech .sc-rail {
+  grid-column: 1 / -1;
+  padding: 0 0 0.3rem;
+  text-align: left;
+}
+.sc-line.speech .sc-body {
+  max-width: 34rem;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+.sc-line.speech .sc-body p + p {
+  margin-top: 0.8rem;
 }
 .sc-to {
   margin-right: 0.6em;
@@ -394,7 +404,8 @@ a.sc-name:hover {
     grid-column: 1 / -1;
     text-align: left;
   }
-  .sc-direction {
+  .sc-direction,
+  .sc-line.speech {
     padding-left: 0.5rem;
   }
 }
