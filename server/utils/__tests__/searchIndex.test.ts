@@ -39,6 +39,15 @@ describe('speaker artifacts', () => {
     expect(together).toBe(true);
   });
 
+  it('can find every word that is spoken', () => {
+    const shards = Array.from({ length: manifest.termShards }, (_, i) =>
+      read<[string, unknown][]>(`${manifest.build}/t/${i}.json`),
+    );
+    const indexed = new Set(shards.flat().map(([term]) => term));
+    const { terms } = read<{ terms: string[] }>(`${manifest.build}/fuzzy.json`);
+    expect(terms.filter((term) => !indexed.has(term))).toEqual([]);
+  });
+
   it('names speakers in full, unlike the scripts', () => {
     expect(manifest.speakers[docAt(idsOf('hide')[0]!)[3]]).toBe('Hidetoshi Hasegawa');
   });

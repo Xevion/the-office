@@ -18,7 +18,7 @@ import { defaultDataDir } from './office/load';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 11;
+export const SEARCH_FORMAT = 12;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -261,9 +261,11 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   index.export((key, data) => {
     exported[key] = data == null ? '' : String(data);
   });
-  const mapKey = Object.keys(exported).find((key) => key.endsWith('.map'));
-  if (!mapKey) throw new Error('FlexSearch export produced no term map');
-  const map = JSON.parse(exported[mapKey]!) as [string, unknown][];
+  // A large term map is exported in several numbered parts.
+  const map = Object.keys(exported)
+    .filter((key) => key.endsWith('.map'))
+    .flatMap((key) => JSON.parse(exported[key]!) as [string, unknown][]);
+  if (map.length === 0) throw new Error('FlexSearch export produced no term map');
 
   rmSync(outDir, { recursive: true, force: true });
 
