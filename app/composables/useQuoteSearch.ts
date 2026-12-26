@@ -148,8 +148,12 @@ function root(): string {
   return `${base.endsWith('/') ? base : `${base}/`}_search/`;
 }
 
+/** A file of the loaded index is gone, most likely because a deployment replaced it. */
+class MissingAssetError extends Error {}
+
 async function fetchJson<T>(url: string, label: string): Promise<T> {
   const response = await fetch(url);
+  if (response.status === 404) throw new MissingAssetError(`Search asset ${label} is missing.`);
   if (!response.ok) {
     throw new Error(
       `Search asset ${label} unavailable (${response.status}). Run a build to generate it.`,
@@ -188,6 +192,35 @@ async function loadManifest(): Promise<Manifest> {
   return manifestPromise;
 }
 
+function forgetIndex(): void {
+  manifest.value = null;
+  manifestPromise = null;
+  encoder = null;
+  index = null;
+  fuzzy = null;
+  fuzzyPromise = null;
+  episodeRanges = null;
+  loadedShards.clear();
+  shardPromises.clear();
+  docBlocks.clear();
+  docPromises.clear();
+  speakerIds.clear();
+}
+
+/** Drops the loaded index if the site now has another, and says whether it did. */
+async function dropOutdatedIndex(): Promise<boolean> {
+  const loaded = manifest.value;
+  if (!loaded) return false;
+  const latest = await fetchJson<Manifest>(`${root()}manifest.json`, 'manifest.json');
+  if (latest.build === loaded.build) return false;
+  if (latest.format !== loaded.format) {
+    throw new Error('The site was updated. Reload the page to keep searching.');
+  }
+  // Another search may have swapped the index while this one was asking.
+  if (manifest.value === loaded) forgetIndex();
+  return true;
+}
+
 /** Longest matching prefix wins; a term with no route exists in no shard. */
 function shardFor(routes: Record<string, number>, term: string): number | null {
   return routes[term.slice(0, 3)] ?? routes[term.slice(0, 2)] ?? null;
@@ -204,6 +237,7 @@ async function loadShard(loaded: Manifest, shard: number): Promise<void> {
         loadedShards.add(shard);
       },
     );
+    promise.catch(() => shardPromises.delete(shard));
     shardPromises.set(shard, promise);
   }
   await promise;
@@ -220,6 +254,7 @@ async function loadDocBlock(loaded: Manifest, block: number): Promise<DocTuple[]
         return docs;
       },
     );
+    promise.catch(() => docPromises.delete(block));
     docPromises.set(block, promise);
   }
   return promise;
@@ -555,6 +590,19 @@ async function runSearch(
   };
 }
 
+/** Searches again on the new index when a deployment replaced the one this tab had loaded. */
+async function runSearchAcrossDeploys(
+  query: string,
+  options: QuoteSearchOptions & { limit: number },
+): Promise<QuoteSearchResponse> {
+  try {
+    return await runSearch(query, options);
+  } catch (cause) {
+    if (!(cause instanceof MissingAssetError) || !(await dropOutdatedIndex())) throw cause;
+    return runSearch(query, options);
+  }
+}
+
 const EMPTY: QuoteSearchResponse = {
   results: [],
   total: 0,
@@ -597,7 +645,7 @@ export function useQuoteSearch() {
     pending.value = true;
     error.value = null;
     try {
-      const response = await runSearch(query, { ...options, limit });
+      const response = await runSearchAcrossDeploys(query, { ...options, limit });
       if (token !== latest) return { ...EMPTY, stale: true };
       return response;
     } catch (cause) {
