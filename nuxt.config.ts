@@ -50,5 +50,9 @@ export default defineNuxtConfig({
   image: {
     dir: 'assets/images',
     quality: 75,
+    provider: 'office',
+    providers: { office: { provider: '~/lib/imageProvider' } },
+    // Still does the resizing, behind the route the provider points at.
+    ipx: {},
   },
 });
