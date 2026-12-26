@@ -6,6 +6,7 @@ import {
   createEpisodeView,
   episodeQuoteCount,
   memo,
+  pickExchanges,
   slugify,
   toListEntry,
   toListItem,
@@ -17,6 +18,8 @@ import type { CharacterView, EpisodeView } from './derive';
 import type {
   CharacterListEntry,
   EpisodeListItem,
+  Exchange,
+  HomeData,
   SeasonDetail,
   SeasonListItem,
   SiteStats,
@@ -24,12 +27,17 @@ import type {
 
 export type { CharacterView, EpisodeView } from './derive';
 
+const HOME_EXCHANGES = 60;
+const HOME_CAST = 12;
+
 export interface Office {
   character(id: string): CharacterView | undefined;
   characters(): CharacterListEntry[];
   episode(key: string): EpisodeView | undefined;
   episodeBySlug(slug: string): EpisodeView | undefined;
   episodes(): EpisodeListItem[];
+  exchanges(count: number): Exchange[];
+  home(): HomeData;
   season(seasonNumber: number): SeasonDetail | undefined;
   seasons(): SeasonListItem[];
   stats(): SiteStats;
@@ -141,7 +149,31 @@ export function loadOffice(dataDir: string = defaultDataDir()): Office {
     }),
   );
 
-  return { character, characters, episode, episodeBySlug, episodes, season, seasons, stats };
+  const exchanges = (count: number) => pickExchanges(raw.episodes.map(episodeView), count);
+
+  const home = memo((): HomeData => {
+    const cast = characters();
+    return {
+      stats: stats(),
+      exchanges: exchanges(HOME_EXCHANGES),
+      colors: Object.fromEntries(cast.flatMap(({ slug, color }) => (color ? [[slug, color]] : []))),
+      cast: cast.slice(0, HOME_CAST),
+      seasons: seasons(),
+    };
+  });
+
+  return {
+    character,
+    characters,
+    episode,
+    episodeBySlug,
+    episodes,
+    exchanges,
+    home,
+    season,
+    seasons,
+    stats,
+  };
 }
 
 let singleton: Office | undefined;

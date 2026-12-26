@@ -238,3 +238,51 @@ describe('addressees and delivery', () => {
     expect(unknown).toEqual([]);
   });
 });
+
+describe('companions', () => {
+  it('counts the scenes two characters both speak in', () => {
+    const shared = new Map<string, number>();
+    for (const file of readdirSync(episodesDir)) {
+      let speakers = new Set<string>();
+      const close = () => {
+        if (speakers.has('erin')) {
+          for (const slug of speakers) shared.set(slug, (shared.get(slug) ?? 0) + 1);
+        }
+        speakers = new Set();
+      };
+      for (const record of readEpisodeRecords(file.slice(0, -'.jsonl'.length))) {
+        if (isSceneHeader(record)) close();
+        else for (const slug of [record.who].flat()) speakers.add(slug);
+      }
+      close();
+    }
+
+    const companions = loadOffice(dataDir).character('erin')!.detail().companions;
+    expect(companions.length).toBe(6);
+    for (const companion of companions) expect(companion.scenes).toBe(shared.get(companion.slug));
+
+    shared.delete('erin');
+    expect(companions[0]!.scenes).toBe(Math.max(...shared.values()));
+  });
+});
+
+describe('exchanges', () => {
+  const office = loadOffice(dataDir);
+  const exchanges = office.exchanges(40);
+
+  it('spreads short multi-speaker scenes across the whole show', () => {
+    expect(exchanges.length).toBe(40);
+    expect(new Set(exchanges.map((e) => e.episode.seasonNumber)).size).toBe(9);
+    for (const { quotes } of exchanges) {
+      expect(quotes.length).toBeGreaterThanOrEqual(3);
+      expect(quotes.length).toBeLessThanOrEqual(6);
+      expect(new Set(quotes.map((q) => q.speaker)).size).toBeGreaterThan(1);
+    }
+  });
+
+  it('points at the scene it was taken from', () => {
+    for (const { episode, sceneIndex, quotes } of exchanges) {
+      expect(office.episodeBySlug(episode.slug)!.scenes()[sceneIndex]!.quotes).toEqual(quotes);
+    }
+  });
+});

@@ -6,9 +6,11 @@ import type {
   CharacterEpisodeAppearance,
   CharacterListEntry,
   CharacterProfile,
+  Companion,
   EpisodeDetail,
   EpisodeListItem,
   EpisodeNeighbor,
+  Exchange,
   Quote,
   Scene,
   SeasonEpisode,
@@ -139,6 +141,16 @@ export function buildScenes(characters: CharactersFile, records: JsonlRecord[]):
   });
 }
 
+/** The spoken lines of each scene, without its header. */
+function sceneLines(records: JsonlRecord[]): LineRecord[][] {
+  const scenes: LineRecord[][] = [[]];
+  for (const record of records) {
+    if (isSceneHeader(record)) scenes.push([]);
+    else scenes[scenes.length - 1]!.push(record);
+  }
+  return scenes;
+}
+
 /** Speaker slug -> hand-picked hue, for episode speakers whose profile defines one. */
 export function buildColorIndex(
   characters: CharactersFile,
@@ -257,6 +269,7 @@ export function toListEntry(
     portrait: profile.portrait
       ? { ...profile.portrait, ...toImageRef(images, profile.portrait.src) }
       : null,
+    color: profile.color ?? null,
   };
 }
 
@@ -289,6 +302,53 @@ export function seasonEpisodeCounts(episodes: RawEpisode[]): Record<number, numb
     counts[episode.meta.season] = (counts[episode.meta.season] ?? 0) + 1;
   }
   return counts;
+}
+
+const COMPANION_LIMIT = 6;
+
+/** The characters who speak in the most scenes alongside `slug`, most first. */
+export function findCompanions(raw: RawOffice, slug: string): Companion[] {
+  const shared = new Map<string, number>();
+  for (const episode of raw.episodes) {
+    for (const lines of sceneLines(episode.records)) {
+      const speakers = new Set(lines.flatMap(whoSlugs));
+      if (!speakers.delete(slug)) continue;
+      for (const other of speakers) shared.set(other, (shared.get(other) ?? 0) + 1);
+    }
+  }
+  return [...shared]
+    .filter(([other]) => raw.characters[other])
+    .sort(([slugA, a], [slugB, b]) => b - a || slugA.localeCompare(slugB))
+    .slice(0, COMPANION_LIMIT)
+    .map(([other, scenes]) => {
+      const { name, portrait } = toListEntry(raw.images, other, raw.characters[other]!, 0);
+      return { slug: other, name, portrait, scenes };
+    });
+}
+
+/** Long enough to be a conversation, short enough to read at a glance. */
+function isShortExchange(scene: Scene): boolean {
+  if (scene.deleted !== undefined) return false;
+  if (scene.quotes.length < 3 || scene.quotes.length > 6) return false;
+  if (new Set(scene.quotes.map((quote) => quote.speaker)).size < 2) return false;
+  const lengths = scene.quotes.map((quote) => quote.text.length);
+  const total = lengths.reduce((sum, length) => sum + length, 0);
+  return total >= 140 && total <= 420 && Math.max(...lengths) <= 180;
+}
+
+/** `count` short scenes, evenly spaced through the show so every season is represented. */
+export function pickExchanges(episodes: EpisodeView[], count: number): Exchange[] {
+  const all = episodes.flatMap((view) => {
+    const { slug, title, seasonNumber, episodeNumber } = view.meta();
+    const episode = { slug, title, seasonNumber, episodeNumber };
+    return view
+      .scenes()
+      .flatMap((scene, sceneIndex) =>
+        isShortExchange(scene) ? [{ episode, sceneIndex, quotes: scene.quotes }] : [],
+      );
+  });
+  if (all.length <= count) return all;
+  return Array.from({ length: count }, (_, i) => all[Math.floor((i * all.length) / count)]!);
 }
 
 export interface CharacterView {
@@ -339,6 +399,7 @@ export function createCharacterView(raw: RawOffice, slug: string): CharacterView
       character: profile(),
       episodes: episodeAppearanceList(),
       seasonEpisodeCounts: seasonEpisodeCounts(raw.episodes),
+      companions: findCompanions(raw, slug),
     }),
   );
 

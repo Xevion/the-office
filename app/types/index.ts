@@ -105,6 +105,8 @@ export interface CharacterListEntry {
   actor: string;
   appearances: number;
   portrait: Portrait | null;
+  /** Hand-picked hue, when the character has one. */
+  color: string | null;
 }
 
 export type CharacterProfile = CharacterListEntry & {
@@ -119,11 +121,39 @@ export interface CharacterEpisodeAppearance {
   appearances: number;
 }
 
+/** Someone who often speaks in the same scenes as the character being viewed. */
+export interface Companion {
+  slug: string;
+  name: string;
+  portrait: Portrait | null;
+  /** Scenes in which both of them speak. */
+  scenes: number;
+}
+
 export interface CharacterDetail {
   character: CharacterProfile;
   episodes: CharacterEpisodeAppearance[];
   /** Total episodes per season number, so a season header can read "X of Y episodes". */
   seasonEpisodeCounts: Record<number, number>;
+  /** The characters they share the most scenes with, most first. */
+  companions: Companion[];
+}
+
+/** A short whole scene, small enough to quote on its own. */
+export interface Exchange {
+  episode: EpisodeListItem;
+  /** 0-based, matching the `#q-{scene}-{quote}` anchors on the episode page. */
+  sceneIndex: number;
+  quotes: Quote[];
+}
+
+export interface HomeData {
+  stats: SiteStats;
+  exchanges: Exchange[];
+  /** Speaker slug -> hand-picked hue. */
+  colors: Record<string, string>;
+  cast: CharacterListEntry[];
+  seasons: SeasonListItem[];
 }
 
 export interface SiteStats {
