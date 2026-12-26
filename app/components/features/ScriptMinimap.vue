@@ -12,7 +12,7 @@ interface Bar {
 }
 
 /** Height of the fixed site header, which hides the top of the page. */
-const HEADER = 96;
+const HEADER = 64;
 const MIN_VIEW = 24;
 
 const bars = ref<Bar[]>([]);

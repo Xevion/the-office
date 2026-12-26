@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{ links: { name: string; href: string }[] }>();
+const links = useSiteLinks();
 
 const project = [
   { name: 'Source on GitHub', href: 'https://github.com/Xevion/the-office' },

@@ -254,7 +254,7 @@ async function onCopy(event: MouseEvent) {
   gap: 0 1.4rem;
   padding: 0.42rem 0.5rem;
   border-radius: 0.3rem;
-  scroll-margin-top: 8rem;
+  scroll-margin-top: calc(var(--header-h) + 2rem);
   transition: background-color 0.2s;
 }
 .sc-line:hover {

@@ -95,6 +95,9 @@
   --background: var(--sc-page);
   --foreground: var(--sc-ink);
 
+  /* The fixed header, which sticky panels and scroll targets sit below. */
+  --header-h: 4rem;
+
   /* Titles and navigation, interface and speaker names, then prose and dialogue. */
   --sc-type: 'American Typewriter', 'Courier New', monospace;
   --sc-label: 'Source Sans 3 Variable', ui-sans-serif, system-ui, sans-serif;

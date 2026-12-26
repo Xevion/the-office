@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue';
-import { useDebounceFn } from '@vueuse/core';
+import { onKeyStroke, useDebounceFn } from '@vueuse/core';
 import { SearchIcon, XIcon } from 'lucide-vue-next';
 import SearchDropdown from '@/components/features/SearchDropdown.vue';
 import type { EntityResult, QuoteSearchResult } from '@/composables/useQuoteSearch';
@@ -17,6 +17,7 @@ const open = ref(false);
 const mobileOpen = ref(false);
 const activeIndex = ref(-1);
 const mobileInput = ref<HTMLInputElement | null>(null);
+const desktopInput = ref<HTMLInputElement | null>(null);
 
 /** Hrefs in the order the dropdown renders them, so arrow keys traverse every option. */
 const navHrefs = computed(() => [
@@ -127,6 +128,15 @@ function openMobile() {
   mobileOpen.value = true;
 }
 
+onKeyStroke('/', (event) => {
+  const target = event.target as HTMLElement;
+  if (event.ctrlKey || event.metaKey || event.altKey) return;
+  if (target.closest('input, textarea, select, [contenteditable], dialog')) return;
+  event.preventDefault();
+  if (desktopInput.value?.offsetParent) desktopInput.value.focus();
+  else openMobile();
+});
+
 function closeMobile() {
   mobileOpen.value = false;
   open.value = false;
@@ -147,9 +157,10 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
 </script>
 
 <template>
-  <div class="relative" @focusout="handleFocusOut">
+  <div class="relative hidden md:block" @focusout="handleFocusOut">
     <input
       id="search-input"
+      ref="desktopInput"
       :value="query"
       type="text"
       role="combobox"
@@ -169,6 +180,12 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
     <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
       <SearchIcon class="text-ink-muted size-5" />
     </div>
+    <kbd
+      v-if="query === ''"
+      aria-hidden="true"
+      class="border-rule text-ink-muted pointer-events-none absolute top-1/2 right-2.5 -translate-y-1/2 rounded border px-1.5 font-sans text-xs leading-5 [input:focus~&]:hidden"
+      >/</kbd
+    >
 
     <ul
       v-if="showDropdown"
@@ -191,16 +208,16 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
     </ul>
   </div>
 
-  <Teleport to="body">
-    <button
-      type="button"
-      aria-label="Search"
-      class="fixed top-0 right-0 z-40 flex h-24 items-center pr-4 md:hidden"
-      @click="openMobile"
-    >
-      <SearchIcon class="text-ink-muted size-5" />
-    </button>
+  <button
+    type="button"
+    aria-label="Search"
+    class="text-ink-muted hover:bg-hover hover:text-ink rounded-md p-2 md:hidden"
+    @click="openMobile"
+  >
+    <SearchIcon class="size-6" />
+  </button>
 
+  <Teleport to="body">
     <div v-if="mobileOpen" class="bg-surface fixed inset-0 z-50 flex flex-col md:hidden">
       <div class="border-rule flex items-center gap-2 border-b px-4 py-3">
         <div class="relative flex-1">

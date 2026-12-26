@@ -3,7 +3,7 @@ import SeasonList from '@/components/layout/SeasonList.vue';
 import { onKeyStroke, useScrollLock } from '@vueuse/core';
 import { onMounted, watch } from 'vue';
 
-defineProps<{ links: { name: string; href: string }[] }>();
+const links = useSiteLinks();
 
 /** Only matters below the `lg` width, where the sidebar is a drawer. */
 const open = defineModel<boolean>('open', { required: true });
@@ -28,7 +28,7 @@ onMounted(() => {
         :key="link.href"
         :to="link.href"
         class="font-display text-ink hover:bg-hover block rounded-md px-3 py-2 text-lg"
-        active-class="text-link"
+        :class="{ 'text-link': link.current }"
       >
         {{ link.name }}
       </NuxtLink>
@@ -44,7 +44,7 @@ onMounted(() => {
 <style scoped>
 .site-sidebar {
   position: fixed;
-  top: 6rem;
+  top: var(--header-h);
   bottom: 0;
   left: 0;
   z-index: 30;
@@ -75,7 +75,7 @@ onMounted(() => {
     position: sticky;
     z-index: auto;
     flex-shrink: 0;
-    height: calc(100vh - 6rem);
+    height: calc(100vh - var(--header-h));
   }
 }
 .fade-enter-active,
