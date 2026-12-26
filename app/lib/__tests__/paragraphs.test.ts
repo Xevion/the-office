@@ -43,6 +43,21 @@ describe('toParagraphs', () => {
     expect(joined(text)).toHaveLength(1);
   });
 
+  const SCENE_ACTION = '[Michael sneaks back in the parking lot, and into a back door]';
+
+  it('sets a long closing direction apart, even after a short quote', () => {
+    expect(joined(`He was gone. ${SCENE_ACTION}`)).toEqual(['He was gone.', SCENE_ACTION]);
+  });
+
+  it.each([
+    ['a short closing direction', 'He was gone. [laughs]'],
+    ['one that interrupts a sentence', `He was ${SCENE_ACTION}`],
+    ['one with nothing said before it', SCENE_ACTION],
+    ['one with speech after it', `He was gone. ${SCENE_ACTION} Bye.`],
+  ])('keeps %s inline', (_, text) => {
+    expect(joined(text)).toEqual([text]);
+  });
+
   it('keeps neighboring directions together', () => {
     const text = `${filler.repeat(2)}[stops] [turns to Jim] ${filler}`;
     expect(joined(text)).toEqual([
