@@ -48,21 +48,21 @@
 {"who":"michael","say":[{"act":"looking at nothing"}," Wait, oh, no, here it is, here it is. Found it."]}
 {"scene":11}
 {"who":"jim","manner":"on the phone","say":"Sure, I can hold."}
-{"who":"dwight","say":[{"act":"picks up phone"}," Dunder Mifflin, Dwight Schrute. Please hold. ",{"act":"opens book, then picks up phone"}," Schrute Farms, guten tag. How can I help you? Yes, we have availability on those nights. How many in your party? Oh no, I'm sorry, no king beds. No queen either. Well, we make our own mattresses that don't conform to the traditional sizes. Closest would be twin. Thank you so much for calling. Call back again. Aufedersein!"]}
+{"who":"dwight","say":[{"act":"picks up phone"}," Dunder Mifflin, Dwight Schrute. Please hold. ",{"act":"opens book, then picks up phone"}," Schrute Farms, guten tag. How can I help you? Yes, we have availability on those nights. How many in your party? Oh no, I'm sorry, no king beds. No queen either. Well, we make our own mattresses that don't conform to the traditional sizes. Closest would be twin. Thank you so much for calling. Call back again. Auf Wiedersehen!"]}
 {"who":"jim","say":"Hey Dwight."}
 {"who":"dwight","say":"None of your business, Jim."}
-{"who":"jim","say":"Do you run the bed and breakfest?"}
+{"who":"jim","say":"Do you run the bed and breakfast?"}
 {"who":"dwight","say":"It is not a B and B."}
 {"scene":12}
-{"who":"dwight","mode":"talking-head","say":"Agrotourism is a lot more than a bed and breakfest. It consists of tourists coming to a farm, showing them around, giving them a bed, giving them brekafest."}
+{"who":"dwight","mode":"talking-head","say":"Agrotourism is a lot more than a bed and breakfast. It consists of tourists coming to a farm, showing them around, giving them a bed, giving them breakfast."}
 {"scene":13}
 {"who":"jim","say":"Does the Department of Health know about this?"}
 {"who":"dwight","say":["I'm not telling you anything. ",{"act":"lookings into the camera"}," Permits are pending. ",{"act":"phone rings"}," Dwight Schrute, Dunder Mifflin."]}
 {"who":"pam","say":"Hello, I'm looking for a room."}
 {"who":"dwight","say":"Okay, this is a mis-use of company phones."}
-{"who":"pam","say":"It says here you cater to the eldery."}
+{"who":"pam","say":"It says here you cater to the elderly."}
 {"who":"dwight","say":"Where did you read that?"}
-{"who":"pam","say":"Trip Advsior."}
+{"who":"pam","say":"Trip Advisor."}
 {"scene":14}
 {"who":"dwight","mode":"talking-head","say":"Trip Advisor is the life blood of the Agrotourism industry. A couple of bad reviews there, you might as well close up shop. That's what took down the Stalk Inn. One of the cutest little asparagus farms you'll ever see."}
 {"scene":15}
@@ -72,9 +72,9 @@
 {"scene":16}
 {"who":"jan","say":"So, um, I forgot to tell you that I need the car tonight."}
 {"who":"michael","say":"Oh! Um, actually, I need the car."}
-{"who":"jan","say":"Why? Improv? Why don't you just pretend you have a car? Good practice, incase you ever do a scene where you need to pretend you have a car?"}
+{"who":"jan","say":"Why? Improv? Why don't you just pretend you have a car? Good practice, in case you ever do a scene where you need to pretend you have a car?"}
 {"scene":17}
-{"who":"michael","mode":"talking-head","say":"Use to have two cars, traded 'em in, now we're down to one. Good economic sense. Although the new car is a Porsche. For her."}
+{"who":"michael","mode":"talking-head","say":"Used to have two cars, traded 'em in, now we're down to one. Good economic sense. Although the new car is a Porsche. For her."}
 {"scene":18}
 {"who":"dwight","say":"One cardigan, one sleeping cardigan and one sleep apnea mask."}
 {"who":"angela","say":"What about my cherub figurine?"}
@@ -116,7 +116,7 @@
 {"who":"michael","mode":"talking-head","say":"I just love sales. I love it to death. It's as simple as that. And I don't get to do it enough as a manager, so I took this second job. I count it as a hobby. Some people have golf, or relaxing."}
 {"who":"mr-figaro","say":"What's going on here?"}
 {"who":"michael","say":"Hey, I just got off the phone, and I was gonna make another call."}
-{"who":"mr-figaro","say":"We're a legit operation with a license from the city I can show you. We pay minimum wage against commision--"}
+{"who":"mr-figaro","say":"We're a legit operation with a license from the city I can show you. We pay minimum wage against commission--"}
 {"who":"michael","say":"No, they're with me, so... this is Nick Figaro, manager to the stars!"}
 {"scene":24}
 {"who":"dwight","say":"We have three rooms, each with a different theme."}
@@ -124,7 +124,7 @@
 {"who":"dwight","say":"American, Irrigation, and Night-Time."}
 {"who":"pam","say":"Irrigation."}
 {"who":"jim","say":"Nice."}
-{"who":"dwight","say":"I'll put you down for Irrigation. Well then, do you have any special needs or diertary restrictions?"}
+{"who":"dwight","say":"I'll put you down for Irrigation. Well then, do you have any special needs or dietary restrictions?"}
 {"who":"jim","say":"Yes. We will be requiring a bed time story."}
 {"who":"dwight","say":"No."}
 {"who":"jim","say":"Not even Harry Potter?"}
@@ -148,7 +148,7 @@
 {"who":"pam","say":"What?"}
 {"who":"jim","say":"Oh, I thought you asked me what our chances were in being murdered here tonight."}
 {"scene":29}
-{"who":"jim","mode":"talking-head","say":"You know, I've just realized, this is Pam's and my first night away together. I use to play it over my head, and it was just a little bit different. Maybe a uh, nice hotel. Or a romantic dinner. Wine... uh but, wine that wasn't made out of beets. Didn't think Dwight would be involved at all. And uh, I always imagined less manure. I mean, some manure, just... less."}
+{"who":"jim","mode":"talking-head","say":"You know, I've just realized, this is Pam's and my first night away together. I used to play it over my head, and it was just a little bit different. Maybe a uh, nice hotel. Or a romantic dinner. Wine... uh but, wine that wasn't made out of beets. Didn't think Dwight would be involved at all. And uh, I always imagined less manure. I mean, some manure, just... less."}
 {"who":"dwight","say":"Mose, what are you doing? No Mose! Put the-- Put the manure down! Put it down! Do not throw it! DO NOT THROW IT! Ow!"}
 {"scene":30}
 {"who":"michael","say":"Yes, is Mr. Hudson there?"}
@@ -179,7 +179,7 @@
 {"who":"mr-figaro","say":"Good for Vikram, because he out-sells you every night."}
 {"who":"michael","say":"Well, I hope this conversation has helped."}
 {"scene":34}
-{"who":"dwight","say":[{"act":"reading to Jim, Pam, and Mose"}," And Harry saw the white hand raise its wand, and felt Voldemort's surge of vicious anger. Saw the frail old man on the floor write in agony. \"Harry?\" It was over quickly as it had come. Harry stood shaking in the darkness, clutching the gate in the garden, his heart racing."]}
+{"who":"dwight","say":[{"act":"reading to Jim, Pam, and Mose"}," And Harry saw the white hand raise its wand, and felt Voldemort's surge of vicious anger. Saw the frail old man on the floor writhe in agony. \"Harry?\" It was over quickly as it had come. Harry stood shaking in the darkness, clutching the gate in the garden, his heart racing."]}
 {"scene":35}
 {"who":"michael","say":"What did you get tonight?"}
 {"who":"vikram","say":"Oh it looks like mixed masala, eggplant, and rice."}
@@ -252,7 +252,7 @@
 {"who":"dwight","say":["I am better than you have ever been or ever will be. ",{"act":"Ryan walks in"}]}
 {"who":"ryan","say":"Hey guys! What's happening? How's my favorite branch doin'?"}
 {"scene":43}
-{"who":"ryan","say":"Okay, Michael, why dont you start us off?"}
+{"who":"ryan","say":"Okay, Michael, why don't you start us off?"}
 {"who":"michael","say":"Um... that wasn't much of an introduction."}
 {"who":"ryan","say":"Ladies and gentlemen, your boss, Michael Scott."}
 {"who":"michael","say":"Ahh, still lame. Okay. All right. Thank you, Ryan, for that wonderful introduction. Okay, um, today we're gonna be talking... about...PowerPoint! PowerPoint! PowerPoint! PowerPoint!"}
@@ -271,7 +271,7 @@
 {"who":"jim","say":"Are you a cocktail waitress?"}
 {"who":"ryan","say":"You can not have another job if it affects your work here."}
 {"who":"michael","say":"It won't."}
-{"who":"ryan","say":"It did, all ready."}
+{"who":"ryan","say":"It did, already."}
 {"who":"michael","say":["Okay, honestly, it was unlikely I was gonna figure this out anyways. ",{"act":"Kelly laughs"}]}
 {"who":"kelly","say":"You're so funny."}
 {"who":"ryan","say":"Why is Darryl here? He works in the warehouse."}
@@ -291,7 +291,7 @@
 {"who":"michael","say":"It's whoever, not whomever."}
 {"who":"ryan","say":"No, it's whomever."}
 {"who":"michael","say":"No, whomever is never actually right."}
-{"who":"jim","say":"No, sometimes its right."}
+{"who":"jim","say":"No, sometimes it's right."}
 {"who":"creed","say":"Michael is right. It's a made-up word used to trick students."}
 {"who":"andy","say":"No. Actually, whomever is the formal version of the word."}
 {"who":"oscar","say":"Obviously it's a real word, but I don't know when to use it correctly."}
@@ -391,10 +391,10 @@
 {"scene":56}
 {"who":"kelly","say":"Well, I just need to know where this is going."}
 {"who":"darryl","say":"Hey, I like you. Oh yeah, what's not to like? But you need to access your uncrazy side, otherwise maybe this thing's run its course."}
-{"who":"kelly","say":"Don't you dare walk away from me Darryl Philben, you are the most selfish person I've ever met in my entire--"}
+{"who":"kelly","say":"Don't you dare walk away from me Darryl Philbin, you are the most selfish person I've ever met in my entire--"}
 {"who":"darryl","say":"Slow down, think it over."}
 {"scene":57}
-{"who":"kelly","mode":"talking-head","say":"Darryl Philben is the most complicated man that I've ever met. I mean, who says exactly what they're thinking? What kind of game is that?"}
+{"who":"kelly","mode":"talking-head","say":"Darryl Philbin is the most complicated man that I've ever met. I mean, who says exactly what they're thinking? What kind of game is that?"}
 {"scene":58}
 {"who":"creed","say":"Hey cuz, heard you're having money problems."}
 {"who":"michael","say":"No you didn't."}
@@ -445,7 +445,7 @@
 {"who":"oscar","say":"Michael, this is a presentation tool."}
 {"who":"michael","say":"You're a presentation tool if you think I'm gonna tell Jan about this."}
 {"who":"oscar","say":"I'm done!"}
-{"who":"michael","say":"No you're not! Ok, just... you're not a tool. Look, we'll tell her that it's bad, but it could've been a lot worse but due to some fancy financial foot work I was able to cut it in half."}
+{"who":"michael","say":"No you're not! Ok, just... you're not a tool. Look, we'll tell her that it's bad, but it could've been a lot worse but due to some fancy financial footwork I was able to cut it in half."}
 {"who":"oscar","say":"Jan is smart."}
 {"who":"michael","say":"She poses."}
 {"scene":69}

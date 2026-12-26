@@ -22,7 +22,7 @@
 {"who":["andy","stanley"],"as":"{andy}/{stanley}","manner":"singing","say":"Every new beginning comes from some other beginnings end."}
 {"who":"stanley","say":"Goodnight."}
 {"scene":8}
-{"who":"andy","say":"Whose your favorite iron chef?"}
+{"who":"andy","say":"Who's your favorite iron chef?"}
 {"who":"robert","say":[{"act":"speaking at the same time as andy"}," This is atrocious."]}
 {"who":"andy","say":"You go first."}
 {"who":"robert","say":"The ticketing software paints a picture of a sloppy, careless, error prone office."}
@@ -57,7 +57,7 @@
 {"scene":12}
 {"who":"gabe","say":"Hey."}
 {"who":"val","say":"Hey."}
-{"who":"gabe","say":"Monday's suck."}
+{"who":"gabe","say":"Mondays suck."}
 {"who":"val","say":["Yeaha...yup. ",{"act":"awkward silence then points to door"}," Just trying to get in."]}
 {"scene":13}
 {"who":"dwight","say":"I may have a little solution to our mistakes problem. This is a project I've been working on for quite some time and today, might be the day to use it."}
@@ -95,7 +95,7 @@
 {"who":"andy","say":"If we as a group make five mistakes in a day, something bad happens like we block Minesweeper."}
 {"who":"dwight","say":"Or in this case an email gets sent to Robert California containing the consultants report from last year. Remember the one that recommended the branch be shutdown? And as a fail-safe also every negative email you've ever written about him to the group will also be forwarded to him."}
 {"who":"kelly","say":"What emails are you talking about?"}
-{"who":"dwight","say":"Robert's favorite songs: Creep by TLC, Creep by Radio Head. You remember that one Jim? There is no way he hasn't strangled at least one stripper. Oscar. He eats his yogurt like he is punishing it for disappointing him. Kelly."}
+{"who":"dwight","say":"Robert's favorite songs: Creep by TLC, Creep by Radiohead. You remember that one Jim? There is no way he hasn't strangled at least one stripper. Oscar. He eats his yogurt like he is punishing it for disappointing him. Kelly."}
 {"who":"kelly","say":"That's not that bad actually."}
 {"who":"dwight","say":"P.S. We should should kill him."}
 {"who":"jim","say":"Wait, so you installed a doomsday device?"}
@@ -106,13 +106,13 @@
 {"who":"ryan","say":"We can't do this Dwight."}
 {"who":"dwight","say":[{"act":"Everyone angrily disagreeing"},"Smile...nod. Smile and nod."]}
 {"scene":16}
-{"who":"dwight","mode":"talking-head","say":"They are making me out to be a Bond villian. I like to think of myself as a brilliant scientist who will stop at nothing to remake the world. Like...not Doctor Moreau someone good. Doctor Frankenstein, Doctor Jekyll, not them. Doctor..."}
+{"who":"dwight","mode":"talking-head","say":"They are making me out to be a Bond villain. I like to think of myself as a brilliant scientist who will stop at nothing to remake the world. Like...not Doctor Moreau someone good. Doctor Frankenstein, Doctor Jekyll, not them. Doctor..."}
 {"scene":17}
 {"who":"andy","say":"Are you sure this is a good idea? I mean the thing about this office is, we make a lot of mistakes."}
 {"who":"dwight","say":"But the device will change that. Without a safety net, people will improve."}
 {"scene":18}
 {"who":"andy","say":"Alright everybody, looks like we need to be getting to work. Be extra careful. Double check everything or the accountability booster will getcha."}
-{"who":"stanley","say":"This doomsdays device sounds like a scare tactic to me."}
+{"who":"stanley","say":"This doomsday device sounds like a scare tactic to me."}
 {"who":"oscar","say":"There's an easy way to tell if this device is a sham. We just make a mistake. I'll send an order down to shipping before we've received payment."}
 {"who":"dwight","say":[{"act":"alert goes off"}," Oh, there's one mistake."]}
 {"who":"erin","say":"Now we only have four strikes left until a home run."}
@@ -160,8 +160,8 @@
 {"who":"jim","say":"Ok."}
 {"who":"dwight","say":"How about Scrantonstrangler666."}
 {"who":"jim","say":"Nope."}
-{"who":"dwight","say":"No. Oh shoot. Ha ha ha...You guys are never gonna shut down the machine, ok? But I appreciate your energy and your team work. If you applied this to your regular work, You won't even notice that the device is there, watching you ready to strike."}
-{"who":"kelly","say":"Wha...what's Dwight's mothers name."}
+{"who":"dwight","say":"No. Oh shoot. Ha ha ha...You guys are never gonna shut down the machine, ok? But I appreciate your energy and your teamwork. If you applied this to your regular work, You won't even notice that the device is there, watching you ready to strike."}
+{"who":"kelly","say":"Wha...what's Dwight's mother's name."}
 {"who":"jim","say":["Hmm...Heda. ",{"act":"alert"}," No."]}
 {"scene":28}
 {"who":"darryl","say":"Once you read the packet, sign the back."}
@@ -228,7 +228,7 @@
 {"who":"pam","say":"Uhm."}
 {"who":"erin","say":"Do you need a hand?"}
 {"who":"pam","say":["Yeah, do you need a hand? ",{"act":"everyone joins in"}]}
-{"who":"dwight","say":"If you hit another horse, you've dug to far."}
+{"who":"dwight","say":"If you hit another horse, you've dug too far."}
 {"scene":32}
 {"who":"robert","say":["I'll see you next week Will. ",{"act":"at the club, playing squash"}]}
 {"who":"jim","say":"Robert."}
@@ -245,7 +245,7 @@
 {"who":"pam","say":"Uh, could we come in too? Just for some water."}
 {"who":"dwight","say":"Okay. Take off your shoes. Except you Kevin, they stay on."}
 {"who":"pam","say":"Oh, wow. I forgot how pretty your house is."}
-{"who":"dwight","say":"This is the new addition, built my Erasmus Schrute in 1808. It doubled as a tuberculosis recovery room until 2009."}
+{"who":"dwight","say":"This is the new addition, built by Erasmus Schrute in 1808. It doubled as a tuberculosis recovery room until 2009."}
 {"scene":34}
 {"who":"val","say":"That's too much Doodle and not enough Lab."}
 {"who":"darryl","say":"Yeah, when are they gonna do a Labradoodle that's just Lab?"}
@@ -268,7 +268,7 @@
 {"who":"oscar","say":"Why haven't we heard anything? It's 4:45. There's only 15 minutes left."}
 {"who":"angela","say":"Oh, now you can do math? Where were you 2 hours ago 'A Beautiful Mind'-"}
 {"who":"oscar","say":"I made a mistake. I'm sorry."}
-{"who":"stanley","say":["I know how to save the company, everyone. Just write a petition, get everyones' signature, including our clients, march down to Florida, and shove it up your butt! Ha! ",{"act":"laughing and drinking Brandy"}]}
+{"who":"stanley","say":["I know how to save the company, everyone. Just write a petition, get everyone's signature, including our clients, march down to Florida, and shove it up your butt! Ha! ",{"act":"laughing and drinking Brandy"}]}
 {"who":"oscar","say":"It's not that funny."}
 {"scene":38}
 {"who":"erin","say":[{"act":"Kevin comes around corner with a pan, ready to strike Dwight, Pam shakes her head"}," Oh, Pam. You got something on your shirt."]}
@@ -311,7 +311,7 @@
 {"who":"jim","say":"What kinda iPhone is that?"}
 {"who":"robert","say":"It's the standard one. The one everyone has."}
 {"who":"jim","say":"Oh yeah. I have the one that nobody has. Is there anything interesting?"}
-{"who":"robert","say":"It depends Jim. Do you find one-day only Jet Blue sales to Buffalo interesting?"}
+{"who":"robert","say":"It depends Jim. Do you find one-day only JetBlue sales to Buffalo interesting?"}
 {"who":"jim","say":["Ha ha. No, I don't. No, I don't. Alright, well, I am sore and obviously horrible at this, so- ",{"act":"texting on his phone"}]}
 {"who":"robert","say":"My serve!"}
 {"scene":41}

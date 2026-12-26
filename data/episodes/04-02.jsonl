@@ -29,7 +29,7 @@
 {"who":"michael","say":"You guys! Yes! Yes!"}
 {"who":"pam","say":"Toby, was this your fun little way of congratulating us?"}
 {"who":"toby","say":"Yes."}
-{"who":"michael","say":["Oh kay, mind is exploding. Get over here. ",{"act":"gestures to Pam to get up"}," Come on. Come here. Okay, okay, ",{"act":"to Jim"}," stand up. ",{"act":"Jim moves over in chair"}," OK, here we go. ",{"act":"holding both Pam and Jim's hand"}," Everyone, this is a day that will live in infamy. Because today, is the day that Jim and Pam become one."]}
+{"who":"michael","say":["Okay, mind is exploding. Get over here. ",{"act":"gestures to Pam to get up"}," Come on. Come here. Okay, okay, ",{"act":"to Jim"}," stand up. ",{"act":"Jim moves over in chair"}," OK, here we go. ",{"act":"holding both Pam and Jim's hand"}," Everyone, this is a day that will live in infamy. Because today, is the day that Jim and Pam become one."]}
 {"who":"jim","say":"Actually, we've been dating for a couple months."}
 {"who":"michael","say":["I love you guys, so much. ",{"act":"hugs Jim"}]}
 {"who":"jim","say":["Ohh.. ",{"act":"Michael goes to hug Pam, phone rings"}]}
@@ -112,7 +112,7 @@
 {"who":"ryan","say":"OK..."}
 {"who":"michael","say":["Woooo!",{"act":"laughs"}," I think Ryan has a gay crush on me."]}
 {"who":"ryan","say":"Enough! OK? This is inappropriate and it stops right now. Do you understand?"}
-{"who":"michael","say":["Yes, everybody, come on. Settle town. Let's get serious here. Um Ryan, has a very special, important presentation to do, which we will be doing in the conference room in ",{"act":"looks at Ryan"}," 10 minutes?"]}
+{"who":"michael","say":["Yes, everybody, come on. Settle down. Let's get serious here. Um Ryan, has a very special, important presentation to do, which we will be doing in the conference room in ",{"act":"looks at Ryan"}," 10 minutes?"]}
 {"who":"ryan","say":"Perfect."}
 {"who":"michael","say":"Sounds good. OK, alright."}
 {"scene":11}
@@ -122,7 +122,7 @@
 {"scene":13}
 {"who":"jim","mode":"talking-head","say":["Wait a second. Last time I checked, Dunder Mifflin already has a website. And quite frankly, I'm not really sure what's wrong with it. ",{"act":"Jim at his desk, showing the Dunder Mifflin website reading \"Under Construction. Coming Christmas 2002!\""}]}
 {"scene":14}
-{"who":"ryan","say":"This is a massive overhaul. We're getting younger. Sleeker. And more agile so that we adapt to the market place. All essential personnel will be issued Blackberries for company use."}
+{"who":"ryan","say":"This is a massive overhaul. We're getting younger. Sleeker. And more agile so that we adapt to the marketplace. All essential personnel will be issued Blackberries for company use."}
 {"who":"michael","say":"OOhh. Gimmme, gimme, gimme, gimme, gimme, gimme."}
 {"who":"ryan","say":"I'll stick around to help you set them up afterwards. Any questions? Dwight?"}
 {"who":"dwight","say":"What if we don't want to use a Blackberry because they are stupid and pointless?"}
@@ -162,7 +162,7 @@
 {"who":"jim","mode":"talking-head","say":"And... that is why we waited so long to tell people."}
 {"scene":18}
 {"who":"ryan","say":"OK, what's up?"}
-{"who":"michael","say":"Yeah, kay. I was just... After the presentation, just wanted to make sure, that vis-a-vie, that everything in the office is business as usual?"}
+{"who":"michael","say":"Yeah, kay. I was just... After the presentation, just wanted to make sure, that vis-a-vis, that everything in the office is business as usual?"}
 {"who":"ryan","say":"Well it is business, but not as usual."}
 {"who":"michael","say":"Yeah, I know I understand... we're making great strides and we're updating, but business as usual, no?"}
 {"who":"ryan","say":["No. ",{"act":"shaking head"}," We're throwing out the entire playbook, we're starting from scratch, we're implementing a brand new system."]}
@@ -188,7 +188,7 @@
 {"who":"kelly","say":"I want you to tell me that you care about me. That is what I want."}
 {"who":"ryan","say":"Kelly, I'm your boss now, OK? You can't keep talking to me like I'm your boyfriend."}
 {"who":"kelly","say":"Oh big strong man, fancy new whatever. I don't think you ever cared about me."}
-{"who":"ryan","say":"I never cared about you? Six months ago Karen Filipelli sent me an email. Asked me out. I said no, because I was committed to our relationship."}
+{"who":"ryan","say":"I never cared about you? Six months ago Karen Filippelli sent me an email. Asked me out. I said no, because I was committed to our relationship."}
 {"who":"kelly","say":"Well, I hope you're still committed because I'm pregnant."}
 {"scene":23}
 {"who":"kelly","say":[{"act":"shaking head"}]}
@@ -234,7 +234,7 @@
 {"who":"michael","say":"Oh, I dunno, they're launching a big new business plan. New website, blah blah blah. He's being a real twerp about it, so, it's all about youth, and agility and streamlining and trying to squeeze out the older people."}
 {"who":"jan","say":"He's such a snake."}
 {"who":"michael","say":"Well..."}
-{"who":"jan","say":"I hope he's gets hit with an ageism suit."}
+{"who":"jan","say":"I hope he gets hit with an ageism suit."}
 {"who":"michael","say":"What is that... word?"}
 {"who":"jan","say":"Ageism? Companies they can't discriminate against people due to old age. Like a couple years ago we tried to force out some of the older branch managers with a mandatory retirement age and then Ed Truck, your old boss, threatened us with a lawsuit, so we had to back off."}
 {"who":"michael","say":"So older people have just as many rights as younger people?"}

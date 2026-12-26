@@ -192,7 +192,7 @@
 {"who":"gabe","say":"No... How far away is the Sun?"}
 {"who":"andy","manner":"happily","say":"Uh, 93 million miles."}
 {"who":"jim","to":"gabe","say":"Is it?"}
-{"who":"andy","say":["Yeah! And the diameter of the Sun is 870,000 miles, which makes it 109 times wider than the Earth, and... ",{"act":"Gabe looks visibily annoyed"}," 333,000 times heavier than the Earth,..."]}
+{"who":"andy","say":["Yeah! And the diameter of the Sun is 870,000 miles, which makes it 109 times wider than the Earth, and... ",{"act":"Gabe looks visibly annoyed"}," 333,000 times heavier than the Earth,..."]}
 {"who":"gabe","say":["Shut up about the Sun! SHUT UP about the SUN! ",{"act":"slams fist, hurting his hand"}]}
 {"scene":37}
 {"who":"andy","mode":"talking-head","say":[{"act":"alone in his car"}," I am unhappy with the confusing and, at times, confrontational nature of that meeting. I wanted it to go better. I WANTED IT TO GO BETTER!!"]}
@@ -307,7 +307,7 @@
 {"who":"jim","say":"That's very..."}
 {"who":"nellie","say":"You've got a Thai woman, out in the back. Sockee! Sockee!"}
 {"who":"gabe","say":"Okay, that's not gonna be..."}
-{"who":"nellie","say":["Sockee!... is her name. Okay? Shes administering massage, all right, if you need it. If you don't, whatever, just talk to her! She's a person! Either way, 50 minutes of that and you...you are cracking to go. ",{"act":"smiles"}]}
+{"who":"nellie","say":["Sockee!... is her name. Okay? She's administering massage, all right, if you need it. If you don't, whatever, just talk to her! She's a person! Either way, 50 minutes of that and you...you are cracking to go. ",{"act":"smiles"}]}
 {"scene":53}
 {"who":"oscar","say":"Is there a front runner?"}
 {"who":"jim","say":"You know what? They all just sort of blend together after a while."}
@@ -327,7 +327,7 @@
 {"who":"gabe","say":"All right."}
 {"who":"jo","say":"Here. Jim! Did you hear Stern this morning?"}
 {"who":"jim","say":"No, was it good?"}
-{"who":"jo","say":["Ohh, Robin was good. She's always good. Keeps him on his toes. Its Howard's show though. ",{"act":"picks up resume from Jim's desk"}," Whose is this? Darryl Philbin. Ohh. Very nice to see a familiar face on top. Ah... a little long aren't we? Four pages? Is this the same Darryl Philbin who's had two jobs in ten years at one company?"]}
+{"who":"jo","say":["Ohh, Robin was good. She's always good. Keeps him on his toes. It's Howard's show though. ",{"act":"picks up resume from Jim's desk"}," Whose is this? Darryl Philbin. Ohh. Very nice to see a familiar face on top. Ah... a little long aren't we? Four pages? Is this the same Darryl Philbin who's had two jobs in ten years at one company?"]}
 {"who":"darryl","say":"Yes, thanks to you, who promoted me, after we, uh, interfaced."}
 {"who":"jo","say":"Coordinated and implemented receipt storage and delivery of over 2.5 billion units of inventory. 2.5 billion, Darryl? 2.5 billion units of what?"}
 {"who":"darryl","say":"Paper material, ma'am."}
@@ -356,7 +356,7 @@
 {"who":"kelly","say":"Excuse me, Ms. Bennett, may I have a word?"}
 {"who":"jo","say":"Okay."}
 {"who":"kelly","say":["Uh,... can it be in private? ",{"act":"to Gabe"}," Don't worry, it's not about you. ",{"act":"Gabe smiles and leaves"}," As Minority Executive, I think it's my responsibility to let you know that Gabe is gross. I don't think it's professional that he was sleeping with the receptionist, and then when Erin dumped him, so that she could be with Andy, he became a total crazy stalker psycho."]}
-{"who":"jo","say":["Welcome to Scranton, Jo. Land of a thousand problems only you can fix. ",{"act":"Jo's phone starts vibrating, she picks it up and sees Dwight has texted her \"Dwight's ability as a manager has lead him to higher levels of proffesional success,\""}," Oh for god's sake. He's texting me his resume one line at a time. These are costing me ten cents a piece, you jackass! I'm roaming!"]}
+{"who":"jo","say":["Welcome to Scranton, Jo. Land of a thousand problems only you can fix. ",{"act":"Jo's phone starts vibrating, she picks it up and sees Dwight has texted her \"Dwight's ability as a manager has led him to higher levels of professional success,\""}," Oh for god's sake. He's texting me his resume one line at a time. These are costing me ten cents a piece, you jackass! I'm roaming!"]}
 {"scene":57}
 {"who":"creed","to":"jordan","say":["Get me our biggest client on the phone, right this instant. ",{"act":"closes his office door"}]}
 {"who":"jordan","say":"Who is our biggest client?"}

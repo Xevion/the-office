@@ -15,7 +15,7 @@
 {"who":"michael","say":"I do Ping. Herrow. I Ping!"}
 {"who":"david-brent","say":"You can't do that these days. You can't."}
 {"who":"michael","say":"No, no, no. And people don't understand that is has nothing to do with making fun of a different nationality."}
-{"who":"david-brent","say":["No, no. No, comedy is a place where the mind goes to tickle itself. That's what she said. ",{"act":"laughs"},". ",{"act":"hugs Michaels"}," Ohh."]}
+{"who":"david-brent","say":["No, no. No, comedy is a place where the mind goes to tickle itself. That's what she said. ",{"act":"laughs"},". ",{"act":"hugs Michael"}," Ohh."]}
 {"who":"michael","say":"That's good. Pleasure to meet you."}
 {"who":"david-brent","say":"Where are you working?"}
 {"who":"michael","say":"Dunder Mifflin."}
@@ -43,7 +43,7 @@
 {"who":"andy","say":"Thank you so much Tuna Turner. You are simply the best."}
 {"who":"jim","say":"Listen, this isn't a favor, all right? This is a good idea. We all win."}
 {"who":"andy","say":"Go higher. I get super flexible when I'm nervous."}
-{"who":"jim","say":["Wow. ",{"act":"sees guy at Erin's desk"}," Stop, stop, stop, stop, stop, stop. Hey, Andy, I'm really, really sorry to do this to you, but I have a meeting today that I totally forgot, so I can't be apart of this seminar."]}
+{"who":"jim","say":["Wow. ",{"act":"sees guy at Erin's desk"}," Stop, stop, stop, stop, stop, stop. Hey, Andy, I'm really, really sorry to do this to you, but I have a meeting today that I totally forgot, so I can't be a part of this seminar."]}
 {"who":"andy","say":"No. What? You can't do that. You are a critical part of this seminar. You're the charming warm-up guy,"}
 {"who":"jim","say":"I know."}
 {"who":"andy","say":"If the seminar was a meal, you'd be the amuse-bouche. You like, signal the flavors of the whole night."}
@@ -76,9 +76,9 @@
 {"who":"dwight","say":"You promised us whales. These are worms."}
 {"who":"andy","say":"They're not worms, Dwight, okay? They're just people with tiny businesses. They're baby whales which is even cuter."}
 {"who":"stanley","say":"I'm out."}
-{"who":"andy","say":"Stanley, you're suppose to close."}
+{"who":"andy","say":"Stanley, you're supposed to close."}
 {"who":"phyllis","say":"I'm out too."}
-{"who":"andy","say":"What? I already lost Jim. Salesmen are suppose to help each other out. We're suppose to be a team."}
+{"who":"andy","say":"What? I already lost Jim. Salesmen are supposed to help each other out. We're supposed to be a team."}
 {"who":"dwight","say":"We're no more a team than the people staying in the same hotel are a team."}
 {"scene":11}
 {"who":"michael","say":"You know what might be kind of fun? I was thinking , you know Andy is having a seminar today? What if we went in as a greek couple? Mikanos and..."}
@@ -137,7 +137,7 @@
 {"who":"ryan","say":"Yes."}
 {"who":"andy","say":"All right!"}
 {"who":"ryan","say":"Yes, I'll do it."}
-{"who":"andy","say":"Okay, than you so much. It's going to be so awesome."}
+{"who":"andy","say":"Okay, thank you so much. It's going to be so awesome."}
 {"who":"ryan","say":"And if I flake, I flake."}
 {"who":"andy","say":"What?"}
 {"scene":19}
@@ -149,7 +149,7 @@
 {"scene":20}
 {"who":"andy","say":"Welcome everybody. Awesome to see you guys. My name is Andy Bernard but you can call me The Nard Dog."}
 {"who":"older-woman","say":"Hi Nard Dog. I'm Lu Peachem."}
-{"who":"andy","say":["Let's get things started, shall we? You guys ready to hear from the Dunder Mifflin business experts? Good. Well, as you can see on your program... first up is a speech called, \"Don't Just Dream it, do it.\" Yes! Please give a big hand to Mr. Kevin Malone. ",{"act":"plays Ozzy Osboure's Crazy Train"}]}
+{"who":"andy","say":["Let's get things started, shall we? You guys ready to hear from the Dunder Mifflin business experts? Good. Well, as you can see on your program... first up is a speech called, \"Don't Just Dream it, do it.\" Yes! Please give a big hand to Mr. Kevin Malone. ",{"act":"plays Ozzy Osbourne's Crazy Train"}]}
 {"who":"kevin","say":[{"act":"running laps around the conference room"}," Yes!"]}
 {"scene":21}
 {"who":"kevin","say":"There are some people who have charm and some people who don't. Guess which type I am. Charm type."}
@@ -169,7 +169,7 @@
 {"scene":25}
 {"who":"kelly","say":"I could sit here, and I could tell you the ten secrets of business, and you would have a great time, and you would learn a lot. But who better to tell you than the Yale University adjunct professor in management, Professor Scott Powell, who I have on my Blackberry. It's ringing."}
 {"who":"professor-powell","say":"Hey, Kelly Kapoor. What a delicious surprise."}
-{"who":"kelly","say":"Profess Powell, you are on speakerphone."}
+{"who":"kelly","say":"Professor Powell, you are on speakerphone."}
 {"who":"professor-powell","say":"Uh, why?"}
 {"who":"kelly","say":"Do you think you could tell us the ten secrets of business?"}
 {"who":"professor-powell","say":"Um, there aren't really ten secrets."}
@@ -277,7 +277,7 @@
 {"who":"jim","mode":"talking-head","say":"I was blue group, so it was second from the top."}
 {"who":"pam","mode":"talking-head","say":"And Tom..."}
 {"who":"jim","mode":"talking-head","say":"Was in the green group."}
-{"who":"pam","mode":"talking-head","say":"And Jim's mom suggested that Jim spend time hanging with the kids in his reading group, because she though that would be a good influence."}
+{"who":"pam","mode":"talking-head","say":"And Jim's mom suggested that Jim spend time hanging with the kids in his reading group, because she thought that would be a good influence."}
 {"who":"jim","mode":"talking-head","say":"And that's what I told him."}
 {"who":"pam","mode":"talking-head","say":"Right. But how'd you say it?"}
 {"who":"jim","mode":"talking-head","say":"\"My mom thinks you're too dumb to hang out with.\""}

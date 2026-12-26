@@ -46,7 +46,7 @@
 {"scene":9}
 {"who":"andy","say":"Why even read business books? We should be studying war. Going to places like Gettysburg. Where is that?"}
 {"who":"erin","say":"It's right here in PA."}
-{"who":"andy","say":[{"act":"gags, coughs"}," Well we should take a fieldtrip there. I mean, that would be so cool. I wonder if that bus downstairs is-"]}
+{"who":"andy","say":[{"act":"gags, coughs"}," Well we should take a field trip there. I mean, that would be so cool. I wonder if that bus downstairs is-"]}
 {"who":"angela","say":"Okay, Andy, we get it. It's a trip to Gettysburg."}
 {"who":"andy","say":"That sounds super inspiring! I'm in!"}
 {"who":"dwight","say":"Gettysburg? Hmm. Could be interesting. Second-most northern battle in the Civil War."}
@@ -118,7 +118,7 @@
 {"who":"dwight","say":"Total deaths belongs to Gettysburg but when you're talking about D.P.A., that's deaths per acre..."}
 {"who":"erin","say":"Mm-hmm."}
 {"who":"dwight","say":"...nothing beats the battle of Schrute Farms."}
-{"who":"erin","say":"Oh. D.P.A. sounds way more important that total deaths."}
+{"who":"erin","say":"Oh. D.P.A. sounds way more important than total deaths."}
 {"who":"dwight","say":["Oh, it is. And you should read some of these letters that the soldiers wrote home. I mean, it makes the battle of Gettysburg sound like a bunch of schoolgirls wrestling over a hairbrush. ",{"act":"laughs"}," I'm telling you, they're heartbreaking too. So beautifully written."]}
 {"who":"oscar","say":"Dwight, what are you telling this girl?"}
 {"who":"dwight","say":"The truth."}
@@ -158,7 +158,7 @@
 {"who":"robert","say":"No."}
 {"who":"stanley","say":[{"act":"murmurs"}," Thought it was worth a try."]}
 {"scene":20}
-{"who":"darryl","say":"That's fascinating. Tell me, what's the significance of the peach orchard, thought?"}
+{"who":"darryl","say":"That's fascinating. Tell me, what's the significance of the peach orchard, though?"}
 {"who":"park-ranger","say":"Oh, well, that's a great question. Actually some of the most-"}
 {"who":"dwight","say":"Excuse me, I got a question for you."}
 {"who":"park-ranger","say":"Sure."}
@@ -213,7 +213,7 @@
 {"scene":29}
 {"who":"andy","say":"Spangler Springs is a mile this way."}
 {"who":"jim","say":"Oh wow. So that's two miles if you incorporate the walk back."}
-{"who":"andy","say":"Its... I mean come on."}
+{"who":"andy","say":"It's... I mean come on."}
 {"who":"phyllis","say":"I don't think I should walk anymore. You know all I had for breakfast was oatmeal, yogurt, coffee, orange juice and toast. Two poached eggs. And then half a sandwich on the bus."}
 {"who":"andy","say":"Alright fine. You know what - I guess this place just hasn't rubbed off on you the way I hoped it would. I'm still going. And I'm not going to ask anymore. I'm not even going to look back. I'm just going to assume that you're with me."}
 {"who":"dwight","say":[{"act":"Andy looks back to find everyone sitting"}," You said you weren't going to look back."]}
@@ -289,7 +289,7 @@
 {"who":"andy","say":"Water."}
 {"who":"jim","say":"Oh-ho, I am in."}
 {"scene":40,"deleted":2}
-{"who":"jim","mode":"talking-head","say":"I'm excited, I've actually never been to Gettysburg. Uh, my family was gonna go once, but then my brothers convinced me if was full of dead soldier zombies, so I freaked out and we turned the car around. But I'm older now, I can outrun a zombie."}
+{"who":"jim","mode":"talking-head","say":"I'm excited, I've actually never been to Gettysburg. Uh, my family was gonna go once, but then my brothers convinced me it was full of dead soldier zombies, so I freaked out and we turned the car around. But I'm older now, I can outrun a zombie."}
 {"scene":41,"deleted":2}
 {"who":"andy","mode":"talking-head","say":"Getting everyone on the bus, check. Giving everyone hats, check. Sexiest eastern European girls, uh, check."}
 {"scene":42,"deleted":2}
@@ -321,7 +321,7 @@
 {"who":"erin","say":"Nothing, I just-"}
 {"who":"andy","say":"What would you say?"}
 {"who":"erin","say":"That it'll be the first shipment out today."}
-{"who":"andy","say":["That is exactly the right thing to say! Do it! Git-er-done! Phyllis, you just married Joe Order, you're new name is Phyllis Order ",{"act":"fill this order"},", get it?"]}
+{"who":"andy","say":["That is exactly the right thing to say! Do it! Git-er-done! Phyllis, you just married Joe Order, your new name is Phyllis Order ",{"act":"fill this order"},", get it?"]}
 {"who":"phyllis","say":"I don't get it."}
 {"who":"andy","say":"Jim, in regards to our high-five scheduled for four PM today, it has been moved up to now. Yes."}
 {"who":"jim","say":"We didn't have one scheduled."}

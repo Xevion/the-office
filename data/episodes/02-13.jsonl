@@ -7,7 +7,7 @@
 {"who":"jim","say":"Nothin' much what's up with you?"}
 {"who":"michael","say":"Oh, oh, wow! I walked right into that. Oh, that's brilliant!"}
 {"scene":2}
-{"who":"michael","say":"Hey, Stanley, is that jacket make of up-dog?"}
+{"who":"michael","say":"Hey, Stanley, is that jacket made of up-dog?"}
 {"who":"stanley","say":"I'm on the phone."}
 {"scene":3}
 {"who":"michael","say":"Mmm, what flavour coffee is that? Up-dog?"}
@@ -28,7 +28,7 @@
 {"who":"jim","say":[{"act":"mouthing"}," So close."]}
 {"who":"michael","say":[{"act":"low"}," Damn it."]}
 {"scene":6}
-{"who":"michael","say":"Today is spring cleaning day here at Dunder Mifflin. And yes I know its January. I am not an idiot. But, if you do your Spring cleaning in January; guess what you don't have to do in the spring? Anything. They say a cluttered desk means a cluttered mind. Well I say that an empty desk means a..."}
+{"who":"michael","say":"Today is spring cleaning day here at Dunder Mifflin. And yes I know it's January. I am not an idiot. But, if you do your Spring cleaning in January; guess what you don't have to do in the spring? Anything. They say a cluttered desk means a cluttered mind. Well I say that an empty desk means a..."}
 {"who":"dwight","say":"Empty mind."}
 {"who":"michael","say":"No, that's not... no, that's not what I was going to say."}
 {"scene":7}
@@ -47,9 +47,9 @@
 {"who":"michael","say":"I will do all the talking."}
 {"who":"dwight","say":"Ok, let him know that I'm here."}
 {"who":"oscar","say":"Hello."}
-{"who":"michael","say":"What difference does it make whether your here?"}
+{"who":"michael","say":"What difference does it make whether you're here?"}
 {"who":"oscar","say":"Hello?"}
-{"who":"michael","say":"Hi, Oscar its Michael."}
+{"who":"michael","say":"Hi, Oscar it's Michael."}
 {"who":"dwight","say":"And Dwight."}
 {"who":"michael","say":"Yechh, yeah, um, heard you were under the weather?"}
 {"who":"oscar","say":"Yeah I think I came down with the flu."}
@@ -59,7 +59,7 @@
 {"who":"michael","say":"What are your symptoms?"}
 {"who":"oscar","say":"I have the chills."}
 {"who":"michael","say":"Umm, hmmm."}
-{"who":"oscar","say":"I feel nauseous and my heads killing."}
+{"who":"oscar","say":"I feel nauseous and my head's killing."}
 {"who":"dwight","say":"Checks out."}
 {"who":"oscar","say":"Michael is there anything you need from me? I'd like to go back to bed."}
 {"who":"michael","say":"I need you to go back to bed. I need you to get better. See you Monday. Unless you're still sick. So have a great long weekend."}
@@ -118,7 +118,7 @@
 {"who":"stanley","say":"Hmm?"}
 {"who":"michael","say":[{"act":"Michael presses a button for Stanley"}," Peach iced tea. You're going to hate it."]}
 {"scene":17}
-{"who":"dwight","say":"Hey Oscar how ya doin'? Dwight Schrute calling. Listen a little question for you, buddy. I called six minutes ago and no one answered. So I was wondering if you could explain. Oh, I see, so. Sounds like you're too sick to come into work but your well enough to go to the pharmacy."}
+{"who":"dwight","say":"Hey Oscar how ya doin'? Dwight Schrute calling. Listen a little question for you, buddy. I called six minutes ago and no one answered. So I was wondering if you could explain. Oh, I see, so. Sounds like you're too sick to come into work but you're well enough to go to the pharmacy."}
 {"scene":18}
 {"who":"dwight","mode":"talking-head","say":"There are several different ways to tell if a perp is lying. The liar will avoid direct eye contact. The liar will cover part of his or her face with his hands, especially the mouth. The liar will perspire. Unfortunately I spoke to Oscar on the phone so none of this is useful."}
 {"scene":19}
@@ -133,7 +133,7 @@
 {"who":"jim","say":"Um, I had asked Michael if I could head up the Oscar investigation and he said that only Dwight was capable of handling such sensitive material."}
 {"who":"dwight","say":"Is that true?"}
 {"who":"michael","say":"Um, I don't know, yeah, yeah, yeah it is."}
-{"who":"dwight","say":"Thank you Michael. I know your telling the truth."}
+{"who":"dwight","say":"Thank you Michael. I know you're telling the truth."}
 {"who":"michael","say":"Ok."}
 {"who":"dwight","say":"I can tell. I won't let you down."}
 {"who":"michael","say":"Good."}
@@ -144,13 +144,13 @@
 {"who":"jim","say":"No, that's alright, thank you though. It's, I, gotta do some cleaning, should probably stick around here."}
 {"who":"michael","say":"Hey you know what we could do? We could spread out a blanket in the break room. Have a little picnic order some 'za. Talk about you know who."}
 {"who":"jim","say":"Oh, ah, no but no. You know what let's go out. That was a good idea. Let's go out."}
-{"who":"michael","say":"I know just he place."}
+{"who":"michael","say":"I know just the place."}
 {"scene":20}
 {"who":"michael","say":[{"act":"at Hooters"}," Oh man, you should order milk. Get it?"]}
 {"scene":21}
 {"who":"michael","mode":"talking-head","say":"Why do I like Hooters? Well I will give you two reasons, the boobs and the hot wings."}
 {"scene":22}
-{"who":"michael","say":"Oh, here we go, here we go. Bogy at 3 o'clock. Hi."}
+{"who":"michael","say":"Oh, here we go, here we go. Bogey at 3 o'clock. Hi."}
 {"who":"dana","say":"Hey I'm Dana. Welcome to Hooters."}
 {"who":"michael","say":"We're not worthy. We're not worthy. Hello Dana, I am Michael and this is Jim and we are brothers."}
 {"who":"jim","say":"Nope we're not brothers."}
@@ -181,7 +181,7 @@
 {"who":"jim","say":"Um, she's easy to talk to I guess and she's got a really good sense of humor."}
 {"who":"michael","say":"Really?"}
 {"who":"jim","say":"Uh-huh."}
-{"who":"michael","say":"Never get's any of my jokes."}
+{"who":"michael","say":"Never gets any of my jokes."}
 {"who":"jim","say":"What about you?"}
 {"who":"michael","say":"Her boobs, definitely."}
 {"who":"jim","say":"Wow, that's not what I meant."}
@@ -239,7 +239,7 @@
 {"scene":34}
 {"who":"kelly","say":"Jim, why didn't you tell me you had a crush on Pam?"}
 {"scene":35}
-{"who":"jim","mode":"talking-head","say":["Well the cats out of the bag. I used to have a crush on Pam and now I ",{"act":"hesitate"}," don't. Riveting."]}
+{"who":"jim","mode":"talking-head","say":["Well the cat's out of the bag. I used to have a crush on Pam and now I ",{"act":"hesitate"}," don't. Riveting."]}
 {"scene":36}
 {"who":"kevin","say":"Nice... she is so hot."}
 {"scene":37}
@@ -282,7 +282,7 @@
 {"who":"michael","say":["I, oh, just, um, I know I was trying to, expense reports. And then God, Toby, you know he just... I know. I'm just, I just hope that, I just hope that ",{"act":"starts to get choked up"}," this doesn't affect our friendship! Stupid, this is so stupid."]}
 {"who":"jim","say":"Hey, hey, wow, wow. Listen man it's, you know what. It's not a big deal."}
 {"who":"michael","say":"Ok, I'm fine, no I know, I'm good, I'm good, it's just."}
-{"who":"jim","say":"Look its one day, everything's gonna be alright. No big deal. You good?"}
+{"who":"jim","say":"Look it's one day, everything's gonna be alright. No big deal. You good?"}
 {"who":"michael","say":"Yeah I'm good."}
 {"who":"jim","say":"Good."}
 {"scene":41}
@@ -303,7 +303,7 @@
 {"who":"jim","say":"Ready?"}
 {"who":"pam","say":"Yep."}
 {"scene":44}
-{"who":"michael","mode":"talking-head","say":"People are always coming to me. \"Michael, I have a secret. Your the only one I trust.\" No thanks, because keeping a secret can only lead to trouble. Like I was watching Cinemax last weekend. This movie, Portrait of a... Prostitute something. Secrets of a Call... More Secrets of a Call Girl. And the lead character, Shila, is framed for murder. She goes on the run and winds up working at a bordello in Malibu. I don't, I don't want to live like that. I like it here. I don't want to be Shila, I like being Michael Scott."}
+{"who":"michael","mode":"talking-head","say":"People are always coming to me. \"Michael, I have a secret. You're the only one I trust.\" No thanks, because keeping a secret can only lead to trouble. Like I was watching Cinemax last weekend. This movie, Portrait of a... Prostitute something. Secrets of a Call... More Secrets of a Call Girl. And the lead character, Shila, is framed for murder. She goes on the run and winds up working at a bordello in Malibu. I don't, I don't want to live like that. I like it here. I don't want to be Shila, I like being Michael Scott."}
 {"scene":45,"deleted":1}
 {"who":"michael","say":"Hello. Pammy want a cracker?"}
 {"who":"pam","say":"No thanks. You got a package."}
@@ -323,7 +323,7 @@
 {"who":"dwight","say":"Oh, man, it's really back there."}
 {"who":"michael","say":"Do you feel it?"}
 {"who":"dwight","say":"Yeah. I can barely..."}
-{"who":"michael","say":[{"act":"mug falls off Michel's desk and smashes on the floor"}," God... damn it, Dwight! That's great."]}
+{"who":"michael","say":[{"act":"mug falls off Michael's desk and smashes on the floor"}," God... damn it, Dwight! That's great."]}
 {"who":"dwight","say":"Should I clean out my desk?"}
 {"who":"michael","say":[{"act":"pulls a brand new mug out of his desk door"}," That won't be necessary."]}
 {"scene":47,"deleted":3}

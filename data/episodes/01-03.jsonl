@@ -88,7 +88,7 @@
 {"who":"dwight","say":"Oh gee, then why do I have an office?"}
 {"who":"jim","say":"I thought it was a workspace?"}
 {"who":"pam","say":"OK. Dwight. Are you really in charge of picking the health care plan?"}
-{"who":"dwight","say":"Yes. And my decision in final."}
+{"who":"dwight","say":"Yes. And my decision is final."}
 {"who":"pam","say":"This is a ridiculously awful plan. Because you cut everything."}
 {"who":"dwight","say":"Aww, times are tough, Pam. Deal with it."}
 {"who":"jim","say":"You cut more than you had to, didn't you?"}
@@ -151,7 +151,7 @@
 {"scene":23}
 {"who":"michael","manner":"on the phone","say":"Calling you to ask you a little favoroonie my friend. Um, trying to give the troops around here a little bit of a boost. And I was thinking that maybe we could take them down to take a spin on your big ride."}
 {"who":"man-on-phone","say":"You mean the elevator that takes you down into the mineshaft? It's not really a ride."}
-{"who":"michael","say":"Its says here that it's a 300ft drop."}
+{"who":"michael","say":"It says here that it's a 300ft drop."}
 {"who":"man-on-phone","say":"It goes 300 feet into the earth, but it moves really slowly."}
 {"who":"michael","say":"So it's not a free fall?"}
 {"who":"man-on-phone","say":"It's an industrial coal elevator."}
@@ -169,7 +169,7 @@
 {"who":"jim","say":"Absolutely not."}
 {"who":"dwight","say":"Yes you did."}
 {"who":"jim","say":"No I didn't."}
-{"who":"dwight","say":"I know it was you. Fine. You know what? I'll have to interview each and every one of you until the perpetrator makes him or herself known. And until that time, there will be no health care coverage for any one!"}
+{"who":"dwight","say":"I know it was you. Fine. You know what? I'll have to interview each and every one of you until the perpetrator makes him or herself known. And until that time, there will be no health care coverage for anyone!"}
 {"scene":26}
 {"who":"jim","say":"Killer nanorobots?"}
 {"who":"pam","say":"It's an epidemic."}
@@ -215,7 +215,7 @@
 {"who":"jim","say":"Oh, interesting, what kind of shoes?"}
 {"scene":29}
 {"who":"jan","say":"Hello?"}
-{"who":"dwight","say":"Uh, hello. Uh, this is Dwight Schrute calling for Jan Levenson-Gould."}
+{"who":"dwight","say":"Uh, hello. Uh, this is Dwight Schrute calling for Jan Levinson-Gould."}
 {"who":"jan","say":"This is Jan."}
 {"who":"dwight","say":"Hi. Dwight Schrute calling, acting manager, Scranton branch. Listen, I needed your permission to fire Jim Halpert."}
 {"who":"jan","say":"Who is this?"}
@@ -274,7 +274,7 @@
 {"who":"stanley","say":"We all think you don't have a surprise."}
 {"who":"michael","say":"All right, I have some news for you. There is a big surprise. And... here it is. Here we go. And the big surprise is... Brrrrrrrr! Drum roll... Brrrrrrrr! Brrrrrrrr!"}
 {"scene":36}
-{"who":"michael","mode":"talking-head","say":"When I am backed into a corner, that is when I come alive. See I learned improve from the greats, like, um, Drew Carey and Ryan Stiles."}
+{"who":"michael","mode":"talking-head","say":"When I am backed into a corner, that is when I come alive. See I learned improv from the greats, like, um, Drew Carey and Ryan Stiles."}
 {"scene":37}
 {"who":"michael","say":[{"act":"clapping hands"}," God, yeah... Ah! This..."]}
 {"scene":38}
@@ -289,7 +289,7 @@
 {"who":"dwight","say":"Well, maybe they won't get slashed if you answer all my questions."}
 {"who":"oscar","say":"I'm reporting you."}
 {"scene":41,"deleted":2}
-{"who":"dwight","mode":"talking-head","say":"You know when ever a worker is promoted above their peers there's always going to be a little bit of jealousy. Uh, it's natural. And that's going to lead to goofing off and that's okay that's fine. As long as they are willing to suffer the consequences."}
+{"who":"dwight","mode":"talking-head","say":"You know whenever a worker is promoted above their peers there's always going to be a little bit of jealousy. Uh, it's natural. And that's going to lead to goofing off and that's okay that's fine. As long as they are willing to suffer the consequences."}
 {"scene":42,"deleted":3}
 {"who":"oscar","say":"Michael I need to talk to you."}
 {"who":"michael","say":"Sorry, too busy can't even come to the door."}
@@ -359,7 +359,7 @@
 {"who":"jim","say":"Well, then why are you wasting everybody else's time interrogating them?"}
 {"who":"dwight","say":"Well, because I want to know who wrote those diseases down."}
 {"who":"jim","say":"Right."}
-{"who":"dwight","say":"You want you to take this pen and this piece of paper and write this down. Write this down."}
+{"who":"dwight","say":"I want you to take this pen and this piece of paper and write this down. Write this down."}
 {"who":"jim","say":"Okay."}
 {"who":"dwight","say":"I, Jim Halpert..."}
 {"who":"jim","say":"Wait, slow down."}
@@ -367,7 +367,7 @@
 {"who":"jim","say":["One second 'cause that sounds really good. Is jackass one word or two? ",{"act":"Dwight sighs"}," One, right? 'Cause, 'cause of the show, it's one."]}
 {"who":"dwight","say":"One word."}
 {"scene":48,"deleted":9}
-{"who":"michael","mode":"talking-head","say":["I've really learned from the greats. The great improvisers, Drew Carey, Ryan Stiles, uh, the Brady guy not so much. He's more the signing, Wayne Brady. Um, Robin Williams. Oh, man, would I love to go head-to-head with him. Oh! That would be exciting. ",{"act":"as Robin Williams"}," \"Hi. I'm Mork from Ork.\" Well, I'm Bork from Spork. Nanoo, nanoo. Jibelee, baloobaloo. ",{"act":"as Robin Williams"}," \"That's Good morning, Vietnam!\" Well, hello to you. You know it would be... God. And you know what, sometimes when I'm watching somebody like um, like Jay Leno. He'll be half way through his step ",{"act":"snaps his fingers"}," And I will already be laughing at the punch line. He hasn't even gotten to it. He doesn't even know what it is it. So it's fun, you know it's fun having a mind that works like that. That is just a few steps ahead of... comedically ahead of like what's going on. Like I'll watch T.V. and I'll be watching a show and I will think, oh, I know someone's gonna walk in here right now and say something funny. And then they do. Or, um, I know they'll be like oh boy that person deserved to be slammed down. There's going to be some sort of insult. And there is. You know, there's like, \"Oh you're... God your butt is fat.\" And I knew it. I know it's like I knew they were going to say that. I knew they were gonna go there. Don't go there. Um, but other... You know it's like uh, you know Leno, um and Letterman, Carson, you know. Need I say more? No."]}
+{"who":"michael","mode":"talking-head","say":["I've really learned from the greats. The great improvisers, Drew Carey, Ryan Stiles, uh, the Brady guy not so much. He's more the singing, Wayne Brady. Um, Robin Williams. Oh, man, would I love to go head-to-head with him. Oh! That would be exciting. ",{"act":"as Robin Williams"}," \"Hi. I'm Mork from Ork.\" Well, I'm Bork from Spork. Nanoo, nanoo. Jibelee, baloobaloo. ",{"act":"as Robin Williams"}," \"That's Good morning, Vietnam!\" Well, hello to you. You know it would be... God. And you know what, sometimes when I'm watching somebody like um, like Jay Leno. He'll be half way through his step ",{"act":"snaps his fingers"}," And I will already be laughing at the punch line. He hasn't even gotten to it. He doesn't even know what it is it. So it's fun, you know it's fun having a mind that works like that. That is just a few steps ahead of... comedically ahead of like what's going on. Like I'll watch T.V. and I'll be watching a show and I will think, oh, I know someone's gonna walk in here right now and say something funny. And then they do. Or, um, I know they'll be like oh boy that person deserved to be slammed down. There's going to be some sort of insult. And there is. You know, there's like, \"Oh you're... God your butt is fat.\" And I knew it. I know it's like I knew they were going to say that. I knew they were gonna go there. Don't go there. Um, but other... You know it's like uh, you know Leno, um and Letterman, Carson, you know. Need I say more? No."]}
 {"scene":49,"deleted":10}
 {"who":"dwight","say":"Oh, um... Jan wants you to call her."}
 {"who":"michael","say":"We're all going bowling!"}

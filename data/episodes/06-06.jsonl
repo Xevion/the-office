@@ -15,16 +15,16 @@
 {"who":"michael","say":"Is there someone there? Who is there? I hear voices, is somebody there?"}
 {"who":"dwight","say":"Yeah!"}
 {"who":"michael","say":"Is someone there? I can't see you because I'm blind."}
-{"who":"dwight","say":"Its Jim and Pam, Michael."}
+{"who":"dwight","say":"It's Jim and Pam, Michael."}
 {"who":"michael","say":[{"act":"gasps"}," It is?"]}
 {"who":"dwight","say":"Yeah..."}
 {"who":"michael","say":["They're back? Oh! Oh! Oh, Pam! ",{"act":"reaching out with hands at chest level"}]}
 {"who":"jim","say":"Nope."}
 {"who":"michael","say":"And oh, Jim..."}
 {"who":"pam","say":"Hi, Michael."}
-{"who":"michael","say":"Oh, I haven't see you since my accident that I had when I fell- I fell into the pool of acid, eyes first. Blind guy."}
+{"who":"michael","say":"Oh, I haven't seen you since my accident that I had when I fell- I fell into the pool of acid, eyes first. Blind guy."}
 {"scene":4}
-{"who":"michael","mode":"talking-head","say":["Blind-guy McSqueezy. How do I describe it? It is a character I've been workshopping whose lack of vision gets him into all sorts of trouble. The women in my improve class absolutely hate him. ",{"act":"groans"}]}
+{"who":"michael","mode":"talking-head","say":["Blind-guy McSqueezy. How do I describe it? It is a character I've been workshopping whose lack of vision gets him into all sorts of trouble. The women in my improv class absolutely hate him. ",{"act":"groans"}]}
 {"scene":5}
 {"who":"meredith","say":"So what'd you bring us?"}
 {"who":"pam","say":"Some candy."}
@@ -87,7 +87,7 @@
 {"who":"jim","say":"Don't call her \"the mom.\""}
 {"who":"michael","say":"She's right on my way home from work."}
 {"who":"jim","say":"Then take a different way home, man!"}
-{"who":"michael","say":"I di- alright, I'll take surface streets, its- the last thing in the world I would want to do is upset Pam."}
+{"who":"michael","say":"I di- alright, I'll take surface streets, it's- the last thing in the world I would want to do is upset Pam."}
 {"who":"jim","say":"Okay, so we're good."}
 {"who":"michael","say":"Yeah."}
 {"scene":11}
@@ -102,7 +102,7 @@
 {"who":"pam","say":["Bottle of rum it is. ",{"act":"takes package out of bag"}," Alright, shall we?"]}
 {"who":"jim","say":"You know what, I am really slammed, trying to catch up on everything here and I know that Michael's slammed too. So, maybe we should do this when things are a little less crazy."}
 {"who":"pam","say":"Come on, it'll take two seconds."}
-{"who":"jim","say":["No, it- ",{"act":"high-pitched feedback as Jim starts to leave, feedback changes as he moves, turns over the mallard to see the listening devics, sighs, places mallard back on the desk"}]}
+{"who":"jim","say":["No, it- ",{"act":"high-pitched feedback as Jim starts to leave, feedback changes as he moves, turns over the mallard to see the listening devices, sighs, places mallard back on the desk"}]}
 {"scene":13}
 {"who":"michael","say":[{"act":"unwraps rum gift"}," Oh, wow."]}
 {"who":"pam","say":[{"act":"giggles"}]}
@@ -165,7 +165,7 @@
 {"scene":19}
 {"who":"andy","say":[{"act":"in Jim's office"}," How may I be of service to you?"]}
 {"who":"jim","say":["I am gonna need your advice ",{"act":"starts playing loud opera music, everyone can hear it, Creed starts crying"}," I was thinking about getting this opera for Dwight's birthday, what do you think?"]}
-{"who":"andy","say":[{"act":"both look at Dwight, Jim waves"}," This aurea is a joke."]}
+{"who":"andy","say":[{"act":"both look at Dwight, Jim waves"}," This aria is a joke."]}
 {"who":"jim","say":"Really?"}
 {"who":"andy","say":"What are you thinking?"}
 {"who":"jim","say":"I was gonna go with this one."}
@@ -343,4 +343,4 @@
 {"who":"kevin","say":[{"act":"Ryan is walking out of the office ahead of him"}," Oh... where'd you get that hat?"]}
 {"who":"ryan","say":"I'd rather not say."}
 {"scene":31}
-{"who":"dwight","say":[{"act":"walks into Jims office, twists the top of the pen that he placed in Jim's pen holder which has a bug in it, pushes play"}," ",{"act":"Jim's voice"}," \"We have our high quality 28 pound bond, our heavier 38 pound bond, or our...\" ",{"act":"pauses recording"}," I've got eight hours of this. Of course I wanted Jim to find the mallard, make him feel safe. Did you really think I would put my primary listening device in a wooden mallard? I'm not insane. ",{"act":"starts the recording again"}," \"...65 pound cover stock, which is the heaviest paper that will still feed smoothly through your desktop printer.\""]}
+{"who":"dwight","say":[{"act":"walks into Jim's office, twists the top of the pen that he placed in Jim's pen holder which has a bug in it, pushes play"}," ",{"act":"Jim's voice"}," \"We have our high quality 28 pound bond, our heavier 38 pound bond, or our...\" ",{"act":"pauses recording"}," I've got eight hours of this. Of course I wanted Jim to find the mallard, make him feel safe. Did you really think I would put my primary listening device in a wooden mallard? I'm not insane. ",{"act":"starts the recording again"}," \"...65 pound cover stock, which is the heaviest paper that will still feed smoothly through your desktop printer.\""]}

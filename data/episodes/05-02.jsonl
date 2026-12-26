@@ -125,7 +125,7 @@
 {"who":"jim","say":[{"act":"starts a stopwatch as Dwight yawns, stops it when Dwight is done"}," Yawn. Four seconds."]}
 {"who":"dwight","say":"What are you doing?"}
 {"who":"jim","say":"Oh you had said that you don't do anything personal during work time so... I'm just making sure."}
-{"who":"dwight","say":["Oh, so wait a minute, you're going to time me every time I yawn? That's absurd. ",{"act":"Jim smiles and starts the stopwatch"}," Really? ",{"act":"in a mocking voice"}," Oh hey look, monkey knows how to use a stopwatch everybody! He's ti-- ",{"act":"Dwight conceeds and goes back to work, Jim stops the watch"}]}
+{"who":"dwight","say":["Oh, so wait a minute, you're going to time me every time I yawn? That's absurd. ",{"act":"Jim smiles and starts the stopwatch"}," Really? ",{"act":"in a mocking voice"}," Oh hey look, monkey knows how to use a stopwatch everybody! He's ti-- ",{"act":"Dwight concedes and goes back to work, Jim stops the watch"}]}
 {"who":"jim","say":"Personal conversation. Seventeen seconds."}
 {"who":"dwight","say":["There is no way that that was-- ",{"act":"Jim starts the watch"}]}
 {"who":"jim","say":[{"act":"stops the watch"}," One second."]}
@@ -140,7 +140,7 @@
 {"who":"holly","say":"So, I've gone over corporate policy."}
 {"who":"michael","say":"What do you think? What do you think of this place?"}
 {"who":"holly","say":"Oh, it's very nice."}
-{"who":"michael","say":"Istn't it? Yeah, it's kind of... business/romantic. So you're from Des Moines?"}
+{"who":"michael","say":"Isn't it? Yeah, it's kind of... business/romantic. So you're from Des Moines?"}
 {"who":"holly","say":"Mmm."}
 {"who":"michael","say":"Wow, that sounds so... warm."}
 {"who":"holly","say":"In Summer."}
@@ -158,7 +158,7 @@
 {"who":"andy","say":"No, I did not. Was that any good?"}
 {"who":"jim","say":"Actually not. It was really so-so."}
 {"who":"dwight","say":["Ok. ",{"act":"Dwight turns around, but Jim holds up the stopwatch, threatening to start it"}]}
-{"who":"jim","say":["I mean I like all the crazy monsters and stuff. You know, like klingons and wookies and all that but... ",{"act":"Dwight begins to turn around again, Jim holds up the watch"}," Sorry, was there something you wanted to add, Dwight?"]}
+{"who":"jim","say":["I mean I like all the crazy monsters and stuff. You know, like klingons and Wookiees and all that but... ",{"act":"Dwight begins to turn around again, Jim holds up the watch"}," Sorry, was there something you wanted to add, Dwight?"]}
 {"who":"andy","say":"Is that anything like the original Battlestar Galactica?"}
 {"who":"jim","say":"You know, it's weird. It's practically a shot for shot remake."}
 {"who":"andy","say":["Really? ",{"act":"Dwight closes his eyes, clutches the paper in his hands"}," Huh, that's cool."]}
@@ -229,7 +229,7 @@
 {"who":"meredith","say":"Am I getting fired?"}
 {"who":"michael","say":"Now is really not the time, Meredith."}
 {"scene":20}
-{"who":"holly","say":"In this next section we examine the difference between sick days and personal days. Sick days are only to be used when an illness precludes you form doing your job or can spread to your coworkers. Personal days, on the other hand, are much more flexible."}
+{"who":"holly","say":"In this next section we examine the difference between sick days and personal days. Sick days are only to be used when an illness precludes you from doing your job or can spread to your coworkers. Personal days, on the other hand, are much more flexible."}
 {"scene":21}
 {"who":"phyllis","say":"Thank you, Meredith, this was delicious."}
 {"who":"meredith","say":"Hey, where is the steak sauce?"}
@@ -271,7 +271,7 @@
 {"who":"ryan","say":["We're never going to get what need from that guy. ",{"act":"still shaking head, pats Kevin on the shoulder and walks out of the kitchen"}]}
 {"scene":28,"deleted":2}
 {"who":"ryan","say":"Hey, anybody see a pair of sunglasses?"}
-{"who":"kevin","say":["Umm... I think I saw some in the kitchen. ",{"act":"toaster oven bell rings, Ryan opens it as smoke rolls out and he see's his melted sunglasses on the tray, Ryan takes cooked sunglasses to Kevin"}," Oh! I didn't do that. That was Kevin 1.0, but he hurt a lot of people Ryan, and I can't accept responsibility for what he did. ",{"act":"Ryan walks away and throws his sunglasses in the trash, Kevin smiles"}]}
+{"who":"kevin","say":["Umm... I think I saw some in the kitchen. ",{"act":"toaster oven bell rings, Ryan opens it as smoke rolls out and he sees his melted sunglasses on the tray, Ryan takes cooked sunglasses to Kevin"}," Oh! I didn't do that. That was Kevin 1.0, but he hurt a lot of people Ryan, and I can't accept responsibility for what he did. ",{"act":"Ryan walks away and throws his sunglasses in the trash, Kevin smiles"}]}
 {"scene":29,"deleted":3}
 {"who":"meredith","say":"What are we gonna do?"}
 {"who":"stanley","say":"About what?"}
@@ -289,7 +289,7 @@
 {"who":"michael","say":"What do you need?"}
 {"who":"meredith","say":"I'm getting fired, aren't I? I can't get fired. I got nothing else. Nothing. No skill set. Can't type, bad on the phone, not great with people."}
 {"who":"michael","say":"I... really want to keep you."}
-{"who":"meredith","say":"Where else am I gonna get another job that lets me come it at eleven and leave at four?"}
+{"who":"meredith","say":"Where else am I gonna get another job that lets me come in at eleven and leave at four?"}
 {"who":"michael","say":"Wait, what?"}
 {"who":"meredith","say":"I wish Toby was still here."}
 {"who":"michael","say":"Nnnngah!"}

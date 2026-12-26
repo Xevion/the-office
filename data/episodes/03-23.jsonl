@@ -4,7 +4,7 @@
 {"who":"michael","say":"Are we all set?"}
 {"who":"david-wallace","say":"Isn't our interview tomorrow?"}
 {"who":"michael","say":"Yes. I just happened to be in the neighborhood, thought I'd drop in and say hello."}
-{"who":"david-wallace","say":"You happened to be in mid-town Mahattan?"}
+{"who":"david-wallace","say":"You happened to be in mid-town Manhattan?"}
 {"who":"michael","say":"Thought I'd catch a show."}
 {"who":"david-wallace","say":"In the middle of a work day?"}
 {"who":"michael","say":"Naaah. You know what? Since I'm here, let me ask you a few questions about the job."}
@@ -21,7 +21,7 @@
 {"who":"david-wallace","say":"I'm really looking forward to our interview."}
 {"who":"michael","say":"And I'm really looking forward to working with you."}
 {"scene":2}
-{"who":"michael","say":["I got it made in the shade. I know this company. The other branch managers are total morons. ",{"act":"on cell phone"}," Hey, Pam yeah, I forgot what day the interview was and I drove to New York accidentially. I'll be like three hours late."]}
+{"who":"michael","say":["I got it made in the shade. I know this company. The other branch managers are total morons. ",{"act":"on cell phone"}," Hey, Pam yeah, I forgot what day the interview was and I drove to New York accidentally. I'll be like three hours late."]}
 {"scene":3}
 {"who":"kevin","say":[{"act":"Jim walk through the door sporting an obvious new haircut"}," Hey."]}
 {"who":"jim","say":"Hey, Kev."}
@@ -47,12 +47,12 @@
 {"who":"pam","say":"Hey. I think it looks great."}
 {"who":"jim","say":"Thanks, Pam."}
 {"scene":6}
-{"who":"pam","mode":"talking-head","say":["After I had my little outburst at the beach, Jim was really nice about it. He just basically said that he missed my friendship too and I would always mean a lot to him and I understand where he's coming from. For the record, I am not embarassed at all. It needed to be said, and I said it, and it only took me three years to summons the courage, so ",{"act":"quietly, and mock bowing"}," thank you."]}
+{"who":"pam","mode":"talking-head","say":["After I had my little outburst at the beach, Jim was really nice about it. He just basically said that he missed my friendship too and I would always mean a lot to him and I understand where he's coming from. For the record, I am not embarrassed at all. It needed to be said, and I said it, and it only took me three years to summon the courage, so ",{"act":"quietly, and mock bowing"}," thank you."]}
 {"scene":7}
 {"who":"michael","say":[{"act":"knock on door"}," Yeah."]}
 {"who":"dwight","say":"You wanted to see me?"}
 {"who":"michael","say":"Yes, the time has come to name my own replacement. So please hand this letter of congratulations to Dwight K. Schrute."}
-{"who":"dwight","say":["But that's my name. ",{"act":"opens letter and reads"}," Dwight, congratuations a-wipe. Don't screw the pooch. ",{"act":"begins to cry"}," Thank you."]}
+{"who":"dwight","say":["But that's my name. ",{"act":"opens letter and reads"}," Dwight, congratulations a-wipe. Don't screw the pooch. ",{"act":"begins to cry"}," Thank you."]}
 {"who":"michael","say":"Okay. Uh..."}
 {"who":"dwight","say":[{"act":"cries harder"}," Thank you, Michael."]}
 {"who":"michael","say":"Uh, okay."}
@@ -308,7 +308,7 @@
 {"who":"karen","say":"So we have all night. Where do you want to go first?"}
 {"who":"jim","say":"Oh, I dunno, how about the U.N.?"}
 {"who":"karen","say":"How often do you come here?"}
-{"who":"jim","say":"Um, everytime my sixth grade class has a field trip."}
+{"who":"jim","say":"Um, every time my sixth grade class has a field trip."}
 {"who":"karen","say":"I think you'll really enjoy this, adult Jim."}
 {"scene":46}
 {"who":"michael","say":["Hey, everybody. The next time you see me, I'll be working for corporate. Starting tomorrow, Dwight Schrute will be running the branch. So without further ado, ",{"act":"clicks on small tape player"}," I would like to start saying my goodbyes ",{"act":"Song: Thank You, by Natalie Merchant plays in background"}," Okay. Goodnight, and good luck."]}
@@ -390,7 +390,7 @@
 {"who":"phyllis","say":"No, but he wasn't qualified for the job he has now, and he got that one."}
 {"who":"oscar","say":[{"act":"laughs"}," Mm. Yeah."]}
 {"scene":59}
-{"who":"dwight","say":["Listen up! Come to the center of the room, please. This... ",{"act":"holds up paper that resemles a sheet sized dollar bill with Dwight's face in the middle"}," is a Schrute Buck. When you have done something good, you will receive one Schrute Buck. One thousand Schrute Bucks... equals an extra five minutes for lunch."]}
+{"who":"dwight","say":["Listen up! Come to the center of the room, please. This... ",{"act":"holds up paper that resembles a sheet sized dollar bill with Dwight's face in the middle"}," is a Schrute Buck. When you have done something good, you will receive one Schrute Buck. One thousand Schrute Bucks... equals an extra five minutes for lunch."]}
 {"who":"pam","say":[{"act":"raises hand"}," What is the cash value of a Schrute Buck?"]}
 {"who":"dwight","say":"Excellent question, Pam. 1/100th of a cent."}
 {"who":"oscar","say":"So ten thousand of your dollars is worth one real dollar?"}
@@ -485,7 +485,7 @@
 {"who":"michael","say":"David, I did not tell her."}
 {"scene":66}
 {"who":"andy","say":"It's like staring into my soul, when I look at this wall."}
-{"who":"dwight","say":["It's like outerspace without the stars, it's so black. ",{"act":"laughs"}]}
+{"who":"dwight","say":["It's like outer space without the stars, it's so black. ",{"act":"laughs"}]}
 {"who":"andy","say":"This is gonna look so awesome!"}
 {"who":"dwight","say":"It's so intimidating! Anyone who comes in here... is gonna have to take me seriously. Abandon all hope, ye who enter here!"}
 {"who":"andy","say":[{"act":"laughs"}," Totally!"]}
@@ -529,7 +529,7 @@
 {"who":"pam","say":"How'd it go?"}
 {"who":"michael","say":"No. No, Pam. I'm baaaaaack! For gooood! Kevin Nealon."}
 {"scene":71}
-{"who":"michael","say":"Everybody, may I have your attention please? It is with great honor and privilege that I announce to you that I have officially withdrawn my name for consideration from the corporate job. I know, I know, I know. \"Michael, what are you thinking? You were a shoe in.\" Well, got down there. I nailed the interview. And the strangest thing happened. Why is my office black?"}
+{"who":"michael","say":"Everybody, may I have your attention please? It is with great honor and privilege that I announce to you that I have officially withdrawn my name for consideration from the corporate job. I know, I know, I know. \"Michael, what are you thinking? You were a shoo-in.\" Well, got down there. I nailed the interview. And the strangest thing happened. Why is my office black?"}
 {"who":"dwight","say":"To intimidate my subordinates."}
 {"who":"michael","say":"That's stupid."}
 {"who":"dwight","say":"It was Andy's idea."}

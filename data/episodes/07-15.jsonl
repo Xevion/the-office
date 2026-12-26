@@ -7,7 +7,7 @@
 {"who":"darryl","say":"Thank you. \"Congratulations, Darryl. Let's get wasted.\" \"Have fun today, big guy.\" \"Aww, yeah. Party time. Whoo-whoop.\""}
 {"who":"pam","say":"It's possible that some people thought it was your birthday."}
 {"who":"darryl","say":"\"Hooray. Live it up big D. \" \"Days like this don't come often enough. Time to celebrate. You deserve this\"?"}
-{"who":"andy","say":["Birthday punches! ",{"act":"softly punching Darryl in the stomach"}," One two three four five sice seven eight!"]}
+{"who":"andy","say":["Birthday punches! ",{"act":"softly punching Darryl in the stomach"}," One two three four five six seven eight!"]}
 {"who":"pam","say":"I'm so sorry."}
 {"who":"darryl","say":[{"act":"tears welling up in his eyes"}]}
 {"who":"andy","say":"...thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five twenty-six!..."}
@@ -79,7 +79,7 @@
 {"scene":11}
 {"who":"jim","manner":"on the phone","say":["All right, I will fax over it to you. Whoop. I will fax it over to you. Okay. Thank you. ",{"act":"chuckles"}]}
 {"who":"dwight","say":["Okay, my name is j...j...j...j...j...j...j...j Jim Halpert and I will fax it in to you... under you. I'll fax it under you. Oh, excuse me. I just p...p...p...p pissed my pants. Not really. I didn't really. ",{"act":"clears throat"}]}
-{"who":"jim","say":[{"act":"goes to hand Dwight a valentines card"}," Wait."]}
+{"who":"jim","say":[{"act":"goes to hand Dwight a Valentine's card"}," Wait."]}
 {"who":"dwight","say":"You're just filling that out right now. That wasn't meant for me. I will not be your Valentine."}
 {"who":"jim","say":["Aww, nuts. ",{"act":"laughs"}]}
 {"scene":12}
@@ -121,7 +121,7 @@
 {"scene":15}
 {"who":"holly","mode":"talking-head","say":"I cannot keep myself from Michael. Everything he does is sexy. He has this undeniable animal magnetism. He's a jungle cat. The man exudes sex. He can put both his legs behind his head."}
 {"scene":16}
-{"who":"gabe","say":"Thank you all for meeting on such sort notice."}
+{"who":"gabe","say":"Thank you all for meeting on such short notice."}
 {"who":"michael","say":[{"act":"clears throat"}]}
 {"who":"gabe","say":"Yes?"}
 {"who":"michael","say":[{"act":"sitting in Holly's lap"}," Yes. Michael Scott, Dunder Mifflin. What is the purpose of this meeting?"]}
@@ -192,7 +192,7 @@
 {"who":"erin","say":"Oh, my God. It's a song."}
 {"who":"andy","say":"Whoa."}
 {"who":"erin","say":"What do you think is on it?"}
-{"who":"andy","say":[{"act":"softy"}," We should actually probably talk about it outside or we might make Darryl mad."]}
+{"who":"andy","say":[{"act":"softly"}," We should actually probably talk about it outside or we might make Darryl mad."]}
 {"who":"erin","manner":"softly","say":"Not if we're talking like this. I think it's okay. He doesn't seem to hear us."}
 {"who":"andy","say":"I think he can hear us."}
 {"who":"andy","manner":"softly","say":"That makes sense, 'cause I feel like I'd be able to hear us at this level."}
@@ -257,7 +257,7 @@
 {"who":"ryan","say":"You wanted to have sex in my office."}
 {"who":"pam","say":"No."}
 {"who":"jim","say":"Definitely not. That's disgusting."}
-{"who":"ryan","say":"No. It's... it's cool. Just try to put everything back were you found it. Text me when you're finished. I'll be out here."}
+{"who":"ryan","say":"No. It's... it's cool. Just try to put everything back where you found it. Text me when you're finished. I'll be out here."}
 {"who":"jim","say":"Hey, you don't have to..."}
 {"who":"pam","say":"That was so embarrassing. I'm gonna die."}
 {"who":"jim","say":"That was really rough."}
@@ -299,7 +299,7 @@
 {"scene":30}
 {"who":"holly","say":"Give me all your money and take off your clothes."}
 {"who":"michael","say":"We're not supposed to PDA."}
-{"who":"holly","say":"Come one. Nobody's looking. What's wrong?"}
+{"who":"holly","say":"Come on. Nobody's looking. What's wrong?"}
 {"who":"michael","say":"I haven't thought about you having to go back to Nashua."}
 {"who":"holly","say":"Maybe we didn't want to think about it. We can make it work. We'll date long-distance."}
 {"who":"michael","say":"That's what we said last time. Remember? We broke up on the drive. How's this gonna be any different?"}
@@ -351,7 +351,7 @@
 {"who":"andy","say":"Maybe it's just more like, \"be mine.\""}
 {"who":"erin","say":"Oh, yes. There's a note. \"A little cookie for you, my miss. But the real treasure is your Valentine's kiss.\""}
 {"who":"andy","say":"Mm."}
-{"who":"erin","say":["Mm. Oh. We're suppose to...mmm ",{"act":"leans in to kiss Andy"}]}
+{"who":"erin","say":["Mm. Oh. We're supposed to...mmm ",{"act":"leans in to kiss Andy"}]}
 {"who":"andy","say":["Hmm. ",{"act":"points to Gabe blowing a kiss to Erin"}]}
 {"scene":34}
 {"who":"michael","say":"Holly. Hey."}
@@ -366,7 +366,7 @@
 {"who":"holly","say":"The company. Nobody knows our future, but it's not gonna be decided by the company. It's not gonna be decided by anybody but us. What we are is up to you and me."}
 {"who":"michael","say":"Okay. Okay."}
 {"scene":35}
-{"who":"michael","say":["Ladies and gentlemen, I have an announcement to make. As of today, officially, Holly and I are moving into together. Yay! ",{"act":"claps"}," Thank you. Thank you. Oscar, this must be tough for you, watching this go down. You could not stand in the way of true love, my friend!"]}
+{"who":"michael","say":["Ladies and gentlemen, I have an announcement to make. As of today, officially, Holly and I are moving in together. Yay! ",{"act":"claps"}," Thank you. Thank you. Oscar, this must be tough for you, watching this go down. You could not stand in the way of true love, my friend!"]}
 {"who":"oscar","say":"Are you kidding? I wasn't trying to break you guys up."}
 {"who":"kevin","say":"Better luck next time, pal."}
 {"who":"michael","say":"Well, the point is, there will no longer be any need for PDA here at the office between us because, when we get home, we are going to make love to and with one another, and that, to me, is the best Valentine's Day present that a person could receive. So I bid you all adieu."}

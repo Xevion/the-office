@@ -23,7 +23,7 @@
 {"who":"roy","say":[{"act":"screams in pain"}," Ahh God!"]}
 {"who":"dwight","say":"Pam, please call security!"}
 {"scene":2}
-{"who":"dwight","mode":"talking-head","say":["Everyday, for eight years, I have brought pepper spray into this office to protect myself and my fellow employees. And everyday, for eight years, people have laughed at me. Well, who's laughing now? ",{"act":"Dwight blinks and winces in pain from the pepper spray"}]}
+{"who":"dwight","mode":"talking-head","say":["Every day, for eight years, I have brought pepper spray into this office to protect myself and my fellow employees. And every day, for eight years, people have laughed at me. Well, who's laughing now? ",{"act":"Dwight blinks and winces in pain from the pepper spray"}]}
 {"scene":3}
 {"who":"michael","say":"No need for consternation, everything is under control."}
 {"who":"jan","say":"Michael, last Friday one of your employees attacked another employee in your office!"}
@@ -75,9 +75,9 @@
 {"scene":12}
 {"who":"michael","say":"Ok, Darryl, ask me for a raise."}
 {"who":"jim","say":"Hey, Mike. Since Roy left I've been doing a lot more work, and I need a raise."}
-{"who":"michael","say":["Hmm, well that's interesting Darryl. I think... ",{"act":"mumbling softly"}," that maybe you should... ",{"act":"mumbling jibberish"}]}
+{"who":"michael","say":["Hmm, well that's interesting Darryl. I think... ",{"act":"mumbling softly"}," that maybe you should... ",{"act":"mumbling gibberish"}]}
 {"who":"jim","say":"I can't hear you."}
-{"who":"michael","say":["What I'm saying is that, ",{"act":"continues to mumble jibberish"}]}
+{"who":"michael","say":["What I'm saying is that, ",{"act":"continues to mumble gibberish"}]}
 {"who":"jim","say":"Still nothin'."}
 {"who":"michael","say":"Ok, see what I did?"}
 {"who":"jim","say":"No."}
@@ -193,7 +193,7 @@
 {"scene":27}
 {"who":"michael","say":"Let's get down to business. Why don't you tell me why you think you deserve a raise."}
 {"who":"darryl","say":"Well, it's simple Mike. I mean we merged these two branches right? So now we're shipping twice as many orders as we used to. With Roy gone we got a smaller crew. And I'm pickin' up all of his slack, so I think I should be compensated fairly, by gettin' a raise."}
-{"who":"michael","say":[{"act":"mumbles jibberish"}]}
+{"who":"michael","say":[{"act":"mumbles gibberish"}]}
 {"who":"darryl","say":"What? I can't hear you."}
 {"who":"michael","manner":"mumbling","say":"That was a very good point."}
 {"who":"darryl","say":"I can't-- what, Mike? Are you--"}
@@ -204,7 +204,7 @@
 {"who":"pam","say":"He could have broken your nose or something. Crazy. It's just so stupid. I mean, getting back with Roy and everything. I mean, what was I thinking, right?"}
 {"who":"jim","say":"No, I mean, you guys really seem to have a strong connection."}
 {"who":"pam","say":"Not anymore. It's, um... It's completely over now."}
-{"who":"jim","say":"We'll see. I'm sure you guys will... find you way back to one another someday."}
+{"who":"jim","say":"We'll see. I'm sure you guys will... find your way back to one another someday."}
 {"who":"pam","say":"Jim... I am really... sorry."}
 {"who":"jim","say":"Oh, yeah. Don't worry about it."}
 {"scene":29}
@@ -405,9 +405,9 @@
 {"scene":54}
 {"who":"andy","mode":"talking-head","say":["I graduated from anger management the same way I graduated from Cornell. On time. Now I'm back. Got a second chance, and I'm not gonna blow it. ",{"act":"in a forceful voice"}," So look out Dunder Mifflin! ",{"act":"laughs"}," ",{"act":"snaps"}," I mean, look out... in a fun way! You know, not like, I'm gonna hurt you..."]}
 {"scene":55}
-{"who":"andy","say":["Hey guys! Guess who's back! ",{"act":"Dwight pepper-spray's Andy"}," AHHH! ",{"act":"screams in pain"}," OH, GOD!"]}
+{"who":"andy","say":["Hey guys! Guess who's back! ",{"act":"Dwight pepper-sprays Andy"}," AHHH! ",{"act":"screams in pain"}," OH, GOD!"]}
 {"who":"dwight","say":"No need to thank me."}
 {"scene":56}
 {"who":"dwight","mode":"talking-head","say":"I am not a hero. I am a mere defender of the office. You know who's a real hero? Hiro, from Heroes. That's a hero. Also, Bono."}
 {"scene":57}
-{"who":"michael","mode":"talking-head","say":"Look, I am not a gazillionaire. I can't... I can't dress like Donald Trump dresses. I have to stay within the parameters of my budget. I can't shop at a fancy Norwegian boutique. I buy my suits the old fashioned way. I buy them from discount stores... or on eBay. And when I found out that Ross was having a midnight madness sale, I ran, not walked, as per the instructions on the flier. And I got there, and when the doors opened, all of these women ran to this one bin. And I did too. And I grabbed this suit. And a woman, sort of a, I don't know, Missy Elliot type, grabbed the jacket. And, uh, we had kind of a heated tug of war. And I could tell by the way she was screaming that this must be a get. And I figured she was just buying it for her husband, to answer your question from before. Um, anyway, she s... socked me, in the eye. And she got it, she got the suit. But, I went to the Ross, in Trenton New Jersey, and I found the exact same suit. And I didn't have to deal with Missy Elliot."}
+{"who":"michael","mode":"talking-head","say":"Look, I am not a gazillionaire. I can't... I can't dress like Donald Trump dresses. I have to stay within the parameters of my budget. I can't shop at a fancy Norwegian boutique. I buy my suits the old fashioned way. I buy them from discount stores... or on eBay. And when I found out that Ross was having a midnight madness sale, I ran, not walked, as per the instructions on the flier. And I got there, and when the doors opened, all of these women ran to this one bin. And I did too. And I grabbed this suit. And a woman, sort of a, I don't know, Missy Elliott type, grabbed the jacket. And, uh, we had kind of a heated tug of war. And I could tell by the way she was screaming that this must be a get. And I figured she was just buying it for her husband, to answer your question from before. Um, anyway, she s... socked me, in the eye. And she got it, she got the suit. But, I went to the Ross, in Trenton New Jersey, and I found the exact same suit. And I didn't have to deal with Missy Elliott."}

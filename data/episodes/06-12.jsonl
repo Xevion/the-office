@@ -136,7 +136,7 @@
 {"who":"darryl","say":"Uh, Matt is on a delivery. Just leave it here, I'll take it."}
 {"who":"oscar","say":"Ah, I'll just... wait for him."}
 {"who":"darryl","say":"Matt's a pretty good-looking dude, don't you think?"}
-{"who":"oscar","say":["I'll just leave it here with you. ",{"act":"drops checks, leaves. Daryl smirks"}]}
+{"who":"oscar","say":["I'll just leave it here with you. ",{"act":"drops checks, leaves. Darryl smirks"}]}
 {"scene":19}
 {"who":"michael","say":"Ryan come here!"}
 {"who":"ryan","say":"Whoa, whoa."}
@@ -175,7 +175,7 @@
 {"scene":21}
 {"who":"phyllis","say":["In the North Pole I spend many nights alone tinkering with toys. So today, let's put a twinkle in Ole Kris Kringle's eye! Let the party begin! ",{"act":"Dwight plugs in tree lights, office applauds."}]}
 {"scene":22}
-{"who":"michael","mode":"talking-head","say":"I don't ask for much for Christmas, I really don't. It's not like I'm begging people to buy me diamonds and ...broach pendants. \"Oh buy me something expensive or I'm gonna kill myself.\" That's not - I don't care about that. All I want to be is Santa. And, you want to take that away from me? Fine. Go ahead. But when you need my help because I am ruining everything, don't look at me."}
+{"who":"michael","mode":"talking-head","say":"I don't ask for much for Christmas, I really don't. It's not like I'm begging people to buy me diamonds and ...brooch pendants. \"Oh buy me something expensive or I'm gonna kill myself.\" That's not - I don't care about that. All I want to be is Santa. And, you want to take that away from me? Fine. Go ahead. But when you need my help because I am ruining everything, don't look at me."}
 {"scene":23}
 {"who":"michael","say":["Behold! ",{"act":"extends his arms"}," Jesus Christ. And I bring to you glad Christmas tidings. I want to remind everyone the true meaning of Christmas. ",{"act":"Angela claps"}," Those of you who wish to join me, that's great. I'm excited by that. And those of you who don't, I forgive you. But I never forget."]}
 {"who":"toby","say":"Wow Michael, like this must be obvious how wrong this is."}
@@ -186,7 +186,7 @@
 {"who":"michael","say":"Well you have to pick one or the other. Your choice. Pick your poison. Get back to me. In the meantime, I am going to spread my goodness all over this company!"}
 {"scene":24}
 {"who":"andy","say":"Hey Phyllis, could you not reveal to Erin that I'm her Secret Santa?"}
-{"who":"phyllis","say":"All right sweetie, I'll tell her its Michael."}
+{"who":"phyllis","say":"All right sweetie, I'll tell her it's Michael."}
 {"who":"andy","say":"Okay."}
 {"scene":25}
 {"who":["kelly","erin"],"as":"{kelly} and {erin}","manner":"singing","say":"I saw three ships come sailing in, on Christmas day, on Christmas day..."}
@@ -257,7 +257,7 @@
 {"who":"jim","say":"Not great. You heckled Santa for an hour and a half."}
 {"who":"michael","say":"That was a different guy. That was Jesus. Jesus sort of ruined the party. Hurt petulant Jesus."}
 {"who":"angela","say":"Are you serious? This is so offensive."}
-{"who":"michael","say":"You know what's even more offensive, is baling on this party because some... jerk ruined the first part of it. Dwight come here. Here's my debit card, I want you to go pick up a bunch of pizzas and meet me in the conference room."}
+{"who":"michael","say":"You know what's even more offensive, is bailing on this party because some... jerk ruined the first part of it. Dwight come here. Here's my debit card, I want you to go pick up a bunch of pizzas and meet me in the conference room."}
 {"who":"dwight","say":"What's your pin number?"}
 {"who":"michael","say":["I don't want to say. But, \"it's fun to stay at the -\" ",{"act":"nods to fill in blank, but Dwight doesn't know"}]}
 {"who":"michael","say":"\"It's fun to stay at the -\""}

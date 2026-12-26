@@ -26,7 +26,7 @@
 {"who":"jan","say":"A small number of people will be transferred to the Stamford branch, and the rest will be getting severance packages."}
 {"who":"michael","say":"Am I a small number person or a severance package person?"}
 {"who":"jan","say":"Well, we haven't made final decisions about personnel yet. But you're a severance package person."}
-{"who":"michael","say":["Oh... ",{"act":"burrys head in hands"}," Oh, my god. Oh, my god! I don't really get it 'cause we're not doing that bad and our numbers are gonna come up."]}
+{"who":"michael","say":["Oh... ",{"act":"buries head in hands"}," Oh, my god. Oh, my god! I don't really get it 'cause we're not doing that bad and our numbers are gonna come up."]}
 {"who":"jan","say":"Well, it's not all about numbers, Michael."}
 {"who":"michael","say":"Well..."}
 {"who":"jan","say":"It's... it's about talent."}
@@ -34,7 +34,7 @@
 {"who":"jan","say":"Our CFO believes that Josh is going to play an important role in our company's future."}
 {"who":"michael","say":"Oh really, what role is that? King of the stupid universe?"}
 {"scene":5}
-{"who":"michael","mode":"talking-head","say":"It is an outrage, that's all. It's... hey're making a huge, huge mistake. Let's see Josh replace these people. Let's see Josh find another Stanley. You think Stanleys grow on trees? Well they don't. There is no Stanley tree. Do you think the world is crawling with Phyllises? Show me that farm. With Phyllises and Kevins sprouting up all over the place. Ripe for the plucking. Show me that farm."}
+{"who":"michael","mode":"talking-head","say":"It is an outrage, that's all. It's... they're making a huge, huge mistake. Let's see Josh replace these people. Let's see Josh find another Stanley. You think Stanleys grow on trees? Well they don't. There is no Stanley tree. Do you think the world is crawling with Phyllises? Show me that farm. With Phyllises and Kevins sprouting up all over the place. Ripe for the plucking. Show me that farm."}
 {"scene":6}
 {"who":"michael","say":["Pictures. Memories. ",{"act":"Picks up a framed photo of Stanley's daughter from Stanley's desk"}," Look at that. They grow up so fast."]}
 {"scene":7}
@@ -141,12 +141,12 @@
 {"scene":30}
 {"who":"michael","mode":"talking-head","say":["Okay, this is it. ",{"act":"runs up the stairs of CFO's house, with Dwight"}," This is exactly what Michael Moore does, famous documentarian. He goes up to people with a camera and he's like \"Why did you do this? Why did you pollute? You are bad. You're a bad person.\" It's very dramatic. Although, I can't say I was a big fan of 'Bowling for Columbine', because I thought it was going to be a bowling movie, like 'Kingpin'. And it wasn't. It was something else."]}
 {"scene":31}
-{"who":"jan","say":"So, Josh will be running what is now called Dunder-Mifflin ,Northeast, which is all the offices north of Stamford. And Jim, fi you want the job, you'll be his number two."}
+{"who":"jan","say":"So, Josh will be running what is now called Dunder-Mifflin ,Northeast, which is all the offices north of Stamford. And Jim, if you want the job, you'll be his number two."}
 {"who":"josh","say":"Wow. Uh, sure. Absolutely."}
 {"who":"jan","say":"Awesome."}
 {"who":"josh","say":"Excuse me, Jan, I'm sorry... I'm gonna have to stop you there. I, um, will not be taking the job."}
 {"who":"jan","say":"Wha... excuse... why not?"}
-{"who":"josh","say":"As of today, I have accepted a senior managment position at Staples."}
+{"who":"josh","say":"As of today, I have accepted a senior management position at Staples."}
 {"who":"jan","say":"Today?"}
 {"who":"josh","say":[{"act":"nods"}]}
 {"who":"jan","say":"You leveraged your new position with us into another offer?"}
@@ -164,7 +164,7 @@
 {"who":"michael","say":"Excuse me, Mr. Wallace? David Wallace?"}
 {"who":"dwight","say":"Yes? What is the meaning of this?"}
 {"who":"michael","say":"Can you tell us why you are shutting down Scranton and putting 15 people out of work?"}
-{"who":"dwight","say":"Well, the branch is no longer finicially viable. It's simple dollars and cents."}
+{"who":"dwight","say":"Well, the branch is no longer financially viable. It's simple dollars and cents."}
 {"who":"michael","say":"Yes, but these are employees, Sir. These are human beings."}
 {"who":"dwight","say":"Listen, Scott... we're losing money, okay? It's not a charity; it's a business. And it's a dying business."}
 {"who":"michael","say":[{"act":"no longer talking to Dwight as Wallace"}," Stop... stop it! Just, okay. He's not going to say any of that."]}
@@ -183,7 +183,7 @@
 {"who":"jan","say":"Yeah."}
 {"who":"jim","say":"No, it's just I'm not sure if I um... well to be quite honest with you, Jan, I have a few unpleasant memories of Scranton. And um..."}
 {"who":"jan","say":"Michael."}
-{"who":"jim","say":"No. No, no. Just um... some personal stuff. And I'm not really ready to revist that, I don't think."}
+{"who":"jim","say":"No. No, no. Just um... some personal stuff. And I'm not really ready to revisit that, I don't think."}
 {"who":"jan","say":"Ah. Well, please think about it. And call me. We will do whatever we can to get you to stay."}
 {"who":"jim","say":"Okay."}
 {"scene":34}
@@ -200,7 +200,7 @@
 {"who":"kevin","say":"Hooters?"}
 {"who":"angela","say":"No."}
 {"scene":35}
-{"who":"dwight","say":["Ah. ",{"act":"takes a gulp of Gatorade and passes the bottle to Michael"}," Here, replinish your fluids."]}
+{"who":"dwight","say":["Ah. ",{"act":"takes a gulp of Gatorade and passes the bottle to Michael"}," Here, replenish your fluids."]}
 {"who":"michael","say":[{"act":"takes bottle and cleans off cap with his tie"}]}
 {"scene":36}
 {"who":"jan","say":[{"act":"in Scranton"}," Where's Michael?"]}
@@ -232,7 +232,7 @@
 {"who":"ryan","say":"I just don't want it to be weird, you know? I mean, I took his old job and his old desk."}
 {"who":"pam","say":"Yeah, that might be weird. Overall though, we still all have our jobs... so, good news, right?"}
 {"who":"ryan","say":"Oh, yeah, totally."}
-{"who":"kelly","say":["Ahhhhh! ",{"act":"hugs Ryan"}," I'm so happy we don't have to break up now, Ryan! ",{"act":"kisses him"}," This is the best day of my whole l ife!"]}
+{"who":"kelly","say":["Ahhhhh! ",{"act":"hugs Ryan"}," I'm so happy we don't have to break up now, Ryan! ",{"act":"kisses him"}," This is the best day of my whole life!"]}
 {"scene":42}
 {"who":"karen","say":"What you gonna do?"}
 {"who":"jim","say":"I really don't know. How you doing with all this?"}
@@ -270,7 +270,7 @@
 {"who":"phyllis","say":"Hey, I hear Jim's coming back."}
 {"who":"pam","say":"Really? Where did you hear that?"}
 {"who":"phyllis","say":"I was..."}
-{"who":"kevin","say":[{"act":"interupting"}," Hey Ryan, you coming?"]}
+{"who":"kevin","say":[{"act":"interrupting"}," Hey Ryan, you coming?"]}
 {"who":"ryan","say":"Uh yeah, we'll meet you there."}
 {"who":"kevin","say":"Awesome. Let's go, Phyllis."}
 {"who":"phyllis","to":"pam","say":"I'll tell you later."}
@@ -294,7 +294,7 @@
 {"who":"michael","say":"Oh, this was such a stupid idea! This was so stupid. I am such a stupid idiot. I let everybody down. Everybody hates me. I lost everybody's jobs. Nobody likes me anymore!"}
 {"who":"dwight","manner":"on the phone","say":"Oh my God!"}
 {"who":"michael","say":"What?!"}
-{"who":"dwight","say":": Stranford is closed! Michael, we're not closed. Stamford is closed. Stamford is closed."}
+{"who":"dwight","say":": Stamford is closed! Michael, we're not closed. Stamford is closed. Stamford is closed."}
 {"who":"michael","say":"We did it? We did it."}
 {"who":"dwight","say":"We did it!"}
 {"who":["michael","dwight"],"as":"{michael} and {dwight}","say":"We did it! We did it!"}

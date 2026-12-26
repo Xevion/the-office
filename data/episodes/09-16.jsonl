@@ -73,7 +73,7 @@
 {"who":"angela","say":"It's fine."}
 {"who":"dwight","say":"It's like a prehensile wing or something, you know?"}
 {"who":"angela","say":"Ugh! God, I can't. OK, I'll-"}
-{"who":"dwight","say":"It's a divet..."}
+{"who":"dwight","say":"It's a divot..."}
 {"who":"angela","say":"I'll help you!"}
 {"who":"dwight","say":"..where it was and it needs, it needs a..."}
 {"who":"angela","say":"Ugh."}
@@ -399,7 +399,7 @@
 {"scene":38}
 {"who":"toby","say":"Hi, I'm uh, Toby Flenderson. I'm here to see George Howard Scubb."}
 {"scene":39}
-{"who":"toby","mode":"talking-head","say":["This is the prison. Uh, I am not going in there with expectations, per say. Uh, I will meet George Howard Scubb. I will tell him that I believe he is innocent. I would understand if he felt motivated to hug me. I would understand if a friendship began. How did, how did Bogart put it? ",{"act":"imitating Humphrey Bogart"}," I think this is a start of my first friendship."]}
+{"who":"toby","mode":"talking-head","say":["This is the prison. Uh, I am not going in there with expectations, per se. Uh, I will meet George Howard Scubb. I will tell him that I believe he is innocent. I would understand if he felt motivated to hug me. I would understand if a friendship began. How did, how did Bogart put it? ",{"act":"imitating Humphrey Bogart"}," I think this is a start of my first friendship."]}
 {"scene":40}
 {"who":"clark","say":"So Pete was a librarian?"}
 {"who":"alice","say":"He worked as a librarian freshman year."}
@@ -475,13 +475,13 @@
 {"who":"erin","say":"Gabe!"}
 {"who":"gabe","say":"...a lot of the time."}
 {"who":"andy","say":"And Alice, uh, I understand you once dumped Pete, ouch."}
-{"who":"pete","say":"Dude, it was an amicable break up Andy."}
+{"who":"pete","say":"Dude, it was an amicable breakup Andy."}
 {"who":"alice","say":"Ok, while we're rewriting history, you never had a drinking problem."}
 {"who":"pete","say":"It was college. That is what you do."}
 {"who":"alice","say":"Yeah you're also supposed to go to classes, so there's that."}
 {"who":"erin","say":"Hey, Andy, is this at all work related?"}
 {"who":"andy","say":"We'll get to that. Gabe, did Erin ever tell you that she loves you?"}
-{"who":"gabe","say":[{"act":"laughs"}," Oh no no no no no no. She wouldn't even let me say it. It was adorable. She would plug her ears and scream her heat out."]}
+{"who":"gabe","say":[{"act":"laughs"}," Oh no no no no no no. She wouldn't even let me say it. It was adorable. She would plug her ears and scream her heart out."]}
 {"who":"erin","say":"Gabe, can you stop talking? Cause every word out of your mouth is like the squawk of an ugly pelican."}
 {"who":"gabe","say":"I got a tattoo for you."}
 {"who":"erin","say":"I didn't ask you to get that Nike Swoosh. Nobody did! You did that for you!"}
@@ -550,4 +550,4 @@
 {"who":"kevin","say":"Oh, why don't your famous stomachs help you now?"}
 {"who":"oscar","say":"Can someone please help me?"}
 {"who":"phyllis","say":["Ow, these teas are hot, can someone help me please? ",{"act":"Erin moves Oscar out of the way for Phyllis"}]}
-{"who":"oscar","say":["Just- People! I'm not going anywhere. Soon, my core will get strong again and when that happens I'll be able to- Head rush! Ah! Can someone please help me? ",{"act":"Kevin shuts door"}," I- Hey! I'm not going anywhere! I'll be right here! Oh that's not good. ",{"act":"Oscars computer reads: Coming this May: The Office: An American Workplace. Ten years in the making, a look at the lives and loves of an average American small business office."}," Hey guys! I've got twenty bucks for anyone who will help me. Kevin, would you like a pizza?"]}
+{"who":"oscar","say":["Just- People! I'm not going anywhere. Soon, my core will get strong again and when that happens I'll be able to- Head rush! Ah! Can someone please help me? ",{"act":"Kevin shuts door"}," I- Hey! I'm not going anywhere! I'll be right here! Oh that's not good. ",{"act":"Oscar's computer reads: Coming this May: The Office: An American Workplace. Ten years in the making, a look at the lives and loves of an average American small business office."}," Hey guys! I've got twenty bucks for anyone who will help me. Kevin, would you like a pizza?"]}

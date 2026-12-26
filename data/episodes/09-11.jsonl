@@ -48,7 +48,7 @@
 {"who":"clark","say":"If you really want to show appreciation, just give me half the commission."}
 {"who":"dwight","say":"Gosh, you know, I wish I could but, uh... No. Hey, listen, remember how everyone used to call you Dwight Junior and how much you loved that?"}
 {"who":"clark","say":[{"act":"sarcastically chuckling"}," I loved it."]}
-{"who":"dwight","say":"How would you like to pretend to by my son in order to land a sale?"}
+{"who":"dwight","say":"How would you like to pretend to be my son in order to land a sale?"}
 {"who":"clark","say":"If it'll lead to me being a salesman, I'll pretend to be your friend."}
 {"who":"dwight","say":["Then looks like we have a deal... Son ",{"act":"holds up a suit identical to his"}]}
 {"scene":9}
@@ -73,7 +73,7 @@
 {"who":"clark","say":"He calls me Clarky 'cause he's my Dad."}
 {"who":"dwight","say":"Guilty!"}
 {"who":"suit-store-father","say":"You don't meet many hunters these days."}
-{"who":"clark","say":["My dad is the best hunter there is. I mean, he's like a serial killer... of animals. One time, he snuck up behind a sleeping deer and just sawed its head right of. It was sick! ",{"act":"Dwight imitates sawing and blood spurting out of his neck, then makes a dying noise"}]}
+{"who":"clark","say":["My dad is the best hunter there is. I mean, he's like a serial killer... of animals. One time, he snuck up behind a sleeping deer and just sawed its head right off. It was sick! ",{"act":"Dwight imitates sawing and blood spurting out of his neck, then makes a dying noise"}]}
 {"who":"dwight","say":"It was his birthday, just turned three. So..."}
 {"who":"suit-store-father","say":"Ahh..."}
 {"scene":13}
@@ -100,7 +100,7 @@
 {"who":"phyllis","say":"Hey, where's my ring?"}
 {"who":"creed","say":"I'm sure it'll turn up."}
 {"scene":14}
-{"who":"athlead-employee","manner":"in the background","say":"Yes ma'am, you want to go east on Franklin, take that all the way to Commonweath. You'll see us on the right side, you can't miss us."}
+{"who":"athlead-employee","manner":"in the background","say":"Yes ma'am, you want to go east on Franklin, take that all the way to Commonwealth. You'll see us on the right side, you can't miss us."}
 {"who":"dennis","say":"...And I want to reach every demographic possible."}
 {"who":"jim","say":"No, I hear what you're saying, and we will. The thing is, we gotta lock down this key demographic first. The rest will come, I promise. Just give me a couple weeks, alright?"}
 {"who":"dennis","say":"We're talking weeks here, not months, right?"}
@@ -189,7 +189,7 @@
 {"who":"athlead-employee","say":"Darryl, I was a newspaper editor."}
 {"who":"athlead-employee","say":"Science teacher, volleyball coach."}
 {"who":"athlead-employee","say":"I work at a home shopping network."}
-{"who":"athlead-employee","say":["I'm a laywer. I'm the only one here who can honestly help. ",{"act":"group chuckles"}]}
+{"who":"athlead-employee","say":["I'm a lawyer. I'm the only one here who can honestly help. ",{"act":"group chuckles"}]}
 {"who":"jim","say":["And as you know, I was a paper salesman. ",{"act":"whispers to Darryl"}," Hey, I find it helps if you just picture everybody naked. ",{"act":"group overhears and chuckles"}]}
 {"who":"darryl","say":"Cool. Hey, thanks..."}
 {"who":"athlead-employee","say":"So how about we start over, hmm? Darryl, do you have any thoughts on the company?"}
@@ -208,7 +208,7 @@
 {"scene":24}
 {"who":"athlead-employee","say":"By the way, Jim talks about you all the time."}
 {"who":"pam","say":"That's sweet that he talks about me."}
-{"who":"athlead-employee","say":"It's too bad he still hast to work part time in Scranton though..."}
+{"who":"athlead-employee","say":"It's too bad he still has to work part time in Scranton though..."}
 {"who":"pam","say":"Well, that's funny because I think of him as working part time in Philadelphia."}
 {"who":"athlead-employee","say":"We can't wait until you move here."}
 {"scene":25}

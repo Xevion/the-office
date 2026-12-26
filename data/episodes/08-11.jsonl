@@ -11,7 +11,7 @@
 {"who":"jim","say":"Okay, done."}
 {"who":"erin","say":[{"act":"shows bloody hand"}," Does anyone have a first aid kit?"]}
 {"who":"darryl","say":["Check out this song I wrote: I'ma love you downstairs tonight... ",{"act":"overlapping chatter"}]}
-{"who":"jim","say":"All right, here we go! Everybody get read in three, two, good luck, one-"}
+{"who":"jim","say":"All right, here we go! Everybody get ready in three, two, good luck, one-"}
 {"scene":2}
 {"who":"andy","say":[{"act":"writing on board"}," Love letters, yes! I love it. What else can be done with paper?"]}
 {"who":"jim","say":"You can write a book about chairs."}
@@ -206,7 +206,7 @@
 {"who":"erin","say":["I did my part, babe. I'm just the bell girl. ",{"act":"Oscar rings bell"}]}
 {"who":"host","say":"Aesop's?"}
 {"who":"oscar","say":"Salman Rushdie."}
-{"who":"host","say":["Salman Rushdie is correct. ",{"act":"applause"}," Heading out to sea, sailors. On a square-rigged ship, the sale set furthest forward is called what? ",{"act":"Erin rings bell"}]}
+{"who":"host","say":["Salman Rushdie is correct. ",{"act":"applause"}," Heading out to sea, sailors. On a square-rigged ship, the sail set furthest forward is called what? ",{"act":"Erin rings bell"}]}
 {"who":"meredith","say":"Princess Ding-Dong, do not hit that bell unless-"}
 {"who":"erin","say":"Flying jib."}
 {"who":"host","say":["Flying jib is correct for the Einsteins. ",{"act":"cheers and applause"}]}
@@ -249,7 +249,7 @@
 {"who":"host","say":"I'm sorry, no. Over to the Einsteins."}
 {"who":"kevin","say":[{"act":"rings bell"}," Les Jolies Choses."]}
 {"who":"meredith","say":"Are you sure?"}
-{"who":"kevin","say":"Marie Cotillard exposes herself a number of times in that film."}
+{"who":"kevin","say":"Marion Cotillard exposes herself a number of times in that film."}
 {"who":"host","say":["The Einsteins win it! ",{"act":"applause"}]}
 {"who":"oscar","say":"No! Come on!"}
 {"scene":23}

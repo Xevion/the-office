@@ -64,7 +64,7 @@
 {"who":"jim","say":"You know what, just think about it, you'll be fine."}
 {"who":"pam","say":"Bye."}
 {"scene":3}
-{"who":"erin","mode":"talking-head","say":"Holly is ruining Michael's life. He thinks she is so special. And she's so not. Her personality is like a 3. Her sense of humor is a 2. Her ears are like a 7and a 4. Add it all up and what do you get? 16. And he treats her like she's a perfect 40. It's nuts."}
+{"who":"erin","mode":"talking-head","say":"Holly is ruining Michael's life. He thinks she is so special. And she's so not. Her personality is like a 3. Her sense of humor is a 2. Her ears are like a 7 and a 4. Add it all up and what do you get? 16. And he treats her like she's a perfect 40. It's nuts."}
 {"scene":4}
 {"who":"jim","say":"Cheer up. We made a sale."}
 {"who":"michael","say":"Just drive faster. I want to get back."}
@@ -82,8 +82,8 @@
 {"who":"michael","say":"Well I hope I make it."}
 {"scene":5}
 {"who":"jim","say":"Hello?"}
-{"who":"helene","say":"Hi Jim, it's Helen."}
-{"who":"jim","say":"Hey Helen. Is everything ok?"}
+{"who":"helene","say":"Hi Jim, it's Helene."}
+{"who":"jim","say":"Hey Helene. Is everything ok?"}
 {"who":"helene","say":"Everything is fine. Baby's fine. She has a tiny fever. I'm taking her for a check up. Nothing to worry about."}
 {"who":"jim","say":"Ok..."}
 {"who":"helene","say":"A tiny thing. I locked her in the car."}
@@ -106,7 +106,7 @@
 {"who":"jim","say":"Yes, and your mom got a very well deserved day off. So here's the thing though. I left Michael at the gas station on Benet."}
 {"who":"pam","say":"Understood."}
 {"who":"jim","say":"And his wallet and phone are on the seat next to me."}
-{"who":"pam","say":"Got it. I will put out a A.P.B. Otherwise known as a \"Ask Pam Beasley\". ... Did the phone cut off?"}
+{"who":"pam","say":"Got it. I will put out a A.P.B. Otherwise known as a \"Ask Pam Beesly\". ... Did the phone cut off?"}
 {"who":"jim","say":"Nope."}
 {"who":"pam","say":"Alright, just call me after the doctor."}
 {"who":"jim","say":"Ok. Bye."}
@@ -132,7 +132,7 @@
 {"who":"dwight","say":"Problem solved everyone. Space Orphan and Princess Nincompoop are off to rescue Michael. Unbelievable. I'm going. You drive, I got a car full of fox meat."}
 {"scene":10}
 {"who":"pam","say":["Cute. ",{"act":"enters office area"}," Very funny, everyone. Who wrote captions under my doodle? I'm not even kidding. They're pretty good."]}
-{"who":"oscar","say":"Which on in particular?"}
+{"who":"oscar","say":"Which one in particular?"}
 {"who":"andy","say":"Yeah, which one?"}
 {"who":"pam","say":"Well the first one has a surprise factor. \"I'm a suck suck-suckidy Sabre!\""}
 {"who":"andy","say":["Boo-yea! ",{"act":"office laughs"}]}
@@ -140,7 +140,7 @@
 {"who":"pam","say":"But, ah, I suppose the second one is the better written line."}
 {"who":"oscar","say":"You suppose?"}
 {"who":"darryl","say":"What's it say?"}
-{"who":"oscar","say":"\"I'm suppose to be wearing red gloves but my color cartridge portal, got jammed again.\""}
+{"who":"oscar","say":"\"I'm supposed to be wearing red gloves but my color cartridge portal, got jammed again.\""}
 {"who":"gabe","say":["Ok. ",{"act":"office laughs"}," No no no."]}
 {"who":"kevin","say":"Red gloves."}
 {"who":"darryl","say":"Keep it real."}
@@ -148,7 +148,7 @@
 {"who":"darryl","say":"And I will take you all down."}
 {"who":"andy","say":"You?"}
 {"who":"darryl","say":"I've been reading the comics to my daughter since she was three years old. Not once I have used the real captions to Family Circus. That crazy family is hilarious to her for one reason: me."}
-{"who":"andy","say":"Oh it is on like Genghis Khan wearing Sean Jean in Buton."}
+{"who":"andy","say":"Oh it is on like Genghis Khan wearing Sean Jean in Bhutan."}
 {"who":"pam","say":"Yes. You guys, I have the perfect idea. Ok, it will just take me ten minutes."}
 {"who":"andy","say":"Woo-hoo."}
 {"who":"kevin","say":"I can't wait."}
@@ -174,7 +174,7 @@
 {"who":"dwight","say":"Pam, this isn't a shopping trip."}
 {"who":"erin","say":"No."}
 {"who":"dwight","say":"This is a man-hunt slash rescue mission."}
-{"who":"pam","say":"Ok. I, just, when you are done or any time it's convent, I just thought since you are out..."}
+{"who":"pam","say":"Ok. I, just, when you are done or any time it's convenient, I just thought since you are out..."}
 {"who":"dwight","say":"Pam, I'm obviously going to get that stuff for you so just shut up."}
 {"who":"pam","say":["Ok, well it wasn't obvious so... ",{"act":"phone hangs up"}]}
 {"who":"dwight","say":"No word from Michael."}
@@ -215,7 +215,7 @@
 {"who":"hot-dog-guy","say":"Wow."}
 {"who":"michael","say":"With that I can buy... half the menu."}
 {"who":"hot-dog-guy","say":"I can't just go giving away hot dogs."}
-{"who":"michael","say":"All right. What do you do with the hog dogs that you don't sell?"}
+{"who":"michael","say":"All right. What do you do with the hot dogs that you don't sell?"}
 {"who":"hot-dog-guy","say":"Throw 'em away."}
 {"who":"michael","say":"Well, okay, instead of throwing them all away later, why don't you just throw one away now into my mouth?"}
 {"who":"hot-dog-guy","say":"No."}
@@ -236,7 +236,7 @@
 {"who":"erin","say":"Orville Tootenbacher. That's Michael's millionaire character that..."}
 {"who":["dwight","erin"],"as":"{dwight} and {erin}","say":"farts popcorn."}
 {"who":"dwight","say":"Of course. He was here. She's the key. Amazing. Holly. Hey, where you would you like to go next? Holly?"}
-{"who":"holly","say":"Are their egg rolls really that big?"}
+{"who":"holly","say":"Are there egg rolls really that big?"}
 {"scene":19}
 {"who":"michael","say":"Oh, boy. That was yummy. Thank you so much. You know what? I think I left my wallet in my car. Do you mind if I run out and get it?"}
 {"who":"waiter","say":"No problem."}
@@ -291,7 +291,7 @@
 {"who":"pam","say":"Ladies and gentlemen, I think we have a winner."}
 {"who":"phyllis","say":"Yes."}
 {"who":"kevin","say":"Yes, well done!"}
-{"who":"oscar","say":"Who's is it? Who wrote that?"}
+{"who":"oscar","say":"Whose is it? Who wrote that?"}
 {"who":"phyllis","say":"Yeah, who wrote it?"}
 {"scene":23}
 {"who":"angela","mode":"talking-head","say":"Please. It was easy once I decided I wanted the dog to piss on Gabe."}

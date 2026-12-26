@@ -35,7 +35,7 @@
 {"who":"jim","manner":"whispering","say":"That's a good point."}
 {"scene":9}
 {"who":"pam","say":"This is our first joint sales pitch. I think we're gonna work really well together."}
-{"who":"jim","say":"Yeah I think we have complimentary strengths. We understand each other."}
+{"who":"jim","say":"Yeah I think we have complementary strengths. We understand each other."}
 {"who":"pam","say":["We have good give and take. ",{"act":"vaudeville delivery"}," I give, he takes."]}
 {"who":"jim","manner":"whispering","say":"I don't even know who you are anymore."}
 {"who":"pam","say":[{"act":"vaudeville delivery"}," Yee."]}
@@ -96,8 +96,8 @@
 {"who":"kelly","say":"Well, they say it's because of texting, but maybe you're right."}
 {"who":"dwight","say":"I think you should consider applying for the executive minority training program."}
 {"who":"kelly","say":"Never thought of myself as an executive before."}
-{"who":"dwight","say":"I know, 'cause you have no role models. How many Indian CEO's can you think of?"}
-{"who":"kelly","say":"I can't think of any CEO's, any race."}
+{"who":"dwight","say":"I know, 'cause you have no role models. How many Indian CEOs can you think of?"}
+{"who":"kelly","say":"I can't think of any CEOs, any race."}
 {"who":"dwight","say":"You could be the Indian Bill Gates. You could be the Indian Ted Turner."}
 {"who":"kelly","say":"I could be the Indian Julia Roberts."}
 {"who":"dwight","say":"That's not... she's... okay. Yes."}
@@ -116,7 +116,7 @@
 {"who":"michael","say":"And that's it. That's me. That's who I am."}
 {"who":"donna","say":[{"act":"giggles"}," Not bad."]}
 {"who":"michael","say":["Oh, thanks. ",{"act":"softly"}," You're not bad, either."]}
-{"who":"donna","say":["Thank you. ",{"act":"Michael tries t kiss Donna, Donna clears throat"}," Hmm."]}
+{"who":"donna","say":["Thank you. ",{"act":"Michael tries to kiss Donna, Donna clears throat"}," Hmm."]}
 {"who":"michael","say":"Hmm."}
 {"who":"donna","say":["Oh my God. ",{"act":"realizing Jim and Pam are looking through the conference room windows"}]}
 {"who":"michael","say":"Jim! Could you come in here for a sec? What was that printer we were looking at?"}
@@ -140,9 +140,9 @@
 {"who":"jim","say":"Pam, you know he's not gonna get anywhere, and he's gonna blow our sale."}
 {"who":"pam","say":["Who cares? ",{"act":"Michael peeking at them through his office window"}," It's not that huge a sale."]}
 {"who":"jim","say":"Hey, the Schwab guy told us to treat every sale like it was a huge sale."}
-{"who":"pam","say":["Don't act like you understood anything that guy said. ",{"act":"pat's Jim's arm"}," Good luck, wingman. ",{"act":"salutes"}]}
+{"who":"pam","say":["Don't act like you understood anything that guy said. ",{"act":"pats Jim's arm"}," Good luck, wingman. ",{"act":"salutes"}]}
 {"scene":24}
-{"who":"dwight","say":"How as being a minority affected you?"}
+{"who":"dwight","say":"How has being a minority affected you?"}
 {"who":"kelly","say":"Well, there's a lot of pressure from my parents to settle down and marry an Indian guy."}
 {"who":"dwight","say":"Oh, good, and you resent this because..."}
 {"who":"kelly","say":"Indian guys always wear their cell phones outside their pants. It's so dorky."}
@@ -163,7 +163,7 @@
 {"who":"jim","say":["Yeah. ",{"act":"chuckles"}]}
 {"who":"michael","say":"So maybe we could find a little wiggle room, right?"}
 {"who":"jim","say":"What's that?"}
-{"who":"michael","say":"Maybe wee find some wiggle room?"}
+{"who":"michael","say":"Maybe we find some wiggle room?"}
 {"who":"jim","say":"I don't... I don't think so."}
 {"who":"michael","say":["I think we could. ",{"act":"Donna giggles"}]}
 {"scene":27}
@@ -197,7 +197,7 @@
 {"who":"kelly","say":"When I become executive, I'm gonna make Ryan manager."}
 {"who":"ryan","say":"And then the two of us are cleanin' house."}
 {"scene":30}
-{"who":"dwight","mode":"talking-head","say":"Kelly will be even worse than Darryl. If you'd have told me this morning that today I'd be creating a monster capable f my own destruction, I 'd have thought you were referring to the bull Mose and I are trying to reanimate."}
+{"who":"dwight","mode":"talking-head","say":"Kelly will be even worse than Darryl. If you'd have told me this morning that today I'd be creating a monster capable of my own destruction, I 'd have thought you were referring to the bull Mose and I are trying to reanimate."}
 {"scene":31}
 {"who":"michael","say":"So corporate approval of this contract is contingent upon buyer and seller..."}
 {"who":"donna","say":"Mm-hmm."}
@@ -246,7 +246,7 @@
 {"scene":36}
 {"who":"dwight","say":"Kelly is disqualified!"}
 {"who":"gabe","say":"What?"}
-{"who":"dwight","say":"You said the program is not open to Caucasians. Well... anthropologically, she is Indian. Indians migrated from the caucuses region of Europe. Therefore, technically, she is Caucasian. You're welcome, America."}
+{"who":"dwight","say":"You said the program is not open to Caucasians. Well... anthropologically, she is Indian. Indians migrated from the Caucasus region of Europe. Therefore, technically, she is Caucasian. You're welcome, America."}
 {"who":"gabe","say":"Yeah, but she's not white, though."}
 {"who":"dwight","say":"Well, obviously, she is brownish. But come on, I mean, Darryl is far more ethnic."}
 {"who":"gabe","say":"Darryl withdrew his application. He said the Yale program interfered with his softball league, you know? He's gone."}

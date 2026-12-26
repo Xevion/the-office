@@ -112,7 +112,7 @@
 {"scene":10}
 {"who":"michael","say":"Hey. Hey. Hey. You idiot."}
 {"who":"darryl","say":"Start over."}
-{"who":"michael","say":"Sir. I placed a bunch of golden tickets into five separate boxes and some how they all ended up with Blue Cross. How does this happen?"}
+{"who":"michael","say":"Sir. I placed a bunch of golden tickets into five separate boxes and somehow they all ended up with Blue Cross. How does this happen?"}
 {"who":"darryl","say":"Were the boxes near each other?"}
 {"who":"michael","say":"Irrelevant."}
 {"who":"darryl","say":"I put three pallets on the truck to Blue Cross once a week. They use a lot of paper."}
@@ -175,7 +175,7 @@
 {"who":"michael","say":"Wait a second, wait a second, I wrote it down in my diary."}
 {"who":"dwight","say":"You don't keep a diary."}
 {"who":"michael","say":["Yes I do. You've just never seen it. ",{"act":"reading from diary"}," March 4th. Dwight came up with the best idea today about golden tickets."]}
-{"who":"dwight","say":["Hold that thought. ",{"act":"Dwight gets up and gets own diary from desk and returns"}," ",{"act":"flipping through diary"}," March... 4th. Michael Scott came up with golden ticket idea to give five customers ten perfect off for one year."]}
+{"who":"dwight","say":["Hold that thought. ",{"act":"Dwight gets up and gets own diary from desk and returns"}," ",{"act":"flipping through diary"}," March... 4th. Michael Scott came up with golden ticket idea to give five customers ten percent off for one year."]}
 {"who":"michael","say":"Why do you have a diary?"}
 {"who":"dwight","say":"To keep secrets from my computer."}
 {"who":"michael","say":"OK, you know what? You came up with this idea. I remember you told me that you loved the Willy Wonka movie when you were growing up."}
@@ -253,7 +253,7 @@
 {"who":"michael","say":"Really? How did- how are you inspired? How did it pop into your head Dwight?"}
 {"who":"dwight","say":[{"act":"same time as Michael"}," You never know when it's gonna strike. Just... boom."]}
 {"who":"michael","say":"Give me the details of how that happened."}
-{"who":"jim","say":"You, you are taking about Dwight Schrute. The biggest Wonka fan I know. I mean, you've been talking about that movie for years."}
+{"who":"jim","say":"You, you are talking about Dwight Schrute. The biggest Wonka fan I know. I mean, you've been talking about that movie for years."}
 {"who":"michael","say":"What?"}
 {"who":"jim","say":"And you know what? I even made fun of you when you dressed up as Willy Wonka to pitch this idea and for that I apologize."}
 {"who":"dwight","say":"Apology rejected."}
@@ -261,7 +261,7 @@
 {"who":"dwight","say":"Oh Pam."}
 {"who":"creed","say":"Good work, kid."}
 {"who":"dwight","say":"Thanks old man."}
-{"who":"david-wallace","say":"This, this is great. OH, OK, look I want to get you on the horn with the marketing people in New York. The should meet you."}
+{"who":"david-wallace","say":"This, this is great. OH, OK, look I want to get you on the horn with the marketing people in New York. They should meet you."}
 {"who":"dwight","say":"Yeah."}
 {"who":"david-wallace","say":"Pam, could you set up a call in there in about 15 minutes, please?"}
 {"who":"pam","say":"Sure."}
@@ -278,7 +278,7 @@
 {"who":"dwight","say":"OK guys, listen up. Here's the deal. I love candy. Sweet sugary candy from the second it touches my tongue to the moment it's metabolized by my stomach acids, so naturally I liked Willy Wonka."}
 {"who":"man-on-phone","say":["Wait, do you guys hear that? There's not a dog listening in, is there? ",{"act":"cut to show Michael on the other line"}," I hear panting."]}
 {"who":"david-wallace","say":"No. No dogs."}
-{"who":"dwight","say":["So I love Willy Wonka. That golden ticket scene is so inspiring to me that that's where I cam up with that idea ",{"act":"Michael comes into conference room"},"."]}
+{"who":"dwight","say":["So I love Willy Wonka. That golden ticket scene is so inspiring to me that that's where I came up with that idea ",{"act":"Michael comes into conference room"},"."]}
 {"who":"michael","say":"There is no movie called Willy Wonka. It's called Willy Wonka and the Chocolate Factory."}
 {"who":"pam","say":"It's actually based on a book called Charlie and the Chocolate Factory."}
 {"who":"dwight","say":"Pam..."}

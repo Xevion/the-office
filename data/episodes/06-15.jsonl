@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"hotel-employee","manner":"on the phone","say":"Vancouver Court Hotel, how many I help you?"}
+{"who":"hotel-employee","manner":"on the phone","say":"Vancouver Court Hotel, how may I help you?"}
 {"who":"michael","say":"Hello Vancouver, this is Michael Scott calling from the United States of America! I have a reservation in your fair city from February 12th to the 19th, first week of the Olympics."}
 {"who":"hotel-employee","say":"Well, we are looking forward to having you, so, let me just pull up your information here..."}
 {"who":"michael","say":"Okey doke."}
@@ -97,7 +97,7 @@
 {"who":"erin","say":[{"act":"opening card"}," Oh, you did? Aw, a bird and a dog!"]}
 {"who":"andy","say":"Yeah, well it's Snoopy and Woodstock."}
 {"who":"erin","say":"You named them?"}
-{"who":"andy","say":"Uh, Charles Schultz did. I thought it was relevant cause I got you all those birds for Christmas, remember?"}
+{"who":"andy","say":"Uh, Charles Schulz did. I thought it was relevant cause I got you all those birds for Christmas, remember?"}
 {"who":"erin","say":["Uh, yeah I do remember. ",{"act":"reading card"}," Aw, they love each other."]}
 {"who":"andy","say":"Oh, look at that. They sure do. I hadn't noticed."}
 {"who":"erin","say":"Wow, it smells really good too."}
@@ -116,7 +116,7 @@
 {"who":"jo","say":"They're the easiest-to-use printers on the market."}
 {"who":"michael","say":"I will try to manage my excitement!"}
 {"scene":12}
-{"who":"michael","mode":"talking-head","say":"I have been saying the word \"manager\" a lot, so whenever Jo thinks \"manager\" she thinks of me. Camel cigarettes did the same thing with Joe Camel by making him look like a penis. I can't even go near a cigarette now without thinking of a penis. And vise-versa."}
+{"who":"michael","mode":"talking-head","say":"I have been saying the word \"manager\" a lot, so whenever Jo thinks \"manager\" she thinks of me. Camel cigarettes did the same thing with Joe Camel by making him look like a penis. I can't even go near a cigarette now without thinking of a penis. And vice versa."}
 {"scene":13}
 {"who":"jo","say":["I think that's it. So we're all good! ",{"act":"many employees raise their hands"}," Thanks ya'll."]}
 {"who":"dwight","say":[{"act":"Jo leaves"}," I, uh..."]}
@@ -321,7 +321,7 @@
 {"scene":41}
 {"who":"michael","say":"Oh, it smells good in here."}
 {"who":"erin","say":"Sure does! Okay, we have your space heater, your humidifier, your dehumidifier, your fan, your foot fan, and your food dehydrator."}
-{"who":"michael","say":["Erin, what about my keyboard? ",{"act":"Erin hits a button on an electronic keyboard, playing a beat"}," Aw, so good to be home. How about a little Bosa Nova?"]}
+{"who":"michael","say":["Erin, what about my keyboard? ",{"act":"Erin hits a button on an electronic keyboard, playing a beat"}," Aw, so good to be home. How about a little Bossa Nova?"]}
 {"who":"erin","say":["Oh! ",{"act":"hits another key, they awkwardly dance together"}]}
 {"scene":42}
 {"who":"pam","say":[{"act":"gesturing to Michael dancing in his office"}," He looks happy."]}

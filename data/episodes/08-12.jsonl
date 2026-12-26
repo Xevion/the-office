@@ -21,12 +21,12 @@
 {"scene":6}
 {"who":"erin","say":[{"act":"phone rings"}," Dunder Mifflin. Jessica, hi! How are you? Oh yay, that's so great to hear."]}
 {"scene":7}
-{"who":"erin","mode":"talking-head","say":"I'm not going to be one of those exes who can't move on. They have their life and I have mine. I'm taking an Italian class. So far I've learned tortellini, spagettini, linguini... Well it's not so much a class as a restaurant, but I do Monday, Wednesday, Friday from seven to nine."}
+{"who":"erin","mode":"talking-head","say":"I'm not going to be one of those exes who can't move on. They have their life and I have mine. I'm taking an Italian class. So far I've learned tortellini, spaghettini, linguini... Well it's not so much a class as a restaurant, but I do Monday, Wednesday, Friday from seven to nine."}
 {"scene":8}
 {"who":"erin","say":"I will patch you through right now. You sound really pretty today. Okay."}
 {"who":"andy","say":"Jessica! I love you! That's a message from my mom."}
 {"scene":9}
-{"who":"andy","mode":"talking-head","say":"My parents met Jessica and they completely flipped for her so they gave me this old family ring to use on her. I know, whoa! Pump the breaks, Bernard, too early! I get it. I just, you know, I'm just carrying it around, seeing how it feels. I haven't proposed to anyone in years... Mom took the main diamond out, she thought that had more of a my little brother kind of vibe to it, but..."}
+{"who":"andy","mode":"talking-head","say":"My parents met Jessica and they completely flipped for her so they gave me this old family ring to use on her. I know, whoa! Pump the brakes, Bernard, too early! I get it. I just, you know, I'm just carrying it around, seeing how it feels. I haven't proposed to anyone in years... Mom took the main diamond out, she thought that had more of a my little brother kind of vibe to it, but..."}
 {"scene":10}
 {"who":"jim","say":[{"act":"Robert is looking at pictures of a house online"}," Whoa, looks pretty nice. Got a little bit of a Shining vibe, though."]}
 {"who":"oscar","say":"Oh, who needs a house that size?"}
@@ -65,13 +65,13 @@
 {"who":"cathy","say":"It's almost too warm."}
 {"who":"gabe","say":"I'm feeling eighty-two, eighty-two and a half."}
 {"who":"ryan","say":"Oh, so close. Eighty-one."}
-{"who":"gabe","to":"cathy","say":"Well, we'll say its eight-two and it'll be our secret."}
+{"who":"gabe","to":"cathy","say":"Well, we'll say it's eight-two and it'll be our secret."}
 {"who":"cathy","to":"jim","say":"Hey, late guy."}
 {"who":"jim","say":"Hey. Wow. Just stopping by. Got another party to go to. A wife and two kids at home party."}
 {"who":"andy","say":"Oh."}
 {"who":"jim","say":"DJ Pam Halpert is spinning some serious Radio Disney tonight."}
 {"scene":14}
-{"who":"jim","mode":"talking-head","say":"You're looking at the master of leaving parties early. They key is, you have to make a strong impression, so you want to have a picture taken, you want to say some peculiar non sequitur that people remember, you want to note something unique, a talking point, for later. I don't mean to brag, but New Year's Eve, I was home by nine."}
+{"who":"jim","mode":"talking-head","say":"You're looking at the master of leaving parties early. The key is, you have to make a strong impression, so you want to have a picture taken, you want to say some peculiar non sequitur that people remember, you want to note something unique, a talking point, for later. I don't mean to brag, but New Year's Eve, I was home by nine."}
 {"scene":15}
 {"who":"jim","say":"Robert, just wanted to grab you one second. This place is amazing, by the way."}
 {"who":"robert","say":"You should see the whole thing."}
@@ -105,7 +105,7 @@
 {"who":"darryl","say":"Uh oh, look at this. Red plastic cup, red plastic cup. How about that?"}
 {"who":"val","say":"You know, you are just as dumb at night."}
 {"who":"darryl","say":["Mmm. ",{"act":"they clink cups"}]}
-{"who":"andy","say":"All right, theres- this would be no problem. I could swim under, one breath."}
+{"who":"andy","say":"All right, there's- this would be no problem. I could swim under, one breath."}
 {"who":"jessica","say":"No, show me."}
 {"who":"andy","say":"Okay."}
 {"who":"jessica","say":"Dive in right here."}
@@ -123,7 +123,7 @@
 {"who":"erin","say":"Come on, don't you want to play?"}
 {"who":"dwight","say":"Oh really?"}
 {"who":"erin","say":"Yeah."}
-{"who":"dwight","say":["Yeah, you want to play you little hick? ",{"act":"kicks her in to the pool, Erin screams"}]}
+{"who":"dwight","say":["Yeah, you want to play you little hick? ",{"act":"kicks her into the pool, Erin screams"}]}
 {"who":"kevin","say":"Whoa."}
 {"who":"angela","say":"Dwight! Oh my gosh! Dwight!"}
 {"scene":19}
@@ -326,7 +326,7 @@
 {"who":"erin","say":"Dwight gives the best back massages."}
 {"who":"andy","say":"Yeah, it sounds like it."}
 {"who":"dwight","say":"Hey, have you ever been checked for scoliosis?"}
-{"who":"erin","say":["I don't know, why don't you check me Dr. Shrute. ",{"act":"laughing"}]}
+{"who":"erin","say":["I don't know, why don't you check me Dr. Schrute. ",{"act":"laughing"}]}
 {"who":"dwight","say":"No, seriously. Your spine is jacked. It's like the devil's cursive."}
 {"who":"erin","say":"You mean more like dangerous curves..."}
 {"who":"dwight","say":["You'd be like 8 feet tall if this thing was straightened out...",{"act":"pushes Erin back to floor"}]}

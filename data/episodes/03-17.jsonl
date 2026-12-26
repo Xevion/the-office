@@ -1,6 +1,6 @@
 {"scene":1}
 {"who":"michael","say":"Can you confirm that the straps are tight?"}
-{"who":"dwight","say":["Yes. But this ",{"act":"pulls at straight jacket"}," seems to be..."]}
+{"who":"dwight","say":["Yes. But this ",{"act":"pulls at straitjacket"}," seems to be..."]}
 {"who":"michael","say":"And now, the chains."}
 {"scene":2}
 {"who":"michael","mode":"talking-head","say":"A lot of people think that magic camp is just for kids. And that's why so many other people in my class were kids. Self fulfilling prophecy. It's um, it's really for anybody with a dream and a belief in magic and a little extra time after school."}
@@ -62,7 +62,7 @@
 {"who":"michael","say":"Ok. Jan. Jan? This party is actually a really big step for us. So, I..."}
 {"who":"jan","say":"Still on speaker?"}
 {"who":"michael","say":"Ummm... I don't know."}
-{"who":"jan","say":"Are camera's there?"}
+{"who":"jan","say":"Are cameras there?"}
 {"who":"michael","say":"Maybe."}
 {"who":"jan","say":"See you soon."}
 {"who":"michael","say":"Ok."}
@@ -70,7 +70,7 @@
 {"who":"michael","say":"Alright. Bye."}
 {"scene":10}
 {"who":"pam","say":"Hey, Michael left early, so a bunch of us are going to go to Poor Richard's for happy hour. You should come."}
-{"who":"roy","say":"I can't. My brother, he just unloaded the jet ski's and kinda took a bath, so... we're going to go get hammered."}
+{"who":"roy","say":"I can't. My brother, he just unloaded the jet skis and kinda took a bath, so... we're going to go get hammered."}
 {"who":"pam","say":"Ok, well, we're going to a bar. Hey. You have to come to stuff with me. I'm serious! If you're going to be my boyfriend, you have to do boyfriend things."}
 {"who":"roy","say":"Ok."}
 {"scene":11}
@@ -123,7 +123,7 @@
 {"who":"dwight","mode":"talking-head","say":"Oh, you know that line on the top of the shrimp? That's feces."}
 {"scene":20}
 {"who":"michael","say":"What are you looking for? You bring dip?"}
-{"who":"jan","say":"I'm sure that it's catered. I need you to sign these, Michael. It's a waver of some of your rights. You should read it carefully. It releases the company in the event that our relationship, in your opinion or in reality, interferes with work. You get a copy, I get a copy, and a third copy goes to HR."}
+{"who":"jan","say":"I'm sure that it's catered. I need you to sign these, Michael. It's a waiver of some of your rights. You should read it carefully. It releases the company in the event that our relationship, in your opinion or in reality, interferes with work. You get a copy, I get a copy, and a third copy goes to HR."}
 {"who":"michael","say":"Awesome. I'm going to frame mine. I could frame yours too."}
 {"who":"jan","say":"You realize this is a legal document that says you can't sue the company."}
 {"who":"michael","say":"Over our love."}
@@ -183,13 +183,13 @@
 {"scene":29}
 {"who":"karen","say":"Hey, do you see that guy behind you in the blue blazer against the wall?"}
 {"who":"jim","say":"Yep."}
-{"who":"karen","say":"That's Drake. And just so you know, I don't want to be weird or anything, but we use to date."}
+{"who":"karen","say":"That's Drake. And just so you know, I don't want to be weird or anything, but we used to date."}
 {"who":"jim","say":"Oh, ok. Cool. Thanks for telling me."}
 {"who":"karen","say":"And it didn't end well."}
 {"who":"jim","say":"Gotcha. Alright."}
 {"scene":30}
 {"who":"david-wallace","say":"This was a gift from Lee Iacocca. Twenty year old, single malt scotch."}
-{"who":"michael","say":["Here is to Mr. Iacocca and his failed experiment, the De Lorean. ",{"act":"takes sip, coughs violently"}]}
+{"who":"michael","say":["Here is to Mr. Iacocca and his failed experiment, the DeLorean. ",{"act":"takes sip, coughs violently"}]}
 {"who":"jan","say":"You ok?"}
 {"who":"michael","say":"Yeah. Do you have any ice?"}
 {"who":"david-wallace","say":"Sure."}
@@ -229,7 +229,7 @@
 {"who":"karen","say":"Well, if you're wondering why his wife was staring daggers at me, it's because I kinda saw him for a little bit while they were separated."}
 {"who":"jim","say":"Oh. Hadn't noticed."}
 {"who":"karen","say":"Really? I thought it was so obvious. I'm glad it didn't make you uncomfortable."}
-{"who":"jim","say":"No, it was before I knew you so, its fine."}
+{"who":"jim","say":"No, it was before I knew you so, it's fine."}
 {"scene":36}
 {"who":"michael","say":"This one really smells like vanilla. Check that out."}
 {"who":"jan","say":"It's nice."}
@@ -341,7 +341,7 @@
 {"scene":50,"deleted":2}
 {"who":"roy","say":[{"act":"Points to Pam's painting of the building"}," ",{"act":"laughs"}," You gotta sign that."]}
 {"who":"pam","say":[{"act":"laughs"}]}
-{"who":"roy","say":"No you gotta put your name in the corner. I've seen that artist do that. Its good too, cause like you can know who paints what, you know."}
+{"who":"roy","say":"No you gotta put your name in the corner. I've seen that artist do that. It's good too, cause like you can know who paints what, you know."}
 {"scene":51,"deleted":3}
 {"who":"ryan","say":"Hey, are you going to Poor Richard's?"}
 {"who":"toby","say":"I don't know, you?"}

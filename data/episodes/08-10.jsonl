@@ -10,10 +10,10 @@
 {"scene":3}
 {"who":"jim","mode":"talking-head","say":"I got Stanley tickets to see Lewis Black for his birthday. ...Might not have been the best idea."}
 {"scene":4}
-{"who":"stanley","say":"I don't want no Kwanza wreath, I don't need a dreidel in my face, that's it's own thing. And who's that black Santa for?! I don't care! I know Santa ain't black! I could care less. I want Christmas! Just give me plain baby Jesus, lying in a manger, Christmas!"}
+{"who":"stanley","say":"I don't want no Kwanzaa wreath, I don't need a dreidel in my face, that's its own thing. And who's that black Santa for?! I don't care! I know Santa ain't black! I could care less. I want Christmas! Just give me plain baby Jesus, lying in a manger, Christmas!"}
 {"scene":5}
 {"who":"meredith","say":"What is the status on my wish?"}
-{"who":"andy","say":"Fulfilled! Brought my bicycle, so I can be your designated driver later. In the event that you drink to much, which is by no means required."}
+{"who":"andy","say":"Fulfilled! Brought my bicycle, so I can be your designated driver later. In the event that you drink too much, which is by no means required."}
 {"who":"dwight","say":"What about my wish that we don't have to attend meetings that degrade our sense of adulthood?"}
 {"who":"andy","say":"That, I cannot do, but I did get you an acre of property on the moon."}
 {"who":"dwight","say":"Where? Dark side or light side?"}
@@ -21,7 +21,7 @@
 {"who":"dwight","say":"Is it by the Sea of Tranquility?"}
 {"who":"andy","say":"As a matter of fact, yes. Directly adjacent....beachfront."}
 {"who":"dwight","say":"Thank you, Andy."}
-{"who":"andy","say":"So, who's wish is next? Oh, what about Santa's wish? My biggest wish is that you all get along well with Jessica....C'mon guys, Jessica?...Jim, tell 'em who Jessica is."}
+{"who":"andy","say":"So, whose wish is next? Oh, what about Santa's wish? My biggest wish is that you all get along well with Jessica....C'mon guys, Jessica?...Jim, tell 'em who Jessica is."}
 {"who":"jim","say":"She's not your grandmother, is she?"}
 {"who":"andy","say":"Ugh! Gam-gam's name is Ruth, Jim, you should know. I introduced you on speakerphone that time?"}
 {"who":"jim","say":"Yeah."}
@@ -107,7 +107,7 @@
 {"who":"darryl","say":"Oh, it's nice, it's real nice. People get dressed up."}
 {"who":"nate","say":"I will look so handsome for you, Darryl."}
 {"scene":13}
-{"who":"jim","say":["Ah...",{"act":"sees Dwight's wallet and open email"}," I'm gonna s- ",{"act":"see's Dwight watching from break room"}]}
+{"who":"jim","say":["Ah...",{"act":"sees Dwight's wallet and open email"}," I'm gonna s- ",{"act":"sees Dwight watching from break room"}]}
 {"scene":14}
 {"who":"jim","mode":"talking-head","say":"Dwight really wants my bonus. He's trying to entrap me. Oh god, now I can't drink at this thing....I get really pranky when I drink."}
 {"scene":15}
@@ -160,7 +160,7 @@
 {"scene":22}
 {"who":"dwight","say":"Ah! I've been attacked! Oh my god! Oh! Someone put a porcupine in my drawer!"}
 {"who":"toby","say":"Oh my god."}
-{"who":"dwight","say":"Yeah, I was just sitting here at my desk and I, I reached into my drawer to grab my toothbrush and some tooth powder and, and all of a sudden I was attacked by this blood thirsty rabid creature!"}
+{"who":"dwight","say":"Yeah, I was just sitting here at my desk and I, I reached into my drawer to grab my toothbrush and some tooth powder and, and all of a sudden I was attacked by this bloodthirsty rabid creature!"}
 {"who":"jim","say":"I wonder, in this office, who has access to a porcupine?"}
 {"who":"dwight","say":"Or who in this office knows that I have access and is trying to set me up?"}
 {"who":"jim","say":"Hmm..."}
@@ -186,7 +186,7 @@
 {"who":"dwight","say":"Come down right away!"}
 {"who":"jim","manner":"on the phone","say":["Uh, I don't know, let me ask. ",{"act":"to Dwight"}," Uh, were you quilled?"]}
 {"who":"dwight","say":"Yes, I was quilled."}
-{"who":"jim","say":"And what's it's name?"}
+{"who":"jim","say":"And what's its name?"}
 {"who":"dwight","say":"Henrietta."}
 {"who":"jim","say":["Oops. ",{"act":"hangs up"}]}
 {"who":"andy","say":"What? ...Alright, get her out of here, Dwight."}
@@ -227,12 +227,12 @@
 {"who":"andy","say":"I swear..."}
 {"who":"jessica","say":"Did you not..."}
 {"who":"andy","say":["I was too embarrassed! ",{"act":"group laughs"}]}
-{"who":"jim","say":["Hey guys, sorry to interrupt, I uh, just found this on my desk. ",{"act":"shows picture of Cici with devil doodles"}," Need to talk to somebody about it. Can you believe that?"]}
-{"who":"phyllis","say":"Is that Cici?"}
+{"who":"jim","say":["Hey guys, sorry to interrupt, I uh, just found this on my desk. ",{"act":"shows picture of Cece with devil doodles"}," Need to talk to somebody about it. Can you believe that?"]}
+{"who":"phyllis","say":"Is that Cece?"}
 {"who":"jim","say":"Yes. It is."}
 {"who":"andy","say":"Um."}
 {"who":"phyllis","say":"That's awful."}
-{"who":"andy","say":"Cici is Jim's daughter."}
+{"who":"andy","say":"Cece is Jim's daughter."}
 {"who":"jessica","say":"Oh my god. How could somebody do that?"}
 {"who":"jim","say":"I know, I mean the way I see it is you can deface any picture of me, any one, pick one. Not my kid though."}
 {"who":"oscar","say":"Who did this? Who did this? Do you know who did this?"}
@@ -285,7 +285,7 @@
 {"scene":33}
 {"who":"erin","say":"I would like another alcohol."}
 {"who":"robert","say":"Let's you and I take a walk. Oscar, you're in charge of the bar."}
-{"who":"oscar","say":"What? I haven't bar tended in forever. Oh, never considered myself a mixologist, oh this is daunting. Um, I need a mortar, pestle, muddler..does anyone have any chocolate shavings?"}
+{"who":"oscar","say":"What? I haven't bartended in forever. Oh, never considered myself a mixologist, oh this is daunting. Um, I need a mortar, pestle, muddler..does anyone have any chocolate shavings?"}
 {"scene":34}
 {"who":"robert","say":"Your heart is broken. So is mine."}
 {"who":"erin","say":"And..."}

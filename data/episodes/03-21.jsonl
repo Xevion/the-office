@@ -40,14 +40,14 @@
 {"who":"pam","say":"Oh, some guy exposed himself to Phyllis in the parking lot."}
 {"who":"michael","say":"Really? Is she OK?"}
 {"who":"pam","say":"Yeah, Bob Vance took her for a walk to calm down."}
-{"who":"michael","say":["OK. ",{"act":"deep breath"}," Phyllis, you say? ",{"act":"snorts"}," Hmm. ",{"act":"suppressed laugher"}]}
+{"who":"michael","say":["OK. ",{"act":"deep breath"}," Phyllis, you say? ",{"act":"snorts"}," Hmm. ",{"act":"suppressed laughter"}]}
 {"who":"angela","say":"What is so funny?"}
 {"who":"michael","say":"Um... I mean did he even see Pam? Or, uh... Karen from behind?"}
 {"who":"kevin","say":"I'm guessing not."}
 {"who":"michael","manner":"laughing softly","say":"I'm sorry. It's pretty funny when you think about it."}
 {"who":"jim","say":"Mm... not really, no."}
 {"who":"pam","say":"It's disgusting and demeaning."}
-{"who":"michael","say":["Oh, OK. Masters of comedy. A guy dropped his pants. Have you ever been to the circus? ",{"act":"everyone glares"}," OK. ",{"act":"Michael puts his finger through his pant's zipper"}," He's back! ",{"act":"laughs"}," OK. Hmm. ",{"act":"babbling with his coat pulled closed"}," Waagh! ",{"act":"flashes everyone"}]}
+{"who":"michael","say":["Oh, OK. Masters of comedy. A guy dropped his pants. Have you ever been to the circus? ",{"act":"everyone glares"}," OK. ",{"act":"Michael puts his finger through his pants zipper"}," He's back! ",{"act":"laughs"}," OK. Hmm. ",{"act":"babbling with his coat pulled closed"}," Waagh! ",{"act":"flashes everyone"}]}
 {"who":"toby","say":"Hey, what's going on? There's a police car in the..."}
 {"who":"michael","say":["What? Oh. ",{"act":"makes descending scale noise as his finger goes down"}]}
 {"who":"toby","say":"What's going on?"}
@@ -279,7 +279,7 @@
 {"who":"pam","say":"Here, uh... Meredith? Why don't you put your hazards on."}
 {"who":"michael","say":["Yeah, get your hazards on for safety. Let's see. ",{"act":"takes off his coat and tosses it aside"}," There we go! ",{"act":"Pam brings over the jack and lug wrench"}," Good. Yes, we have the... all right. ",{"act":"tries the use the jack to loosen the lug nuts"}]}
 {"who":"pam","say":"I think I've got it."}
-{"who":"michael","say":"Do you have a... a crescent? A crescent Allan?"}
+{"who":"michael","say":"Do you have a... a crescent? A crescent Allen?"}
 {"who":"pam","say":"I don't think we really need that, Michael."}
 {"who":"michael","say":"Uh... you know what? I'm going to... you take care of that. I'm gonna do traffic... detail."}
 {"scene":38}
@@ -329,10 +329,10 @@
 {"scene":43,"deleted":1}
 {"who":"jan","say":"So how are you liking the Wall Street Journal subscription?"}
 {"who":"michael","say":"Love it."}
-{"who":"jan","say":"Are you reading it everyday, like we decided you would?"}
+{"who":"jan","say":"Are you reading it every day, like we decided you would?"}
 {"who":"michael","say":"Uh, yes, I am."}
 {"who":"jan","say":"Good, good, it's the best business reporting isn't it?"}
-{"who":"michael","say":"Uh, yeah, it's okay. Its just, I don't think the cartoons are very funny."}
+{"who":"michael","say":"Uh, yeah, it's okay. It's just, I don't think the cartoons are very funny."}
 {"who":"jan","say":"Wait, wait, what cartoons?"}
 {"who":"michael","say":"The a cartoon that goes with each article. This one says Mel Karmazin? I don't, I don't know. I guess I get it."}
 {"who":"jan","say":[{"act":"Sigh"}]}
@@ -346,7 +346,7 @@
 {"who":"bob-vance","say":"Phyllis, you okay? You sure?"}
 {"scene":45,"deleted":3}
 {"who":"andy","say":"Hey good lookin', what ya got cookin'?"}
-{"who":"dwight","say":"I got nothing cooking, it's cooked. It's borscht and its served cold."}
+{"who":"dwight","say":"I got nothing cooking, it's cooked. It's borscht and it's served cold."}
 {"who":"andy","say":"Hey listen, I'm sure everyone's already told you but, your presentation out there, was pretty inspiring stuff. Must be nice being a woman around here, knowing they have a protector in you."}
 {"who":"dwight","say":"If you are trying to kiss my ass, I would not suggest it. Believe me, you do not want to kiss this ass."}
 {"scene":46,"deleted":3}
@@ -362,11 +362,11 @@
 {"scene":50,"deleted":5}
 {"who":"kelly","manner":"singing","say":"We're going to the mall. Bye Ryan, bye."}
 {"scene":51,"deleted":6}
-{"who":"dwight","say":"Lets go, fall out, let's go. Move, move, move, move, move."}
+{"who":"dwight","say":"Let's go, fall out, let's go. Move, move, move, move, move."}
 {"scene":52,"deleted":6}
 {"who":"michael","say":"I got shotgun. Damn it."}
 {"scene":53,"deleted":7}
-{"who":"andy","mode":"talking-head","say":"Let me be clear. There's only one thing that's important to me, and its not friendship. Its dominance, and I think I know a thing or two about dominating. Okay, I lived with a dominatrix for three years in Stamford. Mistress Lila. Taught me more than any college professor I ever had, while attending Cornell, which is where I went to school."}
+{"who":"andy","mode":"talking-head","say":"Let me be clear. There's only one thing that's important to me, and it's not friendship. It's dominance, and I think I know a thing or two about dominating. Okay, I lived with a dominatrix for three years in Stamford. Mistress Lila. Taught me more than any college professor I ever had, while attending Cornell, which is where I went to school."}
 {"scene":54,"deleted":8}
 {"who":"michael","say":"Look at that! Come on! Free underwear!"}
 {"scene":55,"deleted":8}

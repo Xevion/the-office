@@ -17,7 +17,7 @@
 {"who":"sherri","say":"Jan wants the name as soon as possible, Michael."}
 {"who":"michael","say":"Thanks."}
 {"who":"sherri","say":"Mm-Hmm."}
-{"who":"michael","say":["I'll call her back. ",{"act":"talks softy, to himself"}," Wish I could fire Sherri."]}
+{"who":"michael","say":["I'll call her back. ",{"act":"talks softly, to himself"}," Wish I could fire Sherri."]}
 {"who":"sherri","say":"Hey, I'm still here."}
 {"who":"michael","say":"Okay! I'm sorry."}
 {"who":"sherri","say":"Yeah."}
@@ -43,7 +43,7 @@
 {"who":"michael","say":"No. Or a woman. A human life. If you had to guess, who it would be based on their job performance... and who you think deserved to be fired - who would that be?"}
 {"who":"pam","say":"I just answer the phone."}
 {"who":"michael","say":"And... sometimes you just let it go to voicemail."}
-{"who":"pam","say":["You're costume is fantastic! ",{"act":"laughs"}]}
+{"who":"pam","say":["Your costume is fantastic! ",{"act":"laughs"}]}
 {"who":"michael","say":["I know. I sent away for it in July from a catalog. ",{"act":"bobs his head around, causing the costume head to jiggle around"}]}
 {"who":"pam","say":["Oh no, don't, don't, don't, don't. ",{"act":"Michael laughs"}," Aah! ",{"act":"laughs, then leaves"}," Okay..."]}
 {"who":"michael","say":"Oh, man. Okay, I have to fire somebody."}
@@ -91,7 +91,7 @@
 {"who":"pam","say":"But that doesn't sound good."}
 {"who":"jim","say":["Okay, okay. Um, how 'bout, the ultimate team player? ",{"act":"Pam laughs and types"}]}
 {"scene":9}
-{"who":"jim","mode":"talking-head","say":"Dwight is... special. But, I don't believe that his talents are being used in this office. So Pam and I have put his resume on Monster.com, Google, Craig's List. We're really interested most in jobs that take Dwight out of state. Um, preferably Alaska... or India."}
+{"who":"jim","mode":"talking-head","say":"Dwight is... special. But, I don't believe that his talents are being used in this office. So Pam and I have put his resume on Monster.com, Google, Craigslist. We're really interested most in jobs that take Dwight out of state. Um, preferably Alaska... or India."}
 {"scene":10}
 {"who":"pam","say":"He's a gun nut."}
 {"who":"jim","say":"Um. He sticks to his guns."}
@@ -268,7 +268,7 @@
 {"who":"michael","say":"I have to fire someone today, okay?"}
 {"who":"creed","say":"Fine. Fire someone else. Fire Devon. He's terrible. I am so much better at my job than Devon."}
 {"who":"michael","say":"Okay, well... I already picked you. And you know that. So, unless I just go through with this, you're always gonna look at me as the guy who almost fired you."}
-{"who":"creed","say":"No, no, no, no, no, no. I will forget so fast. You will be my savior. You're they guy who gave me my life back. Thank you. I knew you'd see it my way Michael. God Bless you. You're a fine man."}
+{"who":"creed","say":"No, no, no, no, no, no. I will forget so fast. You will be my savior. You're the guy who gave me my life back. Thank you. I knew you'd see it my way Michael. God Bless you. You're a fine man."}
 {"who":"michael","say":"Don't..."}
 {"who":"creed","say":"Listen, you will not regret this either. Devon is terrible; No one's gonna miss him. Good, good, good."}
 {"scene":35}

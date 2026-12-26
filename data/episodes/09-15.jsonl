@@ -5,7 +5,7 @@
 {"who":"jim","say":"By the way, they do need an extra day next week."}
 {"who":"pam","say":["And, poof! He disappears. ",{"act":"Jim snaps, playing along"}]}
 {"scene":2}
-{"who":"erin","to":"pete","say":"Hey! Wanna play hookey today?"}
+{"who":"erin","to":"pete","say":"Hey! Wanna play hooky today?"}
 {"who":"pete","say":"Oh, maybe. What do you have in mind?"}
 {"who":"erin","say":"We can do anything you want."}
 {"scene":3}
@@ -93,7 +93,7 @@
 {"scene":16}
 {"who":"dwight","say":[{"act":"to Andy's empty chair"}," I have yet another sales order for you to sign."]}
 {"who":"dwight","say":[{"act":"acting as Andy"}," Why thank you Mr. Schrute. I don't know how you do it. You're a god. Rick-a-dick-dick-doo."]}
-{"who":"andy","say":[{"act":"in his office doorway, bearded and unkept"}," Hi Dwight."]}
+{"who":"andy","say":[{"act":"in his office doorway, bearded and unkempt"}," Hi Dwight."]}
 {"who":"dwight","say":["You're back. ",{"act":"surveys Andy"}," And you're disgusting."]}
 {"scene":17}
 {"who":"phyllis","say":[{"act":"as everyone returns to the office"}," Ah, geez. My nails aren't dry yet. I don't think I can work for at least a couple hours."]}
@@ -106,7 +106,7 @@
 {"who":"andy","say":[{"act":"attempting to hug Erin as she resists"}," I have been dreaming of this moment."]}
 {"who":"erin","say":"Me too. So much. I'm so happy."}
 {"scene":18}
-{"who":"erin","mode":"talking-head","say":"I am really, really bad at break ups. Technically, I'm still dating my first grade boyfriend. I mean, we just had our 20th anniversary. And, I forgot to get him something."}
+{"who":"erin","mode":"talking-head","say":"I am really, really bad at breakups. Technically, I'm still dating my first grade boyfriend. I mean, we just had our 20th anniversary. And, I forgot to get him something."}
 {"scene":19}
 {"who":"oscar","say":"What happened? We thought you were coming back tomorrow."}
 {"who":"andy","say":["Well, Valentine's surprise for Erin. Hello? Super romantic. And I got you something. ",{"act":"removes wooden instruments from bag"}," Oh, it's a couple of pieces of bamboo. Big deal, right? No. These are musical instruments. It's so we can play island music together. Cause I have this. ",{"act":"removes güiro and begins playing and singing"}," Clop the cloppers. Yeah, clop 'em. It's called Bembe. ",{"act":"sings while Kevin echoes"}]}
@@ -121,7 +121,7 @@
 {"who":"andy","say":"Question. Where's Jim?"}
 {"who":"phyllis","say":"He and Pam are having their Valentine's Day lunch."}
 {"who":"andy","say":"For two hours? Really?"}
-{"who":"oscar","say":"So, you're concerned about peoples' long absence from their place of work?"}
+{"who":"oscar","say":"So, you're concerned about people's long absence from their place of work?"}
 {"who":"andy","say":["If the shoe fits. ",{"act":"plays güiro and sings, Kevin echoes"}]}
 {"scene":22}
 {"who":"brian","say":"We were telling two different versions of the same story. And then, everything just went numb."}
@@ -177,7 +177,7 @@
 {"who":"andy","say":[{"act":"approaching Accounting"}," Hey, everybody, great job. ",{"act":"to Angela"}," Listen, we're a smidge behind on my paychecks."]}
 {"who":"angela","say":["Yes, well, as you know, we get paid on Fridays. And you haven't been here for 12 Fridays. ",{"act":"hands Andy a folder"}]}
 {"who":"andy","say":["All right. Thank you very much. ",{"act":"examines checks"}," Looking good. ",{"act":"after noticing something on Angela's desk"}," Who's that little fella?"]}
-{"who":"angela","say":"It's a bonus check. For you. From Wallace. Because the branch exceeded it's targets over the past quarter."}
+{"who":"angela","say":"It's a bonus check. For you. From Wallace. Because the branch exceeded its targets over the past quarter."}
 {"who":"andy","say":"Wow, that's wonderful!"}
 {"who":"oscar","say":"A quarter's three months. That's how long you've been gone."}
 {"who":"andy","say":"Uh-huh."}
@@ -212,7 +212,7 @@
 {"who":"andy","say":"Not helpful. Let's stay positive, people. OK?"}
 {"who":"david-wallace","say":[{"act":"enters"}," Hey guys."]}
 {"who":"andy","say":"Hey! David! How are ya? Ah, we were just having our weekly round table where we motivate each other. Not gonna lie, I get as much out of it as they do."}
-{"who":"david-wallace","say":"Sounds great. Don't let me interrupt. What ever you guys have been doing this last quarter, I couldn't be happier with the numbers."}
+{"who":"david-wallace","say":"Sounds great. Don't let me interrupt. Whatever you guys have been doing this last quarter, I couldn't be happier with the numbers."}
 {"who":"andy","say":"Thank you."}
 {"who":"david-wallace","say":"Well, finish up. I'm gonna meet with Val about that warehouse guy you had to let go and you and I will talk in 15 minutes?"}
 {"who":"andy","say":"Great!"}
