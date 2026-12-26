@@ -11,9 +11,9 @@
 {"who":"dwight","say":"Bottom line. Do I need to be worried?"}
 {"who":"michael","say":"Mmm, mm, mm. Maybe."}
 {"scene":2}
-{"who":"michael","say":["It looks like there's gonna be downsizing. And it's part of my job, but... blah! I hate it. I think the main difference between me and Donald Trump is that, uh, I get no pleasure out of saying the words, \"You're fired.\" ",{"act":"as Donald Trump"}," \"You're foir-ed. Uh, you're foir-ed.\" It just makes people sad, and an office can't function that way. No way. ",{"act":"as Donald Trump"}," \"You're foir-ed.\"  I think if I had a catchphrase it would be, \"You're hired, and you can work here as long as you want.\" But that's unrealistic, so..."]}
+{"who":"michael","mode":"talking-head","say":["It looks like there's gonna be downsizing. And it's part of my job, but... blah! I hate it. I think the main difference between me and Donald Trump is that, uh, I get no pleasure out of saying the words, \"You're fired.\" ",{"act":"as Donald Trump"}," \"You're foir-ed. Uh, you're foir-ed.\" It just makes people sad, and an office can't function that way. No way. ",{"act":"as Donald Trump"}," \"You're foir-ed.\" I think if I had a catchphrase it would be, \"You're hired, and you can work here as long as you want.\" But that's unrealistic, so..."]}
 {"scene":3}
-{"who":"dwight","say":"It's a real shame, 'cause studies have shown that more information gets passed through water-cooler gossip than through official memos. Which puts me at a disadvantage, because I bring my own water to work."}
+{"who":"dwight","mode":"talking-head","say":"It's a real shame, 'cause studies have shown that more information gets passed through water-cooler gossip than through official memos. Which puts me at a disadvantage, because I bring my own water to work."}
 {"scene":4}
 {"who":"stanley","say":"Why'd you do this?"}
 {"who":"dwight","say":"I didn't do it. What do you mean? Oh, the water cooler was brought over here for... maintenance. So what do you guys hear? What's the scuttlebutt?"}
@@ -42,7 +42,7 @@
 {"who":"pam","say":"How about green?"}
 {"who":"angela","say":"I think green is kind of whoreish."}
 {"scene":7}
-{"who":"pam","say":"This was tough. I suggested we flip a coin. But Angela said she doesn't like to gamble. Of course by saying that she was gambling that I wouldn't smack her."}
+{"who":"pam","mode":"talking-head","say":"This was tough. I suggested we flip a coin. But Angela said she doesn't like to gamble. Of course by saying that she was gambling that I wouldn't smack her."}
 {"scene":8}
 {"who":"michael","say":"These are my party-planning beeyatches. Pulled off an amazing '80s party last year. Off the hook!"}
 {"who":"michael","say":"So I was thinking, if you haven't already got a cake, um, maybe going for one of those ice-cream cakes from Baskin-Robbins. Those are very good. Very Delicious."}
@@ -56,13 +56,13 @@
 {"who":"jim","say":"Absolutely, I do."}
 {"who":"dwight","say":"Good, good. Excellent, OK. Now we need to figure out who's vulnerable and who's protected..."}
 {"scene":10}
-{"who":"jim","say":"At that moment, I was so happy. I mean, everything Dwight does annoys me."}
+{"who":"jim","mode":"talking-head","say":"At that moment, I was so happy. I mean, everything Dwight does annoys me."}
 {"scene":11}
 {"who":"dwight","say":"Did you get your tickets?"}
 {"who":"jim","say":"To what?"}
 {"who":"dwight","say":["The gun show. ",{"act":"Rolls up his sleeve and kisses his bicep"}]}
 {"scene":12}
-{"who":"jim","say":"And I spend hours thinking of ways to get back at him, but only in ways that could get me arrested. And then here he comes and he says \"No, Jim, here's a way.\""}
+{"who":"jim","mode":"talking-head","say":"And I spend hours thinking of ways to get back at him, but only in ways that could get me arrested. And then here he comes and he says \"No, Jim, here's a way.\""}
 {"scene":13}
 {"who":"dwight","say":"There's one other thing and this is important. Let's keep this alliance totally a secret. Don't tell anyone."}
 {"scene":14}
@@ -84,7 +84,7 @@
 {"who":"dwight","say":"Done."}
 {"who":"jim","say":"All right."}
 {"scene":16}
-{"who":"michael","manner":"to the camera","say":["Can you get her? She's right there. ",{"act":"camera zooms in on Meredith at here desk"}," That is Meredith, the birthday girl. And this... is Meredith's card. Happy Bird-Day. ",{"act":"laughs"}," Um, let's see. Jim, Jim wrote, \"Meredith, I heard you're turning 46, but, come on, you're an accountant. Just fudge the numbers.\" Not bad, pretty funny, I don't appreciate condoning corporate fraud though. Uh, here's the thing. Whatever I write here has to be really, really funny. Because people out there are expecting it. I've already set the bar really high. And they're all worried about their jobs, you know. It's kinda dark out there. Can you imagine if I wrote something like, uh, \"Oh, Meredith. Happy Birthday. You're great. Love, Michael.\" ",{"act":"pretends to vomit and laughs"}]}
+{"who":"michael","manner":"to camera","say":["Can you get her? She's right there. ",{"act":"camera zooms in on Meredith at here desk"}," That is Meredith, the birthday girl. And this... is Meredith's card. Happy Bird-Day. ",{"act":"laughs"}," Um, let's see. Jim, Jim wrote, \"Meredith, I heard you're turning 46, but, come on, you're an accountant. Just fudge the numbers.\" Not bad, pretty funny, I don't appreciate condoning corporate fraud though. Uh, here's the thing. Whatever I write here has to be really, really funny. Because people out there are expecting it. I've already set the bar really high. And they're all worried about their jobs, you know. It's kinda dark out there. Can you imagine if I wrote something like, uh, \"Oh, Meredith. Happy Birthday. You're great. Love, Michael.\" ",{"act":"pretends to vomit and laughs"}]}
 {"scene":17}
 {"who":"dwight","say":"They seem awfully chummy, don't you think?"}
 {"who":"jim","say":"Yeah, what do you think that's about?"}
@@ -138,7 +138,7 @@
 {"who":"pam","say":"OK, yeah."}
 {"who":"dwight","say":"Jackpot."}
 {"scene":25}
-{"who":"jim","say":"That was beautiful. All her idea too. Awesome. She is so great."}
+{"who":"jim","mode":"talking-head","say":"That was beautiful. All her idea too. Awesome. She is so great."}
 {"scene":26}
 {"who":"michael","say":[{"act":"looking at birthday card"}," Meredith, bad breath. Meredith has bad breath."]}
 {"who":"dwight","say":"Hey, you wanted to see me?"}
@@ -162,7 +162,7 @@
 {"who":"dwight","say":"I know. I know exactly what to do."}
 {"who":"jim","say":[{"act":"gives Dwight a high five"}," Great."]}
 {"scene":28}
-{"who":"dwight","say":"I'm a deer hunter. I go all the time with my dad. One thing about deer, they have very good vision. One thing about me, I am better at hiding than they are... at vision."}
+{"who":"dwight","mode":"talking-head","say":"I'm a deer hunter. I go all the time with my dad. One thing about deer, they have very good vision. One thing about me, I am better at hiding than they are... at vision."}
 {"scene":29}
 {"who":"dwight","say":"This is going to be perfect, OK? Centrally located. Perfect cover. I can hear and see everything."}
 {"who":"jim","say":"Good."}
@@ -188,7 +188,7 @@
 {"who":"dwight","say":"No, you need to go upstairs to the party so people don't notice we're both gone."}
 {"who":"jim","say":"Right... That's good."}
 {"scene":34}
-{"who":"dwight","say":"Can I trust Jim? I don't know. Do I have a choice? No, frankly, I don't. Will I trust Jim? Yes. Should I trust Jim? You tell me."}
+{"who":"dwight","mode":"talking-head","say":"Can I trust Jim? I don't know. Do I have a choice? No, frankly, I don't. Will I trust Jim? Yes. Should I trust Jim? You tell me."}
 {"scene":35}
 {"who":"everybody","manner":"singing","say":"... birthday, dear Meredith Happy birthday to you..."}
 {"who":"michael","say":"And many more!"}
@@ -207,7 +207,7 @@
 {"who":"pam","say":"He's in a box?"}
 {"who":"jim","say":"Pam, he's in a box. He's downstairs, in a box, on the floor, near the shelves. I'm serious. Go down there and work your magic."}
 {"scene":38}
-{"who":"pam","manner":"on her cell phone","say":"Hey where are you? Yeah, we were supposed to meet here. What? Oh my gosh! That ties in perfectly with something that Michael was telling me earlier! I just don't know what some of the people in, like, accounting are going to do? It said specifically that..."}
+{"who":"pam","manner":"on the phone","say":"Hey where are you? Yeah, we were supposed to meet here. What? Oh my gosh! That ties in perfectly with something that Michael was telling me earlier! I just don't know what some of the people in, like, accounting are going to do? It said specifically that..."}
 {"who":"dwight","say":[{"act":"box falls over"}," Oh."]}
 {"scene":39}
 {"who":"michael","say":"Jim, good party, huh? Just a little something I whipped up. You know, a little morale boost. No big deal."}
@@ -231,7 +231,7 @@
 {"who":"pam","say":["Happy Birthday. ",{"act":"gives Meredith her card"}]}
 {"who":"michael","say":"Read it out loud. And say who wrote everything so we know whose is the best."}
 {"who":"meredith","say":"\"Happy Bird-day\" Um... \"Meredith, good news. You're not actually a year older because you work here, where time stands still.\""}
-{"who":"michael","manner":"under his breath","say":"I don't know about that."}
+{"who":"michael","manner":"under their breath","say":"I don't know about that."}
 {"who":"meredith","say":"That was Stanley. \"Meredith, happy birthday, you're the best. Love, Pam.\""}
 {"who":"michael","say":[{"act":"pretends to vomit"}," Huh! Thanks, downer."]}
 {"who":"meredith","say":"This is from Michael. \"Meredith, let's hope the only downsizing that happens to you is that someone downsizes your age.\""}
@@ -246,18 +246,18 @@
 {"who":"michael","say":"\"She's so old, she went into an antique store and they kept her.\""}
 {"who":"michael","say":"That wasn't even mine. I got that off the Internet. Website. Um, don't get mad at me."}
 {"who":"oscar","say":"Uh, nice party Michael."}
-{"who":"michael","say":"This isn't my fault. Ladies, not your best effort. The streamers?  I think we could have done better than that."}
+{"who":"michael","say":"This isn't my fault. Ladies, not your best effort. The streamers? I think we could have done better than that."}
 {"who":"angela","say":"Phyllis wanted red, I didn't."}
 {"who":"phyllis","say":"Oh, boy... You..."}
 {"who":"michael","say":"OK, we... all right. People, hold on, hold on. Just a second. OK, I think we're losing sight of what is really important here. And that is that we are... a group of people... who work together. I was... I really wasn't gonna flaunt this. I have made a very sizable donation to Oscar's nephew's... walkathon. $25."}
 {"who":"oscar","say":"Per mile."}
 {"who":"michael","say":"Per mile, yes."}
 {"scene":42}
-{"who":"michael","say":"When I retire, I... don't want to just disappear to an island somewhere. I wanna be the guy who gives everything back."}
+{"who":"michael","mode":"talking-head","say":"When I retire, I... don't want to just disappear to an island somewhere. I wanna be the guy who gives everything back."}
 {"scene":43}
 {"who":"michael","say":"A check for the kids, and for the team."}
 {"scene":44}
-{"who":"michael","say":["I want it to be like... \"Hey, who donated that hospital wing that is saving so many lives?\" \"Um, well, I don't, I don't know. It was anonymous.\" \"Well, guess what, ",{"act":"whispering"}," that was Michael Scott.\"  \"But it was anonymous, how do you know?\" \"Because I'm him.\""]}
+{"who":"michael","mode":"talking-head","say":["I want it to be like... \"Hey, who donated that hospital wing that is saving so many lives?\" \"Um, well, I don't, I don't know. It was anonymous.\" \"Well, guess what, ",{"act":"whispering"}," that was Michael Scott.\" \"But it was anonymous, how do you know?\" \"Because I'm him.\""]}
 {"scene":45}
 {"who":"oscar","say":"Thank you, Michael."}
 {"who":"michael","say":["Come here. ",{"act":"hugs Oscar and In a low voice"}," Don't cash that till Friday, OK?"]}
@@ -287,8 +287,8 @@
 {"who":"dwight","say":"I have absolutely no idea."}
 {"who":"roy","say":"Come on."}
 {"scene":48}
-{"who":"dwight","say":"Do I feel bad about betraying Jim? Not at all. That's the game. Convince him we're in an alliance, get some information, throw him to the wolves."}
-{"who":"dwight","say":[{"act":"With blonde hair"}," That's politics baby. Get what you can out of someone, then crush them. I think Jim might have learned a very valuable lesson."]}
+{"who":"dwight","mode":"talking-head","say":"Do I feel bad about betraying Jim? Not at all. That's the game. Convince him we're in an alliance, get some information, throw him to the wolves."}
+{"who":"dwight","mode":"talking-head","say":[{"act":"With blonde hair"}," That's politics baby. Get what you can out of someone, then crush them. I think Jim might have learned a very valuable lesson."]}
 {"scene":49,"deleted":1}
 {"who":"dwight","say":"Good, excellent, and file sharing off and done. Security software, 128-bit encryption, firewalls. Get up, I'll install it on your computer."}
 {"who":"jim","say":"No thanks."}
@@ -313,7 +313,7 @@
 {"who":"pam","say":"Sometimes there's a lot of time between the calls."}
 {"who":"michael","say":"I know, I know, we will wait."}
 {"who":"pam","say":"Okay."}
-{"who":"michael","say":"We will wait for the call and you will smile.  Let me try something, just while we're waiting."}
+{"who":"michael","say":"We will wait for the call and you will smile. Let me try something, just while we're waiting."}
 {"who":"pam","say":"Okay."}
 {"who":"michael","say":["Tell me if I'm smiling or not. ",{"act":"covers face with hands"}," Hi Pam, how are you? Was I smiling?"]}
 {"who":"pam","say":"Yes."}
@@ -330,7 +330,7 @@
 {"who":"michael","say":"Okay."}
 {"scene":51,"deleted":3}
 {"who":"dwight","say":[{"act":"throwing away a banana, mayonnaise, and a sandwich from the refrigerator, smells the mayonnaise"}," God. ",{"act":"drinks from the milk carton and puts it back"}," Mmm."]}
-{"who":"jim","say":[{"act":"looks in  the refrigerator"}," Hey Dwight, my tuna sandwich isn't in the refrigerator. You wouldn't know anything about that would you?"]}
+{"who":"jim","say":[{"act":"looks in the refrigerator"}," Hey Dwight, my tuna sandwich isn't in the refrigerator. You wouldn't know anything about that would you?"]}
 {"who":"dwight","say":"It was rotting."}
 {"who":"jim","say":"It was not rotting."}
 {"who":"dwight","say":"Any employee may dispose a food item..."}
@@ -353,15 +353,15 @@
 {"who":"dwight","say":"I'll stay for ten."}
 {"who":"jim","say":["Good. I like it. You know what. Pretend to smoke. ",{"act":"Dwight pretends to smoke"}]}
 {"scene":54,"deleted":6}
-{"who":"michael","say":["Do a poem for Meredith's birthday or uh, limerick. Limerick. Um, ",{"act":"knock on  door"}," there was a girl from Dunder Mifflin. Come on in. Who had a big, smifflin."]}
+{"who":"michael","say":["Do a poem for Meredith's birthday or uh, limerick. Limerick. Um, ",{"act":"knock on door"}," there was a girl from Dunder Mifflin. Come on in. Who had a big, smifflin."]}
 {"who":"toby","say":"Hi, do you mind if I sign the card real quick?"}
 {"who":"michael","say":["No, not at all come on in. ",{"act":"Toby signing the birthday card"}," No, no. You can't. No, red hair is my area. We have it on tape, so..."]}
 {"who":"toby","say":"It's just a birthday card."}
-{"who":"michael","say":["I was going to put that in my message, Toby. All right? So just cross it off. Cross it off, now. ",{"act":"Toby writes on birthday card"}," What are you doing? Oh come on, you're ruining it. Toby, come on.  Just, look at that. That's wrecked. Ass. Get some white out."]}
+{"who":"michael","say":["I was going to put that in my message, Toby. All right? So just cross it off. Cross it off, now. ",{"act":"Toby writes on birthday card"}," What are you doing? Oh come on, you're ruining it. Toby, come on. Just, look at that. That's wrecked. Ass. Get some white out."]}
 {"who":"toby","say":"There's some right there."}
 {"who":"michael","say":["That's my white out. Get your own white out. Just... what's the matter with you? God. ",{"act":"Toby leaves"}," Okay, um, there was a girl from Dunder Mifflin. Who had a big, puttifflin. ",{"act":"thinking out loud"}," Mifflin, spifflin."]}
 {"scene":55,"deleted":7}
-{"who":"jim","say":"Uh, by the way. Have you heard Dwight say the word immunity, yet? Because if I can get Dwight to say the word immunity, it might be the greatest day of my life."}
+{"who":"jim","mode":"talking-head","say":"Uh, by the way. Have you heard Dwight say the word immunity, yet? Because if I can get Dwight to say the word immunity, it might be the greatest day of my life."}
 {"scene":56,"deleted":7}
 {"who":"dwight","say":"Hey."}
 {"who":"michael","say":"Hey."}
@@ -388,7 +388,7 @@
 {"scene":57,"deleted":8}
 {"who":"michael","say":"Meredith. Oh, oh man, ah gosh. I can't remember why I came over here. Ha, ha."}
 {"who":"meredith","say":"I hate that."}
-{"who":"michael","say":["I know. Ugh, that is so annoying. ",{"act":"makes fart noise"}," Brain fart. By the way, do you remember any funny interactions we may have had recently that I've forgotten about? Just, you know we  bumped into each and you said, \"Brr, brr.\" And I went, \"Argh, Argh.\" You know? Anything? ",{"act":"shakes her head 'no'"}," Well, if you think of something, let me know. 'Cause I like to know. 'Cause I'm going crazy."]}
+{"who":"michael","say":["I know. Ugh, that is so annoying. ",{"act":"makes fart noise"}," Brain fart. By the way, do you remember any funny interactions we may have had recently that I've forgotten about? Just, you know we bumped into each and you said, \"Brr, brr.\" And I went, \"Argh, Argh.\" You know? Anything? ",{"act":"shakes her head 'no'"}," Well, if you think of something, let me know. 'Cause I like to know. 'Cause I'm going crazy."]}
 {"scene":58,"deleted":9}
 {"who":"michael","say":"Oscar, uh for future reference just think you should know, that you should probably make it clear that your nephew is doing the walkathon and that he doesn't actually have cerebral palsy. Okay."}
 {"who":"oscar","say":"I never suggested..."}

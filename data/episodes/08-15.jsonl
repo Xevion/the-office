@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"dwight","say":"Today is the first day of Sabre's new project to develop a chain of retail stores. I am meeting my new boss, Nellie Bertram, head of special projects. Work starts at nine. Sabre HQ is thirty minutes away, driving the speed limit. Giving everyone twenty minutes to shower, plus fifty for Jim to style his hair, twenty for breakfast, forty for Erin to get lost between her room and the lobby, ninety for Ryan to do his morning ecstasy... We're already twenty minutes late."}
+{"who":"dwight","mode":"talking-head","say":"Today is the first day of Sabre's new project to develop a chain of retail stores. I am meeting my new boss, Nellie Bertram, head of special projects. Work starts at nine. Sabre HQ is thirty minutes away, driving the speed limit. Giving everyone twenty minutes to shower, plus fifty for Jim to style his hair, twenty for breakfast, forty for Erin to get lost between her room and the lobby, ninety for Ryan to do his morning ecstasy... We're already twenty minutes late."}
 {"scene":2}
 {"who":"dwight","say":["Wake up! ",{"act":"Cathy screams"}]}
 {"scene":3}
@@ -14,7 +14,7 @@
 {"who":"erin","say":"Hey, wake up. Let's have some fun. We're in Florida now."}
 {"who":"ryan","say":["Hey, you. I'm so glad this is happening. I actually came to your door twice last night. Come on in, the water's fine. ",{"act":"sees Dwight"}," Oh, not cool!"]}
 {"scene":6}
-{"who":"jim","say":["I am on the two kid sleep schedule so I'm up and at 'em at four fifteen, but no kids, so I honestly didn't know what to do with myself, and then I thought of something. Uh- ",{"act":"hears door, hides"}]}
+{"who":"jim","mode":"talking-head","say":["I am on the two kid sleep schedule so I'm up and at 'em at four fifteen, but no kids, so I honestly didn't know what to do with myself, and then I thought of something. Uh- ",{"act":"hears door, hides"}]}
 {"who":"dwight","say":["Heeeere's Dwi- what the-? ",{"act":"sees trashed room"}," Oh man."]}
 {"who":"erin","say":"What do you think happened?"}
 {"who":"dwight","say":["Looks like Jim got mixed up with some bad apples. ",{"act":"sees \"IT WAS DWIGHT\" written in lipstick on the door"}," Oh no, no, no, no. It wasn't me. I gotta find Luwanda at The Alcohol Club. Oh. ",{"act":"Jim falls out of the closet, Erin and Dwight scream"}]}
@@ -24,7 +24,7 @@
 {"who":"jim","say":"Yeah. It's weird being away from them. Never done this before."}
 {"who":"dwight","say":"Attention, Dunder Mifflin group. Proceed outside. The vehicle is waiting. Seats have been assigned. Shotgun goes to Ryan. Congratulations, Ryan."}
 {"scene":8}
-{"who":"dwight","say":"I need to make Nellie see me as a leader today. First impressions get locked in forever. When I first met Pam, she said something that slightly rubbed me the wrong way. Since then I've loved working with Pam and she's frankly wonderful, but I hate her."}
+{"who":"dwight","mode":"talking-head","say":"I need to make Nellie see me as a leader today. First impressions get locked in forever. When I first met Pam, she said something that slightly rubbed me the wrong way. Since then I've loved working with Pam and she's frankly wonderful, but I hate her."}
 {"scene":9}
 {"who":"dwight","say":"I'll have a bottle of the antacid. Also, I want to get a souvenir for my son, but his mother doesn't acknowledge my paternity. Do you have anything for that? Also, I want it to have a Florida feel."}
 {"who":"saleswoman","say":"What does he like?"}
@@ -84,7 +84,7 @@
 {"who":"dwight","say":"Packer."}
 {"who":"todd-packer","say":"You can't put me down. Too strong!"}
 {"scene":14}
-{"who":"todd-packer","say":"Yeah, Dwight and Jim tried to get me fired, but I landed on my feet down here in Florida. You see, this cat's got nine lives, and a nine-inch-"}
+{"who":"todd-packer","mode":"talking-head","say":"Yeah, Dwight and Jim tried to get me fired, but I landed on my feet down here in Florida. You see, this cat's got nine lives, and a nine-inch-"}
 {"scene":15}
 {"who":"nellie","say":"Psst. Say, \"So who's leading this thing, anyway?\""}
 {"who":"ryan","say":"So who's leading this thing, anyway?"}
@@ -112,7 +112,7 @@
 {"who":"todd-packer","say":"I can do it."}
 {"who":"dwight","say":["Mmm! ",{"act":"screams, pulls down screen"}," There we go."]}
 {"scene":16}
-{"who":"dwight","manner":"on phone","say":["Yes, a complete inability to pass gas, pervert. Ugh, yeah, it's tender. It can't be appendicitis, I eat more than enough bacon. Okay, what poison mimics the symptoms of appendicitis? Oh, you don't know? Hold on. ",{"act":"to Jim"}," What kind of poison did you use?"]}
+{"who":"dwight","manner":"on the phone","say":["Yes, a complete inability to pass gas, pervert. Ugh, yeah, it's tender. It can't be appendicitis, I eat more than enough bacon. Okay, what poison mimics the symptoms of appendicitis? Oh, you don't know? Hold on. ",{"act":"to Jim"}," What kind of poison did you use?"]}
 {"who":"jim","say":"Dwight, I didn't poison you. I was kidding."}
 {"who":"dwight","say":["Yeah, I'm gonna need an ambulance. Hold on, I have the address in my phone. ",{"act":"sees chart on screen"}," Hold on. Hold on one second. Uh, quick question. Vice president, uh, who is that? There's no name listed."]}
 {"who":"nellie","say":["Is there not? Maybe I'm just waiting for someone to wow me. ",{"act":"winks"}]}
@@ -136,7 +136,7 @@
 {"who":"stanley","say":"Or do you only drink with your kids?"}
 {"who":"jim","say":["Ah, let's do it. ",{"act":"laughs"}," Oh, that's healthy."]}
 {"scene":19}
-{"who":"jim","say":"I've spent so much of my life telling myself \"Please, don't end up like Stanley,\" and now I'm wondering if I even have what it takes."}
+{"who":"jim","mode":"talking-head","say":"I've spent so much of my life telling myself \"Please, don't end up like Stanley,\" and now I'm wondering if I even have what it takes."}
 {"scene":20}
 {"who":"nellie","say":"We have the Sabre Pyramid, right? Hmm? We've got a bunch of humans. You guys, humans... pyramid. Human pyramid. Do you follow? It's a team-building exercise. You'll love it. Who's in? Hmm?"}
 {"who":"todd-packer","say":"Yup. Tallahassee, let's go."}
@@ -225,7 +225,7 @@
 {"scene":31}
 {"who":"dwight","say":"Anderson's three pillars of retail. Crucial. So important. Next. Are there any questions?"}
 {"who":"nellie","say":"What are the three pillars of retail?"}
-{"who":"erin","manner":"whispers","say":"Convenience."}
+{"who":"erin","manner":"whispering","say":"Convenience."}
 {"who":"dwight","say":"Ingredients."}
 {"who":"erin","say":"Service."}
 {"who":"dwight","say":"Burgers."}
@@ -261,7 +261,7 @@
 {"who":"todd-packer","say":"It would be an honor, ma'am."}
 {"who":"dwight","say":"I'll go ahead and cancel my post-op check-up right now."}
 {"scene":34}
-{"who":"dwight","say":"I had two goals today. The first was to make myself the clear candidate for vice president. I achieved that, no thanks to my appendix. The second was to find a memorable souvenir for Philip. For that, I do have to thank my appendix."}
+{"who":"dwight","mode":"talking-head","say":"I had two goals today. The first was to make myself the clear candidate for vice president. I achieved that, no thanks to my appendix. The second was to find a memorable souvenir for Philip. For that, I do have to thank my appendix."}
 {"scene":35}
 {"who":"andy","say":[{"act":"answers the reception phone"}," Dunder Mifflin, how can I help you save money on paper? This is Andrew."]}
 {"who":"donna-muraski","say":"Hi Andrew. What happened to Erin?"}

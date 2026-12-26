@@ -7,7 +7,7 @@
 {"who":"val","say":"Promise me that-"}
 {"who":"andy","say":"Obviously I'm going to clean up."}
 {"scene":2}
-{"who":"andy","say":["Stress is like the uptight mayor or a town who's saying, \"Hey, we're uptight, you can't dance,\" and then you have to be like, \"Oh yeah, Mayor Stress? Well watch this!\" And then... we dance. Oh how we dance. ",{"act":"dances to Kenny Loggin's Footloose"}," Sex also works."]}
+{"who":"andy","mode":"talking-head","say":["Stress is like the uptight mayor or a town who's saying, \"Hey, we're uptight, you can't dance,\" and then you have to be like, \"Oh yeah, Mayor Stress? Well watch this!\" And then... we dance. Oh how we dance. ",{"act":"dances to Kenny Loggin's Footloose"}," Sex also works."]}
 {"scene":3}
 {"who":"erin","say":"Hey! Jim's back from jury duty."}
 {"who":"andy","say":"Hey! Tuna! He's back."}
@@ -29,7 +29,7 @@
 {"who":"dwight","say":"Not coming, have plans."}
 {"who":"jim","say":"Okay."}
 {"scene":4}
-{"who":"jim","say":"I did get called in to jury duty. And they released me around noon, so, didn't think it was worth it to come back to work for a half day. And then the next morning Pam was a little overwhelmed with the kids so I took an extra day to help out. And then three other days happened."}
+{"who":"jim","mode":"talking-head","say":"I did get called in to jury duty. And they released me around noon, so, didn't think it was worth it to come back to work for a half day. And then the next morning Pam was a little overwhelmed with the kids so I took an extra day to help out. And then three other days happened."}
 {"scene":5}
 {"who":"erin","say":"Ah! Angela had the baby!"}
 {"who":"kevin","say":"Is it black? 'Cause that would be hilarious."}
@@ -50,7 +50,7 @@
 {"who":"oscar","say":"We all got the email, some of us are going to go visit."}
 {"who":"gabe","say":"Oh, I am so in."}
 {"scene":6}
-{"who":"gabe","say":"I love maternity wards. It's the perfect blend of love and horror. Things can go so wrong or so right."}
+{"who":"gabe","mode":"talking-head","say":"I love maternity wards. It's the perfect blend of love and horror. Things can go so wrong or so right."}
 {"scene":7}
 {"who":"andy","say":"Come on, Judge Judy, tell us your case. What were the deets?"}
 {"who":"jim","say":"Mine was actually a pretty boring case, so-"}
@@ -60,7 +60,7 @@
 {"who":"jim","say":"Wow, I'm really sorry."}
 {"who":"phyllis","say":"Yeah."}
 {"scene":8}
-{"who":"jim","say":"I never considered that my week off would make everyone else's job harder. The least I could do is give them a good story."}
+{"who":"jim","mode":"talking-head","say":"I never considered that my week off would make everyone else's job harder. The least I could do is give them a good story."}
 {"scene":9}
 {"who":"jim","say":[{"act":"demonstrating with napkin holder and salt shaker"}," So Phyllis, he was here, and then the car came and did- he was like that. Yeah, so it had to be a double backflip, actually."]}
 {"who":"toby","say":"You know, when I was on j-duty, uh, Strangler case, we used to recreate the various stranglings with empanadas from- at Ernesto's."}
@@ -68,7 +68,7 @@
 {"who":"toby","say":"You mean food truck. Ernesto's was a food truck."}
 {"who":"meredith","say":"Toby, shut your hole about the empanadas. Nobody cares about the empanadas."}
 {"scene":10}
-{"who":"dwight","say":"I was in Los Angeles last year. Jim tricked me into thinking I'd won a walk-on part on NCIS, but that's not important. While I was being kicked off the lot, I saw food trucks everywhere. Everyone in Los Angeles eats from them. And nobody calls them restaurants."}
+{"who":"dwight","mode":"talking-head","say":"I was in Los Angeles last year. Jim tricked me into thinking I'd won a walk-on part on NCIS, but that's not important. While I was being kicked off the lot, I saw food trucks everywhere. Everyone in Los Angeles eats from them. And nobody calls them restaurants."}
 {"scene":11}
 {"who":"oscar","manner":"whispering","say":"Guys, I don't know how many of you have seen- Gabe? Bring it in. I don't know how many of you have seen a premature baby before. It's going to be really tiny, so please don't say anything offensive."}
 {"who":"kevin","say":"Got that, bimbo?"}
@@ -119,7 +119,7 @@
 {"who":"jim","say":"Are you sure you can keep this under wraps?"}
 {"who":"andy","say":"They used to call me King Tut because I'm so good at keeping things under wraps."}
 {"scene":14}
-{"who":"andy","say":"My nickname was actually King Butt, because I had a king-size butt."}
+{"who":"andy","mode":"talking-head","say":"My nickname was actually King Butt, because I had a king-size butt."}
 {"scene":15}
 {"who":"ernesto","say":[{"act":"pulls food truck up to where Dwight and Nate are standing"}," Where you want I park?"]}
 {"scene":16}
@@ -175,7 +175,7 @@
 {"who":"angela","say":"No, I think he came early just so he could wear these. Thank you."}
 {"who":"kevin","say":"I got Little Kevin Call of Duty."}
 {"scene":19}
-{"who":"oscar","say":"This baby is clearly not premature. They're lying about the date it was conceived. It's very interesting. And her husband's gay. I don't even know which thread to follow."}
+{"who":"oscar","mode":"talking-head","say":"This baby is clearly not premature. They're lying about the date it was conceived. It's very interesting. And her husband's gay. I don't even know which thread to follow."}
 {"scene":20}
 {"who":"jim","say":"Uh, excuse me, can I have everyone's attention for a second? First off, I just want to say that I'm really sorry, I didn't know that my absence last week would have been a burden on any of you, because, though I did have jury duty last week, they did dismiss me early on Monday. And I think you're going to find this pretty hilarious. I kind of, uh, well, maybe took the week off."}
 {"who":"stanley","say":"What?"}
@@ -195,7 +195,7 @@
 {"who":"gabe","manner":"on voicemail","say":["You've reached Gabe Lewis, I'm currently indisposed. Leave me a message. Ciao. ",{"act":"beep"}]}
 {"who":"dwight","say":"Gabe, it's Dwight again. Highest priority, triple-urgent. Call me. Immediately. That means ASAP."}
 {"scene":22}
-{"who":"dwight","say":"I'm gonna find Gabe, tell him what Jim did and let the little stickler do what he does best: stickle."}
+{"who":"dwight","mode":"talking-head","say":"I'm gonna find Gabe, tell him what Jim did and let the little stickler do what he does best: stickle."}
 {"scene":23}
 {"who":"angela","say":"Shh."}
 {"who":"oscar","say":"Honestly, I can return this for a larger size."}
@@ -234,7 +234,7 @@
 {"who":"erin","say":"Oh, Angela will make you cut your fingernails. It's not worth it."}
 {"who":"dwight","say":["Oh, yes. Oh, what a beautiful child. Prominent forehead, short arms, tiny nose. You will lead millions... ",{"act":"whispers"}," willingly, or as slaves."]}
 {"scene":26}
-{"who":"dwight","say":"That baby is a Schrute. And unless somebody taught Mose sex, that baby is mine."}
+{"who":"dwight","mode":"talking-head","say":"That baby is a Schrute. And unless somebody taught Mose sex, that baby is mine."}
 {"scene":27}
 {"who":"angela","say":"He's hungry."}
 {"who":"senator-lipton","say":"Oh, that's my cue to leave."}
@@ -350,7 +350,7 @@
 {"who":"phyllis","say":"No, just go home."}
 {"who":"darryl","say":"It's all good, we got this."}
 {"scene":34}
-{"who":"darryl","say":"I have a kid. Last week, Jim at home? That was no vacation."}
+{"who":"darryl","mode":"talking-head","say":"I have a kid. Last week, Jim at home? That was no vacation."}
 {"scene":35}
 {"who":"pam","say":"Jim."}
 {"who":"phyllis","say":"Just go."}
@@ -363,10 +363,10 @@
 {"who":"gabe","say":"You had something important to tell me?"}
 {"who":"dwight","say":"Oh, you know, I did but now it seems infinitely insignificant."}
 {"scene":37}
-{"who":"dwight","say":"Jim? Oh, right. Nah, forget it. He was doing it for his kids. I get it. Kids drive us dads crazy. Sometimes I feel like they're raising us. Am I right?"}
-{"scene":38}
-{"who":"jim","say":"I would love for everyone to just forgive me. But, if that's not happening, I'm not averse to just buying them all off."}
-{"scene":39}
+{"who":"dwight","mode":"talking-head","say":"Jim? Oh, right. Nah, forget it. He was doing it for his kids. I get it. Kids drive us dads crazy. Sometimes I feel like they're raising us. Am I right?"}
+{"scene":38,"deleted":1}
+{"who":"jim","mode":"talking-head","say":"I would love for everyone to just forgive me. But, if that's not happening, I'm not averse to just buying them all off."}
+{"scene":39,"deleted":1}
 {"who":"jim","say":["Alright guys. You know how we all like the red licorice but it's always buried behind like a ton of black licorice? ",{"act":"points to pile of candy"}," Bought it all. Now it's like red city in there. So, enjoy it."]}
 {"who":"phyllis","say":"Mmm-hmm. Moneybags. Must be nice."}
 {"who":"andy","say":"So you effectively spent what...four dollars on the entire office?"}
@@ -385,8 +385,8 @@
 {"who":"darryl","say":"Eat. It."}
 {"who":"jim","say":"I'm not-"}
 {"who":"stanley","say":["EAT IT! ",{"act":"Jim begins eating black licorice"}]}
-{"scene":40}
-{"who":"jim","manner":"on phone","say":"They hate me, Pam."}
+{"scene":40,"deleted":1}
+{"who":"jim","manner":"on the phone","say":"They hate me, Pam."}
 {"who":"pam","say":"They don't hate you."}
 {"who":"jim","say":"No, it's bad. Darryl canceled go-karting...."}
 {"who":"pam","say":"When were you going go-karting with Darryl?"}
@@ -395,9 +395,9 @@
 {"who":"jim","say":"I feel like a stranger in my own country."}
 {"who":"pam","say":"Ok, drama."}
 {"who":"jim","say":"Ok. Well, hey, you're not here. You don't know, Ok? It's intense. They made me eat black licorice."}
-{"scene":41}
-{"who":"dwight","say":["I have a recurring nightmare that I've been wrongly accused of a crime and twelve of these idiots are on the jury. Stanley is fast asleep, Kevin eats the evidence, Phyllis's name is Allison but it really is Phyllis, Jim is foreman of the jury and pronounces me guilty. The cop takes me away and tells me that I've been a bad boy and we have sex in the hall. She leaves the handcuffs on. They take me away to prison. The guards are all women. ",{"act":"sighs"}]}
-{"scene":42}
+{"scene":41,"deleted":2}
+{"who":"dwight","mode":"talking-head","say":["I have a recurring nightmare that I've been wrongly accused of a crime and twelve of these idiots are on the jury. Stanley is fast asleep, Kevin eats the evidence, Phyllis's name is Allison but it really is Phyllis, Jim is foreman of the jury and pronounces me guilty. The cop takes me away and tells me that I've been a bad boy and we have sex in the hall. She leaves the handcuffs on. They take me away to prison. The guards are all women. ",{"act":"sighs"}]}
+{"scene":42,"deleted":3}
 {"who":"andy","say":"Everyone, this is Officer Foley from the Scranton PD. Works down at the courthouse. I think he has something he's like to say."}
 {"who":"officer-foley","say":"I understand that some of you don't believe that Mr. Bernard drove his friend into the courthouse for jury duty last week."}
 {"who":"darryl","say":"Correction: we don't care."}

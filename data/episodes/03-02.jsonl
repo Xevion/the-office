@@ -34,7 +34,7 @@
 {"who":"angela","say":"Sign."}
 {"who":"michael","say":"Per diem."}
 {"scene":3}
-{"who":"michael","say":"Guess where I am going. I will give you a hint. It is a booze-fueled sex romp, where anything goes. You are correct, sir! I am headed to Philadelphia for the Annual Northeastern Mid-Market Office Supply Convention. And Jim Halpert is going to be coming, which will be fun. Poor little guy. He's been stuck working under Josh, the poor man's Michael Scott, as he is known around my condo."}
+{"who":"michael","mode":"talking-head","say":"Guess where I am going. I will give you a hint. It is a booze-fueled sex romp, where anything goes. You are correct, sir! I am headed to Philadelphia for the Annual Northeastern Mid-Market Office Supply Convention. And Jim Halpert is going to be coming, which will be fun. Poor little guy. He's been stuck working under Josh, the poor man's Michael Scott, as he is known around my condo."}
 {"scene":4}
 {"who":"dwight","say":"Don't be mad, it is a business trip."}
 {"who":"angela","say":"But I don't understand. It's for managers."}
@@ -43,14 +43,14 @@
 {"who":"dwight","say":"Yes, Monkey."}
 {"who":"angela","say":"Don't \"Monkey\" me! You can't wait to get out of here, A. R. M."}
 {"scene":5}
-{"who":"angela","say":"In the Martin family, we like to say, \"Looks like someone took the slow train from Philly.\" That's code for \"check out the slut.\" What is... why are there flies in here?"}
+{"who":"angela","mode":"talking-head","say":"In the Martin family, we like to say, \"Looks like someone took the slow train from Philly.\" That's code for \"check out the slut.\" What is... why are there flies in here?"}
 {"scene":6}
 {"who":"kelly","say":"Oh my God! Are you so excited for tonight? I am so excited. You guys are going to click, I can feel it. So what are you wearing?"}
 {"who":"pam","say":"This."}
 {"who":"kelly","say":"You look so pretty."}
 {"who":"pam","say":"Thank you."}
 {"scene":7}
-{"who":"pam","say":"Yes, I have a date. He's a cartoonist for the local paper, which is really neat, because I like to draw too. I'm kind of nervous. I haven't been on a first date in nine years... probably shouldn't broadcast that."}
+{"who":"pam","mode":"talking-head","say":"Yes, I have a date. He's a cartoonist for the local paper, which is really neat, because I like to draw too. I'm kind of nervous. I haven't been on a first date in nine years... probably shouldn't broadcast that."}
 {"scene":8}
 {"who":"kelly","say":"Well, remember, no matter how much you may want to, do not sleep with him on the first date. It gives him all the power."}
 {"who":"michael","say":"Sleep with who? Whom, whom... whom?"}
@@ -59,7 +59,17 @@
 {"who":"dwight","say":"And your veil."}
 {"who":"michael","say":"Yeah, do it!"}
 {"who":"pam","say":"I'll probably just wear this."}
-{"who":"michael","say":"Really? Okay. Well, word of advice:"}
+{"who":"michael","say":"Really? Okay. Well, word of advice: unbutton that top button. Let those things breathe. Any message you want me to relate to Jim?"}
+{"who":"pam","say":"Um..."}
+{"who":"michael","say":"Um. Okay, um."}
+{"who":"dwight","say":"Um."}
+{"who":"michael","say":"You got that?"}
+{"who":"dwight","say":"I got it."}
+{"who":"michael","say":"Write it down."}
+{"who":"dwight","say":"I got it."}
+{"who":"dwight","say":"Um."}
+{"who":"michael","say":"Um."}
+{"who":["dwight","michael"],"as":"{dwight} and {michael}","manner":"singing","say":"Um, um, um..."}
 {"scene":9}
 {"who":"creed","say":"There's my girl. I noticed you handing out some shekels. How would one get on that train?"}
 {"who":"angela","say":"That was for per diem, for Philadelphia."}
@@ -74,7 +84,7 @@
 {"who":"josh","say":"Pretty good."}
 {"who":"michael","say":"Good to see you. There he is! There's the traitor! Traitor! Traitor! Come here, you. Come here! Yeah! The product... the progidal... my son returns."}
 {"scene":12}
-{"who":"michael","say":"I was shocked when he told me he was transferring to Stamford. It's like the firemen. You don't leave your brothers behind, even if you find out that there is a better fire in Connecticut."}
+{"who":"michael","mode":"talking-head","say":"I was shocked when he told me he was transferring to Stamford. It's like the firemen. You don't leave your brothers behind, even if you find out that there is a better fire in Connecticut."}
 {"scene":13}
 {"who":"jim","say":"It's really good to see you, man."}
 {"who":"michael","say":"Yeah! Wow, I didn't expect that. It's good to see you too!"}
@@ -85,7 +95,7 @@
 {"who":"jim","say":"No, it's not. I did. Yep."}
 {"who":"dwight","say":"Well, I did it too."}
 {"scene":14}
-{"who":"jim","say":"You know, when I saw Dwight, I realized how stupid and petty all those pranks I pulled on him were. And then he spoke. I wonder how hard it would be to get a copy of his room key."}
+{"who":"jim","mode":"talking-head","say":"You know, when I saw Dwight, I realized how stupid and petty all those pranks I pulled on him were. And then he spoke. I wonder how hard it would be to get a copy of his room key."}
 {"scene":15}
 {"who":"kevin","say":"So did you hear?"}
 {"who":"toby","say":"What?"}
@@ -138,7 +148,7 @@
 {"who":"dwight","say":"I'll do a shot, Michael."}
 {"who":"michael","say":"Ugh, that would be gross. It's not even lunch yet."}
 {"scene":20}
-{"who":"michael","say":"SWAG! Stuff we all get. I basically decorated my condo for free with all of my SWAG."}
+{"who":"michael","mode":"talking-head","say":"SWAG! Stuff we all get. I basically decorated my condo for free with all of my SWAG."}
 {"scene":21}
 {"who":"michael","say":"Check it out. Hi, I'm Michael Scott, Dunder-Mifflin."}
 {"who":"dwight","say":"Dwight Schrute, Assistant Regional Manager, Dunder-Mifflin."}
@@ -165,7 +175,7 @@
 {"who":"jim","say":"All right, nice meeting you, Ted. Take care."}
 {"who":"ted","say":"I'll see you soon."}
 {"who":"josh","say":"Yeah, stop by later."}
-{"who":"michael","manner":"into phone","say":["See you in a bit. Bye-bye. ",{"act":"to Dwight"}," May I have a moment of your time please?"]}
+{"who":"michael","manner":"on the phone","say":["See you in a bit. Bye-bye. ",{"act":"to Dwight"}," May I have a moment of your time please?"]}
 {"scene":24}
 {"who":"michael","say":"I need you to do something for me."}
 {"who":"dwight","say":"Yes. Anything."}
@@ -228,13 +238,13 @@
 {"who":"michael","say":"Okay! Excellent. Oh..."}
 {"who":"dwight","say":"Keep the wing flaps."}
 {"who":"michael","say":["Shut it. ",{"act":"answering phone"}," Hey, Pam, what's up? Yep, yech... no. Tell him I will give him general specifics tomorrow, okay? Yes. ",{"act":"to others"}," Say hi to Pam!"]}
-{"who":["jim","josh","and-dwight"],"as":"{jim}, {josh}, and {and-dwight}","say":"Hi, Pam."}
+{"who":["jim","josh","dwight"],"as":"{jim}, {josh}, and {dwight}","say":"Hi, Pam."}
 {"who":"michael","say":["Yes. That is Josh and Dwight and Jim. ",{"act":"to others"}," Pam says hi. ",{"act":"into phone"}," Have fun on your date! Very good, talk to you later. Bye."]}
 {"scene":32}
 {"who":"michael","say":"You first."}
 {"who":"dwight","say":"Come on. Nice try, Josh!"}
 {"who":"michael","say":"Not. It hit the rim. Okay, and... okay. Double or nothing."}
-{"who":"josh","say":"Or what?  We didn't bet anything, Michael."}
+{"who":"josh","say":"Or what? We didn't bet anything, Michael."}
 {"who":"michael","say":"Well, let's..."}
 {"who":"josh","say":"Yeah, we should go."}
 {"who":"michael","say":"Come on!"}
@@ -278,7 +288,7 @@
 {"scene":38}
 {"who":"alan","say":"See, this one is great, because it can work on a couple of different levels."}
 {"who":"pam","say":"Huh."}
-{"who":"alan","manner":"French accent","say":"Freedom fries for the table."}
+{"who":"alan","manner":"in a French accent","say":"Freedom fries for the table."}
 {"who":"pam","say":"Freedom fries. Yeah."}
 {"who":"alan","say":"Yeah. I mean, people always say, like, \"Don't be edgy.\" But I don't know any other way. Yeah, you get it."}
 {"scene":39}
@@ -289,7 +299,7 @@
 {"who":"pam","say":"That's great."}
 {"who":"alan","say":"Okay."}
 {"scene":40}
-{"who":"pam","say":"I went on a date. It wasn't a love connection, um... I think when I like someone again, I'll just kinda know."}
+{"who":"pam","mode":"talking-head","say":"I went on a date. It wasn't a love connection, um... I think when I like someone again, I'll just kinda know."}
 {"scene":41}
 {"who":"jim","say":"Michael. Am I the first to arrive?"}
 {"who":"michael","say":"People have been filtering in and out."}
@@ -323,7 +333,7 @@
 {"who":"jim","say":"No, we used to. Now we're friends."}
 {"who":"michael","say":"Best friends."}
 {"scene":42}
-{"who":"michael","say":"Some people need dozens of friends to say, \"Hey, look at me, I'm popular.\" But not me. I'm very picky. I need three, maybe two. When you meet that someone special, you'll just know. Because a real relationship, it... it can't be forced. It should just come about effortlessly."}
+{"who":"michael","mode":"talking-head","say":"Some people need dozens of friends to say, \"Hey, look at me, I'm popular.\" But not me. I'm very picky. I need three, maybe two. When you meet that someone special, you'll just know. Because a real relationship, it... it can't be forced. It should just come about effortlessly."}
 {"scene":43}
 {"who":"michael","say":["Now, would you do the pleasure of hitting the lights, sir? ",{"act":"lights go out, leaving Michael's black light on"}," Ha, ha, ha."]}
 {"who":"dwight","say":"Ha, ha, ha, ha."}
@@ -331,7 +341,7 @@
 {"who":"dwight","say":"Blood, urine, or semen."}
 {"who":"michael","say":"Oh, God, I hope it's urine."}
 {"scene":44,"deleted":1}
-{"who":"michael","say":["Today I'm headed to Philadelphia for the annual Northeastern Office Supply Convention. ",{"act":"makes horns gesture and heavy metal scream"}," Wooo-yaaaaah! Oh, these things tend to be kind of crazy."]}
+{"who":"michael","mode":"talking-head","say":["Today I'm headed to Philadelphia for the annual Northeastern Office Supply Convention. ",{"act":"makes horns gesture and heavy metal scream"}," Wooo-yaaaaah! Oh, these things tend to be kind of crazy."]}
 {"scene":45,"deleted":1}
 {"who":"michael","say":[{"act":"Angela enters Michael's office"}," Ah."]}
 {"who":"angela","say":"Sign."}
@@ -346,7 +356,7 @@
 {"who":"michael","say":"Gonna be fun! Change your mind we can get you a cot."}
 {"who":"ryan","say":[{"act":"shakes his head"}]}
 {"scene":46,"deleted":1}
-{"who":"michael","say":["A couple of years ago, I went to one in Hartford. \"Connecticut.\" And Todd Packer and I went to this bar and met a girl. And ",{"act":"laugh"}," Packer decides to make out with her. Turns out that her boyfriend is the bouncer at the bar. ",{"act":"laugh"}," I love this. The bouncer chases us out to Packer's Vette, jump in the Vette, he peels out, and I ",{"act":"laugh"}," I don't make it to the car. ",{"act":"turns serious"}," Um, and the other bouncers caught up with me and really did a number on me... It was in the paper... ",{"act":"brightens"}," But to answer your question, yeah, I'm really excited about this weekend."]}
+{"who":"michael","mode":"talking-head","say":["A couple of years ago, I went to one in Hartford. \"Connecticut.\" And Todd Packer and I went to this bar and met a girl. And ",{"act":"laugh"}," Packer decides to make out with her. Turns out that her boyfriend is the bouncer at the bar. ",{"act":"laugh"}," I love this. The bouncer chases us out to Packer's Vette, jump in the Vette, he peels out, and I ",{"act":"laugh"}," I don't make it to the car. ",{"act":"turns serious"}," Um, and the other bouncers caught up with me and really did a number on me... It was in the paper... ",{"act":"brightens"}," But to answer your question, yeah, I'm really excited about this weekend."]}
 {"scene":47,"deleted":1}
 {"who":"michael","say":"See that factory?"}
 {"who":"dwight","say":"Mm-hm."}
@@ -358,9 +368,9 @@
 {"who":"dwight","say":["You? A bottle capper?! ",{"act":"laughs in disbelief"}]}
 {"who":"michael","say":"I know, I know. Crazy world. Crazy, crazy world."}
 {"scene":48,"deleted":1}
-{"who":"josh","say":"Yes, I'm aware of Jan and Michael's... history. Um, I don't really like to talk about it 'cause it's unprofessional. Kind of gross."}
+{"who":"josh","mode":"talking-head","say":"Yes, I'm aware of Jan and Michael's... history. Um, I don't really like to talk about it 'cause it's unprofessional. Kind of gross."}
 {"scene":49,"deleted":1}
-{"who":"michael","say":["Josh reminds me of a guy I went to high school with. Big football star, girls loved him. Whatever. Guess what he's doing now. He's a TV announcer for the Eagles. Up in the... ",{"act":"laughs"}," He doesn't even get to play in the game, I mean."]}
+{"who":"michael","mode":"talking-head","say":["Josh reminds me of a guy I went to high school with. Big football star, girls loved him. Whatever. Guess what he's doing now. He's a TV announcer for the Eagles. Up in the... ",{"act":"laughs"}," He doesn't even get to play in the game, I mean."]}
 {"scene":50,"deleted":1}
 {"who":"dwight","say":"So, you ever been convicted of a felony?"}
 {"who":"josh","say":["What? Uh, no. ",{"act":"to Jim"}," Uh, I want you to make sure you call Karen and get her to fax that vendor list over."]}

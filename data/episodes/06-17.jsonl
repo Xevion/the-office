@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"michael","say":["Hello hello. Top of the morning to you!  Ooh ooh! Green M&Ms! Nature's Viagra! ",{"act":"Grabs and pours Kevin-esque scoop of M&Ms into his coat pocket"}," Two of my favorite joke areas combined. It'll be a good day."]}
+{"who":"michael","say":["Hello hello. Top of the morning to you! Ooh ooh! Green M&Ms! Nature's Viagra! ",{"act":"Grabs and pours Kevin-esque scoop of M&Ms into his coat pocket"}," Two of my favorite joke areas combined. It'll be a good day."]}
 {"scene":2}
 {"who":"kelly","say":"I don't want to bring my friends, why can't it just be the two of us?"}
 {"who":"ryan","say":"Because it's St. Patrick's Day, people go out in groups."}
@@ -10,7 +10,7 @@
 {"who":"kelly","say":"Yeah, where are your kids?"}
 {"who":"meredith","say":"Nope. Nuh -uh. Not today!"}
 {"scene":3}
-{"who":"michael","say":"It is St. Patrick's Day, and here in Scranton that is a huge deal. It is the closest that the Irish will ever get to Christmas."}
+{"who":"michael","mode":"talking-head","say":"It is St. Patrick's Day, and here in Scranton that is a huge deal. It is the closest that the Irish will ever get to Christmas."}
 {"scene":4}
 {"who":"erin","say":"Welcome back, \"Dad!\""}
 {"who":"jim","say":"Oh, thank you!"}
@@ -28,7 +28,7 @@
 {"who":"jim","say":["Okay. ",{"act":"Pulls desks apart"}," Just gotta..."]}
 {"who":"dwight","say":"Okay. Come on! Jim!"}
 {"scene":5}
-{"who":"dwight","say":"Dweedle Dee and Dweedle Dumb-ass have been away on maternity leave. Now Dweedle Dumb-ass is back, and we have a problem. Yes, getting hooked on Mega-Desk was my own damn fault. But ... I don't care about assigning blame. All I care about is Mega-Desk. That is all I care about. Getting. More. Mega-Desk."}
+{"who":"dwight","mode":"talking-head","say":"Dweedle Dee and Dweedle Dumb-ass have been away on maternity leave. Now Dweedle Dumb-ass is back, and we have a problem. Yes, getting hooked on Mega-Desk was my own damn fault. But ... I don't care about assigning blame. All I care about is Mega-Desk. That is all I care about. Getting. More. Mega-Desk."}
 {"scene":6}
 {"who":"jo","say":"Oh, I love this, so much fun! There's such team spirit in this room! 'Morning Darling!"}
 {"who":"jim","say":"Morning!"}
@@ -47,13 +47,13 @@
 {"who":"michael","say":"Mm, that sounds great, actually."}
 {"who":"jo","say":"Well, if you ever get down in my neck of the woods, you got a place to stay."}
 {"scene":9}
-{"who":"michael","say":"When you work for Sabre, only one thing matters. And I don't care if you're a loser, or you practice bestiality, if Jo likes you, you are in. And I am in!"}
+{"who":"michael","mode":"talking-head","say":"When you work for Sabre, only one thing matters. And I don't care if you're a loser, or you practice bestiality, if Jo likes you, you are in. And I am in!"}
 {"scene":10}
 {"who":"andy","say":"Erin go braugh!"}
-{"who":"erin","say":"Andy go braugh to you!  Nice kilt!"}
+{"who":"erin","say":"Andy go braugh to you! Nice kilt!"}
 {"who":"andy","say":"Thanks. It's actually my sister's old field hockey skirt."}
 {"scene":11}
-{"who":"andy","say":"Erin and I have our first date tonight, and it has to be perfect. Why? Because according to \"How I Met Your Mother\" that's the date that your kids are going to wait patiently to hear about, and you better have a good story for them."}
+{"who":"andy","mode":"talking-head","say":"Erin and I have our first date tonight, and it has to be perfect. Why? Because according to \"How I Met Your Mother\" that's the date that your kids are going to wait patiently to hear about, and you better have a good story for them."}
 {"scene":12}
 {"who":"jim","say":["No. ",{"act":"re-enters bullpen from kitchen."}]}
 {"who":"dwight","say":"Great."}
@@ -63,7 +63,7 @@
 {"who":"dwight","say":"Oh come on. Come on. Five more minutes? Five more minutes of Mega-Desk? Please?"}
 {"who":"jim","say":[{"act":"swats over various photos and knickknacks, points at paperwork"}," Is this yours or mine?"]}
 {"scene":13}
-{"who":"dwight","say":"They say that no man is an island. False! I am an island and this island is volcanic. And it is about to erupt. With the molten hot lava of strategy!"}
+{"who":"dwight","mode":"talking-head","say":"They say that no man is an island. False! I am an island and this island is volcanic. And it is about to erupt. With the molten hot lava of strategy!"}
 {"scene":14}
 {"who":"jim","say":["Good Lord! ",{"act":"Photo of Cece on Jim's desktop"}," I can't believe I'm missing this."]}
 {"who":"pam","say":"It's kind of like that lip thing she did last night, like a half snarl, half smile? I get the sense that she's very ironic."}
@@ -83,9 +83,9 @@
 {"who":"angela","say":["Hey! ",{"act":"Erin sneezing at desk"}," Are you sick?"]}
 {"who":"erin","say":"Oh, no I'm fine, I just have a little indigestion."}
 {"who":"angela","say":"In your nose?"}
-{"who":"erin","say":["Yes.  ",{"act":"Angela returns to desk and puts embroidered breathing mask on"}]}
+{"who":"erin","say":["Yes. ",{"act":"Angela returns to desk and puts embroidered breathing mask on"}]}
 {"scene":16}
-{"who":"erin","say":"I'm a little sick but I don't want to miss my date with Andy. I'll get better. Whenever I'm sick it goes away within a few hours. Except once, when I was in the hospital from age three to six."}
+{"who":"erin","mode":"talking-head","say":"I'm a little sick but I don't want to miss my date with Andy. I'll get better. Whenever I'm sick it goes away within a few hours. Except once, when I was in the hospital from age three to six."}
 {"scene":17}
 {"who":"jo","say":"Now, after all the talking I've been doing. It's your turn. This is a town hall meeting. I want to hear what you all sound like."}
 {"who":"michael","say":"That is a great idea JB."}
@@ -95,7 +95,7 @@
 {"who":"oscar","say":"I have a question."}
 {"who":"michael","say":"Oscar, homosexual accountant."}
 {"who":"oscar","say":"In the training manual it says, that there is a minority executive training program in Tallahassee?"}
-{"who":"jo","say":["I am so proud of Sabre's \"Print In All Colors\" initiative. Any Sabre employee of color, is welcome to apply. ",{"act":"Kelly applauds"},"  Daryl?"]}
+{"who":"jo","say":["I am so proud of Sabre's \"Print In All Colors\" initiative. Any Sabre employee of color, is welcome to apply. ",{"act":"Kelly applauds"}," Daryl?"]}
 {"who":"michael","say":"Daryl. Mellow, soulful, smart for warehouse..."}
 {"who":"jo","say":"Okay hush now."}
 {"who":"michael","say":"Okay."}
@@ -107,7 +107,7 @@
 {"who":"jo","say":[{"act":"Looks over his proposal"}," I like this Daryl. I like this a lot. Maybe you should be doing your sketching upstairs. Would you like an office up here?"]}
 {"who":"darryl","say":"Are you serious?"}
 {"who":"jo","say":"Yeah. Take Jim's old office."}
-{"who":"gabe","say":"Um. I set my stuff up in there. So...  just give me a few minutes to clean that out for you."}
+{"who":"gabe","say":"Um. I set my stuff up in there. So... just give me a few minutes to clean that out for you."}
 {"who":"jo","say":"Yeah, I want to hear more from you."}
 {"who":"darryl","say":"Absolutely."}
 {"who":"jo","say":"All right."}
@@ -125,7 +125,7 @@
 {"who":"jo","say":"Enough!"}
 {"who":"michael","say":"All right, everybody, just try to put a brave face on."}
 {"scene":18}
-{"who":"michael","say":"Let's follow the chain of events. Jo likes Michael. Jo invites Michael to house. Jo doesn't like Michael anymore. Hmmm."}
+{"who":"michael","mode":"talking-head","say":"Let's follow the chain of events. Jo likes Michael. Jo invites Michael to house. Jo doesn't like Michael anymore. Hmmm."}
 {"scene":19}
 {"who":"darryl","manner":"singing","say":"Moving on up, to the East Side, to the deluxe apartment in the sky..."}
 {"scene":20}
@@ -138,7 +138,7 @@
 {"who":"michael","say":[{"act":"laughs"}," I'll be over there."]}
 {"scene":21}
 {"who":"jim","say":"And I'm actually pleased to be able to offer you printer cartridges and toner now."}
-{"who":"dwight","manner":"Whispers","say":"Oh Jim, Jim! Sorry to bother you."}
+{"who":"dwight","manner":"whispering","say":"Oh Jim, Jim! Sorry to bother you."}
 {"who":"jim","say":"What?"}
 {"who":"dwight","say":"My headphones are broken."}
 {"who":"jim","say":"Right."}
@@ -147,7 +147,7 @@
 {"who":"dwight","say":["Okay? ",{"act":"Unplugs cord, sings"}," \"The cat's in the cradle and the silver spoon, little boy blue-\""]}
 {"who":"jim","say":[{"act":"Overlapping"}," When's the last time you upgraded your printer?"]}
 {"who":"dwight","say":"\"- and the man in the moon. When you coming home Dad? I don't know when-\""}
-{"who":"jim","manner":"Whispers","say":"Please stop that!"}
+{"who":"jim","manner":"whispering","say":"Please stop that!"}
 {"who":"dwight","say":"\"-But we'll be together then-\""}
 {"who":"jim","say":"Can you grow up?"}
 {"who":"dwight","say":"\"-Dad, you know we'll have a good time then.\""}
@@ -164,17 +164,17 @@
 {"scene":22}
 {"who":"jim","say":[{"act":"On phone in hallway"}," No, I know I need to work, I just- I feel weird not being home."]}
 {"scene":23}
-{"who":"jim","say":"I am not surprised that Dwight's using my baby to steal my desk. I'm a little surprised that it's working."}
+{"who":"jim","mode":"talking-head","say":"I am not surprised that Dwight's using my baby to steal my desk. I'm a little surprised that it's working."}
 {"scene":24}
 {"who":"erin","say":["This fax came for you. ",{"act":"Coughs"}]}
-{"who":"jo","say":"Oh no no no!  Are you feeling ill?"}
+{"who":"jo","say":"Oh no no no! Are you feeling ill?"}
 {"who":"erin","say":"Uh..."}
 {"who":"jo","say":"Oh no honey, if you got a bug, I want you to go on home. I can't have you getting Callie and Jo Jr. sick. These dogs have got to be in a commercial with Dwight Howard next week."}
 {"who":"erin","say":"Oh! No. I feel like I could lift a car."}
 {"who":"jo","say":"Yeah, but you sound like death, girl. Now why don't you go on home and take care of yourself and get in bed. And shred that and have them send me a clean fax, okay?"}
 {"who":"erin","say":["Well... ",{"act":"Jo closes door on her"}]}
 {"scene":25}
-{"who":"andy","say":"She should go home. It's not the end of the world. We'll go on our date next week. She's still gonna like me in a week. Right?"}
+{"who":"andy","mode":"talking-head","say":"She should go home. It's not the end of the world. We'll go on our date next week. She's still gonna like me in a week. Right?"}
 {"scene":26}
 {"who":"jo","say":"Yes?"}
 {"who":"andy","say":["I was just working at my desk and I wanted to run some new leads by you. ",{"act":"Turns feint"}]}
@@ -207,7 +207,7 @@
 {"who":"jo","say":"Anything else I can help you with?"}
 {"who":"michael","say":["No, no, no. That's super-clear-ish. ",{"act":"Exits, closes door, takes off coat."}," Nope. Nope. Nope. Nope."]}
 {"scene":29}
-{"who":"kevin","say":"Just because Jo has no life, does not mean that the rest of us don't have lives. Oscar has a life. I think Ryan has a life. This is outrageous."}
+{"who":"kevin","mode":"talking-head","say":"Just because Jo has no life, does not mean that the rest of us don't have lives. Oscar has a life. I think Ryan has a life. This is outrageous."}
 {"scene":30}
 {"who":"michael","say":"Hey Pack-man."}
 {"who":"todd-packer","say":"Hey what's up, Butt-plug?"}
@@ -250,7 +250,7 @@
 {"who":"warehouse-guy","say":"We're here to bust you out!"}
 {"who":"darryl","say":"I wish, but uh-"}
 {"who":"warehouse-guy","say":"Dude! Your shirt tucked in?"}
-{"who":"darryl","say":"Oh. Yeah, um, I must have did that when I was in the bathroom.  All right then, uh, let me get to it."}
+{"who":"darryl","say":"Oh. Yeah, um, I must have did that when I was in the bathroom. All right then, uh, let me get to it."}
 {"who":"warehouse-guy","say":"All right."}
 {"who":"warehouse-guy","say":"See you later."}
 {"scene":36}
@@ -277,15 +277,15 @@
 {"scene":37}
 {"who":"night-cleaning-crew","say":["Oh! Sorry! Sorry, sorry. ",{"act":"They retreat. Pan around office still full with staff."}]}
 {"scene":38}
-{"who":"angela","say":"Yes, I'm anxious to get off work. But let me be clear. It's not to celebrate St Patrick's Day. It's so I can protest St. Patrick's Day."}
+{"who":"angela","mode":"talking-head","say":"Yes, I'm anxious to get off work. But let me be clear. It's not to celebrate St Patrick's Day. It's so I can protest St. Patrick's Day."}
 {"scene":39}
-{"who":"jo","say":"Overnight all my damn bags home. I'm carrying nothing but my Sable gloves.  I've had it with Homeland Security. And I want you to put all those tracking numbers in my Blackberry."}
+{"who":"jo","say":"Overnight all my damn bags home. I'm carrying nothing but my Sable gloves. I've had it with Homeland Security. And I want you to put all those tracking numbers in my Blackberry."}
 {"who":"michael","say":"How late do we have to work tonight?"}
 {"who":"gabe","say":"You never know with Jo. Sometimes we're here til midnight. Sometimes she doesn't show up for three days."}
 {"who":"michael","say":"Why does she do that? Why doesn't she just tell you what your schedule is?"}
-{"who":"gabe","say":["Yeah, that would be awesome. I could get a girlfriend. Wouldn't have to go to Amsterdam seven times a year. But uh, I'm young, right?  I will date when I'm dead! ",{"act":"Laughs"}]}
+{"who":"gabe","say":["Yeah, that would be awesome. I could get a girlfriend. Wouldn't have to go to Amsterdam seven times a year. But uh, I'm young, right? I will date when I'm dead! ",{"act":"Laughs"}]}
 {"scene":40}
-{"who":"michael","say":"Do I really want to turn out like Gabe? Twenty-six. Single. Tied to my desk. No life, no family. I want to have been married by the time I would've turned thirty. That's just - that's just depressing."}
+{"who":"michael","mode":"talking-head","say":"Do I really want to turn out like Gabe? Twenty-six. Single. Tied to my desk. No life, no family. I want to have been married by the time I would've turned thirty. That's just - that's just depressing."}
 {"scene":41}
 {"who":"michael","say":"Hello Jo."}
 {"who":"jo","say":"Anything I can do for you Puddin'?"}
@@ -310,7 +310,9 @@
 {"who":"oscar","say":"No! No, no no! Put your credit cards away. Drinks are on us!"}
 {"who":"michael","say":"Oh -hoh! All right."}
 {"scene":44}
-{"who":"michael","say":"Did I mess up my career today? My future prospects at Sabre? I don't know. There is a chance. Yes. I tell you I love my job. But Jo wants me to put on a show for her, and pretend to work late?  Nah. I spent all day, trying to make her like me, and I forgot to ask myself something:"}
+{"who":"michael","mode":"talking-head","say":"Did I mess up my career today? My future prospects at Sabre? I don't know. There is a chance. Yes. I tell you I love my job. But Jo wants me to put on a show for her, and pretend to work late? Nah. I spent all day, trying to make her like me, and I forgot to ask myself something: Do I even like her? As the Irish poet Bobby McFerrin says, \"Don't worry, be happy.\""}
+{"who":"todd-packer","say":["Whoops! ",{"act":"Humps Michael"}]}
+{"who":"michael","say":["Okay. Okay, all right. Best night ever. ",{"act":"Meredith joins behind Packer"}," What the hell is going on back there?"]}
 {"scene":45}
 {"who":"jim","say":["Yeah. We should be able to have that right over to you by Monday. Yeah no problem. ",{"act":"Reveal Jim behind Quad-Desk"}," Thank you."]}
 {"who":"dwight","say":"What the hell is this?"}

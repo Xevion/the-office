@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"michael","say":["It's Britney bitch. And I am back, in the form of a new company. The Michael Scott Paper Company.  ",{"act":"tries to parallel park, hits car."}," Okay. Not gonna make this one. ",{"act":"drives away revealing plenty of space for the Cruiser"}]}
+{"who":"michael","say":["It's Britney bitch. And I am back, in the form of a new company. The Michael Scott Paper Company. ",{"act":"tries to parallel park, hits car."}," Okay. Not gonna make this one. ",{"act":"drives away revealing plenty of space for the Cruiser"}]}
 {"scene":2}
 {"who":"jim","say":["LOVE the hair. ",{"act":"Ryan walks up driveway with blonde dyed hair"}]}
 {"who":"pam","say":"Morning Michael!"}
@@ -14,7 +14,7 @@
 {"who":"kelly","say":"Yes? Charles, you wanted me?"}
 {"who":"charles","say":["Oh, I meant, I meant that Kelly. ",{"act":"New receptionist walks in"}]}
 {"scene":5}
-{"who":"jim","say":"The new receptionist is also named Kelly. So Kelly Kapoor has decided to hover around my desk, so that she can run into his Charles' office every time he calls for Kelly. She thinks if she says \"You wanted me\" enough, he will in fact want her. It's not the worse plan she's ever had."}
+{"who":"jim","mode":"talking-head","say":"The new receptionist is also named Kelly. So Kelly Kapoor has decided to hover around my desk, so that she can run into his Charles' office every time he calls for Kelly. She thinks if she says \"You wanted me\" enough, he will in fact want her. It's not the worse plan she's ever had."}
 {"scene":6}
 {"who":"charles","say":"Oh, and Kelly..."}
 {"who":"kelly","say":"Yes Charles? Yes, you wanted me?"}
@@ -28,21 +28,21 @@
 {"who":"pam","say":"What should we do now?"}
 {"who":"michael","say":"We wait, and hope that people show up to the pancake luncheon."}
 {"scene":8}
-{"who":"michael","say":"I don't know I think we've done absolutely everything you can do to prepare for the day. I've updated our contacts, I have gotten quotes from suppliers. I have sent out an E-vite for our big grand opening pancake luncheon. Six yeses, one maybe, only eleven noes. Um, and 788 not yet replieds. But of that group, 782 have viewed it."}
+{"who":"michael","mode":"talking-head","say":"I don't know I think we've done absolutely everything you can do to prepare for the day. I've updated our contacts, I have gotten quotes from suppliers. I have sent out an E-vite for our big grand opening pancake luncheon. Six yeses, one maybe, only eleven noes. Um, and 788 not yet replieds. But of that group, 782 have viewed it."}
 {"scene":9}
 {"who":"michael","say":["I am going to need 800 of these, on nice bright paper. It is a coupon for unparalleled customer service. ",{"act":"He sets sheet between Pam and Ryan on desk. Neither takes it."}]}
 {"scene":10}
-{"who":"pam","say":"I make that one copy, and I become the girl who makes copies, and by the end of the day I'm receptionist again. And the worst part is, I like making copies. The paper comes out all warm and stuff. And it's cold in there. Cause it's technically a closet."}
+{"who":"pam","mode":"talking-head","say":"I make that one copy, and I become the girl who makes copies, and by the end of the day I'm receptionist again. And the worst part is, I like making copies. The paper comes out all warm and stuff. And it's cold in there. Cause it's technically a closet."}
 {"scene":11}
 {"who":"andy","say":"What do you think?"}
 {"who":"dwight","say":["Let me check. ",{"act":"Pulls out hunting scope"}," Oh nope! Clearly a hunter. Who knows how to throw an outfit together."]}
 {"who":"andy","say":"Thank you!"}
 {"scene":12}
-{"who":"dwight","say":"Yes, I am taking Andy hunting after work. Not long ago we were sexual competitors. I used to hate him, hate him, hate him, hate him. I studied him, to figure out why I hated him so much.  But that blossomed into a very real friendship, as these things often do."}
+{"who":"dwight","mode":"talking-head","say":"Yes, I am taking Andy hunting after work. Not long ago we were sexual competitors. I used to hate him, hate him, hate him, hate him. I studied him, to figure out why I hated him so much. But that blossomed into a very real friendship, as these things often do."}
 {"scene":13}
 {"who":"ryan","say":"You should come into town this weekend man. Yeah, we'll hang out Scranton style."}
 {"who":"michael","say":"Hey you said you were gonna be out of town this weekend."}
-{"who":"ryan","say":"Please don't listen to my phone calls.  Yeah, she's like um, she'd probably be a Six in New York, but she's like a Seven here in Scranton. And then uh, my boss is my old boss from Dunder Mifflin. It's a small space."}
+{"who":"ryan","say":"Please don't listen to my phone calls. Yeah, she's like um, she'd probably be a Six in New York, but she's like a Seven here in Scranton. And then uh, my boss is my old boss from Dunder Mifflin. It's a small space."}
 {"scene":14}
 {"who":"charles","say":"Hey Jim can I get a, um-"}
 {"who":"jim","say":["Hi! ",{"act":"Awkward"}]}
@@ -51,7 +51,7 @@
 {"who":"charles","say":"Yeah."}
 {"who":"jim","say":"Okay."}
 {"scene":15}
-{"who":"jim","say":"What the hell's a rundown?"}
+{"who":"jim","mode":"talking-head","say":"What the hell's a rundown?"}
 {"scene":16}
 {"who":"jim","say":"When did you need that rundown by?"}
 {"who":"charles","say":"As soon as possible."}
@@ -70,7 +70,7 @@
 {"who":"erin","say":"Oh my god!"}
 {"who":"dwight","say":"It was gruesome. They say she walks these hallways. If you ever feel a tapping on your shoulder?"}
 {"who":"erin","say":"Hmm."}
-{"who":"dwight","say":["That could be Haddie. Begging for her life. And it could mean, that you're next.  ",{"act":"Taps her shoulder"}]}
+{"who":"dwight","say":["That could be Haddie. Begging for her life. And it could mean, that you're next. ",{"act":"Taps her shoulder"}]}
 {"who":"erin","say":["Oh! ",{"act":"Dwight and Erin laugh."}]}
 {"who":"dwight","say":"Just kidding. You finding everything okay?"}
 {"who":"erin","say":"Yeah."}
@@ -88,7 +88,7 @@
 {"who":"pam","say":"That is so insulting."}
 {"who":"ryan","say":"How is it insulting to say that you're good at something?"}
 {"who":"pam","say":"Because the thing you're saying I'm good at, is pushing a big green button a bunch of times."}
-{"who":"ryan","say":"I'm not judging it, it's like ... I could run GM but I couldn't fix a car. It's not  saying one is better than the other."}
+{"who":"ryan","say":"I'm not judging it, it's like ... I could run GM but I couldn't fix a car. It's not saying one is better than the other."}
 {"who":"pam","say":"Seriously? Because it sounds like one of those is better than the other."}
 {"who":"ryan","say":["What the hell? ",{"act":"Michael closed his laptop"}]}
 {"who":"michael","say":"Listen. Listen listen listen listen listen listen. I need someone to make a copy of this. Because I don't make copies, I'm the boss. Got it? I make originals."}
@@ -122,7 +122,7 @@
 {"who":"ryan","say":"Go make a copy, secretary."}
 {"who":"pam","say":"Come on! Ryan!"}
 {"scene":20}
-{"who":"michael","say":"They always say that it is a mistake to hire your friends and they are right! So, I hired my best friends. And this is what I get?"}
+{"who":"michael","mode":"talking-head","say":"They always say that it is a mistake to hire your friends and they are right! So, I hired my best friends. And this is what I get?"}
 {"scene":21}
 {"who":"dwight","say":"Hey buddy, what are you up to?"}
 {"who":"andy","say":"Um, nerthing?"}
@@ -141,7 +141,7 @@
 {"who":"michael","say":"Okay. There are ... 4 corners in this room. Each corner is to be a personal space for each one of you. Whichever corner you want. And make it your own."}
 {"who":"pam","say":"We could work from home."}
 {"who":"ryan","say":"Or you could fire one of us. Whoever has less education."}
-{"who":"michael","say":"Okay guys, thank you for the offers. But I want you to get pumped about this corner idea. All right?  1,2,3- What are we gonna do?"}
+{"who":"michael","say":"Okay guys, thank you for the offers. But I want you to get pumped about this corner idea. All right? 1,2,3- What are we gonna do?"}
 {"who":"pam","say":".... Corner idea?"}
 {"who":"michael","say":"No, you're supposed to say, \"Rock the house.\""}
 {"who":"ryan","say":"Rock the house!"}
@@ -168,7 +168,7 @@
 {"who":"michael","say":["Pam, I don't make the rules. ",{"act":"Pam walks out."}]}
 {"who":"ryan","say":"Yeah. I wish my iPod could make phone calls. No I don't want an iPhone, I know what an iPhone is."}
 {"scene":26}
-{"who":"charles","say":["You started on that rundown yet?  ",{"act":"Looks at Jim's screen."}]}
+{"who":"charles","say":["You started on that rundown yet? ",{"act":"Looks at Jim's screen."}]}
 {"who":"jim","say":"Oh, this is just something I'm taking a break with."}
 {"who":"charles","say":"Oh."}
 {"who":"jim","say":"I will get back to the rundown, uh, right now."}
@@ -199,7 +199,7 @@
 {"who":"pam","say":"Well it was great catching up with you. And I'll see you around the building."}
 {"who":"charles","say":"Okay."}
 {"scene":28}
-{"who":"pam","say":"I'm just gonna sit here for a little bit longer if that's okay. The air smells so good. I don't remember it smelling so good. The chairs are so comfortable."}
+{"who":"pam","mode":"talking-head","say":"I'm just gonna sit here for a little bit longer if that's okay. The air smells so good. I don't remember it smelling so good. The chairs are so comfortable."}
 {"scene":29}
 {"who":"michael","say":"Oh hey! Stanley, Phyllis. Come on in. Welcome, welcome. Let me give you the tour."}
 {"who":"stanley","say":["I get it. ",{"act":"To Phyllis"}," You need to see more?"]}
@@ -211,7 +211,7 @@
 {"who":"ryan","say":"Are we staying til five?"}
 {"who":"michael","say":"Yes."}
 {"scene":30}
-{"who":"michael","say":"Maybe the Michael Scott Paper Company was a huge mistake. I should leave. I should go, and start my own paper company. That'll show 'em."}
+{"who":"michael","mode":"talking-head","say":"Maybe the Michael Scott Paper Company was a huge mistake. I should leave. I should go, and start my own paper company. That'll show 'em."}
 {"scene":31}
 {"who":"michael","say":["Get your free pancakes. They are delicious. They are nutritious. They are complimentary. ",{"act":"Flips a pancake. It's about 8×11 inches"}," Young sir, would you like a free pancake?"]}
 {"who":"ryan","say":"I'm texting. I don't want to get my fingers sticky."}
@@ -251,7 +251,7 @@
 {"who":"andy","say":"What? Oh my God you heard that I'm so embarrassed. I'm like so rusty."}
 {"who":"dwight","say":"Oh it's good, you're coming along. It's really technically proficient but really there's no heart or soul in it."}
 {"who":"andy","say":"Really?"}
-{"who":"none","say":[{"act":"Dwight plays a hearty strum of the song, Andy stands and starts a banjo solo"}]}
+{"act":"Dwight plays a hearty strum of the song, Andy stands and starts a banjo solo"}
 {"who":"dwight","say":"Hey you want to sing with me? Almost heaven..."}
 {"who":["dwight","erin"],"as":"{dwight} and {erin}","say":["West Virginia, Blue Ridge mountain, Shenandoah River ",{"act":"Andy vocalizes"}]}
 {"who":"dwight","say":"In German! Leben ist dort alt, alter als die Baume, Junger als die Berge, wie eine Brise blasend"}
@@ -259,9 +259,9 @@
 {"who":"dwight","say":"Take it Andy! Take me home, to the place I belong, Ba bah dah duh"}
 {"who":"toby","say":["You have to stop. ",{"act":"bangs on glass window"}]}
 {"scene":37}
-{"who":"none","say":[{"act":"Michael sits alone at the pancake table alone, the breeze blowing paper around."}]}
+{"act":"Michael sits alone at the pancake table alone, the breeze blowing paper around."}
 {"scene":38}
-{"who":"michael","say":["I once had a dream. That I was eating a peanut butter and tuna fish sandwich. And, let me tell you something it was delicious. So the next day, I decided to make that sandwich. And in real life it is disgusting. ",{"act":"The phone rings"}," It is a disgusting sandwich. ",{"act":"It rings again."}," And the reason I tell you this story. ",{"act":"phone"}," Pick up the phone."]}
+{"who":"michael","mode":"talking-head","say":["I once had a dream. That I was eating a peanut butter and tuna fish sandwich. And, let me tell you something it was delicious. So the next day, I decided to make that sandwich. And in real life it is disgusting. ",{"act":"The phone rings"}," It is a disgusting sandwich. ",{"act":"It rings again."}," And the reason I tell you this story. ",{"act":"phone"}," Pick up the phone."]}
 {"who":"pam","say":"Dunder Miff...Michael Scott Paper Company, this is Pam. Oh, hi Russell from the pancake luncheon, how are you? Well we'd like to do business with you too! How can we make that happen?"}
 {"who":"ryan","say":["Keep going. ",{"act":"Whispers"}]}
 {"who":"michael","say":["Don't tell them we have free delivery! ",{"act":"Also whispers"}]}
@@ -283,7 +283,7 @@
 {"who":"michael","say":"She did it!"}
 {"who":"michael","say":["Yeah! Yeah! Yeah! Yeah! ",{"act":"Dancing in the office"}]}
 {"scene":39}
-{"who":"michael","say":["Who would have thought, that the thing that would save this company would be work? And pancakes? In the end, this day definitely had its ups and downs. I realize that we don't have the biggest office. Which is a surprise, because 165 square feet sounds like a lot. But, we have people with the biggest hearts. And I think for a small company that is really ",{"act":"flushing"}," Someone went to the bathroom. That is really what's important."]}
+{"who":"michael","mode":"talking-head","say":["Who would have thought, that the thing that would save this company would be work? And pancakes? In the end, this day definitely had its ups and downs. I realize that we don't have the biggest office. Which is a surprise, because 165 square feet sounds like a lot. But, we have people with the biggest hearts. And I think for a small company that is really ",{"act":"flushing"}," Someone went to the bathroom. That is really what's important."]}
 {"scene":40}
 {"who":"andy","say":"Literally every song is better a cappella. Name a song."}
 {"who":"dwight","say":"Cherry Pie, Warrant."}

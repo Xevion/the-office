@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"none","say":[{"act":"No one is talking in the office, Jim holds up sign that reads \"We're on the longest silent streak in office history! Nobody has said anything in... 14 min!\", Dwight hangs up on a phone call rather than speak, Andy sees a raccoon eating a hamburger and tries to describe it using charades, Kevin opens a candy bar and takes a bite"}]}
+{"act":"No one is talking in the office, Jim holds up sign that reads \"We're on the longest silent streak in office history! Nobody has said anything in... 14 min!\", Dwight hangs up on a phone call rather than speak, Andy sees a raccoon eating a hamburger and tries to describe it using charades, Kevin opens a candy bar and takes a bite"}
 {"who":"kevin","say":"Oh yeah!"}
 {"who":"all","say":"Aw!"}
 {"who":"dwight","say":"Knew it! I knew it! Soon as I heard that wrapper."}
@@ -23,9 +23,9 @@
 {"who":"angela","say":"Andy, you want us to buy our own paper?"}
 {"who":"andy","say":"Yes!"}
 {"scene":3}
-{"who":"andy","say":"Robert said that we needed to double our sales growth to eight percent by the end of the quarter. That's today. And we're eight hundred and thirty dollars short. And I can't afford to keep buying paper from us. So today, we need to sell eight hundred and thirty dollars of paper and the next quarter I need to sell the twenty-two hundred dollars of paper that's in my garage."}
+{"who":"andy","mode":"talking-head","say":"Robert said that we needed to double our sales growth to eight percent by the end of the quarter. That's today. And we're eight hundred and thirty dollars short. And I can't afford to keep buying paper from us. So today, we need to sell eight hundred and thirty dollars of paper and the next quarter I need to sell the twenty-two hundred dollars of paper that's in my garage."}
 {"scene":4}
-{"who":"dwight","say":"Animals, machines, vast virtual armies. All of these things I have successfully managed. The only thing I haven't managed is people. I saw an ad on the Sabre website for an open manager position in their printers division. I spoke to Robert California about it and he said for me to come by and see him sometime. So, like a Spanish conquistador, I have come to Florida to claim what is rightfully mine."}
+{"who":"dwight","mode":"talking-head","say":"Animals, machines, vast virtual armies. All of these things I have successfully managed. The only thing I haven't managed is people. I saw an ad on the Sabre website for an open manager position in their printers division. I spoke to Robert California about it and he said for me to come by and see him sometime. So, like a Spanish conquistador, I have come to Florida to claim what is rightfully mine."}
 {"scene":5}
 {"who":"dwight","say":"Dwight Schrute for Robert California!"}
 {"who":"receptionist","say":"Oh, hello Mr. Schrute. I'll tell him you're here. Can I get you anything at all?"}
@@ -36,7 +36,7 @@
 {"who":"gabe","say":"Course I know."}
 {"who":"dwight","say":"Hmm. Impressive office you have here. Surrounded by shrubbery, like a squirrel's office."}
 {"scene":6}
-{"who":"gabe","say":"Corporate says to me, \"Gabe, we need you in Scranton.\" Scranton says, \"Gabe, go back down to Florida. You're needed there.\" So, Tuesdays and Thursdays, I'm up there. Mondays, Wednesdays and Fridays, I'm down here. I can think of no better way to confront my deathly fear of flying."}
+{"who":"gabe","mode":"talking-head","say":"Corporate says to me, \"Gabe, we need you in Scranton.\" Scranton says, \"Gabe, go back down to Florida. You're needed there.\" So, Tuesdays and Thursdays, I'm up there. Mondays, Wednesdays and Fridays, I'm down here. I can think of no better way to confront my deathly fear of flying."}
 {"scene":7}
 {"who":"robert","say":"Dwight."}
 {"who":"dwight","say":"Robert."}
@@ -253,7 +253,7 @@
 {"who":"host","say":["The Einsteins win it! ",{"act":"applause"}]}
 {"who":"oscar","say":"No! Come on!"}
 {"scene":23}
-{"who":"kevin","say":"Look, I know it's easy to say tonight was just a fluke, and maybe it was, but here's a piece of trivia: a fluke is one of the most common fish in the sea. So if you go fishing for a fluke, chances are, you just might catch one."}
+{"who":"kevin","mode":"talking-head","say":"Look, I know it's easy to say tonight was just a fluke, and maybe it was, but here's a piece of trivia: a fluke is one of the most common fish in the sea. So if you go fishing for a fluke, chances are, you just might catch one."}
 {"scene":24}
 {"who":"stonewall-host","say":"Welcome to the Stonewall Alliance Trivia Championships! First prize is forty-five hundred dollars!"}
 {"who":"kevin","say":"Let's just do our thing, collect our hardware and get the hell home."}
@@ -261,7 +261,7 @@
 {"who":"stonewall-host","say":"Riboflavin."}
 {"who":"kevin","say":[{"act":"holds up \"Robitussin\""}," Riboflavin?"]}
 {"who":"stonewall-host","say":["Michigan. ",{"act":"Kevin holds up \"A Mitten\""}," The President of the United States is \"P.O.T.U.S.\" ",{"act":"Kevin holds up \"P.O.T.A.T.O.\""}," John Steinbeck wrote The Grapes of Wrath. ",{"act":"Kevin holds up \"The California Raisins\""}]}
-{"scene":26}
+{"scene":26,"deleted":1}
 {"who":"kelly","say":"Cause it's like, really..."}
 {"who":"andy","say":"Einsteins! Great work."}
 {"who":"kevin","say":"Thank you."}
@@ -273,9 +273,9 @@
 {"who":"erin","say":"Yeah!"}
 {"who":"kelly","say":"Having fun."}
 {"who":["meredith","kelly"],"as":"{meredith} & {kelly}","say":["One, two, three...",{"act":"team takes shots"}]}
-{"scene":27}
-{"who":"kevin","say":"When I dropped out of school to watch more sports, a lot of people thought that I was nuts. Well who's laughing now?"}
-{"scene":28}
+{"scene":27,"deleted":1}
+{"who":"kevin","mode":"talking-head","say":"When I dropped out of school to watch more sports, a lot of people thought that I was nuts. Well who's laughing now?"}
+{"scene":28,"deleted":1}
 {"who":"announcer","say":"Say \"Shalom\" to your shrubs on this Jewish holiday that celebrates the new year for trees."}
 {"who":"kelly","say":"Tu Bishvat!"}
 {"who":"announcer","say":"That's correct."}
@@ -284,20 +284,20 @@
 {"who":"kelly","say":"Hey, is it true that you're not allowed to spend time with your girlfriend during the month of Tu Bishvat?"}
 {"who":"announcer","say":"Uh, I don't think so."}
 {"who":"kelly","say":"I knew it. I knew it. I knew it. Ryan lies to me and says he has a whole Jewish holiday for an entire month....."}
-{"scene":29}
-{"who":"oscar","say":"It gets better, kids. It gets so much better that one day, your stupid coworkers will be excited to show up at your gay bar and ruin your trivia night."}
-{"scene":30}
+{"scene":29,"deleted":1}
+{"who":"oscar","mode":"talking-head","say":"It gets better, kids. It gets so much better that one day, your stupid coworkers will be excited to show up at your gay bar and ruin your trivia night."}
+{"scene":30,"deleted":2}
 {"who":"andy","say":"Alright, if you're not going to help us out by buying our own paper, could you sell eight hundred dollars more paper than usual today? That would be amazing."}
 {"who":"jim","say":"Andy, it's the last day of the quarter. We've already called all our clients, so making that much in a day is going to be tough."}
 {"who":"andy","say":"Not helping, tuna."}
-{"scene":31}
-{"who":"stanley","say":"Yeah, I'm sitting on twenty-five hundred in sales I can make at any time but those are my wait till the separation is legal sales."}
-{"scene":32}
+{"scene":31,"deleted":2}
+{"who":"stanley","mode":"talking-head","say":"Yeah, I'm sitting on twenty-five hundred in sales I can make at any time but those are my wait till the separation is legal sales."}
+{"scene":32,"deleted":2}
 {"who":"andy","say":"We gotta figure this out. Think of the look on Robert's face when we tell him we met our 8% goal."}
 {"who":"kevin","say":"Oh, will we get to see that look?"}
 {"who":"andy","say":"No, that's why...that's why I said think of it."}
 {"who":"jim","say":"Andy, we're gonna do our best. But you know what? At the end of the day seven point...whatever percent is pretty good."}
 {"who":"group","say":"Yeah."}
 {"who":"angela","say":"Yeah, it is, Andy."}
-{"scene":33}
-{"who":"andy","say":["Have I mentioned that it's also quite good for amateur animation? ",{"act":"flips crude animation of stick figures representing him and Robert"}," Took me two weeks."]}
+{"scene":33,"deleted":2}
+{"who":"andy","mode":"talking-head","say":["Have I mentioned that it's also quite good for amateur animation? ",{"act":"flips crude animation of stick figures representing him and Robert"}," Took me two weeks."]}

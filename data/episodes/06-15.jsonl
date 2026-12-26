@@ -1,6 +1,6 @@
 {"scene":1}
-{"who":"hotel-employee","manner":"on phone","say":"Vancouver Court Hotel, how many I help you?"}
-{"who":"michael","say":"Hello Vancouver, this is Michael Scott calling from the United States of America!  I have a reservation in your fair city from February 12th to the 19th, first week of the Olympics."}
+{"who":"hotel-employee","manner":"on the phone","say":"Vancouver Court Hotel, how many I help you?"}
+{"who":"michael","say":"Hello Vancouver, this is Michael Scott calling from the United States of America! I have a reservation in your fair city from February 12th to the 19th, first week of the Olympics."}
 {"who":"hotel-employee","say":"Well, we are looking forward to having you, so, let me just pull up your information here..."}
 {"who":"michael","say":"Okey doke."}
 {"who":"hotel-employee","say":"Um, I don't seem to have it, sir."}
@@ -14,9 +14,20 @@
 {"who":"dwight","say":"Michael..."}
 {"who":"hotel-employee","say":"Uh, sir? A lot of people are trying to get last-minute reservations at hotels here for the Olympics, but we've been fully booked for months."}
 {"who":"michael","say":"Well, I have been booked for three years, so you should have that. I've always heard that British Columbia is a very nice place, but I am not getting that from this conversation."}
-{"who":"dwight","say":"Wait, I got it! Confirmation code:"}
+{"who":"dwight","say":"Wait, I got it! Confirmation code: XV2RDM!"}
+{"who":"hotel-employee","say":"...Oh, here it is. Yep."}
+{"who":"michael","say":"Oh."}
+{"who":"dwight","say":"Thank you."}
+{"who":"hotel-employee","say":"Uh-huh. Seven nights in our street-view economy single?"}
+{"who":"michael","say":"That's it!"}
+{"who":"hotel-employee","say":"Yeah, we changed it since it was a while back. I do apologize."}
+{"who":["michael","dwight"],"as":"{michael} and {dwight}","say":"Uh-huh, okay..."}
+{"who":"hotel-employee","say":"Yeah, how may I help you Mr. Scott?"}
+{"who":"michael","say":"Alright, I would like to cancel my reservation, please."}
+{"who":"hotel-employee","say":"There is a cancellation fee for this, sir."}
+{"who":"michael","say":"Okay, put it on my card."}
 {"scene":2}
-{"who":"michael","say":"Today, Jo Bennett, the CEO from Sabre, is coming to see us here for the first time. She bought us sight unseen, like a mail-order bride, so she's gotta be kinda nervous. I mean, are we ugly? Are we smart? Are we cool? Are we too cool? Do we speak English?"}
+{"who":"michael","mode":"talking-head","say":"Today, Jo Bennett, the CEO from Sabre, is coming to see us here for the first time. She bought us sight unseen, like a mail-order bride, so she's gotta be kinda nervous. I mean, are we ugly? Are we smart? Are we cool? Are we too cool? Do we speak English?"}
 {"scene":3}
 {"who":"michael","say":[{"act":"Jo Bennett enters with two humongous dogs, everyone stands to welcome her except Dwight"}," Why hello!"]}
 {"who":"gabe","say":"This is Michael Scott, co-regional manager of this branch."}
@@ -46,18 +57,37 @@
 {"who":"angela","say":[{"act":"as Andy is passing her a card"}," No, no!"]}
 {"who":"kevin","say":"What, no candy?"}
 {"scene":5}
-{"who":"andy","say":"Valentine's Day, right around the corner. Erin and I have been on zero dates. So I got her a Valentine's Day card, but I didn't wanna seem \"too eager,\" so I got cards for everyone in the whole office to kind of dilute it a little bit."}
+{"who":"andy","mode":"talking-head","say":"Valentine's Day, right around the corner. Erin and I have been on zero dates. So I got her a Valentine's Day card, but I didn't wanna seem \"too eager,\" so I got cards for everyone in the whole office to kind of dilute it a little bit."}
 {"scene":6}
-{"who":"andy","say":[{"act":"throwing a card at Meredith, which skims her throat"},":"]}
+{"who":"andy","say":[{"act":"throwing a card at Meredith, which skims her throat"},": Look alive."]}
+{"who":"meredith","say":"Ow! Geez, you gave me a paper cut on my throat!"}
 {"scene":7}
-{"who":"meredith","say":"Yeah, I have this thing about men cutting or threatening to cut my throat. Don't try to cut my throat."}
+{"who":"meredith","mode":"talking-head","say":"Yeah, I have this thing about men cutting or threatening to cut my throat. Don't try to cut my throat."}
 {"scene":8}
 {"who":"michael","say":"Jo, I don't know how things work in Florida, which from your description sounds like a colorful, lawless swamp, but here it takes two men to do one job, where in Florida it might take one very strong woman to do such a job."}
 {"who":"jim","say":"Whoa, whoa."}
 {"who":"michael","say":"Whoa, whoa!"}
-{"who":"jim","say":"I'll take over. Um, what we're doing here:"}
+{"who":"jim","say":"I'll take over. Um, what we're doing here: Michael handles more of the \"big-picture\" stuff, and I handle more of the day-to-day stuff, so together..."}
+{"who":"jo","say":"Yeah. I think I understand."}
+{"who":"jim","say":"Alright."}
+{"who":"jo","say":"Each of you is doing half a job."}
+{"who":"jim","say":"No."}
+{"who":"michael","say":"And sometimes I can hardly handle that!"}
+{"who":"jo","say":"This is knucklehead talk. I'm not gonna bite it, you know. You can't give me gravy and tell me it's jelly, because gravy ain't sweet! Is it, Jim?"}
+{"who":"jim","say":"I don't think so."}
+{"who":"jo","say":"Michael?"}
+{"who":"michael","say":"Forget the question..."}
+{"who":"jo","say":"I think one of you should return to sales, and the other one be manager."}
+{"who":"michael","say":"I humbly accept the management position."}
+{"who":"jim","say":"I... Why would you just say something like that?"}
+{"who":"michael","say":"Because, well, Jim. Where I'm from, two types of folk: those who ain't, and those who are knee-high on a grasshopper. Which type ain't you ain't? Ya'll come back now."}
+{"who":"jim","say":"Do you even know what that means?"}
+{"who":"michael","say":"Yes."}
+{"who":"jo","say":"Well, I'm gonna let this marinate. So you can go."}
+{"who":"jim","say":"Um..."}
+{"who":"jo","say":"You can go on. Shoo!"}
 {"scene":9}
-{"who":"jo","say":"I'm Jolene Bennett, Jo for short. I'm a breast cancer survivor, close, personal friends with Nancy Pelosi, and Truman Capote and I slept with three of the same guys. When I was a little girl, I was terrified to fly, and now I have my own pilot's license. I am CEO of Sabre International, and I sell the best damn printers and all-in-one machines Korea can make. Pleased to meet you."}
+{"who":"jo","mode":"talking-head","say":"I'm Jolene Bennett, Jo for short. I'm a breast cancer survivor, close, personal friends with Nancy Pelosi, and Truman Capote and I slept with three of the same guys. When I was a little girl, I was terrified to fly, and now I have my own pilot's license. I am CEO of Sabre International, and I sell the best damn printers and all-in-one machines Korea can make. Pleased to meet you."}
 {"scene":10}
 {"who":"andy","say":[{"act":"almost running into Erin"}," Whoa-oh, traffic jam!"]}
 {"who":"erin","say":"Uh-oh, traffic jam on route three!"}
@@ -86,19 +116,19 @@
 {"who":"jo","say":"They're the easiest-to-use printers on the market."}
 {"who":"michael","say":"I will try to manage my excitement!"}
 {"scene":12}
-{"who":"michael","say":"I have been saying the word \"manager\" a lot, so whenever Jo thinks \"manager\" she thinks of me. Camel cigarettes did the same thing with Joe Camel by making him look like a penis. I can't even go near a cigarette now without thinking of a penis. And vise-versa."}
+{"who":"michael","mode":"talking-head","say":"I have been saying the word \"manager\" a lot, so whenever Jo thinks \"manager\" she thinks of me. Camel cigarettes did the same thing with Joe Camel by making him look like a penis. I can't even go near a cigarette now without thinking of a penis. And vise-versa."}
 {"scene":13}
 {"who":"jo","say":["I think that's it. So we're all good! ",{"act":"many employees raise their hands"}," Thanks ya'll."]}
 {"who":"dwight","say":[{"act":"Jo leaves"}," I, uh..."]}
 {"scene":14}
 {"who":"kelly","say":[{"act":"reading her Valentine's card from Andy"}," Oh my God."]}
 {"scene":15}
-{"who":"kelly","say":"I guess Andy likes me. I never thought of him in that way. But, I guess in most romantic comedies, the guy you're supposed to be with is the one you never thought of in that way. You might have even thought he was annoying or possibly homosexual."}
+{"who":"kelly","mode":"talking-head","say":"I guess Andy likes me. I never thought of him in that way. But, I guess in most romantic comedies, the guy you're supposed to be with is the one you never thought of in that way. You might have even thought he was annoying or possibly homosexual."}
 {"scene":16}
 {"who":"pam","say":"So, check this out. According to the handbook, you could make more money as a salesman than as a manager. They have all these incentive programs. I ran your numbers from last year."}
 {"who":"jim","say":"This is way more than I make now."}
 {"scene":17}
-{"who":"jim","say":"I don't think I'm gonna miss being manager. You know how some people say they're not in it for the money? Well, with all due respect to this job, I think I'm definitely in it for the money. And quite honestly, the women."}
+{"who":"jim","mode":"talking-head","say":"I don't think I'm gonna miss being manager. You know how some people say they're not in it for the money? Well, with all due respect to this job, I think I'm definitely in it for the money. And quite honestly, the women."}
 {"scene":18}
 {"who":"jim","say":"Hey, you got a second?"}
 {"who":"michael","say":"Sure. You here to tell me that you think I would be a better manager and that you are sorry for being such a jerk?"}
@@ -121,7 +151,7 @@
 {"who":"oscar","say":"Manual."}
 {"who":"michael","say":"Manuel who?"}
 {"scene":20}
-{"who":"michael","say":"Well, according to the manual, there is no cap on commissions. I have been hustled."}
+{"who":"michael","mode":"talking-head","say":"Well, according to the manual, there is no cap on commissions. I have been hustled."}
 {"scene":21}
 {"who":"michael","say":["Son of a bitch. ",{"act":"enters conference room"}," Pardon me."]}
 {"who":"jo","say":"Oh, speak of the devil. We were just talking about you. Have a seat!"}
@@ -144,13 +174,13 @@
 {"who":"pam","say":[{"act":"pointing to the window in Michael's office"}," Oh, Michael marked his heights. He's grown!"]}
 {"who":"jim","say":"Mm!"}
 {"scene":23}
-{"who":"dwight","manner":"on phone","say":["Bobcat, this is Dragon. Listen. He's been promoted to sole manager. We've got to step this up. Meet me behind the dumpster in ninety seconds. ",{"act":"hangs up phone"}," 89... 88..."]}
+{"who":"dwight","manner":"on the phone","say":["Bobcat, this is Dragon. Listen. He's been promoted to sole manager. We've got to step this up. Meet me behind the dumpster in ninety seconds. ",{"act":"hangs up phone"}," 89... 88..."]}
 {"scene":24}
 {"who":"dwight","say":"You're twenty minutes late!"}
 {"who":"ryan","say":[{"act":"walking up"}," Um, I was at another dumpster!"]}
 {"who":"dwight","say":"Just admit you lost track of time."}
 {"scene":25}
-{"who":"dwight","say":"Ryan and I have been meeting up to work on our diabolical plot against Jim. Ryan is always late for our meetings. I wish I had a lair."}
+{"who":"dwight","mode":"talking-head","say":"Ryan and I have been meeting up to work on our diabolical plot against Jim. Ryan is always late for our meetings. I wish I had a lair."}
 {"scene":26}
 {"who":"ryan","say":"Did you see Saw?"}
 {"who":"dwight","say":"Of course I seesaw. Mose and I seesaw all the time."}
@@ -176,7 +206,7 @@
 {"who":"michael","say":"No excuses Erin, come on! Make it happen."}
 {"who":"erin","say":"You know, I actually think I should get back to work. Jim asked me to do some stuff, and he's manager."}
 {"who":"michael","say":["Oh, yeah. Fine, fine. Leave it here. I have to make some sales anyway. Who should I call with my magic sales fingers? ",{"act":"Michael's phone rings"}," Michael Scott, head of sales."]}
-{"who":"jim","manner":"on phone","say":"You gotta do something, man. You can't just sit there."}
+{"who":"jim","manner":"on the phone","say":"You gotta do something, man. You can't just sit there."}
 {"scene":28}
 {"who":"dwight","say":"The new IT guy. Nick."}
 {"who":"ryan","say":"Nick."}
@@ -186,7 +216,7 @@
 {"who":"ryan","say":"Well, I think he can be corrupted. Like Gollum."}
 {"who":"dwight","say":"Smeagol was corrupted and became Gollum."}
 {"scene":29}
-{"who":"dwight","say":"I might start a diabolical plot against him after this one."}
+{"who":"dwight","mode":"talking-head","say":"I might start a diabolical plot against him after this one."}
 {"scene":30}
 {"who":"erin","say":"Who's hungry?"}
 {"who":"jim","say":"What is that?"}
@@ -200,7 +230,7 @@
 {"who":"jim","say":"Yeah. Thank you."}
 {"who":"erin","say":"Well."}
 {"scene":31}
-{"who":"michael","manner":"on phone","say":["It will be a pleasure doing business with you. Thanks, bye. ",{"act":"hangs up phone, blows train whistle"}," I just got a new account for the gentleman's club in Carbondale. It is called \"Curves.\" I went by there the other day, saw some of the women walking in. Not really my cup of tea. Actually, Kevin, you might like it!"]}
+{"who":"michael","manner":"on the phone","say":["It will be a pleasure doing business with you. Thanks, bye. ",{"act":"hangs up phone, blows train whistle"}," I just got a new account for the gentleman's club in Carbondale. It is called \"Curves.\" I went by there the other day, saw some of the women walking in. Not really my cup of tea. Actually, Kevin, you might like it!"]}
 {"who":"kevin","say":"Nice!"}
 {"who":"dwight","say":"You know, we really don't announce out loud our sales that much."}
 {"who":"michael","say":"Why not? It's part of the sales experience."}
@@ -214,7 +244,7 @@
 {"who":"kelly","say":"What did yours say?"}
 {"who":"erin","say":"Friends are worth sharing a doghouse with."}
 {"scene":33}
-{"who":"erin","say":"It's no wonder that Andy gave Kelly such a romantic card. I can't compete with her. That girl can sing, and dance, and gets all of her clothes at the mall. And I feel like such a fool for thinking that Andy was only going after one girl, cause Andy Bernard is a playboy. And, why shouldn't he be? He's got it all."}
+{"who":"erin","mode":"talking-head","say":"It's no wonder that Andy gave Kelly such a romantic card. I can't compete with her. That girl can sing, and dance, and gets all of her clothes at the mall. And I feel like such a fool for thinking that Andy was only going after one girl, cause Andy Bernard is a playboy. And, why shouldn't he be? He's got it all."}
 {"scene":34}
 {"who":"dwight","say":"Ho-ho. There he is, the IT guy. So you discovered the break room."}
 {"who":"nick","say":"Uh, yep."}
@@ -226,7 +256,7 @@
 {"who":"nick","say":"I don't know what to tell you, man. I'm sorry, I just can't give out his password like that."}
 {"who":"ryan","say":"Nick. We could make things very, very difficult for you."}
 {"who":"nick","say":"Are you... you threatening me?"}
-{"who":"ryan","say":["Threatening you? No. ",{"act":"tries to crush an aluminum can, Dwight  crushes an apple"}]}
+{"who":"ryan","say":["Threatening you? No. ",{"act":"tries to crush an aluminum can, Dwight crushes an apple"}]}
 {"scene":35}
 {"who":"michael","say":"What is that smell? Do you smell that? What is that? Like a sulfur deposit under here?"}
 {"who":"pam","say":"Michael, stop."}
@@ -276,9 +306,18 @@
 {"who":"michael","say":"Alright!"}
 {"who":"jo","say":[{"act":"cell phone rings"}," Oh, I gotta take this. Yep. Uh, finish walking my dogs for me. And don't ride 'em. Lotta people try to ride 'em."]}
 {"scene":39}
-{"who":"andy","say":[{"act":"Erin leaves room"}," Excuse me? Everyone? Please check your emails, I just sent you the following message:"]}
+{"who":"andy","say":[{"act":"Erin leaves room"}," Excuse me? Everyone? Please check your emails, I just sent you the following message: \"Coworkers, you may have received a Valentine from me. Please understand this does not mean that I like you in any way.\""]}
+{"who":"phyllis","say":"You don't even like us as friends?"}
+{"who":"andy","say":"Phyllis, you guys are like my closest friends. I just mean I don't like-like you."}
+{"who":"oscar","say":"What are we, five?"}
+{"who":"andy","say":"\"Please don't read into this card. Yours in professionalism, Nard dog.\""}
+{"who":"kelly","say":[{"act":"entering with Erin"}," Um, why did I just receive a mass email from you that said that you don't like me? Do you realize how hard that makes me like you, Andy?"]}
+{"who":"andy","say":"It's n- that wasn't... I like someone else."}
+{"who":"kelly","say":"Who?"}
+{"who":"andy","say":"It's not... Whether or not, you..."}
+{"who":"kelly","say":"Who, what?"}
 {"scene":40}
-{"who":"erin","say":"Yeah, I guess Andy never liked Kelly. How about that?"}
+{"who":"erin","mode":"talking-head","say":"Yeah, I guess Andy never liked Kelly. How about that?"}
 {"scene":41}
 {"who":"michael","say":"Oh, it smells good in here."}
 {"who":"erin","say":"Sure does! Okay, we have your space heater, your humidifier, your dehumidifier, your fan, your foot fan, and your food dehydrator."}

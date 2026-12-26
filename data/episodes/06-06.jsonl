@@ -7,10 +7,10 @@
 {"who":"jim","say":"Really was."}
 {"who":"kelly","say":[{"act":"voice cracks"}," I'm so happy for you..."]}
 {"scene":2}
-{"who":"jim","say":"Puerto Rico was awesome."}
-{"who":"pam","say":"Oh my gosh. The honeymoon was great. We met this other couple at the resort, Frank and Benny. We hung out with them a lot."}
-{"who":"jim","manner":"goofy voice","say":["Frank and Beans. ",{"act":"laughs"}," Always makes her laugh."]}
-{"who":"pam","manner":"goofy voice","say":"Frank and beans!"}
+{"who":"jim","mode":"talking-head","say":"Puerto Rico was awesome."}
+{"who":"pam","mode":"talking-head","say":"Oh my gosh. The honeymoon was great. We met this other couple at the resort, Frank and Benny. We hung out with them a lot."}
+{"who":"jim","mode":"talking-head","manner":"goofy voice","say":["Frank and Beans. ",{"act":"laughs"}," Always makes her laugh."]}
+{"who":"pam","mode":"talking-head","manner":"goofy voice","say":"Frank and beans!"}
 {"scene":3}
 {"who":"michael","say":"Is there someone there? Who is there? I hear voices, is somebody there?"}
 {"who":"dwight","say":"Yeah!"}
@@ -24,7 +24,7 @@
 {"who":"pam","say":"Hi, Michael."}
 {"who":"michael","say":"Oh, I haven't see you since my accident that I had when I fell- I fell into the pool of acid, eyes first. Blind guy."}
 {"scene":4}
-{"who":"michael","say":["Blind-guy McSqueezy. How do I describe it? It is a character I've been workshopping whose lack of vision gets him into all sorts of trouble. The women in my improve class absolutely hate him. ",{"act":"groans"}]}
+{"who":"michael","mode":"talking-head","say":["Blind-guy McSqueezy. How do I describe it? It is a character I've been workshopping whose lack of vision gets him into all sorts of trouble. The women in my improve class absolutely hate him. ",{"act":"groans"}]}
 {"scene":5}
 {"who":"meredith","say":"So what'd you bring us?"}
 {"who":"pam","say":"Some candy."}
@@ -40,7 +40,7 @@
 {"who":"jim","say":"Wow, that's... really thoughtful of you, Dwight, thank you."}
 {"who":"dwight","manner":"duck voice","say":["You're welcome! ",{"act":"quacks, laughs"}]}
 {"scene":7}
-{"who":"dwight","say":"I inserted a listening device into the belly of the mallard. Now I can observe Jim, trap Jim, and destroy Jim, just like in the Bavarian fairy tale. Only this time, the mallard skins the toad alive. And of course in this version you lose the whole veiled critique of the Kaiser thing."}
+{"who":"dwight","mode":"talking-head","say":"I inserted a listening device into the belly of the mallard. Now I can observe Jim, trap Jim, and destroy Jim, just like in the Bavarian fairy tale. Only this time, the mallard skins the toad alive. And of course in this version you lose the whole veiled critique of the Kaiser thing."}
 {"scene":8}
 {"who":"dwight","say":"I'm sorry to have been bugging you all these years."}
 {"who":"jim","say":"It's a real handsome duck."}
@@ -139,9 +139,9 @@
 {"who":"michael","say":"More than a friend, a co-worker."}
 {"who":"pam","say":"Oh! Gossip, who is it? Who is it? Who is it, Michael? ...Who?"}
 {"who":"michael","say":"It's okay."}
-{"who":"pam","say":"No, no, no, no, no.  Oh, no. Oh, my God! Oh, my God! Nooooo!"}
+{"who":"pam","say":"No, no, no, no, no. Oh, no. Oh, my God! Oh, my God! Nooooo!"}
 {"scene":14}
-{"who":"michael","say":"That could have gone one of two ways, but I never expected her to get upset."}
+{"who":"michael","mode":"talking-head","say":"That could have gone one of two ways, but I never expected her to get upset."}
 {"scene":15}
 {"who":"pam","say":[{"act":"screams out in the parking lot, Michael watches from his office window"}]}
 {"who":"dwight","to":"michael","say":"You seem tense. Hey, you want me to give you the chills?"}
@@ -153,7 +153,7 @@
 {"who":"dwight","say":"...the blood is gushing down, the blood is gushing down... You know, I really would have appreciated a heads-up that you were into dating mothers. I would have introduced you to mine."}
 {"scene":16}
 {"who":"pam","say":[{"act":"outside, on cell phone"}," How could you do this to me? He's my boss! How many times have I complained about him to you? No, I am not being dramatic, you are being crazy!"]}
-{"who":"jim","manner":"singsong voice","say":"Who wants a hot chocolate?"}
+{"who":"jim","manner":"in a singsong voice","say":"Who wants a hot chocolate?"}
 {"who":"pam","say":"Thank you."}
 {"who":"jim","say":[{"act":"sighs"}," Oh, so Dwight gave me this wooden mallard as a gift, and I found a recording device in it. Yes. So, I think if I played it just right I can get Dwight to play out the plot of National Treasure."]}
 {"who":"pam","say":"You need to be more upset about this. She's your mother too now. Your mother is sleeping with Michael Scott."}
@@ -173,54 +173,54 @@
 {"who":"dwight","say":[{"act":"Andy gets up and leaves the office"}," The Nard Dog... what was that all about?"]}
 {"who":"andy","say":"I know, right?"}
 {"who":"dwight","say":"What were you talking about in there?"}
-{"who":"andy","say":["Trust me it would only make you mad.  ",{"act":"opera continues, Dwight looks at Jim standing outside his office, waves, Jim waves back"}]}
+{"who":"andy","say":["Trust me it would only make you mad. ",{"act":"opera continues, Dwight looks at Jim standing outside his office, waves, Jim waves back"}]}
 {"scene":20}
 {"who":"michael","say":[{"act":"in the conference room leading a meeting"}," Due to a certain recent incident, corporate has asked all the branches to come up with ideas as to how we can better communicate with our communities."]}
 {"who":"andy","say":"Is this because of the 60 Minutes segment about working conditions in our Peruvian paper mill?"}
-{"who":"michael","say":"That was a hit job.  If you read the Dunder Mifflin press release it clearly states that they had absolutely nothing to do with that particular cancer cluster.  So if there is a lesson to be learned here and I'm not sure that there is, it is that in order to help our communities, we need to put other people's needs ahead of our own."}
-{"who":"pam","say":"Haha!  Ha ha ha."}
-{"who":"jim","say":["And whoever comes up with the best idea gets a $50 gift certificate to the restaurant of his or her choice.  ",{"act":"everyone claps and makes comments"}]}
-{"who":"michael","say":["Who wants to help the world one step at a time?  ",{"act":"Dwight raises his hand"}," Alright, good."]}
-{"who":"dwight","say":"Volunteerism is important.  Every weekend I volunteer at the local animal shelter and they need a lot of help down there.  Last Sunday I had to put down over 150 pets all by myself."}
+{"who":"michael","say":"That was a hit job. If you read the Dunder Mifflin press release it clearly states that they had absolutely nothing to do with that particular cancer cluster. So if there is a lesson to be learned here and I'm not sure that there is, it is that in order to help our communities, we need to put other people's needs ahead of our own."}
+{"who":"pam","say":"Haha! Ha ha ha."}
+{"who":"jim","say":["And whoever comes up with the best idea gets a $50 gift certificate to the restaurant of his or her choice. ",{"act":"everyone claps and makes comments"}]}
+{"who":"michael","say":["Who wants to help the world one step at a time? ",{"act":"Dwight raises his hand"}," Alright, good."]}
+{"who":"dwight","say":"Volunteerism is important. Every weekend I volunteer at the local animal shelter and they need a lot of help down there. Last Sunday I had to put down over 150 pets all by myself."}
 {"who":"michael","say":"Alright, that's..."}
 {"who":"meredith","say":"Paint a mural of Chicano leaders."}
 {"who":"michael","say":"Alright..."}
-{"who":"pam","say":["I have a way to make Scranton a better place, you could leave it.  ",{"act":"laughter"}]}
+{"who":"pam","say":["I have a way to make Scranton a better place, you could leave it. ",{"act":"laughter"}]}
 {"who":"michael","say":["Okay, I'm out of here, ",{"act":"pretends to leave"}," see you later guys..."]}
 {"who":"laurens-friends","say":"Get out and stay out, bye..."}
 {"who":"michael","say":"Ok, oh no here's an idea... conservation..."}
-{"who":"pam","say":["I love it, conservation.  Let's start by conserving our time and stop having these stupid meetings.   ",{"act":"stands up and cheers"},"  No more meetings!  No more meetings! No more meetings!  No more meetings!  ",{"act":"Stanley cheers her on in the background"}]}
-{"who":"michael","say":"Anybody else?  Who else has an idea?"}
+{"who":"pam","say":["I love it, conservation. Let's start by conserving our time and stop having these stupid meetings. ",{"act":"stands up and cheers"}," No more meetings! No more meetings! No more meetings! No more meetings! ",{"act":"Stanley cheers her on in the background"}]}
+{"who":"michael","say":"Anybody else? Who else has an idea?"}
 {"who":"angela","say":"I have some ideas about conservation..."}
-{"who":"jim","say":"Yes!  Angela!  Please..."}
-{"who":"michael","say":[{"act":"Michael leaves to answer his phone"}," Can you hold down the fort?   ",{"act":"on phone"}," Hey boo!"]}
-{"who":"angela","say":"Thank you.  Sure well first of all I think that we could totally..."}
-{"who":"michael","manner":"on phone","say":"What's it... why are you crying?"}
-{"who":"jim","say":"Yes!  I think we should look into that.  If you could just speak up louder..."}
+{"who":"jim","say":"Yes! Angela! Please..."}
+{"who":"michael","say":[{"act":"Michael leaves to answer his phone"}," Can you hold down the fort? ",{"act":"on phone"}," Hey boo!"]}
+{"who":"angela","say":"Thank you. Sure well first of all I think that we could totally..."}
+{"who":"michael","manner":"on the phone","say":"What's it... why are you crying?"}
+{"who":"jim","say":"Yes! I think we should look into that. If you could just speak up louder..."}
 {"who":"kevin","to":"angela","say":"Shhhh..."}
 {"who":"angela","say":"Well, for our profit..."}
 {"who":"kevin","to":"angela","say":"Shhh..."}
-{"who":"michael","manner":"on phone","say":"No, no, no, I'll talk to her.  I will... No... nobody talks to my baby that way... uh ah... yeah, I'll let you know how it goes.  Alright, by pickle."}
+{"who":"michael","manner":"on the phone","say":"No, no, no, I'll talk to her. I will... No... nobody talks to my baby that way... uh ah... yeah, I'll let you know how it goes. Alright, by pickle."}
 {"who":"kevin","say":"Who's pickle?"}
 {"who":"michael","say":[{"act":"hangs up phone and walks back into conference room"}," Pamela Morgan Beesly, you need to apologize to your mother right now."]}
 {"who":"angela","say":"I'm sorry, I was told I had the floor."}
 {"who":"jim","say":"Yes."}
 {"who":"oscar","say":"Hold on, hold on, what's going on?"}
 {"who":"jim","say":"Nothing... nothing at all... it's all good!"}
-{"who":"pam","say":"I'm not apologizing to anyone.  Michael owes me an apology."}
+{"who":"pam","say":"I'm not apologizing to anyone. Michael owes me an apology."}
 {"who":"michael","say":"For trying to find happiness in the arms of a lover?"}
 {"who":"pam","say":"Don't call my mother your lover."}
-{"who":"kevin","say":"Yes!  That's what I'm talking about."}
+{"who":"kevin","say":"Yes! That's what I'm talking about."}
 {"who":"andy","say":"That is not okay dude."}
 {"who":"michael","say":"Alright, in my defense..."}
 {"who":"phyllis","say":"Disgusting..."}
 {"who":"creed","say":"She's messed up man..."}
-{"who":"pam","say":"Yes!  Thank you, welcome to my personal hell!"}
+{"who":"pam","say":"Yes! Thank you, welcome to my personal hell!"}
 {"who":"oscar","say":"You have no sense of boundaries Michael."}
-{"who":"michael","say":"Shut up Oscar.  Hey, alright, you know what, clearly I'm outnumbered here, but can I just say one thing, please?  What is so wrong about me?  I'm caring, I'm generous, I'm sensual.  Is it really so horrible that I could possibly go out and find happiness."}
+{"who":"michael","say":"Shut up Oscar. Hey, alright, you know what, clearly I'm outnumbered here, but can I just say one thing, please? What is so wrong about me? I'm caring, I'm generous, I'm sensual. Is it really so horrible that I could possibly go out and find happiness."}
 {"who":"phyllis","say":"Good luck Michael, I hope you find what you're looking for."}
 {"who":"oscar","say":"Maybe you're right, who are we to..."}
-{"who":"pam","say":"Shut up Oscar.  What is wrong with all of you, he is sleeping with my mother!"}
+{"who":"pam","say":"Shut up Oscar. What is wrong with all of you, he is sleeping with my mother!"}
 {"who":"dwight","say":"I don't think there's a whole lot of sleeping going on."}
 {"who":"michael","say":"Let's get back to the matter at hand."}
 {"who":"pam","say":"Whatever, you know, sleep with my mom, sleep with everybody's mom..."}
@@ -228,7 +228,7 @@
 {"who":"ryan","say":"Whoa, that's my mother you're talking about..."}
 {"who":"michael","say":"I don't like the tone here... this is a place of business, you are to listen to others, you are to give others respect, and you are to keep your personal issues out of it."}
 {"who":"pam","say":"Uhh, huh, ho... oooh my God, you are ridiculous!"}
-{"who":"michael","say":"Do not talk to me that way!  I am your boss and I may someday be your father, so get out."}
+{"who":"michael","say":"Do not talk to me that way! I am your boss and I may someday be your father, so get out."}
 {"who":"pam","say":"You are never going to be my father, you get out!"}
 {"who":"michael","say":"I hope that you are willing to die in this office, because I am..."}
 {"who":"pam","say":"Me too..."}
@@ -237,13 +237,13 @@
 {"who":"oscar","say":"Hey."}
 {"who":"angela","say":[{"act":"in a sing-songy voice"}," Pam, how's your day going?"]}
 {"who":"oscar","say":"Pam, just for the record, I think you're overreacting a little bit, your mom's old enough to make her own decisions."}
-{"who":"pam","say":"Oh, well, thanks Oscar.  I was just wondering how would you feel if Michael was sleeping with your mom?"}
+{"who":"pam","say":"Oh, well, thanks Oscar. I was just wondering how would you feel if Michael was sleeping with your mom?"}
 {"who":"oscar","say":"My mother's in a wheelchair."}
 {"who":"pam","say":"Well, he could still... I'm sorry about that... Oh could I just get you to sign this second page."}
 {"scene":22}
-{"who":"kelly","say":[{"act":"Dwight listening in his ear piece"}," Ryan, I have to ask you a personal question.   Do you think that I should get a Fedora?"]}
+{"who":"kelly","say":[{"act":"Dwight listening in his ear piece"}," Ryan, I have to ask you a personal question. Do you think that I should get a Fedora?"]}
 {"who":"ryan","say":"Ahh, I don't think so, no..."}
-{"who":"kelly","say":"Well, I think I'd look really hot in one.  Where'd you get your fedora?"}
+{"who":"kelly","say":"Well, I think I'd look really hot in one. Where'd you get your fedora?"}
 {"who":"ryan","say":"I'd rather not say."}
 {"who":"kelly","say":"I think I'm gonna get the same fedora as you."}
 {"who":"erin","say":"Hi Dwight!"}
@@ -266,19 +266,19 @@
 {"who":"michael","say":[{"act":"walks into Toby's office"}," Hey Toby, could I talk to you for a minute?"]}
 {"who":"toby","say":"Yeah, sure, what's up?"}
 {"who":"michael","say":"Um, I just wanted to apologize for taking that tone with you earlier that was... uncalled for, I'm sorry."}
-{"who":"toby","say":"Um, yeah, ah, ah, that means a lot.  Thank you for saying it."}
+{"who":"toby","say":"Um, yeah, ah, ah, that means a lot. Thank you for saying it."}
 {"who":"michael","say":"Can I sit down for a second?"}
 {"who":"toby","say":"Yeah, er... pull up a chair or sit on the shredder."}
 {"who":"michael","say":"This is gonna sound weird, but I think I may be the victim of a hostile work environment with this whole Pam situation."}
 {"who":"toby","say":"Ah, you should probably deal with that outside of the work place."}
 {"who":"michael","say":"She brought it into the work place so I feel like it has to be dealt with here."}
 {"who":"toby","say":"Ok, I mean, I could talk to her."}
-{"who":"michael","say":"Really?  Would you do that?"}
-{"who":"toby","say":["Yeah... that's why they pay me the big bucks.  ",{"act":"both laugh"}]}
+{"who":"michael","say":"Really? Would you do that?"}
+{"who":"toby","say":["Yeah... that's why they pay me the big bucks. ",{"act":"both laugh"}]}
 {"who":"michael","say":[{"act":"hugs Toby, who smiles big"}," You're a good, good guy."]}
 {"who":"toby","say":"I'm good..."}
 {"scene":24}
-{"who":"toby","say":"You know, I always knew if Michael just took the time to get to know me, we'd become friends."}
+{"who":"toby","mode":"talking-head","say":"You know, I always knew if Michael just took the time to get to know me, we'd become friends."}
 {"scene":25}
 {"who":"toby","say":[{"act":"walks up to Pam's desk with a binder"}," Hey Pam, could I talk to you for a sec?"]}
 {"who":"pam","say":"Sure, what's up?"}
@@ -290,57 +290,57 @@
 {"who":"michael","say":"I don't... um... I can't hear your conversation."}
 {"who":"pam","say":"You can tell Michael that I'm not leaving."}
 {"who":"toby","say":[{"act":"gets up and puts a hand on Michael's shoulder"}," Buddy, I think that..."]}
-{"who":"michael","say":["Yeah, yeah, yeah-okay... you're a jackass.  ",{"act":"to Pam"},"  Hey, hey, you know what?  You're just as stubborn as your mother, when you don't wanna do something you just don't do it."]}
+{"who":"michael","say":["Yeah, yeah, yeah-okay... you're a jackass. ",{"act":"to Pam"}," Hey, hey, you know what? You're just as stubborn as your mother, when you don't wanna do something you just don't do it."]}
 {"who":"stanley","say":"Heh, heh, heh."}
 {"who":"pam","say":"Michael, you're just her rebound!"}
 {"who":"michael","say":"You were right Jim, shoulda listened to you, should never have told her."}
-{"who":"pam","to":"jim","say":"What!  You knew?"}
-{"who":"jim","say":"Barely, I... I don't have all the facts.  Frank and Bean..."}
-{"who":"michael","say":[{"act":"Pam storms into break room"}," Okay, do you want me to stop seeing your mom?  Is that how we're gonna get past this?  Cause, I will."]}
+{"who":"pam","to":"jim","say":"What! You knew?"}
+{"who":"jim","say":"Barely, I... I don't have all the facts. Frank and Bean..."}
+{"who":"michael","say":[{"act":"Pam storms into break room"}," Okay, do you want me to stop seeing your mom? Is that how we're gonna get past this? Cause, I will."]}
 {"who":"pam","say":"Mmmmm, yes!"}
 {"who":"michael","say":"Well, that is not gonna happen!"}
 {"who":"pam","say":"Then why'd you even offer!?"}
 {"who":"michael","say":"Because I assumed that you want me to be happy because I want you to be happy."}
-{"who":"pam","say":["Michael, let me make this very easy for you, I could give a sh",{"act":"beep"}," about your happiness!  Stop dating my mother!"]}
-{"who":"michael","say":"You know what?  I'm gonna start dating her even harder."}
+{"who":"pam","say":["Michael, let me make this very easy for you, I could give a sh",{"act":"beep"}," about your happiness! Stop dating my mother!"]}
+{"who":"michael","say":"You know what? I'm gonna start dating her even harder."}
 {"who":"pam","say":"What's that supposed to mean?"}
 {"who":"michael","say":"You know what it means."}
 {"who":"jim","say":[{"act":"Pam storms out of the break room"}," Hey..."]}
 {"who":"pam","say":"Shut it!"}
 {"who":"jim","say":"Yep..."}
 {"scene":26}
-{"who":"michael","say":"I don't need to be friends with Pam.  I have plenty of female friends.  My mom, Pam's mom, my aunt... although she just blocked me on IM, what's her face from Quiznos, I see her four times a week."}
+{"who":"michael","mode":"talking-head","say":"I don't need to be friends with Pam. I have plenty of female friends. My mom, Pam's mom, my aunt... although she just blocked me on IM, what's her face from Quiznos, I see her four times a week."}
 {"scene":27}
 {"who":"jim","say":[{"act":"walks into his office and sees the mallard back on his desk"}," Dwight, you brought the mallard back."]}
 {"who":"dwight","say":"Well, I had to, I mean... Kelly was not even..."}
 {"who":"jim","say":[{"act":"speaking into the mallard and looking a Dwight"}," Hi buddy."]}
 {"who":"dwight","say":[{"act":"walks into Jim's office and takes out ear piece"}," I'm sorry."]}
 {"who":"jim","say":"A wooden duck?"}
-{"who":"dwight","say":"Mallard.  I put it in your office in order to surveil you.  I was jealous that you got the promotion over me."}
+{"who":"dwight","say":"Mallard. I put it in your office in order to surveil you. I was jealous that you got the promotion over me."}
 {"who":"jim","say":"Okay, just to be clear, you're terrible at this and you are not equipped for espionage..."}
 {"who":"dwight","say":"Oh, I'm equipped... I can..."}
 {"who":"jim","say":"Silence."}
 {"who":"dwight","say":"Don't tell Michael..."}
-{"who":"jim","say":"I won't.  But, you will wash and buff our car."}
-{"who":"dwight","say":["Punishment fits the crime, I accept.  ",{"act":"shakes Jim's hand and leaves"}]}
+{"who":"jim","say":"I won't. But, you will wash and buff our car."}
+{"who":"dwight","say":["Punishment fits the crime, I accept. ",{"act":"shakes Jim's hand and leaves"}]}
 {"scene":28}
-{"who":"michael","say":[{"act":"leaving his office with his rum"}," Night everyone.  Night Pam, thanks again for the rum."]}
+{"who":"michael","say":[{"act":"leaving his office with his rum"}," Night everyone. Night Pam, thanks again for the rum."]}
 {"who":"erin","say":"Night Michael."}
 {"who":"michael","say":"Night Erin."}
 {"scene":29}
-{"who":"jim","say":[{"act":"in the conference room"}," Hey Pam, can I see you for a second?  So, Dwight heard you were having a really rough day.  So he generously offered to wash our car."]}
-{"who":"pam","say":[{"act":"looking out the window at Dwight washing the car"},"  Awww, he did that for me?"]}
-{"who":"jim","say":"Yes, he did.  You know what was nice, nights swimming in Bayou bay."}
+{"who":"jim","say":[{"act":"in the conference room"}," Hey Pam, can I see you for a second? So, Dwight heard you were having a really rough day. So he generously offered to wash our car."]}
+{"who":"pam","say":[{"act":"looking out the window at Dwight washing the car"}," Awww, he did that for me?"]}
+{"who":"jim","say":"Yes, he did. You know what was nice, nights swimming in Bayou bay."}
 {"who":"pam","say":"Mmmm."}
 {"who":"jim","say":[{"act":"Michael is seen debating on whether to come back in to the office"}," Remember that older couple whose kids were also named Jim and Pam?"]}
-{"who":"pam","say":"Haha, yeah.  Say more nice things."}
+{"who":"pam","say":"Haha, yeah. Say more nice things."}
 {"who":"jim","say":"Well, we went on a Segway tour and we're awesome at it and Frank and Beans!"}
 {"who":"pam","say":"Maybe I'm overreacting."}
 {"who":"jim","say":"Yeah... maybe."}
 {"who":"pam","say":"But I don't think I am."}
-{"who":"jim","say":"You're not, nope.  Nope."}
+{"who":"jim","say":"You're not, nope. Nope."}
 {"scene":30}
 {"who":"kevin","say":[{"act":"Ryan is walking out of the office ahead of him"}," Oh... where'd you get that hat?"]}
 {"who":"ryan","say":"I'd rather not say."}
 {"scene":31}
-{"who":"dwight","say":[{"act":"walks into Jims office, twists the top of the pen that he placed in Jim's pen holder which has a bug in it, pushes play"}," ",{"act":"Jim's voice"}," \"We have our high quality 28 pound bond, our heavier 38 pound bond, or our...\" ",{"act":"pauses recording"}," I've got eight hours of this.  Of course I wanted Jim to find the mallard, make him feel safe.  Did you really think I would put my primary listening device in a wooden mallard?  I'm not insane. ",{"act":"starts the recording again"}," \"...65 pound cover stock, which is the heaviest paper that will still feed smoothly through your desktop printer.\""]}
+{"who":"dwight","say":[{"act":"walks into Jims office, twists the top of the pen that he placed in Jim's pen holder which has a bug in it, pushes play"}," ",{"act":"Jim's voice"}," \"We have our high quality 28 pound bond, our heavier 38 pound bond, or our...\" ",{"act":"pauses recording"}," I've got eight hours of this. Of course I wanted Jim to find the mallard, make him feel safe. Did you really think I would put my primary listening device in a wooden mallard? I'm not insane. ",{"act":"starts the recording again"}," \"...65 pound cover stock, which is the heaviest paper that will still feed smoothly through your desktop printer.\""]}

@@ -1,0 +1,428 @@
+aaron-rodgers = { name = "Aaron Rodgers", type = "background" }
+abby = { name = "Abby", type = "background" }
+actor = { name = "Actor", type = "background" }
+actress = { name = "Actress", type = "background" }
+ad-guy = { name = "Ad Guy", type = "background" }
+air-force-recruiter = { name = "Air Force Recruiter", type = "background" }
+alan = { name = "Alan", type = "background" }
+albiny = { name = "Albiny", type = "background" }
+alex = { name = "Alex", type = "background" }
+alice = { name = "Alice", type = "background" }
+all = { name = "All", type = "meta" }
+all-but-oscar = { name = "All but Oscar", type = "meta" }
+all-girls = { name = "All Girls", type = "background" }
+all-the-men = { name = "All the Men", type = "meta" }
+alonzo = { name = "Alonzo", type = "background" }
+alyssa = { name = "Alyssa", type = "background" }
+amanda = { name = "Amanda", type = "background" }
+amy = { name = "Amy", type = "background" }
+announcer = { name = "Announcer", type = "background" }
+another-guy = { name = "Another guy", type = "background" }
+archivist = { name = "Archivist", type = "background" }
+artist = { name = "Artist", type = "background" }
+astrid = { name = "Astrid", type = "background" }
+athlead-employee = { name = "Athlead Coworker", type = "background" }
+attendant = { name = "Attendant", type = "background" }
+audience = { name = "Audience", type = "background" }
+automated-phone-voice = { name = "Automated Phone Voice", type = "background" }
+ballerinas = { name = "Ballerinas", type = "background" }
+bar-manager = { name = "Bar Manager", type = "background" }
+barbara = { name = "Barbara", type = "background" }
+barbara-allen = { name = "Barbara Allen", type = "background" }
+bartender = { name = "Bartender", type = "background" }
+bass-player = { name = "Bass Player", type = "background" }
+beth = { name = "Beth", type = "background" }
+bill = { name = "Bill", type = "background" }
+bill-cress = { name = "Bill Cress", type = "background" }
+bill-hader = { name = "Bill Hader", type = "background" }
+billys-girlfriend = { name = "Billy's Girlfriend", type = "background" }
+blogger = { name = "Blogger", type = "background" }
+blood-drive-worker = { name = "Blood Drive Worker", type = "background" }
+boat-guy = { name = "Boat Guy", type = "background" }
+bob = { name = "Bob", type = "background" }
+bobs-secretary = { name = "Bob's Secretary", type = "background" }
+bobs-secretary-jessica = { name = "Jessica", type = "background" }
+bodyguard = { name = "Bodyguard", type = "background" }
+bookstore-employee = { name = "Bookstore Employee", type = "background" }
+boom-box = { name = "Boom Box", type = "background" }
+both = { name = "Both", type = "meta" }
+bouncer = { name = "Bouncer", type = "background" }
+brad = { name = "Brad", type = "background" }
+brenda = { name = "Brenda", type = "background" }
+bruce = { name = "Bruce", type = "background" }
+bus-driver = { name = "Bus driver", type = "background" }
+business-partner = { name = "Business partner", type = "background" }
+business-student = { name = "Business Student", type = "background" }
+businessman = { name = "Businessman", type = "background" }
+buyer = { name = "Buyer", type = "background" }
+calvin = { name = "Calvin", type = "background" }
+camera-crew = { name = "Camera Crew", type = "background" }
+camera-man = { name = "Camera Man", type = "background" }
+cameron = { name = "Cameron", type = "background" }
+carla = { name = "Carla", type = "background" }
+casey = { name = "Casey", type = "background" }
+cell-phone-sales-person = { name = "Cell Phone Sales Person", type = "background" }
+chad-lite = { name = "Chad Lite", type = "background" }
+check-in-guy = { name = "Check-in guy", type = "background" }
+chef = { name = "Chef", type = "background" }
+chelsea = { name = "Chelsea", type = "background" }
+cherokee-jack = { name = "Cherokee Jack", type = "background" }
+chet = { name = "Chet", type = "background" }
+child = { name = "Child", type = "background" }
+children = { name = "Children", type = "meta" }
+christian = { name = "Christian", type = "background" }
+christian-slater = { name = "Christian Slater", type = "background" }
+church-congregation = { name = "Church Congregation", type = "background" }
+clay-aiken = { name = "Clay Aiken", type = "background" }
+cleaning-lady = { name = "Cleaning Lady", type = "background" }
+client = { name = "Client", type = "background" }
+coffee-shop-worker = { name = "Coffee Shop Worker", type = "background" }
+colin = { name = "Colin", type = "background" }
+college-student = { name = "College Student", type = "background" }
+computron = { name = "Computron", type = "background" }
+cookie-monster = { name = "Cookie Monster", type = "background" }
+council = { name = "Council", type = "background" }
+coworker = { name = "Coworker", type = "background" }
+coworkers = { name = "Coworkers", type = "background" }
+cpr-trainer = { name = "CPR trainer", type = "background" }
+craig = { name = "Craig", type = "background" }
+credit-card-rep = { name = "Credit Card Rep", type = "background" }
+crowd = { name = "Crowd", type = "meta" }
+curtis = { name = "Curtis", type = "background" }
+customer = { name = "Customer", type = "background" }
+dakota = { name = "Dakota", type = "background" }
+dale = { name = "Dale", type = "background" }
+dan-gore = { name = "Dan Gore", type = "background" }
+dana = { name = "Dana", type = "background" }
+dance-teacher = { name = "Dance Teacher", type = "background" }
+darryls-sister = { name = "Darryl's Sister", type = "background" }
+david-wallaces-secretary = { name = "David Wallace's Secretary", type = "background" }
+dealer = { name = "Dealer", type = "background" }
+delivery-boy = { name = "Delivery Boy", type = "background" }
+delivery-guy = { name = "Delivery Guy", type = "background" }
+delivery-man = { name = "Delivery Man", type = "background" }
+delivery-woman = { name = "Delivery Woman", type = "background" }
+denise = { name = "Denise", type = "background" }
+dennis = { name = "Dennis", type = "background" }
+director = { name = "Director", type = "background" }
+dj = { name = "DJ", type = "background" }
+doctor = { name = "Doctor", type = "background" }
+documentary-crew-member = { name = "Documentary Crew Member", type = "background" }
+donna-muraski = { name = "Donna Muraski", type = "background" }
+doug = { name = "Doug", type = "background" }
+drive-thru-customer = { name = "Drive Thru Customer", type = "background" }
+drummer = { name = "Drummer", type = "background" }
+dunmiff-sys = { name = "DunMiff/sys", type = "background" }
+ed-begley = { name = "Ed Begley", type = "background" }
+edward-r-meow = { name = "Edward R. Meow", type = "background" }
+einsteins = { name = "Einsteins", type = "background" }
+elderly-woman = { name = "Elderly Woman", type = "background" }
+ellen = { name = "Ellen", type = "background" }
+emergency-operator = { name = "Emergency Operator", type = "background" }
+employee = { name = "Employee", type = "background" }
+employees = { name = "Employees", type = "meta" }
+employees-except-dwight = { name = "Employees except Dwight", type = "background" }
+eric = { name = "Eric", type = "background" }
+evan = { name = "Evan", type = "background" }
+everybody = { name = "Everybody", type = "meta" }
+everyone = { name = "Everyone", type = "meta" }
+fake-jim = { name = "Fake Jim", type = "background" }
+fake-stanley = { name = "Fake Stanley", type = "background" }
+fast-food-worker = { name = "Fast Food Worker", type = "background" }
+female-applicant = { name = "Female Applicant", type = "background" }
+female-church-member = { name = "Female Church Member", type = "background" }
+female-intern = { name = "Female Intern", type = "background" }
+female-worker = { name = "Female Worker", type = "background" }
+financial-guy = { name = "Financial Guy", type = "background" }
+finger-lakes-guy = { name = "Finger Lakes Guy", type = "background" }
+fred = { name = "Fred", type = "background" }
+friend = { name = "Friend", type = "background" }
+front-desk-clerk = { name = "Front Desk Clerk", type = "background" }
+gabor = { name = "Gabor", type = "background" }
+german-minister = { name = "German Minister", type = "background" }
+gideon = { name = "Gideon", type = "background" }
+girl = { name = "Girl", type = "background" }
+girl-acting-pregnant = { name = "Girl acting Pregnant", type = "background" }
+girl-at-table = { name = "Girl at Table", type = "background" }
+girl-in-club = { name = "Girl in Club", type = "background" }
+girls = { name = "Girls", type = "background" }
+glen = { name = "Glen", type = "background" }
+glenn = { name = "Glenn", type = "background" }
+goldenface = { name = "Goldenface", type = "background" }
+graphics-guy = { name = "Graphics Guy", type = "background" }
+group = { name = "Group", type = "meta" }
+guy = { name = "Guy", type = "background" }
+guy-at-bar = { name = "Guy at Bar", type = "background" }
+guy-at-table = { name = "Guy at Table", type = "background" }
+guy-buying-doll = { name = "Guy buying doll", type = "background" }
+guy-in-audience = { name = "Guy in Audience", type = "background" }
+guys-in-breakroom = { name = "Guys in breakroom", type = "background" }
+gwenneth = { name = "Gwenneth", type = "background" }
+gym-instructor = { name = "Gym Instructor", type = "background" }
+harry = { name = "Harry", type = "background" }
+harvey = { name = "Harvey", type = "background" }
+hayworths-waiter = { name = "Hayworth's Waiter", type = "background" }
+hct-member = { name = "Hct Member", type = "background" }
+henry-bruegger = { name = "Henry Bruegger", type = "background" }
+hollys-dad = { name = "Holly's Dad", type = "background" }
+hollys-mom = { name = "Holly's Mom", type = "background" }
+hooters-girls = { name = "Hooter's Girls", type = "background" }
+hospital-employee = { name = "Hospital Employee", type = "background" }
+host = { name = "Host", type = "background" }
+hostage = { name = "Hostage", type = "background" }
+hostess = { name = "Hostess", type = "background" }
+hot-dog-guy = { name = "Hot Dog Guy", type = "background" }
+hotel-employee = { name = "Hotel Employee", type = "background" }
+hotel-manager = { name = "Hotel Manager", type = "background" }
+hunter = { name = "Hunter", type = "background" }
+id-photographer = { name = "I.D. Photographer", type = "background" }
+improv-teacher = { name = "Improv Teacher", type = "background" }
+intern = { name = "Intern", type = "background" }
+investor = { name = "Investor", type = "background" }
+ira = { name = "Ira", type = "background" }
+isaac = { name = "Isaac", type = "background" }
+it-tech-guy = { name = "IT Tech Guy", type = "background" }
+jamie = { name = "Jamie", type = "background" }
+jeb = { name = "Jeb", type = "background" }
+jerome-bettis = { name = "Jerome Bettis", type = "background" }
+jerry = { name = "Jerry", type = "background" }
+jessica-alba = { name = "Jessica Alba", type = "background" }
+jessicas-friend-kenny = { name = "Kenny", type = "background" }
+jims-dad = { name = "Jim's Dad", type = "background" }
+joan = { name = "Joan", type = "background" }
+julia = { name = "Julia", type = "background" }
+julie = { name = "Julie", type = "background" }
+julius = { name = "Julius", type = "background" }
+julius-irving = { name = "Julius Irving", type = "background" }
+justin = { name = "Justin", type = "background" }
+justine = { name = "Justine", type = "background" }
+kathy = { name = "Kathy", type = "background" }
+keena-gifford = { name = "Keena Gifford", type = "background" }
+kendall = { name = "Kendall", type = "background" }
+kid = { name = "Kid", type = "background" }
+kids = { name = "Kids", type = "meta" }
+lab-tech = { name = "Lab Tech", type = "background" }
+lactation-consultant = { name = "Clark (Lactation Consultant)", type = "background" }
+lady = { name = "Lady", type = "background" }
+lady-blogger = { name = "Lady Blogger", type = "background" }
+larry = { name = "Larry", type = "background" }
+lauren = { name = "Lauren", type = "background" }
+laurens-friends = { name = "Lauren's Friends", type = "background" }
+laurie = { name = "Laurie", type = "background" }
+lawyer = { name = "Lawyer", type = "background" }
+lefevre = { name = "Lefevre", type = "background" }
+leo = { name = "Leo", type = "background" }
+lily = { name = "Lily", type = "background" }
+limo-driver = { name = "Limo Driver", type = "background" }
+linda = { name = "Linda", type = "background" }
+liquor-store-clerk = { name = "Liquor Store Clerk", type = "background" }
+little-girl = { name = "Little Girl", type = "background" }
+luke = { name = "Luke", type = "background" }
+magician = { name = "Magician", type = "background" }
+malcolm = { name = "Malcolm", type = "background" }
+male-applicant = { name = "Male Applicant", type = "background" }
+male-church-member = { name = "Male Church Member", type = "background" }
+male-voice = { name = "Male Voice", type = "background" }
+man = { name = "Man", type = "background" }
+man-from-buffalo = { name = "Man from Buffalo", type = "background" }
+man-in-line = { name = "Man in line", type = "background" }
+man-in-video = { name = "Man in Video", type = "background" }
+man-on-phone = { name = "Man on Phone", type = "background" }
+manager = { name = "Manager", type = "background" }
+marcy = { name = "Marcy", type = "background" }
+margaret = { name = "Margaret", type = "background" }
+mark = { name = "Mark", type = "background" }
+mark-mcgrath = { name = "Mark McGrath", type = "background" }
+mary-beth = { name = "Mary-Beth", type = "background" }
+master = { name = "Master", type = "background" }
+matt = { name = "Matt", type = "background" }
+maurie = { name = "Maurie", type = "background" }
+megan = { name = "Megan", type = "background" }
+member = { name = "Member", type = "background" }
+merediths-vet = { name = "Meredith's Vet", type = "background" }
+merv = { name = "Merv", type = "background" }
+mexican-man = { name = "Mexican Man", type = "background" }
+mexican-mans-son = { name = "Mexican Man's Son", type = "background" }
+mikela = { name = "Mikela", type = "background" }
+minister = { name = "Minister", type = "background" }
+miss-trudy = { name = "Miss Trudy", type = "background" }
+moderator = { name = "Moderator", type = "background" }
+molly = { name = "Molly", type = "background" }
+mother = { name = "Mother", type = "background" }
+mr-kapoor = { name = "Kelly's Father", type = "background" }
+mr-omalley = { name = "Mr. O'Malley", type = "background" }
+mr-ramish = { name = "Mr. Ramish", type = "background" }
+mr-romanko = { name = "Mr. Romanko", type = "background" }
+mr-ruger = { name = "Mr. Ruger", type = "background" }
+mr-schofield = { name = "Mr. Schofield", type = "background" }
+mrs-davis = { name = "Mrs. Davis", type = "background" }
+mrs-kapoor = { name = "Kelly's Mom", type = "background" }
+mrs-wallace = { name = "Mrs. Wallace", type = "background" }
+nail-salon-manager = { name = "Nail Salon Manager", type = "background" }
+nail-stylist = { name = "Nail Stylist", type = "background" }
+nana = { name = "Nana", type = "background" }
+narrator = { name = "Narrator", type = "meta" }
+neighbor = { name = "Neighbor", type = "background" }
+new-instant-message = { name = "New Instant Message", type = "meta" }
+night-cleaning-crew = { name = "Night Cleaning Crew", type = "background" }
+nurse = { name = "Nurse", type = "background" }
+off-camera = { name = "Off-camera", type = "meta" }
+office-staff = { name = "Office Staff", type = "background" }
+officer = { name = "Officer", type = "background" }
+officer-foley = { name = "Officer Foley", type = "background" }
+offscreen = { name = "Offscreen", type = "meta" }
+okeefe = { name = "O'Keefe", type = "background" }
+old-lady = { name = "Old Lady", type = "background" }
+old-man = { name = "Old Man", type = "background" }
+old-woman = { name = "Old Woman", type = "background" }
+older-guy = { name = "Older guy", type = "background" }
+older-woman = { name = "Older Woman", type = "background" }
+oscars-friend = { name = "Oscar's Friend", type = "background" }
+other-guy-at-bar = { name = "Other Guy at Bar", type = "background" }
+others = { name = "Others", type = "meta" }
+overhead = { name = "Overhead", type = "meta" }
+pams-dad = { name = "Pam's Dad", type = "background" }
+paramedic = { name = "Paramedic", type = "background" }
+parent-in-audience = { name = "Parent in Audience", type = "background" }
+paris = { name = "Paris", type = "background" }
+park-ranger = { name = "Park Ranger", type = "background" }
+party-announcer = { name = "Party Announcer", type = "background" }
+party-guest = { name = "Party Guest", type = "background" }
+party-guests = { name = "Party guests", type = "background" }
+party-photographer = { name = "Party Photographer", type = "background" }
+party-waiter = { name = "Party Waiter", type = "background" }
+passer-by = { name = "Passer-by", type = "background" }
+pastor = { name = "Pastor", type = "background" }
+patty = { name = "Patty", type = "background" }
+paul = { name = "Paul", type = "background" }
+pediatrician = { name = "Pediatrician", type = "background" }
+penny = { name = "Penny", type = "background" }
+people-in-line = { name = "People in line", type = "background" }
+phil-maguire = { name = "Phil Maguire", type = "background" }
+phone = { name = "Phone", type = "background" }
+phone-salesman = { name = "Phone Salesman", type = "background" }
+photographer = { name = "Photographer", type = "background" }
+pizza-guy = { name = "Pizza guy", type = "background" }
+policeman = { name = "Policeman", type = "background" }
+president = { name = "President", type = "background" }
+pretzel-guy = { name = "Pretzel Guy", type = "background" }
+priest = { name = "Priest", type = "background" }
+prince-family = { name = "Prince family", type = "background" }
+prince-granddaughter = { name = "Prince Granddaughter", type = "background" }
+prince-grandfather = { name = "Prince Grandfather", type = "background" }
+prince-grandmother = { name = "Prince Grandmother", type = "background" }
+prince-son = { name = "Prince Son", type = "background" }
+producer = { name = "Producer", type = "background" }
+production-assistant = { name = "Production Assistant", type = "background" }
+professor = { name = "Professor", type = "background" }
+professor-powell = { name = "Professor Powell", type = "background" }
+promo-announcer = { name = "Promo Announcer", type = "background" }
+promo-voice = { name = "Promo Voice", type = "background" }
+queerenstein-bears = { name = "Queerenstein Bears", type = "background" }
+rachel = { name = "Rachel", type = "background" }
+radio = { name = "Radio", type = "background" }
+rafe = { name = "Rafe", type = "background" }
+rapper = { name = "Rapper", type = "background" }
+realtor = { name = "Realtor", type = "background" }
+receptionist = { name = "Receptionist", type = "background" }
+redheaded-actress = { name = "Redheaded Actress", type = "background" }
+registrar = { name = "Registrar", type = "background" }
+rehab-nurse = { name = "Rehab Nurse", type = "background" }
+reid = { name = "Reid", type = "background" }
+reporter = { name = "Reporter", type = "background" }
+robotic-voice = { name = "Robotic Voice", type = "background" }
+roger = { name = "Roger", type = "background" }
+ronnie = { name = "Ronnie", type = "background" }
+rory = { name = "Rory", type = "background" }
+rose = { name = "Rose", type = "background" }
+ruger-sister = { name = "Ruger Sister", type = "background" }
+sadiq = { name = "Sadiq", type = "background" }
+salesman = { name = "Salesman", type = "background" }
+salesman-kenny = { name = "Kenny", type = "background" }
+salesmen = { name = "Salesmen", type = "background" }
+saleswoman = { name = "Saleswoman", type = "background" }
+sam = { name = "Sam", type = "background" }
+samuel = { name = "Samuel", type = "background" }
+santigold = { name = "Santigold", type = "background" }
+sasha = { name = "Sasha", type = "background" }
+school-official = { name = "School Official", type = "background" }
+secretary = { name = "Secretary", type = "background" }
+security-guard = { name = "Security Guard", type = "background" }
+server = { name = "Server", type = "background" }
+seth-mayers = { name = "Seth Mayers", type = "background" }
+shane = { name = "Shane", type = "background" }
+shareholder = { name = "Shareholder", type = "background" }
+shelby = { name = "Shelby", type = "background" }
+sheriff = { name = "Sheriff", type = "background" }
+shirley = { name = "Shirley", type = "background" }
+soldier = { name = "Soldier", type = "background" }
+someone = { name = "Someone", type = "meta" }
+song = { name = "Song", type = "meta" }
+spanish-teacher = { name = "Spanish Teacher", type = "background" }
+speaker = { name = "Speaker", type = "background" }
+staples-employee = { name = "Staples Employee", type = "background" }
+stephanie = { name = "Stephanie", type = "background" }
+steve = { name = "Steve", type = "background" }
+stewardess = { name = "Stewardess", type = "background" }
+stonewall-host = { name = "Stonewall Host", type = "background" }
+store-employee = { name = "Store Employee", type = "background" }
+stripper = { name = "Stripper", type = "background" }
+stu = { name = "Stu", type = "background" }
+student = { name = "Student", type = "background" }
+students = { name = "Students", type = "background" }
+suit-store-father = { name = "Suit Store Father", type = "background" }
+suit-store-son = { name = "Suit Store Son", type = "background" }
+supervisor = { name = "Supervisor", type = "background" }
+tall-girl = { name = "Tall Girl", type = "background" }
+tattoo-artist = { name = "Tattoo Artist", type = "background" }
+teacher = { name = "Teacher", type = "background" }
+teammates = { name = "Teammates", type = "meta" }
+tech-guy = { name = "Tech Guy", type = "background" }
+ted = { name = "Ted", type = "background" }
+teddy = { name = "Teddy", type = "background" }
+thomas-dean = { name = "Thomas Dean", type = "background" }
+todd = { name = "Todd", type = "background" }
+together = { name = "Together", type = "meta" }
+tom = { name = "Tom", type = "background" }
+travel-agent = { name = "Travel Agent", type = "background" }
+tv = { name = "TV", type = "background" }
+ty = { name = "Ty", type = "background" }
+unknown = { name = "Unknown", type = "meta" }
+usher = { name = "Usher", type = "background" }
+vance-refrigeration-guy = { name = "Vance Refrigeration Guy", type = "background" }
+vance-refrigeration-worker = { name = "Vance Refrigeration Worker", type = "background" }
+vet = { name = "Vet", type = "background" }
+video = { name = "Video", type = "background" }
+video-andy = { name = "Video Andy", type = "background" }
+voice = { name = "Voice", type = "background" }
+voice-on-cd-player = { name = "Voice on CD player", type = "background" }
+voice-on-phone = { name = "Voice On Phone", type = "background" }
+voicemail = { name = "Voicemail", type = "background" }
+wade = { name = "Wade", type = "background" }
+waiter = { name = "Waiter", type = "background" }
+waitress = { name = "Waitress", type = "background" }
+wally-amos = { name = "Wally Amos", type = "background" }
+warehouse-crew = { name = "Warehouse Crew", type = "background" }
+warehouse-guy = { name = "Warehouse Guy", type = "background" }
+warehouse-worker = { name = "Warehouse Worker", type = "background" }
+warren = { name = "Warren", type = "background" }
+wb-jones = { name = "W.B. Jones", type = "background" }
+wendys-phone-operator = { name = "Wendy's Phone Operator", type = "background" }
+weyerhammer-robert = { name = "Robert", type = "background" }
+white = { name = "White", type = "background" }
+william-beesly = { name = "Mr. Beesly", type = "background" }
+william-halpert = { name = "Mr. Halpert", type = "background" }
+window-treatment-guy = { name = "Window Treatment Guy", type = "background" }
+woman = { name = "Woman", type = "background" }
+woman-at-bar = { name = "Woman at Bar", type = "background" }
+woman-from-buffalo = { name = "Woman from Buffalo", type = "background" }
+woman-in-line = { name = "Woman In Line", type = "background" }
+woman-on-mic = { name = "Woman on mic", type = "background" }
+woman-over-speakerphone = { name = "Woman over Speakerphone", type = "background" }
+women = { name = "Women", type = "background" }
+worker = { name = "Worker", type = "background" }
+wrangler = { name = "Wrangler", type = "background" }
+young-man = { name = "Young Man", type = "background" }
+young-michael = { name = "Young Michael", type = "background" }
+younger-guy = { name = "Younger Guy", type = "background" }
+zion = { name = "Zion", type = "background" }

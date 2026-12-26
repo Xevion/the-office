@@ -1,11 +1,11 @@
 {"scene":1}
-{"who":"dwight","say":"The documentary series finished airing ages ago. Why is PBS sending another crew?"}
+{"who":"dwight","mode":"talking-head","say":"The documentary series finished airing ages ago. Why is PBS sending another crew?"}
 {"who":"camera-man","say":"We're getting bonus footage for the DVD."}
-{"who":"dwight","say":"pff, Nobody buys DVDs anymore."}
+{"who":"dwight","mode":"talking-head","say":"pff, Nobody buys DVDs anymore."}
 {"who":"camera-man","say":"It'll be a pledge gift."}
-{"who":"dwight","say":"PBS. The propaganda wing of Bill and Melinda Gates and viewers like you."}
+{"who":"dwight","mode":"talking-head","say":"PBS. The propaganda wing of Bill and Melinda Gates and viewers like you."}
 {"scene":2}
-{"who":"dwight","say":["In the past year, I have consolidated the entire Scranton paper market. We regained the white pages, the school district, Lackawanna county. We supply them all. I'm getting married tomorrow afternoon, and in the morning, there's a mini-reunion. A kind of a \"where are they now\" panel at a local theatre. It'll be nice to see everyone again. ",{"act":"laughs"}," I haven't seen Kevin since we let him go."]}
+{"who":"dwight","mode":"talking-head","say":["In the past year, I have consolidated the entire Scranton paper market. We regained the white pages, the school district, Lackawanna county. We supply them all. I'm getting married tomorrow afternoon, and in the morning, there's a mini-reunion. A kind of a \"where are they now\" panel at a local theatre. It'll be nice to see everyone again. ",{"act":"laughs"}," I haven't seen Kevin since we let him go."]}
 {"scene":3}
 {"who":"dwight","say":[{"act":"mimicking trumpet"}," Today marks several important milestones. Stanley, as you know, is retiring."]}
 {"who":"kevin","say":"Yes! Whoo, whoo, whoo!"}
@@ -29,17 +29,17 @@
 {"who":"kevin","say":"I'm...good."}
 {"who":"pam","say":"Well, Toby will stop it. Anytime anyone's ever been fired, Toby's blocked it, so..."}
 {"who":"toby","say":"Yeah. Yeah, I don't think..."}
-{"who":"dwight","say":["Toby, wait. Wait. Hold that thought. Here's your cake.  ",{"act":"squirts frosting on the top"}," Bye, bye Toby."]}
+{"who":"dwight","say":["Toby, wait. Wait. Hold that thought. Here's your cake. ",{"act":"squirts frosting on the top"}," Bye, bye Toby."]}
 {"who":"kevin","manner":"crying","say":"At least I got chocolate."}
 {"scene":4}
-{"who":"jim","say":"I bike to work now. Saves on gas, cheaper than a vasectomy and, uh, oh, yeah, it's good for the environment too."}
+{"who":"jim","mode":"talking-head","say":"I bike to work now. Saves on gas, cheaper than a vasectomy and, uh, oh, yeah, it's good for the environment too."}
 {"scene":5}
-{"who":"jim","say":"Pam and I are great. She just recently finished her mural for the Irish cultural center."}
+{"who":"jim","mode":"talking-head","say":"Pam and I are great. She just recently finished her mural for the Irish cultural center."}
 {"scene":6}
 {"who":"crowd","say":"Whoo! Yeah"}
 {"who":"jim","say":[{"act":"to Cici"}," Can you clap! Can you clap for mom?"]}
 {"scene":7}
-{"who":"jim","say":"And Dwight is imitating Japanese business practices for reasons he explained to us in Japanese."}
+{"who":"jim","mode":"talking-head","say":"And Dwight is imitating Japanese business practices for reasons he explained to us in Japanese."}
 {"scene":8}
 {"who":"pam","manner":"whispering","say":"Angela, are you ready for the wedding?"}
 {"who":"angela","manner":"whispering","say":["Yes. My heart is so open, I am so at peace. ",{"act":"scoffs"}," Look at Meredith. She's disgusting. Those feet. They're like the paws of an orangutan."]}
@@ -50,10 +50,10 @@
 {"who":"angela","manner":"laughing","say":"To remind you that our wedding's gonna be wonderful."}
 {"who":"dwight","say":"Ah. I know. It just feels so empty with so many of the old gang gone."}
 {"who":"angela","say":"D, it's gonna be perfect. The only people that need to be there are you and me."}
-{"who":"dwight","say":"Oh, and the old man to feed us the cheese that he's been fermenting since the day of my birth.  You keep forgetting about him."}
+{"who":"dwight","say":"Oh, and the old man to feed us the cheese that he's been fermenting since the day of my birth. You keep forgetting about him."}
 {"who":"angela","say":"I don't...I don't know why."}
 {"scene":9}
-{"who":"dwight","say":"I brought in some new faces, and one old. I always like Devon. I hired him back after Creed faked his own death in the baler the day after the doc aired. The only person he fooled was Kevin. Then the police showed up. Turns out, Creed was in the band \"The Grass Roots\" in the 1960's. During that time, the police say he sold drugs and trafficked in endangered species meat and stole weapons-grade LSD from the military."}
+{"who":"dwight","mode":"talking-head","say":"I brought in some new faces, and one old. I always like Devon. I hired him back after Creed faked his own death in the baler the day after the doc aired. The only person he fooled was Kevin. Then the police showed up. Turns out, Creed was in the band \"The Grass Roots\" in the 1960's. During that time, the police say he sold drugs and trafficked in endangered species meat and stole weapons-grade LSD from the military."}
 {"scene":10}
 {"who":"phyllis","say":"Oh, some fudge?"}
 {"who":"malcolm","say":"Oh, thanks. I love your fudge."}
@@ -61,14 +61,14 @@
 {"who":"malcolm","say":"I think I gained a couple of pounds since I got here."}
 {"who":"phyllis","manner":"laughing","say":"Oh, you can afford it."}
 {"scene":11}
-{"who":"phyllis","say":"After 16 years, it's strange sitting across from somebody who isn't Stanley. But...he'll get there."}
+{"who":"phyllis","mode":"talking-head","say":"After 16 years, it's strange sitting across from somebody who isn't Stanley. But...he'll get there."}
 {"scene":12}
-{"who":"jim","say":"Okay, the limo's gonna be here at five.  I need everybody to be ready 'cause I want to pack in a lot."}
+{"who":"jim","say":"Okay, the limo's gonna be here at five. I need everybody to be ready 'cause I want to pack in a lot."}
 {"who":"zeke","say":"Party time! Whorehouse!"}
 {"who":"jim","say":"Uh, no. No whorehouse. This is Dwight's night, okay?"}
 {"who":"zeke","say":"Well, you're the bestisch mensch."}
 {"scene":13}
-{"who":"jim","say":["Dwight has made me his bestisch mensch. Which is Schrute for best man. He's putting himself entirely in my hands tonight. And I know for over 12 years I've done nothing but trick and prank him but tonight...only good surprises. \"Guten Pranken\". ",{"act":"chuckles"}]}
+{"who":"jim","mode":"talking-head","say":["Dwight has made me his bestisch mensch. Which is Schrute for best man. He's putting himself entirely in my hands tonight. And I know for over 12 years I've done nothing but trick and prank him but tonight...only good surprises. \"Guten Pranken\". ",{"act":"chuckles"}]}
 {"scene":14}
 {"who":"dwight","say":"Oh hey, Jim. I forgot to mention. Oftentimes, in Hollywood portrayals of bachelor parties, there are accidental murders. That won't be necessary tonight."}
 {"who":"clark","say":"Great, now we got three hours to fill."}
@@ -76,14 +76,14 @@
 {"who":"dwight","say":"Ever since Angela moved in and Mose had to stop sleeping at the foot of my bed, he's been acting pretty weird about this whole wedding thing."}
 {"who":"jim","say":"Mose has been weird? That's so unlike him."}
 {"scene":15}
-{"who":"andy","say":"Yeah, sure, I'll talk about it. Why not? American's next A Cappella Sensation aired my audition. And when I started sobbing uncontrollably, apparently that struck a chord with quite a lot of people. Not a very compassionate chord. The clip went viral, as they say"}
+{"who":"andy","mode":"talking-head","say":"Yeah, sure, I'll talk about it. Why not? American's next A Cappella Sensation aired my audition. And when I started sobbing uncontrollably, apparently that struck a chord with quite a lot of people. Not a very compassionate chord. The clip went viral, as they say"}
 {"scene":16}
 {"who":"casey","manner":"on computer","say":"You can't just sit here and cry."}
 {"who":"andy","say":"Oh, I can so just sit here and cry!"}
 {"scene":17}
-{"who":"andy","say":"Two million hits in the first week and then the parodies started. One from the Philippines got 12 million hits. And the late night comedy guys had a field day with it."}
+{"who":"andy","mode":"talking-head","say":"Two million hits in the first week and then the parodies started. One from the Philippines got 12 million hits. And the late night comedy guys had a field day with it."}
 {"scene":18}
-{"who":"none","say":[{"act":"SNL Weekend Update"}]}
+{"act":"SNL Weekend Update"}
 {"who":"bill-hader","say":[{"act":"fake crying"}]}
 {"who":"seth-mayers","say":"Oh, Don't. Aw, come on, Baby Wawa. Don't be such a baby."}
 {"who":"bill-hader","say":[{"act":"crying and pouring eye drops in his eyes"}]}
@@ -92,13 +92,13 @@
 {"who":"seth-mayers","say":"It's gonna be all right. For Weekend Update I'm Seth Meyers. That's Baby Wawa. Good night."}
 {"who":"bill-hader","manner":"still crying","say":"Bye!"}
 {"scene":19}
-{"who":"andy","say":["After my clip blew up, I actually got a call from the double rainbow guy and the fat Star Wars kid. Turns out they have a support group. ",{"act":"pause"}," Not really my scene."]}
+{"who":"andy","mode":"talking-head","say":["After my clip blew up, I actually got a call from the double rainbow guy and the fat Star Wars kid. Turns out they have a support group. ",{"act":"pause"}," Not really my scene."]}
 {"scene":20}
 {"who":"oscar","manner":"on the phone","say":"Years ago, the senator promised a left turn lane by the Arby's. So I wanna know where in the name of horsey sauce is it? Well, yeah, you...hold on."}
 {"who":"dakota","say":"Hi. I keep seeing this symbol in the accounts from last year. It's..it's all over the place. I don't know what it means."}
 {"who":"oscar","say":["That's the reason Kevin got fired. It's his magic number. He used to use it to balance his accounts. He used to call it a Keleven. He told Dwight, ",{"act":"imitating Kevin"}," \"A mistake plus Keleven gets you home by seven.\" He was home by 4:45 that day."]}
 {"scene":21}
-{"who":"nellie","say":"Oh, I live in Poland now. The Scranton of the E.U. Thank you for flying me out here for the weekend. I'm looking forward to the reunion panel tomorrow. Can't wait to see everyone. Well, almost everyone."}
+{"who":"nellie","mode":"talking-head","say":"Oh, I live in Poland now. The Scranton of the E.U. Thank you for flying me out here for the weekend. I'm looking forward to the reunion panel tomorrow. Can't wait to see everyone. Well, almost everyone."}
 {"scene":22}
 {"who":"toby","say":["Hello! ",{"act":"laughing"}," Hello!"]}
 {"who":"nellie","say":"Oh."}
@@ -110,7 +110,7 @@
 {"who":"nellie","say":"No. And I thought I unfriended you."}
 {"who":"toby","say":"Anyone can follow a Twitter feed. Wanna share a cab?"}
 {"scene":23}
-{"who":"toby","say":"[alone in cab} After Dwight fired me, I moved to New York to write the great American novel. I have six roommates. Heh. Which are better than friends, you know 'cause they have to give you one month's notice before they leave."}
+{"who":"toby","mode":"talking-head","say":[{"act":"alone in cab"}," After Dwight fired me, I moved to New York to write the great American novel. I have six roommates. Heh. Which are better than friends, you know 'cause they have to give you one month's notice before they leave."]}
 {"scene":24}
 {"who":"andy","say":"Hey-OH!"}
 {"who":"meredith","say":"Andy?"}
@@ -140,7 +140,7 @@
 {"who":"dwight","say":"I thought you guys couldn't come."}
 {"who":"darryl","say":"Yeah, but then they moved the panel to the same weekend and the Doc crew paid to fly us in. It was kismet."}
 {"scene":25}
-{"who":"jim","say":"Kismet? Yeah, right. Pam and I came up with excuses for every other weekend. You remember my two lap band surgeries, right? Neither do I? \"Guten Prank\" number one."}
+{"who":"jim","mode":"talking-head","say":"Kismet? Yeah, right. Pam and I came up with excuses for every other weekend. You remember my two lap band surgeries, right? Neither do I? \"Guten Prank\" number one."}
 {"scene":26}
 {"who":"darryl","say":"You ready for tonight? We gonna tear up the town?"}
 {"who":"dwight","say":"Uh, better ask Jim."}
@@ -162,7 +162,7 @@
 {"who":"andy","say":"Aw!"}
 {"who":"darryl","say":"Woah-Oh! Haven't been in one of these in forever."}
 {"scene":28}
-{"who":"oscar","say":"They wanted me to go to the bachelorette party with the girls. Really? Such a cliché. I'm a man. So I'm going to the bachelor party with the boys. I just have to remember how I acted before I came out."}
+{"who":"oscar","mode":"talking-head","say":"They wanted me to go to the bachelorette party with the girls. Really? Such a cliché. I'm a man. So I'm going to the bachelor party with the boys. I just have to remember how I acted before I came out."}
 {"scene":29}
 {"who":"oscar","say":["WASSUUUUP! ",{"act":"laughing"}]}
 {"scene":30}
@@ -199,14 +199,14 @@
 {"who":"meredith","say":"Whoo-hoo. Let's get this party started!"}
 {"who":"rachel","say":"Where's my angel."}
 {"scene":34}
-{"who":"angela","say":"This is my big sister Rachel."}
-{"who":"rachel","say":"No, this is my big sister Angela."}
-{"who":"angela","say":[{"act":"laughs"}," We're very close. We even have our own special language."]}
+{"who":"angela","mode":"talking-head","say":"This is my big sister Rachel."}
+{"who":"rachel","mode":"talking-head","say":"No, this is my big sister Angela."}
+{"who":"angela","mode":"talking-head","say":[{"act":"laughs"}," We're very close. We even have our own special language."]}
 {"scene":35}
 {"who":"rachel","say":[{"act":"speaks in a special language"}]}
 {"scene":36}
-{"who":"angela","say":"People love it."}
-{"who":"rachel","say":"They do."}
+{"who":"angela","mode":"talking-head","say":"People love it."}
+{"who":"rachel","mode":"talking-head","say":"They do."}
 {"scene":37}
 {"who":"dwight","say":[{"act":"sighs"}," Man, how long have we been sitting here?"]}
 {"who":"stripper","say":"Hi, boys!"}
@@ -215,7 +215,7 @@
 {"who":"dwight","say":"Oh, Thank God. We are famished!"}
 {"who":"stripper","say":"Hey, did somebody order the chef special?"}
 {"who":"darryl","say":"Right there."}
-{"who":"dwight","say":["No, we haven't ordered anything. No one's even taken our drinks. Uh, what is the chef special?  ",{"act":"music plays and stripper starts dancing on Dwight"}]}
+{"who":"dwight","say":["No, we haven't ordered anything. No one's even taken our drinks. Uh, what is the chef special? ",{"act":"music plays and stripper starts dancing on Dwight"}]}
 {"who":"stripper","say":"I bet you boys have a big appetite."}
 {"who":"dwight","say":"Oh, we do. So we'll have an onion loaf for the table, please. And tell us about your heartiest soups."}
 {"who":"stripper","say":"Mm, I know what you want. I know exactly what you want."}
@@ -243,7 +243,7 @@
 {"who":"angela","say":"Okay..."}
 {"who":"pam","say":"Whoo-hoo...go, Meredith's stripper son."}
 {"who":"angela","say":"Rachel, are you all right?"}
-{"who":"rachel","say":"I don't know!  I don't know."}
+{"who":"rachel","say":"I don't know! I don't know."}
 {"who":"angela","say":["Oh geeze. ",{"act":"Jakey starts dancing on Angela"},". Oh, my God!"]}
 {"who":"meredith","say":["Be gentle Jakey. Gentle. One second. Just one second. Look. ",{"act":"pushes Jakey aside and starts dancing on Angela"}]}
 {"who":"angela","say":"Okay, if anything, this is rougher. Stop it Meredith."}
@@ -280,7 +280,7 @@
 {"who":"dwight","say":"Yes, it is! I am here for my bride!"}
 {"who":"mose","say":"Well, first, buy us a drink."}
 {"who":"all","say":"If you want your bride, buy us a drink! If you want your bride, buy us a drink."}
-{"who":"dwight","say":["Very well! Drinks on me! Bartender!  ",{"act":"Kevin turns around"}," Oh."]}
+{"who":"dwight","say":["Very well! Drinks on me! Bartender! ",{"act":"Kevin turns around"}," Oh."]}
 {"who":"kevin","say":"Well, well, well, well, well, well. That's six \"wells.\" Did I get that number right, Dwight?"}
 {"who":"dwight","say":"I heard you bought a bar, Kevin."}
 {"who":"kevin","say":"Yes. I did. This one. Now get out!"}
@@ -293,7 +293,7 @@
 {"who":"kevin","say":"Well, w..."}
 {"who":"dwight","say":"I heard you say \"well\" the first time."}
 {"scene":43}
-{"who":"jim","say":"I know Dwight misses Kevin. I saw him make his portrait out of a Wooly Willy. Tomorrow's his wedding day. You can't be anything but happy on your wedding day."}
+{"who":"jim","mode":"talking-head","say":"I know Dwight misses Kevin. I saw him make his portrait out of a Wooly Willy. Tomorrow's his wedding day. You can't be anything but happy on your wedding day."}
 {"scene":44}
 {"who":"dwight","say":"It was nothing personal. It's just that you were terrible at your job."}
 {"who":"kevin","say":"You're just saying that to make me feel better."}
@@ -321,7 +321,7 @@
 {"who":"erin","say":"How's Florida?"}
 {"who":"stanley","say":"Oh, great."}
 {"scene":49}
-{"who":"stanley","say":"Yes, I'm living in Florida now. Little town called Florida City, just on the edge of the everglades. The man who delivered my divorce papers came by fan boat which was kinda fun. I sit on my porch all day, carving birds."}
+{"who":"stanley","mode":"talking-head","say":"Yes, I'm living in Florida now. Little town called Florida City, just on the edge of the everglades. The man who delivered my divorce papers came by fan boat which was kinda fun. I sit on my porch all day, carving birds."}
 {"scene":50}
 {"who":"jim","say":"Am I the only one that's nervous? How are you doing with this? Should we have bailed?"}
 {"who":"pam","say":"No, no, I'm fine."}
@@ -329,9 +329,9 @@
 {"who":"stanley","say":"I guess this was work being filmed nonstop for nine years."}
 {"who":"andy","say":"I'm sorry guys. This is probably on me. I got hated on pretty hard when that auto-tune went viral."}
 {"scene":51}
-{"who":"none","say":["Just sit here and cry, just sit here and cry! Oh I can so just sit here and cry. You guys are really mean. It can't end like this you know. Slept in my car last night, quit my job. Burned all my bridges. And I did unspeakable things - You're just not good, you're just not good. - Are you insane? - You're just not good, you're just not good. - Chill out! ",{"act":"crying"}," Just sit here and cry..."]}
+{"who":"andy","as":"{andy} in Video","say":["Just sit here and cry, just sit here and cry! Oh I can so just sit here and cry. You guys are really mean. It can't end like this you know. Slept in my car last night, quit my job. Burned all my bridges. And I did unspeakable things - You're just not good, you're just not good. - Are you insane? - You're just not good, you're just not good. - Chill out! ",{"act":"crying"}," Just sit here and cry..."]}
 {"scene":52}
-{"who":"kevin","say":[{"act":"watching at his bar"}," People actually dance to this. It's in my juke box. None of the money goes to Andy though."]}
+{"who":"kevin","mode":"talking-head","say":[{"act":"watching at his bar"}," People actually dance to this. It's in my juke box. None of the money goes to Andy though."]}
 {"scene":53}
 {"who":"kevin","manner":"laughing","say":"Yeah, people hate you."}
 {"who":"andy","say":["I'll go talk to the manager. Maybe we should just go home. ",{"act":"walks down the hall"}]}
@@ -368,7 +368,7 @@
 {"scene":61}
 {"who":"woman","say":"I have a question for Jim and Pam. Everyone watching sees how much you love each other and how you're soul mates. So, Pam, how could you doubt that when Jim moved to Philadelphia?"}
 {"who":"jim","say":"Um, you know what, I actually didn't handle that move, uh, very gracefully. From not communicating to being a little selfish."}
-{"who":"pam","say":"Listen, um... I was scared, you know? I loved what I had, and I didn't want to risk it. And I think that maybe I did doubt him a little too. Which was wrong because he's shown me time and again. But when the documentary started airing, people on the street told me that I had this fairy-tale romance. But there were a lot of times last year where it did not feel like a fairy tale. But then it got deeper, and it got stronger and now it's better than a fairy tale. It's like a long book that you never want to end.  And you're fine with that because you just never, ever wanna leave it."}
+{"who":"pam","say":"Listen, um... I was scared, you know? I loved what I had, and I didn't want to risk it. And I think that maybe I did doubt him a little too. Which was wrong because he's shown me time and again. But when the documentary started airing, people on the street told me that I had this fairy-tale romance. But there were a lot of times last year where it did not feel like a fairy tale. But then it got deeper, and it got stronger and now it's better than a fairy tale. It's like a long book that you never want to end. And you're fine with that because you just never, ever wanna leave it."}
 {"who":"woman","say":"Like Harry Potter."}
 {"who":"pam","say":"Yeah, like Harry Potter."}
 {"scene":62}
@@ -383,7 +383,7 @@
 {"who":"joan","say":"Um...Oh, Erin.."}
 {"who":"erin","say":["Yes? Is there a follow-up question? ",{"act":"realizes"}," Mom? ",{"act":"they hug"}]}
 {"who":"ed-begley","say":["Erin... Same question but about your dad? ",{"act":"they hug"}]}
-{"who":"moderator","say":["Well, this feels like a good place to stop. Let's thank all of our wonderful panelists for being here on this wonderful panel today.  ",{"act":"audience claps"}," Next week at the Scranton Cultural Center don't forget, Irish Step Dancing semifinals. Winning team to Mid-Atlantic. ",{"act":"applause and scattering cheers"}]}
+{"who":"moderator","say":["Well, this feels like a good place to stop. Let's thank all of our wonderful panelists for being here on this wonderful panel today. ",{"act":"audience claps"}," Next week at the Scranton Cultural Center don't forget, Irish Step Dancing semifinals. Winning team to Mid-Atlantic. ",{"act":"applause and scattering cheers"}]}
 {"scene":63}
 {"who":"kevin","say":"Where's the, uh, basket for gifts?"}
 {"who":"usher","say":"Right there, sir."}
@@ -402,14 +402,14 @@
 {"who":"kelly","say":"Whose baby is this? Oh, are, like, a nanny now?"}
 {"who":"ryan","say":"No, this little guy is mine."}
 {"scene":66}
-{"who":"ryan","say":["So I was dating this girl, and one day, she went out to get a new charger for her e-cigarette. Never came back. Oldest story in the book. ",{"act":"baby squeals"}]}
+{"who":"ryan","mode":"talking-head","say":["So I was dating this girl, and one day, she went out to get a new charger for her e-cigarette. Never came back. Oldest story in the book. ",{"act":"baby squeals"}]}
 {"scene":67}
 {"who":"ryan","say":"Say \"hi\", Drake."}
 {"who":"kelly","say":"Drake is your baby's name?"}
 {"who":"ryan","say":"Yeah."}
 {"who":"kelly","say":"That is an amazing name. I'm obsessed with Drake. His last album... it just touched me to pieces."}
 {"who":"ryan","say":"No Kelly, he's no named after a hip-hop artist from 2011. It's Drake, like a mix of Drew and Blake."}
-{"who":"kelly","say":"Cool.  Well, he is so cute. Ravi, check out this cute baby. I'm obsessed with him. Ravi is a pediatrician and some of his patients are total uggos."}
+{"who":"kelly","say":"Cool. Well, he is so cute. Ravi, check out this cute baby. I'm obsessed with him. Ravi is a pediatrician and some of his patients are total uggos."}
 {"who":"ravi","say":"They're called premature, sweetie. It's good to see you again Ryan."}
 {"scene":68}
 {"who":"phyllis","say":"Let me help you us."}
@@ -434,7 +434,7 @@
 {"who":"dwight","say":[{"act":"turns around"}," ",{"act":"whispering"}," Michael. I can't believe you came."]}
 {"who":"michael","say":"That's what she said."}
 {"scene":70}
-{"who":"jim","say":"Best prank ever."}
+{"who":"jim","mode":"talking-head","say":"Best prank ever."}
 {"scene":71}
 {"who":"minister","say":"As it is traditional to the Schrutes, the lovers are standing in their own graves as a reminder that this is the only escape from what they are about to do."}
 {"who":"nellie","to":"joan","say":"See, I get what they are trying to do, but why are the graves so shallow?"}
@@ -446,7 +446,7 @@
 {"who":"kevin","say":"That's not..."}
 {"who":"dwight","say":"Ladies and gentlemen. Thank you so much for coming. Now, please take your hay bales to the reception. They'll be used for seating. Complimentary hay hooks are placed alone the aisles. Just stab 'em on in there."}
 {"scene":74}
-{"who":"none","say":[{"act":"After Dwight and Angela's dance"}]}
+{"act":"After Dwight and Angela's dance"}
 {"who":"dwight","say":"Everybody!"}
 {"scene":75}
 {"who":"jim","say":[{"act":"dancing with Pam. They kiss"}," See, now you don't owe me anything."]}
@@ -463,9 +463,9 @@
 {"who":"ryan","say":"He'll be fine. I let me suck on a strawberry. He's allergic but he'll get over it fast. I had to talk to you."}
 {"who":"kelly","say":["You gave your baby an allergic reaction just to talk to me? ",{"act":"they kiss"}]}
 {"scene":77}
-{"who":"pam","say":"Michael has so many pictures of his kids he had to get two phones with two numbers and he pays two bills."}
+{"who":"pam","mode":"talking-head","say":"Michael has so many pictures of his kids he had to get two phones with two numbers and he pays two bills."}
 {"who":"pam","say":[{"act":"with Michael"}," Oh, my gosh, it's choreographed!"]}
-{"who":"pam","say":"He just so happy to have a family plan."}
+{"who":"pam","mode":"talking-head","say":"He just so happy to have a family plan."}
 {"scene":78}
 {"who":"ed-begley","say":"Where'd you learn to dance like that?"}
 {"who":"erin","say":"I don't know. I've just always been really good at dancing."}
@@ -477,7 +477,7 @@
 {"who":"phyllis","say":[{"act":"dancing with Stanley"}," I missed you."]}
 {"who":"stanley","say":"I missed you too."}
 {"scene":81}
-{"who":"phyllis","say":["Lots of people think that Stanley Hudson's a mean old grump. ",{"act":"laughs"}," But ",{"act":"crying"}," would a grump make this? It's me. It's me."]}
+{"who":"phyllis","mode":"talking-head","say":["Lots of people think that Stanley Hudson's a mean old grump. ",{"act":"laughs"}," But ",{"act":"crying"}," would a grump make this? It's me. It's me."]}
 {"scene":82}
 {"who":"ryan","say":"I love you."}
 {"who":"kelly","manner":"laughing","say":"I love you too."}
@@ -494,9 +494,9 @@
 {"who":"kevin","say":["Hey, this is better. ",{"act":"hands Drake to Nellie"}]}
 {"who":"nellie","say":"Yes. It is. Oh yes it is."}
 {"scene":84}
-{"who":"nellie","say":["If Ryan wants his baby back, please tell him where to fine me. We'll be somewhere in Europe. ",{"act":"looking at Drake"}," Won't we?"]}
+{"who":"nellie","mode":"talking-head","say":["If Ryan wants his baby back, please tell him where to fine me. We'll be somewhere in Europe. ",{"act":"looking at Drake"}," Won't we?"]}
 {"scene":85}
-{"who":"michael","manner":"crying","say":"I feel like all my kids grew up and then they married each other. It's every parent's dream."}
+{"who":"michael","mode":"talking-head","manner":"crying","say":"I feel like all my kids grew up and then they married each other. It's every parent's dream."}
 {"scene":86}
 {"who":"darryl","say":"Thank you go much."}
 {"who":"dwight","say":"Good night."}
@@ -515,10 +515,10 @@
 {"scene":87}
 {"who":"pam","say":"I need to get out of this dress."}
 {"who":"jim","say":"I gotta get out of this dress."}
-{"who":"carrol","say":"Oh, I'm sorry Pam."}
+{"who":"carol","say":"Oh, I'm sorry Pam."}
 {"who":"jim","say":"What's going on?"}
 {"who":"pam","say":[{"act":"sighs"}," ",{"act":"whispering"}," Why are you still here?"]}
-{"who":"carrol","manner":"whispering","say":"I'm so sorry. They were an hour late."}
+{"who":"carol","manner":"whispering","say":"I'm so sorry. They were an hour late."}
 {"who":"jim","say":"No, really, what's going on?"}
 {"who":"pam","say":"Okay, Okay. Um... so... this past year has been really great, and you've been great and I just... I know that you had to make this choice and you had to give something up for me. But I never want you to have to give up anything. I just thought if I could get us an offer then there wouldn't be anything standing in our way and I could come to you with this big Jim gesture... and show you all at once just how much I love you and how much I really do believe in your future."}
 {"who":"jim","say":"Sorry, how long have you been showing the house?"}
@@ -568,9 +568,9 @@
 {"scene":95}
 {"who":"pam","say":[{"act":"answering the phone"}," Dunder Mifflin, This is Pam. Oh, I'm sorry. Jim Halpert doesn't work here anymore."]}
 {"scene":96}
-{"who":"pam","say":"I didn't watch the whole documentary. After a few episodes, it was too painful. I kept wanting to scream at Pam. It took me so long to do so many important things. It's just hard to accept that I spent so many years being less happy than I could have been. Jim was 5 feet from my desk and it took me four years to get to him. It'd be great if people saw this documentary and learned from my mistakes. Not that I'm a tragic person. I'm really happy now. But...it would just...just make my heart soar if someone out there saw this and she said to herself \"be strong, trust yourself, love yourself. Conquer your fears. Just go after what you want and act fast, because life just isn't that long.\""}
+{"who":"pam","mode":"talking-head","say":"I didn't watch the whole documentary. After a few episodes, it was too painful. I kept wanting to scream at Pam. It took me so long to do so many important things. It's just hard to accept that I spent so many years being less happy than I could have been. Jim was 5 feet from my desk and it took me four years to get to him. It'd be great if people saw this documentary and learned from my mistakes. Not that I'm a tragic person. I'm really happy now. But...it would just...just make my heart soar if someone out there saw this and she said to herself \"be strong, trust yourself, love yourself. Conquer your fears. Just go after what you want and act fast, because life just isn't that long.\""}
 {"scene":97}
-{"who":"kevin","say":"If there is one thing that I have learned through this whole experience, it's that if you film anybody long enough, they're going to do something stupid. It's only human natural."}
+{"who":"kevin","mode":"talking-head","say":"If there is one thing that I have learned through this whole experience, it's that if you film anybody long enough, they're going to do something stupid. It's only human natural."}
 {"scene":98}
 {"who":"dwight","say":"Hey guys."}
 {"who":"angela","say":"Hi."}
@@ -595,22 +595,22 @@
 {"who":"dwight","say":"Woah. Right. For what, the art? The music? The incredible nightlife? No thank you. But if you're ever in the area, you'll always have a place to stay...in my barn."}
 {"who":"jim","say":"There it is."}
 {"scene":101}
-{"who":"dwight","say":"Do I get along with my co-workers? Well, first of all, I don't have co-workers anymore, I have subordinates. So... have I gotten along with my subordinates? Let's see. My supplier relations rep, Meredith Palmer, is the only person I know who knows how to properly head bang to Motorhead. Oscar Martinez, my accountant, is now godfather to my son. Angela Schrute, my former accountant is now my wife. My top salesman, Jim Halpert was best man at my wedding and office administrator Pamela Beesley Halpert is my best friend. So...yes. I'd say I have gotten along with my subordinates."}
+{"who":"dwight","mode":"talking-head","say":"Do I get along with my co-workers? Well, first of all, I don't have co-workers anymore, I have subordinates. So... have I gotten along with my subordinates? Let's see. My supplier relations rep, Meredith Palmer, is the only person I know who knows how to properly head bang to Motorhead. Oscar Martinez, my accountant, is now godfather to my son. Angela Schrute, my former accountant is now my wife. My top salesman, Jim Halpert was best man at my wedding and office administrator Pamela Beesley Halpert is my best friend. So...yes. I'd say I have gotten along with my subordinates."}
 {"scene":102}
 {"who":"andy","manner":"on computer","say":["You might feel sorry for me but I actually feel sorry for you. Because you're about to leave Cornell. So say it with me: ",{"act":"all"},": Oh, I can so just sit here and cry."]}
 {"who":"kevin","say":"Oh, Yes!"}
 {"who":"darryl","say":"You did good. Real good."}
 {"who":"andy","say":"Thanks Dad...Darryl."}
 {"scene":103}
-{"who":"andy","say":["I spent so much of my time here at Dunder Mifflin thinking about my old pals, my college a cappella group. The weird thing is now, I'm exactly where I wanna be. I got my dream job at Cornell and I'm still just thinking about my old pals. Only now they're the ones I made here. I wish there was a way to know you're in the good old days before you've actually left them. ",{"act":"pause"}," Someone should write a song about that."]}
+{"who":"andy","mode":"talking-head","say":["I spent so much of my time here at Dunder Mifflin thinking about my old pals, my college a cappella group. The weird thing is now, I'm exactly where I wanna be. I got my dream job at Cornell and I'm still just thinking about my old pals. Only now they're the ones I made here. I wish there was a way to know you're in the good old days before you've actually left them. ",{"act":"pause"}," Someone should write a song about that."]}
 {"scene":104}
-{"who":"oscar","say":"You take something ordinary, like a piece of paper. It's not much. But if you see it in the right way...And that's what you did with this documentary. But seriously, you made a nine-year documentary and you couldn't once show me doing my origami."}
+{"who":"oscar","mode":"talking-head","say":"You take something ordinary, like a piece of paper. It's not much. But if you see it in the right way...And that's what you did with this documentary. But seriously, you made a nine-year documentary and you couldn't once show me doing my origami."}
 {"scene":105}
 {"who":"creed","say":[{"act":"walking out of the bathroom discovered by all"}," Uh..ohh!"]}
 {"scene":106}
 {"who":"creed","say":[{"act":"playing guitar and singing"}," I saw a friend today. It had been a while. And we forgot each others names. But it didn't matter. 'Cause deep inside the feeling still remained the same..."]}
 {"scene":107}
-{"who":"jim","say":"Imagine going back and watching a tape of your life. You could see yourself change and make mistakes...and grow up. You could watch yourself fall in love, watch yourself become a husband, become a father. You guys gave that to me. And that's...an amazing gift."}
+{"who":"jim","mode":"talking-head","say":"Imagine going back and watching a tape of your life. You could see yourself change and make mistakes...and grow up. You could watch yourself fall in love, watch yourself become a husband, become a father. You guys gave that to me. And that's...an amazing gift."}
 {"scene":108}
 {"who":"phyllis","say":"Hey, Jim, remember flonkerton when you did Office Olympics? It was awesome."}
 {"who":"jim","say":"Thanks Phyl."}
@@ -627,16 +627,16 @@
 {"scene":110}
 {"who":"creed","say":[{"act":"still playing and singing"}," And all the faces that I know have that same familiar glow. I think I must have known them somewhere once before."]}
 {"scene":111}
-{"who":"erin","say":"How did you do it? How did you capture what it was really like? How we felt and how made each other laugh and how we got through the day? How did you do it? Also, how do cameras work?"}
+{"who":"erin","mode":"talking-head","say":"How did you do it? How did you capture what it was really like? How we felt and how made each other laugh and how we got through the day? How did you do it? Also, how do cameras work?"}
 {"scene":112}
-{"who":"darryl","say":"Everyday when I came into work, all I wanted to do was leave. So why in the world does it feel so hard to leave right now?"}
+{"who":"darryl","mode":"talking-head","say":"Everyday when I came into work, all I wanted to do was leave. So why in the world does it feel so hard to leave right now?"}
 {"scene":113}
-{"who":"creed","say":["It all seems so very arbitrary. I applied for a job at this company because they were hiring. I took a desk at the back because it was empty. But...",{"act":"chuckles"}," no matter how you get there or where you end up, human beings have this miraculous gift to make that place home. ",{"act":"standing with two cops"}," Let's do this."]}
+{"who":"creed","mode":"talking-head","say":["It all seems so very arbitrary. I applied for a job at this company because they were hiring. I took a desk at the back because it was empty. But...",{"act":"chuckles"}," no matter how you get there or where you end up, human beings have this miraculous gift to make that place home. ",{"act":"standing with two cops"}," Let's do this."]}
 {"scene":114}
-{"who":"meredith","say":"I just feel lucky that I got a chance to share my crummy story with anyone out there who thinks they're the only one to take a dump in a paper shredder. You're not alone sister. Let's get a beer sometime."}
+{"who":"meredith","mode":"talking-head","say":"I just feel lucky that I got a chance to share my crummy story with anyone out there who thinks they're the only one to take a dump in a paper shredder. You're not alone sister. Let's get a beer sometime."}
 {"scene":115}
-{"who":"phyllis","say":"I'm happy that this was all filmed so I can remember everyone and what we did. I worked for a paper company all these years and I never wrote anything down."}
+{"who":"phyllis","mode":"talking-head","say":"I'm happy that this was all filmed so I can remember everyone and what we did. I worked for a paper company all these years and I never wrote anything down."}
 {"scene":116}
-{"who":"jim","say":"I sold paper at this company for 12 years. My job was to speak to clients on the phone about quantities and types of copier paper. Even if I didn't love every minute of it, everything I have, I owe to this job. This stupid...wonderful...boring...amazing job."}
+{"who":"jim","mode":"talking-head","say":"I sold paper at this company for 12 years. My job was to speak to clients on the phone about quantities and types of copier paper. Even if I didn't love every minute of it, everything I have, I owe to this job. This stupid...wonderful...boring...amazing job."}
 {"scene":117}
-{"who":"pam","say":"I thought it was weird when you picked us to make a documentary. But all in all...I think an ordinary paper company like Dunder Mifflin was a great subject for a documentary. There's a lot of beauty in ordinary things. Isn't that kind of the point?"}
+{"who":"pam","mode":"talking-head","say":"I thought it was weird when you picked us to make a documentary. But all in all...I think an ordinary paper company like Dunder Mifflin was a great subject for a documentary. There's a lot of beauty in ordinary things. Isn't that kind of the point?"}

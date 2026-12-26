@@ -3,7 +3,7 @@
 {"who":"toby","say":["Well the \"fun\" is in it. ",{"act":"conference room group chimes agreement."}]}
 {"who":"michael","say":"Get out."}
 {"who":"toby","say":[{"act":"halfway out"}," Yeah, I know."]}
-{"who":"michael","say":"Yes. So, it all starts with a handshake.  But you can't just go right to the selling, you need \"small talk.\"  What topics can you use for small talk?"}
+{"who":"michael","say":"Yes. So, it all starts with a handshake. But you can't just go right to the selling, you need \"small talk.\" What topics can you use for small talk?"}
 {"who":"andy","say":"Golf."}
 {"who":"michael","say":"Mmhm."}
 {"who":"andy","say":"Stock market."}
@@ -40,13 +40,13 @@
 {"who":"grotti","say":"None greater perhaps, than your need to be sure, that your small or large business is secure in the event of a covered loss."}
 {"who":"michael","say":"Okay."}
 {"scene":5}
-{"who":"michael","say":"There is nothing more insulting to a great salesman, than having to listen to a bad salesman. It's like a great basketball player having to listen to a bad basketball player."}
+{"who":"michael","mode":"talking-head","say":"There is nothing more insulting to a great salesman, than having to listen to a bad salesman. It's like a great basketball player having to listen to a bad basketball player."}
 {"scene":6}
-{"who":"kevin","say":"Jim's gone on his honeymoon. So I started borrowing his office to fart in. Then one day I came in and I just stayed. Cause this place is awesome. It feels like home now. Even better than my home. My home sucks."}
+{"who":"kevin","mode":"talking-head","say":"Jim's gone on his honeymoon. So I started borrowing his office to fart in. Then one day I came in and I just stayed. Cause this place is awesome. It feels like home now. Even better than my home. My home sucks."}
 {"scene":7}
 {"who":"andy","say":"What do you think?"}
 {"who":"dwight","say":"I think you're right. It definitely looks suspicious. And his southern Italian heritage raises some flags."}
-{"who":"grotti","say":"God forbid you...  should have a fire in the warehouse."}
+{"who":"grotti","say":"God forbid you... should have a fire in the warehouse."}
 {"who":"michael","say":"Oh yup. Yeah, definitely. All that paper burning up."}
 {"who":"grotti","say":"Yeah, and a truck, goes off the side of the road, there's injury."}
 {"who":"michael","say":"Mmhm, I hear you. The truck."}
@@ -74,14 +74,14 @@
 {"who":"michael","say":"I think, he just seemed like he was just trying to sell me insurance."}
 {"who":"andy","say":"Yeah, buy my insurance or I'll burn your warehouse down!"}
 {"who":"dwight","say":"Exactly."}
-{"who":"michael","say":"He did talk about a fire in the warehouse...  and he also vaguely threatened me with testicular cancer."}
+{"who":"michael","say":"He did talk about a fire in the warehouse... and he also vaguely threatened me with testicular cancer."}
 {"who":"oscar","say":["Uhh. All right, who else is here? ",{"act":"looks around"}]}
 {"scene":9}
-{"who":"oscar","say":"Pam and Jim are on their honeymoon. So there's not the usual balance between \"sane and others.\" Toby has mentally checked out since June. It's a very dangerous time. The \"coalition for reason\" is extremely weak."}
+{"who":"oscar","mode":"talking-head","say":"Pam and Jim are on their honeymoon. So there's not the usual balance between \"sane and others.\" Toby has mentally checked out since June. It's a very dangerous time. The \"coalition for reason\" is extremely weak."}
 {"scene":10}
-{"who":"toby","say":["Oscar says I checked out huh?  Huh. ",{"act":"nods head"}]}
+{"who":"toby","mode":"talking-head","say":["Oscar says I checked out huh? Huh. ",{"act":"nods head"}]}
 {"scene":11}
-{"who":"michael","say":[{"act":"over chatter"}," Hey, hey hey, calm down. Calm down. Calm down.  Ryan, you lived in New York, what do you think?"]}
+{"who":"michael","say":[{"act":"over chatter"}," Hey, hey hey, calm down. Calm down. Calm down. Ryan, you lived in New York, what do you think?"]}
 {"who":"ryan","say":"Well first of all, there is no such thing as 'The Mafia.'"}
 {"who":"michael","say":"Okay."}
 {"who":"ryan","say":"What you have are specific families. What's the guy's last name?"}
@@ -96,14 +96,14 @@
 {"who":"dwight","say":"No I disagree. \"R\" is among the most menacing of sounds. That's why they call it \"murder.\" And not \"muck-duck.\""}
 {"who":"michael","say":"Okay too many different words coming at me from too many different sentences."}
 {"who":"dwight","say":"Lock your door!"}
-{"who":"michael","say":["I'm not gonna lock my door.  ",{"act":"door closes. Then clicks locked"}]}
+{"who":"michael","say":["I'm not gonna lock my door. ",{"act":"door closes. Then clicks locked"}]}
 {"scene":12}
 {"who":"jim","say":"Hello?"}
 {"who":"oscar","say":"Jim? It's Oscar. I'm so sorry to be calling you on your honeymoon."}
 {"who":"jim","say":"Oscar! Uh, what is going on?"}
 {"who":"oscar","say":"It's Michael, he thinks he's being shaken down by the mob. I don't know how you usually handle this."}
 {"who":"jim","say":"Look, We're in Puerto Rico, so-"}
-{"who":"pam","say":"Hey Oscar.  It's Pam. Hey. We're on our honeymoon."}
+{"who":"pam","say":"Hey Oscar. It's Pam. Hey. We're on our honeymoon."}
 {"who":"oscar","say":"Pam, I'm sorry-"}
 {"who":"pam","say":"Unless someone very close to us is in immediate physical danger, you should not be calling us."}
 {"who":"oscar","say":["You're right. You're right. ",{"act":"Pam hangs up"}," Oh, okay bye."]}
@@ -141,7 +141,8 @@
 {"who":"michael","say":"Hold on, hold on! Just-"}
 {"who":"andy","say":"No, no, no. My plan is out! We do this the hard way."}
 {"who":"michael","say":"All right. I will meet with him, but I'm not going alone."}
-{"who":"andy","say":["Well you're gonna have to. ",{"act":"overlaps"}," Dwight:"]}
+{"who":"andy","say":["Well you're gonna have to. ",{"act":"overlaps"}," Dwight: We'll be right beside you."]}
+{"who":"andy","say":"What?"}
 {"scene":14}
 {"who":"michael","say":[{"act":"Andy dressed as a mechanic, Cornell hat on"}," What are you wearing? Who's Pat?"]}
 {"who":"andy","say":"Well if I'm gonna back you up, I need a weapon without drawing suspicion, and I have to justify it somehow so, I'm a mechanic with a tire thing."}
@@ -184,7 +185,7 @@
 {"who":"credit-card-rep","say":"Well Mr. Halpert. You're obviously not in San Juan Puerto Rico."}
 {"who":"kevin","say":"Wait a minute. Yes I am."}
 {"who":"credit-card-rep","say":"I'm going to go ahead and put a hold on your card."}
-{"who":"kevin","say":"No. That...  I, I think that we should let the criminal use the card a little longer."}
+{"who":"kevin","say":"No. That... I, I think that we should let the criminal use the card a little longer."}
 {"who":"credit-card-rep","say":"Very funny sir. We'll get a new card out to you right away."}
 {"who":"kevin","say":"No-"}
 {"who":"credit-card-rep","say":"Have a nice day, and thank you!"}
@@ -218,7 +219,7 @@
 {"who":"oscar","say":"This constitutes identity fraud."}
 {"who":"kevin","say":"Oh God. I wouldn't last in jail Oscar. I'm not like you."}
 {"who":"oscar","say":"What's that supposed to mean?"}
-{"who":"kevin","say":"Oh you don't know about jail?  Oh you would love jail."}
+{"who":"kevin","say":"Oh you don't know about jail? Oh you would love jail."}
 {"who":"oscar","say":"Why would I love jail?"}
 {"who":"kevin","say":"Because... You would love it."}
 {"scene":20}
@@ -231,7 +232,7 @@
 {"who":"woman","say":"My battery is dead, I've got my kid, can you please help?"}
 {"who":"andy","say":"Yes I can."}
 {"who":"michael","say":"No, no no, no. Come on. I'm sorry, we're having our salad."}
-{"who":"grotti","say":"Come on! Lady in distress?  Go! Go!"}
+{"who":"grotti","say":"Come on! Lady in distress? Go! Go!"}
 {"who":"andy","say":"Okay!"}
 {"who":"woman","say":"Thank you so much, I really appreciate it."}
 {"who":"michael","say":"Hey, do you need any help?"}
@@ -248,11 +249,11 @@
 {"scene":21}
 {"who":"andy","say":"Black goes on the red. With the... If we... Positive... Mo- it being a motor drive, it's probably down."}
 {"who":"kid","say":"He seems bad at this."}
-{"who":"andy","say":["You want to do this junior? I didn't think so. Sorry. It's kind of a long day at the... mechanic store. ",{"act":"Andy places connections wrong, smoke and explosion set off"}," Aaaah!  You got a leaky spark tube."]}
+{"who":"andy","say":["You want to do this junior? I didn't think so. Sorry. It's kind of a long day at the... mechanic store. ",{"act":"Andy places connections wrong, smoke and explosion set off"}," Aaaah! You got a leaky spark tube."]}
 {"who":"woman","say":"What?!?"}
 {"who":"andy","say":["So your car's totaled. Uh, you're just gonna want to get a refund on that. Or my guy could do it. He's great. But uh, I can't do that for you. I work exclusively on motorcycles. ",{"act":"Andy walks away, woman is exasperated"}]}
 {"scene":22}
-{"who":"grotti","say":["Now if you could just sign this letter of intent, I'll bring this back to my boss, and we can get this in motion. ",{"act":"Andy clears throat loudly"},"  You okay, Pat?"]}
+{"who":"grotti","say":["Now if you could just sign this letter of intent, I'll bring this back to my boss, and we can get this in motion. ",{"act":"Andy clears throat loudly"}," You okay, Pat?"]}
 {"who":"andy","say":"Yeah. Just thinking about how, uh, I had this car, this Italian car, and I was driving it, and it kept telling me how much it needed oil, but I wouldn't give it any oil. And then, one day it exploded and it killed everyone and that's what I'm afraid of."}
 {"who":"grotti","say":"Aren't you a mechanic? Why wouldn't you put oil in the car?"}
 {"who":"andy","say":"It was before, my tech- my technical training."}
@@ -286,27 +287,27 @@
 {"who":"michael","say":"Yeah, I know and you usually can get out of stuff like this, so I'm turning to you my friend."}
 {"who":"jim","say":"I'm gonna help you through it all right?"}
 {"who":"michael","say":"Okay!"}
-{"who":"jim","say":["All you're gonna need to ",{"act":"faking a bad connection"}," and-  it- and then go to-"]}
+{"who":"jim","say":["All you're gonna need to ",{"act":"faking a bad connection"}," and- it- and then go to-"]}
 {"who":"michael","say":"Jim? Are you?"}
 {"who":"jim","say":"And then you'll be saved."}
 {"who":"michael","say":"What? Wait, I didn't hear a thing you just said."}
 {"who":"jim","say":["Just ",{"act":"drops"}," and then you'll be saved."]}
 {"who":"michael","say":"No! God! I missed, I missed the important part again!"}
 {"who":"jim","say":"A- ah-"}
-{"who":"michael","say":"No!  Oh my God!"}
+{"who":"michael","say":"No! Oh my God!"}
 {"who":"jim","say":"And you'll be saved."}
 {"who":"michael","say":"No, Jim please, repeat what you're saying! I can't understand you!"}
-{"who":"jim","say":["I ",{"act":"drops out"}," at the Bermuda Triangle. An-  M-  please don't call again."]}
+{"who":"jim","say":["I ",{"act":"drops out"}," at the Bermuda Triangle. An- M- please don't call again."]}
 {"who":"michael","say":["Jim?!? ",{"act":"dial tone"}," Oh my God."]}
 {"scene":25}
 {"who":"michael","say":"Hey uh, question for you. I recently purchased some insurance that I can't afford given my present salary. Is there anything accounting-wise I can do to sort of make it all go away?"}
 {"who":"oscar","say":"Accounting-wise, no. But phone-wise, just call up and cancel it."}
 {"who":"michael","say":"Oh no. Um. What about this Cash For Clunkers thing?"}
-{"who":"oscar","say":"Just- no.  No."}
+{"who":"oscar","say":"Just- no. No."}
 {"who":"michael","say":"All right. Well, it was a thought. Thanks."}
 {"scene":26}
 {"who":"dwight","say":"We have let Michael down, and it's 85 percent your fault."}
-{"who":"andy","say":"He's alive.  So you're welcome."}
+{"who":"andy","say":"He's alive. So you're welcome."}
 {"who":"dwight","say":"Not on the inside he's not. Look at his life! Broke! Living in fear! No friends, dead end job."}
 {"who":"andy","say":"Yeah, some of that existed before."}
 {"who":"dwight","say":"Not the living in fear, that's new."}
@@ -319,11 +320,11 @@
 {"who":"andy","say":"That we surgically remove the fear center from Michael's brain?"}
 {"who":"dwight","say":"What is wrong with you? I am talking about convincing Michael that the guy's not mafia!"}
 {"who":"andy","say":"That seems a little far-fetched."}
-{"who":"dwight","say":"Well more far-fetched than a mobster walking into a paper company for a low-level shakedown?  And that happened."}
+{"who":"dwight","say":"Well more far-fetched than a mobster walking into a paper company for a low-level shakedown? And that happened."}
 {"scene":27}
 {"who":"dwight","say":"Michael. Incredible news. Grotti is clean."}
 {"who":"michael","say":"No. He's not. He's just good. Nothing sticks to him. You still don't understand how this works."}
-{"who":"andy","say":"No, Michael. What we're trying to say is, we made a mistake assuming he was mafia. I have a buddy who's a Fed, and we did a background check on the guy.  His background is perfectly clean."}
+{"who":"andy","say":"No, Michael. What we're trying to say is, we made a mistake assuming he was mafia. I have a buddy who's a Fed, and we did a background check on the guy. His background is perfectly clean."}
 {"who":"dwight","say":"It's true, he's clean. I have a couple of friends still on the force. Checked with them. Ran his Fed friend up the flagpole to make sure he wasn't on the take. Turns out he's a totally lovely guy. Sweetest guy on the force really."}
 {"who":"andy","say":"Class act. Boy scout."}
 {"who":"michael","say":"But Grotti acts like he's mafia though."}
@@ -331,7 +332,7 @@
 {"who":"dwight","say":"And he made us all look like chumps!"}
 {"who":"michael","say":[{"act":"grunts"}]}
 {"scene":28}
-{"who":"michael","say":"If there is one thing I hate more than the mafia it is a liar. I wish the mafia would go out and kill all the liars. Bury them in my yard. And I wouldn't tell the cops a thing. Not that I would be lying per se. But I would just get really quiet, all of a sudden."}
+{"who":"michael","mode":"talking-head","say":"If there is one thing I hate more than the mafia it is a liar. I wish the mafia would go out and kill all the liars. Bury them in my yard. And I wouldn't tell the cops a thing. Not that I would be lying per se. But I would just get really quiet, all of a sudden."}
 {"scene":29}
 {"who":"grotti","say":"This is Grotti."}
 {"who":"michael","say":"This is Scott."}
@@ -372,9 +373,9 @@
 {"who":"erin","say":"Okay."}
 {"who":"michael","say":"Large. If it's a medium I send it back. If it's an extra large I send it back."}
 {"who":"erin","say":"How do you return coffee?"}
-{"who":"michael","say":"Go.  Any questions?"}
+{"who":"michael","say":"Go. Any questions?"}
 {"scene":31}
-{"who":"pam","manner":"on phone","say":"Are you kidding me?"}
+{"who":"pam","manner":"on the phone","say":"Are you kidding me?"}
 {"who":"kevin","say":"Hi Pam, is Jim there?"}
 {"who":"pam","say":"Listen our credit card has been cancelled and we have to deal with that, and I really can't handle the fact that you're calling us here!"}
 {"who":"kevin","say":"Okay, that sounds good. Um, I'll let you go, just -tell Jim, that I said hi."}

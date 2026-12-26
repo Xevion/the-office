@@ -10,7 +10,7 @@
 {"who":"michael","say":"And classy, yeah."}
 {"who":"dwight","say":"Michael, you're just agreeing with him because he's wearing a tux. Don't you see what he's doing here?"}
 {"scene":2}
-{"who":"jim","say":"Last week, Dwight sent out a memo about the dress code. So, this is me showing him that I'm taking it very seriously."}
+{"who":"jim","mode":"talking-head","say":"Last week, Dwight sent out a memo about the dress code. So, this is me showing him that I'm taking it very seriously."}
 {"scene":3}
 {"who":"dwight","say":["Oh, here's one: a string quartet, playing classy-cal music. ",{"act":"Jim grimaces"}]}
 {"who":"michael","say":[{"act":"watches Jim grimace, copies him"}," You know, that's good but it's not classy. I-I need something classy like the opening of a car dealership."]}
@@ -58,7 +58,7 @@
 {"who":"michael","say":"Took me all night."}
 {"who":"pam","say":"This is what you did last night?"}
 {"scene":7}
-{"who":"michael","say":["I met this guy at corporate last week and we were just digging each other's vibe. I was totally grooving on him and vice-versa. And besides, the last two people to have his job were Jan and Ryan. The former was my lover, and the latter my best friend. So, who knows? I do. ",{"act":"in British cockney accent"}," It's gonna be mental! It's going to be mental."]}
+{"who":"michael","mode":"talking-head","say":["I met this guy at corporate last week and we were just digging each other's vibe. I was totally grooving on him and vice-versa. And besides, the last two people to have his job were Jan and Ryan. The former was my lover, and the latter my best friend. So, who knows? I do. ",{"act":"in British cockney accent"}," It's gonna be mental! It's going to be mental."]}
 {"scene":8}
 {"who":"kelly","say":"My god, he's like a black George Clooney."}
 {"who":"angela","say":"Really? I don't see it. I mean, he's ok, he's not unattractive, it's. . ."}
@@ -71,9 +71,9 @@
 {"who":"charles","say":"Your name is Jim?"}
 {"who":"jim","say":["Jim Halpert, yep. So, um, just going to let you get back to it... ",{"act":"being pulled away by Pam"}]}
 {"scene":10}
-{"who":"pam","say":"He just had to wear his tux today."}
-{"who":"jim","say":"I thought it'd be funny."}
-{"who":"pam","say":"Took him 40 minutes to get ready."}
+{"who":"pam","mode":"talking-head","say":"He just had to wear his tux today."}
+{"who":"jim","mode":"talking-head","say":"I thought it'd be funny."}
+{"who":"pam","mode":"talking-head","say":"Took him 40 minutes to get ready."}
 {"scene":11}
 {"who":"michael","say":"All right, let me introduce you to some of the troops. Accounting, front and center. Come on up here. I'd like you to meet somebody. This is the accounting department."}
 {"who":"charles","say":"Hey, I come from accounting, too."}
@@ -119,7 +119,7 @@
 {"who":"michael","say":"Oh no, no, no. You don't have to do that. I've got this covered. This was just a meet-and-greet."}
 {"who":"charles","say":"No, it's a little bit more than that. I'm going to set up in here, ok?"}
 {"scene":12}
-{"who":"michael","say":"I am thrilled that the new boss has taken such an active interest in all of the responsibilities that I'm supposed to have. Thrilled."}
+{"who":"michael","mode":"talking-head","say":"I am thrilled that the new boss has taken such an active interest in all of the responsibilities that I'm supposed to have. Thrilled."}
 {"scene":13}
 {"who":"michael","manner":"on speakerphone","say":"David, it was my understanding that I was not going to be managed."}
 {"who":"david-wallace","say":"What gave you that idea?"}
@@ -156,7 +156,7 @@
 {"who":"michael","say":"Whatever David wants."}
 {"who":"charles","say":"Ok."}
 {"scene":15}
-{"who":"michael","manner":"on phone","say":"Michael Scott calling for David. Well, just tell him to call me ASAP as possible. Thanks."}
+{"who":"michael","manner":"on the phone","say":"Michael Scott calling for David. Well, just tell him to call me ASAP as possible. Thanks."}
 {"who":"dwight","say":["Oh, Michael, come on, no. You have to charm 'em. ",{"act":"calls back on speakerphone"}]}
 {"who":"stephanie","say":"David Wallace's office."}
 {"who":"dwight","say":"Hey there, gorgeous. How you doing today?"}
@@ -170,7 +170,7 @@
 {"who":"stephanie","say":"Michael..."}
 {"who":"michael","say":"And I really really need to talk to David."}
 {"who":"stephanie","say":"Please hold."}
-{"who":"charles","manner":"on cell phone","say":"Charles Miner. Hello? Hello, who is this? Who is this?"}
+{"who":"charles","manner":"on the phone","say":"Charles Miner. Hello? Hello, who is this? Who is this?"}
 {"who":"michael","say":["I was never given a name. ",{"act":"hangs up, he and Dwight sigh in relief"}]}
 {"scene":16}
 {"who":"pam","say":[{"act":"to delivery men"}," Uh, hi, can I help you? I don't think anyone here-"]}
@@ -187,7 +187,7 @@
 {"who":"michael","say":"For breakfast. Except Charles. You say no more parties, and then you spend all of this money on lunch, I think it's a little hypercritical."}
 {"who":"charles","say":"I do this for every branch I go to. If you do not like it, then I think there are some bagels left over from this morning."}
 {"scene":17}
-{"who":"michael","manner":"on phone","say":"Damn it, Stephanie, put me through to him. Is that him in the background? David? David! David, pick up the phone!"}
+{"who":"michael","manner":"on the phone","say":"Damn it, Stephanie, put me through to him. Is that him in the background? David? David! David, pick up the phone!"}
 {"scene":18}
 {"who":"kelly","say":"Should I seduce him?"}
 {"who":"angela","say":["No. No one wants to see that. ",{"act":"both smile at David"}]}
@@ -214,7 +214,7 @@
 {"who":"michael","say":"How old are you?"}
 {"who":"pam","say":"Oh no."}
 {"scene":20}
-{"who":"pam","say":"I can tell Michael's mood by which comedy routine he chooses to do, the more infantile, the more upset he is. And he just skipped the Ace Ventura talking butt thing. He never skips it. This is bad."}
+{"who":"pam","mode":"talking-head","say":"I can tell Michael's mood by which comedy routine he chooses to do, the more infantile, the more upset he is. And he just skipped the Ace Ventura talking butt thing. He never skips it. This is bad."}
 {"scene":21}
 {"who":"charles","say":"Five years old?"}
 {"who":"michael","say":"Five years old?"}
@@ -301,11 +301,11 @@
 {"who":"angela","say":"It was very nice meeting you, Charles Miner."}
 {"who":"jim","say":["See ya. See ya. ",{"act":"Charles leaves"}," Bye!"]}
 {"scene":30}
-{"who":"jim","say":"And for my next trick, I will make my career disappear."}
+{"who":"jim","mode":"talking-head","say":"And for my next trick, I will make my career disappear."}
 {"scene":31}
-{"who":"kelly","say":"I could see our kids facing obstacles being half-Black and half-Indian, but it's so worth it, you guys."}
+{"who":"kelly","mode":"talking-head","say":"I could see our kids facing obstacles being half-Black and half-Indian, but it's so worth it, you guys."}
 {"who":"phyllis","say":"It's just me here."}
-{"who":"kelly","say":"I am going to get him to buy me a prime rib tonight."}
+{"who":"kelly","mode":"talking-head","say":"I am going to get him to buy me a prime rib tonight."}
 {"who":"phyllis","say":"I think he left."}
 {"who":"kelly","say":["What?! Move! ",{"act":"pushes cameraman out of the way"}]}
 {"scene":32}
@@ -313,7 +313,7 @@
 {"who":"kelly","say":"Hey! Is that his scarf?"}
 {"who":"angela","say":["No! ",{"act":"Kelly chases Angela through parking lot"}]}
 {"scene":33}
-{"who":"angela","say":[{"act":"out of breath and wet"}," Charles and Kelly? Absolutely not. He is a sophisticated man. He does not need to go dumpster-diving for companionship, ok?"]}
+{"who":"angela","mode":"talking-head","say":[{"act":"out of breath and wet"}," Charles and Kelly? Absolutely not. He is a sophisticated man. He does not need to go dumpster-diving for companionship, ok?"]}
 {"scene":34}
 {"who":"michael","say":"I don't understand that after fifteen years of service here, I have to get in the car and drive to New York in order to talk to you. That doesn't seem right to me. That doesn't seem fair. And I think that I've earned more than that."}
 {"who":"david-wallace","say":"Yeah. You're right. Yes. I get it. I get it, Michael. Here's what I'm going to do-"}

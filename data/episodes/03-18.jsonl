@@ -1,15 +1,15 @@
 {"scene":1}
 {"who":"karen","say":"So do you want to see it or not?"}
-{"who":"jim","say":"I don't know.  Feel like... Friday night crowds..."}
+{"who":"jim","say":"I don't know. Feel like... Friday night crowds..."}
 {"who":"karen","say":"Oh my God, you're like, agoraphobic."}
 {"who":"jim","say":"Agoraphobic?"}
 {"who":"karen","say":"Yeah."}
 {"who":"jim","say":"Really?"}
-{"who":"karen","say":"Yeah!  You would rather sit on your couch and watch a Phillies game, than go out to a movie with your awesome girlfriend."}
+{"who":"karen","say":"Yeah! You would rather sit on your couch and watch a Phillies game, than go out to a movie with your awesome girlfriend."}
 {"who":"jim","say":"Absolutely correct."}
 {"who":"kevin","say":"Later, Jim."}
 {"who":"jim","say":"Kev, have a good weekend."}
-{"who":"karen","say":"Bye.  Ok, so this is what's gonna happen.  You're gonna suck it up."}
+{"who":"karen","say":"Bye. Ok, so this is what's gonna happen. You're gonna suck it up."}
 {"who":"jim","say":"Here we go..."}
 {"who":"karen","say":"...and we're gonna go to dinner."}
 {"who":"jim","say":"Ok..."}
@@ -23,7 +23,7 @@
 {"who":"roy","say":[{"act":"screams in pain"}," Ahh God!"]}
 {"who":"dwight","say":"Pam, please call security!"}
 {"scene":2}
-{"who":"dwight","say":["Everyday, for eight years, I have brought pepper spray into this office to protect myself and my fellow employees.  And everyday, for eight years, people have laughed at me.  Well, who's laughing now? ",{"act":"Dwight blinks and winces in pain from the pepper spray"}]}
+{"who":"dwight","mode":"talking-head","say":["Everyday, for eight years, I have brought pepper spray into this office to protect myself and my fellow employees. And everyday, for eight years, people have laughed at me. Well, who's laughing now? ",{"act":"Dwight blinks and winces in pain from the pepper spray"}]}
 {"scene":3}
 {"who":"michael","say":"No need for consternation, everything is under control."}
 {"who":"jan","say":"Michael, last Friday one of your employees attacked another employee in your office!"}
@@ -32,7 +32,7 @@
 {"who":"michael","say":"No..."}
 {"who":"toby","say":"I'm... here, Jan."}
 {"who":"jan","say":"Ok, what... what is the situation Toby?"}
-{"who":"toby","say":"Well, we fired Roy, obviously.  And Jim won't press charges against Roy or the company."}
+{"who":"toby","say":"Well, we fired Roy, obviously. And Jim won't press charges against Roy or the company."}
 {"who":"jan","say":"Thank God."}
 {"who":"toby","say":"Yeah, um, but now apparently Darryl has some issue with his..."}
 {"who":"michael","say":"No, he has been wanting a raise for a couple of months and he's just using this Roy thing as leverage."}
@@ -40,29 +40,29 @@
 {"who":"michael","say":"Yeppers."}
 {"who":"jan","say":"What did I tell you about \"yeppers?\""}
 {"who":"michael","say":"I don't... remember."}
-{"who":"jan","say":"I told you not to say it.  Do you remember that?"}
+{"who":"jan","say":"I told you not to say it. Do you remember that?"}
 {"who":"michael","say":"Yeesh..."}
 {"scene":4}
-{"who":"pam","say":"I really don't want to talk about it.  I don't mean to be rude, but I just... I don't want to comment on what happened.  It sucked."}
+{"who":"pam","mode":"talking-head","say":"I really don't want to talk about it. I don't mean to be rude, but I just... I don't want to comment on what happened. It sucked."}
 {"scene":5}
-{"who":"jim","say":"I guess... all things considered, I was lucky Dwight was there.  And Roy was lucky that Dwight only used pepper spray.  And not the nunchucks or the throwing stars."}
+{"who":"jim","mode":"talking-head","say":"I guess... all things considered, I was lucky Dwight was there. And Roy was lucky that Dwight only used pepper spray. And not the nunchucks or the throwing stars."}
 {"scene":6}
-{"who":"jim","say":"Hey man, I never got a chance to thank you... for stopping Roy.  Thank you."}
-{"who":"dwight","say":"Thank you not necessary and thus, not accepted.  I saw someone breaking the law and I interceded."}
-{"who":"jim","say":"Okay.  Um... Got you something."}
+{"who":"jim","say":"Hey man, I never got a chance to thank you... for stopping Roy. Thank you."}
+{"who":"dwight","say":"Thank you not necessary and thus, not accepted. I saw someone breaking the law and I interceded."}
+{"who":"jim","say":"Okay. Um... Got you something."}
 {"who":"dwight","say":"Don't want it."}
 {"who":"jim","say":"You don't know what it is."}
-{"who":"dwight","say":"Don't want it.  Won't open it.  Don't need it.  Won't take it.  Citizens do not accept prizes for being citizens."}
+{"who":"dwight","say":"Don't want it. Won't open it. Don't need it. Won't take it. Citizens do not accept prizes for being citizens."}
 {"scene":7}
-{"who":"jim","say":"It was a little glass display case for his for his bobblehead.  That would have made us even, I think.  He saves my life, I get him a box for his desk toy.  Even Steven."}
+{"who":"jim","mode":"talking-head","say":"It was a little glass display case for his for his bobblehead. That would have made us even, I think. He saves my life, I get him a box for his desk toy. Even Steven."}
 {"scene":8}
-{"who":"dwight","say":"No, don't call me a hero.  Do you know who the real heroes are?  The guys who wake up every morning, and go into their normal jobs, and get a distress call from the commissioner, and take off their glasses and change into capes and fly around fighting crime.  Those are the real heroes."}
+{"who":"dwight","mode":"talking-head","say":"No, don't call me a hero. Do you know who the real heroes are? The guys who wake up every morning, and go into their normal jobs, and get a distress call from the commissioner, and take off their glasses and change into capes and fly around fighting crime. Those are the real heroes."}
 {"scene":9}
-{"who":"oscar","say":"Angela, Roy's check.  He's coming in later to pick it up."}
+{"who":"oscar","say":"Angela, Roy's check. He's coming in later to pick it up."}
 {"who":"kevin","say":"Man, I cannot believe I missed the fight."}
 {"who":"oscar","say":"It was crazy."}
-{"who":"angela","say":"You saw it?  Describe it please."}
-{"who":"oscar","say":"Well, I heard some shouting.  And I look over and Roy's by reception and you could just tell he's gonna punch somebody.  Jim says something.  Roy stomps over there.  All of the sudden, BAM.  Roy goes down, and Dwight's standing there like an action hero."}
+{"who":"angela","say":"You saw it? Describe it please."}
+{"who":"oscar","say":"Well, I heard some shouting. And I look over and Roy's by reception and you could just tell he's gonna punch somebody. Jim says something. Roy stomps over there. All of the sudden, BAM. Roy goes down, and Dwight's standing there like an action hero."}
 {"who":"angela","say":"Oh..."}
 {"who":"oscar","say":"It was insane!"}
 {"who":"angela","say":[{"act":"flustered"}," Well... good for Dwight."]}
@@ -71,11 +71,11 @@
 {"who":"jim","say":"Where'd you get that?"}
 {"who":"michael","say":"Wikipedia."}
 {"scene":11}
-{"who":"michael","say":"Wikipedia... is the best thing ever.  Anyone in the world can write anything they want about any subject, so you know you are getting the best possible information."}
+{"who":"michael","mode":"talking-head","say":"Wikipedia... is the best thing ever. Anyone in the world can write anything they want about any subject, so you know you are getting the best possible information."}
 {"scene":12}
 {"who":"michael","say":"Ok, Darryl, ask me for a raise."}
-{"who":"jim","say":"Hey, Mike.  Since Roy left I've been doing a lot more work, and I need a raise."}
-{"who":"michael","say":["Hmm, well that's interesting Darryl.  I think... ",{"act":"mumbling softly"}," that maybe you should... ",{"act":"mumbling jibberish"}]}
+{"who":"jim","say":"Hey, Mike. Since Roy left I've been doing a lot more work, and I need a raise."}
+{"who":"michael","say":["Hmm, well that's interesting Darryl. I think... ",{"act":"mumbling softly"}," that maybe you should... ",{"act":"mumbling jibberish"}]}
 {"who":"jim","say":"I can't hear you."}
 {"who":"michael","say":["What I'm saying is that, ",{"act":"continues to mumble jibberish"}]}
 {"who":"jim","say":"Still nothin'."}
@@ -83,7 +83,7 @@
 {"who":"jim","say":"No."}
 {"who":"michael","say":"By leaning back, and by whispering, I established a dominant physical position."}
 {"who":"jim","say":"Nice."}
-{"who":"michael","say":"Ok, let's try another one.  Um..."}
+{"who":"michael","say":"Ok, let's try another one. Um..."}
 {"who":"jim","say":"Okay."}
 {"who":"michael","say":"Walking out of the room unexpectedly."}
 {"who":"jim","say":"And what happens in this one?"}
@@ -96,201 +96,201 @@
 {"who":"michael","say":"What?"}
 {"who":"jim","say":"What?"}
 {"who":"michael","say":"No, what did you say?"}
-{"who":"jim","say":"I didn't say anything.  I was waiting to see what happened."}
+{"who":"jim","say":"I didn't say anything. I was waiting to see what happened."}
 {"who":"michael","say":"Oh it... sounded interesting... what you were gonna..."}
 {"scene":13}
-{"who":"dwight","say":"I saw the perpetrator advance toward the victim at a high rate of speed.  His head was thrown back, his shoulder and arm cocked indicating an attack position.  Perp grabbed the victim.  I removed my weapon from its secure hiding place."}
+{"who":"dwight","say":"I saw the perpetrator advance toward the victim at a high rate of speed. His head was thrown back, his shoulder and arm cocked indicating an attack position. Perp grabbed the victim. I removed my weapon from its secure hiding place."}
 {"who":"toby","say":"Which is where?"}
-{"who":"dwight","say":"Irrelevant.  Discharged it at a distance of a little over a meter into the perpetrator's eyes, nose, and face area.  Rendering him utterly and completely disabled.  Then I contacted the authorities.  The end."}
+{"who":"dwight","say":"Irrelevant. Discharged it at a distance of a little over a meter into the perpetrator's eyes, nose, and face area. Rendering him utterly and completely disabled. Then I contacted the authorities. The end."}
 {"who":"toby","say":"Thanks Dwight."}
 {"scene":14}
 {"who":"kelly","say":"That is the bravest thing I have ever heard."}
 {"who":"ryan","say":"I can't imagine what I would have done."}
-{"who":"kelly","say":"I can.  You would have left me to fend for myself.  Like that time we were on the Ferris Wheel and that kid dropped a milk shake on me and you just laughed."}
+{"who":"kelly","say":"I can. You would have left me to fend for myself. Like that time we were on the Ferris Wheel and that kid dropped a milk shake on me and you just laughed."}
 {"who":"ryan","say":"Well that was funny, that's why."}
 {"who":"kelly","say":"Oh it was?"}
 {"who":"ryan","say":"Mm-hmm."}
 {"who":"kelly","say":"Okay, well the next time that you get scared, that you think a murderer's in your apartment in the middle of the night..."}
 {"who":"ryan","say":"Okay."}
 {"who":"kelly","say":"...and you call me, to calm you down..."}
-{"who":"ryan","say":"You know what?  I didn't--"}
+{"who":"ryan","say":"You know what? I didn't--"}
 {"who":"toby","say":"Can you stop..."}
-{"who":"kelly","say":"...you can just call somebody else 'cause I'm not gonna do it anymore, Ryan.  I'm not."}
+{"who":"kelly","say":"...you can just call somebody else 'cause I'm not gonna do it anymore, Ryan. I'm not."}
 {"who":"toby","say":"There's a bunch of people back here, maybe..."}
 {"who":"ryan","say":"Well, don't talk to me about calling people in the middle of the night..."}
 {"who":"toby","say":"Guys..."}
 {"who":"kelly","say":"I call you in the middle of the night to tell you that I love you!"}
 {"scene":15}
-{"who":"toby","say":"I don't think Michael intended to punish me, by putting Ryan back here with Kelly.  But, if he did intend that?  Wow.  Genius."}
+{"who":"toby","mode":"talking-head","say":"I don't think Michael intended to punish me, by putting Ryan back here with Kelly. But, if he did intend that? Wow. Genius."}
 {"scene":16}
 {"who":"michael","say":[{"act":"knock on door"}," Yeah."]}
 {"who":"darryl","say":"You ready for me?"}
-{"who":"michael","say":"Yes, yeah, absolutely.  Have a seat."}
+{"who":"michael","say":"Yes, yeah, absolutely. Have a seat."}
 {"who":"darryl","say":"Cool."}
-{"who":"michael","say":"You know what?  Actually, let's go into the conference room."}
+{"who":"michael","say":"You know what? Actually, let's go into the conference room."}
 {"who":"darryl","say":"Okay."}
-{"who":"michael","say":"No, you know what?  Let's stay here.  No let's go... Yeah let's go to the conference room."}
+{"who":"michael","say":"No, you know what? Let's stay here. No let's go... Yeah let's go to the conference room."}
 {"scene":17}
-{"who":"michael","say":"Tactic number six.  Change the location of the meeting at the last second.  Totally throws 'em off."}
+{"who":"michael","mode":"talking-head","say":"Tactic number six. Change the location of the meeting at the last second. Totally throws 'em off."}
 {"scene":18}
-{"who":"michael","say":"Number 14, declining to speak first.  Makes them feel uncomfortable, puts you in control."}
+{"who":"michael","mode":"talking-head","say":"Number 14, declining to speak first. Makes them feel uncomfortable, puts you in control."}
 {"scene":19}
 {"who":"michael","say":[{"act":"long pause"}," I am declining to speak first."]}
-{"who":"darryl","say":"Okay, I'll start.  It's pretty simple really. I uh, I think I deserve a raise.  I'm scheduled to get one in six months, but I'd like that to be moved up to now."}
-{"who":"michael","say":"Hmm.  Ohh, Darryl.  You are a good worker, and a good man.  I just, you know, times are tight.  And I just don't think corporate is going to go for this right now."}
+{"who":"darryl","say":"Okay, I'll start. It's pretty simple really. I uh, I think I deserve a raise. I'm scheduled to get one in six months, but I'd like that to be moved up to now."}
+{"who":"michael","say":"Hmm. Ohh, Darryl. You are a good worker, and a good man. I just, you know, times are tight. And I just don't think corporate is going to go for this right now."}
 {"who":"darryl","say":"Are you wearin' lady clothes?"}
 {"who":"michael","say":"What?"}
-{"who":"darryl","say":"Are you wearin' lady clothes?  Those look like lady... pants."}
+{"who":"darryl","say":"Are you wearin' lady clothes? Those look like lady... pants."}
 {"who":"michael","say":"No, this is a power suit."}
 {"who":"darryl","say":"That there's a woman's suit."}
-{"who":"michael","say":[{"act":"Darryl laughs"}," I do not buy woman's clothes.  I would not make that mistake again."]}
+{"who":"michael","say":[{"act":"Darryl laughs"}," I do not buy woman's clothes. I would not make that mistake again."]}
 {"who":"darryl","say":"I'ma call Roy, man."}
 {"who":"michael","say":"Ohh... kay."}
 {"who":"darryl","say":"This is gonna make him feel better."}
 {"who":"michael","say":"All right."}
 {"who":"darryl","say":"This is too good."}
-{"who":"michael","say":"Alright, you know what?  Pam, could you please tell Darryl that this is not a woman's suit?"}
+{"who":"michael","say":"Alright, you know what? Pam, could you please tell Darryl that this is not a woman's suit?"}
 {"who":"pam","say":"Oh my God, that's a woman's suit!"}
 {"who":"kevin","say":"You're wearing a woman's suit?"}
-{"who":"michael","say":"No, I do, I, I wear men's suits, OK?  I got this out of a bin."}
+{"who":"michael","say":"No, I do, I, I wear men's suits, OK? I got this out of a bin."}
 {"scene":20}
-{"who":"michael","say":"There were these huge bins of clothes, and everybody was rifling through them like crazy, and I grabbed one.  And it fit!  So I don't think that this is totally just a woman's suit.  At the very least it's bisexual."}
+{"who":"michael","mode":"talking-head","say":"There were these huge bins of clothes, and everybody was rifling through them like crazy, and I grabbed one. And it fit! So I don't think that this is totally just a woman's suit. At the very least it's bisexual."}
 {"scene":21}
 {"who":"kevin","say":"Who makes it?"}
-{"who":"michael","say":["Uh, ",{"act":"reading the inside of his jacket"}," MISSterious.  And it is mysterious because the buttons are on the wrong side... that's the mystery."]}
+{"who":"michael","say":["Uh, ",{"act":"reading the inside of his jacket"}," MISSterious. And it is mysterious because the buttons are on the wrong side... that's the mystery."]}
 {"who":"phyllis","say":"Look, it's got shoulderpads, and did you see that lining?"}
 {"who":"michael","say":"Okay."}
 {"who":"phyllis","say":"Did you see..."}
 {"who":"michael","say":"Would you stop it, please?"}
 {"who":"jim","say":"So, none of that tipped you off?"}
-{"who":"michael","say":"It's European, OK?  It's a European cut."}
+{"who":"michael","say":"It's European, OK? It's a European cut."}
 {"who":"pam","say":"Michael, the pants don't have any pockets."}
-{"who":"michael","say":["No, they don't.  See?  ",{"act":"Michael lifts his jacket tail, sticks out his back side and shows Pam"}]}
+{"who":"michael","say":["No, they don't. See? ",{"act":"Michael lifts his jacket tail, sticks out his back side and shows Pam"}]}
 {"who":"pam","say":[{"act":"Laughing, covering her mouth"}]}
 {"who":"michael","say":"Italians don't wear pockets."}
 {"scene":22}
-{"who":"pam","say":"It's been a really rough couple of days... This helps a little."}
+{"who":"pam","mode":"talking-head","say":"It's been a really rough couple of days... This helps a little."}
 {"scene":23}
 {"who":"karen","say":"Hey, maybe you want to come over and raid my closet?"}
 {"who":"michael","say":"No, I don't want to do that because I'm twice your size anyway."}
 {"who":"darryl","say":"Yeah, he look like Hillary Clinton."}
 {"who":"michael","say":"Um, let's just do this in 15 minutes."}
-{"who":"darryl","say":["Okay, can you just stand right there?  ",{"act":"snaps camera phone picture"}," I gotta send some e-mails."]}
+{"who":"darryl","say":["Okay, can you just stand right there? ",{"act":"snaps camera phone picture"}," I gotta send some e-mails."]}
 {"scene":24}
-{"who":"michael","say":"Negotiations are all about controlling things.  About being in the driver's seat.  And make one tiny mistake, you're dead.  I made one tiny mistake.  I wore woman's clothes."}
+{"who":"michael","mode":"talking-head","say":"Negotiations are all about controlling things. About being in the driver's seat. And make one tiny mistake, you're dead. I made one tiny mistake. I wore woman's clothes."}
 {"scene":25}
 {"who":"kevin","say":"Karen, how do you feel that Roy tried to kick your boyfriend's ass over another woman?"}
-{"who":"karen","say":"I feel great, Kevin.  Thank you."}
+{"who":"karen","say":"I feel great, Kevin. Thank you."}
 {"who":"stanley","say":"You must have been scared out of your mind."}
 {"who":"karen","say":"Well, you know it happened so fast I didn't really have time to be scared."}
-{"who":"angela","say":"What happened, exactly?  I wasn't here, so I haven't really heard the whole story."}
+{"who":"angela","say":"What happened, exactly? I wasn't here, so I haven't really heard the whole story."}
 {"who":"karen","say":"Um, well, Jim and I were talking and Roy walked in looking super angry."}
 {"who":"angela","say":"Mm-hmm."}
-{"who":"karen","say":"And he's a big dude, you know?  And all of a sudden, Jim pushed me out of the way, and Roy cocked his fist, and then bam, Dwight sprays him and knocks him on his butt."}
+{"who":"karen","say":"And he's a big dude, you know? And all of a sudden, Jim pushed me out of the way, and Roy cocked his fist, and then bam, Dwight sprays him and knocks him on his butt."}
 {"who":"angela","say":[{"act":"flustered"}," Goodness."]}
 {"scene":26}
-{"who":"karen","say":"When I heard Jim and Pam had kissed, my reaction was to have lots of long talks with Jim about our feelings.  Roy just attacked him.  I'm not sure which one Jim hated more."}
+{"who":"karen","mode":"talking-head","say":"When I heard Jim and Pam had kissed, my reaction was to have lots of long talks with Jim about our feelings. Roy just attacked him. I'm not sure which one Jim hated more."}
 {"scene":27}
-{"who":"michael","say":"Let's get down to business.  Why don't you tell me why you think you deserve a raise."}
-{"who":"darryl","say":"Well, it's simple Mike. I mean we merged these two branches right?  So now we're shipping twice as many orders as we used to.  With Roy gone we got a smaller crew.  And I'm pickin' up all of his slack, so I think I should be compensated fairly, by gettin' a raise."}
+{"who":"michael","say":"Let's get down to business. Why don't you tell me why you think you deserve a raise."}
+{"who":"darryl","say":"Well, it's simple Mike. I mean we merged these two branches right? So now we're shipping twice as many orders as we used to. With Roy gone we got a smaller crew. And I'm pickin' up all of his slack, so I think I should be compensated fairly, by gettin' a raise."}
 {"who":"michael","say":[{"act":"mumbles jibberish"}]}
-{"who":"darryl","say":"What?  I can't hear you."}
-{"who":"michael","manner":"mumbling softly","say":"That was a very good point."}
-{"who":"darryl","say":"I can't-- what, Mike?  Are you--"}
-{"who":"michael","manner":"mumbling softly","say":"You make a very compelling argument."}
+{"who":"darryl","say":"What? I can't hear you."}
+{"who":"michael","manner":"mumbling","say":"That was a very good point."}
+{"who":"darryl","say":"I can't-- what, Mike? Are you--"}
+{"who":"michael","manner":"mumbling","say":"You make a very compelling argument."}
 {"scene":28}
 {"who":"pam","say":"Sorry I almost got you killed."}
 {"who":"jim","say":"Yeah, that was nuts."}
-{"who":"pam","say":"He could have broken your nose or something.  Crazy.  It's just so stupid.  I mean, getting back with Roy and everything.  I mean, what was I thinking, right?"}
+{"who":"pam","say":"He could have broken your nose or something. Crazy. It's just so stupid. I mean, getting back with Roy and everything. I mean, what was I thinking, right?"}
 {"who":"jim","say":"No, I mean, you guys really seem to have a strong connection."}
-{"who":"pam","say":"Not anymore.  It's, um... It's completely over now."}
-{"who":"jim","say":"We'll see.  I'm sure you guys will... find you way back to one another someday."}
+{"who":"pam","say":"Not anymore. It's, um... It's completely over now."}
+{"who":"jim","say":"We'll see. I'm sure you guys will... find you way back to one another someday."}
 {"who":"pam","say":"Jim... I am really... sorry."}
-{"who":"jim","say":"Oh, yeah.  Don't worry about it."}
+{"who":"jim","say":"Oh, yeah. Don't worry about it."}
 {"scene":29}
-{"who":"michael","say":"I am going to give you a piece of paper.  I want you to write down how much you want, and I want you to slide it back across the desk to me."}
+{"who":"michael","say":"I am going to give you a piece of paper. I want you to write down how much you want, and I want you to slide it back across the desk to me."}
 {"who":"darryl","say":"Why can't I just... tell you?"}
-{"who":"michael","say":["Because, that is the way these things are done.  In... films. ",{"act":"Darryl writes the amount and starts to hand the paper to Michael"}," No, slide-- slide it, yes."]}
+{"who":"michael","say":["Because, that is the way these things are done. In... films. ",{"act":"Darryl writes the amount and starts to hand the paper to Michael"}," No, slide-- slide it, yes."]}
 {"who":"darryl","say":"There you go."}
-{"who":"michael","say":["Oh. ",{"act":"scoffs"}," Come on.  Be serious."]}
-{"who":"darryl","say":"I am serious, Mike.  That's a 10% raise.  That's what I want."}
+{"who":"michael","say":["Oh. ",{"act":"scoffs"}," Come on. Be serious."]}
+{"who":"darryl","say":"I am serious, Mike. That's a 10% raise. That's what I want."}
 {"who":"michael","say":"I... I can't give you that, I-- I don't make this much."}
 {"who":"darryl","say":"Come on, be for real Mike."}
-{"who":"michael","say":"I don't.  Want me to prove it to you?  There is... a pay stub."}
-{"who":"darryl","say":[{"act":"laughs"}," Are you serious?  You're earning this?"]}
+{"who":"michael","say":"I don't. Want me to prove it to you? There is... a pay stub."}
+{"who":"darryl","say":[{"act":"laughs"}," Are you serious? You're earning this?"]}
 {"who":"michael","say":"Plus perks, yes."}
-{"who":"darryl","say":["Mike, this is barely more than I make.  You been here ten years, dog. ",{"act":"laughs"}]}
+{"who":"darryl","say":["Mike, this is barely more than I make. You been here ten years, dog. ",{"act":"laughs"}]}
 {"who":"michael","say":"Fourteen years."}
 {"who":"darryl","say":"Ho-ho!"}
 {"who":"michael","say":"No, please, please..."}
-{"who":"darryl","say":["Oh, I'm sorry Mike, some of my folks got to hear about this one.  ",{"act":"texting on cell phone"}," Ah. ",{"act":"laughs"}]}
+{"who":"darryl","say":["Oh, I'm sorry Mike, some of my folks got to hear about this one. ",{"act":"texting on cell phone"}," Ah. ",{"act":"laughs"}]}
 {"who":"michael","say":"Ok, let's take 15, again."}
 {"scene":30}
-{"who":"michael","say":"A boss's salary isn't just about money, it is about perks.  It... for example, every year I get a $100 gas card... Can't put a price tag on that."}
+{"who":"michael","mode":"talking-head","say":"A boss's salary isn't just about money, it is about perks. It... for example, every year I get a $100 gas card... Can't put a price tag on that."}
 {"scene":31}
 {"who":"jim","say":"Ok, if you don't want a gift, at least let me buy you a beer, or lunch or something."}
 {"who":"dwight","say":"When Han Solo returns to the Death Star in the Millennium Falcon, and shoots down the TIE fighters and saves the Rebel cause, do you think he does so for a free beer?"}
 {"who":"jim","say":"Boy I--"}
-{"who":"dwight","say":"No.  And why are you so interested in buying me something Jim, what's your angle?"}
+{"who":"dwight","say":"No. And why are you so interested in buying me something Jim, what's your angle?"}
 {"scene":32}
-{"who":"jim","say":"It's like when he annoys me and I want to screw with him to get him back, he never sees it coming.  But now, I want to be nice to him, and actually give him something, and he's like an eel.  I just can't grab onto him.  It's infuriating."}
+{"who":"jim","say":"It's like when he annoys me and I want to screw with him to get him back, he never sees it coming. But now, I want to be nice to him, and actually give him something, and he's like an eel. I just can't grab onto him. It's infuriating."}
 {"who":"karen","say":"Maybe you just feel guilty about all the pranks."}
-{"who":"jim","say":"Well... yes, that's probably what it is.  So what do I do?"}
-{"who":"karen","say":"Hmm...  I don't know.  Maybe you should go back out there and sell paper so we can go on a trip."}
+{"who":"jim","say":"Well... yes, that's probably what it is. So what do I do?"}
+{"who":"karen","say":"Hmm... I don't know. Maybe you should go back out there and sell paper so we can go on a trip."}
 {"scene":33}
 {"who":"kevin","say":"Michael, here's the, uh, $15 I owe you."}
 {"who":"michael","say":"Oh, thank you."}
-{"who":"kevin","say":"Yeah.  I heard you might need it.  So..."}
+{"who":"kevin","say":"Yeah. I heard you might need it. So..."}
 {"who":"creed","say":"Here's the $40 you gave me."}
 {"who":"michael","say":"I didn't give you $40."}
 {"who":"creed","say":"In a way you did."}
 {"scene":34}
-{"who":"stanley","say":"Yeah, I heard how much Michael makes.  I still think he's way overpaid."}
+{"who":"stanley","mode":"talking-head","say":"Yeah, I heard how much Michael makes. I still think he's way overpaid."}
 {"scene":35}
-{"who":"darryl","manner":"on cell phone","say":["Fourteen years.  Fourteen.  I know.  ",{"act":"laughing"},"  Ok, alright.  I gotta go.  Later.  ",{"act":"hangs up"}]}
-{"who":"michael","say":"Okay.  Okay, here's the straight... dope.  No tricks.  No Wikipedia."}
+{"who":"darryl","manner":"on the phone","say":["Fourteen years. Fourteen. I know. ",{"act":"laughing"}," Ok, alright. I gotta go. Later. ",{"act":"hangs up"}]}
+{"who":"michael","say":"Okay. Okay, here's the straight... dope. No tricks. No Wikipedia."}
 {"who":"darryl","say":"What?"}
 {"who":"michael","say":"I talked to corporate, and they told me that I can only give you a 5% raise."}
-{"who":"darryl","say":"That's 'cause of you, Mike.  They're not gonna give the workin' man more than the boss."}
+{"who":"darryl","say":"That's 'cause of you, Mike. They're not gonna give the workin' man more than the boss."}
 {"who":"michael","say":"Well what am I supposed to do?"}
-{"who":"darryl","say":"Get your own raise.  You gotta get out there and earn, son."}
-{"who":"michael","say":"I'm not gonna go out and ask for a raise right now.  That is ridiculous."}
-{"who":"darryl","say":"Well, when they merged the two branches together, they put you in charge.  Okay, and we're shippin' more now than we ever have."}
+{"who":"darryl","say":"Get your own raise. You gotta get out there and earn, son."}
+{"who":"michael","say":"I'm not gonna go out and ask for a raise right now. That is ridiculous."}
+{"who":"darryl","say":"Well, when they merged the two branches together, they put you in charge. Okay, and we're shippin' more now than we ever have."}
 {"who":"michael","say":[{"act":"exhales"}," That's true."]}
-{"who":"darryl","say":"Yeah that's true.  You gotta call your girl, and get paid.  Show her who wears the pants in the relationship."}
-{"who":"michael","say":"You know what?  I should."}
+{"who":"darryl","say":"Yeah that's true. You gotta call your girl, and get paid. Show her who wears the pants in the relationship."}
+{"who":"michael","say":"You know what? I should."}
 {"who":"darryl","say":"Yeah, you should."}
 {"who":"michael","say":"I have been a loyal employee for a long time."}
 {"who":"darryl","say":"Fourteen years long."}
-{"who":"michael","say":"You know what?  I deserve a bump."}
+{"who":"michael","say":"You know what? I deserve a bump."}
 {"who":"darryl","say":"Make it happen, cap'in."}
 {"who":"michael","say":"I am makin' it happen, sergeant."}
 {"scene":36}
-{"who":"creed","say":["I remember it was very late at night, like 11, 11:30.  Big fella comes in screamin' about God knows what.  I think maybe Halpert had stolen his car.  ",{"act":"Angela rolls her eyes"}," Something like that.  So the big fella pulls out a sock filled with nickels.  Then Schrute grabs a can of hairspray and a lighter--"]}
+{"who":"creed","say":["I remember it was very late at night, like 11, 11:30. Big fella comes in screamin' about God knows what. I think maybe Halpert had stolen his car. ",{"act":"Angela rolls her eyes"}," Something like that. So the big fella pulls out a sock filled with nickels. Then Schrute grabs a can of hairspray and a lighter--"]}
 {"who":"angela","say":"You're useless."}
 {"scene":37}
 {"who":"jan","say":"Why don't we talk next month, after the quarter ends?"}
-{"who":"michael","say":"No, Jan.  I've never asked for a raise in 14 years.  This is long overdue.  I wanna do it today."}
-{"who":"jan","say":"Today.  All right, well, uh, if you want to do it today, we should meet in person, and uh, can you get here by five?"}
-{"who":"michael","say":"Yshhyah.  Um, yeah.  I'll leave right away."}
-{"who":"jan","say":"Great.  Uh, and listen.  Because of our, uh, our... you know, situation, we're gonna need to have a third party present."}
+{"who":"michael","say":"No, Jan. I've never asked for a raise in 14 years. This is long overdue. I wanna do it today."}
+{"who":"jan","say":"Today. All right, well, uh, if you want to do it today, we should meet in person, and uh, can you get here by five?"}
+{"who":"michael","say":"Yshhyah. Um, yeah. I'll leave right away."}
+{"who":"jan","say":"Great. Uh, and listen. Because of our, uh, our... you know, situation, we're gonna need to have a third party present."}
 {"who":"michael","say":"Yes, I'm bringing Darryl."}
 {"who":"jan","say":"Da-- Darryl from the warehouse?"}
 {"who":"michael","say":"Mm-hm."}
-{"who":"jan","say":"No, Michael. We, we need an HR rep.  So, uh, I think you should just bring Toby."}
+{"who":"jan","say":"No, Michael. We, we need an HR rep. So, uh, I think you should just bring Toby."}
 {"who":"michael","say":"Hey, I'd rather kill myself."}
 {"who":"jan","say":"Michael, he's your branch's HR rep..."}
-{"who":"michael","say":[{"act":"talking over Jan"}," No, Toby is terrible.  Toby is the worst human being I've ever known."]}
-{"who":"jan","say":"...and we need someone else, in the room, because of our relationship.  You know this.  Michael, either Toby comes with you, or we don't do it."}
+{"who":"michael","say":[{"act":"talking over Jan"}," No, Toby is terrible. Toby is the worst human being I've ever known."]}
+{"who":"jan","say":"...and we need someone else, in the room, because of our relationship. You know this. Michael, either Toby comes with you, or we don't do it."}
 {"who":"michael","say":[{"act":"sighs"}," Fine."]}
 {"scene":38}
 {"who":"kelly","say":"You are so mean."}
 {"who":"ryan","say":"I don't know what you're talking about."}
-{"who":"kelly","say":"Yes you do, Ryan Bailey Howard.  You called me stupid."}
+{"who":"kelly","say":"Yes you do, Ryan Bailey Howard. You called me stupid."}
 {"who":"ryan","say":"No, I said your idea was stupid."}
-{"who":"michael","say":"Toby, come on.  Let's go."}
+{"who":"michael","say":"Toby, come on. Let's go."}
 {"who":"toby","say":"Where?"}
-{"who":"michael","say":"Where?  I'm gonna smack you in the head with a hammer.  Come on, let's go."}
+{"who":"michael","say":"Where? I'm gonna smack you in the head with a hammer. Come on, let's go."}
 {"who":"kelly","say":"What is so stupid about wanting to name a baby Usher?"}
 {"who":"toby","say":"Alright."}
 {"who":"kelly","say":"Usher Jennifer Hudson Kapoor."}
@@ -298,66 +298,66 @@
 {"who":"kelly","say":"Oh, so I'm crazy now?"}
 {"scene":39}
 {"who":"darryl","say":"Comfortable, Mike?"}
-{"who":"michael","say":"Yeah.  Fine."}
-{"who":"darryl","say":"How about you, man.  Comfortable?"}
+{"who":"michael","say":"Yeah. Fine."}
+{"who":"darryl","say":"How about you, man. Comfortable?"}
 {"who":"toby","say":"No."}
-{"who":"michael","manner":"imitating Chris Tucker","say":"Don't ever touch a black man's radio!  ...Chris Tucker.  Rush Hour.  I won't touch yours, by the way."}
+{"who":"michael","manner":"imitating Chris Tucker","say":"Don't ever touch a black man's radio! ...Chris Tucker. Rush Hour. I won't touch yours, by the way."}
 {"who":"darryl","say":"Thank you."}
 {"who":"michael","say":"Well..."}
 {"who":"darryl","say":"I haven't been to New York in a long time."}
 {"who":"michael","say":"Mm, the Big Apple."}
-{"who":"darryl","say":"Maybe I'll stay overnight.  Got a cousin lives down there."}
+{"who":"darryl","say":"Maybe I'll stay overnight. Got a cousin lives down there."}
 {"who":"toby","say":"How would we get home?"}
-{"who":"darryl","say":"Oh you could stay too.  He's got a big place."}
+{"who":"darryl","say":"Oh you could stay too. He's got a big place."}
 {"who":"michael","say":"Maybe I'll stay."}
 {"who":"darryl","say":"Mm, it's not that big."}
 {"who":"michael","say":"Well..."}
-{"who":"darryl","say":"Busses, though.  They get you home quick."}
+{"who":"darryl","say":"Busses, though. They get you home quick."}
 {"who":"michael","say":[{"act":"mouth full of pretzels"}," Oh, I..."]}
 {"scene":40}
 {"who":"kelly","say":"And all of a sudden, Dwight stood up and was like \"No!\""}
 {"who":"angela","say":["Then what'd he do? ",{"act":"Kelly's phone rings"}]}
-{"who":"kelly","say":["You should just read the report that Toby did.  He took everyone's stories.  ",{"act":"answering phone"}," Dunder Mifflin, customer service, this is Kelly.  Oh yeah I could totally help you with that.  Ok, let me just get the folder out.  Okay, it seems here that you ordered 12,000 reams of paper.  Oh, 12 reams..."]}
+{"who":"kelly","say":["You should just read the report that Toby did. He took everyone's stories. ",{"act":"answering phone"}," Dunder Mifflin, customer service, this is Kelly. Oh yeah I could totally help you with that. Ok, let me just get the folder out. Okay, it seems here that you ordered 12,000 reams of paper. Oh, 12 reams..."]}
 {"scene":41}
 {"who":"hunter","say":"Hey guys, Jan is ready for you."}
-{"who":"darryl","say":"Okay, bring it home now.  And don't forget the new black man phrase I taught you."}
+{"who":"darryl","say":"Okay, bring it home now. And don't forget the new black man phrase I taught you."}
 {"who":"michael","say":"Pippity poppity, give me the zoppity."}
-{"who":"darryl","say":"Yes sir.  Remember that.  I'll be right outside if you need me"}
+{"who":"darryl","say":"Yes sir. Remember that. I'll be right outside if you need me"}
 {"who":"michael","say":"All right."}
 {"scene":42}
-{"who":"darryl","say":"Yeah, I taught Mike some new phrases.  I want him to get the raise, I... just can't help myself."}
+{"who":"darryl","mode":"talking-head","say":"Yeah, I taught Mike some new phrases. I want him to get the raise, I... just can't help myself."}
 {"scene":43}
 {"who":"roy","say":[{"act":"to Jim"}," Hey man, uh... I'm sorry. ",{"act":"Jim motions \"Don't worry about it\""}," ",{"act":"Roy receives his check from Angela"}," Thanks. ",{"act":"to Pam"}," Can I, like, see you after work for coffee, or... something?"]}
 {"who":"pam","say":"I don't know."}
-{"who":"roy","say":["Please.  I just got some stuff I gotta say to you. ",{"act":"Pam nods, meekly"}]}
+{"who":"roy","say":["Please. I just got some stuff I gotta say to you. ",{"act":"Pam nods, meekly"}]}
 {"who":"kevin","say":[{"act":"as Roy is walking out"}," Jim-- Roy-- Look out!"]}
-{"who":"jim","say":"Thanks, Kev.  I'm good though."}
+{"who":"jim","say":"Thanks, Kev. I'm good though."}
 {"scene":44}
-{"who":"jan","say":["Thank you, Hunter. ",{"act":"to Michael and Toby"}," Hello.  Come in.  ",{"act":"exhales"}," Ah, Okay."]}
+{"who":"jan","say":["Thank you, Hunter. ",{"act":"to Michael and Toby"}," Hello. Come in. ",{"act":"exhales"}," Ah, Okay."]}
 {"who":"michael","say":"Who's the boy toy?"}
 {"who":"jan","say":"That's my new assistant."}
 {"who":"michael","say":"Were you going to tell me that you hired James Van Der Beek?"}
 {"who":"jan","say":"I have to call you the second I get a new assistant?"}
 {"who":"michael","say":"Be nice to get a memo, we are lovers."}
 {"who":"toby","say":"Hi, Jan."}
-{"who":"jan","say":["Hi, Toby. ",{"act":"clears throat"}," First-- ",{"act":"Michael clears his throat"}," First off, Michael, this is a salary negotiation.  All matters regarding our personal relationship have to be set aside.  Are we clear?"]}
+{"who":"jan","say":["Hi, Toby. ",{"act":"clears throat"}," First-- ",{"act":"Michael clears his throat"}," First off, Michael, this is a salary negotiation. All matters regarding our personal relationship have to be set aside. Are we clear?"]}
 {"who":"michael","say":"Pippity poppity."}
 {"who":"jan","say":"Right now we can offer you a 6% raise."}
-{"who":"michael","say":"Six percent?  After all we've been through?"}
+{"who":"michael","say":"Six percent? After all we've been through?"}
 {"who":"jan","say":"Oh, God."}
 {"who":"michael","say":"I got you... jade earrings."}
 {"who":"jan","say":"Michael--"}
 {"who":"michael","say":"No!"}
 {"who":"jan","say":"Michael--"}
-{"who":"michael","say":["No.  You gonna play it like this?  You give me a good raise, or no more sex. ",{"act":"Toby begins to write"}," ",{"act":"to Toby"}," What are you writing, perv-ball?"]}
+{"who":"michael","say":["No. You gonna play it like this? You give me a good raise, or no more sex. ",{"act":"Toby begins to write"}," ",{"act":"to Toby"}," What are you writing, perv-ball?"]}
 {"who":"toby","say":"Just preparing for the deposition."}
 {"scene":45}
-{"who":"toby","say":"This may be the first time that a male subordinate has attempted to get a modest scheduled raise by threatening to withhold sex from a female superior.  It will be a groundbreaking case when it inevitably goes to trial."}
+{"who":"toby","mode":"talking-head","say":"This may be the first time that a male subordinate has attempted to get a modest scheduled raise by threatening to withhold sex from a female superior. It will be a groundbreaking case when it inevitably goes to trial."}
 {"scene":46}
-{"who":"roy","say":"I'm so sorry, Pammy.  I really wasn't gonna do anything.  But then I... kept thinkin' about you two together, and...  I just thought you guys were really good friends, or... or maybe he was gay or somethin'... Not that that's wrong."}
-{"who":"pam","say":"I'm sorry too.  I just, I think that we both made some bad choices."}
+{"who":"roy","say":"I'm so sorry, Pammy. I really wasn't gonna do anything. But then I... kept thinkin' about you two together, and... I just thought you guys were really good friends, or... or maybe he was gay or somethin'... Not that that's wrong."}
+{"who":"pam","say":"I'm sorry too. I just, I think that we both made some bad choices."}
 {"who":"roy","say":"So you gonna start datin' Halpert then?"}
-{"who":"pam","say":"Um... no.  No, he has a girlfriend."}
+{"who":"pam","say":"Um... no. No, he has a girlfriend."}
 {"who":"roy","say":"Oh yeah... Wait a minute, you... broke off our wedding for the guy."}
 {"who":"pam","say":"No, there were a lot of reasons."}
 {"who":"roy","say":["But you're not even gonna try to go out with him? ",{"act":"Pam meekly shakes her head"}," I don't get you Pam."]}
@@ -365,28 +365,28 @@
 {"scene":47}
 {"who":"dwight","say":"What's this?"}
 {"who":"jim","say":"What's what?"}
-{"who":"dwight","say":"Certificate of Bravery, from the Scranton Police Department.  \"Recognizing outstanding citizenship from a very brave young man.  Dwight K. Schrute\""}
-{"who":"jim","say":"Wow.  I guess word got around.  That's a nice... honor."}
-{"who":"dwight","say":"Please.  They hand these out to little kids.  Look.  There's a teddy bear in a policeman's cap."}
-{"who":"jim","manner":"under his breath","say":"Didn't think you'd notice..."}
+{"who":"dwight","say":"Certificate of Bravery, from the Scranton Police Department. \"Recognizing outstanding citizenship from a very brave young man. Dwight K. Schrute\""}
+{"who":"jim","say":"Wow. I guess word got around. That's a nice... honor."}
+{"who":"dwight","say":"Please. They hand these out to little kids. Look. There's a teddy bear in a policeman's cap."}
+{"who":"jim","manner":"under their breath","say":"Didn't think you'd notice..."}
 {"scene":48}
-{"who":"michael","say":"Why don't you just take that pen and stab me in the heart.  This is me, Jan.  This is me!"}
-{"who":"jan","say":"Okay, Michael.  Please, why don't we just take a break.  This is really going nowhere."}
-{"who":"michael","say":"Okay, no, no, no, no.  You do not try tactic number eight on me.  I invented tactic number eight.  I'm not going anywhere."}
+{"who":"michael","say":"Why don't you just take that pen and stab me in the heart. This is me, Jan. This is me!"}
+{"who":"jan","say":"Okay, Michael. Please, why don't we just take a break. This is really going nowhere."}
+{"who":"michael","say":"Okay, no, no, no, no. You do not try tactic number eight on me. I invented tactic number eight. I'm not going anywhere."}
 {"who":"jan","say":"Ok, Toby, how about if you..."}
 {"who":"toby","say":"Sure."}
 {"who":"jan","say":"Great."}
 {"scene":49}
 {"who":"jan","say":"What's wrong with you?"}
-{"who":"michael","say":"Ohh.  It was a weird day.  I accidentally cross-dressed.  And then Darryl made me feel bad for not making any money.  And then I had to ride up here with stupid Toby.  And then, your assistant, is all young and hot.  And I--"}
-{"who":"jan","say":"Okay, Michael.  I can offer you a 12% raise, but you have got to ask for 15."}
+{"who":"michael","say":"Ohh. It was a weird day. I accidentally cross-dressed. And then Darryl made me feel bad for not making any money. And then I had to ride up here with stupid Toby. And then, your assistant, is all young and hot. And I--"}
+{"who":"jan","say":"Okay, Michael. I can offer you a 12% raise, but you have got to ask for 15."}
 {"who":"michael","say":"Well that's ridiculous I'm not gonna make--"}
-{"who":"jan","say":"No, just... I just need you to ask for it, so I can record that you asked for it.  Okay?"}
-{"who":"michael","say":"Ah, so...  All right, Levinson.  Here's the rub.  I would like a 15% raise."}
-{"who":"jan","say":"No.  But we can offer you 12."}
+{"who":"jan","say":"No, just... I just need you to ask for it, so I can record that you asked for it. Okay?"}
+{"who":"michael","say":"Ah, so... All right, Levinson. Here's the rub. I would like a 15% raise."}
+{"who":"jan","say":"No. But we can offer you 12."}
 {"who":"michael","say":"But you just said 15."}
 {"scene":50}
-{"who":"michael","say":"Negotiation is an art.  Back and forth.  Give and take.  And today, both Darryl and I took something.  Higher salaries.  Win win win.  But you know, life is about more... than just salaries.  It's about perks.  Like having sex with Jan-"}
+{"who":"michael","mode":"talking-head","say":"Negotiation is an art. Back and forth. Give and take. And today, both Darryl and I took something. Higher salaries. Win win win. But you know, life is about more... than just salaries. It's about perks. Like having sex with Jan-"}
 {"who":"jan","say":"Michael!"}
 {"scene":51}
 {"who":"stanley","say":"So you and Bob are looking at a historical house?"}
@@ -394,20 +394,20 @@
 {"who":"stanley","say":"Mm, how many bedrooms?"}
 {"who":"phyllis","say":"Four."}
 {"scene":52}
-{"who":"angela","say":"Dwight.  Dwight.  I've been doing some very interesting reading."}
+{"who":"angela","say":"Dwight. Dwight. I've been doing some very interesting reading."}
 {"who":"dwight","say":"Really?"}
-{"who":"angela","say":"Mm-hmm.  Tales of bravery."}
+{"who":"angela","say":"Mm-hmm. Tales of bravery."}
 {"who":"dwight","say":"Mm, good stuff."}
-{"who":"angela","say":"Mm-hmm.  I was thinking tonight, we could... read it together."}
+{"who":"angela","say":"Mm-hmm. I was thinking tonight, we could... read it together."}
 {"who":"dwight","say":["Sounds... fun. ",{"act":"they kiss, Jim walks out of the bathroom and sees"}]}
 {"scene":53}
-{"who":"jim","say":[{"act":"scoffs"}," I... will never say a word.  And now, we are even."]}
+{"who":"jim","mode":"talking-head","say":[{"act":"scoffs"}," I... will never say a word. And now, we are even."]}
 {"scene":54}
-{"who":"andy","say":["I graduated from anger management the same way I graduated from Cornell.  On time.  Now I'm back.  Got a second chance, and I'm not gonna blow it.  ",{"act":"in a forceful voice"}," So look out Dunder Mifflin!  ",{"act":"laughs"}," ",{"act":"snaps"}," I mean, look out... in a fun way!  You know, not like, I'm gonna hurt you..."]}
+{"who":"andy","mode":"talking-head","say":["I graduated from anger management the same way I graduated from Cornell. On time. Now I'm back. Got a second chance, and I'm not gonna blow it. ",{"act":"in a forceful voice"}," So look out Dunder Mifflin! ",{"act":"laughs"}," ",{"act":"snaps"}," I mean, look out... in a fun way! You know, not like, I'm gonna hurt you..."]}
 {"scene":55}
-{"who":"andy","say":["Hey guys!  Guess who's back! ",{"act":"Dwight pepper-spray's Andy"}," AHHH! ",{"act":"screams in pain"}," OH, GOD!"]}
+{"who":"andy","say":["Hey guys! Guess who's back! ",{"act":"Dwight pepper-spray's Andy"}," AHHH! ",{"act":"screams in pain"}," OH, GOD!"]}
 {"who":"dwight","say":"No need to thank me."}
 {"scene":56}
-{"who":"dwight","say":"I am not a hero.  I am a mere defender of the office.  You know who's a real hero?  Hiro, from Heroes.  That's a hero.  Also, Bono."}
+{"who":"dwight","mode":"talking-head","say":"I am not a hero. I am a mere defender of the office. You know who's a real hero? Hiro, from Heroes. That's a hero. Also, Bono."}
 {"scene":57}
-{"who":"michael","say":"Look, I am not a gazillionaire.  I can't... I can't dress like Donald Trump dresses.  I have to stay within the parameters of my budget.  I can't shop at a fancy Norwegian boutique.  I buy my suits the old fashioned way.  I buy them from discount stores... or on eBay.  And when I found out that Ross was having a midnight madness sale, I ran, not walked, as per the instructions on the flier.  And I got there, and when the doors opened, all of these women ran to this one bin.  And I did too.  And I grabbed this suit.  And a woman, sort of a, I don't know, Missy Elliot type, grabbed the jacket.  And, uh, we had kind of a heated tug of war.  And I could tell by the way she was screaming that this must be a get.  And I figured she was just buying it for her husband, to answer your question from before.  Um, anyway, she s... socked me, in the eye.  And she got it, she got the suit.  But, I went to the Ross, in Trenton New Jersey, and I found the exact same suit.  And I didn't have to deal with Missy Elliot."}
+{"who":"michael","mode":"talking-head","say":"Look, I am not a gazillionaire. I can't... I can't dress like Donald Trump dresses. I have to stay within the parameters of my budget. I can't shop at a fancy Norwegian boutique. I buy my suits the old fashioned way. I buy them from discount stores... or on eBay. And when I found out that Ross was having a midnight madness sale, I ran, not walked, as per the instructions on the flier. And I got there, and when the doors opened, all of these women ran to this one bin. And I did too. And I grabbed this suit. And a woman, sort of a, I don't know, Missy Elliot type, grabbed the jacket. And, uh, we had kind of a heated tug of war. And I could tell by the way she was screaming that this must be a get. And I figured she was just buying it for her husband, to answer your question from before. Um, anyway, she s... socked me, in the eye. And she got it, she got the suit. But, I went to the Ross, in Trenton New Jersey, and I found the exact same suit. And I didn't have to deal with Missy Elliot."}

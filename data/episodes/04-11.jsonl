@@ -24,12 +24,12 @@
 {"who":"dwight","say":"Hey Michael, how was your date last night?"}
 {"who":"michael","say":[{"act":"sighs"}]}
 {"scene":4}
-{"who":"michael","say":"I will be honest; the dating has not been going well. Look, men are visual creatures. We crave beauty, like a piece of fine art by any number of renowned artists, or an arty photograph of Cindy Crawford nude... that, but the women I'm getting fixed up with are, egh! Not that they aren't nice, or that have great personalities, they just... They just lack a certain... Crawfordness."}
+{"who":"michael","mode":"talking-head","say":"I will be honest; the dating has not been going well. Look, men are visual creatures. We crave beauty, like a piece of fine art by any number of renowned artists, or an arty photograph of Cindy Crawford nude... that, but the women I'm getting fixed up with are, egh! Not that they aren't nice, or that have great personalities, they just... They just lack a certain... Crawfordness."}
 {"scene":5}
-{"who":"oscar","say":"I am livid, Absolutely livid."}
-{"who":"angela","say":"It's ridiculous."}
+{"who":"oscar","mode":"talking-head","say":"I am livid, Absolutely livid."}
+{"who":"angela","mode":"talking-head","say":"It's ridiculous."}
 {"scene":6}
-{"who":"ryan","say":"Yes, I'm having the Scranton branch come in on one Saturday so they can re-enter sales that they made on the phone as sales that were made by the website which they should have done in the first place, if the website had been working."}
+{"who":"ryan","mode":"talking-head","say":"Yes, I'm having the Scranton branch come in on one Saturday so they can re-enter sales that they made on the phone as sales that were made by the website which they should have done in the first place, if the website had been working."}
 {"scene":7}
 {"who":"ryan","say":"My favorite branch. How's everybody doing?"}
 {"scene":8}
@@ -113,9 +113,9 @@
 {"scene":15}
 {"who":"jim","say":"You know what? If we all stayed a couple of hours late tonight without Michael distracting us, we wouldn't have to come in at all tomorrow."}
 {"scene":16}
-{"who":"jim","say":"So I caught everyone before they left and I told them my idea, and they loved it. Because this is a group that respects good ideas... the one time a year they hear one."}
+{"who":"jim","mode":"talking-head","say":"So I caught everyone before they left and I told them my idea, and they loved it. Because this is a group that respects good ideas... the one time a year they hear one."}
 {"scene":17}
-{"who":"michael","say":"Ryan's assistant told us that he would be at this club this evening. It is called Prerogative."}
+{"who":"michael","mode":"talking-head","say":"Ryan's assistant told us that he would be at this club this evening. It is called Prerogative."}
 {"scene":18}
 {"who":"michael","say":"Place is packed."}
 {"who":"dwight","say":"Fire hazard."}
@@ -153,7 +153,7 @@
 {"who":"pam","say":"You can't, I locked the office from the inside when we left."}
 {"who":"stanley","say":"Perfect, you guys worked together on this one. If I'm not in my bath with a glass of red wine in an hour, you're both dead."}
 {"scene":22}
-{"who":"pam","say":"There is a master key and a spare key for the office. Dwight has them both. When I asked, \"What if you die Dwight, how will we get into the office?\" He said, \"If I'm dead, you guys have been dead for weeks.\""}
+{"who":"pam","mode":"talking-head","say":"There is a master key and a spare key for the office. Dwight has them both. When I asked, \"What if you die Dwight, how will we get into the office?\" He said, \"If I'm dead, you guys have been dead for weeks.\""}
 {"scene":23}
 {"who":"ryan","say":"Guys, I want you to meet a really good friend of mine, this is Troy."}
 {"who":"michael","say":"Hey, nice to meet you."}
@@ -202,7 +202,7 @@
 {"who":"ryan","say":"With vodka, you're the best."}
 {"who":"dwight","to":"troy","say":"Do you have powers?"}
 {"scene":26}
-{"who":"jim","manner":"on phone","say":["Oh thank you Hank. You are a lifesaver, Hank. Appreciate it. ",{"act":"to office co-workers"}," Alright, so Hank is gonna come down here and he's gonna let us all out. ",{"act":"lowers voice"}," He said it should just be under an hour, so... ",{"act":"everyone groans"}," we did it."]}
+{"who":"jim","manner":"on the phone","say":["Oh thank you Hank. You are a lifesaver, Hank. Appreciate it. ",{"act":"to office co-workers"}," Alright, so Hank is gonna come down here and he's gonna let us all out. ",{"act":"lowers voice"}," He said it should just be under an hour, so... ",{"act":"everyone groans"}," we did it."]}
 {"who":"oscar","say":"We should all make sure to give him a big tip this Christmas."}
 {"who":"toby","say":"Sorry guys, but I don't think I tipped him for last year's."}
 {"who":"angela","say":"Yeah, neither did I."}
@@ -213,7 +213,7 @@
 {"who":"andy","say":["By a show of hands, who thinks we're a better couple than Jim and Pam? ",{"act":"people raise hands"}]}
 {"who":"pam","say":"Phyllis."}
 {"scene":27}
-{"who":"michael","say":"I umm, thought about getting a tattoo on my back as well at one point. I was thinking about getting \"Back to the Future.\"  \"Back\" because it's on my back and \"Future\" because I'm the kind of guy who likes to look ahead into the future. I just think a tattoo should mean something, you know? And it's my second favorite movie."}
+{"who":"michael","say":"I umm, thought about getting a tattoo on my back as well at one point. I was thinking about getting \"Back to the Future.\" \"Back\" because it's on my back and \"Future\" because I'm the kind of guy who likes to look ahead into the future. I just think a tattoo should mean something, you know? And it's my second favorite movie."}
 {"who":"girl-in-club","say":"I've never heard of that movie."}
 {"who":"michael","say":["Back to the Future? ",{"act":"she shakes head"}," Oh, wow. Well you should take a, a film education course."]}
 {"who":"girl-in-club","say":"How old are you?"}
@@ -263,7 +263,7 @@
 {"who":"girl-in-club","say":"That's one aspect of small pet grooming. What do you do?"}
 {"who":"michael","say":"I am a bank teller."}
 {"scene":33}
-{"who":"michael","say":"Ryan told me to always tell women you work in finance."}
+{"who":"michael","mode":"talking-head","say":"Ryan told me to always tell women you work in finance."}
 {"scene":34}
 {"who":"girl-in-club","say":"Cool."}
 {"who":"michael","say":"I think so."}
@@ -282,14 +282,14 @@
 {"who":"ryan","say":"It's inevitable, right?"}
 {"who":"michael","say":"Hmm..."}
 {"scene":36}
-{"who":"jim","manner":"on phone","say":"Please don't pick up, please don't pick up, please don't pick up."}
+{"who":"jim","manner":"on the phone","say":"Please don't pick up, please don't pick up, please don't pick up."}
 {"who":"hank","say":"Hello?"}
 {"who":"jim","say":"Haaank. Is that you?"}
 {"who":"hank","say":"Yeah."}
 {"who":"jim","say":"Still haven't left the house yet, huh?"}
 {"who":"hank","say":"I'll get ready to leave."}
 {"who":"jim","say":"Good. Please hurry."}
-{"who":"hank","manner":"on phone","say":"Stop calling me so I can put on my damn socks!"}
+{"who":"hank","manner":"on the phone","say":"Stop calling me so I can put on my damn socks!"}
 {"who":"jim","say":["Will do. ",{"act":"hangs up"}," I'll stop calling."]}
 {"scene":37}
 {"who":"michael","say":[{"act":"on phonne"}," I am. I am getting out there. Well, no I've asked a lot of girls to dance mom. They're just, it's not... ",{"act":"Ryan is dancing feverishly and falls over"}," Yes, I shaved above my neck. Oh my God, mom, I gotta go. One of my friends is getting beaten up by some girls."]}
@@ -346,63 +346,63 @@
 {"who":"dwight","say":"OK. Good night Ryan."}
 {"who":"michael","say":"Best night ever."}
 {"scene":42}
-{"who":"michael","say":"Like I said, it's not about the horniness, it's about the loneliness. And how can I be lonely with my boys? Like a famous person once said, Boys on the side. But I don't, I disagree, I say... let's hear it for the boys."}
+{"who":"michael","mode":"talking-head","say":"Like I said, it's not about the horniness, it's about the loneliness. And how can I be lonely with my boys? Like a famous person once said, Boys on the side. But I don't, I disagree, I say... let's hear it for the boys."}
 {"scene":43}
 {"who":"hank","say":[{"act":"drives up to parking lot to notice all the office cars are gone"}," Son of a bitch."]}
-{"scene":44}
+{"scene":44,"deleted":1}
 {"who":"michael","say":"You're gonna be okay, it's gonna..."}
-{"who":"dwight","say":["Ohhh, man!  ",{"act":"sound of Ryan throwing up"}," There it goes."]}
+{"who":"dwight","say":["Ohhh, man! ",{"act":"sound of Ryan throwing up"}," There it goes."]}
 {"who":"michael","say":"Ahh, ooh!"}
-{"who":"dwight","say":"I am so sorry.  I'm so sorry, sir."}
+{"who":"dwight","say":"I am so sorry. I'm so sorry, sir."}
 {"who":"michael","say":[{"act":"helping Ryan out of the taxi"}," Come on, come on."]}
-{"who":"dwight","say":"That'll come out of the upholstery. Oh, man.  He threw up in the back of the taxi."}
+{"who":"dwight","say":"That'll come out of the upholstery. Oh, man. He threw up in the back of the taxi."}
 {"who":"ryan","say":"Dehydration."}
 {"who":"michael","say":"Here we go, let's sit down."}
-{"who":"dwight","say":"It's dehydration.  He went to the bathroom at the club like fifteen times."}
-{"who":"michael","say":"All right, shhh.  Dwight, leave him alone."}
-{"scene":45}
-{"who":"troy","say":"Hey, don't blame me for what Ryan does.  I'm not his dad.  I'm his friend, okay?  And friends are there to help you have a good time.  And sell you the stuff you need to have a good time."}
-{"scene":46}
-{"who":"michael","say":"You had a rough night tonight.  But your life is very good, my friend.  You've got a great job, you... you can have any woman you want, you're good looking, you, you know..."}
+{"who":"dwight","say":"It's dehydration. He went to the bathroom at the club like fifteen times."}
+{"who":"michael","say":"All right, shhh. Dwight, leave him alone."}
+{"scene":45,"deleted":1}
+{"who":"troy","say":"Hey, don't blame me for what Ryan does. I'm not his dad. I'm his friend, okay? And friends are there to help you have a good time. And sell you the stuff you need to have a good time."}
+{"scene":46,"deleted":1}
+{"who":"michael","say":"You had a rough night tonight. But your life is very good, my friend. You've got a great job, you... you can have any woman you want, you're good looking, you, you know..."}
 {"who":"dwight","say":"Friends with a hobbit."}
-{"who":"michael","say":"Frien..sss...yes, you're friends with a hobbit, and... look where you live.  I mean, you've got it all."}
+{"who":"michael","say":"Frien..sss...yes, you're friends with a hobbit, and... look where you live. I mean, you've got it all."}
 {"who":"ryan","say":"Yeah, New York is great."}
 {"who":"michael","say":"No, I mean this apartment building, it's fantastic."}
-{"who":"ryan","say":"Oh, this, this is not my apartment.  This, this is the Metropolitan Museum of Art."}
+{"who":"ryan","say":"Oh, this, this is not my apartment. This, this is the Metropolitan Museum of Art."}
 {"who":"michael","say":"Well, now I can say that I went to a museum."}
-{"scene":47}
-{"who":"phyllis","say":[{"act":"Phyllis, Pam, Toby, and Oscar are sharing iPod headphones"}," I don't understand.  Which one is that?"]}
+{"scene":47,"deleted":2}
+{"who":"phyllis","say":[{"act":"Phyllis, Pam, Toby, and Oscar are sharing iPod headphones"}," I don't understand. Which one is that?"]}
 {"who":"pam","say":"That's the other Boleyn girl."}
 {"who":"phyllis","say":"Oh."}
 {"who":"oscar","say":"Honestly, the book is so much better than this."}
 {"who":"pam","say":"Shh."}
-{"scene":48}
-{"who":"stanley","say":[{"act":"through the fence to Terri, who's holding a drink for him to sip"}," Ah, we don't know.  They didn't give him his Christmas bonus this year, so..."]}
-{"scene":49}
-{"who":"hank","manner":"on phone","say":"Stop calling me so I can put on my damn socks!"}
-{"who":"jim","say":["Will do. ",{"act":"hangs up"},"  I'll stop calling.  ",{"act":"walks into lobby"}]}
-{"scene":50}
+{"scene":48,"deleted":2}
+{"who":"stanley","say":[{"act":"through the fence to Terri, who's holding a drink for him to sip"}," Ah, we don't know. They didn't give him his Christmas bonus this year, so..."]}
+{"scene":49,"deleted":2}
+{"who":"hank","manner":"on the phone","say":"Stop calling me so I can put on my damn socks!"}
+{"who":"jim","say":["Will do. ",{"act":"hangs up"}," I'll stop calling. ",{"act":"walks into lobby"}]}
+{"scene":50,"deleted":2}
 {"who":"kelly","say":"Was he still there?"}
 {"who":"jim","say":"No, that was his wife, so he's on his way."}
-{"who":"kevin","say":"Jim, how long?  I have to go to the bathroom."}
+{"who":"kevin","say":"Jim, how long? I have to go to the bathroom."}
 {"who":"jim","say":"Well, he'll be here really soon, Kev."}
 {"who":"angela","say":"If you hadn't made us stay, we'd all be home by now."}
 {"who":"stanley","say":"Somebody's always got to be a hero."}
-{"who":"kelly","say":"I'm so cold, I'm gonna faint.  If I faint, it's totally your fault, Jim."}
-{"who":"jim","say":["Let's be honest, it's not totally my fault. ",{"act":"indicates Pam"},"  Shared responsibility."]}
+{"who":"kelly","say":"I'm so cold, I'm gonna faint. If I faint, it's totally your fault, Jim."}
+{"who":"jim","say":["Let's be honest, it's not totally my fault. ",{"act":"indicates Pam"}," Shared responsibility."]}
 {"who":"pam","say":"Mmm?"}
 {"who":"jim","say":"Oh, I just mean if you, if you didn't lock the door, then we could be upstairs where it's warmer."}
 {"who":"pam","say":"I'm supposed to turn the lock when I leave, it's part of my job."}
 {"who":"jim","say":"Is that... I didn't know that was your... okay, so we're in agreement, this is not ideal... situation."}
-{"scene":51}
+{"scene":51,"deleted":3}
 {"who":"michael","say":"Ryan?"}
 {"who":"ryan","say":"Yeah."}
 {"who":"michael","say":"Do you ever miss us?"}
-{"who":"ryan","say":"Not really.  New York is...so great."}
+{"who":"ryan","say":"Not really. New York is...so great."}
 {"who":"michael","say":"Ryan?"}
 {"who":"ryan","say":"Yes."}
 {"who":"michael","say":"Do you remember what color my eyes are?"}
-{"who":"dwight","say":"Hazel.  They're hazel."}
+{"who":"dwight","say":"Hazel. They're hazel."}
 {"who":"michael","say":"Dwight, I asked him."}
 {"who":"ryan","say":"No, I, I was going to say hazel, yeah."}
 {"who":"michael","say":"Really?"}
@@ -410,4 +410,4 @@
 {"who":"michael","say":"Not just because he said it?"}
 {"who":"ryan","say":"No."}
 {"who":"michael","say":"Ryan?"}
-{"who":"ryan","say":"You're my friend, Michael.  OK?"}
+{"who":"ryan","say":"You're my friend, Michael. OK?"}

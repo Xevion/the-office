@@ -36,7 +36,7 @@
 {"who":"erin","say":"Good morning."}
 {"who":"andy","say":["And how are you on this fine- ",{"act":"chokes up, runs into office and slams door pulling the blinds closed"}]}
 {"scene":3}
-{"who":"andy","manner":"Crying","say":["Ok, we ready? ",{"act":"cut"}," Don't use that part. Last week, Erin told me that our relationship would be proceeding without me. Now I have to see her everyday at work. Which is...brutal. When people say office relationships are a good idea, they never talk about what might happen if you break up."]}
+{"who":"andy","mode":"talking-head","manner":"crying","say":["Ok, we ready? ",{"act":"cut"}," Don't use that part. Last week, Erin told me that our relationship would be proceeding without me. Now I have to see her everyday at work. Which is...brutal. When people say office relationships are a good idea, they never talk about what might happen if you break up."]}
 {"scene":4}
 {"who":"andy","say":[{"act":"Moaning from office"}," Ahhh! Oooooh! ahh"]}
 {"who":"pam","say":"He sounds like a wounded animal."}
@@ -45,13 +45,13 @@
 {"who":"stanley","say":"I'm the same way with horny people."}
 {"who":"pam","say":["Ok. ",{"act":"Andy continues moaning"}]}
 {"scene":5}
-{"who":"erin","say":"Yes. Pete and I have started seeing each other and Andy still doesn't know. We thought that keeping it secret was more considerate to him. And hot for us. I mean I saw Pete's butt. It's sick."}
+{"who":"erin","mode":"talking-head","say":"Yes. Pete and I have started seeing each other and Andy still doesn't know. We thought that keeping it secret was more considerate to him. And hot for us. I mean I saw Pete's butt. It's sick."}
 {"scene":6}
 {"who":"pam","say":[{"act":"taking paper from Kevin"}," Oh that's mine! Um, I'll just, I'll get it out of the way for you."]}
 {"scene":7}
-{"who":"pam","say":["Jim set up a job interview for me today in Philly. It's um, with a real estate company, which is a great fit for me because I live in a house and I know what a bathroom is. ",{"act":"laughs"}," I'm sorry, I am just very nervous because honestly this is all moving a lot faster than I expected. And, and because my resume can fit on a post-it note."]}
+{"who":"pam","mode":"talking-head","say":["Jim set up a job interview for me today in Philly. It's um, with a real estate company, which is a great fit for me because I live in a house and I know what a bathroom is. ",{"act":"laughs"}," I'm sorry, I am just very nervous because honestly this is all moving a lot faster than I expected. And, and because my resume can fit on a post-it note."]}
 {"scene":8}
-{"who":"dwight","manner":"on phone","say":"No, don't just let her eat the grass, she'll puke it right up. OK, just put out two bowls and see which feed she prefers. I'm sorry to be taking up so much of your precious time, Mose, but she's your aunt too. Fine. I'll see what I can do."}
+{"who":"dwight","manner":"on the phone","say":"No, don't just let her eat the grass, she'll puke it right up. OK, just put out two bowls and see which feed she prefers. I'm sorry to be taking up so much of your precious time, Mose, but she's your aunt too. Fine. I'll see what I can do."}
 {"scene":9}
 {"who":"dwight","say":[{"act":"Jumps out from behind vending machine"}," I need you."]}
 {"who":"angela","say":"Ahh! Dwight!"}
@@ -134,7 +134,7 @@
 {"who":"dwight","say":"It keeps her docile. Go to the kitchen, get the largest receptacle you can find."}
 {"who":"shirley","say":"Step on it!"}
 {"scene":14}
-{"who":"andy","say":"Why doesn't Erin seem sad? Has she found someone new or something? And if so, why hasn't she told me? Is she trying to spare my feelings? During breakups, the mind goes to some crazy dark places."}
+{"who":"andy","mode":"talking-head","say":"Why doesn't Erin seem sad? Has she found someone new or something? And if so, why hasn't she told me? Is she trying to spare my feelings? During breakups, the mind goes to some crazy dark places."}
 {"scene":15}
 {"who":"phyllis","say":"Andy, don't. No good can come from snooping."}
 {"who":"andy","say":"I'm not snooping, there's just some crud on her screen."}
@@ -166,9 +166,9 @@
 {"who":"clark","say":"Hmm."}
 {"who":"kevin","say":"Pete what?"}
 {"scene":17}
-{"who":"pete","say":"It just occurred to me that Andy has been calling me Plop for so long, he forgot my real name. Which is Pete."}
+{"who":"pete","mode":"talking-head","say":"It just occurred to me that Andy has been calling me Plop for so long, he forgot my real name. Which is Pete."}
 {"scene":18}
-{"who":"pam","manner":"whispers","say":"hello!"}
+{"who":"pam","manner":"whispering","say":"hello!"}
 {"who":"jim","say":["Hey! There she is. ",{"act":"Pam laughs"}," How you doin?"]}
 {"who":"pam","say":"Hi! Hey, do I look ok?"}
 {"who":"jim","say":"You look great."}
@@ -247,7 +247,7 @@
 {"who":"pam","say":"I'm Pam Halpert."}
 {"who":"mark","say":["Oh, hi. They call me Marky Mark around here, because here at Simon Realty, we are one funky bunch! Come on you guys, raise the roof when I say that! I- what are you all temps again today? Let's go, Gangnam style. ",{"act":"laughs"}," He's heard Gangnam style, he knows it. Right? That's cause he's American. This is Carl. Uh, he's from here. Our neck of the woods. But Gangnam style is great, isn't it?"]}
 {"scene":23}
-{"who":"pam","say":"Oh my god. He's Michael Scott."}
+{"who":"pam","mode":"talking-head","say":"Oh my god. He's Michael Scott."}
 {"scene":24}
 {"who":"shirley","say":"Time to get clean!"}
 {"who":"dwight","say":"It's hosing time Aunt Shirley, have a seat. You're gonna have a hard time hearing her over the roar of the hose."}
@@ -329,7 +329,7 @@
 {"who":"erin","say":"Just, get over it. It doesn't have to be awkward."}
 {"who":"pete","say":"I do think we can have a fair...."}
 {"scene":31}
-{"who":"andy","say":"Yeah, so life gives you lemons and you've just gotta eat them, rinds and all. And if you don't want to eat them? Your ex-girlfriend will shove them down your throat with the help of her hunky new boyfriend. So that's fun."}
+{"who":"andy","mode":"talking-head","say":"Yeah, so life gives you lemons and you've just gotta eat them, rinds and all. And if you don't want to eat them? Your ex-girlfriend will shove them down your throat with the help of her hunky new boyfriend. So that's fun."}
 {"scene":32}
 {"who":"mark","say":"Nothing to see here! Boss at work. This will be your desk. Right up front. Best seat on the roller coaster, you must be this tall to ride this ride. No pregnant women allowed. Are you? Uh, yeah I don't- not allowed to ask. So..."}
 {"who":"pam","say":"I am not pr-"}
@@ -345,7 +345,7 @@
 {"who":"pam","say":"Yes."}
 {"who":"mark","say":"Well, I think they indulge themselves a little too much. I like scripted."}
 {"scene":33}
-{"who":"pam","say":"I spent 10 years as a receptionist, to Michael Scott. And I have kids now. And I just, I can't."}
+{"who":"pam","mode":"talking-head","say":"I spent 10 years as a receptionist, to Michael Scott. And I have kids now. And I just, I can't."}
 {"scene":34}
 {"who":"shirley","say":"Ow! The braid is too tight."}
 {"who":"angela","say":"Oh hush. Loose braids reflect a loose character. Now stay still."}
@@ -361,7 +361,7 @@
 {"who":"toby","say":["Well I just wanted to say I'm doing it. ",{"act":"Toby leaves"}]}
 {"who":"nellie","say":"He's doing it."}
 {"scene":36}
-{"who":"pam","manner":"on phone","say":"hey!"}
+{"who":"pam","manner":"on the phone","say":"hey!"}
 {"who":"jim","say":"Hey, how'd the interview go?"}
 {"who":"pam","say":"Oh my gosh, wait until you. This guy was unbelievable. Ok so-"}
 {"who":"jim","say":"I can't wait to hear about it later. Do you want to come in at eight? And uh, don't eat because I'm ordering in."}
@@ -399,7 +399,7 @@
 {"scene":38}
 {"who":"toby","say":"Hi, I'm uh, Toby Flenderson. I'm here to see George Howard Scubb."}
 {"scene":39}
-{"who":"toby","say":["This is the prison. Uh, I am not going in there with expectations, per say. Uh, I will meet George Howard Scubb. I will tell him that I believe he is innocent. I would understand if he felt motivated to hug me. I would understand if a friendship began. How did, how did Bogart put it? ",{"act":"imitating Humphrey Bogart"}," I think this is a start of my first friendship."]}
+{"who":"toby","mode":"talking-head","say":["This is the prison. Uh, I am not going in there with expectations, per say. Uh, I will meet George Howard Scubb. I will tell him that I believe he is innocent. I would understand if he felt motivated to hug me. I would understand if a friendship began. How did, how did Bogart put it? ",{"act":"imitating Humphrey Bogart"}," I think this is a start of my first friendship."]}
 {"scene":40}
 {"who":"clark","say":"So Pete was a librarian?"}
 {"who":"alice","say":"He worked as a librarian freshman year."}
@@ -507,13 +507,13 @@
 {"who":"erin","say":"I don't want you to shave everything."}
 {"who":"alice","say":"I wasted two years of my life on you, you realize that right?!"}
 {"who":"pete","say":["I just want to be real clear that chopsticks is not the measure of a man. ",{"act":"Erin and Gabe argue in background"}]}
-{"who":"gabe","say":"I am as smooth as a porpoise. {Erin argues]"}
+{"who":"gabe","say":["I am as smooth as a porpoise. ",{"act":"Erin argues"}]}
 {"who":"pete","say":"Why don't you say in the beginning: \"This isn't really going that well\""}
 {"who":"gabe","say":"Shove his sashimi!"}
 {"who":"erin","say":"What do you-!"}
 {"who":"alice","say":["Because I had to wait- ",{"act":"all argue"}]}
 {"scene":48}
-{"who":"andy","say":["Alright, yes. That is a legitimate question. Does making Erin and Pete feel bad make me feel better? ",{"act":"Erin & Gabe and Alice & Pete argue in background"}," Yeah. Yeah, it does."]}
+{"who":"andy","mode":"talking-head","say":["Alright, yes. That is a legitimate question. Does making Erin and Pete feel bad make me feel better? ",{"act":"Erin & Gabe and Alice & Pete argue in background"}," Yeah. Yeah, it does."]}
 {"scene":49}
 {"who":"pam","say":"So, imagine like the real estate version of Michael Scott and that was this guy. He did half the interview as Ace Ventura."}
 {"who":"jim","say":"Tell me about the cologne. How much?"}
@@ -543,7 +543,7 @@
 {"who":"oscar","as":"{oscar}'s Computer","say":"My grandfather know. Mah Jong will be here to stay. Hobbies of the East continues in a moment."}
 {"who":"oscar","say":"You could all be doing this, just saying."}
 {"scene":51}
-{"who":"oscar","say":"I watch way too many ads online and I don't do enough situps. So I bought these. Now, every time an ad pops up online, I get 30 seconds of ab blasting. I call it Ads for Abs. Ironically, I learned about the boots from an ad online."}
+{"who":"oscar","mode":"talking-head","say":"I watch way too many ads online and I don't do enough situps. So I bought these. Now, every time an ad pops up online, I get 30 seconds of ab blasting. I call it Ads for Abs. Ironically, I learned about the boots from an ad online."}
 {"scene":52}
 {"who":"stanley","say":"Why can't you just do regular sit-ups?"}
 {"who":"oscar","say":["I'll tell you why. Because...the floor...is...disgusting. Yeah, my trainer said everybody fails working out, that's how you win. Alright ",{"act":"tries to pull himself up"}," Ok. Kevin? A little help buddy?"]}

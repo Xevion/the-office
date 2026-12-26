@@ -2,23 +2,23 @@
 {"who":"oscar","say":[{"act":"Dwight enters dressed as Recyclops"}," Not again."]}
 {"who":"dwight","say":"Bow down before Recyclops."}
 {"scene":2}
-{"who":"jim","say":"Five years ago, corporate said we had to start a recycling program for Earth Day so Dwight took the lead on that and introduced us to a very close friend of his named Recyclops."}
+{"who":"jim","mode":"talking-head","say":"Five years ago, corporate said we had to start a recycling program for Earth Day so Dwight took the lead on that and introduced us to a very close friend of his named Recyclops."}
 {"scene":3}
 {"who":"dwight","say":"Happy Earth Day, everyone. I'm Recyclops. Did you know that an old milk carton can be sawed in half and used as a planter?"}
 {"scene":4}
-{"who":"jim","say":"The next year he really stepped things up."}
+{"who":"jim","mode":"talking-head","say":"The next year he really stepped things up."}
 {"scene":5}
 {"who":"dwight","say":"Who has put a number seven plastic in a number four bin?"}
 {"scene":6}
-{"who":"jim","say":"A year after that Recylcops really began to take shape."}
+{"who":"jim","mode":"talking-head","say":"A year after that Recylcops really began to take shape."}
 {"scene":7}
 {"who":"dwight","say":"Recylops will drown you in your over-watered lawns."}
 {"scene":8}
-{"who":"jim","say":"Then tragedy struck Recyclops when his fictional planet was attacked by some other fictitious thing... I can't remember."}
+{"who":"jim","mode":"talking-head","say":"Then tragedy struck Recyclops when his fictional planet was attacked by some other fictitious thing... I can't remember."}
 {"scene":9}
 {"who":"dwight","say":"Recyclops will have his revenge."}
 {"scene":10}
-{"who":"jim","say":"I think this was also the year he renounced Earth Day and vowed to the destroy the planet he once loved."}
+{"who":"jim","mode":"talking-head","say":"I think this was also the year he renounced Earth Day and vowed to the destroy the planet he once loved."}
 {"scene":11}
 {"who":"pam","say":"Oh my God, you guys, look. It's Recyclops."}
 {"who":"dwight","say":["Recyclops destroys! ",{"act":"starts tearing through the office"}]}
@@ -29,10 +29,10 @@
 {"who":"andy","say":"That's aerosol spray. It's terrible for the environment."}
 {"who":"dwight","say":"Humans are terrible for the environment."}
 {"scene":12}
-{"who":"pam","say":"The thing I like most about Recyclops is that he's creating a different world for our child."}
-{"who":"jim","say":"Mmm."}
-{"who":"pam","say":"A world where you truly can be anything you want."}
-{"who":"jim","say":["God bless you, Recyclops. And your cold robot heart. ",{"act":"Dwight throws an aluminum can towards the recycling bin and misses"}]}
+{"who":"pam","mode":"talking-head","say":"The thing I like most about Recyclops is that he's creating a different world for our child."}
+{"who":"jim","mode":"talking-head","say":"Mmm."}
+{"who":"pam","mode":"talking-head","say":"A world where you truly can be anything you want."}
+{"who":"jim","mode":"talking-head","say":["God bless you, Recyclops. And your cold robot heart. ",{"act":"Dwight throws an aluminum can towards the recycling bin and misses"}]}
 {"scene":13}
 {"who":"michael","say":[{"act":"seated"}," Ok. Ok. How 'bout this? ",{"act":"rises, waves, sits back down"}]}
 {"who":"pam","say":"That's great."}
@@ -41,7 +41,7 @@
 {"who":"michael","say":"Nope. Then my face is down. They can't see my face."}
 {"who":"meredith","say":"And it looks like you're taking a dump."}
 {"scene":14}
-{"who":"michael","say":"Alan Brand is the CEO of the company, if title's important to you, has personally invited moi to go to New York to the shareholder's meeting  and sit up on the stage with the board of directors. And at some point they are going to introduce me as the most successful branch manager that they have. And then Michael Scott turns and waves to the crowd... and the crowd goes wild."}
+{"who":"michael","mode":"talking-head","say":"Alan Brand is the CEO of the company, if title's important to you, has personally invited moi to go to New York to the shareholder's meeting and sit up on the stage with the board of directors. And at some point they are going to introduce me as the most successful branch manager that they have. And then Michael Scott turns and waves to the crowd... and the crowd goes wild."}
 {"scene":15}
 {"who":"andy","say":[{"act":"doing an announcer voice"}," Ladies and gentlemen from Scranton, Pennsylvania, please welcome Michael 'The Machine' Scott. ",{"act":"Michael waves, twirls and sits down"}]}
 {"who":"pam","say":"Don't do the twirl."}
@@ -52,7 +52,7 @@
 {"who":"michael","say":"Ok. Obviously I'm not going to do the twirl. I only did it because I nailed the wave."}
 {"who":"phyllis","say":"Yeah, good. Don't do it."}
 {"scene":16}
-{"who":"michael","say":"I am not going to do the twirl. Alright? It's not even a twirl, it's a spin. I might do the spin."}
+{"who":"michael","mode":"talking-head","say":"I am not going to do the twirl. Alright? It's not even a twirl, it's a spin. I might do the spin."}
 {"scene":17}
 {"who":"oscar","say":"The long term problem is bad investments that they need to dump. The short term problem is the company has no cash and there's no where to get it."}
 {"who":"michael","say":"Ok, Oscar, I don't need the whole enchilada just the bullet points."}
@@ -65,7 +65,7 @@
 {"who":"kevin","say":[{"act":"at window in conference room"}," Check it out, guys. There's a limo down here. ",{"act":"everyone heads to the conference room"}," Michael, look. Oh, man."]}
 {"who":"michael","say":"They sent a limo."}
 {"scene":18}
-{"who":"michael","say":"Town cars suck. Town car is something that a company sends when they're in trouble. A limousine is something that a company sends when they have cause for celebration. And in this case I think we are celebrating me."}
+{"who":"michael","mode":"talking-head","say":"Town cars suck. Town car is something that a company sends when they're in trouble. A limousine is something that a company sends when they have cause for celebration. And in this case I think we are celebrating me."}
 {"scene":19}
 {"who":"michael","say":[{"act":"everyone is rushing down the stairs to see the limo"}," Oh, wait. Wait. Wow. Wow! Oh, no way. Look at that."]}
 {"who":"dwight","say":"What kind of mileage does this baby get?"}
@@ -81,9 +81,9 @@
 {"who":"michael","say":"The limo seats eight. Ok. Then Jim and Pam and Ryan plus a guest."}
 {"who":["jim","pam"],"as":"{jim} & {pam}","say":"No thanks."}
 {"who":"ryan","say":"I'll use it when you're done."}
-{"who":"michael","say":[{"act":"others  start raising their hands to be picked"}," Mmm... whoa."]}
+{"who":"michael","say":[{"act":"others start raising their hands to be picked"}," Mmm... whoa."]}
 {"scene":20}
-{"who":"oscar","say":"The Dunder Mifflin stock symbol is DMI. Do you know what that stands for? Dummies, morons and idiots. Because that's what you'd  have to be to own it. And, as one of those idiots, I believe the board owes me answers."}
+{"who":"oscar","mode":"talking-head","say":"The Dunder Mifflin stock symbol is DMI. Do you know what that stands for? Dummies, morons and idiots. Because that's what you'd have to be to own it. And, as one of those idiots, I believe the board owes me answers."}
 {"scene":21}
 {"who":"michael","say":[{"act":"in the limo with Dwight, Andy and Oscar"}," I wish the windows weren't tinted so people could see us in here."]}
 {"who":"andy","say":"Hey, guys, do you think anyone might have had sex in here?"}
@@ -145,7 +145,7 @@
 {"who":"registrar","say":"For those of you with questions, please line up behind one of the four microphones that have been placed in the aisles."}
 {"who":"dwight","say":["Coming through. Che, che, che, che, che, che. ",{"act":"spots microphone and gets in line, sees an empty mic and attempts to get there first"}," Excuse me. Excuse me. Excuse me. Excuse me. ",{"act":"a line appears from nowhere"}," Ah. Damn it. ",{"act":" heads back to the original line which is now even longer"}," Wha- okay ",{"act":"grunts"}]}
 {"scene":27}
-{"who":"dwight","say":"I was hoping to lob Michael his softball question early. I wanted to swing by the garment district, pick up a few crates of my shirts. I got a shirt guy."}
+{"who":"dwight","mode":"talking-head","say":"I was hoping to lob Michael his softball question early. I wanted to swing by the garment district, pick up a few crates of my shirts. I got a shirt guy."}
 {"scene":28}
 {"who":"oscar","say":["Can you believe this? The money they spent on this convention hall. ",{"act":"finding a seat"}," Excuse me, miss. I just want to take the stupid board of directors by their necks. This is so simple."]}
 {"who":"andy","say":"Yeah. Well, you should do that. Get in line."}
@@ -195,18 +195,18 @@
 {"who":"kevin","say":"Does an email count?"}
 {"who":"jim","say":"Yes."}
 {"who":"kevin","say":["Yeah. ",{"act":"everyone raises hands again"}]}
-{"who":"jim","say":["I am just as much of a boss as Michael and I can do anything that Michael can do. Alright?  Who here believes that I have as much power as Michael? ",{"act":"Pam, after a moment,  is the only one who raises her hand"}]}
+{"who":"jim","say":["I am just as much of a boss as Michael and I can do anything that Michael can do. Alright? Who here believes that I have as much power as Michael? ",{"act":"Pam, after a moment, is the only one who raises her hand"}]}
 {"scene":34}
-{"who":"pam","say":"I forgot I have to support him no matter what. Close one."}
+{"who":"pam","mode":"talking-head","say":"I forgot I have to support him no matter what. Close one."}
 {"scene":35}
 {"who":"oscar","say":"These questions are bush league."}
 {"who":"andy","say":["You should get up and say something. You've got to be true to what's in there. ",{"act":"points to Oscar's heart"}," Don't be a wuss."]}
 {"scene":36}
-{"who":"andy","say":"I've always been the guy who can rally other people to rebel. In high school I organized a walk out over standardized testing. Got over 500 students to just skip the SATs. At the last second I chickened out, took it anyway, got a 1220, always regretted it. I feel lachrymose ."}
+{"who":"andy","mode":"talking-head","say":"I've always been the guy who can rally other people to rebel. In high school I organized a walk out over standardized testing. Got over 500 students to just skip the SATs. At the last second I chickened out, took it anyway, got a 1220, always regretted it. I feel lachrymose ."}
 {"scene":37}
 {"who":"david-wallace","say":[{"act":"over the crowd booing"}," Believe me everyone is working very hard, working weekends, struggling, trying to right the ship."]}
 {"who":"shareholder","say":"You're a criminal."}
-{"who":"michael","say":"Hey, hey, hey. I'm sorry. These are not criminals. They are nice. They invited me to come here today. They invited me to their hospitality suite where I  had free food and it was delicious. Get this. Know how nice they are? The sent a stretch limo all the way to pick me up in Scranton. That's -"}
+{"who":"michael","say":"Hey, hey, hey. I'm sorry. These are not criminals. They are nice. They invited me to come here today. They invited me to their hospitality suite where I had free food and it was delicious. Get this. Know how nice they are? The sent a stretch limo all the way to pick me up in Scranton. That's -"}
 {"who":"shareholder","say":"Limousine?"}
 {"who":"michael","say":"Yes."}
 {"who":"shareholder","say":["You're all corrupt. You should be in jail. ",{"act":"crowd agrees"}]}
@@ -305,11 +305,11 @@
 {"scene":46}
 {"who":"michael","say":[{"act":"zipping through the hall while texting"}]}
 {"scene":47}
-{"who":"michael","say":"Yes it is a thrill to be honored by one's company. To have the people that you work for stop for a minute and say, 'Wow. Great job.'  That is what it is all about. Not the perks. Perks? The perks. I could take or leave the perks.  Limos are for people who make the company money not lose millions and have no plan. So we're leaving early. After all, we are the only ones with anything to celebrate."}
+{"who":"michael","mode":"talking-head","say":"Yes it is a thrill to be honored by one's company. To have the people that you work for stop for a minute and say, 'Wow. Great job.' That is what it is all about. Not the perks. Perks? The perks. I could take or leave the perks. Limos are for people who make the company money not lose millions and have no plan. So we're leaving early. After all, we are the only ones with anything to celebrate."}
 {"scene":48}
 {"who":"okeefe","say":"He can take the bus. He's had his limo ride."}
 {"scene":49}
-{"who":"michael","say":[{"act":"running out of the building with Oscar, Andy, and Dwight"}," Oscar! Oscar! Come on!  There he is! There he is! Go! Go! Go! Go! Go! Go! Go!  Scranton! Scranton! Scranton! Dunder Mifflin!"]}
+{"who":"michael","say":[{"act":"running out of the building with Oscar, Andy, and Dwight"}," Oscar! Oscar! Come on! There he is! There he is! Go! Go! Go! Go! Go! Go! Go! Scranton! Scranton! Scranton! Dunder Mifflin!"]}
 {"scene":50}
 {"who":"alan","say":"The gentleman in the, uh, glasses."}
 {"who":"dwight","say":["Dwight Schrute, Scranton branch. I just want to say that I have been standing in this line all day and if this line is any indication of how this company is being run then we are in big trouble. ",{"act":"cheers from crowd"}," Thank you. Right. I know. And I just want to say that I believe that there are options out there. ",{"act":"crowd still applauding"}," A take a number option like they have in a deli. What about line varieties? Like an express line for quick comments of ten words or less. They can move much more efficiently. What about ropes along the lines that you can hold on to."]}

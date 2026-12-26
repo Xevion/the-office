@@ -23,19 +23,19 @@
 {"who":"kevin","say":"But what are we going to do with this hacked off part?"}
 {"who":"michael","say":"Well, that is a perfectly good mini-tree, Kevin. And we are going to sell that to charity. That's what Christmas is all about."}
 {"scene":3}
-{"who":"jim","say":["So this year, for the first time ever, I got Pam in Secret Santa. And I got her this teapot, which I know she really wants, so she can make tea at her desk. But I'm also going to stuff it with some inside jokes. Like, this is my high school yearbook photo. She saw it at the party, and it really makes her laugh. Not sure why. What else .. ooh. This is a hot sauce packet. She put this on a hot dog a couple years ago because she thought it was ketchup. And it was really funny, so I kept the other two. ",{"act":"holds up a miniature pencil"}," This would take a little too long to explain, so I won't. And this is the card. Because Christmas is the time to tell people how you feel."]}
+{"who":"jim","mode":"talking-head","say":["So this year, for the first time ever, I got Pam in Secret Santa. And I got her this teapot, which I know she really wants, so she can make tea at her desk. But I'm also going to stuff it with some inside jokes. Like, this is my high school yearbook photo. She saw it at the party, and it really makes her laugh. Not sure why. What else .. ooh. This is a hot sauce packet. She put this on a hot dog a couple years ago because she thought it was ketchup. And it was really funny, so I kept the other two. ",{"act":"holds up a miniature pencil"}," This would take a little too long to explain, so I won't. And this is the card. Because Christmas is the time to tell people how you feel."]}
 {"scene":4}
 {"who":"angela","say":"Is there anything we're missing? Phyllis, you got the lights?"}
 {"who":"phyllis","say":["Yes, I got those cute little ones. ",{"act":"Angela looks at her disapprovingly"}," Do you think I should have gotten the big ones?"]}
 {"who":"angela","say":"We'll see."}
 {"scene":5}
-{"who":"ryan","say":"Angela drafted me into the party planning committee. Her memo said that we need to prepare for every possible disaster. Which to me seems excessive."}
+{"who":"ryan","mode":"talking-head","say":"Angela drafted me into the party planning committee. Her memo said that we need to prepare for every possible disaster. Which to me seems excessive."}
 {"scene":6}
-{"who":"michael","say":[{"act":"comes into the conference room in a Santa hat and beard"},"  Merry Christmas! Ho, ho, ho, ",{"act":"points to Ryan"}," pimp. I'm kidding. What do we got, what do we got? How many plates are we getting?"]}
+{"who":"michael","say":[{"act":"comes into the conference room in a Santa hat and beard"}," Merry Christmas! Ho, ho, ho, ",{"act":"points to Ryan"}," pimp. I'm kidding. What do we got, what do we got? How many plates are we getting?"]}
 {"who":"angela","say":"Fifty."}
 {"who":"michael","say":"Double it. Double everything. Double ice cream. Double napkins. Double it. On me."}
 {"scene":7}
-{"who":"michael","say":"It was a tough year. I had to fire somebody this year. This party has to really rock. Check it out. Christmas bonus. 3,000 G's. I got this for helping save the company money. So I guess some good came out of firing Devon after all. Maybe I should call him and tell him that."}
+{"who":"michael","mode":"talking-head","say":"It was a tough year. I had to fire somebody this year. This party has to really rock. Check it out. Christmas bonus. 3,000 G's. I got this for helping save the company money. So I guess some good came out of firing Devon after all. Maybe I should call him and tell him that."}
 {"scene":8}
 {"who":"michael","say":"I want people to cut loose. I want people making out in closets. I want people hanging from the ceilings, lamp shades on the heads. I want it to be a Playboy Mansion party. And also, I want you to spread the word that I will have my digital camera. And I'll be taking pictures all along the way. And the best and craziest thing that happens will be on the cover of the newsletter. Incentive."}
 {"who":"pam","say":"You do realize that we can't serve liquor at the party."}
@@ -62,11 +62,11 @@
 {"scene":12}
 {"who":"dwight","say":[{"act":"now wearing an elf hat and ears"}," Okay, everybody listen up! It is time to get your presents, wrap them, and place them under the tree like so. If you do not get your present wrapped and under the tree within the next five minutes you will be disqualified from Secret Santa. All right? No exceptions except Michael."]}
 {"scene":13}
-{"who":"toby","say":"I got Angela. She is into these posters of babies dressed as adults. I got her one of those. I felt kind of weird buying that."}
+{"who":"toby","mode":"talking-head","say":"I got Angela. She is into these posters of babies dressed as adults. I got her one of those. I felt kind of weird buying that."}
 {"scene":14}
-{"who":"oscar","say":"I got Creed. And to tell you the truth, I don't know anything about Creed. I know his name's Creed. I know he works right over there. I think he's Irish and I .. I got him this shamrock keychain."}
+{"who":"oscar","mode":"talking-head","say":"I got Creed. And to tell you the truth, I don't know anything about Creed. I know his name's Creed. I know he works right over there. I think he's Irish and I .. I got him this shamrock keychain."}
 {"scene":15}
-{"who":"kevin","say":["I got myself for Secret Santa. I was supposed to tell somebody, but I didn't ",{"act":"smiles happily"},"."]}
+{"who":"kevin","mode":"talking-head","say":["I got myself for Secret Santa. I was supposed to tell somebody, but I didn't ",{"act":"smiles happily"},"."]}
 {"scene":16}
 {"who":"michael","say":"You get something good this year?"}
 {"who":"jim","say":"I think I did a pretty good job."}
@@ -91,7 +91,7 @@
 {"who":"dwight","say":"Hey, I could get some flares from my car."}
 {"who":"michael","say":"No, no. Shake it off, everybody. Just, let's do Secret Santa."}
 {"scene":18}
-{"who":"michael","say":"Presents are the best way to show someone how much you care. It's like this tangible thing that you can point to and say, \"Hey, man, I love you this many dollars worth.\""}
+{"who":"michael","mode":"talking-head","say":"Presents are the best way to show someone how much you care. It's like this tangible thing that you can point to and say, \"Hey, man, I love you this many dollars worth.\""}
 {"scene":19}
 {"who":"dwight","say":"First present, Oscar."}
 {"who":"oscar","say":[{"act":"rips off the wrapping"}," Shower radio. Neat."]}
@@ -103,9 +103,9 @@
 {"who":"jim","say":"Great. Where did you get it?"}
 {"who":"creed","say":"I don't know. It was so long ago."}
 {"scene":20}
-{"who":"jim","say":["He obviously forgot to get me something, and then he went in his closet and dug out this little number ",{"act":"holds up way-too-short sleeves"}," and then threw it in a bag."]}
+{"who":"jim","mode":"talking-head","say":["He obviously forgot to get me something, and then he went in his closet and dug out this little number ",{"act":"holds up way-too-short sleeves"}," and then threw it in a bag."]}
 {"scene":21}
-{"who":"creed","say":"Yep. That's exactly what happened."}
+{"who":"creed","mode":"talking-head","say":"Yep. That's exactly what happened."}
 {"scene":22}
 {"who":"dwight","say":"Pam."}
 {"who":"pam","say":[{"act":"opens up her present"}," Oh, my god! Thank you very much, Santa, whoever you are. It's awesome."]}
@@ -125,7 +125,7 @@
 {"who":"phyllis","say":"I knitted it for you."}
 {"who":"michael","say":["An oven mitt? Okay. ",{"act":"walks out"}]}
 {"scene":23}
-{"who":"michael","say":"So Phyllis is basically saying, \"Hey Michael, I know you did a lot to help the office this year but I only care about you a homemade oven mitt's worth.\" I gave Ryan an iPod."}
+{"who":"michael","mode":"talking-head","say":"So Phyllis is basically saying, \"Hey Michael, I know you did a lot to help the office this year but I only care about you a homemade oven mitt's worth.\" I gave Ryan an iPod."}
 {"scene":24}
 {"who":"kevin","say":"Should we just keep opening up the presents?"}
 {"who":"dwight","say":"We don't do anything until Michael gives us further instructions."}
@@ -140,7 +140,7 @@
 {"who":"angela","say":"It sounds mean."}
 {"who":"michael","say":"Shut it. No, it's not. Okay, just give it a shot."}
 {"scene":25}
-{"who":"angela","say":["Michael should have asked the party planning committee first. He's not supposed to just spring things on us out of nowhere. ",{"act":"starts to cry"}]}
+{"who":"angela","mode":"talking-head","say":["Michael should have asked the party planning committee first. He's not supposed to just spring things on us out of nowhere. ",{"act":"starts to cry"}]}
 {"scene":26}
 {"who":"michael","say":"Okay, Meredith is up first. Here's the deal. You can either pick a new gift or you can steal somebody else's gift that they've already gotten, like the oven mitt."}
 {"who":"meredith","say":"I'll take the teapot."}
@@ -160,7 +160,7 @@
 {"who":"angela","say":"I'll take the poster. Some people like these."}
 {"who":"kelly","say":"I will steal the iPod."}
 {"scene":28}
-{"who":"michael","say":"Everyone wants the iPod. It's a huge hit. It is almost a Christmas miracle."}
+{"who":"michael","mode":"talking-head","say":"Everyone wants the iPod. It's a huge hit. It is almost a Christmas miracle."}
 {"scene":29}
 {"who":"michael","say":"Oh, well, Oscar, you little gourmand, you have the next turn."}
 {"who":"oscar","say":"I'll take the ... teapot."}
@@ -172,21 +172,21 @@
 {"who":"meredith","say":"I'll take the oven mitt."}
 {"who":"michael","say":"Sucker! See, I wanted somebody to take it. Boom! Reverse psychology."}
 {"scene":30}
-{"who":"michael","say":"Reverse psychology is an awesome tool. I don't know if you guys know about it, but basically you make someone think the opposite of what you believe and that tricks them into doing something stupid. Works like a charm."}
+{"who":"michael","mode":"talking-head","say":"Reverse psychology is an awesome tool. I don't know if you guys know about it, but basically you make someone think the opposite of what you believe and that tricks them into doing something stupid. Works like a charm."}
 {"scene":31}
 {"who":"michael","say":[{"act":"opens present"}," \"In addition to these paintball pellets, your gift includes two paintball lessons with Dwight Schrute.\""]}
 {"who":"dwight","say":"You and me, Michael. Yes!"}
 {"who":"michael","say":"Who wants to take paintball lessons? How is that better than an iPod?"}
 {"who":"dwight","say":"I never said it was better than an iPod."}
 {"scene":32}
-{"who":"dwight","say":"Michael keeps bragging about his iPod, but you know what? Two paintball lessons with someone as experienced as I am is worth easily, like, 2 grand."}
+{"who":"dwight","mode":"talking-head","say":"Michael keeps bragging about his iPod, but you know what? Two paintball lessons with someone as experienced as I am is worth easily, like, 2 grand."}
 {"scene":33}
 {"who":"dwight","say":[{"act":"shooting paintball gun at target"}," Take that, Saddam!"]}
 {"scene":34}
 {"who":"michael","say":"Last gift. Kevin."}
 {"who":"kevin","say":"I want the foot bath."}
 {"scene":35}
-{"who":"kevin","say":["That's the thing I bought myself. I'm really psyched to use it. ",{"act":"pauses"}," Maybe I should have taken the iPod. Oh, shoot."]}
+{"who":"kevin","mode":"talking-head","say":["That's the thing I bought myself. I'm really psyched to use it. ",{"act":"pauses"}," Maybe I should have taken the iPod. Oh, shoot."]}
 {"scene":36}
 {"who":"dwight","say":"Pam, steal something or pick the final gift."}
 {"who":"pam","say":"I want the iPod."}
@@ -200,7 +200,7 @@
 {"who":"dwight","say":"Yes! There you go. I want the teapot. Gracias."}
 {"who":"jim","say":"Got to be kidding me."}
 {"scene":37}
-{"who":"dwight","say":"Yankee Swap is like Machiavelli meets ... Christmas."}
+{"who":"dwight","mode":"talking-head","say":"Yankee Swap is like Machiavelli meets ... Christmas."}
 {"scene":38}
 {"who":"michael","say":[{"act":"after Phyllis leaves suddenly"}," What is she so upset about?"]}
 {"who":"pam","say":"Maybe because you hated her present so much."}
@@ -213,7 +213,7 @@
 {"who":"michael","say":"It wasn't. It wasn't that much. It was $3,000."}
 {"who":"stanley","say":"All right, I'm done now."}
 {"scene":39}
-{"who":"michael","say":"Unbelievable. I do the nicest thing that anyone has ever done for these people and they freak out. Well, happy birthday, Jesus. Sorry your party's so lame."}
+{"who":"michael","mode":"talking-head","say":"Unbelievable. I do the nicest thing that anyone has ever done for these people and they freak out. Well, happy birthday, Jesus. Sorry your party's so lame."}
 {"scene":40}
 {"who":"liquor-store-clerk","say":"It comes to $166.41."}
 {"who":"michael","say":"All right, now, you're the expert. Is this enough to get 20 people plastered?"}
@@ -231,7 +231,7 @@
 {"who":"jim","say":"Okay .."}
 {"who":"dwight","say":[".. and pouring it directly into your nose, like so. ",{"act":"demonstrates"}]}
 {"scene":42}
-{"who":"jim","say":"To think that my gift for Pam will be used for that, it's a little too much to handle."}
+{"who":"jim","mode":"talking-head","say":"To think that my gift for Pam will be used for that, it's a little too much to handle."}
 {"scene":43}
 {"who":"roy","say":"This is awesome."}
 {"who":"pam","say":"I know. It's totally going to change the way I work out."}
@@ -248,7 +248,7 @@
 {"who":"meredith","say":"Me. Please."}
 {"who":"michael","say":"Go, here we go!"}
 {"scene":45}
-{"who":"meredith","say":"The deal is that this is my last hurrah, cause I made a New Year's resolution that I'm not going to drink anymore. During the week."}
+{"who":"meredith","mode":"talking-head","say":"The deal is that this is my last hurrah, cause I made a New Year's resolution that I'm not going to drink anymore. During the week."}
 {"scene":46}
 {"who":"phyllis","say":"Hi guys."}
 {"who":"ryan","say":"Hey."}
@@ -291,7 +291,7 @@
 {"who":"jim","say":"Well, either way. This is an amazing gift because it comes with bonus gifts. Look inside."}
 {"who":"pam","say":[{"act":"opens teapot"}," Oh my god! The yearbook picture!"]}
 {"scene":51}
-{"who":"pam","say":"Yeah, I think I made the right choice."}
+{"who":"pam","mode":"talking-head","say":"Yeah, I think I made the right choice."}
 {"scene":52}
 {"who":"pam","say":["Oh, my God! It's incredible. ",{"act":"Jim reaches and steals his card back before she can notice it"}," Is this the Boggle timer?"]}
 {"who":"jim","say":"I didn't think you were going to get that one. I really didn't."}
@@ -336,7 +336,7 @@
 {"who":"oscar","say":"Michael? Poor Richard's?"}
 {"who":"michael","say":"Yeah, that sounds good."}
 {"scene":61}
-{"who":"michael","say":"Christmas is awesome. First of all, you get to spend time with people you love. Secondly, you can get drunk and no one can say anything. Third, you give presents. What's better than giving presents? And fourth, getting presents. So, four things. Not bad for one day. It's really the greatest day of all time."}
+{"who":"michael","mode":"talking-head","say":"Christmas is awesome. First of all, you get to spend time with people you love. Secondly, you can get drunk and no one can say anything. Third, you give presents. What's better than giving presents? And fourth, getting presents. So, four things. Not bad for one day. It's really the greatest day of all time."}
 {"scene":62}
 {"who":"michael","say":"Hey, Meredith. Heading over to Poor Richard's?"}
 {"who":"meredith","say":"Yep."}
@@ -350,16 +350,16 @@
 {"who":"creed","say":["Okay, okay. ",{"act":"gasping"}]}
 {"who":"oscar","say":"Creed."}
 {"scene":64,"deleted":2}
-{"who":"michael","say":"Remember on that animated special when they taught the uh, the monster to put the star on top? That's Dwight. Dwight's the monster that we taught to put the star on top of the tree. You take his teeth out, and he could put the star on top of the tree."}
+{"who":"michael","mode":"talking-head","say":"Remember on that animated special when they taught the uh, the monster to put the star on top? That's Dwight. Dwight's the monster that we taught to put the star on top of the tree. You take his teeth out, and he could put the star on top of the tree."}
 {"scene":65,"deleted":3}
 {"who":"pam","say":"Do you want me to help you with that?"}
 {"who":"phyllis","say":"Yeah."}
 {"scene":66,"deleted":3}
-{"who":"michael","say":"Phyllis and Angela and Meredith are helpers. I guess Angela's kind of... Angela's little. Phyllis and Meredith are not little. Pam is sort of a medium helper."}
+{"who":"michael","mode":"talking-head","say":"Phyllis and Angela and Meredith are helpers. I guess Angela's kind of... Angela's little. Phyllis and Meredith are not little. Pam is sort of a medium helper."}
 {"scene":67,"deleted":4}
 {"who":"dwight","say":"Okay. Christmas lights? Good. Tinsel? Good. Star? Good."}
 {"scene":68,"deleted":4}
-{"who":"michael","say":"Dwight is... Dwight looks like Spock to me. He always wears the ears, and I always give him grief about looking like Spock, and he hates it because he has a different pair of ears that he wears to be Spock, for some reason."}
+{"who":"michael","mode":"talking-head","say":"Dwight is... Dwight looks like Spock to me. He always wears the ears, and I always give him grief about looking like Spock, and he hates it because he has a different pair of ears that he wears to be Spock, for some reason."}
 {"scene":69,"deleted":5}
 {"who":"dwight","say":"Question, Pam. Is Roy coming to the party?"}
 {"who":"pam","say":"Yes."}
@@ -369,13 +369,13 @@
 {"who":"phyllis","say":"I'm bringing someone."}
 {"who":"dwight","say":"Really?"}
 {"scene":70,"deleted":5}
-{"who":"phyllis","say":["I invited someone to the party. Bob Vance. He works at Vance Refrigeration next door. That's how we met. ",{"act":"whispers"}," He's my boyfriend."]}
+{"who":"phyllis","mode":"talking-head","say":["I invited someone to the party. Bob Vance. He works at Vance Refrigeration next door. That's how we met. ",{"act":"whispers"}," He's my boyfriend."]}
 {"scene":71,"deleted":6}
 {"who":"dwight","say":"Everyone, please remain calm until we receive further instructions."}
 {"who":"pam","say":"Just let us open up the presents, Dwight."}
 {"who":"dwight","say":"Absolutely... not."}
 {"scene":72,"deleted":6}
-{"who":"dwight","say":"What separates humans from jungle beasts? The fact that we have rules. When humans give each other gifts, they do it properly and orderly. When bears give each other gifts they just rip open a fox carcass and present it to their mate. I prefer the human way."}
+{"who":"dwight","mode":"talking-head","say":"What separates humans from jungle beasts? The fact that we have rules. When humans give each other gifts, they do it properly and orderly. When bears give each other gifts they just rip open a fox carcass and present it to their mate. I prefer the human way."}
 {"scene":73,"deleted":7}
 {"who":"oscar","say":"Man, I really wanted that. I really wanted the shower radio, too."}
 {"who":"michael","say":"Well, thank God you didn't steal my oven mitt. And Oscar, you little gourmand, your turn."}
@@ -402,9 +402,9 @@
 {"who":"darryl","say":"Yeah."}
 {"who":"kevin","manner":"singing","say":["So open eyes Lend us an ear We wanna say Merry Christmas and Happy New Year ",{"act":"Darryl whooping"}," Yeah."]}
 {"scene":78,"deleted":10}
-{"who":"kevin","say":"I'm the DJ because I really know how to heat up a party."}
+{"who":"kevin","mode":"talking-head","say":"I'm the DJ because I really know how to heat up a party."}
 {"scene":79,"deleted":11}
-{"who":"dwight","say":"I do enjoy a drink now and again, but tonight, no. I am also an officer of the law and I'm unofficially on the clock. I need to stay sober and alert. Also, on a personal note, I'm not at my best when I drink."}
+{"who":"dwight","mode":"talking-head","say":"I do enjoy a drink now and again, but tonight, no. I am also an officer of the law and I'm unofficially on the clock. I need to stay sober and alert. Also, on a personal note, I'm not at my best when I drink."}
 {"scene":80,"deleted":12}
 {"who":"ryan","say":"I actually got that for you. I had you originally."}
 {"who":"toby","say":["Oh, cool. It looks really interesting. What did you end up with? ",{"act":"Ryan pulls Creed's old coat out of a bag"}," Sorry."]}
@@ -419,9 +419,9 @@
 {"who":"oscar","say":"You're kidding. What was your DJ name?"}
 {"who":"creed","say":"Whacky-weed Creed."}
 {"scene":82,"deleted":13}
-{"who":"oscar","say":"Turns out that Creed is a pretty interesting guy."}
+{"who":"oscar","mode":"talking-head","say":"Turns out that Creed is a pretty interesting guy."}
 {"scene":83,"deleted":14}
 {"who":"angela","say":"You behaved very badly tonight."}
 {"who":"kelly","say":"Sorry?"}
 {"scene":84,"deleted":14}
-{"who":"michael","say":"See, that's what Christmas is all about to me, is when you see someone open a gift and you think, \"Man, I wish I got that.\" I mean, that's just such a great feeling, to watch other people envying a gift that you gave to somebody else. I don't know, it's just... I don't know, just makes you kind of feel good."}
+{"who":"michael","mode":"talking-head","say":"See, that's what Christmas is all about to me, is when you see someone open a gift and you think, \"Man, I wish I got that.\" I mean, that's just such a great feeling, to watch other people envying a gift that you gave to somebody else. I don't know, it's just... I don't know, just makes you kind of feel good."}

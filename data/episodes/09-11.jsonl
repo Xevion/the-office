@@ -1,8 +1,8 @@
 {"scene":1}
-{"who":"none","say":[{"act":"Dwight's computer chimes"}]}
+{"act":"Dwight's computer chimes"}
 {"who":"new-instant-message","say":"Stone & Son Suit Warehouse contract expired with their paper provider! Go get it! -David Wallace"}
 {"scene":2}
-{"who":"dwight","say":["Stone and Son Suit Warehouse recently lost their paper provider. They're a family owned business ",{"act":"chuckles"},". Jim and I used to clean up at those. We'd go in pretending to be family - brothers. We did it at a family owned law firm, at a family owned construction company, and a family owned motorcycle store.  Jim and Dwight Shrupert. I was the dynamic, likeable winner that was doted upon by Mom. And Jim was the closeted foot fetishist pretending to belong. The client never knew any of that, but I knew."]}
+{"who":"dwight","mode":"talking-head","say":["Stone and Son Suit Warehouse recently lost their paper provider. They're a family owned business ",{"act":"chuckles"},". Jim and I used to clean up at those. We'd go in pretending to be family - brothers. We did it at a family owned law firm, at a family owned construction company, and a family owned motorcycle store. Jim and Dwight Shrupert. I was the dynamic, likeable winner that was doted upon by Mom. And Jim was the closeted foot fetishist pretending to belong. The client never knew any of that, but I knew."]}
 {"scene":3}
 {"who":"dwight","say":[{"act":"on phone with Jim"}," I hope you've been paying your wig storage bills Jimbo, because it's time for another episode of \"Handsome and Stinky, paper brothers for hire\"."]}
 {"who":"jim","say":"Sorry, Stinky, can't do it. Too busy."}
@@ -33,7 +33,7 @@
 {"who":"kevin","say":"Hey, so how was it? I mean... the sex with Jan."}
 {"who":"clark","say":"A gentleman doesn't discuss such matters. Especially when the feelings of a lady are involved."}
 {"scene":6}
-{"who":"clark","say":"Women reach their sexual peak at whatever age Jan was last week. I mean it was... like making love with a wild animal. But not like a cougar like you might think. It was uh... like a swarm of bees. Bees that just find something wrong with every hotel room."}
+{"who":"clark","mode":"talking-head","say":"Women reach their sexual peak at whatever age Jan was last week. I mean it was... like making love with a wild animal. But not like a cougar like you might think. It was uh... like a swarm of bees. Bees that just find something wrong with every hotel room."}
 {"scene":7}
 {"who":"meredith","say":"Nothing wrong with being a gentleman. Like my mom used to say, \"Talk classy, act nasty\"."}
 {"who":"clark","say":"What's with the wig Meredith?"}
@@ -58,7 +58,7 @@
 {"who":"oscar","say":["Try this one. ",{"act":"handing Erin a cup of espresso"}]}
 {"who":"erin","say":["Thank you! ",{"act":"leaves the room"}]}
 {"scene":10}
-{"who":"erin","say":"I don't really have time to think about Pete right now. I just have a lot going on with this whole shipment of pens. And I have a lot of people trusting me, and I would feel super guilty if I broke anyone's trust. About the pens."}
+{"who":"erin","mode":"talking-head","say":"I don't really have time to think about Pete right now. I just have a lot going on with this whole shipment of pens. And I have a lot of people trusting me, and I would feel super guilty if I broke anyone's trust. About the pens."}
 {"scene":11}
 {"who":"pam","say":"You ready for your interview?"}
 {"who":"darryl","say":"I was born ready! No, I suck at interviews. I had Andy's job in the bag until my interview."}
@@ -141,7 +141,7 @@
 {"who":"darryl","say":"Yeah."}
 {"who":"jim","say":"Let's do it!"}
 {"scene":17}
-{"who":"erin","say":"The pen delivery went amazing, and now I've got all these pens just waiting to be unpacked. But Pam did not tell me to unpack the pens, and I'm not one of those people who's just like, \"Uh, sure. I'll accept the pens when they come in, and then as soon as your back's turned, I unpack the pens and get all this credit as some great pen unpacker. On the other hand... they are just sitting here. Pam didn't tell me not to unpack them. Don't want to be a busybody, but I don't want to be a lazybones. Busybody, lazybones. Busybody, lazybones. Ahh! My brain is ping-ponging around in my head right now, it's insane! I'm sorry, what was your question again? Oh yeah, no. I've never had an espresso before. They're good though."}
+{"who":"erin","mode":"talking-head","say":"The pen delivery went amazing, and now I've got all these pens just waiting to be unpacked. But Pam did not tell me to unpack the pens, and I'm not one of those people who's just like, \"Uh, sure. I'll accept the pens when they come in, and then as soon as your back's turned, I unpack the pens and get all this credit as some great pen unpacker. On the other hand... they are just sitting here. Pam didn't tell me not to unpack them. Don't want to be a busybody, but I don't want to be a lazybones. Busybody, lazybones. Busybody, lazybones. Ahh! My brain is ping-ponging around in my head right now, it's insane! I'm sorry, what was your question again? Oh yeah, no. I've never had an espresso before. They're good though."}
 {"scene":18}
 {"who":"nellie","say":["A-bam! ",{"act":"slams espresso cup on table"}," My favorite is Viennese Amaretto. And the worst flavor I've tried so far is Alpine Select!"]}
 {"who":"kevin","say":["Yes! ",{"act":"giggles and picks up Angela"}]}
@@ -185,7 +185,7 @@
 {"who":"darryl","say":["\"Mandate\"- Always think of two men on a date. ",{"act":"awkward moment"}," I have gay friends... I have one gay friend. ",{"act":"to Jim"}," Oscar?"]}
 {"who":"jim","say":"Mm-hm"}
 {"who":"athlead-employee","say":"Alright, so what makes you think you'd be a good fit here?"}
-{"who":"darryl","say":[{"act":"freezes"}," Ummm... ",{"act":"a moment later"}," Alright. Obviously y'all look really busy, and uh, I don't want to waste your time anymore. Sorry, I just uhh... Obviously I'm not qualified to be here man, I'm...  I'm a warehouse manager, you know..."]}
+{"who":"darryl","say":[{"act":"freezes"}," Ummm... ",{"act":"a moment later"}," Alright. Obviously y'all look really busy, and uh, I don't want to waste your time anymore. Sorry, I just uhh... Obviously I'm not qualified to be here man, I'm... I'm a warehouse manager, you know..."]}
 {"who":"athlead-employee","say":"Darryl, I was a newspaper editor."}
 {"who":"athlead-employee","say":"Science teacher, volleyball coach."}
 {"who":"athlead-employee","say":"I work at a home shopping network."}
@@ -195,9 +195,9 @@
 {"who":"athlead-employee","say":"So how about we start over, hmm? Darryl, do you have any thoughts on the company?"}
 {"who":"darryl","say":["Yes, as a matter of fact, I uh... ",{"act":"pulls booklets from his bag"}," I wrote some down. There you go. ",{"act":"passes out booklets"}," Wow, this guy came prepared, it impresses me! ",{"act":"group laughs"}]}
 {"scene":21}
-{"who":"stanley","say":"Ah! So, this is what 2:00 P.M. looks like around here!"}
+{"who":"stanley","mode":"talking-head","say":"Ah! So, this is what 2:00 P.M. looks like around here!"}
 {"scene":22}
-{"who":"stanley","say":"I usually take a siesta about now."}
+{"who":"stanley","mode":"talking-head","say":"I usually take a siesta about now."}
 {"scene":23}
 {"who":"pete","to":"erin","say":"Stocking pens, huh? You're like the new office administrator."}
 {"who":"erin","say":"No, I just took over the pen shipment because Pam had to leave. When I say it out loud, I know that sounds insane, but it's the truth, I swear."}
@@ -244,7 +244,7 @@
 {"who":"pam","say":"I guess you gotta move to Philly after all."}
 {"who":"darryl","say":"Yes, I love Philly! Two-One-Five or die!"}
 {"scene":28}
-{"who":"pam","say":"No, I'm not upset. I'm really excited for Darryl... Maybe I'm a little disappointed that we'll be losing him."}
+{"who":"pam","mode":"talking-head","say":"No, I'm not upset. I'm really excited for Darryl... Maybe I'm a little disappointed that we'll be losing him."}
 {"scene":29}
 {"who":"kevin","say":"It feels really hot in here. Is it hot in here? It feels really really hot in here."}
 {"who":"oscar","say":"It's insane! They need to have the A.C. on year round! January too!"}

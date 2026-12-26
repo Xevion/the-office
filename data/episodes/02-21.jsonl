@@ -3,7 +3,7 @@
 {"who":"pam","say":"No."}
 {"who":"kevin","say":"'Cause I'm in a band. We really rock."}
 {"scene":2}
-{"who":"jim","say":"Yeah, I mean it's inevitable. I definitely overhear some wedding preparation, but I'm fine with it. She hears me arranging my social life. And we both have to hear Dwight order deer urine over the Internet, so it evens out."}
+{"who":"jim","mode":"talking-head","say":"Yeah, I mean it's inevitable. I definitely overhear some wedding preparation, but I'm fine with it. She hears me arranging my social life. And we both have to hear Dwight order deer urine over the Internet, so it evens out."}
 {"scene":3}
 {"who":"phyllis","say":"Oh I got the 'Save The Date'."}
 {"who":"pam","say":"Yeah?"}
@@ -12,9 +12,9 @@
 {"who":"angela","say":"I didn't get mine yet."}
 {"who":"pam","say":"Uh..."}
 {"scene":4}
-{"who":"pam","say":"There are a few people I decided not to invite, and that might make things kind of awkward but ...  it's my wedding. And I don't want anyone there who has called me a hussy."}
+{"who":"pam","mode":"talking-head","say":"There are a few people I decided not to invite, and that might make things kind of awkward but ... it's my wedding. And I don't want anyone there who has called me a hussy."}
 {"scene":5}
-{"who":"michael","say":"Yes, thanks, Fantastic Sam's. Adult Cut Plus. Comes with a shampoo and blow dry. We're doing I.D. photos today. Gotta represent."}
+{"who":"michael","mode":"talking-head","say":"Yes, thanks, Fantastic Sam's. Adult Cut Plus. Comes with a shampoo and blow dry. We're doing I.D. photos today. Gotta represent."}
 {"scene":6}
 {"who":"phyllis","say":"Uh, on or off?"}
 {"who":"id-photographer","say":"Off."}
@@ -23,14 +23,14 @@
 {"who":"phyllis","say":[{"act":"leaving the room"}," Excuse me."]}
 {"who":"dwight","say":"Clown paint."}
 {"scene":7}
-{"who":"dwight","say":"I.D. badges are long overdue. Security in this office park is a joke. Last year, I came to work with my spud gun in a duffel bag. I sat at my desk all day, with a rifle that shoots potatoes at 60 pounds per square inch. Can you imagine if I was deranged?"}
+{"who":"dwight","mode":"talking-head","say":"I.D. badges are long overdue. Security in this office park is a joke. Last year, I came to work with my spud gun in a duffel bag. I sat at my desk all day, with a rifle that shoots potatoes at 60 pounds per square inch. Can you imagine if I was deranged?"}
 {"scene":8}
 {"who":"michael","say":"That's a nice tie."}
 {"who":"ryan","say":"Thank you."}
 {"who":"michael","say":"That is... who makes that?"}
 {"who":"ryan","say":"Um, I don't..."}
 {"who":"michael","say":"Do you mind if I wear that for the photo?"}
-{"who":"ryan","say":"Um...  let's um, let's keep our clothes."}
+{"who":"ryan","say":"Um... let's um, let's keep our clothes."}
 {"scene":9}
 {"who":"oscar","say":"It's like child abuse. I say, if Jesus saw that, he'd freak out! He'd freak out, Toby! I mean on some levels... it's... and I'm supposed to work there. I'm supposed..."}
 {"who":"michael","say":[{"act":"walking into the Conference room"}," What's the dealio?"]}
@@ -89,11 +89,11 @@
 {"who":"pam","say":["Hey, Angela.",{"act":"hands her a Save The Date card"}," I didn't have your zip code."]}
 {"who":"angela","say":"Oh. Thanks."}
 {"scene":15}
-{"who":"angela","say":"It was hand delivered. But, I did get a Save The Date after all. It's not my taste."}
+{"who":"angela","mode":"talking-head","say":"It was hand delivered. But, I did get a Save The Date after all. It's not my taste."}
 {"scene":16}
 {"who":"toby","say":"You solved it?"}
 {"who":"michael","say":"Yes."}
-{"who":"toby","say":["Well, good.  We can, uh, throw that one out. ",{"act":"shuffles through papers"}]}
+{"who":"toby","say":["Well, good. We can, uh, throw that one out. ",{"act":"shuffles through papers"}]}
 {"who":"michael","say":"Are those all the other complains?"}
 {"who":"toby","say":"Mmm-Hm."}
 {"who":"michael","say":"I would like to see those please."}
@@ -103,7 +103,7 @@
 {"who":"michael","say":["Okay. ",{"act":"yanks the file away, despite Toby's resistance"}," There! No more conflict. ",{"act":"looks at the camera"}," I had to use win/lose on that. It was not pretty. ",{"act":"looks back at Toby"}," All right... is that it?"]}
 {"who":"toby","say":[{"act":"sighs and pulls out a box under his desk"}," It's all Dwight's."]}
 {"scene":17}
-{"who":"toby","say":"Every Friday at 4, I have a standing appointment with Dwight for him to file a grievance against Jim. I tell him that I'm sending them to a special file in New York. That box is the special file in New York."}
+{"who":"toby","mode":"talking-head","say":"Every Friday at 4, I have a standing appointment with Dwight for him to file a grievance against Jim. I tell him that I'm sending them to a special file in New York. That box is the special file in New York."}
 {"scene":18}
 {"who":"michael","say":"Ohh... God. Alright. Why do I have to do everything?"}
 {"scene":19}
@@ -115,7 +115,7 @@
 {"who":"pam","say":"Nice."}
 {"who":"michael","say":"You will notice that not one of these complaints is against me."}
 {"scene":21}
-{"who":"toby","say":["Actually, I have a separate folder for complaints against Michael. This ",{"act":"unlocks a drawer"},"is January through March of this year. ",{"act":"pulls out a fairly large folder"}]}
+{"who":"toby","mode":"talking-head","say":["Actually, I have a separate folder for complaints against Michael. This ",{"act":"unlocks a drawer"},"is January through March of this year. ",{"act":"pulls out a fairly large folder"}]}
 {"scene":22}
 {"who":"michael","say":["How many of you have at one time gone to Toby to complain about another employee? ",{"act":"looks at all the employees, most of whom raise their hands"}," And... did you get what you wanted, or were you merely listened to, you forget about your problem, and you move on? ",{"act":"employees mumble \"merely listen to and forgotten...\" "}," That is outrageous! I love this place... and it pains me to see all of the negativity festering... ",{"act":"sighs"}," Okay, today we are going to get everything out of these files and into the open, where it can be resolved. Alright, how about the Phyllis/Angela dispute?"]}
 {"who":"angela","say":"You already did me."}
@@ -128,7 +128,7 @@
 {"who":"pam","say":"Wait, what did it say?"}
 {"who":"michael","say":["Uh... ",{"act":"reading"},"\"Does she have to plan her wedding on office time? Couldn't she do that at home?\" ",{"act":"Pam looks Angela an angry look"}," Who else? Why don't we just warm up first? Warm up emotionally, all right?"]}
 {"scene":23}
-{"who":"pam","say":"I have this kind of big secret about Angela. And I've been really nice to her... and I haven't told anyone. And what the hell?!"}
+{"who":"pam","mode":"talking-head","say":"I have this kind of big secret about Angela. And I've been really nice to her... and I haven't told anyone. And what the hell?!"}
 {"scene":24}
 {"who":"michael","say":"Here is a Kelly complaint: \"Ryan never returns my calls.\" Ugh, join the club."}
 {"who":"ryan","say":"My voicemail's really spotty... sometimes..."}
@@ -178,11 +178,11 @@
 {"who":"michael","say":"Okay, well... all settled, then."}
 {"who":"phyllis","say":[{"act":"whispering to Angela"}," I don't like you."]}
 {"scene":30}
-{"who":"michael","say":"OK, Ryan.  You told Toby that Creed has a distinct old man smell?"}
+{"who":"michael","say":"OK, Ryan. You told Toby that Creed has a distinct old man smell?"}
 {"scene":31}
-{"who":"creed","say":"I know exactly what he's talking about. I sprout mung beans on a damp paper towel in my desk drawer. Very nutritious. But they smell like death."}
+{"who":"creed","mode":"talking-head","say":"I know exactly what he's talking about. I sprout mung beans on a damp paper towel in my desk drawer. Very nutritious. But they smell like death."}
 {"scene":32}
-{"who":"michael","say":"All right, Kevin. You are accused of making sexually suggestive remarks to Angela that made her feel uncomfortable. Solution:  Angela, you are to make sexually suggestive remarks to Kevin that will make him uncomfortable."}
+{"who":"michael","say":"All right, Kevin. You are accused of making sexually suggestive remarks to Angela that made her feel uncomfortable. Solution: Angela, you are to make sexually suggestive remarks to Kevin that will make him uncomfortable."}
 {"who":"kevin","say":"I accept your decision!"}
 {"scene":33}
 {"who":"jim","say":"Hey... you know what, Dwight? Maybe we should get our photo I.D. taken together."}
@@ -191,7 +191,7 @@
 {"who":"photographer","say":[{"act":"to Dwight, who is sitting in front of the camera"}," Smile."]}
 {"who":"dwight","say":"No."}
 {"scene":34}
-{"who":"dwight","say":"I never smile if I can help it. Showing one's teeth is a submission signal in primates. When someone smiles at me, all I see is a chimpanzee begging for its life."}
+{"who":"dwight","mode":"talking-head","say":"I never smile if I can help it. Showing one's teeth is a submission signal in primates. When someone smiles at me, all I see is a chimpanzee begging for its life."}
 {"scene":35}
 {"who":"jim","say":["This came out really well. ",{"act":"picks up Dwight's I.D. from the laminating machine and hands it to Dwight"}," There you go."]}
 {"who":"dwight","say":"This is humongous. I am not a security threat..."}
@@ -234,25 +234,25 @@
 {"who":"dwight","say":"Oh, look, Jim. There's a sales manager position open in Stamford. Want me to call Jan and tell her you're interested? I could put in a good word for you, 'cause I'll still be working here. Transfer! Transfer! Everybody! Transfer! Transfer! Transfer! Transfer!"}
 {"who":"michael","say":"Okay... you two, in the conference room with me. Nobody leaves until we work this out. Cage match!"}
 {"scene":40}
-{"who":"michael","say":"Cage matches? Yeah, they work. How could they not work? If they didn't work, everybody would still be in the cage."}
+{"who":"michael","mode":"talking-head","say":"Cage matches? Yeah, they work. How could they not work? If they didn't work, everybody would still be in the cage."}
 {"scene":41}
 {"who":"michael","say":["Okay, so Dwight, in your own words - ",{"act":"reads from complaint paper"}," \"Someone replaced all my pens and pencils with crayons. I suspect Jim Halpert.\" ",{"act":"flips to another paper"}," \"Everyone has called me 'Dwayne' all day. I think Jim Halpert paid them to.\""]}
 {"scene":42}
-{"who":"jim","say":[{"act":"laughs"}," Yes! Five bucks each. And it was totally worth it."]}
+{"who":"jim","mode":"talking-head","say":[{"act":"laughs"}," Yes! Five bucks each. And it was totally worth it."]}
 {"scene":43}
-{"who":"michael","say":[{"act":"reading"}," \"This morning, I found a bloody glove in my desk drawer and Jim Halpert tried to convince me I committed murder. I think he may be the real murderer.\" ",{"act":"flips to another paper"}," \"Jim Halpert said there was an abandoned infant in the woman's room. When I went to save the child, I saw Meredith on the can.\"  Gah. \"This morning, I knocked myself in the head with the phone.\""]}
+{"who":"michael","say":[{"act":"reading"}," \"This morning, I found a bloody glove in my desk drawer and Jim Halpert tried to convince me I committed murder. I think he may be the real murderer.\" ",{"act":"flips to another paper"}," \"Jim Halpert said there was an abandoned infant in the woman's room. When I went to save the child, I saw Meredith on the can.\" Gah. \"This morning, I knocked myself in the head with the phone.\""]}
 {"scene":44}
-{"who":"jim","say":"That actually took a while. I had to put, uh, more and more nickels into his handset, till he got used to the weight, and then I just... took 'em all out."}
+{"who":"jim","mode":"talking-head","say":"That actually took a while. I had to put, uh, more and more nickels into his handset, till he got used to the weight, and then I just... took 'em all out."}
 {"scene":45}
 {"who":"michael","say":[{"act":"reading"}," \"Every time I typed my name, it said 'Diapers'.\""]}
 {"scene":46}
-{"who":"jim","say":"Just a simple macro. You know, these actually don't sound that funny one after another. But he does deserve it, though."}
+{"who":"jim","mode":"talking-head","say":"Just a simple macro. You know, these actually don't sound that funny one after another. But he does deserve it, though."}
 {"scene":47}
 {"who":"michael","say":"\"By the end of the day, my desk was about two feet closer to the copier.\""}
 {"scene":48}
-{"who":"jim","say":"Yeah, I just moved it an inch every time he went to the bathroom. And that's how I spent my entire day that day."}
+{"who":"jim","mode":"talking-head","say":"Yeah, I just moved it an inch every time he went to the bathroom. And that's how I spent my entire day that day."}
 {"scene":49}
-{"who":"michael","say":"The Japanese have this thing called shiatsu massage, where they dig into your body, very hard. And it is very painful. And apparently, some people throw up. But the next day they feel great. I've never had one. They sound awful."}
+{"who":"michael","mode":"talking-head","say":"The Japanese have this thing called shiatsu massage, where they dig into your body, very hard. And it is very painful. And apparently, some people throw up. But the next day they feel great. I've never had one. They sound awful."}
 {"scene":50}
 {"who":"jim","say":"Maybe Stanford would be cool."}
 {"who":"dwight","say":"It's a good market. Higher volume."}
@@ -282,7 +282,7 @@
 {"scene":54}
 {"who":"photographer","say":["One, two, three... smile. ",{"act":"camera flashes, but no one smiles"}," Try to smile."]}
 {"who":"michael","say":"We resolved a lot today, everybody. Think happy thoughts."}
-{"who":"photographer","say":["Alright, I'm just gonna take it on three...  whether you smile or not. One, two, three. ",{"act":"camera flashes"}]}
+{"who":"photographer","say":["Alright, I'm just gonna take it on three... whether you smile or not. One, two, three. ",{"act":"camera flashes"}]}
 {"who":"michael","say":["Good, let's check that out. ",{"act":"looks at preview screen"}," Ew, okay, all right. One more. We'll take one more."]}
 {"who":"photographer","say":"That'll be another 20."}
 {"who":"michael","say":"What?"}
@@ -303,17 +303,17 @@
 {"who":"phyllis","say":"Oh, dear."}
 {"who":"michael","manner":"off camera","say":["Let's pay Mr. Price Gouger. ",{"act":"rejoins the group, on camera"}," Okay... we can do this. Come on, everybody. All right. Here we go. ",{"act":"flash goes off before he sits down"}]}
 {"scene":55}
-{"who":"michael","say":"It was really hard getting a good picture of fifteen people. He would not give me a good discount. And eight tries added up."}
+{"who":"michael","mode":"talking-head","say":"It was really hard getting a good picture of fifteen people. He would not give me a good discount. And eight tries added up."}
 {"scene":56}
-{"who":"michael","say":[{"act":"flashback the photo being taken"}," One, two..",{"act":"flash goes off"}," Didn't say three, did I?"]}
+{"who":"michael","mode":"talking-head","say":[{"act":"flashback the photo being taken"}," One, two..",{"act":"flash goes off"}," Didn't say three, did I?"]}
 {"scene":57}
-{"who":"michael","say":"But, I'm sort of an expert at Photoshop, so it turned out fine in the end. When people work together, there is going to be conflict. You can't outrun your problems."}
+{"who":"michael","mode":"talking-head","say":"But, I'm sort of an expert at Photoshop, so it turned out fine in the end. When people work together, there is going to be conflict. You can't outrun your problems."}
 {"scene":58}
 {"who":"jim","say":[{"act":"on Pam's answering machine"}," Hey, Pam... it's Jim. Um, I have a doctor's appointment in the city. So I probably won't be in till the late afternoon. Just thought I'd let you know. Okay, bye. ",{"act":"camera shows Jim sitting on a waiting coach in another Dunder Mifflin office"}]}
 {"who":"female-worker","say":"Okay, Jan will see you now."}
 {"who":"jim","say":"Oh, thanks."}
 {"scene":59}
-{"who":"michael","say":"And that is why the idea of a cage match is so universally appealing. But here's the thing about cage matches: sometimes you have to open the cage. And that is something Toby will never understand."}
+{"who":"michael","mode":"talking-head","say":"And that is why the idea of a cage match is so universally appealing. But here's the thing about cage matches: sometimes you have to open the cage. And that is something Toby will never understand."}
 {"scene":60,"deleted":1}
 {"who":"dwight","say":[{"act":"elevator bell dings"}," What is this? What happened here?"]}
 {"who":"jim","say":"I don't know."}
@@ -340,15 +340,15 @@
 {"who":"photographer","say":[{"act":"Dwight slurping"}," Okay, here we go. One, two..."]}
 {"who":"dwight","say":"He sometimes wears glasses, write that down. Also, that may not be his real hair."}
 {"scene":63,"deleted":4}
-{"who":"michael","say":"I hate it when people don't tell each other why they're angry. My dad was like that. I would say, \"What's wrong, Dad? What's wrong, Dad? What's wrong, Dad? What's wrong, Dad? What's wrong, Dad? What's wrong, Dad?\" Over and over and over. And he would just look at me like I was an idiot."}
+{"who":"michael","mode":"talking-head","say":"I hate it when people don't tell each other why they're angry. My dad was like that. I would say, \"What's wrong, Dad? What's wrong, Dad? What's wrong, Dad? What's wrong, Dad? What's wrong, Dad? What's wrong, Dad?\" Over and over and over. And he would just look at me like I was an idiot."}
 {"scene":64,"deleted":5}
 {"who":"dwight","say":"I'm the one who petitioned the office board to have these ID badges taken."}
 {"who":"photographer","say":"So there were no death threats?"}
 {"who":"dwight","say":"Let me see your ID."}
 {"scene":65,"deleted":6}
-{"who":"michael","say":"There is this old story about two women who each think they are the mother of this baby. And they can't decide, so they bring the baby to a wise man. Just like a manager in those days. And the wise man says, \"I will adopt this baby and raise it as a Hindu.\" See? They didn't expect that. And that fixed it. Because I think he was the dad anyway."}
+{"who":"michael","mode":"talking-head","say":"There is this old story about two women who each think they are the mother of this baby. And they can't decide, so they bring the baby to a wise man. Just like a manager in those days. And the wise man says, \"I will adopt this baby and raise it as a Hindu.\" See? They didn't expect that. And that fixed it. Because I think he was the dad anyway."}
 {"scene":66,"deleted":7}
-{"who":"michael","say":["There are dozens of old complaints in here. Cold cases, like the show. ",{"act":"imitating gonging"}," And Toby is a lazy detective who has decided that these armed robberies and rapes and murder/suicides are not important enough to solve. Well, you know what? I have a problem with that. And I'm going to open up these cases before Toby can kill or rape another person."]}
+{"who":"michael","mode":"talking-head","say":["There are dozens of old complaints in here. Cold cases, like the show. ",{"act":"imitating gonging"}," And Toby is a lazy detective who has decided that these armed robberies and rapes and murder/suicides are not important enough to solve. Well, you know what? I have a problem with that. And I'm going to open up these cases before Toby can kill or rape another person."]}
 {"scene":67,"deleted":8}
 {"who":"photographer","say":"All right."}
 {"who":"pam","say":"That's not bad. Hey, do you do weddings?"}
@@ -359,18 +359,18 @@
 {"who":"jim","say":"What does Level Red mean?"}
 {"who":"dwight","say":["I'd tell you, but then I'd have to kill you. ",{"act":"laughing maniacally"}]}
 {"scene":69,"deleted":10}
-{"who":"meredith","say":["Wait. ",{"act":"puts eye drops in"}," ",{"act":"Photographer takes the shot and her eyes are  closed"}]}
+{"who":"meredith","say":["Wait. ",{"act":"puts eye drops in"}," ",{"act":"Photographer takes the shot and her eyes are closed"}]}
 {"who":"kevin","say":["No, wait. ",{"act":"put on a hat"}," Yeah."]}
 {"scene":70,"deleted":11}
 {"who":"phyllis","say":["You must have misdialed. This is Phyllis. No, I'm not sure what his extension is. ",{"act":"glares at Stanley as he glares right back"}]}
 {"scene":71,"deleted":12}
-{"who":"michael","say":"Wow! I never thought Dwight would go postal. It's always the person you least expect and I always thought Dwight would go postal."}
+{"who":"michael","mode":"talking-head","say":"Wow! I never thought Dwight would go postal. It's always the person you least expect and I always thought Dwight would go postal."}
 {"scene":72,"deleted":13}
 {"who":"phyllis","say":"Come on, Dwight, I think it's actually healthy to get it off your chest."}
 {"who":"dwight","say":"I'm done talking. I am a Schrute. We don't back down."}
 {"who":"phyllis","say":"You're arrogant and pompous, and I don't like you."}
 {"scene":73,"deleted":14}
-{"who":"michael","say":"\"Cage Match\"? I don't know if it was in the packet from corporate, because I barely read any of it. So if you're asking if I stole their idea, the answer is no."}
+{"who":"michael","mode":"talking-head","say":"\"Cage Match\"? I don't know if it was in the packet from corporate, because I barely read any of it. So if you're asking if I stole their idea, the answer is no."}
 {"scene":74,"deleted":15}
 {"who":"hank","say":"Excuse me, sir! Dwight Schrute, is that your real name?"}
 {"who":"dwight","say":"Yes, sir."}

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
+import { VideoIcon } from '@lucide/vue';
 import DynamicSpeaker from '@/components/features/DynamicSpeaker.vue';
 import type { Scene } from '@/types';
 
@@ -36,9 +37,23 @@ interface LineItem {
   to: string | null;
   segments: Seg[];
   len: number;
+  /** First line of a talking head, which carries the marker for the run. */
+  interviewStart: boolean;
 }
 
-type Item = SeparatorItem | LineItem;
+interface DirectionItem {
+  kind: 'direction';
+  key: string;
+  id: string;
+  text: string;
+}
+
+type Item = SeparatorItem | LineItem | DirectionItem;
+
+function sceneLabel(scene: Scene): string {
+  if (scene.deleted) return `Deleted Scene ${scene.deleted}`;
+  return scene.rerun ? `Scene ${scene.number}, rerun only` : `Scene ${scene.number}`;
+}
 
 const listFormat = new Intl.ListFormat('en-US');
 
@@ -56,11 +71,24 @@ const items = computed<Item[]>(() => {
     list.push({
       kind: 'sep',
       key: `s-${sceneIndex}`,
-      label: scene.deleted ? `Deleted Scene ${scene.deleted}` : `Scene ${scene.number}`,
+      label: sceneLabel(scene),
       loc: scene.loc ?? null,
       deleted: scene.deleted !== undefined,
     });
-    scene.quotes.forEach((quote, quoteIndex) => {
+    let inInterview = false;
+    scene.entries.forEach((quote, quoteIndex) => {
+      if ('direction' in quote) {
+        list.push({
+          kind: 'direction',
+          key: `d-${sceneIndex}-${quoteIndex}`,
+          id: `q-${sceneIndex}-${quoteIndex}`,
+          text: quote.direction,
+        });
+        return;
+      }
+      const interview = quote.mode === 'talking-head';
+      const interviewStart = interview && !inInterview;
+      inInterview = interview;
       const slugs = quote.isAnnotated ? Object.keys(quote.characters) : [quote.character];
       const primary = slugs[0] ?? '';
       list.push({
@@ -87,6 +115,7 @@ const items = computed<Item[]>(() => {
           ...segmentize(quote.text),
         ],
         len: quote.text.length,
+        interviewStart,
       });
     });
   });
@@ -146,6 +175,10 @@ async function onCopy(event: MouseEvent) {
         <span class="sc-slug-rule" />
       </div>
 
+      <p v-else-if="item.kind === 'direction'" :id="item.id" class="sc-direction">
+        <span class="sc-act">{{ item.text }}</span>
+      </p>
+
       <div
         v-else
         :id="item.id"
@@ -157,6 +190,15 @@ async function onCopy(event: MouseEvent) {
         :data-color="item.color"
       >
         <div class="sc-rail">
+          <span
+            v-if="item.interviewStart"
+            class="sc-interview"
+            role="img"
+            aria-label="Talking head"
+            title="Talking head"
+          >
+            <VideoIcon aria-hidden="true" />
+          </span>
           <DynamicSpeaker
             v-if="item.annotated"
             :speaker="item.speaker"
@@ -271,6 +313,21 @@ async function onCopy(event: MouseEvent) {
   font-size: 0.92rem;
   line-height: 1.4;
 }
+.sc-interview {
+  display: inline-block;
+  margin-right: 0.4rem;
+  color: var(--sc-faint);
+  vertical-align: -0.1em;
+}
+.sc-interview svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+.sc-direction {
+  padding: 0.42rem 0.5rem;
+  padding-left: calc(var(--sc-speaker-w) + 1.9rem);
+  line-height: 1.6;
+}
 .sc-name {
   font-weight: 600;
   text-decoration: none;
@@ -336,6 +393,9 @@ a.sc-name:hover {
   .sc-rail {
     grid-column: 1 / -1;
     text-align: left;
+  }
+  .sc-direction {
+    padding-left: 0.5rem;
   }
 }
 

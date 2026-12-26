@@ -3,7 +3,7 @@
 {"who":"michael","say":"I'll call back."}
 {"who":"kevin","say":"You never call back."}
 {"scene":2}
-{"who":"pam","say":"Every time Michael's in a meeting, he makes me come in and give him a Post-It note telling him who's on the phone. I did it once, and he freaked out. He loved it so much. The thing is he doesn't get that many calls. So he has me make them up every 10 minutes."}
+{"who":"pam","mode":"talking-head","say":"Every time Michael's in a meeting, he makes me come in and give him a Post-It note telling him who's on the phone. I did it once, and he freaked out. He loved it so much. The thing is he doesn't get that many calls. So he has me make them up every 10 minutes."}
 {"scene":3}
 {"who":"michael","say":[{"act":"Pam walks in and shows Michael a note that says \"Good Morning\""}," Yeah, um, tell him I'll call him back."]}
 {"scene":4}
@@ -63,7 +63,7 @@
 {"who":"darryl","say":[{"act":"playing ping-pong"}," Game, son!"]}
 {"who":"jim","say":"All right, let's run it back."}
 {"scene":10}
-{"who":"pam","say":"The warehouse got a ping pong table last week. Now Jim comes down and plays with Darryl. Sometimes I bring him juice. My boyfriend is 12."}
+{"who":"pam","mode":"talking-head","say":"The warehouse got a ping pong table last week. Now Jim comes down and plays with Darryl. Sometimes I bring him juice. My boyfriend is 12."}
 {"scene":11}
 {"who":"kelly","say":"What has two skinny chicken legs and sucks at ping pong?"}
 {"who":"pam","say":"Hi, Kelly."}
@@ -71,7 +71,7 @@
 {"who":"pam","say":"I don't wanna guess."}
 {"who":"kelly","say":["I'll give you a hint: It's not my boyfriend. I think it's a guy over here ",{"act":"points to Jim"},"."]}
 {"scene":12}
-{"who":"kelly","say":"I don't talk trash, I talk smack. They're totally different. Trash talk is hypothetical, like: Your mom is so fat she can eat the internet. But smack talk is happening like right now. Like: You're ugly and I know it for a fact so I got the evidence right there."}
+{"who":"kelly","mode":"talking-head","say":"I don't talk trash, I talk smack. They're totally different. Trash talk is hypothetical, like: Your mom is so fat she can eat the internet. But smack talk is happening like right now. Like: You're ugly and I know it for a fact so I got the evidence right there."}
 {"scene":13}
 {"who":"pam","say":"Jim. Can I see you for a second?"}
 {"who":"jim","say":"Sure."}
@@ -109,7 +109,7 @@
 {"who":"michael","say":"Well, it was not just termination. It was a pattern of disrespect and inappropriate behavior."}
 {"who":"lester","say":"Oh. Very good. Well put."}
 {"scene":21}
-{"who":"jan","say":"People underestimate Michael. There are plenty of things that he is well above average at. Like ice skating. He is a very good ice skater."}
+{"who":"jan","mode":"talking-head","say":"People underestimate Michael. There are plenty of things that he is well above average at. Like ice skating. He is a very good ice skater."}
 {"scene":22}
 {"who":"pam","say":"Hey, Kevin. Jim needs to see you."}
 {"who":"kevin","say":"About what?"}
@@ -179,7 +179,7 @@
 {"who":"jim","say":[{"act":"Dwight and Jim are playing ping-pong, and Dwight scores"}," What the hell?"]}
 {"who":"dwight","say":"I told you."}
 {"scene":29}
-{"who":"dwight","say":"All of my heroes are table tennis players. Zoran Primorac, Jan-Ove Waldner, Wang Tao, Jörg Roßkopf, and of course Ashraf Helmi. I even have a life size poster of Hugo Hoyama on my wall. And the first time I left Pennsylvania was to go the hall of fame induction ceremony of Andrzej Grubba."}
+{"who":"dwight","mode":"talking-head","say":"All of my heroes are table tennis players. Zoran Primorac, Jan-Ove Waldner, Wang Tao, Jörg Roßkopf, and of course Ashraf Helmi. I even have a life size poster of Hugo Hoyama on my wall. And the first time I left Pennsylvania was to go the hall of fame induction ceremony of Andrzej Grubba."}
 {"scene":30}
 {"who":"michael","say":"Jan and I had an off again, on again relationship for two years. And I know this destroys her case, and I am sorry, but I throw myself at the mercy of the deposition."}
 {"who":"diane-kelly","say":"Thank you, Mr. Scott. That's all we needed to know."}
@@ -273,7 +273,7 @@
 {"who":"michael","say":"I think you're a nice guy too."}
 {"who":"david-wallace","say":"Thanks, Michael."}
 {"scene":38}
-{"who":"michael","say":"Why did I do it? I don't know. Jan said that it was because of the photo that she revealed the diary. But she already brought the diary with her to New York, so... You expect to get screwed by your company, but you never expect to get screwed by your girlfriend."}
+{"who":"michael","mode":"talking-head","say":"Why did I do it? I don't know. Jan said that it was because of the photo that she revealed the diary. But she already brought the diary with her to New York, so... You expect to get screwed by your company, but you never expect to get screwed by your girlfriend."}
 {"scene":39}
 {"who":"michael","say":[{"act":"Driving with Jan in the car"}," What do you want to do for dinner?"]}
 {"who":"jan","say":"How about Chinese?"}
@@ -310,7 +310,7 @@
 {"who":"jim","say":["Oh yeah, how long's this meeting going to last? ",{"act":"Stanley mumbles, looking at his watch"}]}
 {"who":"angela","say":[{"act":"calling in, unseen"}," I have next meeting!"]}
 {"scene":42,"deleted":1}
-{"who":"andy","say":"I played a lot of pong growing up. I spent a lot of time on cruise ships. I'm also a monster snorkler."}
+{"who":"andy","mode":"talking-head","say":"I played a lot of pong growing up. I spent a lot of time on cruise ships. I'm also a monster snorkler."}
 {"scene":43,"deleted":1}
 {"who":"andy","say":"Okay, you know what, this table's not regulation."}
 {"who":"jim","say":["Good eye - it's an oval. ",{"act":"Andy compares his arm length to his side of the conference table"}," You're measuring the table."]}
@@ -326,7 +326,7 @@
 {"who":"man","say":"Then you're an old hand at this."}
 {"who":"michael","say":["Yes. My testimony was actually very important, um, because the accident was my fault. ",{"act":"To Toby"}," Tell Meredith I said it another time ",{"act":"Toby nods"},"."]}
 {"scene":45,"deleted":2}
-{"who":"jan","say":"Yes, Michael is going to be cross-examined today, which'll be very, very risky for me, nonetheless, not an easy decision to make, but it's a deposition. It's not going to be in front of a judge. And it's four million dollars."}
+{"who":"jan","mode":"talking-head","say":"Yes, Michael is going to be cross-examined today, which'll be very, very risky for me, nonetheless, not an easy decision to make, but it's a deposition. It's not going to be in front of a judge. And it's four million dollars."}
 {"scene":46,"deleted":2}
 {"who":"michael","say":"Before we continue, I would like to make an opening statement."}
 {"who":"man","say":"Fine. Please be brief."}

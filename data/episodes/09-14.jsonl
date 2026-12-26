@@ -3,19 +3,19 @@
 {"who":"erin","say":"He's around here somewhere."}
 {"who":"nellie","say":["Mmm. ",{"act":"exits, Erin smiles deviously"}]}
 {"scene":2}
-{"who":"erin","say":["Yeah, Darryl's here. So is Santa Claus. It's just a regular Thursday. ",{"act":"checks for anyone around"}," Neither guy is here. And, it's Friday. Welcome to me and Darryl's world of lies."]}
+{"who":"erin","mode":"talking-head","say":["Yeah, Darryl's here. So is Santa Claus. It's just a regular Thursday. ",{"act":"checks for anyone around"}," Neither guy is here. And, it's Friday. Welcome to me and Darryl's world of lies."]}
 {"scene":3}
-{"who":"erin","say":"Nobody knows it yet, but Darryl already started working in Philly. So now, he has to sneak out of here like the sneakiest little sneaky-sneak you ever saw. And I'm his helper. It's so fun."}
+{"who":"erin","mode":"talking-head","say":"Nobody knows it yet, but Darryl already started working in Philly. So now, he has to sneak out of here like the sneakiest little sneaky-sneak you ever saw. And I'm his helper. It's so fun."}
 {"scene":4}
 {"who":"erin","say":[{"act":"as Darryl descends stairs, Erin ascends carrying a giant teddy bear"}," Darryl. Meet... bear... ull."]}
 {"who":"darryl","say":"How much did you pay for that?"}
 {"who":"erin","say":"Nothing. Won him at the carnival. Spent a ton on tickets, though. Drive safe."}
 {"scene":5}
-{"who":"darryl","say":"Everybody knows I go to Philly. I've just been using sick days I saved up. But, Erin was so excited about being sneaky-sneaks, I went along with it."}
+{"who":"darryl","mode":"talking-head","say":"Everybody knows I go to Philly. I've just been using sick days I saved up. But, Erin was so excited about being sneaky-sneaks, I went along with it."}
 {"scene":6}
 {"who":"erin","say":[{"act":"exiting Darryl's office"}," Ha, ha, ha! Darryl, you are too much! ",{"act":"to Phyllis"}," That guy's hilarious. He's here today. ",{"act":"giant teddy bear is viewed in Darryl's office"}]}
 {"scene":7}
-{"who":"pam","say":["I've really been putting in the hours on this mural. And my boss is totally OK with it, because he's in the Bahamas and has no clue what anybody is doing. I'm usually very self-critical. I hate what I paint. But, I don't know, this time I feel like it's, um, it's really coming together... ",{"act":"sees mural"}," Oh my god! ",{"act":"camera pans to mural with butts painted over it"}," Wha? You've gotta be kidding me! What it... are those... are those butts? ",{"act":"to warehouse crew"}," Huh? No way. No way!"]}
+{"who":"pam","mode":"talking-head","say":["I've really been putting in the hours on this mural. And my boss is totally OK with it, because he's in the Bahamas and has no clue what anybody is doing. I'm usually very self-critical. I hate what I paint. But, I don't know, this time I feel like it's, um, it's really coming together... ",{"act":"sees mural"}," Oh my god! ",{"act":"camera pans to mural with butts painted over it"}," Wha? You've gotta be kidding me! What it... are those... are those butts? ",{"act":"to warehouse crew"}," Huh? No way. No way!"]}
 {"scene":8}
 {"who":"angela","say":"Excuse me, everyone. Is it OK if I leave early from work today? It's Phillip's first birthday and the senator and I are hosting a party at our house."}
 {"who":"erin","say":"Aw, cute! So there'll be a bunch of kids."}
@@ -27,25 +27,25 @@
 {"who":"oscar","say":"He said he wanted me there for support."}
 {"who":"angela","say":"I'm his! His... wife."}
 {"scene":9}
-{"who":"oscar","say":["Angela's husband and I are in love. But, as a politician in this town, you still need the conventional blonde wife on your lawn signs. He is risking everything to have me there today. ",{"act":"laughs"}," Me."]}
+{"who":"oscar","mode":"talking-head","say":["Angela's husband and I are in love. But, as a politician in this town, you still need the conventional blonde wife on your lawn signs. He is risking everything to have me there today. ",{"act":"laughs"}," Me."]}
 {"scene":10}
 {"who":"angela","say":[{"act":"on phone with Robert"}," We agreed that you wouldn't be seen with him in public. It's humiliating for me. Well, if you get to bring a stud, maybe I do too."]}
 {"scene":11}
 {"who":"jim","say":[{"act":"in Darryl and Jim's Philly apartment"}," Hey."]}
 {"who":"darryl","say":"Hey."}
 {"scene":12}
-{"who":"jim","say":"We are splitting a sublet on a place near Philly."}
-{"who":"darryl","say":"Just a couple of grown, sexy-ass roommates."}
-{"who":"jim","say":"And, as much as I miss Pam and the kids, it's, uh, kinda nice to live the bachelor life again. You know, let your hair down."}
-{"who":"darryl","say":"Jim was nice enough to give me his bedroom."}
-{"who":"jim","say":"I'm couching it!"}
-{"who":"darryl","say":"Which usually means there's clothes all over the living room."}
-{"who":"jim","say":"And this dude labels his food. He's the clean one. And, I'm the messy one. How much fun is this?"}
-{"who":"darryl","say":["I love Jim. I love that he hooked me up with a job. It's just, he uses old t-shirts as wash rags. He doesn't wash his dishes. Apparently, they need to ",{"act":"quote-unquote fingers"}," soak... He hooked me up with a job."]}
+{"who":"jim","mode":"talking-head","say":"We are splitting a sublet on a place near Philly."}
+{"who":"darryl","mode":"talking-head","say":"Just a couple of grown, sexy-ass roommates."}
+{"who":"jim","mode":"talking-head","say":"And, as much as I miss Pam and the kids, it's, uh, kinda nice to live the bachelor life again. You know, let your hair down."}
+{"who":"darryl","mode":"talking-head","say":"Jim was nice enough to give me his bedroom."}
+{"who":"jim","mode":"talking-head","say":"I'm couching it!"}
+{"who":"darryl","mode":"talking-head","say":"Which usually means there's clothes all over the living room."}
+{"who":"jim","mode":"talking-head","say":"And this dude labels his food. He's the clean one. And, I'm the messy one. How much fun is this?"}
+{"who":"darryl","mode":"talking-head","say":["I love Jim. I love that he hooked me up with a job. It's just, he uses old t-shirts as wash rags. He doesn't wash his dishes. Apparently, they need to ",{"act":"quote-unquote fingers"}," soak... He hooked me up with a job."]}
 {"scene":13}
 {"who":"pam","say":[{"act":"ascends on lift, using megaphone"}," Attention, everyone. Can I have your attention, please? Yeah, I don't know everybody's name down here, but whoever did this will you please raise your hand. ",{"act":"no one replies"}," Hello? This is not over. OK? I will stay up here all day if I have to. Is that what you want? ",{"act":"descends on lift"}," Yeah, I will also come down if I want to. It's my choice."]}
 {"scene":14}
-{"who":"pam","say":["I don't demand justice often. I'm not like Angela, who calls a lawyer every time someone watches a YouTube video of animals doing it. But, someone should get fired over this, right? Val's no help. Andy's gone. Jim's out. I just feel like I'm on my own here. ",{"act":"boom microphone bumps her head, she smiles"}," I mean, OK, not completely on my own. But, in terms of people who can do something. Thank you, Brian."]}
+{"who":"pam","mode":"talking-head","say":["I don't demand justice often. I'm not like Angela, who calls a lawyer every time someone watches a YouTube video of animals doing it. But, someone should get fired over this, right? Val's no help. Andy's gone. Jim's out. I just feel like I'm on my own here. ",{"act":"boom microphone bumps her head, she smiles"}," I mean, OK, not completely on my own. But, in terms of people who can do something. Thank you, Brian."]}
 {"scene":15}
 {"who":"jim","say":"Hey. So, Wade wants to send people to the Sloan conference. We gotta compile a list of our target clients."}
 {"who":"darryl","say":"Already on it. I ordered them by their Google trend ranking so we know who to hit first."}
@@ -84,7 +84,7 @@
 {"who":"nellie","say":"Yes, of course. I believe in you. I believe in your art. And I am bored."}
 {"who":"pam","say":"Great."}
 {"scene":17}
-{"who":"pam","say":"I was hoping for a righteous mob, and I ended up with Dwight and Nellie. But, they both have a mob mentality. And, I'm pretty sure Dwight has a pitchfork in his car."}
+{"who":"pam","mode":"talking-head","say":"I was hoping for a righteous mob, and I ended up with Dwight and Nellie. But, they both have a mob mentality. And, I'm pretty sure Dwight has a pitchfork in his car."}
 {"who":"dwight","say":[{"act":"enters quickly"}," You need my pitchfork?"]}
 {"scene":18}
 {"who":"angela","say":[{"act":"approaches Dwight as he leaves"}," Hey!"]}
@@ -166,7 +166,7 @@
 {"who":"dwight","say":"Wait. Are you saying..."}
 {"who":"pam","say":"I'm saying we should go scorched earth on that guy's face."}
 {"scene":25}
-{"who":"dwight","say":"Normally, I find Pam to be a comforting, if unarousing, presence around the office. Like a well-watered fern. But, today, she has tapped into this vengeful, violent side. And I'm like, wow, Pam has kind of a good butt."}
+{"who":"dwight","mode":"talking-head","say":"Normally, I find Pam to be a comforting, if unarousing, presence around the office. Like a well-watered fern. But, today, she has tapped into this vengeful, violent side. And I'm like, wow, Pam has kind of a good butt."}
 {"scene":26}
 {"who":"dwight","say":"He messed with something that was important to you. We need to mess with something that's important to him."}
 {"who":"pam","say":"Yes!"}
@@ -184,7 +184,7 @@
 {"who":"oscar","say":"Yeah."}
 {"who":"senator-lipton","say":["You know, I suppose that may ruffle a few feathers. For a long time, our party has turned it's back on the Hispanic people. Well, that is not who I am. ",{"act":"puts arms around Oscar"}," I am a friend of the Latino community. And if you ask me, it's time we bid bigotry hasta luego. ",{"act":"guests laugh"}," Now, does my embrace of Hispanics make me more electable? Given demographic trends? I don't know. And I don't care. What I care about is Oscar. ",{"act":"slaps Oscar's cheek"}," My friend. Mi amigo. Oscar. ",{"act":"guests applaud as he hugs Oscar"}]}
 {"scene":28}
-{"who":"oscar","say":"Maybe I should be insulted that he only invited me here to be his token Mexican friend. But, he could of invited any number of Hispanics that he knows. His gardener, Rogelio. Or he could've invited... Rogelio. But, he chose me.  Rogelio's Malaysian... The son of a bitch is Malaysian."}
+{"who":"oscar","mode":"talking-head","say":"Maybe I should be insulted that he only invited me here to be his token Mexican friend. But, he could of invited any number of Hispanics that he knows. His gardener, Rogelio. Or he could've invited... Rogelio. But, he chose me. Rogelio's Malaysian... The son of a bitch is Malaysian."}
 {"scene":29}
 {"who":"darryl","say":"Oh, hey."}
 {"who":"jim","say":"Hey."}
@@ -258,7 +258,7 @@
 {"who":"pam","say":"I know. You miss Angela, don't you?"}
 {"who":"dwight","say":"Ugh! Don't sympathize. You're ruining the mood. Back to work. Draw his penis."}
 {"scene":34}
-{"who":"pam","say":"I got back at Frank in the most fitting way possible. With my art. The paints are water-based. It's gonna come off with a hose. But, I think the lesson will last a very..."}
+{"who":"pam","mode":"talking-head","say":"I got back at Frank in the most fitting way possible. With my art. The paints are water-based. It's gonna come off with a hose. But, I think the lesson will last a very..."}
 {"who":"frank","say":[{"act":"exiting building and approaching Pam"}," Lady! My truck? You had no right!"]}
 {"who":"pam","say":"No, you had no right!"}
 {"who":"frank","say":"It's a $40,000 truck!"}
@@ -289,7 +289,7 @@
 {"who":"pam","say":"Thanks, Brian."}
 {"who":"brian","say":"Seeya."}
 {"scene":37}
-{"who":"jim","say":"Wow. This whole Philly thing has been so much fun that I may have lost sight of what really matters. I mean, having fun is not nearly as important as being good to the people who you really care about. I mean, that's just 'Roommates 101'."}
+{"who":"jim","mode":"talking-head","say":"Wow. This whole Philly thing has been so much fun that I may have lost sight of what really matters. I mean, having fun is not nearly as important as being good to the people who you really care about. I mean, that's just 'Roommates 101'."}
 {"scene":38}
 {"who":"darryl","say":[{"act":"playing video game with Jim"}," Oh. Come on!"]}
 {"who":"jim","say":"Oh. Oh!"}

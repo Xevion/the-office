@@ -25,7 +25,7 @@
 {"who":"everyone","manner":"chanting","say":"Stan-ley! Stan-ley! Stan-ley..."}
 {"who":"michael","say":["Alright, alright. ",{"act":"chanting continues"}]}
 {"scene":2}
-{"who":"oscar","say":"Essentially, what we have here is one of those stories where a mother lifts a car to save her baby."}
+{"who":"oscar","mode":"talking-head","say":"Essentially, what we have here is one of those stories where a mother lifts a car to save her baby."}
 {"scene":3}
 {"who":"michael","say":"Well, it's not exactly fair. He's got all of his weight that's helping him go down."}
 {"scene":4}
@@ -43,7 +43,7 @@
 {"who":"matt","say":"I don't know. I'm free. If you hear of anything going on, let me know."}
 {"who":"oscar","say":"Yeah."}
 {"scene":6}
-{"who":"oscar","say":["Yeah, we talked this morning and we talked at Christmas. So, a little momentum there. ",{"act":"tries to open door, locked"}," Just a couple of hours to kill before work."]}
+{"who":"oscar","mode":"talking-head","say":["Yeah, we talked this morning and we talked at Christmas. So, a little momentum there. ",{"act":"tries to open door, locked"}," Just a couple of hours to kill before work."]}
 {"scene":7}
 {"who":"darryl","say":"Hey, what's up?"}
 {"who":"oscar","say":"Hey, nice office."}
@@ -61,7 +61,7 @@
 {"who":"oscar","say":"So what do you think?"}
 {"who":"phyllis","say":"Hmmm, I saw a new drink on TV I'd like to try. I'll ask Bob."}
 {"scene":9}
-{"who":"phyllis","say":"Yeah, I love going to bars with Bob. I tend to wear something low-cut, get men to flirt with me, and Bob beats 'em up. What?"}
+{"who":"phyllis","mode":"talking-head","say":"Yeah, I love going to bars with Bob. I tend to wear something low-cut, get men to flirt with me, and Bob beats 'em up. What?"}
 {"scene":10}
 {"who":"andy","say":"A bunch of us are talking about happy hour."}
 {"who":"jim","say":"I would love, love, love to go. Only problem is, Pam's at home with the baby and I think she wants a night in."}
@@ -70,13 +70,13 @@
 {"who":"andy","say":"Ring her up."}
 {"who":"jim","say":"Absolutely, I will do that right now."}
 {"scene":11}
-{"who":"jim","say":"I gotta tell you, this baby is amazing. She gets me out of everything. And I - and I love her. I also love her, very much."}
+{"who":"jim","mode":"talking-head","say":"I gotta tell you, this baby is amazing. She gets me out of everything. And I - and I love her. I also love her, very much."}
 {"scene":12}
 {"who":"jim","say":"So some of the co-workers were thinking of going out tonight, but I told them-"}
-{"who":"pam","manner":"on phone","say":"Yes! Yes! I would love to!"}
+{"who":"pam","manner":"on the phone","say":"Yes! Yes! I would love to!"}
 {"who":"andy","say":"Ha! Knew it!"}
 {"scene":13}
-{"who":"pam","manner":"through phone","say":"It's been so long since I've been with adults. I am so excited to see everybody. Creed, Ryan. Oh my God, Stanley! Stanley's going to be there. Yes, oh my God!"}
+{"who":"pam","manner":"over the phone","say":"It's been so long since I've been with adults. I am so excited to see everybody. Creed, Ryan. Oh my God, Stanley! Stanley's going to be there. Yes, oh my God!"}
 {"who":"jim","say":"I did not see this coming."}
 {"scene":14}
 {"who":"andy","say":["Erin, I need you to fax this and get me a confirmation, pronto. ",{"act":"whispering"}," Are you going later?"]}
@@ -85,10 +85,10 @@
 {"who":"erin","say":"Talk to me that way again, and I'll cut your face off."}
 {"who":"andy","say":"Whoa."}
 {"scene":15}
-{"who":"andy","say":"We recently struck up a romantic relationship. And, um...  but we're kinda keeping it quiet for now 'cause it's still kind of a new thing. It's a little delicate, and we just don't want all the drama."}
-{"who":"erin","say":"Exactly."}
-{"who":"andy","say":["Yeah, cause when everyone knows- ",{"act":"knock on window, open blinds to Kevin giggling and making sexual gestures"}," That's actually pretty funny, but in general, you know."]}
-{"who":"erin","say":"Quiet."}
+{"who":"andy","mode":"talking-head","say":"We recently struck up a romantic relationship. And, um... but we're kinda keeping it quiet for now 'cause it's still kind of a new thing. It's a little delicate, and we just don't want all the drama."}
+{"who":"erin","mode":"talking-head","say":"Exactly."}
+{"who":"andy","mode":"talking-head","say":["Yeah, cause when everyone knows- ",{"act":"knock on window, open blinds to Kevin giggling and making sexual gestures"}," That's actually pretty funny, but in general, you know."]}
+{"who":"erin","mode":"talking-head","say":"Quiet."}
 {"scene":16}
 {"who":"andy","say":"Hey, boss man."}
 {"who":"michael","say":"Yes?"}
@@ -138,7 +138,7 @@
 {"who":"julie","say":"Good. Hi."}
 {"who":"michael","say":["What is a nice girl like you hanging out with these bums for? ",{"act":"Julie laughs"}]}
 {"scene":22}
-{"who":"pam","say":"Julie laughs at everything."}
+{"who":"pam","mode":"talking-head","say":"Julie laughs at everything."}
 {"scene":23}
 {"who":"julie","say":"So you work with Pam and Jim?"}
 {"who":"michael","say":"Oh, no, no. Pam and Jim work for me. And if they win, they are fired."}
@@ -168,7 +168,7 @@
 {"who":"julie","say":"Are you thinking that I said 'ESP?'"}
 {"who":"michael","say":"Yes. I feel like an idiot. Awesome."}
 {"scene":26}
-{"who":"julie","say":"I was a little nervous when Pam told me he was her boss, but he doesn't act like a boss at all. If I had a boss like that, we'd never get anything done."}
+{"who":"julie","mode":"talking-head","say":"I was a little nervous when Pam told me he was her boss, but he doesn't act like a boss at all. If I had a boss like that, we'd never get anything done."}
 {"scene":27}
 {"who":"jim","say":"So what do you think?"}
 {"who":"michael","say":"About what?"}
@@ -182,7 +182,7 @@
 {"who":"michael","say":"About what?"}
 {"who":"jim","say":"About you two hitting it off."}
 {"scene":28}
-{"who":"michael","say":[{"act":"removing tie"}," Well, apparently, Michael Scott is on a date. And that, that my friend, changes everything. ",{"act":"puts on backwards golf cap"}]}
+{"who":"michael","mode":"talking-head","say":[{"act":"removing tie"}," Well, apparently, Michael Scott is on a date. And that, that my friend, changes everything. ",{"act":"puts on backwards golf cap"}]}
 {"scene":29}
 {"who":"hide","say":"My brother, good head, bad heart. Good head, bad heart."}
 {"who":"oscar","say":"I know."}
@@ -229,7 +229,7 @@
 {"who":"isabel","say":"O-negative. Universal donor."}
 {"who":"dwight","say":["Universal donor. ",{"act":"startled by Angela, curses"}]}
 {"scene":35}
-{"who":"dwight","say":"Angela versus Isabel. Height, advantage Isabel. Birthing hips, advantage Isabel. Remaining child-bearing years, advantage Isabel. Legal obligation, advantage Angela."}
+{"who":"dwight","mode":"talking-head","say":"Angela versus Isabel. Height, advantage Isabel. Birthing hips, advantage Isabel. Remaining child-bearing years, advantage Isabel. Legal obligation, advantage Angela."}
 {"scene":36}
 {"who":"michael","say":["Hey, guys, guys, guys. ",{"act":"steals a cherry from waitress passing buy"}," Watch this. Ready?"]}
 {"who":"julie","say":"What are you doing?"}
@@ -237,7 +237,7 @@
 {"who":"jim","say":"Michael, you don't have to do this."}
 {"who":"michael","say":[{"act":"choking"}," Wow. Oh, wow, that was close."]}
 {"scene":37}
-{"who":"michael","say":"I would say I kind of have an unfair advantage because I watch reality dating shows like a hawk, and I learn. I absorb information from the strategies of the winners and the losers. Actually, I probably learn more from the losers."}
+{"who":"michael","mode":"talking-head","say":"I would say I kind of have an unfair advantage because I watch reality dating shows like a hawk, and I learn. I absorb information from the strategies of the winners and the losers. Actually, I probably learn more from the losers."}
 {"scene":38}
 {"who":"phyllis","say":"Hey, you two having fun?"}
 {"who":"andy","say":"Did you tell them?"}
@@ -367,17 +367,17 @@
 {"who":"matt","say":"Let's do it."}
 {"who":"oscar","say":"Hoop it up, right."}
 {"scene":47}
-{"who":"andy","say":["This is not what I want my relationship to look like. ",{"act":"holding photo strip of he and Erin fighting"}]}
+{"who":"andy","mode":"talking-head","say":["This is not what I want my relationship to look like. ",{"act":"holding photo strip of he and Erin fighting"}]}
 {"scene":48}
 {"who":"andy","say":[{"act":"over PA"}," Hi, ladies and gentlemen. My name is Andrew Bernard, and I've been on two dates with Erin Hannon and they went well, and there will probably be more. Thank you."]}
 {"scene":49}
-{"who":"andy","say":"You know, it got to the point where keeping it a secret was just too much drama. And I hate drama, so there you go."}
-{"who":"erin","say":[{"act":"laughs"}," You love drama."]}
-{"who":"andy","say":"I know, I do, right? I'm a total drama queen."}
+{"who":"andy","mode":"talking-head","say":"You know, it got to the point where keeping it a secret was just too much drama. And I hate drama, so there you go."}
+{"who":"erin","mode":"talking-head","say":[{"act":"laughs"}," You love drama."]}
+{"who":"andy","mode":"talking-head","say":"I know, I do, right? I'm a total drama queen."}
 {"scene":50}
 {"who":"dwight","say":"With this move, he can't get you."}
 {"who":"isabel","say":"Well, I think that he could counter that move. The Scranton strangler is a professional strangler."}
-{"who":"dwight","say":"Oh, please. I wish he'd come after me.  I would be like-aaah!"}
+{"who":"dwight","say":"Oh, please. I wish he'd come after me. I would be like-aaah!"}
 {"who":"angela","say":"Dwight Schrute! Dwight Kurt Schrute."}
 {"who":"dwight","say":"Sh-what?"}
 {"who":"angela","say":"You are hereby served with a summons to appear in Lackawanna county court."}
@@ -407,5 +407,5 @@
 {"who":"pam","say":"Not at all."}
 {"who":"michael","say":"I think I did. But I can't take all of the credit. Some of the credit is due, in fact, to my good friend, Date Mike. Nice to meet me."}
 {"scene":52}
-{"who":"darryl","say":"Tell 'em your story, Hide."}
-{"who":"hide","say":"In Japan, heart surgeon. Number one. Steady hand. One day, yakuza boss need new heart. I do operation. But, mistake! Yakuza boss die. Yakuza very mad. I hide in fishing boat, come to America. No English,  no food, no money. Darryl give me job. Now I have house, American car, and new woman. Darryl save life. My big secret: I kill yakuza boss on purpose. I good surgeon. The best!"}
+{"who":"darryl","mode":"talking-head","say":"Tell 'em your story, Hide."}
+{"who":"hide","mode":"talking-head","say":"In Japan, heart surgeon. Number one. Steady hand. One day, yakuza boss need new heart. I do operation. But, mistake! Yakuza boss die. Yakuza very mad. I hide in fishing boat, come to America. No English, no food, no money. Darryl give me job. Now I have house, American car, and new woman. Darryl save life. My big secret: I kill yakuza boss on purpose. I good surgeon. The best!"}

@@ -1,59 +1,59 @@
 {"scene":1}
-{"who":"ryan","say":[{"act":"entering office"}," Hey, have they left for the big meeting yet?  I've got Michael's lucky tie."]}
-{"who":"jim","say":"No.  They're in the conference room."}
+{"who":"ryan","say":[{"act":"entering office"}," Hey, have they left for the big meeting yet? I've got Michael's lucky tie."]}
+{"who":"jim","say":"No. They're in the conference room."}
 {"who":"ryan","say":"Good."}
 {"who":"pam","say":"Wait, are those Michael's Levis?"}
 {"who":"ryan","say":"Yeah, who dry-cleans jeans?"}
 {"scene":2}
-{"who":"pam","say":"Michael and his jeans.  He gets in them, and I'm not exactly sure what happens.  But I can tell you, he loves the way he looks in those jeans.  I know that's why he started casual Fridays."}
+{"who":"pam","mode":"talking-head","say":"Michael and his jeans. He gets in them, and I'm not exactly sure what happens. But I can tell you, he loves the way he looks in those jeans. I know that's why he started casual Fridays."}
 {"scene":3}
 {"who":"pam","to":"ryan","say":["I'll take those. Thanks. ",{"act":"throws jeans under her desk"}]}
 {"scene":4}
 {"who":"jan","say":"This is a projection of the county's needs..."}
-{"who":"michael","say":"Wow, graphs and charts, somebody's really been doing their homework.  Looks like USA Today."}
+{"who":"michael","say":"Wow, graphs and charts, somebody's really been doing their homework. Looks like USA Today."}
 {"who":"jan","say":"Thirteen schools, uh, two hospitals..."}
 {"scene":5}
-{"who":"jim","say":["So this possible client they're talking about, actually a big deal.  It's Lackawanna County.  Our whole county.  And if we get this, they may not have to downsize our branch.  And I could work here for years.  And years.  ",{"act":"groan"}," Years."]}
+{"who":"jim","mode":"talking-head","say":["So this possible client they're talking about, actually a big deal. It's Lackawanna County. Our whole county. And if we get this, they may not have to downsize our branch. And I could work here for years. And years. ",{"act":"groan"}," Years."]}
 {"scene":6}
 {"who":"jan","say":"So when we get to the Radisson, I'd like to, um-"}
-{"who":"michael","say":"I changed it.  To Chili's."}
+{"who":"michael","say":"I changed it. To Chili's."}
 {"who":"jan","say":"Excuse me?"}
-{"who":"michael","say":"Radisson just gives out this vibe, \"Oh, I'm doing business at the Radisson\".  It's kind of snooty.  So."}
+{"who":"michael","say":"Radisson just gives out this vibe, \"Oh, I'm doing business at the Radisson\". It's kind of snooty. So."}
 {"who":"jan","say":"You had no right to do that, Michael."}
-{"who":"michael","say":"Here's the thing. Chili's is the new golf course.  It's where business happens.  Small Businessman Magazine."}
+{"who":"michael","say":"Here's the thing. Chili's is the new golf course. It's where business happens. Small Businessman Magazine."}
 {"who":"jan","say":"It said that."}
-{"who":"michael","say":"It will.  I sent it in.  Letter to the editor."}
-{"who":"jan","say":"Alright.  But you will let me run this meeting."}
+{"who":"michael","say":"It will. I sent it in. Letter to the editor."}
+{"who":"jan","say":"Alright. But you will let me run this meeting."}
 {"who":"michael","say":["Uh huh, uh huh. ",{"act":"under his breath"}," Power trip."]}
 {"who":"jan","say":"What?"}
 {"scene":7}
 {"who":"oscar","say":"She had done a background check on me, she had it printed out."}
 {"who":"jim","say":"No..."}
-{"who":"oscar","say":"Yeah.  And she was asking me about stuff, line by line, while we were having dinner."}
+{"who":"oscar","say":"Yeah. And she was asking me about stuff, line by line, while we were having dinner."}
 {"who":"toby","say":"That is unbelievable."}
 {"who":"pam","say":"What is going on?"}
 {"who":"jim","say":"We are doing worst first dates."}
-{"who":"pam","say":"Oh my God, I win!  Ok, it was a minor league hockey game. He brought his brother, and when I went to the bathroom, the game ended and they forgot about me."}
+{"who":"pam","say":"Oh my God, I win! Ok, it was a minor league hockey game. He brought his brother, and when I went to the bathroom, the game ended and they forgot about me."}
 {"who":"oscar","say":"Ok, that's a joke."}
 {"who":"pam","say":"No, they had to come back for me."}
 {"who":"jim","say":"Wait, when was this?"}
 {"who":"pam","say":"Umm... it was not that long ago."}
-{"who":"kelly","say":["Wait, not Roy.  Say it's not your fiance. ",{"act":"laughs"}]}
+{"who":"kelly","say":["Wait, not Roy. Say it's not your fiance. ",{"act":"laughs"}]}
 {"scene":8}
-{"who":"jim","say":"I always knew Pam has refused to go to sports games with Roy, but I never knew why.  Interesting."}
+{"who":"jim","mode":"talking-head","say":"I always knew Pam has refused to go to sports games with Roy, but I never knew why. Interesting."}
 {"scene":9}
-{"who":"michael","say":["Ok, let's do this thing.  ",{"act":"to Pam"}," Wish us luck."]}
+{"who":"michael","say":["Ok, let's do this thing. ",{"act":"to Pam"}," Wish us luck."]}
 {"who":"dwight","say":"Good luck, Michael. Good luck, Jan."}
 {"who":"jan","say":"Thank you."}
-{"who":"michael","manner":"under his breath","say":"Kiss ass.  Ok, probably going to go late tonight.  Burning the midnight tequila.  So, I think you could all just take off now."}
+{"who":"michael","manner":"under their breath","say":"Kiss ass. Ok, probably going to go late tonight. Burning the midnight tequila. So, I think you could all just take off now."}
 {"who":"jan","say":"Michael, shouldn't take more than an hour."}
 {"who":"michael","say":"Well..."}
 {"who":"jan","say":"Do you always shut down the entire office when you leave for an hour?"}
-{"who":"michael","say":["No, no.  That would not be efficient.  Actually, they just don't get very much work done when I'm not here.  ",{"act":"Jan stares at Michael"}," That's not true.  I know how to delegate, and they do more work done when I'm not here.  Not more.  The same amount of work is done, whether I am here or not. ",{"act":"another Jan stare"},"  Hey, everybody, listen up.  This is what we're gonna do.  You sit tight, until I return.  Sound good?  Doesn't matter, it's an order.  Follow it blindly, mwahahaha, ok?  Alright, ciao.  ",{"act":"to Oscar"}," Adios!"]}
+{"who":"michael","say":["No, no. That would not be efficient. Actually, they just don't get very much work done when I'm not here. ",{"act":"Jan stares at Michael"}," That's not true. I know how to delegate, and they do more work done when I'm not here. Not more. The same amount of work is done, whether I am here or not. ",{"act":"another Jan stare"}," Hey, everybody, listen up. This is what we're gonna do. You sit tight, until I return. Sound good? Doesn't matter, it's an order. Follow it blindly, mwahahaha, ok? Alright, ciao. ",{"act":"to Oscar"}," Adios!"]}
 {"scene":10}
 {"who":"jan","say":"So which way is Chili's?"}
 {"who":"michael","say":"Uh, I'll drive."}
-{"who":"jan","say":"Oh, no, that's alright.  I wanna leave straight from there."}
+{"who":"jan","say":"Oh, no, that's alright. I wanna leave straight from there."}
 {"who":"michael","say":"It's just a couple blocks away, so... boy, you really don't know Scranton, do you?"}
 {"who":"jan","say":"I know Scranton."}
 {"who":"michael","say":"At all!"}
@@ -63,7 +63,7 @@
 {"who":"michael","say":"Dar de dar."}
 {"who":"jan","say":"Ok."}
 {"scene":11}
-{"who":"michael","say":"Jan Levinson-Gould.  Jan is cold.  If she was sitting across from you on a train and she wasn't moving, you might think she was dead."}
+{"who":"michael","mode":"talking-head","say":"Jan Levinson-Gould. Jan is cold. If she was sitting across from you on a train and she wasn't moving, you might think she was dead."}
 {"scene":12}
 {"who":"michael","say":"We should come up with a signal of some sort."}
 {"who":"jan","say":"Why would we need a signal?"}
@@ -73,18 +73,18 @@
 {"who":"jan","say":"You're gonna let me do the talking, we agreed on that."}
 {"who":"michael","say":"Yeees."}
 {"scene":13}
-{"who":"michael","say":"Hello?  Christian?"}
+{"who":"michael","say":"Hello? Christian?"}
 {"who":"christian","say":"Yes."}
-{"who":"michael","say":"Thought that was you.  Hi.  Michael Scott.  This is Jan Levinson-Gould."}
+{"who":"michael","say":"Thought that was you. Hi. Michael Scott. This is Jan Levinson-Gould."}
 {"who":"jan","say":"Just Jan Levinson."}
 {"who":"michael","say":"No Gould?"}
-{"who":"jan","say":["No. ",{"act":"To Christian"}," Thank you very much for meeting with us.  Have you been waiting long?"]}
+{"who":"jan","say":["No. ",{"act":"To Christian"}," Thank you very much for meeting with us. Have you been waiting long?"]}
 {"who":"christian","say":"No, not long."}
 {"who":"michael","say":"Uh, Jan, what happened?"}
 {"who":"jan","say":"Michael."}
-{"who":"michael","say":"Is Gould dead?  What uh-"}
-{"who":"jan","say":["Michael, we got divorced, ok? ",{"act":"to Christian"}," I'm so sorry.  Excuse me."]}
-{"who":"michael","say":"Wow, you're kidding me!  Do you wanna talk about?"}
+{"who":"michael","say":"Is Gould dead? What uh-"}
+{"who":"jan","say":["Michael, we got divorced, ok? ",{"act":"to Christian"}," I'm so sorry. Excuse me."]}
+{"who":"michael","say":"Wow, you're kidding me! Do you wanna talk about?"}
 {"who":"jan","say":["Michael. ",{"act":"to hostess"}," Uh, could we have a table for three, please?"]}
 {"who":"michael","say":"When did this happen?"}
 {"who":"jan","say":"We're in a meeting."}
@@ -96,54 +96,54 @@
 {"who":"michael","say":[{"act":"mouths \"Wow\" to the camera"}]}
 {"scene":14}
 {"who":"jan","say":"I thought we could start by going over the needs of the county."}
-{"who":"christian","say":"Right.  Well, Lackawanna County has not been immune to the slow economic growth over the past five years.  So for us, the name of the game is budget reduction-"}
+{"who":"christian","say":"Right. Well, Lackawanna County has not been immune to the slow economic growth over the past five years. So for us, the name of the game is budget reduction-"}
 {"who":"michael","say":"Awesome blossom."}
 {"who":"jan","say":"What?"}
-{"who":"michael","to":"christian","say":"I think we should share an Awesome Blossom, what do you say?   They are awesome. Want to, Christian, blossom?"}
+{"who":"michael","to":"christian","say":"I think we should share an Awesome Blossom, what do you say? They are awesome. Want to, Christian, blossom?"}
 {"who":"christian","say":"Sure."}
-{"who":"michael","say":["Ok, it's done. Actually, ",{"act":"turns around"}," Megan, may we have an Awesome Blossom, please, extra awesome?  Now it's done."]}
+{"who":"michael","say":["Ok, it's done. Actually, ",{"act":"turns around"}," Megan, may we have an Awesome Blossom, please, extra awesome? Now it's done."]}
 {"who":"jan","say":"So-"}
 {"who":"michael","say":"I heard a-"}
 {"who":"jan","say":"If you have a-"}
-{"who":"michael","say":"Very very funny joke the other day.  Wanna hear it?"}
+{"who":"michael","say":"Very very funny joke the other day. Wanna hear it?"}
 {"who":"jan","say":"Christian, you don't have to listen to this."}
 {"who":"christian","say":"It's ok, I like jokes."}
 {"who":"michael","say":"Ok."}
 {"who":"jan","say":"Just the one."}
-{"who":"michael","say":"Just one joke.  Ok.  Well, if it's just gonna be one, I will think of a different joke.  Umm... let's see... choo choo choo."}
+{"who":"michael","say":"Just one joke. Ok. Well, if it's just gonna be one, I will think of a different joke. Umm... let's see... choo choo choo."}
 {"scene":15}
 {"who":"pam","say":"Dunder-Mifflin, this is Pam."}
-{"who":"michael","say":"Pam, it's Michael.  I need you to go into my office and check some data for me."}
+{"who":"michael","say":"Pam, it's Michael. I need you to go into my office and check some data for me."}
 {"scene":16}
 {"who":"pam","say":[{"act":"to Michael on speakerphone"}," Ok, you want me to read 'em?"]}
 {"who":"michael","say":"Yes."}
 {"who":"pam","say":"Ok. Um, a fisherman is walking down Fifth Avenue walking an animal behind him-"}
 {"who":"michael","say":"No."}
 {"who":"pam","say":"When-"}
-{"who":"michael","say":"Nope.  Told it.  Not as good as you think.  Pick another one."}
-{"who":"pam","say":"Ok.  There's a transcript between a naval ship-"}
-{"who":"michael","say":"Oh ho ho, yea!  Bingo! And a lighthouse.  Yes.  That is hysterical.  Could you start that one from the beginning?"}
-{"who":"pam","say":"Sure.  There's a transcript between a naval ship and a lighthouse."}
+{"who":"michael","say":"Nope. Told it. Not as good as you think. Pick another one."}
+{"who":"pam","say":"Ok. There's a transcript between a naval ship-"}
+{"who":"michael","say":"Oh ho ho, yea! Bingo! And a lighthouse. Yes. That is hysterical. Could you start that one from the beginning?"}
+{"who":"pam","say":"Sure. There's a transcript between a naval ship and a lighthouse."}
 {"scene":17}
 {"who":"jim","say":["Is this real? ",{"act":"Pam dumps Michael's screenplay on Jim's desk"}]}
-{"who":"pam","say":"It is a screenplay.  Starring himself."}
+{"who":"pam","say":"It is a screenplay. Starring himself."}
 {"who":"jim","say":"Agent Michael Scarn."}
 {"who":"pam","say":"Of the FBI."}
-{"who":"jim","say":["How long is this? ",{"act":"flips through pages"},"  Oh, Pam. Good work! Oop, wait, stop.  Drawings."]}
+{"who":"jim","say":["How long is this? ",{"act":"flips through pages"}," Oh, Pam. Good work! Oop, wait, stop. Drawings."]}
 {"who":"pam","say":"What is that?"}
-{"who":"jim","say":"Oh, those are drawings.  In case the writing didn't really put a picture in your head.  And there he is, in the flesh, Agent Michael Scarn.  Now we know what he looks like."}
+{"who":"jim","say":"Oh, those are drawings. In case the writing didn't really put a picture in your head. And there he is, in the flesh, Agent Michael Scarn. Now we know what he looks like."}
 {"scene":18}
-{"who":"michael","say":"First guy says \"Well, I'm an astronaut, so I drive a Saturn\".  And the second guy says, \"Well, I am a pimp, so I drive a cheap Escort\".  And the third guy says \"I gotcha both beat, I'm a proctologist, so I drive a brown Probe\"."}
-{"who":"christian","say":["Ohhh no! ",{"act":"laughs"}," Oh my God, that's funny!  I almost had Awesome Blossom coming out of my nose!"]}
+{"who":"michael","say":"First guy says \"Well, I'm an astronaut, so I drive a Saturn\". And the second guy says, \"Well, I am a pimp, so I drive a cheap Escort\". And the third guy says \"I gotcha both beat, I'm a proctologist, so I drive a brown Probe\"."}
+{"who":"christian","say":["Ohhh no! ",{"act":"laughs"}," Oh my God, that's funny! I almost had Awesome Blossom coming out of my nose!"]}
 {"who":"jan","to":"waitress","say":"Excuse me, could I have a vodka tonic, please?"}
 {"scene":19}
 {"who":"jim","say":"Do we all have our copy of \"Threat Level: Midnight\", by Michael Scott?"}
 {"who":"everyone","say":"Yeah, yeah."}
-{"who":"jim","say":"Alright, let's get this started.  I'm gonna be reading the action descriptions, and Phyllis, I would like you to play Catherine Zeta Jones."}
+{"who":"jim","say":"Alright, let's get this started. I'm gonna be reading the action descriptions, and Phyllis, I would like you to play Catherine Zeta Jones."}
 {"who":"phyllis","say":"That's the character's name?"}
 {"who":"jim","say":"Oh yeah-"}
 {"who":"dwight","say":"Ok, you guys should not be doing this."}
-{"who":"jim","say":"Why not, Dwight?  This is a movie.  I mean, this is for all of America to enjoy."}
+{"who":"jim","say":"Why not, Dwight? This is a movie. I mean, this is for all of America to enjoy."}
 {"who":"dwight","say":"You took something that doesn't belong to you."}
 {"who":"jim","say":"Dwight-"}
 {"who":"dwight","say":"Brought it in here-"}
@@ -151,115 +151,116 @@
 {"who":"dwight","say":"Made copies of it-"}
 {"who":"jim","say":"The lead role of Agent Michael Scarn?"}
 {"scene":20}
-{"who":"michael","say":[{"act":"making the mouth on his tie talk"},"  Yum! Yum yum yum! ",{"act":"Christian laughs"},"  That's delicious!  I love it!"]}
+{"who":"michael","say":[{"act":"making the mouth on his tie talk"}," Yum! Yum yum yum! ",{"act":"Christian laughs"}," That's delicious! I love it!"]}
 {"who":"jan","say":"We would probably be upset with ourselves if we went this whole night without talking business, so, Dunder-Mifflin can provide a level of personal service to the county that the warehouse chains just can't match."}
 {"who":"christian","say":"Well, we are out to save money."}
 {"who":"jan","say":"What's the bottom line?"}
 {"who":"michael","say":"Bop! Be blah bop, be boo boo bop."}
 {"scene":21}
-{"who":"michael","say":"That's why I wanted a signal, between us, so that I wouldn't have to just shout non-sense words.  That's her fault."}
+{"who":"michael","mode":"talking-head","say":"That's why I wanted a signal, between us, so that I wouldn't have to just shout non-sense words. That's her fault."}
 {"scene":22}
-{"who":"michael","say":"Did somebody say \"baby back ribs\"?  Hmmm? Hmmmmm?"}
+{"who":"michael","say":"Did somebody say \"baby back ribs\"? Hmmm? Hmmmmm?"}
 {"who":"jan","say":"I don't think Christian has time for that."}
 {"who":"christian","say":"I have time."}
 {"who":"michael","manner":"singing","say":["I want my baby back, baby back, baby back ",{"act":"Christian laughs"}]}
 {"who":["michael","christian"],"as":"{michael} and {christian}","manner":"singing","say":"I want my baby back, baby back, baby back-"}
 {"who":"michael","manner":"singing","say":"Chili's baby back ribs..."}
 {"scene":23}
-{"who":"jim","say":[{"act":"reading the screenplay"}," Inside the FBI, Agent Michael Scarn sits with his feet up on his desk.  Catherine Zeta Jones enters."]}
+{"who":"jim","say":[{"act":"reading the screenplay"}," Inside the FBI, Agent Michael Scarn sits with his feet up on his desk. Catherine Zeta Jones enters."]}
 {"who":"phyllis","say":"Sir, you have some messages."}
 {"who":"dwight","say":"Not now!"}
 {"who":"phyllis","say":"They're important."}
 {"who":"dwight","say":"Ok, what are they?"}
-{"who":"phyllis","say":"First message is:"}
+{"who":"phyllis","say":"First message is: \"I love you\". That's from me."}
+{"who":"dwight","say":"Not in a thousand years, Catherine. We work together. And get off my desk!"}
 {"scene":24}
-{"who":"dwight","say":"Yes, I have acted before.  I was in a production of \"Oklahoma\" in the seventh grade.  I played the part of Mutey the Mailman.  They had too many kids, so they made up roles like that.  I was good."}
+{"who":"dwight","mode":"talking-head","say":"Yes, I have acted before. I was in a production of \"Oklahoma\" in the seventh grade. I played the part of Mutey the Mailman. They had too many kids, so they made up roles like that. I was good."}
 {"scene":25}
 {"who":"dwight","say":"If it isn't my old partner, Samuel L. Chang."}
 {"who":"ryan","say":"Agent Michael Scarn, you lost some weight."}
-{"who":"dwight","say":["Thank you for noticing.  Now keep me company for one more mission. ",{"act":"Pam gets up to talk to Roy"}]}
+{"who":"dwight","say":["Thank you for noticing. Now keep me company for one more mission. ",{"act":"Pam gets up to talk to Roy"}]}
 {"who":"pam","say":"Hey, uh, I have to work late."}
 {"who":"roy","say":[{"act":"looks around conference room"}," You're joking right?"]}
 {"who":"jim","say":"Michael Scarn takes out a nine-millimeter gun and shoots the-"}
 {"who":"dwight","say":"Pow! Pow! Pow!"}
-{"who":"ryan","say":"Hahaha, Agent Michael Scarn, you so funny.  Word."}
+{"who":"ryan","say":"Hahaha, Agent Michael Scarn, you so funny. Word."}
 {"scene":26}
-{"who":"kevin","say":["Michael's movie?  Two thumbs down. ",{"act":"Smiles"}," Heh."]}
+{"who":"kevin","say":["Michael's movie? Two thumbs down. ",{"act":"Smiles"}," Heh."]}
 {"scene":27}
 {"who":"jim","say":["A man sitting several seats down, who has a gold face, turns to Michael Scarn. ",{"act":"out of character"}," Uh... Ooh, Oscar, you wanna play Goldenface?"]}
 {"who":"oscar","say":"Mr. Scarn, perhaps you would be more comfortable in my private jet?"}
-{"who":"dwight","say":"Yes, perhaps I would, Goldenface.  Sam, get my luggage."}
+{"who":"dwight","say":"Yes, perhaps I would, Goldenface. Sam, get my luggage."}
 {"who":"ryan","say":"I forget it, brutha."}
-{"who":"dwight","say":["Samuel, you are such an idiot, you are the worst assistant ever.  And you're disgusting, Dwigt. ",{"act":"out of character"}," Wait, who's Dwigt?"]}
+{"who":"dwight","say":["Samuel, you are such an idiot, you are the worst assistant ever. And you're disgusting, Dwigt. ",{"act":"out of character"}," Wait, who's Dwigt?"]}
 {"scene":28}
-{"who":"pam","say":"Here's what we think happened.  Michael's sidekick, who all through the movie is this complete idiot who's causing the downfall of the United States, was originally named Dwight.  But then Michael changed it to Samuel L. Chang using a search and replace, but that doesn't work on misspelled words, leaving behind one Dwigt.  And Dwight figured it out.  Oops."}
+{"who":"pam","mode":"talking-head","say":"Here's what we think happened. Michael's sidekick, who all through the movie is this complete idiot who's causing the downfall of the United States, was originally named Dwight. But then Michael changed it to Samuel L. Chang using a search and replace, but that doesn't work on misspelled words, leaving behind one Dwigt. And Dwight figured it out. Oops."}
 {"scene":29}
 {"who":"dwight","say":"D-W-I-G-H-T."}
 {"scene":30}
-{"who":"dwight","say":"Ok, you know what? I am done with this.  That's it, the end."}
+{"who":"dwight","say":"Ok, you know what? I am done with this. That's it, the end."}
 {"who":"jim","say":"Well, some of us wanna keep reading, so-"}
-{"who":"dwight","say":"Uh, you don't speak for everyone, Jim. Ok, announcement.  My uncle bought me some fireworks.  Anyone who wants to see a real show, come with me outside now."}
-{"who":"jim","say":["That's actually a good idea.  We'll all take a brief intermission. ",{"act":"To Pam"},"  Hey, are you hungry?"]}
+{"who":"dwight","say":"Uh, you don't speak for everyone, Jim. Ok, announcement. My uncle bought me some fireworks. Anyone who wants to see a real show, come with me outside now."}
+{"who":"jim","say":["That's actually a good idea. We'll all take a brief intermission. ",{"act":"To Pam"}," Hey, are you hungry?"]}
 {"who":"pam","say":"Yeah."}
 {"who":"jim","say":"Yeah?"}
 {"scene":31}
 {"who":"christian","say":"So after watching my mom go through so much pain, I decided to keep that promise, that I made to her, and take care of her."}
-{"who":"michael","say":"Woo, well, this brings us to Jan.  Truth or Dare?  Tell us about your divorce. Ohh, ohh."}
-{"who":"jan","say":"Oh no, Michael, Michael, please.  No, really."}
-{"who":"michael","say":"Oh, so you're not gonna play?  She's not playing."}
+{"who":"michael","say":"Woo, well, this brings us to Jan. Truth or Dare? Tell us about your divorce. Ohh, ohh."}
+{"who":"jan","say":"Oh no, Michael, Michael, please. No, really."}
+{"who":"michael","say":"Oh, so you're not gonna play? She's not playing."}
 {"who":"christian","say":"It's not fair."}
 {"who":"michael","say":"She's not playing the game."}
 {"who":"jan","say":"We'd been fighting for a while-"}
 {"who":"michael","say":"Check please."}
-{"who":"jan","say":"He didn't want kids, but I knew that going into it.  But he also knew that I did.  I guess I thought that he would change his mind; he thought that I would change mine."}
+{"who":"jan","say":"He didn't want kids, but I knew that going into it. But he also knew that I did. I guess I thought that he would change his mind; he thought that I would change mine."}
 {"who":"christian","say":"You didn't."}
 {"who":"jan","say":"I was stupid."}
 {"who":["michael","christian"],"as":"{michael} and {christian}","say":"No."}
-{"who":"michael","say":"No, you were not stupid.  Gould was stupid.  Right?"}
+{"who":"michael","say":"No, you were not stupid. Gould was stupid. Right?"}
 {"who":"christian","say":"That's right."}
 {"who":"michael","say":"You know?"}
-{"who":"christian","say":"You were really brave!  You, you put your arms out there, you slit your wrists."}
+{"who":"christian","say":"You were really brave! You, you put your arms out there, you slit your wrists."}
 {"who":"michael","say":"It's true."}
-{"who":"christian","say":"You said \"World, this is my blood!  It's red, just like yours.  So love me!\""}
+{"who":"christian","say":"You said \"World, this is my blood! It's red, just like yours. So love me!\""}
 {"scene":32}
-{"who":"jim","say":"I had plans to meet a friend tonight.  Which I had to cancel.  But this is cool, too. I'm not a complainer."}
+{"who":"jim","mode":"talking-head","say":"I had plans to meet a friend tonight. Which I had to cancel. But this is cool, too. I'm not a complainer."}
 {"scene":33}
 {"who":"jim","say":[{"act":"Pam lights a candle"}," Wow."]}
 {"who":"pam","say":"For the bugs."}
-{"who":"jim","say":"Nice.  That's excellent, because bugs love my famous grilled cheese sandwich."}
-{"who":"pam","say":"Yes... nice!  I can't remember the last time someone made me dinner."}
+{"who":"jim","say":"Nice. That's excellent, because bugs love my famous grilled cheese sandwich."}
+{"who":"pam","say":"Yes... nice! I can't remember the last time someone made me dinner."}
 {"scene":34}
 {"who":"christian","say":"Right down the street?"}
-{"who":"michael","say":"Uh huh, Kenneth Road, born and raised.  Spent my whole life right here in Lackawanna County and I do not intend on movin'.  I know this place.  I know how many hospitals we have, I know how many schools we have.  It's home, you know?  I know the challenges this county's up against.  Here's the thing about those discount suppliers.  They don't care.  They come in, they undercut everything, and they run us out of business, and then, once we're all gone, they jack up the prices."}
+{"who":"michael","say":"Uh huh, Kenneth Road, born and raised. Spent my whole life right here in Lackawanna County and I do not intend on movin'. I know this place. I know how many hospitals we have, I know how many schools we have. It's home, you know? I know the challenges this county's up against. Here's the thing about those discount suppliers. They don't care. They come in, they undercut everything, and they run us out of business, and then, once we're all gone, they jack up the prices."}
 {"who":"christian","say":"I know."}
 {"who":"michael","say":"It's bad."}
 {"who":"christian","say":"It's terrible."}
 {"who":"michael","say":"It, you know what, it really is."}
 {"who":"jan","say":["Uh- ",{"act":"Michael signals for her to shh"}]}
-{"who":"christian","say":"I don't know.  I guess I could give you guys our business, but you have to meet me half way, ok, because they're expecting me to make cuts."}
+{"who":"christian","say":"I don't know. I guess I could give you guys our business, but you have to meet me half way, ok, because they're expecting me to make cuts."}
 {"who":"michael","say":"Well, corporate's gonna go ballistic, but, uh, you think we could Jan?"}
 {"scene":35}
 {"who":"jim","say":["So, I guess I'll see you in ",{"act":"looks at watch"}," ten hours."]}
 {"who":"pam","say":"What are you going to do with your time off?"}
-{"who":"jim","say":"Travel.  I've been looking forward to it.  It's gonna be... really nice.  Gonna find myself."}
+{"who":"jim","say":"Travel. I've been looking forward to it. It's gonna be... really nice. Gonna find myself."}
 {"who":"pam","say":[{"act":"points to Jim's iPod"}," You have new music?"]}
 {"who":"jim","say":["Yeah. ",{"act":"Pam puts her hand out for an earbud"}," Definitely."]}
 {"scene":36}
-{"who":"michael","say":[{"act":"waving to Christian"},"  See ya."]}
+{"who":"michael","say":[{"act":"waving to Christian"}," See ya."]}
 {"who":"jan","say":["Bye... thanks. ",{"act":"pumps fist"}," Yes!"]}
 {"who":"michael","say":"We did it!"}
 {"who":"jan","say":"We got it!"}
-{"who":"michael","say":"Nailed it.  Nailed it!  Come here."}
+{"who":"michael","say":"Nailed it. Nailed it! Come here."}
 {"who":"jan","say":["I am really- ",{"act":"Michael kisses Jan"}," Thrilled. ",{"act":"Michael and Jan kiss again"}," Let's go."]}
 {"who":"michael","say":"What!?"}
 {"who":"jan","say":"Let's go."}
-{"who":"michael","say":["Goin'. Ok.  Where we goin'?  Doesn't matter.  Goin' to the go go. ",{"act":"nervous laugh"}," Oh-ok."]}
+{"who":"michael","say":["Goin'. Ok. Where we goin'? Doesn't matter. Goin' to the go go. ",{"act":"nervous laugh"}," Oh-ok."]}
 {"scene":37}
-{"who":"dwight","say":[{"act":"waking up on office couch"}," Michael?  Michael? ",{"act":"goes into Michael's office"},"  Michael?  ",{"act":"looks out Michael's window"}," His car's not in the parking lot.  I should check the accident reports. ",{"act":"taxi pulls into Dunder-Mifflin parking lot"}," Who's this?  Jan?"]}
+{"who":"dwight","say":[{"act":"waking up on office couch"}," Michael? Michael? ",{"act":"goes into Michael's office"}," Michael? ",{"act":"looks out Michael's window"}," His car's not in the parking lot. I should check the accident reports. ",{"act":"taxi pulls into Dunder-Mifflin parking lot"}," Who's this? Jan?"]}
 {"scene":38}
-{"who":"michael","say":"Morning, Pam.  Hey."}
+{"who":"michael","say":"Morning, Pam. Hey."}
 {"scene":39}
-{"who":"michael","say":["No, nothing happened.  I-I swear, nothing happened.  What, I'm, totally being serious.  A gentleman does not kiss and tell, and neither do I. ",{"act":"laughs"}," No, seriously, guys, I'm not, I don't want to go into it at all.  It's off limits.  Fine, I took her back to her hotel and we made out for a little while.  It was great.  I mean she told me about her divorce, we talked for about five hours, she fell asleep on my arm.  So."]}
+{"who":"michael","mode":"talking-head","say":["No, nothing happened. I-I swear, nothing happened. What, I'm, totally being serious. A gentleman does not kiss and tell, and neither do I. ",{"act":"laughs"}," No, seriously, guys, I'm not, I don't want to go into it at all. It's off limits. Fine, I took her back to her hotel and we made out for a little while. It was great. I mean she told me about her divorce, we talked for about five hours, she fell asleep on my arm. So."]}
 {"scene":40}
 {"who":"michael","say":"Hello, Dwight."}
 {"who":"dwight","say":"Did you do her?"}
@@ -269,16 +270,16 @@
 {"who":"dwight","say":"Did you do her?"}
 {"who":"michael","say":"This is none of your affair because she is your boss-"}
 {"who":"dwight","say":"And she is your boss."}
-{"who":"michael","say":["And she is a woman.  She is a strong, soft, thoughtful, sexy woman.  And you know what?  I don't think that I can sit here and let you talk about her that way without me defending her honor. ",{"act":"to camera"},"  Jan, I defend your honor.  ",{"act":"to Dwight"},"  Is that all?"]}
+{"who":"michael","say":["And she is a woman. She is a strong, soft, thoughtful, sexy woman. And you know what? I don't think that I can sit here and let you talk about her that way without me defending her honor. ",{"act":"to camera"}," Jan, I defend your honor. ",{"act":"to Dwight"}," Is that all?"]}
 {"scene":41}
 {"who":"jim","say":"Jan didn't come back for her car last night."}
 {"who":"pam","say":"What!?"}
 {"who":"jim","say":"Could it be that Agent Michael Scarn has finally found his Catherine Zeta?"}
-{"who":"pam","say":["Oh, I don't know... ",{"act":"Jim laughs, phone rings"}," Oh my God.  This is Jan's cell."]}
+{"who":"pam","say":["Oh, I don't know... ",{"act":"Jim laughs, phone rings"}," Oh my God. This is Jan's cell."]}
 {"who":"jim","say":"No way."}
 {"who":"pam","say":"Dunder-Mifflin, this is Pam."}
 {"scene":42}
-{"who":"michael","say":"I know we have to register as a consensual sexual relationship with HR.  My question:"}
+{"who":"michael","mode":"talking-head","say":["I know we have to register as a consensual sexual relationship with HR. My question: do I do it as the man? Does she do it as my superior? I don't know. That leads to other issues that we may have in our relationship. It's, uh, ",{"act":"phone rings"}," Excuse me. Hello? Hi! Just talking about you. The camera? No. Uh huh. How's traffic? I miss you. What. Ok. Well, if it was a mistake, it was a wonderful mistake. No. ",{"act":"to camera"}," Would you excuse me? ",{"act":"to Jan"}," No, I did not intentionally get you drunk. Um hmm. No, no. ",{"act":"goes under his desk"}," This is just a fight. This is just a first fight of many fights we're gonna have. Right. No. Wha-so-I don't understand, you wanna see other people. Only other people. Wh-why, ok, I think you're still a little bit drunk ",{"act":"to camera which is now under desk"}," Excuse me? Excuse me?! ",{"act":"to Jan"}," I think you're, yes, why don't you just come back here, go to the hotel, have a few drinks and-no, no. I didn't slip you something!"]}
 {"scene":43}
 {"who":"jim","say":"Some might even say that we had our first date last night."}
 {"who":"pam","say":"Oh, really?"}
@@ -286,22 +287,22 @@
 {"who":"pam","say":"Why might some say that?"}
 {"who":"jim","say":"Cause there was dinner, by candlelight."}
 {"who":"pam","say":"Uh hmm."}
-{"who":"jim","say":["Dinner and a show, if you include Michael's movie. ",{"act":"Pam nods reluctantly"},"  And there was dancing and fireworks.  Pretty good date."]}
+{"who":"jim","say":["Dinner and a show, if you include Michael's movie. ",{"act":"Pam nods reluctantly"}," And there was dancing and fireworks. Pretty good date."]}
 {"who":"pam","say":"We didn't dance."}
-{"who":"jim","say":"You're right, we didn't dance.  It was more like, swaying.  But still romantic."}
+{"who":"jim","say":"You're right, we didn't dance. It was more like, swaying. But still romantic."}
 {"who":"pam","say":"Swaying isn't dancing."}
 {"who":"jim","say":"Least I didn't leave you at a high school hockey game."}
 {"who":"pam","say":"I have some faxes to get out."}
-{"who":"jim","say":"Oh, come on, Pam.  I-"}
+{"who":"jim","say":"Oh, come on, Pam. I-"}
 {"scene":44}
-{"who":"jim","say":"Ok, we didn't dance.  I was totally joking anyway.  I mean, it's not really a date if the girl goes home to her fiance.  Right?"}
+{"who":"jim","mode":"talking-head","say":"Ok, we didn't dance. I was totally joking anyway. I mean, it's not really a date if the girl goes home to her fiance. Right?"}
 {"scene":45,"deleted":1}
 {"who":"michael","say":"Have you ever heard of Doctor David Friendly?"}
 {"who":"pam","say":"Hmm..."}
-{"who":"michael","say":["Doctor David Friendly's Egg Yolk Diet.  It's, it's kind of unique.  It's just, my diet the last couple months has consisted mostly of eggs yolks and cottage cheese.  And, um, what you do, you don't just have the egg yolks, it's not like a Rocky thing.  You do like hard boiled eggs and I got one a those melon ballers ",{"act":"shot of Michael peeling boiled egg"}," and I, it's just like a little ice cream scoop, and I just scoop out the middle of the egg and just pop it in my mouth.  I don't even, I don't even use a plate anymore.  Uh, the first couple weeks I did, but you know what, boom, I keep a melon baller in my desk so if I have a hard boiled egg ",{"act":"Jenna breaks as Pam and laughs"}," I know, I know!  But you know what?  It's perfect.  I know it sounds ridiculous, it sounds ridiculous, but you know what?  Dr. David Friendly, he came up with this thing.  The guy, I think he was like four hundred pounds when he started, and he started with this... I, well, the melon baller was my idea."]}
+{"who":"michael","say":["Doctor David Friendly's Egg Yolk Diet. It's, it's kind of unique. It's just, my diet the last couple months has consisted mostly of eggs yolks and cottage cheese. And, um, what you do, you don't just have the egg yolks, it's not like a Rocky thing. You do like hard boiled eggs and I got one a those melon ballers ",{"act":"shot of Michael peeling boiled egg"}," and I, it's just like a little ice cream scoop, and I just scoop out the middle of the egg and just pop it in my mouth. I don't even, I don't even use a plate anymore. Uh, the first couple weeks I did, but you know what, boom, I keep a melon baller in my desk so if I have a hard boiled egg ",{"act":"Jenna breaks as Pam and laughs"}," I know, I know! But you know what? It's perfect. I know it sounds ridiculous, it sounds ridiculous, but you know what? Dr. David Friendly, he came up with this thing. The guy, I think he was like four hundred pounds when he started, and he started with this... I, well, the melon baller was my idea."]}
 {"scene":46,"deleted":2}
 {"who":"kevin","say":"Most of that is good."}
-{"who":"michael","say":[{"act":"throwing away food from the fridge"}," Not today, Kevin.  Cannot be around carbs today.  You know what one loaf of bread would do to my abs?"]}
+{"who":"michael","say":[{"act":"throwing away food from the fridge"}," Not today, Kevin. Cannot be around carbs today. You know what one loaf of bread would do to my abs?"]}
 {"scene":47,"deleted":3}
 {"who":"jan","say":"I'm almost there, so we should have plenty of time to go over the presentation."}
 {"who":"michael","say":"Uh huh."}
@@ -310,25 +311,25 @@
 {"who":"jan","say":"What?"}
 {"who":"michael","say":"I have a conflict with that."}
 {"who":"jan","say":"What do you mean?"}
-{"who":"michael","say":"Uh, I have a pajama party.  At the Playboy Mansion.  With the bunnies."}
-{"who":"jan","say":"Michael.  I need you to take this seriously."}
+{"who":"michael","say":"Uh, I have a pajama party. At the Playboy Mansion. With the bunnies."}
+{"who":"jan","say":"Michael. I need you to take this seriously."}
 {"who":"michael","say":"I can't get out of it!"}
 {"who":"jan","say":"Michael-"}
 {"who":"michael","say":"Ok, alright."}
 {"who":"jan","say":"Are you hearing me?"}
 {"who":"michael","say":"I'm hearing you, meeting confirmed."}
 {"who":"jan","say":"This is a very important-"}
-{"who":"michael","say":"Meeting confirmed.  Would you like your confirmation number?  Please grab a pen, because I will only be repeating this once."}
+{"who":"michael","say":"Meeting confirmed. Would you like your confirmation number? Please grab a pen, because I will only be repeating this once."}
 {"who":"jan","say":[{"act":"sighs"}," I'll see you in ten minutes."]}
-{"who":"michael","say":"42897.  Ok."}
+{"who":"michael","say":"42897. Ok."}
 {"scene":48,"deleted":4}
-{"who":"michael","say":["What is a closer?  A closer is a sales term for someone who always gets the job done.  And that is me.  A B C, always be closing.  Glen Garry, Glen Ross.  \"Hey, gimme the Glen Ross leads.\"  \"No way, they're just for closers.\"  \"Do you know who you're talking to?\" \"I'm Michael Scott.\"  \"Really?  Well, take any lead you want.\"  \"No thanks, I don't need 'em.\"  Because I have a client list ",{"act":"taps screen"}," right here in my computer.  ",{"act":"sighs"}," So suck on that."]}
+{"who":"michael","mode":"talking-head","say":["What is a closer? A closer is a sales term for someone who always gets the job done. And that is me. A B C, always be closing. Glen Garry, Glen Ross. \"Hey, gimme the Glen Ross leads.\" \"No way, they're just for closers.\" \"Do you know who you're talking to?\" \"I'm Michael Scott.\" \"Really? Well, take any lead you want.\" \"No thanks, I don't need 'em.\" Because I have a client list ",{"act":"taps screen"}," right here in my computer. ",{"act":"sighs"}," So suck on that."]}
 {"scene":49,"deleted":5}
 {"who":"jim","say":"Hey."}
 {"who":"pam","say":"Hi."}
 {"who":"jim","say":"What are you doing?"}
 {"who":"pam","say":"I don't know, I think I was just staring at my desk."}
-{"who":"jim","say":"Really?  Do you wanna get back to that?  I could go.  I should go."}
+{"who":"jim","say":"Really? Do you wanna get back to that? I could go. I should go."}
 {"who":"pam","say":"Yeah, do you mind leaving?"}
 {"who":"jim","say":"No, not at all."}
 {"who":"pam","say":"It's very important."}
@@ -337,9 +338,9 @@
 {"who":"jim","say":"Sure."}
 {"scene":50,"deleted":6}
 {"who":"phyllis","say":["Do you think they'll get the account. ",{"act":"Stanley stares at her"}," How come you never answer me?"]}
-{"who":"stanley","say":"I'm sorry, Phyllis.  No, I don't think they'll get the account."}
+{"who":"stanley","say":"I'm sorry, Phyllis. No, I don't think they'll get the account."}
 {"scene":51,"deleted":7}
-{"who":"jim","say":[{"act":"reading screenplay"}," Bullets are flying everywhere.  Ooo, wait, last page, big finish.  Here we go. Agent Michael Scarn kicks open the plane door with a karate chop."]}
+{"who":"jim","say":[{"act":"reading screenplay"}," Bullets are flying everywhere. Ooo, wait, last page, big finish. Here we go. Agent Michael Scarn kicks open the plane door with a karate chop."]}
 {"who":"dwight","say":"A kick and a chop are two totally different things."}
 {"who":"jim","say":"Well, it's just a movie, Dwigt."}
 {"who":"dwight","say":"It doesn't make any sense."}
@@ -354,4 +355,4 @@
 {"who":"pam","say":"I sincerely doubt it."}
 {"who":"angela","say":"I have to say, I think this is a terrible movie."}
 {"scene":52,"deleted":8}
-{"who":"jim","say":"What was my worst first date? Umm. It was a couple of years ago. It was a lunch date, actually, it was right down here, at Cugino's.  And we had just met, and we really hit it off, it was, it was kinda nice.  Umm, huh.  And, uh, then, as it turned out, it wasn't even a date, because she was actually in love with someone else.  So, best first date is also my worst first date.  Oddly enough."}
+{"who":"jim","mode":"talking-head","say":"What was my worst first date? Umm. It was a couple of years ago. It was a lunch date, actually, it was right down here, at Cugino's. And we had just met, and we really hit it off, it was, it was kinda nice. Umm, huh. And, uh, then, as it turned out, it wasn't even a date, because she was actually in love with someone else. So, best first date is also my worst first date. Oddly enough."}

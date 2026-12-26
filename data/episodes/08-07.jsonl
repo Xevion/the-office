@@ -3,7 +3,7 @@
 {"who":"erin","say":"Yeah."}
 {"who":"andy","say":"In two minutes I want you to come into this meeting and tell me I have a really important phone call. I'm not going to take it because I want him to know how important the meeting is to me."}
 {"who":"erin","say":"Who's calling?"}
-{"who":"andy","say":"Nobody. Just say that I'm-  Just make it up that I have a phone call. And then I'm going to refuse to take it."}
+{"who":"andy","say":"Nobody. Just say that I'm- Just make it up that I have a phone call. And then I'm going to refuse to take it."}
 {"who":"erin","say":"You're not going to take it?"}
 {"who":"andy","say":"Just make up a phone call. It's not a real call. Make it up."}
 {"who":"erin","say":"Ohohohoh."}
@@ -32,7 +32,7 @@
 {"who":"andy","say":"Yeah. Um line 1?"}
 {"who":"erin","say":"Line 2."}
 {"who":"andy","say":"Hi."}
-{"who":"darryl","manner":"on phone","say":"It's Darryl. Erin told me to pretend to be a cop and say your mom died."}
+{"who":"darryl","manner":"on the phone","say":"It's Darryl. Erin told me to pretend to be a cop and say your mom died."}
 {"who":"andy","say":"Ooh, gosh!"}
 {"who":"darryl","say":"Dude."}
 {"who":"andy","say":"Officer."}
@@ -56,7 +56,7 @@
 {"who":"pam","say":["Ok ",{"act":"squeaking sound"}," Oh that was just me. Pregnant Pam. And I make sounds much worse than this."]}
 {"who":"dwight","say":"Oh we know."}
 {"scene":4}
-{"who":"pam","say":["I'm training a temp to be my replacement while I'm on maternity leave. Oh I should've mentioned I'm pregnant. You probably didn't notice because it's impossible to tell I'm so small. But yeah I'm pregnant. ",{"act":"another squeak"}," Oh come on!"]}
+{"who":"pam","mode":"talking-head","say":["I'm training a temp to be my replacement while I'm on maternity leave. Oh I should've mentioned I'm pregnant. You probably didn't notice because it's impossible to tell I'm so small. But yeah I'm pregnant. ",{"act":"another squeak"}," Oh come on!"]}
 {"scene":5}
 {"who":"ryan","say":"Hey - asking for a friend. Do you happen to know if that new girl is single?"}
 {"who":"jim","say":"Hmm. Doubt it."}
@@ -90,7 +90,7 @@
 {"who":"toby","say":"You know it's not just pregnant women who don't get their due. You know who's gorgeous? Helen Mirren."}
 {"who":"ryan","say":"Yes! Have you seen her in a bikini? Amazing?"}
 {"who":"toby","say":"You know what would be the hottest thing ever? It's a pregnant Helen Mirren."}
-{"who":"none","say":[{"act":"everyone agrees"}]}
+{"act":"everyone agrees"}
 {"who":"dwight","say":"Ok ok ok no no no. This is disgusting. You realize what you're saying? The hottest thing ever would be a 66 year old pregnant woman."}
 {"who":"oscar","say":"In this case yes."}
 {"who":"dwight","say":"No! There are universal biological standards of beauty and attraction. And you are purposefully celebrating the opposite of them to mollycoddle a pregnant woman."}
@@ -119,10 +119,10 @@
 {"who":"kevin","say":"Nice guys, Robert is going to be a Zit!"}
 {"who":"darryl","say":"Again, never agreed upon."}
 {"scene":9}
-{"who":"andy","say":"I had totally given up on hanging out with Robert California and now he wants to be in our band! And when you're in a rock and roll band with somebody, you're bonded for life!"}
-{"who":"darryl","say":"Usually that life is short and tragic. That's okay, right?"}
-{"who":"andy","say":"Yeah, even cooler."}
-{"who":"kevin","say":"We all got to go sometime."}
+{"who":"andy","mode":"talking-head","say":"I had totally given up on hanging out with Robert California and now he wants to be in our band! And when you're in a rock and roll band with somebody, you're bonded for life!"}
+{"who":"darryl","mode":"talking-head","say":"Usually that life is short and tragic. That's okay, right?"}
+{"who":"andy","mode":"talking-head","say":"Yeah, even cooler."}
+{"who":"kevin","mode":"talking-head","say":"We all got to go sometime."}
 {"scene":10}
 {"who":"pam","say":"Hey."}
 {"who":"jim","say":"Hey."}
@@ -137,7 +137,7 @@
 {"who":"pam","say":"You don't find Cathy attractive?"}
 {"who":"jim","say":"No, I don't."}
 {"scene":11}
-{"who":"jim","say":"No, I'm not going to tell my nine-months-pregnant wife that I find her replacement objectively attractive. Just like I'm not going to tell my two-year-old daughter that violent video games are objectively more fun. It's true, but it doesn't help anybody."}
+{"who":"jim","mode":"talking-head","say":"No, I'm not going to tell my nine-months-pregnant wife that I find her replacement objectively attractive. Just like I'm not going to tell my two-year-old daughter that violent video games are objectively more fun. It's true, but it doesn't help anybody."}
 {"scene":12}
 {"who":"pam","say":"Look at her. Even I want some fries with that shake."}
 {"who":"jim","say":["Okay. Uh, I don't. So are we good? ",{"act":"Jim leaves"}]}
@@ -145,7 +145,7 @@
 {"who":"pam","say":"Yes, because she's hot, right?"}
 {"who":"dwight","say":"Her breasts are large, her waist is small, her reproductive health in ample evidence. And facial symmetry- come on."}
 {"scene":13}
-{"who":"pam","say":"The thing about pregnancy is people treat you differently. Like you're a kid almost. They lose all sense of boundaries. They start acting weird, telling you things that clearly aren't true. I know it sounds nuts, but I think Dwight is the only one who's telling me the truth."}
+{"who":"pam","mode":"talking-head","say":"The thing about pregnancy is people treat you differently. Like you're a kid almost. They lose all sense of boundaries. They start acting weird, telling you things that clearly aren't true. I know it sounds nuts, but I think Dwight is the only one who's telling me the truth."}
 {"scene":14}
 {"who":"pam","say":"Dwight, am I hot right now?"}
 {"who":"dwight","say":"Why would I or anyone else think that you're hot right now? I can't impregnate you, and that's the driving force between male-female attraction."}
@@ -217,7 +217,7 @@
 {"who":"dwight","say":"Just ugly enough to have deniability."}
 {"who":"pam","say":"Yep."}
 {"scene":20}
-{"who":"jim","say":"Mike Tibbets is like the most boring-looking guy I know. So if that was for the matchmaker test, I think I'm in the clear. If that wasn't for the matchmaker test, then... Cathy, he's a really nice guy."}
+{"who":"jim","mode":"talking-head","say":"Mike Tibbets is like the most boring-looking guy I know. So if that was for the matchmaker test, I think I'm in the clear. If that wasn't for the matchmaker test, then... Cathy, he's a really nice guy."}
 {"scene":21}
 {"who":"dwight","say":"Well, Jim may be lying with his words, but he can't lie with his body."}
 {"who":"kelly","say":"I'm gonna write something mean on his wall."}
@@ -271,9 +271,9 @@
 {"who":"jim","say":"Okay, what can I do to make you believe me?"}
 {"who":"pam","say":"Well, Dwight had this idea, and I thought it was kind of crazy. But maybe that's where we are now."}
 {"scene":26}
-{"who":"dwight","say":"She called it crazy? Aw, man, that's insulting. All I did was propose a makeshift lie-detector test. Monitoring his blood pressure, pulse, perspiration, and breathing rate."}
+{"who":"dwight","mode":"talking-head","say":"She called it crazy? Aw, man, that's insulting. All I did was propose a makeshift lie-detector test. Monitoring his blood pressure, pulse, perspiration, and breathing rate."}
 {"scene":27}
-{"who":"pam","say":"Yeah, its nuts. But I don't know what else to do."}
+{"who":"pam","mode":"talking-head","say":"Yeah, its nuts. But I don't know what else to do."}
 {"scene":28}
 {"who":"dwight","say":"And she called it nuts?"}
 {"scene":29}
@@ -299,7 +299,7 @@
 {"who":"pam","say":"Wait, that's it? That's the question you're going to ask him?"}
 {"who":"dwight","say":"We have to start with a baseline question to establish what the truth is."}
 {"who":"old-man","say":"You have to share the machine with others."}
-{"who":"dwight","manner":"mimicking","say":"Well, that's what they taught me in my 19th century kindergarten."}
+{"who":"dwight","manner":"imitating","say":"Well, that's what they taught me in my 19th century kindergarten."}
 {"who":"jim","say":["Okay, Dwight, come on. ",{"act":"to old man"}," You can go first."]}
 {"who":"old-man","say":"Thank you."}
 {"who":"dwight","say":"Jim, are you serious?"}
@@ -321,7 +321,7 @@
 {"who":"old-man","say":"I have a new heart, you know."}
 {"who":"dwight","say":"Do you really, Tin Man? Okay, where were we?"}
 {"scene":34}
-{"who":"jim","say":"No, I'm not worried. Because this lie isn't for me, it's for Pam. And when she gets her body back and her confidence back... yes, I will tell her the truth. That I had feelings for a co-worker today that I haven't had in years. But in my defense, he was grabbing my crotch fairly aggressively at the time."}
+{"who":"jim","mode":"talking-head","say":"No, I'm not worried. Because this lie isn't for me, it's for Pam. And when she gets her body back and her confidence back... yes, I will tell her the truth. That I had feelings for a co-worker today that I haven't had in years. But in my defense, he was grabbing my crotch fairly aggressively at the time."}
 {"scene":35}
 {"who":"dwight","say":"Do you find Cathy Simms attractive?"}
 {"who":"jim","say":"No."}

@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"dwight","say":["Today is the test launch day for the inaugural Sabre store. Brr brr brr BRR ",{"act":"imitating trumpet"}," and I, Dwight Schrute, am in charge of the entire operation. If I can prove myself today and the store is a hit with the media and Nellie sees this, the vice presidency is mine."]}
+{"who":"dwight","mode":"talking-head","say":["Today is the test launch day for the inaugural Sabre store. Brr brr brr BRR ",{"act":"imitating trumpet"}," and I, Dwight Schrute, am in charge of the entire operation. If I can prove myself today and the store is a hit with the media and Nellie sees this, the vice presidency is mine."]}
 {"who":"ryan","say":"Are you holding this chair?"}
 {"who":"dwight","say":"Yes."}
 {"who":"ryan","say":"'cause I feel like I'm gonna fall off."}
@@ -8,7 +8,7 @@
 {"who":"dwight","say":"We went over this, ok? Your tiny fingers make the best knots."}
 {"who":"erin","say":"Hey Strangers. So stoked for the Sabre store opening."}
 {"scene":2}
-{"who":"erin","say":"Hey, my name's Tabitha. I'm camped out in front of the Sabre store so I can be first in line for the new Pyramid. Psst. It's me Erin. Dwight had me pretend to be a hipster to create hype, and it's working. There's already people camped out behind me."}
+{"who":"erin","mode":"talking-head","say":"Hey, my name's Tabitha. I'm camped out in front of the Sabre store so I can be first in line for the new Pyramid. Psst. It's me Erin. Dwight had me pretend to be a hipster to create hype, and it's working. There's already people camped out behind me."}
 {"scene":3}
 {"who":"nellie","say":["Test launch day, people. Now, I would like to fill you in on a little secret about me to inspire you today. Now, I know you probably all think I'm this patrician goddess. But here's the truth. I was born in the little working class town of Basildon, and until the age of 32, ",{"act":"cockney accent"}," I talked like this, which was bloody horrendous, innit? I came from dirt, no lower than ... what's lower than dirt?"]}
 {"who":"dwight","say":"Loam, magma, mantle, outer core, inner core."}
@@ -33,7 +33,7 @@
 {"who":"todd-packer","say":"I don't see what that gets us, but I'm a team player."}
 {"who":"dwight","say":"Perfect casting, right?"}
 {"scene":5}
-{"who":"todd-packer","say":"Schrute's out to get me. But I'm playing the long game. As soon as he messes up, I swoop in like a sexual predator."}
+{"who":"todd-packer","mode":"talking-head","say":"Schrute's out to get me. But I'm playing the long game. As soon as he messes up, I swoop in like a sexual predator."}
 {"scene":6}
 {"who":"nellie","say":"I want to create a sense of wonder and enthusiasm as if, at the end of E.T., candy poured out of the screen. Do you understand? I wanna get goose pimples."}
 {"who":"dwight","say":"Speaking of pimples, let's release the BLOGGERS!"}
@@ -99,7 +99,7 @@
 {"who":"nellie","say":"Yes!"}
 {"who":"blogger","say":"Okay."}
 {"who":"nellie","say":"I wasn't really sure which one of you is Chuck."}
-{"who":"jim","manner":"on phone","say":"Yeah, no, it seems to be going great. Andy got beat up by a fifth grade girl?"}
+{"who":"jim","manner":"on the phone","say":"Yeah, no, it seems to be going great. Andy got beat up by a fifth grade girl?"}
 {"who":"blogger","say":"Look at that guy. He's got his Sabre phone on, and he's not even using it."}
 {"who":"blogger","say":"This is a perfect photo for my Daily Fail blog."}
 {"who":"jim","say":"Uh, I - I gotta go. Okay."}
@@ -110,7 +110,7 @@
 {"who":"jim","say":"I'm very sorry."}
 {"who":"nellie","say":"We gave you an Arrowhead for free for the day. How hard would it have been to do this, hmmm? \"Hello. Hi sweetie. It's Jim. I'm calling you from the new Arrowhead, which is why my voice is crystal clear. And my hand will never get tired because of the ergonomic shape.\""}
 {"who":"jim","say":"I'm really sorry. Is there anything I can do, maybe pretend to be Chuck?"}
-{"who":"dwight","say":"You could have pretended to be Chuck. I begged you to pretend to be Chuck, but you chose to be yourself, and you can no longer be Chuck!  Surrender the tripack. You know what you have to do."}
+{"who":"dwight","say":"You could have pretended to be Chuck. I begged you to pretend to be Chuck, but you chose to be yourself, and you can no longer be Chuck! Surrender the tripack. You know what you have to do."}
 {"scene":14}
 {"who":"dwight","say":"Point it towards the store, idiot!"}
 {"scene":15}
@@ -132,7 +132,7 @@
 {"who":"andy","say":"Why don't we start with the basics? Show us how to defend ourselves against a baby, and then like, a fifth grade girl, and then, you know, if we have time, on up to a scary man."}
 {"who":"toby","say":"Well, the most common scenario is a larger man attacking a smaller female."}
 {"who":"andy","say":"So in that scenario, what if the victim sucker-punches the attacker in the face? What can the attacker then do to better protect himself?"}
-{"who":"toby","say":["It's interesting that you're drawn to the point of view of the attacker.  You would like the turn of the table. Okay, the latest Chad Flenderman novel... ",{"act":"everyone groans"}," written from the point of view of his nemesis, Dr. Lucifer Wu."]}
+{"who":"toby","say":["It's interesting that you're drawn to the point of view of the attacker. You would like the turn of the table. Okay, the latest Chad Flenderman novel... ",{"act":"everyone groans"}," written from the point of view of his nemesis, Dr. Lucifer Wu."]}
 {"who":"angela","say":"Can I please leave? I have a rape flute."}
 {"who":"toby","say":"All right, well, let's try one simple technique together. Okay, why doesn't everyone stand? Okay, so... you're being attacked. You've got your hands up. Simple palm strike to the chin. Up to the chin. One, two."}
 {"who":"everyone","say":"One, two."}
@@ -156,7 +156,7 @@
 {"who":"dwight","say":["Um... ",{"act":"imitating Kelly"}," Oh, Ryan, you're so smart. You're smarter than Mark Zuckerberg and those Google guys all combined. Hee hee hee."]}
 {"who":"ryan","say":"You're so ignorant. You barely know what you're talking about. That is so ridiculous. You really need to read a couple books."}
 {"who":"dwight","say":["What's a book? ",{"act":"giggles"}]}
-{"who":"ryan","say":"On my God. You're so embarrassing.  My mom would say the best stuff, though."}
+{"who":"ryan","say":"On my God. You're so embarrassing. My mom would say the best stuff, though."}
 {"who":"jim","say":[{"act":"ahem"}," You can... ",{"act":"slightly effeminate"}," You can do it Ryan."]}
 {"who":"ryan","say":"And you know that I'm capable of this."}
 {"who":"jim","say":"You're the only one who can do it, s-sweetie."}
@@ -195,11 +195,11 @@
 {"scene":21}
 {"who":"dwight","say":"Have you seen Erin?"}
 {"who":"stanley","say":"I'm on break."}
-{"who":"dwight","say":"Oh God...  Hey no! Where do you think you're going? You've gotta stay for the big presentation we've got this young wiz kid -- Ryan. He's like an even more handsome Bill Gates."}
+{"who":"dwight","say":"Oh God... Hey no! Where do you think you're going? You've gotta stay for the big presentation we've got this young wiz kid -- Ryan. He's like an even more handsome Bill Gates."}
 {"who":"blogger","say":"When's the presentation?"}
 {"who":"dwight","say":"It's moments away. Just stay here!"}
 {"scene":22}
-{"who":"ryan","manner":"on phone","say":"Hey Uncle Lucas, it's your nephew Ryan. Honestly, I could use a prescription for ritalin right now. Well, I know you did one for Aunt Carol. Oh, so it's different because it's your wife?  Well, that doesn't make any sense to me."}
+{"who":"ryan","manner":"on the phone","say":"Hey Uncle Lucas, it's your nephew Ryan. Honestly, I could use a prescription for ritalin right now. Well, I know you did one for Aunt Carol. Oh, so it's different because it's your wife? Well, that doesn't make any sense to me."}
 {"who":"nellie","say":"How you doing?"}
 {"who":"ryan","say":["Don't talk to me right now. I'm sorry. I- I know you're my boss, but seriously, you need to get the hell out of my face. What I don't understand is... ",{"act":"voice fades"}]}
 {"who":"nellie","to":"dwight","say":"Your little man is unraveling. Now go and fix it."}
@@ -233,7 +233,7 @@
 {"who":"jim","say":"Okay, I'll do it."}
 {"who":"dwight","say":"Oh, my God. O... Kay! Go get into Ryan's costume and check out his notes."}
 {"who":"jim","say":"A costume?"}
-{"who":"dwight","say":["Of course there's a costume! ",{"act":"laughs"},"  Oh, this is gonna be great. There's nothing like some last-minutes changes to really energize a presentation."]}
+{"who":"dwight","say":["Of course there's a costume! ",{"act":"laughs"}," Oh, this is gonna be great. There's nothing like some last-minutes changes to really energize a presentation."]}
 {"scene":25}
 {"who":"dwight","say":"Did you pass out in there? What is taking so long?"}
 {"who":"jim","say":"I've been in here for 20 seconds."}
@@ -241,21 +241,21 @@
 {"who":"jim","say":"I'm not wearing eyeliner."}
 {"who":"dwight","say":"You are wearing eyeliner, Jim."}
 {"scene":26}
-{"who":"none","say":[{"act":"Coldplay's Clocks"}]}
+{"act":"Coldplay's Clocks"}
 {"who":"jim","say":["Time. Space. Gender. ",{"act":"Dwight mouthing words"}," There are no rules anymore. All boundaries are breaking down in the wake of the infinite future. The only thing that -- the only thing that remain -- the only thing that remains are the things that have stood the test of time -- love, values, and of course, the pyramids -- the strongest shape ever constructed, a shape that fits all other shapes inside of it. ",{"act":"softly"}," No, that's --"]}
 {"who":"dwight","say":"It's true."}
 {"who":"jim","say":["This... is the future, because... This is the past. I've been through a lot of issues in my life. I've seen drug addiction -- unemployment. I've been in a relationship that tore my heart apart, without ever being able to accept that love drove the pain. ",{"act":"scattered applause"}]}
 {"who":"dwight","say":"Yep."}
-{"who":"jim","say":"When I was ten years old, my parents took me to Disney world. I cried the whole time. I was not able to comprehend the beauty that was before me.  I just wanted... to go home.  This is what the Pyramid will do for you. It is the bridge to the world. It has a usb port. Wireless... will be available in 2013.  You can play Anything from Chuck to Cars 2. With the Pyramid, you have the connection to everything -- in time... and space."}
+{"who":"jim","say":"When I was ten years old, my parents took me to Disney world. I cried the whole time. I was not able to comprehend the beauty that was before me. I just wanted... to go home. This is what the Pyramid will do for you. It is the bridge to the world. It has a usb port. Wireless... will be available in 2013. You can play Anything from Chuck to Cars 2. With the Pyramid, you have the connection to everything -- in time... and space."}
 {"who":"crowd","say":"ahhhhhh"}
 {"who":"dwight","say":"Psst."}
 {"who":"jim","say":"Oh."}
 {"who":"ryan","say":[{"act":"image on Pyramid"}," Sabre... It's time... to come home."]}
 {"who":"crowd","say":[{"act":"applause"}]}
-{"who":"jim","say":["All right.  Thank you so much. Wow. Wow! And good night! ",{"act":"applause continues"}]}
-{"who":"jim","say":"Yeah.  Thank you. Thank you."}
+{"who":"jim","say":["All right. Thank you so much. Wow. Wow! And good night! ",{"act":"applause continues"}]}
+{"who":"jim","say":"Yeah. Thank you. Thank you."}
 {"scene":27}
-{"who":"toby","say":"Okay, this isn't over. Let's stay focused, okay?  We made fun of Andy earlier for getting beat up by a little girl, but... little things can be dangerous."}
+{"who":"toby","say":"Okay, this isn't over. Let's stay focused, okay? We made fun of Andy earlier for getting beat up by a little girl, but... little things can be dangerous."}
 {"who":"kevin","say":"Whether it's a gremlin or chucky the doll. The key is to throw it in something. Like a fireplace, or a tub of electricity."}
 {"who":"toby","say":"Okay. Good point..."}
 {"who":"angela","say":"Good point? What is a tub of electricity?"}
@@ -270,18 +270,18 @@
 {"who":"toby","say":"I don't know if this is gonna help...Uh..."}
 {"who":"angela","say":"Let's go Kelly."}
 {"who":"toby","say":"We should stay to maybe some more traditional models..."}
-{"who":"kelly","say":"You think you're so pretty!  Well you're not gonna be so pretty come Prom time!"}
+{"who":"kelly","say":"You think you're so pretty! Well you're not gonna be so pretty come Prom time!"}
 {"who":"toby","say":"Okay, this is what's called pre-violent posturing."}
-{"who":"kelly","say":"Take that!  Not so pre-violent anymore!"}
+{"who":"kelly","say":"Take that! Not so pre-violent anymore!"}
 {"who":"toby","say":"Okay, I'm at what's called \"the decision point.\""}
 {"who":"andy","say":"Hey, hey, hey. Kelly Kelly, Kelly... come on.... Ow! God! My good eye!"}
 {"who":"pam","say":[{"act":"laughs"}," Oh boy. Oh no, I'm not laughing at you. I'm laughing at, um, something that Cece did on the playground earlier -- yesterday. This morning."]}
-{"who":"andy","say":"You know why I got hit by girls? Because I stood up for others. Pam and for Toby.  I stepped in and I didn't care that I was standing up to girls. You may wanna ask yourselves, \"Where were you when the girls came?\""}
+{"who":"andy","say":"You know why I got hit by girls? Because I stood up for others. Pam and for Toby. I stepped in and I didn't care that I was standing up to girls. You may wanna ask yourselves, \"Where were you when the girls came?\""}
 {"scene":28}
-{"who":"andy","say":"Tough day. Yes. But I feel good. I put the office in their place, took a bunch of pain killers, drank a half a bottle of wine, took my pants off.  I just feel good!"}
+{"who":"andy","mode":"talking-head","say":"Tough day. Yes. But I feel good. I put the office in their place, took a bunch of pain killers, drank a half a bottle of wine, took my pants off. I just feel good!"}
 {"scene":29}
-{"who":"dwight","say":"Okay, okay, I will be the first to admit it.  We could have integrated more Chuck into the Presentation."}
-{"who":"nellie","say":"Dwight.  You're the vice president."}
+{"who":"dwight","say":"Okay, okay, I will be the first to admit it. We could have integrated more Chuck into the Presentation."}
+{"who":"nellie","say":"Dwight. You're the vice president."}
 {"who":"dwight","say":"Ha, ha, ha, ha! Yeah!"}
 {"who":"nellie","say":[{"act":"squealing"}]}
 {"who":"dwight","say":"Okay! Come on!"}

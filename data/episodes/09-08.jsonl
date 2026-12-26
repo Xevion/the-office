@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"oscar","say":"Yesterday, Angela may or may not have figured out that I'm having an affair with her husband. So I just have to wait and see. When she comes in, if she's cold and awkward and cruel to me, then great, it's business as usual."}
+{"who":"oscar","mode":"talking-head","say":"Yesterday, Angela may or may not have figured out that I'm having an affair with her husband. So I just have to wait and see. When she comes in, if she's cold and awkward and cruel to me, then great, it's business as usual."}
 {"scene":2}
 {"who":"oscar","say":["Good morning. ",{"act":"clears throat"}]}
 {"who":"angela","say":["Oscar... ",{"act":"sighs"}," can I ask you a question?"]}
@@ -11,7 +11,7 @@
 {"who":"angela","say":"Thank you."}
 {"who":"oscar","say":"No, thank you, Angela."}
 {"scene":3}
-{"who":"oscar","say":"She doesn't know. I shouldn't be surprised. This is a woman who married a man who is obviously a homosexual. Basically, she has her head in the sand. In a way I feel sorry for her. I guess the universe rewards true love."}
+{"who":"oscar","mode":"talking-head","say":"She doesn't know. I shouldn't be surprised. This is a woman who married a man who is obviously a homosexual. Basically, she has her head in the sand. In a way I feel sorry for her. I guess the universe rewards true love."}
 {"scene":4}
 {"who":"dwight","say":"Well, well, well, it's finally happened. Pam has ceased caring."}
 {"who":"pam","say":["These are my painting clothes.I think I'm gonna do it. I am really gonna start painting the warehouse mural today. ",{"act":"Jim applauds"}]}
@@ -20,15 +20,15 @@
 {"who":"pam","say":"Are you avoiding your phone call?"}
 {"who":"jim","say":"What? Yeah, right. As if."}
 {"scene":5}
-{"who":"jim","say":"Today I will be asking David Wallace if I can start working part-time, because the sports marketing company that I started really needs me to be there."}
-{"who":"pam","say":"Last week Jim wasn't there, and they named the company Athlead."}
-{"who":"jim","say":"I could have prevented that. So I have to talk to Wallace."}
-{"who":"pam","say":"Tell them your opening line."}
-{"who":"jim","say":[{"act":"sighs"}," Hey David, how would you like a guy who's not here as much, gets paid the same amount of salary, and has bigger fish to fry in Philadelphia?"]}
-{"who":"pam","say":"I think it's good. He likes fishing."}
-{"who":"jim","say":"This is gonna be awful."}
+{"who":"jim","mode":"talking-head","say":"Today I will be asking David Wallace if I can start working part-time, because the sports marketing company that I started really needs me to be there."}
+{"who":"pam","mode":"talking-head","say":"Last week Jim wasn't there, and they named the company Athlead."}
+{"who":"jim","mode":"talking-head","say":"I could have prevented that. So I have to talk to Wallace."}
+{"who":"pam","mode":"talking-head","say":"Tell them your opening line."}
+{"who":"jim","mode":"talking-head","say":[{"act":"sighs"}," Hey David, how would you like a guy who's not here as much, gets paid the same amount of salary, and has bigger fish to fry in Philadelphia?"]}
+{"who":"pam","mode":"talking-head","say":"I think it's good. He likes fishing."}
+{"who":"jim","mode":"talking-head","say":"This is gonna be awful."}
 {"scene":6}
-{"who":"pete","say":"One of my jobs is to input customer complaints into the computer. And when they're in, I fill out one of these cards. But the information's already on the computer, so....why am I filling out the card? I asked Andy, and he told me to \"chillax,\" and then went away on a big, long boat ride. So here we are. Don't give me a pointless office chore, because I will build a little paper house.  Fight the power."}
+{"who":"pete","mode":"talking-head","say":"One of my jobs is to input customer complaints into the computer. And when they're in, I fill out one of these cards. But the information's already on the computer, so....why am I filling out the card? I asked Andy, and he told me to \"chillax,\" and then went away on a big, long boat ride. So here we are. Don't give me a pointless office chore, because I will build a little paper house. Fight the power."}
 {"scene":7}
 {"who":"angela","say":"Meet me in the old place, five minutes. I need you."}
 {"scene":8}
@@ -40,7 +40,7 @@
 {"who":"dwight","say":"Oh, I'm sorry, your vigilante privileges ended when you broke up with me. If I'm not in your panties, I don't go vigilantes. Why don't you ask your husband?"}
 {"who":"angela","say":"My marriage is in danger. I don't know who I can trust. I need someone to be there for me."}
 {"who":"dwight","say":[{"act":"sighs"}," All right, what are we talking? Surveillance, wire-tapping?"]}
-{"who":"angela","say":" Something like that."}
+{"who":"angela","say":"Something like that."}
 {"who":"dwight","say":"Yeah, the less I know, the better. I know just the guy. He was a volunteer sheriff too. Kicked off the force."}
 {"who":"angela","say":"Can you arrange a meeting?"}
 {"who":"dwight","say":"I can try. I'm gonna use SMS text."}
@@ -52,7 +52,7 @@
 {"who":"dwight","say":[{"act":"phone vibrates"}," Oh, look at that. Yeah, he's free anytime. Not a problem."]}
 {"scene":9}
 {"who":"jim","say":"I mean, I can handle any client issues from Philly."}
-{"who":"david-wallace","manner":"on phone","say":"Yeah, but I really need someone in the office. If there's a crisis -- the more I think about it --"}
+{"who":"david-wallace","manner":"on the phone","say":"Yeah, but I really need someone in the office. If there's a crisis -- the more I think about it --"}
 {"who":"jim","say":"Oh, you mean handle it in person. Oh, well, Phyllis and Stanley have agree to cover for me while I'm gone."}
 {"who":"david-wallace","say":"They did?"}
 {"who":"jim","say":"Yep."}
@@ -73,7 +73,7 @@
 {"who":"pete","say":"That's the idea."}
 {"who":"kevin","say":["No, not taller this way, taller this way. ",{"act":"gesturing with hands"}]}
 {"who":"pete","say":"Well, I've gotta build a wider base first before I can go higher."}
-{"who":"kevin","say":"You're not getting this, Peter.  Make it go wider... up!"}
+{"who":"kevin","say":"You're not getting this, Peter. Make it go wider... up!"}
 {"who":"pete","say":"Will do."}
 {"who":"darryl","say":[{"act":"entering"}," What are y'all doing?"]}
 {"who":"kevin","say":"Me and Pete are building a tower."}
@@ -102,7 +102,7 @@
 {"who":"trevor","say":["Oh, you tell me. ",{"act":"shows Dwight receipt"}]}
 {"who":"dwight","say":"Wow!"}
 {"scene":13}
-{"who":"pam","say":[{"act":"studying mural wall"}," I guess if I make a mistake, I can just paint over it with a shrub or something. It's just, I think less of paintings with a lot of shrubs. So, I'm gonna limit myself to one shrub."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"studying mural wall"}," I guess if I make a mistake, I can just paint over it with a shrub or something. It's just, I think less of paintings with a lot of shrubs. So, I'm gonna limit myself to one shrub."]}
 {"who":"hide","say":"You paint wall now?"}
 {"who":"pam","say":"Yeah. Painting now. I just want to make sure that..."}
 {"who":"hide","say":"You paint now."}
@@ -165,7 +165,7 @@
 {"who":"oscar","say":"I brought you a cookie."}
 {"who":"angela","say":"Oh, thanks, Oscar. You're such an angel."}
 {"scene":19}
-{"who":"oscar","manner":"talking into phone","say":["I just gave her a cookie, and she called me an angel, so... yeah, we're good. Yeah. ",{"act":"exhales"}," We dodged a bullet, yes. Okay. Yeah. Yeah, yeah- Well, I gotta go now, but- Okay, bye. Bye."]}
+{"who":"oscar","manner":"on the phone","say":["I just gave her a cookie, and she called me an angel, so... yeah, we're good. Yeah. ",{"act":"exhales"}," We dodged a bullet, yes. Okay. Yeah. Yeah, yeah- Well, I gotta go now, but- Okay, bye. Bye."]}
 {"scene":20}
 {"who":"pete","say":"There we go."}
 {"who":"everyone","say":[{"act":"cheers and applause"}]}
@@ -174,28 +174,28 @@
 {"who":"darryl","say":"Well, yeah, what can I say, a player's gotta play."}
 {"who":"pete","say":"There you go."}
 {"scene":21}
-{"who":"darryl","say":"Actually, that was the sound of me eating spaghetti. But I'm gonna let them think the other thing."}
+{"who":"darryl","mode":"talking-head","say":"Actually, that was the sound of me eating spaghetti. But I'm gonna let them think the other thing."}
 {"scene":22}
 {"who":"kevin","say":"Okay, I got this one."}
 {"who":"nellie","say":"Oh, be careful! Be careful! Be careful"}
 {"who":"kevin","say":"No, I got it. Easy does it, everyone. Nobody even take a breath."}
 {"who":"everyone","say":[{"act":"shouting as tower collapses"}," Oh no! Kevin!"]}
 {"who":"nellie","say":"What did I just say? What did I just say?"}
-{"who":"pete","say":"Hey, hey, hey, it's just a mistake. Just a mistake. That's what this tower's all about --  mistakes. Okay, if you're afraid of screwing up, the tower's not for you. Show of hands -- who here has never had a complaint? That's right. Nobody. See that? Nobody. Okay? Let's get back to work, huh? Come on, you in?"}
+{"who":"pete","say":"Hey, hey, hey, it's just a mistake. Just a mistake. That's what this tower's all about -- mistakes. Okay, if you're afraid of screwing up, the tower's not for you. Show of hands -- who here has never had a complaint? That's right. Nobody. See that? Nobody. Okay? Let's get back to work, huh? Come on, you in?"}
 {"who":"kevin","say":"Yeah."}
 {"who":"pete","say":"There we go. All right, let's do it."}
 {"scene":23}
-{"who":"jim","say":"You know, at the end of the day, it's really only two days. I mean, I'll be back in the office.  If you need me for an emergency, call me.  I'll be there..."}
-{"who":"phyllis","say":"You know what? I don't know where the years went.  'Cause sometimes when I look at my hands, I don't even recognize them."}
+{"who":"jim","say":"You know, at the end of the day, it's really only two days. I mean, I'll be back in the office. If you need me for an emergency, call me. I'll be there..."}
+{"who":"phyllis","say":"You know what? I don't know where the years went. 'Cause sometimes when I look at my hands, I don't even recognize them."}
 {"who":"jim","say":"Tell me about it."}
 {"who":"phyllis","say":["Whose hands are these? ",{"act":"holding out her hands to Jim"}," Theyre not my hands. I don't know."]}
-{"who":"jim","say":"All right. You know what?  Maybe we'll just... We'll go slow."}
+{"who":"jim","say":"All right. You know what? Maybe we'll just... We'll go slow."}
 {"who":"phyllis","say":["No. Jim... ",{"act":"wine bottle clangs on plate"}]}
 {"scene":24}
 {"who":"pete","say":"All right. Check it out."}
 {"who":"everyone","say":[{"act":"cheers and applause"}]}
 {"who":"pete","say":"Like a Phoenix from the ashes. Ksshhhh!"}
-{"who":"kevin","say":"Nice.  Pretty soon, we're gonna be at the ceiling."}
+{"who":"kevin","say":"Nice. Pretty soon, we're gonna be at the ceiling."}
 {"who":"erin","say":"Whoo!"}
 {"who":"pete","say":"Can you hand me a card?"}
 {"who":"erin","say":"Um,. it's empty."}
@@ -206,7 +206,7 @@
 {"who":"pam","say":"I could get us a complaint."}
 {"who":"meredith","say":"You? Little Miss Priss? You wouldn't fart on a butterfly."}
 {"who":"pam","say":"No, I wouldn't. I can't even relate to that impulse. But I bet I could get us a customer complaint. I'd like to try."}
-{"who":"nellie","say":"Hmm. Yeah.  All right! Yea, go, Pam! Pam..."}
+{"who":"nellie","say":"Hmm. Yeah. All right! Yea, go, Pam! Pam..."}
 {"who":"everyone","manner":"chanting","say":"\"Pam!\""}
 {"scene":25}
 {"who":"angela","say":"What? Why did you call me out here?"}
@@ -245,7 +245,7 @@
 {"who":"phyllis","to":"customer","say":"Can you help me?"}
 {"who":"jim","say":"Don't- don't- don't pole people with knives."}
 {"who":"phyllis","say":[{"act":"groaning while trying to open giant wine bottle"}," ha ha!"]}
-{"who":"jim","say":"Phyllis!  Wow."}
+{"who":"jim","say":"Phyllis! Wow."}
 {"who":"stanley","say":"Ooh, bring it over."}
 {"who":"phyllis","say":"Got it."}
 {"scene":28}
@@ -253,7 +253,7 @@
 {"who":"oscar","say":"Oh, my God! What is wrong wiht you?"}
 {"who":"dwight","say":"What is wrong with you? There are a million gorgeous guys in the Scranton Wilkes-Barre area, and you choose the man who's the father of her child?"}
 {"who":"oscar","say":"I don't know what you're talking about."}
-{"who":"dwight","say":"Oh, don't lie. I'm trying to save those precious knees you're always bragging about.  Now, let's get out of here. He could be right behind us."}
+{"who":"dwight","say":"Oh, don't lie. I'm trying to save those precious knees you're always bragging about. Now, let's get out of here. He could be right behind us."}
 {"scene":29}
 {"who":"dwight","say":"Aah! Actually, he's right in front of us."}
 {"who":"trevor","say":"Let's get it on. I'm gonna do this. I might- I might puke, but I'm gonna do this."}
@@ -269,13 +269,13 @@
 {"who":"erin","say":"Okay, the client is Heymont Brake and Tire. They're family-owned, but don't let that take away from your edge!"}
 {"who":"nellie","say":"Come on, Pam, I know you can fail. I see failure in you."}
 {"who":"creed","say":"Remember, you're a scumbag, so you think scummy thoughts. Like this."}
-{"who":"pam","manner":"into phone","say":"Hello, this is Pam Halpert. I'm calling from Dunder-Mifflin. Yes, your paper provider. And I just called to say... your mama is so fat, when she wears red, people yell, \"Hey, kool-aid.\" Yeah, your mama's fat. This is Pam Halpert."}
+{"who":"pam","manner":"on the phone","say":"Hello, this is Pam Halpert. I'm calling from Dunder-Mifflin. Yes, your paper provider. And I just called to say... your mama is so fat, when she wears red, people yell, \"Hey, kool-aid.\" Yeah, your mama's fat. This is Pam Halpert."}
 {"who":"pete","say":"Did she buy it?"}
 {"who":"pam","say":"Basically I couldn't tell, but I think..."}
 {"who":"nellie","say":"Were they angry?"}
 {"who":"pam","say":"I- I thought they were confused at least..."}
 {"who":"nellie","say":"Okay."}
-{"who":"none","say":[{"act":"phone rings"}]}
+{"act":"phone rings"}
 {"who":"erin","say":["Dunder Mifflin. This is Erin. Yes, you can. Okay. I will make sure that goes on file. ",{"act":"hangs up"}," Ladies and gentlemen, we just lost a client!"]}
 {"who":"everyone","say":[{"act":"cheering"}]}
 {"who":"kevin","say":"Nice. Nice."}
@@ -289,7 +289,7 @@
 {"who":"oscar","say":"you are incorrigible!"}
 {"who":"dwight","say":"I just saved your life. You're welcome!"}
 {"who":"oscar","say":"You hired someone to hit me with a pipe!"}
-{"who":"angela","say":"You deserved every bit of it!  You made my husband gay."}
+{"who":"angela","say":"You deserved every bit of it! You made my husband gay."}
 {"who":"oscar","say":"What- what I did was wrong, and I have to live with that every day. But your husband is... gay. He was gay when you married him!"}
 {"who":"angela","say":"No. No."}
 {"who":"oscar","say":"Angela, until you face that, you're gonna be confused and angry for all the wrong reasons. But if you want to blame me for the whole thing, go ahead -- I won't stop you. Hit me. you have my blessing. Hit me."}
@@ -316,12 +316,12 @@
 {"scene":33}
 {"who":"angela","say":"I feel so stupid. I sit next to him every day."}
 {"who":"dwight","say":"You're not stupid. Jazz is stupid."}
-{"who":"angela","manner":"crying","say":"Jazz is stupid!  I mean, just play the right notes!"}
+{"who":"angela","manner":"crying","say":"Jazz is stupid! I mean, just play the right notes!"}
 {"who":"dwight","say":"I know. You're gonna be okay, Monkey."}
 {"who":"angela","say":"I don't like your friend Trevor."}
-{"who":"dwight","say":"I don't like him either.  And yet I really like him."}
+{"who":"dwight","say":"I don't like him either. And yet I really like him."}
 {"scene":34}
-{"who":"jim","say":["Well, we're here. Perfect.  ",{"act":"covers sleeping Phyllis with his jacket"}]}
+{"who":"jim","say":["Well, we're here. Perfect. ",{"act":"covers sleeping Phyllis with his jacket"}]}
 {"who":"phyllis","say":"We're gonna cover for you, ya know."}
 {"who":"stanley","say":[{"act":"chuckles"}]}
 {"who":"jim","say":"Phyllis, what was that?Phyllis are you dreaming, or-"}
@@ -329,14 +329,14 @@
 {"who":"phyllis","manner":"laughing","say":"Yeah, we really did peel your grapes."}
 {"who":"jim","say":"This is hilarious, but we're gonna stop with all-"}
 {"who":"stanley","say":"Shuckin' your peas."}
-{"who":"jim","say":"Shuckin' the peas.  You should go back to the first part, though. You are  gonna  cover for me?"}
+{"who":"jim","say":"Shuckin' the peas. You should go back to the first part, though. You are gonna cover for me?"}
 {"who":"stanley","say":"Yeah."}
 {"who":"phyllis","say":"Of course we are, Jimmy. We love you guys."}
 {"who":"jim","say":["Oh, my God, thank you. ",{"act":"hugging both"}," Thank you."]}
 {"scene":35}
-{"who":"pam","say":"If you're an artist, you have to be okay with the idea  that you can't please everybody all the time."}
+{"who":"pam","mode":"talking-head","say":"If you're an artist, you have to be okay with the idea that you can't please everybody all the time."}
 {"who":"hide","say":"You paint very bad-"}
-{"who":"pam","say":"Shut up, Hide!  I mean, do you think Kevin cares what people think about him- or Creed or Meredith? Oh my gosh, these are my role models now. You know what? I'm okay with that."}
+{"who":"pam","mode":"talking-head","say":"Shut up, Hide! I mean, do you think Kevin cares what people think about him- or Creed or Meredith? Oh my gosh, these are my role models now. You know what? I'm okay with that."}
 {"scene":36}
 {"who":"dwight","say":"Where does gayness come from? And how is it transmitted?"}
 {"who":"toby","say":"That is- that is a loaded question."}

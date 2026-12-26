@@ -47,7 +47,7 @@
 {"who":"jim","say":"Uh, actually, I'm gonna go with copier."}
 {"who":"pam","say":"What? Jim."}
 {"scene":3}
-{"who":"jim","say":"Ever since Pam and I started dating, I just feel weird asking her to make copies for me. So, I make my own copies. And that copier sucks. Let me tell you, I-But you know what? Pam and I don't have to agree on everything."}
+{"who":"jim","mode":"talking-head","say":"Ever since Pam and I started dating, I just feel weird asking her to make copies for me. So, I make my own copies. And that copier sucks. Let me tell you, I-But you know what? Pam and I don't have to agree on everything."}
 {"scene":4}
 {"who":"meredith","say":"Jim, good for you, standing up to Pam like that."}
 {"who":"creed","say":"The balls on you, man."}
@@ -70,7 +70,7 @@
 {"who":"dwight","say":"Well we're not gonna put out stumps, come on."}
 {"who":"andy","say":"Let's three-way this little issue, and come to a solution by the time we get to Schrute Farms, how's that for a plan?"}
 {"scene":6}
-{"who":"andy","say":"We're getting married at Schrute Farms, no matter what. I have looked at twelve venues, I have lost eight deposits, and I have seen Angela naked zero times. I am not losing another deposit."}
+{"who":"andy","mode":"talking-head","say":"We're getting married at Schrute Farms, no matter what. I have looked at twelve venues, I have lost eight deposits, and I have seen Angela naked zero times. I am not losing another deposit."}
 {"scene":7}
 {"who":"pam","say":"Hey."}
 {"who":"jim","say":"Hey."}
@@ -121,9 +121,9 @@
 {"who":"jim","say":"Where we going?"}
 {"who":"michael","say":"I have no idea."}
 {"scene":11}
-{"who":"pam","say":["So, I guess that's how they're gonna play this. It is on. ",{"act":"very serious"}," It is so on."]}
+{"who":"pam","mode":"talking-head","say":["So, I guess that's how they're gonna play this. It is on. ",{"act":"very serious"}," It is so on."]}
 {"scene":12}
-{"who":"pam","say":"Look, I really need this new chair. I mean, seriously, how is it possible that in five years I've had two engagement rings, and only one chair?"}
+{"who":"pam","mode":"talking-head","say":"Look, I really need this new chair. I mean, seriously, how is it possible that in five years I've had two engagement rings, and only one chair?"}
 {"scene":13}
 {"who":"oscar","say":[{"act":"laughing uproariously with Michael and Jim"}," Stop it! Michael."]}
 {"who":"jim","say":"Michael, that is hilarious."}
@@ -162,7 +162,20 @@
 {"who":"michael","say":"Yes they were."}
 {"who":"pam","say":"Yeah."}
 {"who":"michael","say":"They were."}
-{"who":"pam","say":"Here's what I was thinking:"}
+{"who":"pam","say":"Here's what I was thinking: everyone sits on a chair every day..."}
+{"who":"michael","say":"Mmhmm."}
+{"who":"pam","say":"But not everyone..."}
+{"who":"michael","say":"Sits on a copier."}
+{"who":"pam","say":"Or even uses the copier every day."}
+{"who":"michael","say":"Yeah."}
+{"who":"pam","say":"Yeah, right?"}
+{"who":"michael","say":"Very valid."}
+{"who":"pam","say":["...That's it. ",{"act":"giggles"}]}
+{"who":"michael","say":"All right."}
+{"who":"pam","say":"All right, see you later..."}
+{"who":"michael","say":"See ya."}
+{"who":"pam","say":"Hot tie guy."}
+{"who":"michael","say":[{"act":"laughs"}," Hahaha!... well..."]}
 {"scene":15}
 {"who":"dwight","say":"Have you made a decision on the butter sculpture?"}
 {"who":"angela","say":"No. I haven't thought of it."}
@@ -276,14 +289,14 @@
 {"who":"david-wallace","say":"Branch managers who come in under budget get 15% of the savings."}
 {"who":"michael","say":["...Like a tip? ",{"act":"calculates amount"}," $645?!"]}
 {"scene":22}
-{"who":"michael","say":"I hate disappointing just one person. And I really hate disappointing everyone. But I love Burlington Coat Factory. You go in there with $645, you are literally a king."}
+{"who":"michael","mode":"talking-head","say":"I hate disappointing just one person. And I really hate disappointing everyone. But I love Burlington Coat Factory. You go in there with $645, you are literally a king."}
 {"scene":23}
 {"who":"jim","manner":"on the phone","say":"We have that going out Tuesday... Okay? Sure, no, I can... I'll double-check that for you."}
 {"who":"michael","say":"All right, attention everyone."}
 {"who":"jim","say":"Let me call you right back. Okay."}
 {"who":"michael","say":["I have made my decision. We do not need a new copier. We do not need new chairs. This copier... is... ",{"act":"puts paper on glass and makes a copy, then takes paper from glass"}," working perfectly."]}
 {"who":"oscar","say":"That's the original."}
-{"who":"michael","say":["Pam, would you stand up for a sec? ",{"act":"sits in Pam's chair"}," Hmm. See how relaxed I am? I like this chair. ",{"act":"slowly sinking into the chair"}," Offers good support, it is urkelnomically correct... it's a good chair. I think we're spoiled because we don't appreciate the things that we have. You think kids in Africa have chairs? No. They sit in big piles of garbage. You think they have copiers?  ",{"act":"the chair has slowly lowered itself almost to where Michael is not visible over the desk"}," They don't have copiers. They don't even- ",{"act":"struggles to get up from Pam's chair"}," Gah! They don't even have paper. And we are spoiled because we throw out perfectly good tiramisu because it has a little tiny hair on it. My point I this: I have seen the light in terms of what we need, and it is nothing."]}
+{"who":"michael","say":["Pam, would you stand up for a sec? ",{"act":"sits in Pam's chair"}," Hmm. See how relaxed I am? I like this chair. ",{"act":"slowly sinking into the chair"}," Offers good support, it is urkelnomically correct... it's a good chair. I think we're spoiled because we don't appreciate the things that we have. You think kids in Africa have chairs? No. They sit in big piles of garbage. You think they have copiers? ",{"act":"the chair has slowly lowered itself almost to where Michael is not visible over the desk"}," They don't have copiers. They don't even- ",{"act":"struggles to get up from Pam's chair"}," Gah! They don't even have paper. And we are spoiled because we throw out perfectly good tiramisu because it has a little tiny hair on it. My point I this: I have seen the light in terms of what we need, and it is nothing."]}
 {"who":"oscar","say":"Do you know?"}
 {"who":"michael","say":"Do I know what?"}
 {"who":"oscar","say":"I think you know."}
@@ -310,7 +323,7 @@
 {"who":"stanley","say":"I didn't hear a phone."}
 {"who":"michael","say":"To be continued!"}
 {"scene":24}
-{"who":"michael","say":"No, I don't-this doesn't change anything. I have a very important decision to make. We need a new copier. We need new chairs. And I need to figure out a way to keep this money without having everybody hate me."}
+{"who":"michael","mode":"talking-head","say":"No, I don't-this doesn't change anything. I have a very important decision to make. We need a new copier. We need new chairs. And I need to figure out a way to keep this money without having everybody hate me."}
 {"scene":25}
 {"who":"andy","say":["Hey Tuna, check it out. Tuna sandwich. Just like you. ",{"act":"Angela walks over to Andy"}," What-"]}
 {"who":"angela","say":[{"act":"kisses Andy passionately in his chair"}," Now, I have to take care of a legal issue."]}
@@ -325,7 +338,7 @@
 {"who":"stanley","say":"It's your job."}
 {"who":"michael","say":"Okay, you know what? Why don't you guys deal with it? I am going to get up, and I am going to be out in the common area. But you need to decide; otherwise I'm taking the bonus. All right?"}
 {"scene":28}
-{"who":"michael","say":["It is a classic management tactic. You have two sides, a deadline, you know that neither of them are gonna concede. What you do is you put 'em in a room, and you just- ",{"act":"Pam and Oscar come to the door of kitchen"}," Hey."]}
+{"who":"michael","mode":"talking-head","say":["It is a classic management tactic. You have two sides, a deadline, you know that neither of them are gonna concede. What you do is you put 'em in a room, and you just- ",{"act":"Pam and Oscar come to the door of kitchen"}," Hey."]}
 {"who":"pam","say":"Hey."}
 {"who":"oscar","say":"Hey, we're going with the chairs."}
 {"who":"michael","say":"What?"}
@@ -333,7 +346,7 @@
 {"who":"pam","say":"Thanks Michael."}
 {"who":"michael","say":["Good work. I'm proud of you. ",{"act":"Pam and Oscar leave"}," Mother-"]}
 {"scene":29}
-{"who":"michael","say":[{"act":"wearing a fur coat"}," What did we learn this week? Well, one, thanks to me, my team is much, much faster at coming to decisions than I thought they would be. Number two, never buy a fur coat with a credit card until you absolutely have the money to pay for it. And three, ",{"act":"camera zooms out to see fake blood is splattered on the fur coat"}," you should know that some people think it's cool to throw buckets of fake blood on you as you are walking out of Burlington Coat Factory."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"wearing a fur coat"}," What did we learn this week? Well, one, thanks to me, my team is much, much faster at coming to decisions than I thought they would be. Number two, never buy a fur coat with a credit card until you absolutely have the money to pay for it. And three, ",{"act":"camera zooms out to see fake blood is splattered on the fur coat"}," you should know that some people think it's cool to throw buckets of fake blood on you as you are walking out of Burlington Coat Factory."]}
 {"scene":30}
 {"who":"jim","say":"Truce?"}
 {"who":"pam","say":"Yeah, I guess, since I won."}

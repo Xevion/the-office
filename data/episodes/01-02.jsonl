@@ -3,7 +3,7 @@
 {"who":"mr-brown","say":"Oh, I'm all set, thanks."}
 {"who":"michael","say":"Gotcha. Good. I'd go with the rows. That's a good idea."}
 {"scene":2}
-{"who":"michael","say":"Today is diversity day and someone's going to come in and talk to us about diversity. It's something that I've been pushing, that I've been wanting to push, for a long time and Corporate mandated it. And I never actually talked to Corporate about it. They kind of beat me to the punch, the bastards. But I was going to. And I think it's very important that we have this. I'm very, very excited."}
+{"who":"michael","mode":"talking-head","say":"Today is diversity day and someone's going to come in and talk to us about diversity. It's something that I've been pushing, that I've been wanting to push, for a long time and Corporate mandated it. And I never actually talked to Corporate about it. They kind of beat me to the punch, the bastards. But I was going to. And I think it's very important that we have this. I'm very, very excited."}
 {"scene":3}
 {"who":"jim","say":["That's the thing. It's very sturdy paper and on the back it says, \"100% post-consumer content.\" What? Hello? Uh-huh. Wait. What? I'm sorry, Mr. Decker. I think I'm losing you. ",{"act":"Shedder whirring"}," Hello? Hello? Yeah. Hold on one second. I don't know. Hold on one second."]}
 {"who":"jim","say":"Do you really have to do that right now?"}
@@ -13,7 +13,7 @@
 {"who":"jim","say":"That is not the expression."}
 {"who":"dwight","say":"Well, it should be."}
 {"scene":4}
-{"who":"jim","say":"This is my biggest sale of the year. They love me over there for some reason. I'm not really sure why but I make one call over there every year, just to renew their account, and that one call ends up being 25% of my commission for the whole year, so I buy a mini bottle of champagne, celebrate a little. And this year I'm pushing recycled paper on them for one percent more. I know. I'm getting cocky. Right?"}
+{"who":"jim","mode":"talking-head","say":"This is my biggest sale of the year. They love me over there for some reason. I'm not really sure why but I make one call over there every year, just to renew their account, and that one call ends up being 25% of my commission for the whole year, so I buy a mini bottle of champagne, celebrate a little. And this year I'm pushing recycled paper on them for one percent more. I know. I'm getting cocky. Right?"}
 {"scene":5}
 {"who":"jim","say":"Solitaire?"}
 {"who":"pam","say":"Yeah, Freecell."}
@@ -70,7 +70,7 @@
 {"who":"michael","say":"Ah. Oh, right! OK. First test. I will not call you that."}
 {"who":"mr-brown","say":"Well, it's my name. It's not a test. OK? Um, so looking through the cards, I've noticed that many of you wrote down the same incident, which is ironic, because it's the exact incident I was brought in here to respond to. Now, how many of you are familiar with the Chris Rock routine? Very good. OK."}
 {"scene":8}
-{"who":"michael","say":"How come Chris Rock can do a routine and everybody finds it hilarious and ground-breaking and then I go and do the exact same routine, same comedic timing, and people file a complaint to Corporate? Is it because I'm white and Chris is black?"}
+{"who":"michael","mode":"talking-head","say":"How come Chris Rock can do a routine and everybody finds it hilarious and ground-breaking and then I go and do the exact same routine, same comedic timing, and people file a complaint to Corporate? Is it because I'm white and Chris is black?"}
 {"scene":9}
 {"who":"mr-brown","say":"So we're going to reenact this with a more positive outcome."}
 {"who":"michael","say":"I will play the Chris Rock guy. I would like to see someone else pull this off."}
@@ -81,7 +81,7 @@
 {"who":"mr-brown","say":"Great. You're the Chris Rock guy and you're guy listening."}
 {"who":"michael","say":"OK."}
 {"scene":10}
-{"who":"michael","say":"Kevin is a great guy. He's a great accountant. He is not much of an entertainer."}
+{"who":"michael","mode":"talking-head","say":"Kevin is a great guy. He's a great accountant. He is not much of an entertainer."}
 {"scene":11}
 {"who":"kevin","say":"Basically, there are two types of black people and black people are actually more racist because they hate the other type of black people. Every time the one type wants to have a good time, then the other type comes in and makes a real mess."}
 {"who":"michael","say":["OK. I'm sorry. I'm sorry. He's ruin... He's butchering it. Could you just let me... ",{"act":"As Chris Rock"}," Every time... Every time black people want to have a good time, some ignant ass... ",{"act":"Bleep"}," I take care of my kid!"]}
@@ -118,10 +118,10 @@
 {"who":"mr-brown","say":"OK. Thank you."}
 {"who":"michael","say":"Yeah, yeah."}
 {"scene":14}
-{"who":"michael","say":["\"I regret my actions. I regret offending my coworkers. I pledge to bring my best spirit of honesty, empathy, respect and open-mindedness...\" Open-mindedness, is that even a word? \"...into the workplace. In this way, I can truly be a hero. Signed, Daffy Duck.\" ",{"act":"Laughing"}," He's going to lose it when he reads that."]}
+{"who":"michael","mode":"talking-head","say":["\"I regret my actions. I regret offending my coworkers. I pledge to bring my best spirit of honesty, empathy, respect and open-mindedness...\" Open-mindedness, is that even a word? \"...into the workplace. In this way, I can truly be a hero. Signed, Daffy Duck.\" ",{"act":"Laughing"}," He's going to lose it when he reads that."]}
 {"scene":15}
 {"who":"jim","say":"Yeah, hi. Is Mr. Decker around? Oh, well, could you just have him call me after lunch? Thank you."}
-{"who":"michael","say":"\"I pledge to always keep an open mind and an open heart.\" I do believe... in that part of the pledge I that just read. But a pledge? Come on. I mean who are we, the Girl Scouts? No. Look... the guy, \"Mr. Brown,\" he got us halfway there. He got us talking. Well, no. I got us talking. He got us nothing. He insulted us and he abandoned us. You call that diversity training? I don't. Were there any connections between any of us? Did anyone look each other in the eye? Was there any emotion going on? No. Where was the heart? I didn't see any heart. Where was my Oprah moment? OK, get as much done as you can before lunch because, afterward, I'm going to have you all in tears."}
+{"who":"michael","mode":"talking-head","say":"\"I pledge to always keep an open mind and an open heart.\" I do believe... in that part of the pledge I that just read. But a pledge? Come on. I mean who are we, the Girl Scouts? No. Look... the guy, \"Mr. Brown,\" he got us halfway there. He got us talking. Well, no. I got us talking. He got us nothing. He insulted us and he abandoned us. You call that diversity training? I don't. Were there any connections between any of us? Did anyone look each other in the eye? Was there any emotion going on? No. Where was the heart? I didn't see any heart. Where was my Oprah moment? OK, get as much done as you can before lunch because, afterward, I'm going to have you all in tears."}
 {"scene":16}
 {"who":"michael","say":"All right? Everybody pretty? Come on. Here we go. It's time. Let's do some good."}
 {"who":"toby","say":["Hey, we're not all going to sit in a circle Indian style are we? ",{"act":"Laughing"}]}
@@ -162,7 +162,7 @@
 {"scene":19}
 {"who":"michael","say":"I have something here. I want you to take a card. Put it on your fore... Don't look at the card. I want you to take the card and put it on your forehead and... Take a card, take a card, any card. Um... And I want you to treat other people like the race that is on their forehead. OK? So everybody has a different race. Nobody knows what their race is, so... I want you to really go for it, cause this is real. You know, this isn't just an exercise. This is real life. And... I have a dream that you will really let the sparks fly. Get 'er done."}
 {"scene":20}
-{"who":"michael","say":"Why? Because Martin Luther King is a hero of mine. There's this great Chris Rock bit about how streets named after Martin Luther King tend to be more violent. I'm not going to do it but it's..."}
+{"who":"michael","mode":"talking-head","say":"Why? Because Martin Luther King is a hero of mine. There's this great Chris Rock bit about how streets named after Martin Luther King tend to be more violent. I'm not going to do it but it's..."}
 {"scene":21}
 {"who":"michael","say":"Oh this is a good one."}
 {"who":"pam","say":"Um, hi. How are you?"}
@@ -181,10 +181,10 @@
 {"who":"pam","say":"OK, I like your food."}
 {"who":"dwight","say":["Outback steakhouse. ",{"act":"Australian accent"}," I'm Australian, mate!"]}
 {"who":"michael","say":"Pam, come on. \"I like your food.\" Come on stir the pot. Stir the melting pot, Pam! Let's do it. Let's get ugly. Let's get real."}
-{"who":"pam","say":"OK. If I have to do this, based on stereotypes that are totally untrue, that I do not agree with, you would maybe not be  a very good driver."}
+{"who":"pam","say":"OK. If I have to do this, based on stereotypes that are totally untrue, that I do not agree with, you would maybe not be a very good driver."}
 {"who":"dwight","say":"Oh, man, am I a woman?"}
 {"scene":22}
-{"who":"michael","say":"You'll notice I didn't have anybody be an Arab. I thought that would be too explosive. No pun intended. But I just though. \"Too soon for Arabs.\" Maybe next year. Um... You know, the ball's in their court."}
+{"who":"michael","mode":"talking-head","say":"You'll notice I didn't have anybody be an Arab. I thought that would be too explosive. No pun intended. But I just though. \"Too soon for Arabs.\" Maybe next year. Um... You know, the ball's in their court."}
 {"scene":23}
 {"who":"jim","say":"What are you watching?"}
 {"who":"ryan","say":"Chappelle's Show."}
@@ -214,7 +214,7 @@
 {"who":"jim","manner":"on the phone","say":"Mr. Decker, we didn't lose your sale today, did we? Excellent. OK. Let me just get your... what's that? No, we didn't close last time. I just need your... Oh. W-What code were you given? Oh, OK. That's actually another salesman here. I can redo it if you want to do that. Oh, he gave you a discount? No, I don't blame you."}
 {"scene":27}
 {"who":"michael","say":"I just hated it when that guy was in here. Mr. Brown, if that was his real name. I mean, he had never met any of us before, and here he was telling us how to do our thing. I just wanted... I just wanted to do it our way. You know? On our own. Man I should have gotten some food."}
-{"who":"kevin","manner":"Italian accent","say":"Maybe some spagh-etti."}
+{"who":"kevin","manner":"in an Italian accent","say":"Maybe some spagh-etti."}
 {"who":"michael","say":"Okay, Kevin. You can take that off that thing, OK? That would really, really have shown him up, wouldn't it? If I'd brought in some burritos or some colored greens. Or some pad Thai. I love pad Thai."}
 {"who":"stanley","say":"It's collard greens."}
 {"who":"michael","say":"What?"}
@@ -229,7 +229,7 @@
 {"who":"pam","say":"Sorry."}
 {"who":"jim","say":"That's fine."}
 {"scene":29}
-{"who":"jim","say":"Uh... Not a bad day."}
+{"who":"jim","mode":"talking-head","say":"Uh... Not a bad day."}
 {"scene":30,"deleted":1}
 {"who":"mr-brown","say":"Thanks for filling these out. I promise this will be quick. We only have about an hour."}
 {"who":"michael","say":"Yeah. I would like to see us erase 100 years of racism in an hour."}
@@ -239,7 +239,7 @@
 {"who":"michael","say":"Yeah, more like a 1,000."}
 {"who":"mr-brown","say":"Okay, um. Uh, I'll try to make this quick."}
 {"scene":31,"deleted":2}
-{"who":"dwight","say":"I am a salesman, okay. And I don't think we should be doing this during prime sales hours. If you can prove to me that diversity is going to help my sales, I'll go elephant running with James Earl Jones. I really will, but not on spec."}
+{"who":"dwight","mode":"talking-head","say":"I am a salesman, okay. And I don't think we should be doing this during prime sales hours. If you can prove to me that diversity is going to help my sales, I'll go elephant running with James Earl Jones. I really will, but not on spec."}
 {"scene":32,"deleted":3}
 {"who":"mr-brown","say":"HERO, at Diversity Today, we believe it is very easy to be a HERO. All you need are honesty, empathy, respect and open-mindedness."}
 {"who":"michael","say":"I just think that HERO? It's cute, but it's... It's empty, you know? It's easy. Dwight, you know what, I came up with some terms of my own. Could you put these on the board? The first one is Inclusion, New Attitudes, Color-blind..."}
@@ -258,7 +258,7 @@
 {"who":"mr-brown","say":"Okay, Michael, I just..."}
 {"who":"michael","say":"No, no, no, no, wait. Final one, final one this is important. The more we can encourage interracial dating as a society the further away we get from incest, literally."}
 {"scene":33,"deleted":3}
-{"who":"pam","say":"It would've been just as easy for him to spell insect. Of course, that wouldn't have made any sense either."}
+{"who":"pam","mode":"talking-head","say":"It would've been just as easy for him to spell insect. Of course, that wouldn't have made any sense either."}
 {"scene":34,"deleted":4}
 {"who":"mr-brown","say":"Does anyone have anything else at all? Anyone besides Michael?"}
 {"who":"ryan","say":"I have something."}
@@ -271,10 +271,10 @@
 {"who":"michael","say":"Well, maybe you should go down to the parking lot. You know what. Yes, go down to the parking lot and check to se if any of our guests have parked in the handicapped spots. Cool? 'Cause the handicaps get a raw deal. Oh, you know what. That ties right into New Attitudes. New attitudes about handicap people. Very important."}
 {"who":"mr-brown","say":"I'm sorry, Michael. We're actually out of time."}
 {"scene":35,"deleted":4}
-{"who":"pam","say":"Yeah, um, there's good things about Michael. He uh, uh... Yeah, definitely. Um..."}
+{"who":"pam","mode":"talking-head","say":"Yeah, um, there's good things about Michael. He uh, uh... Yeah, definitely. Um..."}
 {"scene":36,"deleted":5}
-{"who":"michael","say":"\"In this way, I can truly be a hero. Signed, Daffy Duck.\""}
-{"who":"michael","manner":"laughing","say":["He's going to lose it when he reads that. Doh! Hogan! Not again, Hogan! Get Col. Burkhalter on the phone! ",{"act":"laughing"}," I'm kind of a Hogan around here. And kind of, Jan is kind of Col. Burkhalter, then Dwight is Schultz. But, it's... Oh, God. We have fun. We have fun. 'Cause he's gonna be pissed. ",{"act":"making voice"}," No doubt about it."]}
+{"who":"michael","mode":"talking-head","say":"\"In this way, I can truly be a hero. Signed, Daffy Duck.\""}
+{"who":"michael","mode":"talking-head","manner":"laughing","say":["He's going to lose it when he reads that. Doh! Hogan! Not again, Hogan! Get Col. Burkhalter on the phone! ",{"act":"laughing"}," I'm kind of a Hogan around here. And kind of, Jan is kind of Col. Burkhalter, then Dwight is Schultz. But, it's... Oh, God. We have fun. We have fun. 'Cause he's gonna be pissed. ",{"act":"making voice"}," No doubt about it."]}
 {"scene":37,"deleted":6}
 {"who":"dwight","say":"What you doing?"}
 {"who":"jim","say":"Freecell."}
@@ -285,7 +285,7 @@
 {"who":"dwight","say":"You're not allowed to play two-player. You need to start over."}
 {"who":"pam","say":"You're doing fine."}
 {"scene":38,"deleted":7}
-{"who":"michael","say":["Are we going?  ",{"act":"Dwight puts four fingers in front of the camera to start a countdown"}," Don't do that. Just say action when we're ready."]}
+{"who":"michael","say":["Are we going? ",{"act":"Dwight puts four fingers in front of the camera to start a countdown"}," Don't do that. Just say action when we're ready."]}
 {"who":"dwight","say":"Dunder Mifflin, Michael Scott, Diversity Tomorrow, take four. And action."}
 {"who":"michael","manner":"mumbling","say":"Should I... turn, no. Do it again."}
 {"who":"dwight","say":"Diversity Tomorrow, take five. Action."}
@@ -300,7 +300,7 @@
 {"scene":39,"deleted":8}
 {"who":"michael","say":[{"act":"wandering around the room during his diversity exercise"}," I want you to push it. I want you to push 'cause breakthroughs are right around the corner. Something's going to pop here. Something's going to pop between a party. Feel what it's like to be in someone else's skin. What does it feel like to be a different race? It feels pretty bad doesn't it. So let that come out."]}
 {"scene":40,"deleted":9}
-{"who":"michael","say":"Yeah, I marched on Washington back in the day. I went to the Washington Monument and the Lincoln Memorial, U.S. Mint, congressman talked to our class. It was pretty cool."}
+{"who":"michael","mode":"talking-head","say":"Yeah, I marched on Washington back in the day. I went to the Washington Monument and the Lincoln Memorial, U.S. Mint, congressman talked to our class. It was pretty cool."}
 {"scene":41,"deleted":9}
 {"who":"michael","say":["Talk like you're talking to that race. I have a feeling that this could get kind of volatile. So keep it going. ",{"act":"camera shows Devon sitting outside with West Nile"}]}
 {"scene":42,"deleted":10}
@@ -334,7 +334,7 @@
 {"who":"pam","say":"It didn't have anything to do with race."}
 {"who":"michael","say":"Okay, all right. Let's keep on track. Keep on point. Let's do it."}
 {"scene":45,"deleted":11}
-{"who":"pam","say":"One time we had an ethnic festival in Scranton. One time."}
+{"who":"pam","mode":"talking-head","say":"One time we had an ethnic festival in Scranton. One time."}
 {"scene":46,"deleted":11}
 {"who":"michael","say":["Try my googi, googi. ",{"act":"Lowering voice"}," Try my googi, googi. ",{"act":"High-pitched voice"}," Try my googi, googi. Try my... ",{"act":"Kelly slaps Michael"}," All right! All right! Yes! That was great, she gets it! Kelly thank you. ",{"act":"claps"}," She's not here, but she gets it. That's what we have been looking for. The whole time. ",{"act":"trying not to cry"}," Oh, man. This is what I thrive on. You know? It's like Don Rickles on acid, man. Right?"]}
 {"who":"jim","say":"Um, why did she slap Martin Luther King?"}

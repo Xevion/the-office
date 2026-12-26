@@ -1,104 +1,104 @@
 {"scene":1}
-{"who":"jim","say":[{"act":"Dressed as Dwight"}," It's kind of blurry. ",{"act":"puts on his glasses"}," That's better. ",{"act":"exhales"}," Question.  What kind of bear is best?"]}
+{"who":"jim","say":[{"act":"Dressed as Dwight"}," It's kind of blurry. ",{"act":"puts on his glasses"}," That's better. ",{"act":"exhales"}," Question. What kind of bear is best?"]}
 {"who":"dwight","say":"That's a ridiculous question."}
-{"who":"jim","say":"False.  Black bear."}
-{"who":"dwight","say":"Well that's debatable.  There are basically two schools of thought--"}
-{"who":"jim","say":"Fact.  Bears eat beets.  Bears.  Beets.  Battlestar Galactica."}
+{"who":"jim","say":"False. Black bear."}
+{"who":"dwight","say":"Well that's debatable. There are basically two schools of thought--"}
+{"who":"jim","say":"Fact. Bears eat beets. Bears. Beets. Battlestar Galactica."}
 {"who":"dwight","say":"Bears do not-- What is going on-- What are you doing?!"}
 {"scene":2}
-{"who":"jim","say":["Last week, I was in a drug store and I saw these glasses.  Uh, four dollars.  And it only cost me seven dollars to recreate the rest of the ensemble.  And that's a grand total of... ",{"act":"Jim calculates the total on his calculator-watch"}," eleven dollars."]}
+{"who":"jim","mode":"talking-head","say":["Last week, I was in a drug store and I saw these glasses. Uh, four dollars. And it only cost me seven dollars to recreate the rest of the ensemble. And that's a grand total of... ",{"act":"Jim calculates the total on his calculator-watch"}," eleven dollars."]}
 {"scene":3}
-{"who":"dwight","say":["You know what?  Imitation is the most sincere form of flattery, so I thank you. ",{"act":"Jim places a bobble-head on his desk"},"  Identity theft is not a joke, Jim!  Millions of families suffer every year!"]}
+{"who":"dwight","say":["You know what? Imitation is the most sincere form of flattery, so I thank you. ",{"act":"Jim places a bobble-head on his desk"}," Identity theft is not a joke, Jim! Millions of families suffer every year!"]}
 {"who":"jim","say":"... MICHAEL!"}
-{"who":"dwight","say":"Oh, that's funny.  MICHAEL!"}
+{"who":"dwight","say":"Oh, that's funny. MICHAEL!"}
 {"scene":4}
-{"who":"pam","manner":"on phone","say":"Yes, I understand.  Can I transfer you to customer relations?"}
-{"who":"jim","manner":"on phone","say":"Absolutely.  I couldn't be more sorry about this."}
-{"who":"phyllis","manner":"on phone","say":"I know, I know.  We're all trying to get to the bottom of this."}
-{"who":"stanley","manner":"on phone","say":"I am upset.  Don't I sound upset?"}
-{"who":"michael","manner":"on phone","say":"It is disgusting.  I totally agree.  Well, we're going to recalling all of that paper."}
+{"who":"pam","manner":"on the phone","say":"Yes, I understand. Can I transfer you to customer relations?"}
+{"who":"jim","manner":"on the phone","say":"Absolutely. I couldn't be more sorry about this."}
+{"who":"phyllis","manner":"on the phone","say":"I know, I know. We're all trying to get to the bottom of this."}
+{"who":"stanley","manner":"on the phone","say":"I am upset. Don't I sound upset?"}
+{"who":"michael","manner":"on the phone","say":"It is disgusting. I totally agree. Well, we're going to recalling all of that paper."}
 {"scene":5}
-{"who":"michael","say":"We have a crisis.  Apparently, a disgruntled employee at the paper mill decided that it would be funny to put an obscene watermark on our 24 pound cream butter stock.  Five hundred boxes has gone out, with the image of a beloved cartoon duck, performing...  unspeakable acts upon a certain cartoon mouse that a lot of people like.  I've never been a fan."}
+{"who":"michael","mode":"talking-head","say":"We have a crisis. Apparently, a disgruntled employee at the paper mill decided that it would be funny to put an obscene watermark on our 24 pound cream butter stock. Five hundred boxes has gone out, with the image of a beloved cartoon duck, performing... unspeakable acts upon a certain cartoon mouse that a lot of people like. I've never been a fan."}
 {"scene":6}
-{"who":"michael","say":"Everybody in here.  STAT.  No time to lose.  Cri-Man-Squa.  F and C, doubletime."}
+{"who":"michael","say":"Everybody in here. STAT. No time to lose. Cri-Man-Squa. F and C, doubletime."}
 {"who":"dwight","say":"Cri-Man-Squa?"}
 {"who":"michael","say":"Crisis Management Squad."}
 {"who":"ryan","say":"F and C, doubletime?"}
-{"who":"michael","say":"Front and Center. Twice as fast as you would normally go.  Any other questions?"}
-{"who":"jim","say":"One more.  Why are you talking like that?"}
+{"who":"michael","say":"Front and Center. Twice as fast as you would normally go. Any other questions?"}
+{"who":"jim","say":"One more. Why are you talking like that?"}
 {"who":"michael","say":"To save time, Jim."}
 {"who":"karen","say":"Actually I think you could make the argument that it wastes time."}
-{"who":"pam","say":"Yeah, she has a good point.  I mean, for example, with the last thing you said, by the time you explained it, it actually took up more time."}
-{"who":"michael","say":"You know what? Bluh bluh bluh bluh bluh!  Forget it.  Where is Creed?"}
+{"who":"pam","say":"Yeah, she has a good point. I mean, for example, with the last thing you said, by the time you explained it, it actually took up more time."}
+{"who":"michael","say":"You know what? Bluh bluh bluh bluh bluh! Forget it. Where is Creed?"}
 {"who":"creed","say":"Here."}
-{"who":"michael","say":"Creed.  Quality assurance.  Your job.  I really think you screwed the pooch on one, Creed.  Because of you, the entire company is in jeopardy."}
+{"who":"michael","say":"Creed. Quality assurance. Your job. I really think you screwed the pooch on one, Creed. Because of you, the entire company is in jeopardy."}
 {"scene":7}
-{"who":"creed","say":"Every week I'm supposed to take four hours and do a quality spot-check at the paper mill.  And of course the one year I blow it off, this happens."}
+{"who":"creed","mode":"talking-head","say":"Every week I'm supposed to take four hours and do a quality spot-check at the paper mill. And of course the one year I blow it off, this happens."}
 {"scene":8}
-{"who":"michael","say":"We have a lot of angry customers out there.  This puts us at threat level midnight.  Accounting, you are on customer service duty today."}
+{"who":"michael","say":"We have a lot of angry customers out there. This puts us at threat level midnight. Accounting, you are on customer service duty today."}
 {"who":"oscar","say":"That's really not our job."}
-{"who":"michael","say":"Midnight, Oscar!  Don't worry, Kelly will be training you first."}
+{"who":"michael","say":"Midnight, Oscar! Don't worry, Kelly will be training you first."}
 {"who":"angela","say":"Kelly's training us?"}
 {"scene":9}
-{"who":"kelly","say":"This day is bananas. B-A-N-A-N-A-S.  This day is bananas!  B-A-N-A-"}
+{"who":"kelly","say":"This day is bananas. B-A-N-A-N-A-S. This day is bananas! B-A-N-A-"}
 {"scene":10}
-{"who":"angela","say":[{"act":"getting a pill from the bottle"}," I don't have a headache.  I'm just preparing."]}
+{"who":"angela","mode":"talking-head","say":[{"act":"getting a pill from the bottle"}," I don't have a headache. I'm just preparing."]}
 {"scene":11}
-{"who":"michael","say":"Jim, big fire in your house.  Your client, Dunmore High-school, sent out their prom invitations on this paper.  Went home to all the kids."}
+{"who":"michael","say":"Jim, big fire in your house. Your client, Dunmore High-school, sent out their prom invitations on this paper. Went home to all the kids."}
 {"who":"jim","say":"Yeah, I gotta call out on that."}
-{"who":"michael","say":"No, no, no, no.  Not good enough.  This is a keystone account.  I want you in the school.  In person."}
+{"who":"michael","say":"No, no, no, no. Not good enough. This is a keystone account. I want you in the school. In person."}
 {"who":"jim","say":"All right."}
 {"who":"michael","say":"I want you to bring a partner."}
 {"who":"ryan","say":"I'll go."}
-{"who":"michael","say":"No, sweet cheeks.  We need someone who's actually made a sale.  Andy, you go."}
-{"who":"andy","manner":"English accent","say":"William Dolittle at your service.  A.K.A., Will Do."}
+{"who":"michael","say":"No, sweet cheeks. We need someone who's actually made a sale. Andy, you go."}
+{"who":"andy","manner":"in an English accent","say":"William Dolittle at your service. A.K.A., Will Do."}
 {"who":"jim","say":"Yeah, I'm definitely gonna go alone."}
-{"who":"michael","say":"No, no.  I need two men on this.  That's what she said.  No time!  But she did.  NO TIME!  Guys, get on this.  Dwight, I want you to be in charge of the press conference."}
-{"who":"dwight","say":"Yes!  You are entering the \"No Spin Zone!\""}
+{"who":"michael","say":"No, no. I need two men on this. That's what she said. No time! But she did. NO TIME! Guys, get on this. Dwight, I want you to be in charge of the press conference."}
+{"who":"dwight","say":"Yes! You are entering the \"No Spin Zone!\""}
 {"who":"pam","say":"We're having a press conference?"}
-{"who":"michael","say":"No, Pam.  The press is just gonna find out by themselves."}
+{"who":"michael","say":"No, Pam. The press is just gonna find out by themselves."}
 {"who":"dwight","say":["Not! ",{"act":"scoffs"}]}
 {"scene":12}
-{"who":"michael","say":"Here's the thing.  When a company screws up, best thing to do is call a press conference.  Alert the media, and then you control the story.  Wait for them to find out, and the story controls you.  That's what happened to O.J."}
+{"who":"michael","mode":"talking-head","say":"Here's the thing. When a company screws up, best thing to do is call a press conference. Alert the media, and then you control the story. Wait for them to find out, and the story controls you. That's what happened to O.J."}
 {"scene":13}
-{"who":"michael","say":"I have invited Barbara Allen, one of our oldest clients, to come in here, and meet with me, for a personal apology.  The press wants a story, I will give them a story."}
+{"who":"michael","say":"I have invited Barbara Allen, one of our oldest clients, to come in here, and meet with me, for a personal apology. The press wants a story, I will give them a story."}
 {"who":"jim","say":"Oh, did the press ask for a story?"}
-{"who":"michael","say":"Here is your headline. \"Scranton Area Paper Company, Dunder Mifflin, apologizes to valued client.  Some companies still know how business is done.\"  Okay?  Battle stations everybody, let's go, go, go, go, go, go!"}
+{"who":"michael","say":"Here is your headline. \"Scranton Area Paper Company, Dunder Mifflin, apologizes to valued client. Some companies still know how business is done.\" Okay? Battle stations everybody, let's go, go, go, go, go, go!"}
 {"scene":14}
-{"who":"creed","say":"Yes, hello.  Creed Bratton, Quality Assurance, Dunder Mifflin Scranton.  I was supposed to meet with one of your floor managers last week for a quality inspection, and he or she wasn't there.  And I'm trying to remember who it was.  Mm-hmm.  Who wasn't there last week?  Debbie Brown.  And which day was that?  Wednesday, the eleventh.  Perfect."}
+{"who":"creed","say":"Yes, hello. Creed Bratton, Quality Assurance, Dunder Mifflin Scranton. I was supposed to meet with one of your floor managers last week for a quality inspection, and he or she wasn't there. And I'm trying to remember who it was. Mm-hmm. Who wasn't there last week? Debbie Brown. And which day was that? Wednesday, the eleventh. Perfect."}
 {"scene":15}
-{"who":"creed","say":"The only difference between me and a homeless man is this job.  I will do whatever it takes to survive.  Like I did... when I was a homeless man."}
+{"who":"creed","mode":"talking-head","say":"The only difference between me and a homeless man is this job. I will do whatever it takes to survive. Like I did... when I was a homeless man."}
 {"scene":16}
-{"who":"kelly","say":["Look, I know the reason that you guys became accountants is because you're not good at interacting with people.  But guess what?  From now on, you guys are no longer losers!  So give yourselves a round of applause.  ",{"act":"Kelly and Kevin clap"}]}
+{"who":"kelly","say":["Look, I know the reason that you guys became accountants is because you're not good at interacting with people. But guess what? From now on, you guys are no longer losers! So give yourselves a round of applause. ",{"act":"Kelly and Kevin clap"}]}
 {"who":"oscar","say":"I wonder how many phone calls you're missing while you're teaching us to answer calls."}
-{"who":"kelly","say":"I know, right?  Probably a lot."}
+{"who":"kelly","say":"I know, right? Probably a lot."}
 {"who":"angela","say":"Can you just tell us what we need to do so we can go?"}
-{"who":"kelly","say":["OK, Angela.  I love your enthusiasm.  All you need to know how to do is pick up the phone and say \"Customer Service, this is Kelly!\"  Except don't say \"Kelly,\" say your own name.  Or if you're bored, you can just make up a name.  Like one time, I said I was Bridget Jones, ",{"act":"in an English accent"}," and I talked like this for the whole conversation!"]}
+{"who":"kelly","say":["OK, Angela. I love your enthusiasm. All you need to know how to do is pick up the phone and say \"Customer Service, this is Kelly!\" Except don't say \"Kelly,\" say your own name. Or if you're bored, you can just make up a name. Like one time, I said I was Bridget Jones, ",{"act":"in an English accent"}," and I talked like this for the whole conversation!"]}
 {"who":"kevin","say":["Oh! Can I be ",{"act":"horrible Australian accent"}," Australian, mate?"]}
-{"who":"kelly","manner":"in accent","say":"Absolutely!"}
-{"who":"kevin","manner":"in accent","say":"'ello, mate!"}
-{"who":"kelly","manner":"in accent","say":"I like ice cream!  I need a boyfriend."}
-{"who":"kevin","manner":"in accent","say":"I like ice cream too, mate.  Alligators and dingo babies."}
+{"who":"kelly","manner":"in an accent","say":"Absolutely!"}
+{"who":"kevin","manner":"in an accent","say":"'ello, mate!"}
+{"who":"kelly","manner":"in an accent","say":"I like ice cream! I need a boyfriend."}
+{"who":"kevin","manner":"in an accent","say":"I like ice cream too, mate. Alligators and dingo babies."}
 {"scene":17}
 {"who":"andy","say":"Beer me!"}
 {"who":"jim","say":"What's that?"}
-{"who":"andy","say":"Hand me that water.  I always say \"Beer me.\"  Gets a laugh like a quarter of the time.  So how's what's-her-name?"}
+{"who":"andy","say":"Hand me that water. I always say \"Beer me.\" Gets a laugh like a quarter of the time. So how's what's-her-name?"}
 {"who":"jim","say":"You know her name."}
-{"who":"andy","say":["Who, Karen?  Yeah, she's only one of my oldest friends.  ",{"act":"takes swig of water"}," Mmm.  How's the apartment hangin'?"]}
+{"who":"andy","say":["Who, Karen? Yeah, she's only one of my oldest friends. ",{"act":"takes swig of water"}," Mmm. How's the apartment hangin'?"]}
 {"who":"jim","say":"It's fine."}
-{"who":"andy","say":"Nice.  Check out this sunshine, man.  Global warming, right?  Today was supposed to be really cold, I bet."}
-{"who":"jim","say":"What about music?  Do you have any music?"}
-{"who":"andy","say":["Uh, yeah.  Should have said so.  ",{"act":"sings"}," Rha-dah-dah-dah!  Give me the beat, boys, and free my soul.  I wanna get lost in your rock and roll and drift away-he-hay.  Ruu-da-doo-da-doo, ba-dit-da-doo-da-dun, Give me the beat, boys, and free my little-ole-soul, I wa-"]}
+{"who":"andy","say":"Nice. Check out this sunshine, man. Global warming, right? Today was supposed to be really cold, I bet."}
+{"who":"jim","say":"What about music? Do you have any music?"}
+{"who":"andy","say":["Uh, yeah. Should have said so. ",{"act":"sings"}," Rha-dah-dah-dah! Give me the beat, boys, and free my soul. I wanna get lost in your rock and roll and drift away-he-hay. Ruu-da-doo-da-doo, ba-dit-da-doo-da-dun, Give me the beat, boys, and free my little-ole-soul, I wa-"]}
 {"who":"jim","say":"I was thinkin' about more like a CD, or... a CD."}
-{"who":"andy","say":"Your call, dude.  My girlfriend made an awesome mix.  Beer me that disc."}
+{"who":"andy","say":"Your call, dude. My girlfriend made an awesome mix. Beer me that disc."}
 {"scene":18}
 {"who":"jim","say":"Lord, beer me strength."}
 {"scene":19}
-{"who":"andy","say":"So, Tuna.  When we get in there, let's do a really good job, okay?"}
+{"who":"andy","say":"So, Tuna. When we get in there, let's do a really good job, okay?"}
 {"who":"jim","say":"Did that really need to be said?"}
-{"who":"andy","say":"Well not everything a guy says needs to be said.  Sometimes it's just about the music of the conversation."}
+{"who":"andy","say":"Well not everything a guy says needs to be said. Sometimes it's just about the music of the conversation."}
 {"scene":20}
-{"who":"andy","say":"Whoa!  What the-- Why is my girlfriend here?"}
+{"who":"andy","say":"Whoa! What the-- Why is my girlfriend here?"}
 {"who":"jim","say":"Oh, is she that teacher in the white?"}
 {"who":"andy","say":"No, she's a part-time frozen yogurt chef."}
 {"who":"jim","say":"Which one... is she?"}
@@ -113,24 +113,24 @@
 {"who":"andy","say":"Sh--"}
 {"who":"jim","say":"No."}
 {"scene":21}
-{"who":"michael","say":"OK, press conference in 45.  Dwight, make sure this place looks nice."}
-{"who":"dwight","say":"On it.  OK, Karen, Ryan, Pam, center stage.  Pam, run a comb through your hair."}
+{"who":"michael","say":"OK, press conference in 45. Dwight, make sure this place looks nice."}
+{"who":"dwight","say":"On it. OK, Karen, Ryan, Pam, center stage. Pam, run a comb through your hair."}
 {"scene":22}
-{"who":"dwight","say":"First rule in road-side beet sales: Put the most attractive beets on top.  The ones that make you pull the car over and go, \"Wow, I need this beet right now.\"  Those are the money beets."}
+{"who":"dwight","mode":"talking-head","say":"First rule in road-side beet sales: Put the most attractive beets on top. The ones that make you pull the car over and go, \"Wow, I need this beet right now.\" Those are the money beets."}
 {"scene":23}
-{"who":"dwight","say":[{"act":"Chad Lite walks in the door"}," ",{"act":"to Office workers"}," Hey!  ",{"act":"snaps twice"}," Look sharp!  ",{"act":"to Chad Lite"}," Hey!  Uh, Hi.  Hello, Dwight Schrute."]}
+{"who":"dwight","say":[{"act":"Chad Lite walks in the door"}," ",{"act":"to Office workers"}," Hey! ",{"act":"snaps twice"}," Look sharp! ",{"act":"to Chad Lite"}," Hey! Uh, Hi. Hello, Dwight Schrute."]}
 {"who":"chad-lite","say":"Hi, uh--"}
 {"who":"dwight","say":"And you must be uh, from the Washington Post."}
-{"who":"chad-lite","say":"Scranton Times.  Chad Lite, \"Lighter Side of Life.\""}
+{"who":"chad-lite","say":"Scranton Times. Chad Lite, \"Lighter Side of Life.\""}
 {"who":"dwight","say":"And \"Breaking Corporate News.\""}
 {"who":"chad-lite","say":"And obits."}
-{"who":"dwight","say":"Oh, dear God.  OK, here are your credentials.  You've been granted level three security clearance."}
+{"who":"dwight","say":"Oh, dear God. OK, here are your credentials. You've been granted level three security clearance."}
 {"who":"chad-lite","say":"Oh..."}
-{"who":"dwight","say":"Don't get too excited, that's out of 20.  Right this way.  Regional Manager Michael Scott will be addressing the client in the press room shortly.  Have a seat, can I get you a beverage?"}
+{"who":"dwight","say":"Don't get too excited, that's out of 20. Right this way. Regional Manager Michael Scott will be addressing the client in the press room shortly. Have a seat, can I get you a beverage?"}
 {"who":"chad-lite","say":"Uh, yeah, I'd like uh, uh--"}
 {"who":"dwight","say":[{"act":"shuts door on him"}," Great."]}
 {"scene":24}
-{"who":"jim","say":"Oh, Andy.  You know what?  We don't have a lot of time, so we should probably..."}
+{"who":"jim","say":"Oh, Andy. You know what? We don't have a lot of time, so we should probably..."}
 {"who":"andy","say":"Jamie!"}
 {"who":"jim","say":"Andy-- Ohh..."}
 {"who":"andy","say":"What are you doing here?"}
@@ -138,41 +138,41 @@
 {"who":"andy","say":"Are you a student here?"}
 {"who":"jamie","say":"Oh... yeah..."}
 {"who":"andy","say":"You never told me you were in high-school!"}
-{"who":"jamie","say":"This is weird.  I... gotta go to Spanish."}
+{"who":"jamie","say":"This is weird. I... gotta go to Spanish."}
 {"who":"andy","say":"OH MY GOD!"}
 {"who":"jim","say":"Oh my God."}
 {"who":"andy","say":"I had no idea."}
 {"who":"jim","say":"Well... that's not gonna hold up in court."}
-{"who":"andy","say":"Huh... We didn't do anything illegal.  Except knock over a mailbox with her friends."}
+{"who":"andy","say":"Huh... We didn't do anything illegal. Except knock over a mailbox with her friends."}
 {"scene":25}
-{"who":"kevin","manner":"on phone","say":"Sir, yes, you have a valid point.  I'm sorry.  No, I am so sorry."}
-{"who":"oscar","manner":"on phone","say":"Really, Dixon City? ...Carbondale."}
-{"who":"angela","manner":"on phone","say":["Excuse me?  Well, I don't see how that's our fault.  And I've already told you, the official position of Dunder Mifflin is apologetic, so I don't know what you want from me. ",{"act":"hangs up"}]}
-{"who":"kelly","say":"OK, first, I just wanna say that you are doing sooo good.  Look, you have so many good qualities, that the one that you might wanna work on is, apologizing?"}
+{"who":"kevin","manner":"on the phone","say":"Sir, yes, you have a valid point. I'm sorry. No, I am so sorry."}
+{"who":"oscar","manner":"on the phone","say":"Really, Dixon City? ...Carbondale."}
+{"who":"angela","manner":"on the phone","say":["Excuse me? Well, I don't see how that's our fault. And I've already told you, the official position of Dunder Mifflin is apologetic, so I don't know what you want from me. ",{"act":"hangs up"}]}
+{"who":"kelly","say":"OK, first, I just wanna say that you are doing sooo good. Look, you have so many good qualities, that the one that you might wanna work on is, apologizing?"}
 {"scene":26}
 {"who":"creed","say":"When I went over Wednesday, for the spot-check, I got a call from Debbie Brown, saying she has an emergency dentist appointment."}
 {"who":"dwight","say":"Emergency dentist appointment."}
-{"who":"creed","say":"Now I'm told she told her manager she had the flu.  I'm a trusting guy, but uh, I just wish Debbie Brown had been there.  We would have caught this."}
+{"who":"creed","say":"Now I'm told she told her manager she had the flu. I'm a trusting guy, but uh, I just wish Debbie Brown had been there. We would have caught this."}
 {"scene":27}
-{"who":"pam","say":"Yes, I'll be sure someone returns your call.  I'm so sorry.  Bye."}
+{"who":"pam","say":"Yes, I'll be sure someone returns your call. I'm so sorry. Bye."}
 {"who":"barbara","say":"Hello, I'm looking for Michael Scott."}
 {"scene":28}
-{"who":"michael","say":"Mrs. Allen is our most important client... because every client is our most important client.  Even though she's a pretty unimportant client, really."}
+{"who":"michael","mode":"talking-head","say":"Mrs. Allen is our most important client... because every client is our most important client. Even though she's a pretty unimportant client, really."}
 {"scene":29}
-{"who":"michael","say":"And so, with the eyes of the nation upon us, I would like to say that Dunder Mifflin truly regrets this unfortunate incident.  And, as a gesture of gratitude, for your continued loyalty, Mrs. Allen, I would like to present you with this novelty check, for six months of free paper or 25 reams, whichever comes first."}
+{"who":"michael","say":"And so, with the eyes of the nation upon us, I would like to say that Dunder Mifflin truly regrets this unfortunate incident. And, as a gesture of gratitude, for your continued loyalty, Mrs. Allen, I would like to present you with this novelty check, for six months of free paper or 25 reams, whichever comes first."}
 {"who":"dwight","say":[{"act":"snaps picture with his camera phone"}," You look good in this."]}
 {"who":"michael","say":"So, let us consider this matter ended."}
-{"who":"barbara","say":"Well it isn't ended.  I'm... I'm very angry. I-- I could have lost business."}
-{"who":"michael","say":"I know, I know you're angry.  And we are truly, truly sorry."}
-{"who":"barbara","say":"I don't accept your apology.  The watermark was obscene and horrifying."}
+{"who":"barbara","say":"Well it isn't ended. I'm... I'm very angry. I-- I could have lost business."}
+{"who":"michael","say":"I know, I know you're angry. And we are truly, truly sorry."}
+{"who":"barbara","say":"I don't accept your apology. The watermark was obscene and horrifying."}
 {"who":"michael","say":"Well, we are extremely sorry."}
 {"who":"barbara","say":"I don't accept."}
 {"scene":30}
 {"who":"school-official","say":"I'll be with you in a moment."}
 {"who":"jim","say":"All right."}
 {"scene":31}
-{"who":"andy","say":"Who was that guy she was talking to?  At her locker."}
-{"who":"jim","say":"Not important.  Because you're not dating her.  Because it's a felony."}
+{"who":"andy","say":"Who was that guy she was talking to? At her locker."}
+{"who":"jim","say":"Not important. Because you're not dating her. Because it's a felony."}
 {"who":"andy","say":"But who was that guy?"}
 {"who":"jim","say":"Probably another high-school student."}
 {"scene":32}
@@ -181,31 +181,31 @@
 {"who":"school-official","say":"We teach our students that character counts."}
 {"who":"jim","say":"And you should."}
 {"who":"school-official","say":"But--"}
-{"who":"andy","say":[{"act":"scoffs"}," Pfft.  You don't teach it well enough.  One of your students is a bitch."]}
+{"who":"andy","say":[{"act":"scoffs"}," Pfft. You don't teach it well enough. One of your students is a bitch."]}
 {"who":"jim","say":"Andy... is having a real rough day today."}
-{"who":"andy","say":"I want to take out an ad, in your yearbook.  A full page, two words--"}
+{"who":"andy","say":"I want to take out an ad, in your yearbook. A full page, two words--"}
 {"who":"jim","say":"\"Good luck.\""}
 {"who":"andy","say":"That's not what I had in mind."}
 {"scene":33}
 {"who":"kelly","say":"Ask where he's from."}
-{"who":"angela","manner":"on phone","say":["Where are you from?  Ohio?  That's nice.  So what do you want?  ",{"act":"to Kelly"}," He's upset about the watermark."]}
-{"who":"kelly","say":"OK, great.  Now tell him that it was an unfortunate error, and we're doing everything we can do to fix it, and that you're sorry."}
-{"who":"angela","manner":"on phone","say":"It was an unfortunate error.  We're fixing it.  And you already got your money back..."}
+{"who":"angela","manner":"on the phone","say":["Where are you from? Ohio? That's nice. So what do you want? ",{"act":"to Kelly"}," He's upset about the watermark."]}
+{"who":"kelly","say":"OK, great. Now tell him that it was an unfortunate error, and we're doing everything we can do to fix it, and that you're sorry."}
+{"who":"angela","manner":"on the phone","say":"It was an unfortunate error. We're fixing it. And you already got your money back..."}
 {"who":"kelly","say":"And you're sorry."}
 {"who":"angela","say":["...and the company has already apologized, so you can take that apology or not. ",{"act":"hangs up"}," ",{"act":"to Kelly"}," I think he had Tourette's or something!"]}
 {"scene":34}
 {"who":"michael","say":"We... are going to do everything humanly possible, to ensure that this never happens again."}
 {"who":"barbara","say":"Well, it-- it doesn't help, because it already happened to me."}
 {"who":"michael","say":"The watermark... it's a one time thing."}
-{"who":"barbara","say":"I don't care!  It was disgusting.  Cartoon characters having sex?"}
-{"who":"dwight","say":"May I point out that the sex appeared to be consensual?  Both animals were smiling."}
+{"who":"barbara","say":"I don't care! It was disgusting. Cartoon characters having sex?"}
+{"who":"dwight","say":"May I point out that the sex appeared to be consensual? Both animals were smiling."}
 {"who":"michael","say":"OK..."}
 {"scene":35}
-{"who":"dwight","say":"I grew up on a farm.  I have seen animals having sex in every position imaginable.  Goat on chicken.  Chicken on goat.  Couple of chickens doin' a goat, couple of pigs watching.  Whoever drew this got it exactly right."}
+{"who":"dwight","mode":"talking-head","say":"I grew up on a farm. I have seen animals having sex in every position imaginable. Goat on chicken. Chicken on goat. Couple of chickens doin' a goat, couple of pigs watching. Whoever drew this got it exactly right."}
 {"scene":36}
 {"who":"michael","say":"What... can I do, for you?"}
 {"who":"barbara","say":"I, for starters, I think that you should resign."}
-{"who":"michael","say":["Well... ",{"act":"exhales"}," OK, well...  Um, wasn't really my fault.  The guys at the papermill--"]}
+{"who":"michael","say":["Well... ",{"act":"exhales"}," OK, well... Um, wasn't really my fault. The guys at the papermill--"]}
 {"who":"barbara","say":"You're the head--"}
 {"who":"michael","say":"The guys at the papermill-- No no no!"}
 {"who":"barbara","say":"You're the head of the company!"}
@@ -213,36 +213,36 @@
 {"who":"barbara","say":"Yes, and that makes it your responsibility--"}
 {"who":"michael","say":"No, I'm a regional manager--"}
 {"who":"barbara","say":"And so you should lose your job!"}
-{"who":"michael","say":"No-- my-- OK, this is insane.  You can get out of here.  Get out!"}
+{"who":"michael","say":"No-- my-- OK, this is insane. You can get out of here. Get out!"}
 {"who":"barbara","say":"Fine."}
-{"who":"michael","say":"That's insane.  We'll give this to somebody who will appreciate it."}
+{"who":"michael","say":"That's insane. We'll give this to somebody who will appreciate it."}
 {"who":"barbara","say":"Mm-hmm."}
 {"who":"dwight","say":"It's non-transferable..."}
-{"who":"michael","say":"Doesn't matter.  Out please!"}
+{"who":"michael","say":"Doesn't matter. Out please!"}
 {"who":"barbara","say":"I'm calling the Better Business Bureau."}
 {"who":"michael","say":["Yeah, well I'm calling the Ungrateful Bi-atch Hotline! ",{"act":"to Chad Lite"}," Did you get all that?"]}
 {"who":"chad-lite","say":"Everything."}
 {"scene":37}
-{"who":"michael","say":["We gotta do something. ",{"act":"exhales"}," This is spinning out of control, Pam.  This is just, not..."]}
+{"who":"michael","say":["We gotta do something. ",{"act":"exhales"}," This is spinning out of control, Pam. This is just, not..."]}
 {"who":"pam","say":"It's just the Scranton Times..."}
-{"who":"michael","say":"No, then Newsweek picks it up.  And then CNN does a story about it.  Then... YouTube gets a hold of it..."}
-{"who":"pam","say":"You know what?  I really think the whole thing is just gonna blow over in like a week or two."}
-{"who":"michael","say":["You're right.  It will blow over.  But it's not... going to take... a week or two.  ",{"act":"pulls out a video camcorder from his desk"}," Do you know what this is for?"]}
+{"who":"michael","say":"No, then Newsweek picks it up. And then CNN does a story about it. Then... YouTube gets a hold of it..."}
+{"who":"pam","say":"You know what? I really think the whole thing is just gonna blow over in like a week or two."}
+{"who":"michael","say":["You're right. It will blow over. But it's not... going to take... a week or two. ",{"act":"pulls out a video camcorder from his desk"}," Do you know what this is for?"]}
 {"who":"pam","say":"Yes."}
 {"scene":38}
-{"who":"pam","say":"Michael likes me to run the camera when he makes his apology videos.  He says he needs a woman's touch."}
+{"who":"pam","mode":"talking-head","say":"Michael likes me to run the camera when he makes his apology videos. He says he needs a woman's touch."}
 {"scene":39}
 {"who":"michael","say":[{"act":"Dwight is spraying far too much hairspray into Michael's hair"}," OK, I think that's good."]}
 {"scene":40}
-{"who":"michael","say":"\"Hello.  I am Michael Scott, Regional Manager of Dunder Mifflin Scranton.  By now you are probably sick of hearing about Dunder Mifflin and our embarrassing watermark boner.  Let me tell you something.  Something from the heart.  I am not leaving this office.  It will take a SWAT team, to remove me from this office, and maybe not even that.\""}
+{"who":"michael","say":"\"Hello. I am Michael Scott, Regional Manager of Dunder Mifflin Scranton. By now you are probably sick of hearing about Dunder Mifflin and our embarrassing watermark boner. Let me tell you something. Something from the heart. I am not leaving this office. It will take a SWAT team, to remove me from this office, and maybe not even that.\""}
 {"who":"dwight","say":"Uh, you could never withstand a SWAT team."}
 {"who":"michael","say":"That's how devoted I am to this job."}
 {"who":"dwight","say":"I'm just saying..."}
 {"who":"michael","say":"I know."}
-{"who":"dwight","say":"They would flank you.  Throw in a concussion grenade."}
+{"who":"dwight","say":"They would flank you. Throw in a concussion grenade."}
 {"who":"michael","say":"I understand that, Dwight."}
 {"who":"dwight","say":"You would be on the ground, blind, deaf, dumb."}
-{"who":"michael","say":"Do you think you're taking it a little... literally, Dwight?  And now we're wasting tape.  I'm gonna have to cut this all out.  Can you say cut?"}
+{"who":"michael","say":"Do you think you're taking it a little... literally, Dwight? And now we're wasting tape. I'm gonna have to cut this all out. Can you say cut?"}
 {"who":"dwight","say":"Cut."}
 {"who":"michael","say":"So I'll know where--"}
 {"who":"pam","say":"Cut."}
@@ -253,7 +253,7 @@
 {"who":"angela","say":"Kevin, what's four plus seven?"}
 {"who":"kevin","say":[{"act":"thinks"}," Eleven."]}
 {"who":"angela","say":"Yeah, well you didn't know that when you filled out this payroll form."}
-{"who":"kevin","say":"Yeah, well at least I didn't suck at customer relations.  Oooh, yes.  Facial."}
+{"who":"kevin","say":"Yeah, well at least I didn't suck at customer relations. Oooh, yes. Facial."}
 {"who":"oscar","say":[{"act":"laughs"}," Yes. ",{"act":"air high five"}]}
 {"who":"angela","say":"You two are apes."}
 {"who":"oscar","say":"I expect you to apologize for that, Angela."}
@@ -263,21 +263,21 @@
 {"who":"kevin","say":"Still said it."}
 {"who":"oscar","say":["Still said it, so... ",{"act":"Kevin and Oscar screw up an air high five"}]}
 {"scene":42}
-{"who":"michael","say":"Five, four, three.  \"There is no way, I will resign.  It wouldn't be fair.  Not to the good workers I work with, not to my clients, and especially not to me.  Let's not forget who this whole resigning business is about, anyway.  If I could leave you with one thought, remember... it wasn't me.  They're trying to make me an escape goat.  If I am fired, I swear to God, that every single piece of copier paper in this town is going to have the F-word on it.  The F-word.  You have one day.\""}
+{"who":"michael","say":"Five, four, three. \"There is no way, I will resign. It wouldn't be fair. Not to the good workers I work with, not to my clients, and especially not to me. Let's not forget who this whole resigning business is about, anyway. If I could leave you with one thought, remember... it wasn't me. They're trying to make me an escape goat. If I am fired, I swear to God, that every single piece of copier paper in this town is going to have the F-word on it. The F-word. You have one day.\""}
 {"who":"pam","say":"One day for what?"}
 {"who":"michael","say":"That's... they always give an ultimatum."}
 {"who":"pam","say":"OK."}
 {"who":"michael","say":"Good, cut?"}
-{"who":"pam","say":"Cut.  That was your best apology video ever."}
+{"who":"pam","say":"Cut. That was your best apology video ever."}
 {"who":"michael","say":"Thought so too."}
 {"scene":43}
-{"who":"creed","to":"dwight","say":"Got a farewell card for Debbie Brown.  I thought maybe you'd like to sign it.  Maybe throw a couple of bucks in there for her.  She's got some children."}
+{"who":"creed","to":"dwight","say":"Got a farewell card for Debbie Brown. I thought maybe you'd like to sign it. Maybe throw a couple of bucks in there for her. She's got some children."}
 {"scene":44}
-{"who":"creed","say":"I feel terrible about Debbie Brown.  She got fired because of Dwight.  So I thought I'd pass around a goodbye card, maybe everyone could put in a couple of bucks to help her through these difficult times.  Why do bad things always happen to the good people?  It's tragic.  Just tragic."}
+{"who":"creed","mode":"talking-head","say":"I feel terrible about Debbie Brown. She got fired because of Dwight. So I thought I'd pass around a goodbye card, maybe everyone could put in a couple of bucks to help her through these difficult times. Why do bad things always happen to the good people? It's tragic. Just tragic."}
 {"scene":45}
 {"who":"jim","say":"You want music?"}
 {"who":"andy","say":"I don't care."}
-{"who":"jim","say":"Come on man, just give it a couple days.  I think you'll be all right."}
+{"who":"jim","say":"Come on man, just give it a couple days. I think you'll be all right."}
 {"who":"andy","say":"Yeah."}
 {"who":"jim","say":[{"act":"singing the intro to The Lion King's \"The Lion Sleeps Tonight\""}," A-wimowheh, a-wimowheh, a-wimowheh, a-wimowheh, a-wimowheh, a-wimowheh, a-wimowheh, a-wimowheh..."]}
 {"who":"andy","say":"You know what-- I don't--"}
@@ -289,37 +289,37 @@
 {"who":"andy","say":"Sweet."}
 {"scene":46}
 {"who":"dwight","say":[{"act":"walks in dressed as Jim"}," Pam."]}
-{"who":"pam","say":"Hey, Dwight.  You look really nice today."}
-{"who":"dwight","say":[{"act":"scoffs"}," Pssssh.  I look like an idiot. Hey Karen."]}
+{"who":"pam","say":"Hey, Dwight. You look really nice today."}
+{"who":"dwight","say":[{"act":"scoffs"}," Pssssh. I look like an idiot. Hey Karen."]}
 {"who":"karen","say":"Hey, Dwight, lookin' sharp."}
-{"who":"dwight","say":"Yeah, that's cause I'm... you're boyfriend, Jim Halpert.  Hey, Karen, wanna get t-together later and have sexual intercourse cause you're my girlfriend?"}
+{"who":"dwight","say":"Yeah, that's cause I'm... you're boyfriend, Jim Halpert. Hey, Karen, wanna get t-together later and have sexual intercourse cause you're my girlfriend?"}
 {"who":"jim","say":"Do you?"}
 {"who":"karen","say":"No."}
 {"who":"jim","say":"OK."}
-{"who":"karen","say":"I'm good.  Thanks."}
+{"who":"karen","say":"I'm good. Thanks."}
 {"who":"jim","say":[{"act":"Dwight imitates the \"Jim face\""}," Look at that."]}
 {"who":"dwight","say":["I'm Jim Halpert. ",{"act":"more horrible \"Jim faces\""}]}
 {"who":"jim","say":"Spot on."}
-{"who":"dwight","say":"Ah-luh-luh, a little comment.  Muh."}
-{"scene":47}
+{"who":"dwight","say":"Ah-luh-luh, a little comment. Muh."}
+{"scene":47,"deleted":1}
 {"who":"kelly","say":"Oh my God, I am so sorry, that is so messed up. Everyone here is so upset, you have no idea. And rest assured your voice has been heard. Okay, I'll be thinking about you all day. Customer service, this is Kelly. Oh my God, I am so sorry, that is so messed up. Everyone here is so upset, you have no idea. And rest assured your voice has been heard. Okay, I'll be thinking about you all day."}
-{"scene":48}
+{"scene":48,"deleted":1}
 {"who":"ryan","say":"Customer service, this is Kelly. Oh my God, I am so sorry, that is so messed up. Everyone here is so upset, you have no idea. I'll be thinking about you all day. Customer service, this is Kelly. Oh my God, I am so sorry, that is so messed up. Everyone here is so upset, you have no idea. I'll be thinking about you all day. Customer service, this is Kelly. Oh my God, I am so sorry, that is so messed up. Everyone here is so upset, you have no idea. I'll be thinking about you all day."}
-{"scene":49}
-{"who":"michael","say":"The key to a crisis is dealing with it right away. Like that aspirin company that sent out the poisoned aspirin in the regular aspirin bottles. If you don't act fast, you will lose customers."}
-{"scene":50}
+{"scene":49,"deleted":2}
+{"who":"michael","mode":"talking-head","say":"The key to a crisis is dealing with it right away. Like that aspirin company that sent out the poisoned aspirin in the regular aspirin bottles. If you don't act fast, you will lose customers."}
+{"scene":50,"deleted":3}
 {"who":"dwight","say":"Hello, CNN? I need to speak to your Scranton-area bureau chief? All right, then the bureau chief for the Greater Wilkes-Barre area? How about, ah, Lackawanna County. Okay, Northeastern Pennsylvania then. This is extremely urgent! No... you put your supervisor on the phone!"}
-{"scene":51}
+{"scene":51,"deleted":4}
 {"who":"kelly","say":"Customer service isn't like accounting. It's not just typing numbers into a calculator and then it tells you an answer."}
 {"who":"oscar","say":"We do a lot more than that."}
 {"who":"kelly","say":"Okay, or hand out checks, or whatever it is you do. Look, I know the reason that you guys became accountants is because you think that people don't like you. But guess what, from now on you guys are not losers! So give yourselves a round of applause."}
 {"who":"oscar","say":"I wonder how many phone calls you're missing while you're teaching us to answer phone calls."}
-{"who":"kelly","say":"The annex rocks.  All you need to do is make sure that you make a connection with the customer. They just wanna know that you're sorry. Do that and you'll be fine. Make sense?"}
+{"who":"kelly","say":"The annex rocks. All you need to do is make sure that you make a connection with the customer. They just wanna know that you're sorry. Do that and you'll be fine. Make sense?"}
 {"who":"angela","say":"Mm-hm."}
 {"who":"kelly","say":"Okay, role-playing time!"}
 {"who":"angela","say":"Alright, I think I'm trained."}
 {"who":"kevin","say":"Ooh, can I be a pirate?"}
-{"scene":52}
+{"scene":52,"deleted":5}
 {"who":"creed","say":[{"act":"hums"}]}
 {"who":"chad-lite","say":"Hello."}
 {"who":"creed","say":"Hey!"}
@@ -327,9 +327,9 @@
 {"who":"creed","say":"I am indeed. How'd you know that?"}
 {"who":"chad-lite","say":"I wrote your obituary."}
 {"who":"creed","say":["Oh, oh that's right! Good work. Thank you very much, sir ",{"act":"shakes hand"},"."]}
-{"scene":53}
-{"who":"creed","say":"About 10 years ago, for tax reasons, I faked my own death. I've been collecting benefits as my own widow ever since."}
-{"scene":54}
+{"scene":53,"deleted":5}
+{"who":"creed","mode":"talking-head","say":"About 10 years ago, for tax reasons, I faked my own death. I've been collecting benefits as my own widow ever since."}
+{"scene":54,"deleted":6}
 {"who":"andy","say":"Oh, my God!"}
 {"who":"jim","say":"Oh, my God! Wow."}
 {"who":"andy","say":"I had no idea."}
@@ -340,7 +340,7 @@
 {"who":"jim","say":"No."}
 {"who":"andy","say":"She acts older, too. She knows everything about European history, and photosynthesis, and she made me this lanyard with, like, a Fimo clay thing. She's a real Renaissance woman."}
 {"who":"jim","say":["Or a high school girl. Let's go ",{"act":"mouths 'wow' to the camera"},"."]}
-{"scene":55}
+{"scene":55,"deleted":7}
 {"who":"andy","say":"Chicken pot pie."}
 {"who":"jim","say":"What's that?"}
 {"who":"andy","say":"That's what I was eating, in the parking lot of a 7-Eleven for dinner. And I got out of the car to shake the crumbs off my shirt, and this smoking hot woman comes up and we strike up a conversation."}
@@ -353,9 +353,9 @@
 {"who":"jim","say":"No, can't help you now."}
 {"who":"andy","say":"I gotta go talk to her."}
 {"who":"jim","say":"No. D-"}
-{"scene":56}
-{"who":"michael","say":"With dissatisfied clients, it doesn't matter what you did. All they wanna hear is that you're sorry. They're like women that way. And this client is a woman. So when I say I'm sorry, it will be twice as effective."}
-{"scene":57}
+{"scene":56,"deleted":8}
+{"who":"michael","mode":"talking-head","say":"With dissatisfied clients, it doesn't matter what you did. All they wanna hear is that you're sorry. They're like women that way. And this client is a woman. So when I say I'm sorry, it will be twice as effective."}
+{"scene":57,"deleted":9}
 {"who":"michael","say":"So we're good?"}
 {"who":"barbara-allen","say":"No, we're not."}
 {"who":"michael","say":"I'm sorry."}
@@ -367,12 +367,20 @@
 {"who":"barbara-allen","say":"I'm still furious."}
 {"who":"michael","say":"You understand? You... you get this check."}
 {"who":"barbara-allen","say":"Mmm."}
-{"scene":58}
+{"scene":58,"deleted":10}
 {"who":"spanish-teacher","say":"Can I help you?"}
-{"who":"andy","say":"Yeah. I'm Mr. Bernard Johnson, MD. I'd like to talk with Jamie about a certain heart condition. Diagnosis:"}
-{"scene":59}
-{"who":"dwight","say":"I don't believe in apologies. When someone in the yakuza makes a mistake, they cut off a portion of their own pinky finger. And in that way, save face. And knowing the Japanese, they probably get an even better prosthetic finger. With a knife you can take out of it, or a screwdriver or a corkscrew."}
-{"scene":60}
+{"who":"andy","say":"Yeah. I'm Mr. Bernard Johnson, MD. I'd like to talk with Jamie about a certain heart condition. Diagnosis: broken."}
+{"who":"jamie","say":"Get out of here, Andy."}
+{"who":"andy","say":"Who's this guy?"}
+{"who":"jamie","say":"My boyfriend."}
+{"who":"andy","say":"You're such a liar."}
+{"who":"spanish-teacher","say":"Sir? You need to get out of here, before I call the police, okay?"}
+{"who":"andy","say":"Yeah, maybe you should call the police. See whose side they take. Warning, most cops are dudes."}
+{"who":"jim","say":"Dr. Johnson, we need you in surgery right away."}
+{"who":"spanish-teacher","say":"What?"}
+{"scene":59,"deleted":11}
+{"who":"dwight","mode":"talking-head","say":"I don't believe in apologies. When someone in the yakuza makes a mistake, they cut off a portion of their own pinky finger. And in that way, save face. And knowing the Japanese, they probably get an even better prosthetic finger. With a knife you can take out of it, or a screwdriver or a corkscrew."}
+{"scene":60,"deleted":12}
 {"who":"angela","say":"Why am I getting all of the bad ones?"}
 {"who":"kelly","say":"Why can't you just say you're sorry and make them feel better?"}
 {"who":"angela","say":"I'm not gonna lie and say I'm sorry when the company didn't do anything wrong. That's immoral, and this is ridiculous."}
@@ -381,19 +389,19 @@
 {"who":"angela","say":"What? Well what you say is stupid, and your job is pointless. And you're a slut and everyone thinks so."}
 {"who":"kelly","say":"Well, you're fired, okay? Go back to accounting, Angela."}
 {"who":"angela","say":"Gladly. I quit."}
-{"scene":61}
-{"who":"kevin","say":["If cartoon characters didn't have sex, then how would we get new cartoon characters? From the sex! ",{"act":"giggles"}]}
-{"scene":62}
-{"who":"michael","say":"The customer is always right. Mrs. Allen was our customer. She was wrong. Is that a contradiction? No. Because she's not our customer anymore."}
-{"scene":63}
-{"who":"pam","say":"Michael likes me to run the camera when he makes his apology videos. My favorite is the one for his mother."}
-{"scene":64}
+{"scene":61,"deleted":13}
+{"who":"kevin","mode":"talking-head","say":["If cartoon characters didn't have sex, then how would we get new cartoon characters? From the sex! ",{"act":"giggles"}]}
+{"scene":62,"deleted":14}
+{"who":"michael","mode":"talking-head","say":"The customer is always right. Mrs. Allen was our customer. She was wrong. Is that a contradiction? No. Because she's not our customer anymore."}
+{"scene":63,"deleted":15}
+{"who":"pam","mode":"talking-head","say":"Michael likes me to run the camera when he makes his apology videos. My favorite is the one for his mother."}
+{"scene":64,"deleted":15}
 {"who":"michael","say":"Hey, Mom. Happy birthday, belatedly. Sorry I forgot. I had put it on my calendar and Pam threw that out."}
-{"scene":65}
-{"who":"pam","say":"My personal favorite is the one he made for his condo association."}
-{"scene":66}
+{"scene":65,"deleted":15}
+{"who":"pam","mode":"talking-head","say":"My personal favorite is the one he made for his condo association."}
+{"scene":66,"deleted":15}
 {"who":"michael","say":"And without denying the seriousness of the situation, I would just like to remind you that in much of the Netherlands, swimming naked is the norm. So in Norway, you'd be the weirdos."}
-{"scene":67}
+{"scene":67,"deleted":16}
 {"who":"jim","say":"Okay, Andy, we need to go. Seriously."}
 {"who":"andy","say":"Dude, there she is. Don't look, don't look. She's sitting with Denise. How am I supposed to do this? Denise hates me."}
 {"who":"jim","say":"Don't do it."}
@@ -401,10 +409,10 @@
 {"who":"jim","say":"That's okay."}
 {"who":"andy","say":"...your help. I love her."}
 {"who":"jim","say":"What?"}
-{"who":"andy","say":"Yeah. I lo- I love her. Is this what love is?  This, like, horrible feeling in my stomach?"}
+{"who":"andy","say":"Yeah. I lo- I love her. Is this what love is? This, like, horrible feeling in my stomach?"}
 {"who":"jim","say":"No, that's your conscience. Listen to it."}
 {"who":"andy","say":"Look, okay, just be my wingman. Beer me five minutes. Talk to Denise. She's really into White Russians and whippets."}
-{"scene":68}
+{"scene":68,"deleted":16}
 {"who":"andy","say":"Jamie, can I talk to you for a second?"}
 {"who":"jamie","say":"Yeah. I only have a minute."}
 {"who":"jim","say":[{"act":"sits down next to Denise"}," So, high school."]}
@@ -428,11 +436,11 @@
 {"who":"jim","say":"Really? Way to earn it. Hey, Andy?"}
 {"who":"andy","say":"What?"}
 {"who":"jim","say":"Yup."}
-{"scene":69}
+{"scene":69,"deleted":17}
 {"who":"dwight","say":["Very well ",{"act":"hangs up phone"},". I just got a call from Debbie Brown over at the mill. She claims innocence and is willing to come over here and defend herself."]}
 {"who":"creed","say":"No time. Dwight, I love Debbie Brown. She's a close personal friend. But quality is my life. This company has a reputation to uphold. As much as it pains me, someone has to be held accountable."}
 {"who":"dwight","say":"You're right. Mercy is for girl-babies. Time to put this dog down."}
-{"scene":70}
+{"scene":70,"deleted":18}
 {"who":"michael","say":"Are we ready?"}
 {"who":"dwight","say":"Final touch-ups."}
 {"who":"michael","say":"Okay. Am I shiny?"}
@@ -441,7 +449,7 @@
 {"who":"dwight","say":"I don't know..."}
 {"who":"michael","say":[{"act":"clears throat"}," Stop it."]}
 {"who":"dwight","say":[{"act":"coughs"}]}
-{"scene":71}
+{"scene":71,"deleted":19}
 {"who":"kelly","say":"Hey, Angela. I'm sorry that I said you were old enough to be my mother. I don't know why I said that. I think I might be hypoglycemic or something, but still, it's no excuse. So, I'm very sorry."}
 {"who":"angela","say":["Oh. Thank you, Kelly ",{"act":"long pause"},". And I wish I hadn't called you stupid."]}
 {"who":"kelly","say":"Do you think I'm a slut?"}
@@ -454,12 +462,12 @@
 {"who":"angela","say":"Don't!"}
 {"who":"kelly","say":"Bye, Angela!"}
 {"who":"angela","say":"Fine."}
-{"scene":72}
-{"who":"kelly","say":"That is all I was looking for today. She got something out of my training session. I mean, she will never work in customer relations. Oh, my God, no. Never. But maybe she'll be less of a grump."}
-{"scene":73}
-{"who":"angela","say":["Kelly's not so bad. She really taught me something today ",{"act":"rolls eyes"},"."]}
-{"scene":74}
-{"who":"michael","say":"I have literally apologized an infinite number of times on this, and there are still calls for me to resign. Calls from an annoying woman, and possibly even the media alike. Well let me tell you something, something from the heart. I will not resign. I need this job. My mortgage is hundreds of dollars a month. With this job, I can barely cover that. I have a company car, but I still have to pay for gas, and gas prices are high. And I have no savings whatsoever. And it wasn't even me. It's so not fair that they want me to resign."}
-{"scene":75}
-{"who":"dwight","say":["...to the fullest extent of the law ",{"act":"hangs up phone"},". Listen up, everyone! I just got off the phone with the mill.  Final responsibility for Watermark-gate has been assigned. Floor manager Debbie Brown has officially been terminated. Lets give a big hand to Creed Bratton, without whose earnest and diligent sleuthing this scandal might never have been resolved ",{"act":"claps"},"."]}
+{"scene":72,"deleted":19}
+{"who":"kelly","mode":"talking-head","say":"That is all I was looking for today. She got something out of my training session. I mean, she will never work in customer relations. Oh, my God, no. Never. But maybe she'll be less of a grump."}
+{"scene":73,"deleted":19}
+{"who":"angela","mode":"talking-head","say":["Kelly's not so bad. She really taught me something today ",{"act":"rolls eyes"},"."]}
+{"scene":74,"deleted":20}
+{"who":"michael","mode":"talking-head","say":"I have literally apologized an infinite number of times on this, and there are still calls for me to resign. Calls from an annoying woman, and possibly even the media alike. Well let me tell you something, something from the heart. I will not resign. I need this job. My mortgage is hundreds of dollars a month. With this job, I can barely cover that. I have a company car, but I still have to pay for gas, and gas prices are high. And I have no savings whatsoever. And it wasn't even me. It's so not fair that they want me to resign."}
+{"scene":75,"deleted":21}
+{"who":"dwight","say":["...to the fullest extent of the law ",{"act":"hangs up phone"},". Listen up, everyone! I just got off the phone with the mill. Final responsibility for Watermark-gate has been assigned. Floor manager Debbie Brown has officially been terminated. Lets give a big hand to Creed Bratton, without whose earnest and diligent sleuthing this scandal might never have been resolved ",{"act":"claps"},"."]}
 {"who":"creed","say":"Just doing my job, guys."}

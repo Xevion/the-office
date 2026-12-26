@@ -1,12 +1,12 @@
 {"scene":1}
-{"who":"none","say":[{"act":"Pam is on phone and clicking her mouse rhythmically, Jim is clicking his pen equally as much, and Dwight notices"}]}
+{"act":"Pam is on phone and clicking her mouse rhythmically, Jim is clicking his pen equally as much, and Dwight notices"}
 {"who":"dwight","say":"Stop it!"}
 {"who":"jim","say":"Stop what?"}
 {"who":"dwight","say":"You're talking about me in Morse Code. Well, you know what? Joke's on you 'cause I know Morse Code. Ha!"}
 {"who":"jim","say":[{"act":"chuckles"}," Yeah. That's what we're doing. In our very limited free time and with our very limited budget, we went and got a nanny and then we went out and took a class on a very outmoded and very unnecessary form of communication just so we could talk about you in front of you."]}
 {"scene":2}
-{"who":"jim","say":"Yup. That's exactly what we did."}
-{"who":"pam","say":"It all started when Dwight was tapping his foot against the leg of his desk. When I asked him to stop, he said, \"I will when you lose the baby weight.\""}
+{"who":"jim","mode":"talking-head","say":"Yup. That's exactly what we did."}
+{"who":"pam","mode":"talking-head","say":"It all started when Dwight was tapping his foot against the leg of his desk. When I asked him to stop, he said, \"I will when you lose the baby weight.\""}
 {"scene":3}
 {"who":"dwight","say":["Very well. I must have imagined it. I apologize. ",{"act":"Pam clacking her stapler and Jim responding with tapping his keyboard rhythmically"}," Detonator. Detonator where? Michael!"]}
 {"scene":4}
@@ -16,9 +16,9 @@
 {"who":"michael","say":"Get back to work, Dwight. Please."}
 {"who":"dwight","say":["Fine. ",{"act":"clears throat"}," Hey. Tap away. ",{"act":"Dwight puts noise-cancelling headphones on and Pam and Jim begin to blink rhythmically"}]}
 {"scene":5}
-{"who":"michael","say":"Ooh! Things with Donna are so... oh-ho-ho! They're going great. I, uh... we're just clicking on every level. Emotionally and sexually and... orally and I am not used to relationships going this well. I'm actually having trouble focusing on my job. And I like it!"}
+{"who":"michael","mode":"talking-head","say":"Ooh! Things with Donna are so... oh-ho-ho! They're going great. I, uh... we're just clicking on every level. Emotionally and sexually and... orally and I am not used to relationships going this well. I'm actually having trouble focusing on my job. And I like it!"}
 {"scene":6}
-{"who":"michael","say":["Who enjoys the weekends? ",{"act":"all raise hands"}," Of course. Now the weekend is always great if you have someone, which I do. I have Donna. She is hot. She has a Pilates butt. But we need to find something to do this weekend beside have sex. Did I say that? Yes, I did. ",{"act":"all nod"}," And the reason you are here is that I need ideas for things that Donna and I could do on the weekend.  So just shout it out."]}
+{"who":"michael","say":["Who enjoys the weekends? ",{"act":"all raise hands"}," Of course. Now the weekend is always great if you have someone, which I do. I have Donna. She is hot. She has a Pilates butt. But we need to find something to do this weekend beside have sex. Did I say that? Yes, I did. ",{"act":"all nod"}," And the reason you are here is that I need ideas for things that Donna and I could do on the weekend. So just shout it out."]}
 {"who":"stanley","say":"I have an idea for your weekend."}
 {"who":"michael","say":"Okay."}
 {"who":"stanley","say":"Let me get back to my desk right now."}
@@ -37,7 +37,25 @@
 {"who":"kelly","say":"Wait, why would you go all the way to the Poconos to P.F. Chang's when we have the Great Wall in Scranton."}
 {"who":"michael","say":"Because when your super-hot girlfriend says, \"I wanna go to Mount Pocono,\" you go to Mount Pocono and you do her. And we screwed. Whoops. TMI."}
 {"who":"kelly","say":"Wait, that's crazy far. Are you sure she's not cheating?"}
-{"who":"michael","say":"You know what, Kelly? This is the real world. Not The Real World:"}
+{"who":"michael","say":"You know what, Kelly? This is the real world. Not The Real World: Scranton. Oh my God, this is super weird. When Ryan had two girlfriends, he used to take me to some diner in Hazelton just so the other girl wouldn't see."}
+{"who":"ryan","say":"Some diner?! It was the Starlight Diner! It's in a LIFE magazine spread about Americana."}
+{"who":"michael","say":"You guys think Donna's cheating on me?"}
+{"who":"pam","say":"No, Michael, no."}
+{"who":"dwight","say":"Are you nuts?"}
+{"who":"pam","say":"You had a nice meal with your girlfriend in a lovely place..."}
+{"who":"michael","say":"... and... we had sex, too."}
+{"who":"pam","say":"That is right. Don't make any more of it."}
+{"who":"michael","say":"How?"}
+{"who":"pam","say":"How what?"}
+{"who":"michael","say":"How do I not make any more of it?"}
+{"who":"pam","say":"You could start by concluding this meeting."}
+{"who":"michael","say":["All right. ",{"act":"all stand up to leave"}," And she won't say, \"I love you.\""]}
+{"who":"dwight","say":"Oh, no."}
+{"who":"andy","say":"How many dates have you been on?"}
+{"who":"michael","say":"Nine dates. I said it on the second date."}
+{"who":"andy","say":"Mm."}
+{"who":"oscar","say":"That seems... quick. Even for lesbians."}
+{"who":"ryan","say":"Does she keep her phone locked around you, Michael? Does she watch how much she drinks around you, Michael?"}
 {"scene":7}
 {"who":"ryan","say":"Does she leave the room when she takes phone calls? Does she keep perfume in her purse? Does she shower before sex? Does she shower after sex? Does she..."}
 {"scene":8}
@@ -55,10 +73,10 @@
 {"who":"jim","say":"But you didn't believe any of this was true five minutes ago."}
 {"who":"michael","say":"That's what makes it so wrong."}
 {"scene":9}
-{"who":"michael","say":"Ever since I found out that Donna might be cheating on me, I have not eaten or slept. This not knowing, that's what's killing me."}
+{"who":"michael","mode":"talking-head","say":"Ever since I found out that Donna might be cheating on me, I have not eaten or slept. This not knowing, that's what's killing me."}
 {"scene":10}
 {"who":"dwight","say":"Oh, God, that tickles. What did..."}
-{"who":"michael","manner":"whispers","say":"I want someone to follow Donna. I want her tailed. I need the name of a good private investigator."}
+{"who":"michael","manner":"whispering","say":"I want someone to follow Donna. I want her tailed. I need the name of a good private investigator."}
 {"who":"dwight","say":["I think I've got one for you. ",{"act":"hands Michael a business card"}]}
 {"who":"michael","say":"This is you. How much do you charge?"}
 {"who":"dwight","say":"$100 a day, plus expenses."}
@@ -83,7 +101,7 @@
 {"who":"andy","say":"I don't know."}
 {"who":"darryl","say":"Like he was... covering something up? Maybe."}
 {"scene":13}
-{"who":"darryl","say":["Two years ago, Andy blamed the warehouse for a late shipment that he forgot to process. We got yelled at pretty bad. Almost lost my job, and I was mad as hell at the time. But I said \"Darryl, just wait. He's a fool. There's gonna be an opportunity. Just be patient.\" ",{"act":"smiles"}]}
+{"who":"darryl","mode":"talking-head","say":["Two years ago, Andy blamed the warehouse for a late shipment that he forgot to process. We got yelled at pretty bad. Almost lost my job, and I was mad as hell at the time. But I said \"Darryl, just wait. He's a fool. There's gonna be an opportunity. Just be patient.\" ",{"act":"smiles"}]}
 {"scene":14}
 {"who":"dwight","say":[{"act":"sitting on his Firebird's hood in front of a gym"}," Hi stranger."]}
 {"who":"donna","say":"Oh, hi. You work for Michael."}
@@ -92,7 +110,7 @@
 {"who":"dwight","say":["Dwight Schrute. ",{"act":"they shake hands"}]}
 {"who":"donna","say":"Donna, hi."}
 {"scene":15}
-{"who":"dwight","say":"All cases are solved with logic. The only logical way to find out if Donna Is a cheater is to seduce her, bring her to orgasm, then call Michael and tell him the sad news."}
+{"who":"dwight","mode":"talking-head","say":"All cases are solved with logic. The only logical way to find out if Donna Is a cheater is to seduce her, bring her to orgasm, then call Michael and tell him the sad news."}
 {"scene":16}
 {"who":"jim","say":"That's interesting. Wow, it's a little early for ice cream, don't you think?"}
 {"who":"michael","say":"It's never too early for ice cream, Jim. But we didn't have any ice cream, so this is mayonnaise and black olives."}
@@ -137,7 +155,9 @@
 {"scene":19}
 {"who":"dwight","say":"Tomorrow's fertilizer, am I right?"}
 {"who":"donna","say":"I'm out of here."}
-{"who":"dwight","say":"Donna. Donna, wait, please. I'm sorry. Okay? Listen. We both know why I'm here:"}
+{"who":"dwight","say":"Donna. Donna, wait, please. I'm sorry. Okay? Listen. We both know why I'm here: to see... you... naked... while... I'm... naked."}
+{"who":"donna","say":"You stay away from me, or I'm calling security."}
+{"who":"dwight","say":["Donna, come... Ah! Grr! Ugh! ",{"act":"Dwight is very sore from his \"workout\" and cannot chase Donna"}]}
 {"scene":20}
 {"who":"michael","say":"You're back. What happened?"}
 {"who":"dwight","say":"Oh, I pulled muscles in both my thighs. Thanks for asking."}
@@ -152,7 +172,7 @@
 {"who":"michael","say":"Okay. Well, I am just glad this is all over."}
 {"who":"dwight","say":"Oh, me too. And by the way, uh, I told her not to, but she's coming over here and she's furious."}
 {"who":"michael","say":"What? No, she didn't say that."}
-{"who":"dwight","say":["You're right. I was paraphrasing. What she actually said was, ",{"act":"pulls out notebook"}," \"What is with him? He is crazy. I'm coming over there to talk to him.\" And this was after I have no other recourse but to tell her and gym security that you had me sent there to see if she was cheating. Also, I joined the gym. You'll be billed monthly. [lays down gym membership receipt on a chair in Michael's office."]}
+{"who":"dwight","say":["You're right. I was paraphrasing. What she actually said was, ",{"act":"pulls out notebook"}," \"What is with him? He is crazy. I'm coming over there to talk to him.\" And this was after I have no other recourse but to tell her and gym security that you had me sent there to see if she was cheating. Also, I joined the gym. You'll be billed monthly. ",{"act":"lays down gym membership receipt on a chair in Michael's office"}]}
 {"who":"michael","say":"I am not paying for that membership."}
 {"scene":21}
 {"who":"michael","say":[{"act":"sitting on the floor behind Erin's desk, sighs"}," Ohhh... mmm..."]}
@@ -183,7 +203,7 @@
 {"who":"darryl","say":"Close the door."}
 {"who":"andy","say":"Okay."}
 {"scene":24}
-{"who":"darryl","say":["I don't have a plan exactly. More of a loose structure. Gives me freedom to improvise. It's like jazz. ",{"act":"scatting"}," Andy don't mess with me. ",{"act":"continues scatting"}," I'll figure something out."]}
+{"who":"darryl","mode":"talking-head","say":["I don't have a plan exactly. More of a loose structure. Gives me freedom to improvise. It's like jazz. ",{"act":"scatting"}," Andy don't mess with me. ",{"act":"continues scatting"}," I'll figure something out."]}
 {"scene":25}
 {"who":"darryl","say":"Some freaky stuff going on. I was walking behind Gabe and I heard some things."}
 {"who":"andy","say":"Such as?"}
@@ -211,11 +231,11 @@
 {"scene":28}
 {"who":"creed","say":["Psst... ",{"act":"Creed walks by Andy and draws his right index finger across his neck, further scaring Andy, Andy looks over at Darryl who is staring him down"}]}
 {"scene":29}
-{"who":"andy","say":"Creed's head of quality assurance. So he'd definitely be wrapped up in this."}
+{"who":"andy","mode":"talking-head","say":"Creed's head of quality assurance. So he'd definitely be wrapped up in this."}
 {"scene":30}
-{"who":"creed","say":["So there I am, minding my own business and Darnell offers me three bucks. All I gotta do is walk by Andy and go like this. ",{"act":"draws finger across neck"}," Darnell's a chump. I would have done it for anything. I've done a lot more for a lot less."]}
+{"who":"creed","mode":"talking-head","say":["So there I am, minding my own business and Darnell offers me three bucks. All I gotta do is walk by Andy and go like this. ",{"act":"draws finger across neck"}," Darnell's a chump. I would have done it for anything. I've done a lot more for a lot less."]}
 {"scene":31}
-{"who":"pam","say":["So it turns out Donna and I have a facebook friend of a friend in common, so I was able to see some of her pictures online. ",{"act":"pulls out picture of Donna embracing a man and smiling"}," This was taken two weeks ago. And this was taken the same night. ",{"act":"pulls out a picture of Donna kissing the same man"}," This photo was taken this morning. ",{"act":"shows a baby picture"}," It's Cece. ",{"act":"laughs"}," She's never gonna do anything wrong."]}
+{"who":"pam","mode":"talking-head","say":["So it turns out Donna and I have a facebook friend of a friend in common, so I was able to see some of her pictures online. ",{"act":"pulls out picture of Donna embracing a man and smiling"}," This was taken two weeks ago. And this was taken the same night. ",{"act":"pulls out a picture of Donna kissing the same man"}," This photo was taken this morning. ",{"act":"shows a baby picture"}," It's Cece. ",{"act":"laughs"}," She's never gonna do anything wrong."]}
 {"scene":32}
 {"who":"donna","say":"Isn't that something?"}
 {"who":"michael","say":["Wow. ",{"act":"Pam knocks on Michaels door and goes in"}," That's exciting."]}
@@ -236,7 +256,7 @@
 {"who":"michael","say":"Okay, weirdo."}
 {"who":"pam","say":["I love ",{"act":"leans over Michael's desk to look at his computer screen"},"... this idea is neat. I've never been. It sounds lovely. ",{"act":"meanwhile Michael looks at the pictures Pam printed out"}]}
 {"who":"donna","say":"Yeah I think it'll be a nice trip. We're gonna get a lot done."}
-{"who":"pam","say":[{"act":"to Michael"}," You're gonna wanna look at the date on that.  Oh, wow. Look at... golfing. ",{"act":"to Donna"}," Are you a golfer?"]}
+{"who":"pam","say":[{"act":"to Michael"}," You're gonna wanna look at the date on that. Oh, wow. Look at... golfing. ",{"act":"to Donna"}," Are you a golfer?"]}
 {"who":"donna","say":["I am, but I, I gave my clubs away. I swear too much. ",{"act":"Pam and Donna both laugh"}," Hey, you okay? ",{"act":"to Michael, walking away disappointedly"}]}
 {"who":"michael","say":"Yeah, I just remembered that I have to go to the bathroom. Pam?"}
 {"who":"pam","say":["Absolutely. ",{"act":"both leave Michael's office"}]}
@@ -249,7 +269,7 @@
 {"who":"andy","say":"What's bad?"}
 {"who":"darryl","say":"It's real bad."}
 {"scene":34}
-{"who":"darryl","say":"Still no plan."}
+{"who":"darryl","mode":"talking-head","say":"Still no plan."}
 {"scene":35}
 {"who":"andy","say":"Oh, God."}
 {"who":"darryl","say":"It's getting bigger."}
@@ -275,10 +295,10 @@
 {"who":"michael","say":"I need to say, \"What the hell is that? What the hell is that?\""}
 {"who":"pam","say":"Okay. Look at this, look at this. Baby picture."}
 {"who":"michael","say":"No, God! No, no, oh, my God!"}
-{"who":"pam","manner":"in baby voice","say":"Hi, Michael, hi, Michael"}
+{"who":"pam","manner":"in a baby voice","say":"Hi, Michael, hi, Michael"}
 {"who":"michael","say":[{"act":"calms down"}," Okay. Okay. Okay."]}
 {"scene":37}
-{"who":"gabe","to":"andy","say":["I talked to corporate. Turns out there have been 12 reports of faulty printers. Out of 400,000. ",{"act":"smiles"}," We've investigated. Every time it's been user error.  They block the vents or something, I don't know. That's why we have the fine print. Thank you for bringing this to our attention. So I'd like to reward you for that. ",{"act":"pulls out gift card"}," That's god for five bucks at Dunkin' Donuts. Any Dunkin' Donuts. ",{"act":"Andy looks over at Darryl and Darryl motions for Andy to go to him"}]}
+{"who":"gabe","to":"andy","say":["I talked to corporate. Turns out there have been 12 reports of faulty printers. Out of 400,000. ",{"act":"smiles"}," We've investigated. Every time it's been user error. They block the vents or something, I don't know. That's why we have the fine print. Thank you for bringing this to our attention. So I'd like to reward you for that. ",{"act":"pulls out gift card"}," That's god for five bucks at Dunkin' Donuts. Any Dunkin' Donuts. ",{"act":"Andy looks over at Darryl and Darryl motions for Andy to go to him"}]}
 {"scene":38}
 {"who":"michael","say":"You know what? We should really do something fun this week."}
 {"who":"donna","say":"Yeah, we should."}
@@ -314,7 +334,7 @@
 {"who":"darryl","say":["This... ",{"act":"removes camera headset"}]}
 {"who":"andy","say":["We are blowin' the roof off! Blowin' the roof off! ",{"act":"Darryl discharges fire extinguisher onto printer"}," Nice. Nice. This is my partner, Darryl Philbin. He's been my partner through this entire thing."]}
 {"scene":40}
-{"who":"darryl","say":"I don't wanna prank anymore. Things get real. It's not funny. I'm just gonna be good, stay in my room, go to church, try to do one nice thing per day. I do not wanna prank anymore."}
+{"who":"darryl","mode":"talking-head","say":"I don't wanna prank anymore. Things get real. It's not funny. I'm just gonna be good, stay in my room, go to church, try to do one nice thing per day. I do not wanna prank anymore."}
 {"scene":41}
 {"who":"michael","say":"Who is he?"}
 {"who":"donna","say":"What, what do you mean?"}
@@ -330,4 +350,4 @@
 {"who":"gym-instructor","say":"No, guys, no. We're just cooling down..."}
 {"who":"dwight","say":["If they catch us, they will rape us. Go for the cliff. And three, two, one... jump! No! ",{"act":"points to those around him"}," You're dead, you're dead, you're dead. Good jump. You're barely alive. Okay, now nice cooldown. Check your pulse rate."]}
 {"scene":43}
-{"who":"none","say":"In memory of Larry Einhorn."}
+{"act":"Title card: \"In memory of Larry Einhorn.\""}

@@ -1,19 +1,19 @@
 {"scene":1}
-{"who":"dwight","say":"This year I decided to really get into the spirit of Halloween."}
+{"who":"dwight","mode":"talking-head","say":"This year I decided to really get into the spirit of Halloween."}
 {"scene":2}
 {"who":"erin","say":[{"act":"screaming upon seeing pumpkin-headed Dwight"}]}
-{"who":"dwight","say":[{"act":"screaming then laughing"}," It may have been the costliest decision I've ever made."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"screaming then laughing"}," It may have been the costliest decision I've ever made."]}
 {"scene":3}
 {"who":"dwight","say":"My greased up head went into the pumpkin no problem, but ..."}
 {"who":"jim","say":"It won't budge."}
 {"who":"dwight","say":"I can't get it out. Try again!"}
 {"scene":4}
-{"who":"dwight","say":"I mean, I could try destroying the pumpkin..."}
+{"who":"dwight","mode":"talking-head","say":"I mean, I could try destroying the pumpkin..."}
 {"who":"dwight","say":[{"act":"as Jim approaches with a knife"}," Jim, no. No. No! No!"]}
 {"scene":5}
-{"who":"dwight","say":"But as Jim and I discovered...  No! ... any blow to the pumpkin itself could prove fatal to me."}
+{"who":"dwight","mode":"talking-head","say":"But as Jim and I discovered... No! ... any blow to the pumpkin itself could prove fatal to me."}
 {"scene":6}
-{"who":"dwight","say":"At first I drove myself crazy thinking about the things I should have done differently. I never should have played that joke on Erin. I never should have hollowed out this damn pumpkin in the first place. Then I realized that I was being silly. I mean the pumpkin should rot off of my head in a month or two. Right?"}
+{"who":"dwight","mode":"talking-head","say":"At first I drove myself crazy thinking about the things I should have done differently. I never should have played that joke on Erin. I never should have hollowed out this damn pumpkin in the first place. Then I realized that I was being silly. I mean the pumpkin should rot off of my head in a month or two. Right?"}
 {"scene":7}
 {"who":"erin","say":"Hey guys."}
 {"who":"pam","say":"Hey."}
@@ -53,7 +53,7 @@
 {"who":"meredith","say":"Where you boys stayin? How does it work in the rooms? Do you get a privacy partition?"}
 {"who":"andy","say":"No. Nope. Nope nope nope. Stay away."}
 {"scene":10}
-{"who":"andy","say":"You know what I just realized? They might actually call me up to solo on George Michael's Faith. That was one of my signature songs. Oh, man. That would be insane. I'm so not prepared."}
+{"who":"andy","mode":"talking-head","say":"You know what I just realized? They might actually call me up to solo on George Michael's Faith. That was one of my signature songs. Oh, man. That would be insane. I'm so not prepared."}
 {"scene":11}
 {"who":"jim","say":"Are you sure you're okay with me putting in this much money."}
 {"who":"pam","say":"Yeah. I mean, listen if we're gonna do this thing, we should do it right."}
@@ -71,7 +71,7 @@
 {"who":"erin","say":"Stop it stop it stop it stop it!"}
 {"who":"dwight","say":[{"act":"picking up spilled candy"}," Hello little pill. What do you do?"]}
 {"scene":12}
-{"who":"dwight","say":"Dumatril is licensed to treat anxiety symptoms, such as panic attacks, excessive worrying, and fear. Translation: There's a madman in our midst."}
+{"who":"dwight","mode":"talking-head","say":"Dumatril is licensed to treat anxiety symptoms, such as panic attacks, excessive worrying, and fear. Translation: There's a madman in our midst."}
 {"scene":13}
 {"who":"pam","say":"Okay I give up. What are you?"}
 {"who":"nellie","say":"I'm sexy Toby."}
@@ -87,7 +87,7 @@
 {"who":"dwight","say":"Why are you trying so hard to bury this thing, huh? What's going on Nellie? Talk to me."}
 {"who":"nellie","say":"Hm?"}
 {"scene":14}
-{"who":"nellie","say":"It's my pill. I have an anxiety issue and I'm not ashamed of that, But I'm not loving the idea of Dwight having that information. I once saw him yell at Phyllis for sneezing wrong."}
+{"who":"nellie","mode":"talking-head","say":"It's my pill. I have an anxiety issue and I'm not ashamed of that, But I'm not loving the idea of Dwight having that information. I once saw him yell at Phyllis for sneezing wrong."}
 {"scene":15}
 {"who":"nellie","say":"Yeah, you're right. This man needs to be apprehended."}
 {"who":"dwight","say":"I'll get my apprehension kit."}
@@ -95,12 +95,12 @@
 {"who":"andy","say":"Ruh duh duh da dudes! What's up?"}
 {"who":"here-comes-treble","say":[{"act":"mumbled responses"}]}
 {"scene":17}
-{"who":"andy","say":"I know that it's pathetic to re-live your college years, but cut me some slack, Okay? Because I was a freaking rock star in college. When I joined Here Comes Treble, that's when I became somebody. When I got the nickname \"Boner Champ,\" that is when I became me."}
+{"who":"andy","mode":"talking-head","say":"I know that it's pathetic to re-live your college years, but cut me some slack, Okay? Because I was a freaking rock star in college. When I joined Here Comes Treble, that's when I became somebody. When I got the nickname \"Boner Champ,\" that is when I became me."}
 {"scene":18}
 {"who":"andy","say":"You didn't come here to sit in a room, right? You came here for some intergenerational bro time. Well, now's your chance! I'm here. You got Qs; I got As."}
 {"who":"hct-member","say":"Did you say you've got AIDS?"}
 {"who":"andy","say":"No, I don't have AIDS. That's not what I said. Next question."}
-{"who":"none","say":[{"act":"awkward silence"}]}
+{"act":"awkward silence"}
 {"who":"andy","say":["You don't have any- Any questions about the old days? ",{"act":"clears throat"}," You at least want to know why they call me Boner Champ?"]}
 {"who":"hct-member","say":"I thought Broccoli Rob was the Boner Champ."}
 {"who":"andy","say":"I'm sorry, what?"}
@@ -110,7 +110,7 @@
 {"who":"pete","say":"I didn't realize that everybody here dresses up every year."}
 {"who":"creed","say":"Me neither."}
 {"scene":20}
-{"who":"creed","say":"It's Halloween. That is really, really good timing."}
+{"who":"creed","mode":"talking-head","say":"It's Halloween. That is really, really good timing."}
 {"scene":21}
 {"who":"andy","say":"I was just talking to some of the actives, and they think that you're Boner Champ."}
 {"who":"broccoli-rob","say":[{"act":"on computer monitor"}," I'm so sorry! I don't know how that could have happened."]}
@@ -237,7 +237,7 @@
 {"who":"pam","say":"Jim, that was most of our savings."}
 {"who":"here-comes-treble","say":[{"act":"still singing"}]}
 {"who":"clark","say":"Wait! Wait. Hold on. Where's the band? 'Cause there's just no way you guys are making this magic with just your mouths."}
-{"who":"creed","say":"Yeah.  That's what she said."}
+{"who":"creed","say":"Yeah. That's what she said."}
 {"scene":30}
 {"who":"clark","say":"What, am I overdoing it? No. No."}
 {"scene":31}
@@ -271,7 +271,7 @@
 {"who":"hct-member","say":"I thought you were Adam Lambert."}
 {"who":"andy","say":"Wha...?"}
 {"scene":33}
-{"who":"erin","say":"The more I hear about all this a capella drama, the more I think it's kind of pathetic. But when you're with someone, you put up with the stuff that makes you lose respect for them, and that is love."}
+{"who":"erin","mode":"talking-head","say":"The more I hear about all this a capella drama, the more I think it's kind of pathetic. But when you're with someone, you put up with the stuff that makes you lose respect for them, and that is love."}
 {"scene":34}
 {"who":"erin","say":"Are you okay?"}
 {"who":"broccoli-rob","say":[{"act":"on screen"}," He's still mad."]}
@@ -286,7 +286,7 @@
 {"who":"andy","say":"I knew you would go there, you son of a bitch!"}
 {"who":"broccoli-rob","say":"He said, and I quote, 'Hey Rob, nice pipes'. That happened!"}
 {"who":"andy","say":"OK, fine, yeah. that's one guy's opinion!"}
-{"who":"broccoli-rob","say":"That's real.  'That'll never change!"}
+{"who":"broccoli-rob","say":"That's real. 'That'll never change!"}
 {"who":"erin","say":"Okay!"}
 {"who":"andy","say":"Doesn't mean you're the best singer ever. Dick."}
 {"scene":35}
@@ -302,7 +302,7 @@
 {"who":"jim","say":"Because it is Halloween. So if you're going to sing a concert, it's a good idea to throw that one in."}
 {"who":"pam","say":"Yeah, yeah, no, no. It's a good idea to brush your teeth. But you have to um, feed your children. Send them to school. You know, all things you can't do if you just keep singing 'Monster Mash.'"}
 {"scene":36}
-{"who":"kevin","say":"It turns out, that Pam? Really, really hates 'Monster Mash.' I mean like, never bring that song up in front of her. Even though Jim was making great points, like, in favor of the song, Pam was like, No! Hate it! Stupid!"}
+{"who":"kevin","mode":"talking-head","say":"It turns out, that Pam? Really, really hates 'Monster Mash.' I mean like, never bring that song up in front of her. Even though Jim was making great points, like, in favor of the song, Pam was like, No! Hate it! Stupid!"}
 {"scene":37}
 {"who":"andy","say":"This is all so silly right? What am I gonna do? Move back to Cornell?"}
 {"who":"erin","manner":"laughing","say":"Yeah."}
@@ -327,7 +327,7 @@
 {"who":"nellie","say":"The real Mose."}
 {"who":"dwight","say":"He says Thank you."}
 {"scene":39}
-{"who":"andy","manner":"on phone","say":["Mom, I had this really charitable idea to set up this scholarship for a capella kids at Cornell and just need to wire some money over there. ",{"act":"pause"}," What?"]}
-{"who":"none","say":[{"act":"HTC singing Cornell Alma Mater"}]}
+{"who":"andy","manner":"on the phone","say":["Mom, I had this really charitable idea to set up this scholarship for a capella kids at Cornell and just need to wire some money over there. ",{"act":"pause"}," What?"]}
+{"act":"HTC singing Cornell Alma Mater"}
 {"who":"erin","say":"What's wrong?"}
 {"who":"andy","say":"My parents are broke."}

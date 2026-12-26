@@ -2,7 +2,7 @@
 {"who":"jim","say":[{"act":"entering office"}," Hey. So, we saw a new billboard."]}
 {"who":"andy","say":"Yeah? Pretty cool, huh?"}
 {"scene":2}
-{"who":"andy","say":"What better way to announce our new slightly lower prices than with an ad campaign? And what better face for an ad campaign than our new regional manager?"}
+{"who":"andy","mode":"talking-head","say":"What better way to announce our new slightly lower prices than with an ad campaign? And what better face for an ad campaign than our new regional manager?"}
 {"scene":3}
 {"who":"andy","say":"How'd it look?"}
 {"who":"jim","say":"You've seen it, right?"}
@@ -10,7 +10,7 @@
 {"who":"pam","say":"Andy, somebody defaced it."}
 {"who":"andy","say":["What? ",{"act":"Stanley enters office laughing"}," Morning, Stanley."]}
 {"scene":4}
-{"who":"jim","say":"There's this thing that people tend to do with billboards. How do I put this? If there's an opportunity for a graffiti artist to work in a... phallic shape, interacting with the artwork, it'll happen, and Andy gave them that opportunity."}
+{"who":"jim","mode":"talking-head","say":"There's this thing that people tend to do with billboards. How do I put this? If there's an opportunity for a graffiti artist to work in a... phallic shape, interacting with the artwork, it'll happen, and Andy gave them that opportunity."}
 {"scene":5}
 {"who":"andy","say":"Erin, how long did we order those billboards for?"}
 {"who":"erin","say":"Six months."}
@@ -58,7 +58,7 @@
 {"who":"andy","say":["Yeah, of course. Ye... I mean, uh, yeah, I think he did. ",{"act":"groans from the group"}]}
 {"who":"phyllis","say":"Why didn't you just say this was to impress Robert California?"}
 {"scene":9}
-{"who":"gabe","say":"I cannot believe that Andy is throwing a party like this just to impress the CEO. Classic Gabe move. Hey Andy, how about you don't steal my business strategies, and I won't dress like my life is just one long brunch?"}
+{"who":"gabe","mode":"talking-head","say":"I cannot believe that Andy is throwing a party like this just to impress the CEO. Classic Gabe move. Hey Andy, how about you don't steal my business strategies, and I won't dress like my life is just one long brunch?"}
 {"scene":10}
 {"who":"andy","say":"See you all there at 3 p.m., Connecticut Casual, remember your manners, and have a wonderful time."}
 {"who":"dwight","say":"And please refer to the map, stay off of the web. Thank you."}
@@ -68,13 +68,13 @@
 {"who":"jim","say":"Ah. Why do you keep reading that garden party book? I mean, how hard are finger sandwiches and tea?"}
 {"who":"dwight","say":"There's so much more to it than that."}
 {"scene":12}
-{"who":"dwight","say":["I've been wanting Schrute Farms to break into the high-end event hosting industry for some time, and this party is a great opportunity. Plus, I've got a secret weapon. ",{"act":"holds up book, Throwing A Garden Party by James Trickington"}," Only one copy in the world and some sucker on the internet sold it to me for two dollars. ",{"act":"laughs"}]}
+{"who":"dwight","mode":"talking-head","say":["I've been wanting Schrute Farms to break into the high-end event hosting industry for some time, and this party is a great opportunity. Plus, I've got a secret weapon. ",{"act":"holds up book, Throwing A Garden Party by James Trickington"}," Only one copy in the world and some sucker on the internet sold it to me for two dollars. ",{"act":"laughs"}]}
 {"scene":13}
-{"who":"jim","say":["I'm actually really disappointed in how poorly my book is doing. ",{"act":"holds up same book"}," I've only sold one copy."]}
+{"who":"jim","mode":"talking-head","say":["I'm actually really disappointed in how poorly my book is doing. ",{"act":"holds up same book"}," I've only sold one copy."]}
 {"scene":14}
 {"who":"angela","say":"Is there anything you wish you had done differently to avoid cankles?"}
 {"who":"pam","say":"Nope."}
-{"who":"angela","say":"I've already gone up another cup size.  The senator is grossed out. When do you start feeling it kick?"}
+{"who":"angela","say":"I've already gone up another cup size. The senator is grossed out. When do you start feeling it kick?"}
 {"who":"pam","say":"Cece was around 22 weeks, but Phillip was much earlier."}
 {"who":"angela","say":"Phillip?"}
 {"who":"pam","say":"Oh, oh my gosh. Yes, but don't, don't say anything, okay? It's after my grandfather."}
@@ -127,7 +127,7 @@
 {"who":"andy","say":"This branch, I'm the regional manager."}
 {"who":"walter","say":"Yes, that makes more sense. Are you all regional managers?"}
 {"scene":22}
-{"who":"andy","say":"Did I throw this party to impress my parents? That's crazy. Now, if they wanted a garden party, they could throw one themselves, which, as a matter of fact, they did, last week. They threw one for my baby brother who is totally amazing, but I couldn't care less."}
+{"who":"andy","mode":"talking-head","say":"Did I throw this party to impress my parents? That's crazy. Now, if they wanted a garden party, they could throw one themselves, which, as a matter of fact, they did, last week. They threw one for my baby brother who is totally amazing, but I couldn't care less."}
 {"scene":23}
 {"who":"andy","say":"Can I introduce you around now?"}
 {"who":"walter","say":"Uh, yeah, we don't have too long, we have theater tickets."}
@@ -174,19 +174,19 @@
 {"who":"walter","say":"We really should be leaving."}
 {"who":"andy","say":"Yeah, um, it would be weird if the boss man didn't make a toast, so, hang on. Everybody, I just want to take this opportunity to thank you all for coming, and to raise a glass to my amazing staff."}
 {"scene":32}
-{"who":"andy","say":"Toasts are great. I mean, you toast somebody, they toast you back. It just goes round and round. That's my favorite part about toasts, the reciprocity."}
+{"who":"andy","mode":"talking-head","say":"Toasts are great. I mean, you toast somebody, they toast you back. It just goes round and round. That's my favorite part about toasts, the reciprocity."}
 {"scene":33}
 {"who":"andy","say":"Let's hear from you guys, who do you want to toast?"}
 {"who":"darryl","say":["Yeah, I'll say something. I think we should be acknowledging our boss, because none of us would be here without him. Robert California! ",{"act":"everyone toasts"}]}
 {"scene":34}
-{"who":"gabe","say":"I can't believe I didn't think of toasting Robert. Get in the game, Gabriel! Why are you talking to Stanley's mistress?"}
+{"who":"gabe","mode":"talking-head","say":"I can't believe I didn't think of toasting Robert. Get in the game, Gabriel! Why are you talking to Stanley's mistress?"}
 {"scene":35}
 {"who":"angela","say":"I would like to toast someone who isn't here but who will be in just four short months. Welcome to the world, Phillip Lipton!"}
 {"who":"pam","say":"I also would like to toast Phillip Halpert, who is due even sooner. May he be a good namesake to my grandfather who I promised as a child long before tonight that I would one day name my son after him. To Phillip Halpert!"}
 {"scene":36}
-{"who":"angela","say":"She just always has to copy anything I do! It's the Ford Taurus situation all over again!"}
+{"who":"angela","mode":"talking-head","say":"She just always has to copy anything I do! It's the Ford Taurus situation all over again!"}
 {"scene":37}
-{"who":"ryan","say":"I'd like to make a toast to the troops.  All the troops.  Both sides."}
+{"who":"ryan","say":"I'd like to make a toast to the troops. All the troops. Both sides."}
 {"who":"erin","say":"I think we should toast..."}
 {"scene":38}
 {"who":"dwight","say":"Ladies and gentlemen! The last supper."}
@@ -198,7 +198,7 @@
 {"who":"andy","say":"You can't triple toast somebody! At least not until we get everyone once."}
 {"who":"robert","say":"I'll say a few words if that's alright with you, Andy."}
 {"who":"andy","say":"Yeah, yeah."}
-{"who":"robert","say":"You people say I led you, but it wasn't me. You want to toast the man who led you to success, but the boss is irrelevant. Andy and I, we produce nothing. We do nothing. We sit in our offices and demand, I want this and that right now, like petulant children. You know, the difference between a crying baby and a manager, one day the baby will grow up. But, without you, Andy and I would be sitting in our dirty diapers, waiting for someone to change us, wipe us.  I should be toasting you, thanking you, for allowing me to have the easiest job in the universe. Cheers."}
+{"who":"robert","say":"You people say I led you, but it wasn't me. You want to toast the man who led you to success, but the boss is irrelevant. Andy and I, we produce nothing. We do nothing. We sit in our offices and demand, I want this and that right now, like petulant children. You know, the difference between a crying baby and a manager, one day the baby will grow up. But, without you, Andy and I would be sitting in our dirty diapers, waiting for someone to change us, wipe us. I should be toasting you, thanking you, for allowing me to have the easiest job in the universe. Cheers."}
 {"who":"gabe","say":"To Robert California, from the moment you entered our building and our hearts, you..."}
 {"who":"andy","say":"Some of you know that we have an internet star in our midst. Mr. Walter Baynes Bernard Sr., please report to the stage!"}
 {"who":"walter","say":"I'm eating, Andy."}
@@ -288,25 +288,25 @@
 {"who":"dwight","say":"MIS... MI... What are you doing?"}
 {"who":"jim","say":"Hey, I have a question. Who do you think is really the best salesman in this office?"}
 {"who":"dwight","say":"That's a stupid question, obviously mISTER JAMES HALPERT!"}
-{"scene":50}
+{"scene":50,"deleted":1}
 {"who":"oscar","say":"I cannot believe how condescending Andy's being."}
 {"who":"darryl","say":"He gets condescending when he's nervous. Or when he's excited or sleepy. Not an easy person to be friends with."}
 {"who":"meredith","say":"Well I just hate being treated like some bum with no class. I'm a lady. I'm a mother. I'm a former boxer!"}
 {"who":"andy","say":"Hey guys, getting psyched for the party? Ryan? Can I count on you to wear an understated satirical outfit?"}
 {"who":"ryan","say":"Can't wait. A folk colonialist gathering when unemployment's at 9%. I wouldn't miss it for the world."}
 {"who":"andy","say":"Awesome."}
-{"scene":51}
+{"scene":51,"deleted":1}
 {"who":"dwight","say":"Erin....the receptionist!"}
 {"who":"andy","say":"Oh, oh, oh, Kevin. I am reminded of a lame but useful saying I learned as a kid. What is the difference between Hors d'oeuvres and the animals on Noah's ark?"}
 {"who":"kevin","say":"What?"}
 {"who":"andy","say":"With Hors d'oeuvres we only take one at a time."}
 {"who":"kevin","say":"Oh, OK. What's the difference between a vacuum cleaner and a blonde?"}
-{"scene":52}
+{"scene":52,"deleted":1}
 {"who":"jim","say":"Chapter seven: The host should always present something spectacular to draw the eye of his guests."}
 {"who":"dwight","say":"When all this is over, I'd like to actually go to one of Trickington's parties, they sound like a blast."}
-{"scene":53}
+{"scene":53,"deleted":1}
 {"who":"dwight","say":["Ladies and Gentlemen! I present to you...the Alamo! ",{"act":"reveals lump of ice"}]}
-{"scene":54}
+{"scene":54,"deleted":1}
 {"who":"angela","say":"Little Cici asleep?"}
 {"who":"pam","say":"Yeah, she just went down."}
 {"who":"angela","say":"Such a precious little angel."}
@@ -318,5 +318,5 @@
 {"who":"angela","say":"You know what? It could go either way. My doctor said my hips are so dainty that I'll most definitely have a C-section, so I could go early."}
 {"who":"pam","say":"You think your doctor's going to give you a C-section at six months?"}
 {"who":"angela","say":"Yeah! If I request it he will. And that is that."}
-{"scene":55}
-{"who":"andy","say":"My parents are used to a certain type of class. The people that I work with are a different type of class. One is not better than the other, it's just that maybe one's a little higher than the other?"}
+{"scene":55,"deleted":1}
+{"who":"andy","mode":"talking-head","say":"My parents are used to a certain type of class. The people that I work with are a different type of class. One is not better than the other, it's just that maybe one's a little higher than the other?"}

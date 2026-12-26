@@ -2,7 +2,7 @@
 {"who":"pam","say":"Dunder Mifflin, this is Pam. Sure, can I ask who's calling? Just a second."}
 {"who":"jim","say":"Jim Halpert. What? How did you get this number? Stalker."}
 {"scene":2}
-{"who":"pam","say":"Katy and Jim met in the office. And now I guess they're like going out, or dating, or something. And, uh... I don't know! You know? They're just... She calls him, and they... You know, I'm sorry. I feel like I'm talking really loud. Am I talking really loud?"}
+{"who":"pam","mode":"talking-head","say":"Katy and Jim met in the office. And now I guess they're like going out, or dating, or something. And, uh... I don't know! You know? They're just... She calls him, and they... You know, I'm sorry. I feel like I'm talking really loud. Am I talking really loud?"}
 {"scene":3}
 {"who":"jim","say":"So we're still on for lunch? You're meeting me here? Okay. Great. Bye."}
 {"who":"pam","to":"jim","say":"Hey! You can just give her your extension."}
@@ -12,7 +12,7 @@
 {"who":"ryan","say":"The temp agency wants to know what you think."}
 {"who":"michael","say":["Shall we? Let us proceed. First up, proficiency in necessary skills. Aaaaeeexcellent! ",{"act":"laughs"}]}
 {"scene":5}
-{"who":"dwight","say":"Michael's in there right now evaluating the temp. He hasn't evaluated me in years."}
+{"who":"dwight","mode":"talking-head","say":"Michael's in there right now evaluating the temp. He hasn't evaluated me in years."}
 {"scene":6}
 {"who":"michael","say":"Five years from now, what do you want to do? Where do you want to be?"}
 {"who":"ryan","say":"Ah, well, I'm interested in business."}
@@ -20,17 +20,19 @@
 {"who":"ryan","say":"Uh, no, actually, uh, what I want is to own my own company."}
 {"who":"michael","say":"That is ridiculous."}
 {"scene":7}
-{"who":"michael","say":"Ryan's about to attend the Michael Scott School of Business. I'm like Mr. Miyagi and Yoda rolled into one."}
+{"who":"michael","mode":"talking-head","say":"Ryan's about to attend the Michael Scott School of Business. I'm like Mr. Miyagi and Yoda rolled into one."}
 {"scene":8}
 {"who":"michael","say":[{"act":"speaks in a Yoda voice"}," Much advice you seek. ",{"act":"regular voice"}," Do you know who that is?"]}
 {"who":"ryan","say":"Fozzie bear?"}
 {"who":"michael","say":"Mmm... No. That was Yoda."}
 {"scene":9}
-{"who":"michael","say":"There are ten rules of business that you need to learn.  Number one:"}
+{"who":"michael","say":"There are ten rules of business that you need to learn. Number one: You need to play to win. But... you also have to win to play."}
+{"who":"ryan","say":"Got it."}
+{"who":"michael","say":"And I will give you the rest of the ten at lunch."}
 {"scene":10}
 {"who":"michael","say":[{"act":"to Ryan"}," ",{"act":"makes clicking noises like shooting a gun"}," Hey!"]}
 {"scene":11}
-{"who":"dwight","say":"Michael and I have a very special connection. He's like Batman, I'm like Robin. He's like the Lone Ranger, and I'm like Tonto. And it's not like there was the Lone Ranger, and Tonto, and Bonto."}
+{"who":"dwight","mode":"talking-head","say":"Michael and I have a very special connection. He's like Batman, I'm like Robin. He's like the Lone Ranger, and I'm like Tonto. And it's not like there was the Lone Ranger, and Tonto, and Bonto."}
 {"scene":12}
 {"who":"oscar","say":[{"act":"in background, on phone"}," But it says no late fee... ."]}
 {"who":"dwight","say":[{"act":"alarm sounds"}," People!"]}
@@ -67,7 +69,7 @@
 {"who":"kelly","say":"Let go of me!"}
 {"who":"dwight","say":"Breathe through your nose. Remove your stockings. Okay? They'll melt right into your flesh! Stay below the smoke line. Let's go! Clear out, stat! STAT MEANS NOW!"}
 {"scene":14}
-{"who":"michael","say":"Yes, I was the first one out. And, yes, I've heard women and children first. But, we do not employ children. We are not a sweat shop. Thankfully. And, uh, women are equal in the workplace by law. So, I let them out first, I have a lawsuit on my hands."}
+{"who":"michael","mode":"talking-head","say":"Yes, I was the first one out. And, yes, I've heard women and children first. But, we do not employ children. We are not a sweat shop. Thankfully. And, uh, women are equal in the workplace by law. So, I let them out first, I have a lawsuit on my hands."}
 {"scene":15}
 {"who":"michael","say":"Another rule of business is being able to adapt to different situations."}
 {"who":"ryan","say":"Yeah."}
@@ -90,12 +92,12 @@
 {"scene":19}
 {"who":"ryan","say":"...I don't."}
 {"who":"dwight","say":"Oh, you know what else? I thought of a nickname for the three of us. Three Musketeers."}
-{"who":"michael","say":"Um, yeah.  Okay. That... No, no, no. I got one. I got one. The Three Stooges."}
+{"who":"michael","say":"Um, yeah. Okay. That... No, no, no. I got one. I got one. The Three Stooges."}
 {"who":"dwight","say":"That's funny, too. But if we're the Three Musketeers..."}
 {"scene":20}
-{"who":"ryan","say":"I don't want to be like \"a guy\" here. You know? Like, Stanley is the \"crossword puzzle guy\". And Angela has cats. I don't want to have a thing... here. You know, I don't want to be the \"something guy\"."}
+{"who":"ryan","mode":"talking-head","say":"I don't want to be like \"a guy\" here. You know? Like, Stanley is the \"crossword puzzle guy\". And Angela has cats. I don't want to have a thing... here. You know, I don't want to be the \"something guy\"."}
 {"scene":21}
-{"who":"jim","say":"Okay, you know what?  I am going to be, uh, setting the agenda here. Okay? Can everybody gather up, please? Important announcement. Very important announcement. I think this is a perfect opportunity for all of us to participate in some really intense, psychologically revealing conversations. So we're going to be playing Desert Island, umm, Who Would You Do?"}
+{"who":"jim","say":"Okay, you know what? I am going to be, uh, setting the agenda here. Okay? Can everybody gather up, please? Important announcement. Very important announcement. I think this is a perfect opportunity for all of us to participate in some really intense, psychologically revealing conversations. So we're going to be playing Desert Island, umm, Who Would You Do?"}
 {"who":"stanley","say":"Ooh."}
 {"who":"jim","say":"And, um..."}
 {"who":"pam","say":"...Would You Rather?"}
@@ -114,14 +116,20 @@
 {"who":"angela","say":"The DaVinci Code!"}
 {"who":"jim","say":"Nice."}
 {"who":"angela","say":"I would take The DaVinci Code... so I could burn The DaVinci Code."}
-{"who":"dwight","say":"Okay. Great, that's going to keep you warm for like 7 seconds. Question:"}
+{"who":"dwight","say":"Okay. Great, that's going to keep you warm for like 7 seconds. Question: is there fire wood on the island?"}
+{"who":"jim","say":"I guess."}
+{"who":"dwight","say":"Then I would bring an axe, no books."}
+{"who":"jim","say":"Uh, it has to be a book, Dwight."}
+{"who":"dwight","say":"Fine. Physician's Desk Reference."}
+{"who":"jim","say":"Nice. Smart."}
+{"who":"dwight","say":"...hollowed out, inside: waterproof matches, iodine tablets, beet seeds, protein bars, NASA blanket, and, in case I get bored, Harry Potter and Sorcerer's Stone. No, Harry Potter and the Prisoner of Azkaban. Question: did my shoes come off in the plane crash?"}
 {"scene":24}
 {"who":"michael","say":"Rule number four. In business, image is everything - Andre Agassi. This car is an investment. Right? If I have to take out a client or I'm seen around Scranton in it. I love it. I love this car. Do you like it?"}
 {"who":"ryan","say":"Yeah."}
 {"scene":25}
 {"who":"jim","say":"Okay. Thought people read more books."}
 {"scene":26}
-{"who":"jim","say":"DVDs! Five movies. What would you bring to the island?  Yes! Meredith?"}
+{"who":"jim","say":"DVDs! Five movies. What would you bring to the island? Yes! Meredith?"}
 {"who":"meredith","say":"Legends of the Fall, My Big Fat Greek Wedding, Legally Blond, Bridges of Madison County..."}
 {"scene":27}
 {"who":"jim","say":"Wow."}
@@ -140,7 +148,7 @@
 {"who":"michael","say":"Wow, some pretty big books back there, huh?"}
 {"who":"ryan","to":"dwight","say":"Don't..."}
 {"who":"dwight","say":"Good shocks."}
-{"who":"michael","say":"Hello, Mr. Egghead! Woop!  So... oh, Stanley Kaplan! I know him. 'M' is for Murder, 'P' is for..."}
+{"who":"michael","say":"Hello, Mr. Egghead! Woop! So... oh, Stanley Kaplan! I know him. 'M' is for Murder, 'P' is for..."}
 {"who":"ryan","say":"That's actually a test prep book."}
 {"who":"michael","say":"...for Phone. What?"}
 {"who":"ryan","say":"That's a test prep for business school."}
@@ -160,7 +168,7 @@
 {"who":"ryan","say":"All right, um... Why have people been rethinking the Microsoft model in the past few years?"}
 {"who":"michael","say":"Uh..."}
 {"scene":30}
-{"who":"michael","say":"When I was Ryan's age, I worked in a fast food restaurant, to save up money for school. And then I spe... lost it in a pyramid scheme. But I learned more about business, right then and there, than business school would ever teach me, or Ryan would ever teach me."}
+{"who":"michael","mode":"talking-head","say":"When I was Ryan's age, I worked in a fast food restaurant, to save up money for school. And then I spe... lost it in a pyramid scheme. But I learned more about business, right then and there, than business school would ever teach me, or Ryan would ever teach me."}
 {"scene":31}
 {"who":"ryan","say":"Is it cheaper to sign a new customer? Or to keep an existing customer?"}
 {"who":"dwight","say":"Keep an existing..."}
@@ -180,7 +188,7 @@
 {"who":"michael","say":"Stop. Dwight. You know what? You're acting like a dork. Would you cool it? Please. Okay. Hey! He's not your five year old brother, Dwight. He's a valued member of this company... and you know what? He knows more about business than you ever will."}
 {"who":"dwight","say":"Stupid!"}
 {"scene":32}
-{"who":"michael","say":"I did not go to business school. You know who else didn't go to business school? LeBron James, Tracy McGrady, Kobe Bryant. They went right from high school to the NBA. So... so it's not the same thing. At all."}
+{"who":"michael","mode":"talking-head","say":"I did not go to business school. You know who else didn't go to business school? LeBron James, Tracy McGrady, Kobe Bryant. They went right from high school to the NBA. So... so it's not the same thing. At all."}
 {"scene":33}
 {"who":"michael","say":"Look at this stuff. Market fragments. What is that supposed to be?"}
 {"who":"ryan","say":"It's a way of looking at consumers as subsets of a larger client base."}
@@ -251,7 +259,7 @@
 {"who":"stanley","say":"Come on people, you know the rules of the game now."}
 {"who":"michael","say":"Oh, hey. Game, what game are we playing here?"}
 {"who":"stanley","say":"Okay. It's called Who Would You Do?"}
-{"who":"michael","say":"Oh, I play this at home all the time while I'm falling asleep. What, uh... . Where are we? Where are we here?  Mmm.. Roy? Roy? Who would you do, Roy?"}
+{"who":"michael","say":"Oh, I play this at home all the time while I'm falling asleep. What, uh... . Where are we? Where are we here? Mmm.. Roy? Roy? Who would you do, Roy?"}
 {"who":"roy","say":"Uh... Oh, I got it! Uh, what's the name of that, uh, tight ass, uh, Christian, uh, chick. The, uh, the blond?"}
 {"who":"angela","say":"My name is Angela."}
 {"who":"roy","say":"Hey, Angela! Roy. Nice to meet you."}
@@ -260,7 +268,7 @@
 {"who":"michael","say":"Well, I would definitely have sex with Ryan. 'Cause he is going to own his own business."}
 {"who":"roy","say":"You're all gay."}
 {"who":"michael","say":"Who's, uh... Who's next? Who we got? Whooo..."}
-{"who":"ryan","say":[{"act":"answers phone"}," Hey, no, I can talk, I can talk, I can talk...  this is great timing."]}
+{"who":"ryan","say":[{"act":"answers phone"}," Hey, no, I can talk, I can talk, I can talk... this is great timing."]}
 {"who":"michael","say":"Wish I had my cell phone, but I left it inside. So..."}
 {"who":"dwight","say":"Would that make you happy?"}
 {"who":"michael","say":"What's that?"}
@@ -270,7 +278,7 @@
 {"who":"michael","say":"Dwight. Hey!"}
 {"who":"angela","say":"You can't go in yet!"}
 {"who":"michael","say":"Dwight, don't! He is an idiot. The man is an idiot, ladies and gentlemen."}
-{"who":"kevin","say":"What if he dies in the fire?  And that's the last thing you ever said to him."}
+{"who":"kevin","say":"What if he dies in the fire? And that's the last thing you ever said to him."}
 {"who":"michael","say":"I didn't say it to him. I said it about him."}
 {"scene":39}
 {"who":"meredith","say":"...Jim."}
@@ -306,14 +314,14 @@
 {"who":"dwight","say":"You failed?"}
 {"who":"ryan","say":"I am so sorry."}
 {"scene":41}
-{"who":"michael","say":"Hey! I know what'll impress everybody, I'll start a fire. Oh, man. Bad idea. Bad idea jeans."}
+{"who":"michael","mode":"talking-head","say":"Hey! I know what'll impress everybody, I'll start a fire. Oh, man. Bad idea. Bad idea jeans."}
 {"scene":42}
 {"who":"dwight","say":["I have a song. Attention, everyone! That I want to sing. That I wrote especially for this occasion when I was up there among the flames. Ready? ",{"act":"sings to Billy Joel's \"We Didn't Start the Fire\""}," Ryan started the fire! It was always burning since the world's been turning!"]}
 {"who":["dwight","michael"],"as":"{dwight} and {michael}","manner":"singing","say":"Ryan started the fire! It was always burning--"}
 {"who":"dwight","say":"Everybody!"}
 {"who":"michael","manner":"singing","say":"...since the world was turning."}
 {"scene":43}
-{"who":"ryan","say":"I can't believe I started the fire."}
+{"who":"ryan","mode":"talking-head","say":"I can't believe I started the fire."}
 {"scene":44}
 {"who":["dwight","michael"],"as":"{dwight} and {michael}","say":[{"act":"sing gibberish to \"We Didn't Start the Fire\""}]}
 {"who":"dwight","manner":"singing","say":"... Marilyn Monroe!"}
@@ -334,7 +342,7 @@
 {"who":"jim","say":["Oh! Right! Right, right, right, come-ah on, on, on. ",{"act":"to everyone"}," Ladies and gentlemen! Gather around! We have one more participant. Come on, be polite. Be polite. ",{"act":"to Katy"}," Desert Island. Five movies. Go."]}
 {"who":"katy","say":"Okay, um, first, Legally Blond."}
 {"scene":46}
-{"who":"pam","say":"I forgot what a super, nice girl Katy is. And just... good for Jim! They are so cute together. And, um, what an adorable car."}
+{"who":"pam","mode":"talking-head","say":"I forgot what a super, nice girl Katy is. And just... good for Jim! They are so cute together. And, um, what an adorable car."}
 {"scene":47}
 {"who":"jim","say":"Okay, I think the game's over... People are like leaving. There was a bigger crowd last time. Do you just want to go to lunch?"}
 {"who":"katy","say":"Okay."}
@@ -355,22 +363,34 @@
 {"who":"ryan","say":"I'm really sorry, Dwight."}
 {"who":"dwight","say":"The fire guy! The fire guy!"}
 {"scene":50}
-{"who":"dwight","manner":"sings","say":"Joe McCarthy, Richard Nixon, Studebaker, television, North Korea, South Korea, Marilyn Monroe, Ryan started the fire!"}
+{"who":"dwight","manner":"singing","say":"Joe McCarthy, Richard Nixon, Studebaker, television, North Korea, South Korea, Marilyn Monroe, Ryan started the fire!"}
 {"scene":51}
-{"who":"michael","say":"Okay. Rule five - safety first,  i.e. don't burn the building down. Okay? That should be a no brainer."}
+{"who":"michael","mode":"talking-head","say":"Okay. Rule five - safety first, i.e. don't burn the building down. Okay? That should be a no brainer."}
 {"scene":52}
-{"who":"michael","say":"Oh... look! Ryan is book smart. And I am street smart. And book smart."}
+{"who":"michael","mode":"talking-head","say":"Oh... look! Ryan is book smart. And I am street smart. And book smart."}
 {"scene":53}
 {"who":"michael","say":"I'll give you the rest of the ten tomorrow."}
 {"scene":54,"deleted":1}
 {"who":"jim","say":"Seventy and clear, that's nice. Where's that?"}
 {"who":"pam","say":"That's here."}
 {"scene":55,"deleted":2}
-{"who":"dwight","say":"I'm Michael's number two. He's one, I'm two. He's Alpha, I'm Beta. He's A, I'm B. It's easy. Whatever Michael is, I'm one less."}
+{"who":"dwight","mode":"talking-head","say":"I'm Michael's number two. He's one, I'm two. He's Alpha, I'm Beta. He's A, I'm B. It's easy. Whatever Michael is, I'm one less."}
 {"scene":56,"deleted":3}
-{"who":"michael","say":"Rule three: Reach for the stars. And if you fail, see rule four. Rule four:"}
+{"who":"michael","say":"Rule three: Reach for the stars. And if you fail, see rule four. Rule four: Failure is not an option."}
+{"who":"dwight","say":"Oh, my God. Ryan is gonna love these."}
+{"who":"michael","say":"Yes, yes, yes, yes, yes. And at the end I will reveal, that they were all just one rule."}
+{"who":"dwight","say":"That is so cool."}
+{"who":"michael","say":"Mmm-hmm."}
+{"who":"dwight","say":"Plus you can go, \"Rule five, see rule six. Rule six, see rule five.\""}
+{"who":"michael","say":"No, I'm not trying to trick him. I'm trying to be a good mentor. So..."}
+{"who":"dwight","say":"Kill or be killed."}
+{"who":"michael","say":"No."}
+{"who":"dwight","say":"Shoot to kill, or kill to shoot."}
+{"who":"michael","say":"No, come on, Dwight, I have to have 10 of these by lunch, I promised Ryan."}
+{"who":"dwight","say":"You could ask for an extension."}
+{"who":"michael","say":"I'm not asking the temp for an extension unless I really need it."}
 {"scene":57,"deleted":4}
-{"who":"dwight","say":"I know Michael's every move. It's not something you can just pick up. I could write a book about him. Literally. I started once, but Michael made me stop."}
+{"who":"dwight","mode":"talking-head","say":"I know Michael's every move. It's not something you can just pick up. I could write a book about him. Literally. I started once, but Michael made me stop."}
 {"scene":58,"deleted":5}
 {"who":"dwight","say":"Hey, how's it going, man?"}
 {"who":"ryan","say":"Good. What's up?"}
@@ -384,7 +404,7 @@
 {"who":"ryan","say":"I don't have a tape player. So..."}
 {"who":"dwight","say":"Someday, temp. I've got a couple of shirts that don't fit so well anymore. I'll bring them by. Okay, see you later."}
 {"scene":59,"deleted":6}
-{"who":"dwight","say":"Michael and I have a very special connection, like an umbilical cord. And the thing is with Ryan is that I don't want him to trip on it, or get it caught around his neck."}
+{"who":"dwight","mode":"talking-head","say":"Michael and I have a very special connection, like an umbilical cord. And the thing is with Ryan is that I don't want him to trip on it, or get it caught around his neck."}
 {"scene":60,"deleted":7}
 {"who":"kevin","say":["Sixty-three, sixty-four, sixty-five, sixty-six, sixty-seven, sixty-eight. ",{"act":"snickering"}," Sixty-nine. Seventy. Seventy-one, seventy-two, seventy-three."]}
 {"scene":61,"deleted":8}
@@ -396,9 +416,9 @@
 {"who":"jim","say":"Actually if I had fewer outside classes, I probably wouldn't be stuck here at a paper company."}
 {"who":"pam","say":"You're not stuck."}
 {"scene":62,"deleted":9}
-{"who":"angela","say":"Yes, there is a real fire, but it's okay. Everyone got out fine. This is why you practice these things."}
+{"who":"angela","mode":"talking-head","say":"Yes, there is a real fire, but it's okay. Everyone got out fine. This is why you practice these things."}
 {"scene":63,"deleted":10}
-{"who":"michael","say":"Yes, yes, I ran out first. A captain is always the first one on the ship and the last one off the ship. And this parking lot is our ship when the building is on fire. So, I ran out onto the ship."}
+{"who":"michael","mode":"talking-head","say":"Yes, yes, I ran out first. A captain is always the first one on the ship and the last one off the ship. And this parking lot is our ship when the building is on fire. So, I ran out onto the ship."}
 {"scene":64,"deleted":11}
 {"who":"jim","say":"Okay, DVDs. Five movies. What would you bring to the island? Toby, go ahead."}
 {"who":"toby","say":"Say Anything, The Shining, Annie Hall, that's too obvious."}
@@ -418,7 +438,7 @@
 {"who":"kevin","say":"I would love that."}
 {"who":"jim","say":"Okay, guys, guys, guys. That almost sounded like business, and we are trying to focus here today, okay?"}
 {"scene":67,"deleted":14}
-{"who":"michael","say":"When I was Ryan's age, I worked at Arby's and then I worked selling cutlery for a while. Cutlery that could decimate a penny, I kid you not. There were these shears that could cut straight through a penny. So I have life experience and work experience that Ryan doesn't, and will never have."}
+{"who":"michael","mode":"talking-head","say":"When I was Ryan's age, I worked at Arby's and then I worked selling cutlery for a while. Cutlery that could decimate a penny, I kid you not. There were these shears that could cut straight through a penny. So I have life experience and work experience that Ryan doesn't, and will never have."}
 {"scene":68,"deleted":15}
 {"who":"jim","say":"And then you go to school for three years."}
 {"who":"ryan","say":"For two years, and it's only at night, and then it's on your resume forever."}
@@ -431,4 +451,4 @@
 {"who":"jim","say":"Oh, yeah, it sounds like it."}
 {"who":"ryan","say":"I think it's worth it."}
 {"scene":69,"deleted":16}
-{"who":"michael","say":"If I could change the life of one person, just one person. I... Actually, that's shooting kind of low. I already did that when I was born. I changed two people's lives. Mom and Dad. Um, if I could change the lives of 5,000 people... 10,000. No, five. I'd be satisfied with 5,000. I... 10,000 though, that'd be something. Wow, 10,000 people. Because, you know what? Even one is amazing."}
+{"who":"michael","mode":"talking-head","say":"If I could change the life of one person, just one person. I... Actually, that's shooting kind of low. I already did that when I was born. I changed two people's lives. Mom and Dad. Um, if I could change the lives of 5,000 people... 10,000. No, five. I'd be satisfied with 5,000. I... 10,000 though, that'd be something. Wow, 10,000 people. Because, you know what? Even one is amazing."}

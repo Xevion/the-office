@@ -18,7 +18,7 @@ import { defaultDataDir } from './office/load';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 10;
+export const SEARCH_FORMAT = 11;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -133,7 +133,9 @@ function buildFuzzy(docs: SearchDocTuple[]): FuzzyArtifact {
 
 /** Source files whose mtime+size compose the incremental-build stamp. */
 function sourceFiles(dataDir: string): string[] {
-  const files = [join(dataDir, 'characters.toml'), join(dataDir, 'episodes.toml')];
+  const files = ['characters.toml', 'speakers.toml', 'episodes.toml'].map((name) =>
+    join(dataDir, name),
+  );
   const episodesDir = join(dataDir, 'episodes');
   for (const name of readdirSync(episodesDir)) {
     if (name.endsWith('.jsonl')) files.push(join(episodesDir, name));
@@ -232,7 +234,8 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     const episodeIndex = episodes.length;
     let count = 0;
     view.scenes().forEach((scene, sceneIndex) => {
-      scene.quotes.forEach((quote, quoteIndex) => {
+      scene.entries.forEach((quote, quoteIndex) => {
+        if ('direction' in quote) return;
         const speaker = resolveSpeaker(quote);
         let speakerId = speakerIds.get(speaker);
         if (speakerId === undefined) {

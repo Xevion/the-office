@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"dwight","say":[{"act":"knocks water bottle on to Jim's desk"}," Oh, little help. Wow your hair is really thinning."]}
 {"scene":2}
-{"who":"dwight","say":"Standing is proven to be healthier, increases productivity and just looks cooler. Picture someone doing something heroic. Now was he sitting or standing? Not counting FDR."}
+{"who":"dwight","mode":"talking-head","say":"Standing is proven to be healthier, increases productivity and just looks cooler. Picture someone doing something heroic. Now was he sitting or standing? Not counting FDR."}
 {"scene":3}
 {"who":"dwight","say":"Every second you sit there is an hour off your life. Look at all of you. I feel like you're in a suicide cult."}
 {"who":"creed","say":"No. No. No. You're way off on that one."}
@@ -59,9 +59,9 @@
 {"who":"darryl","say":"I'll take a look."}
 {"who":"dwight","say":"Your path from obesity begins right here!"}
 {"scene":9}
-{"who":"darryl","say":["I've been meaning to join a gym. ",{"act":"narrating over a montage of scenes with him and Val"}," For my health. I used to say I wanted to live long enough to see a black President. I didn't realize how easy that would be. So now I want to live long enough to see a really, really gay President. Or a supermodel President. I want to see all the different kinds of Presidents."]}
+{"who":"darryl","mode":"talking-head","say":["I've been meaning to join a gym. ",{"act":"narrating over a montage of scenes with him and Val"}," For my health. I used to say I wanted to live long enough to see a black President. I didn't realize how easy that would be. So now I want to live long enough to see a really, really gay President. Or a supermodel President. I want to see all the different kinds of Presidents."]}
 {"scene":10}
-{"who":"dwight","say":"Obese people in my office are a drain on resources. Chairs wear out faster, it takes more Freon to keep them cool, they flush the toilets more often, plus their massive BMs bust the rivets on my pipes. But a gym turns fat into cash."}
+{"who":"dwight","mode":"talking-head","say":"Obese people in my office are a drain on resources. Chairs wear out faster, it takes more Freon to keep them cool, they flush the toilets more often, plus their massive BMs bust the rivets on my pipes. But a gym turns fat into cash."}
 {"scene":11}
 {"who":"andy","say":"Alright! The DM Express is pulling out."}
 {"who":"susan","say":"Well it was really nice to meet you Brian."}
@@ -93,7 +93,7 @@
 {"who":"dwight","say":["Maybe over a beer after she's closed her first sale ",{"act":"makes gun click noise"},"."]}
 {"who":"susan","say":["Well make that a red wine and I'll tell you my animal rankings ",{"act":"makes gun click noise back"},"."]}
 {"scene":14}
-{"who":"andy","say":["Oh how am I supposed to pull this off? ",{"act":"montage of office workers in friendly interactions with Susan"},". The entire office is being nice to her than they've ever been to me. What I wouldn't give for one of Phyllis' classic room clearing farts right now."]}
+{"who":"andy","mode":"talking-head","say":["Oh how am I supposed to pull this off? ",{"act":"montage of office workers in friendly interactions with Susan"},". The entire office is being nice to her than they've ever been to me. What I wouldn't give for one of Phyllis' classic room clearing farts right now."]}
 {"scene":15}
 {"who":"dwight","say":"Ready? What do you think?"}
 {"who":"darryl","say":"Um no. This is not a gym. This is like a scene out of Saw 5."}
@@ -118,7 +118,7 @@
 {"scene":17}
 {"who":"susan","say":"So what happens next?"}
 {"who":"andy","say":["We get you over to HR and then we get you set up with accounting. ",{"act":"phone rings"}," Hang on. Hello?"]}
-{"who":"robert","manner":"on phone","say":"Say hello grandma."}
+{"who":"robert","manner":"on the phone","say":"Say hello grandma."}
 {"who":"andy","say":"Hi gam-gam."}
 {"who":"robert","say":"Hold one finger up to Susan. You'll just be a second. You numbskull. You were given a very simple task. I could not have been more clear with you. Now say, \"are you taking your medicine?\""}
 {"who":"andy","say":"Are you taking your med-meds?"}
@@ -134,7 +134,7 @@
 {"who":"dwight","say":"Kelly?"}
 {"who":"kelly","say":"I have these new sneakers which are basically like a gym for your feet."}
 {"scene":19}
-{"who":"dwight","say":"That's okay. I know how to build a business. You gotta get the black people to do it to get the white people to do it. Then you gotta get the black people to stop doing it. One step at a time."}
+{"who":"dwight","mode":"talking-head","say":"That's okay. I know how to build a business. You gotta get the black people to do it to get the white people to do it. Then you gotta get the black people to stop doing it. One step at a time."}
 {"scene":20}
 {"who":"toby","say":"Did you bring your passport with you?"}
 {"who":"susan","say":"Who walks around with their passport?"}
@@ -156,7 +156,7 @@
 {"who":"erin","say":"Well that's a sales desk."}
 {"who":"kevin","say":"Yeah. You need to be over here with us accountants. Just sit here and be quiet. And if you have a question, just raise your hand. But I'm gonna save you some time, sweetie, and give you the answer now. I. Don't. Know."}
 {"scene":22}
-{"who":"jim","say":"No, I don't think we should be trying to make this place seem unpleasant. I think we should let this place just crush her spirit by itself. I mean, it knows what it's doing."}
+{"who":"jim","mode":"talking-head","say":"No, I don't think we should be trying to make this place seem unpleasant. I think we should let this place just crush her spirit by itself. I mean, it knows what it's doing."}
 {"scene":23}
 {"who":"oscar","say":["That's Gerald. ",{"act":"hands phone to Jim"}]}
 {"who":"jim","say":"Oh, wow. So cute."}
@@ -173,7 +173,7 @@
 {"who":"susan","say":"Aw, let me see-"}
 {"who":"oscar","say":[{"act":"grabs phone"}," Ah, just the battery on these things. I'm sorry, I've got to recharge this."]}
 {"scene":24}
-{"who":"susan","say":"I get it. Last time I had a job, I remember I hated the boss' wife. Of course, she was married to Robert."}
+{"who":"susan","mode":"talking-head","say":"I get it. Last time I had a job, I remember I hated the boss' wife. Of course, she was married to Robert."}
 {"scene":25}
 {"who":"susan","say":"Your employees don't seem to be taking to me."}
 {"who":"robert","say":"Andy! Andy, could you step in here, please? We'll fix this."}
@@ -265,7 +265,7 @@
 {"who":"robert","say":"So I think you know what we want to know."}
 {"who":"jim","say":"Do I?"}
 {"who":"robert","say":"Yes."}
-{"who":"jim","manner":"mutters","say":"I know, I do."}
+{"who":"jim","manner":"muttering","say":"I know, I do."}
 {"who":"andy","say":"Jim, I've had enough of your unhelpfulness."}
 {"who":"jim","say":"I really wish I could help. I'm not really sure how I can..."}
 {"who":"susan","say":"For God's sake, did Robert tell you that he didn't want me working here?"}
@@ -313,35 +313,35 @@
 {"who":"dwight","say":"What do you want!?!"}
 {"who":"darryl","say":"To look good for Val!"}
 {"who":"dwight","say":"Val Kilmer? I don't buy it. That doesn't make any sense. Wow... I figured out your goal. I am going to make you the buffest dude Val Kilmer has ever seen."}
-{"scene":38}
-{"who":"gabe","say":"They say that if you can strengthen your core, it improves your sexual performance. So, you will find me on the Ab-Blaster. And then you will find me blasting...uh, a very nice young woman."}
-{"scene":39}
-{"who":"meredith","say":"Gotta get in shape. I'm doing Ironman next month. And I want him to be attracted to me."}
-{"scene":40}
+{"scene":38,"deleted":1}
+{"who":"gabe","mode":"talking-head","say":"They say that if you can strengthen your core, it improves your sexual performance. So, you will find me on the Ab-Blaster. And then you will find me blasting...uh, a very nice young woman."}
+{"scene":39,"deleted":1}
+{"who":"meredith","mode":"talking-head","say":"Gotta get in shape. I'm doing Ironman next month. And I want him to be attracted to me."}
+{"scene":40,"deleted":1}
 {"who":"dwight","say":"Hey, what are you listening to?"}
 {"who":"gabe","say":["Steve Martin. ",{"act":"laughs, then falls"}," uh, I'm fine. ",{"act":"grunts"}]}
-{"scene":41}
+{"scene":41,"deleted":1}
 {"who":"erin","say":"Um, where's the shower?"}
 {"who":"dwight","say":"There is no shower."}
-{"who":"kathy","say":"There isn't?"}
+{"who":"cathy","say":"There isn't?"}
 {"who":"dwight","say":"What does this look like, a shower store? Get lost."}
 {"who":"oscar","say":"You have got to be kidding me! No shower?!"}
-{"scene":42}
-{"who":"dwight","say":"Exercise lengthens life. Improves mood, boosts sex drive, and I've already covered the BM of it all. It's miraculous the effect that I will have on their lives."}
-{"scene":43}
-{"who":"andy","say":"So, Roberto Californio doesn't want to work with his wife. I get it. And, he wants to give his wife a job. Totally get it. What I am struggling with is the part of this that's impossible."}
-{"scene":44}
-{"who":"robert","say":"I love my wife."}
-{"scene":45}
-{"who":"jim","say":"This whole thing is making me very uncomfortable. I'm not getting between the boss and his wife so just ask me about something else. You know Stanley's tie is really the story of the day..."}
-{"scene":46}
+{"scene":42,"deleted":1}
+{"who":"dwight","mode":"talking-head","say":"Exercise lengthens life. Improves mood, boosts sex drive, and I've already covered the BM of it all. It's miraculous the effect that I will have on their lives."}
+{"scene":43,"deleted":2}
+{"who":"andy","mode":"talking-head","say":"So, Roberto Californio doesn't want to work with his wife. I get it. And, he wants to give his wife a job. Totally get it. What I am struggling with is the part of this that's impossible."}
+{"scene":44,"deleted":2}
+{"who":"robert","mode":"talking-head","say":"I love my wife."}
+{"scene":45,"deleted":2}
+{"who":"jim","mode":"talking-head","say":"This whole thing is making me very uncomfortable. I'm not getting between the boss and his wife so just ask me about something else. You know Stanley's tie is really the story of the day..."}
+{"scene":46,"deleted":2}
 {"who":"stanley","say":"It's my birthday."}
-{"scene":47}
+{"scene":47,"deleted":2}
 {"who":"jim","say":["Ok, so that's a disaster. Luckily have a two-part plan. One, run. Two, hide. It's pretty smart, right? ",{"act":"walks into Vance Refrigeration office"}," Hi, how you doing? I'm Jim Halpert from across the hall. We are redoing our supply closet and I was wondering if I could take a look at yours for some ideas."]}
 {"who":"bobs-secretary","say":"Let me just check with Bob."}
 {"who":"jim","say":["You absolutely should. He said it was ok, so till you get him, I'll just be in, you know. ",{"act":"closes door behind him to supply closet"}]}
-{"who":"bobs-secretary","manner":"on phone","say":"Bob? Jim just went into the closet."}
-{"scene":48}
+{"who":"bobs-secretary","manner":"on the phone","say":"Bob? Jim just went into the closet."}
+{"scene":48,"deleted":2}
 {"who":"andy","say":"Ugh! He's always one step ahead of us! How does he do that?"}
 {"who":"susan","say":"This is insulting!"}
 {"who":"robert","say":"This whole accusation is insulting. Come on."}

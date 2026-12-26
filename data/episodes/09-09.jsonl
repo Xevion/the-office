@@ -3,12 +3,12 @@
 {"who":"pam","say":"I'm sure it's fine. it's a blue shirt."}
 {"who":"jim","say":"Well, yeah, but I'm wondering if it's too blue. Like, am I making a statement with the blueness?"}
 {"scene":2}
-{"who":"jim","say":"I am leaving early today for Philly, because tomorrow is the first day of my new job. So I figure I'd get in at 5:00, check into a hotel at about 6:00 so I can get a real good night of restless sleep and nervous puking."}
+{"who":"jim","mode":"talking-head","say":"I am leaving early today for Philly, because tomorrow is the first day of my new job. So I figure I'd get in at 5:00, check into a hotel at about 6:00 so I can get a real good night of restless sleep and nervous puking."}
 {"scene":3}
 {"who":"dwight","say":"Uh, excuse me. Trying to get work done. Some people don't care about Jim's new sports job in Phila-Whatever."}
 {"who":"jim","say":"So you know my job has something to do with sports, but you don't know the end of the word \"Philadelphia\"?"}
 {"who":"dwight","say":"Philadelphia. From the greek phila meaning \"Love,\" and adelph, meaning \"Adolf.\" \"the city that loves Adolf.\" Good luck with your new enterprise and don't wear the blue striped shirt. It makes your neck look like an old mop handle."}
-{"who":"none","say":[{"act":"Pam looks at Jim and nods her head in agreement"}]}
+{"act":"Pam looks at Jim and nods her head in agreement"}
 {"who":"erin","say":"Oh...Hey, guys, the Christmas party is today. Merry Christmas everyone!"}
 {"who":"angela","say":"No."}
 {"who":"nellie","say":"Is It?"}
@@ -19,7 +19,7 @@
 {"who":"angela","say":"Don't blame me for something we all forgot."}
 {"who":"oscar","say":"Yeah, let's not blame her for something we all forgot."}
 {"scene":4}
-{"who":"oscar","say":"I didn't realize how many of Angela's opinions I agreed with, until she tried to have my kneecap shattered for sleeping with her husband. She makes a lot of very sound points."}
+{"who":"oscar","mode":"talking-head","say":"I didn't realize how many of Angela's opinions I agreed with, until she tried to have my kneecap shattered for sleeping with her husband. She makes a lot of very sound points."}
 {"scene":5}
 {"who":"phyllis","say":"I knew the party was today, but nobody asked me to plan it, so I didn't. Hmm, funny how that works."}
 {"who":"meredith","say":[{"act":"Scoffs"}," We're out there sweating our balls off every day, bustin' our balls. We deserve a Christmas party!"]}
@@ -42,7 +42,7 @@
 {"who":"angela","say":"No, no, no."}
 {"who":"nellie","say":"Too weird."}
 {"scene":8}
-{"who":"dwight","say":[{"act":"Holds up a picture"}," This is me and my family celebrating Pennsylvania Dutch Christmas in 1982 on the farm. There's me and my brother Jeb breaking the ceremonial pig rib. He doesn't come back for Christmas anymore. The sepia tint is from an app on my phone. This is the same photo, matrix style."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"Holds up a picture"}," This is me and my family celebrating Pennsylvania Dutch Christmas in 1982 on the farm. There's me and my brother Jeb breaking the ceremonial pig rib. He doesn't come back for Christmas anymore. The sepia tint is from an app on my phone. This is the same photo, matrix style."]}
 {"scene":9}
 {"who":"jim","say":"I'm not understanding the confusion. Am I the only one who wants to try hufflepuffs and schnauzerhosen, and meet this glenpickle guy?"}
 {"who":"angela","say":[{"act":"Blows a weak whistle"}," Party planning cimmittee, emgergency meeting. Now."]}
@@ -87,17 +87,17 @@
 {"who":"jim","say":"Yeah, I think so."}
 {"who":"darryl","say":"Think that through for a sec."}
 {"scene":12}
-{"who":"darryl","say":"Yeah, Jim's going to philly tomorrow. He said he was gonna take me with him, but that was two months ago. And I haven't heard anything since. I mean, he said that, right?"}
+{"who":"darryl","mode":"talking-head","say":"Yeah, Jim's going to philly tomorrow. He said he was gonna take me with him, but that was two months ago. And I haven't heard anything since. I mean, he said that, right?"}
 {"scene":13}
 {"who":"darryl","say":"What else could you possibly be forgetting?"}
 {"who":"jim","say":"Uh-"}
 {"who":"darryl","say":"Things? People?"}
-{"who":"none","say":[{"act":"Jim chuckles nervously"}]}
+{"act":"Jim chuckles nervously"}
 {"who":"toby","say":["You know who's not gonna get to work on some exciting new startup this year? George Howard Skub, a.k.a. the alleged Scranton strangler, because he's in prison ",{"act":"Jim and Daryl walk out of the kitchen"}," for something he may not have done."]}
 {"who":"nellie","say":"I'm sorry, the-Uh, the Scranton who?"}
 {"who":"toby","say":"The Scranton strangler. George Howard Skub. Haven't I told you about the jury I was on a couple years ago?"}
 {"who":"nellie","say":[{"act":"Gasps"}," Oh, what happened? I mean, if you can talk about it, obviously. Because if you can't, I mean, I understand."]}
-{"who":"none","say":[{"act":"Stanley gets up and leaves"}]}
+{"act":"Stanley gets up and leaves"}
 {"who":"toby","say":"I-I could-I could talk about it."}
 {"who":"stanley","say":[{"act":"Pats Nellie on the shoulder as he's walking by her"}," See you next Christmas."]}
 {"who":"toby","say":"I could, sure. Have a seat. I would start at the beginning, but I think I need to go farther back."}
@@ -109,7 +109,7 @@
 {"who":"pam","say":"What does that even mean? Where would your name appear?"}
 {"who":"angela","say":"Please just take my name off of everything."}
 {"who":"oscar","say":"Just take her name off of everything."}
-{"who":"none","say":[{"act":"Party Planning Committee walks out of The Conference Room"}]}
+{"act":"Party Planning Committee walks out of The Conference Room"}
 {"who":"pam","say":[{"act":"Clears her throat"}," The party planning committee, minus Angela, has decided that we're all going to do Dwight's Christmas."]}
 {"who":"dwight","say":["Yes! Yeah! ",{"act":"High Fives Jim"}," Yeah! Okay! Yes! It's a Christmas Miracle! ",{"act":"High Fives Pam"}," Yeah! Whoo-Hoo!"]}
 {"who":"pam","say":"Dwight, there is one rule that you need to take very seriously."}
@@ -141,7 +141,7 @@
 {"who":"jim","say":"I don't know. Is it what you expected?"}
 {"who":"pam","say":["I feel like ",{"act":"Pam look's out the window and camera pans out in The Office"},"-Dwight is holding a candle and reading a poem."]}
 {"who":"jim","say":"So happy right now."}
-{"who":"none","say":[{"act":"Jim and Pam get up and run out into The Office"}]}
+{"act":"Jim and Pam get up and run out into The Office"}
 {"scene":18}
 {"who":"dwight","say":[{"act":"Speaking German"}," Wait, what is that I hear? Is someone on the roof? How strange. ",{"act":"Blows out the candle"}," Excuse me. I have to run to my car to take a dump."]}
 {"who":"kevin","say":"I wish my car had a bathroom."}
@@ -153,7 +153,7 @@
 {"scene":20}
 {"who":"erin","say":[{"act":"Reading the email from Andy"}," \"What up, shorty? We got in last night, sold the boat, went out, got drunk, saw life of pi, got super depressed and introspective. Gonna hang out here a while. Maybe a couple of weeks. Figure this whole life thing out. Maybe see hobbit. Lates.\""]}
 {"scene":21}
-{"who":"none","say":[{"act":"Erin walks back to Pete and sits down at the computer"}]}
+{"act":"Erin walks back to Pete and sits down at the computer"}
 {"who":"pete","say":"Hey. Everything okay?"}
 {"who":"erin","say":"So what comes next?"}
 {"who":"pete","say":["Right, um, okay. So he says, uh, ",{"act":"Pete stands up"}," \"After we call the police, they'll waste hours trying to negotiate-\""]}
@@ -168,13 +168,13 @@
 {"who":"kevin","say":[{"act":"With his mouth full"}," I love this hog mama."]}
 {"who":"phyllis","say":"Dwight said it's \"Hog maw.\""}
 {"who":"kevin","say":[{"act":"Chokes and spits it out"}," What is maw?!"]}
-{"who":"none","say":[{"act":"Dwight walks in as Belsnickel"}]}
+{"act":"Dwight walks in as Belsnickel"}
 {"who":"phyllis","say":"It's the lining of the stomach of-"}
 {"who":"dwight","say":[{"act":"Cackling"}," Ohh...",{"act":"In a German Accent"}," Judgment is nigh, for the belsnickel ist I!"]}
 {"who":"jim","say":"Yes, he is finally nigh."}
 {"who":"dwight","say":"I am nigh!"}
 {"scene":23}
-{"who":"dwight","say":"Every year, my grandfather would dress up as belsnickel at Christmas. He was...okay at it. I am great. You know how they say some people were born to be bad? Well, I was born to be belsnickel."}
+{"who":"dwight","mode":"talking-head","say":"Every year, my grandfather would dress up as belsnickel at Christmas. He was...okay at it. I am great. You know how they say some people were born to be bad? Well, I was born to be belsnickel."}
 {"scene":24}
 {"who":"dwight","say":["Ooh, belsnickel has traveled from distant lands to discover how all the boys and the girls have been behaving this last year. Whoo hoo HOO hoo hoo! ",{"act":"Runs over to Stanley and points at his stomach with a stick"}," Ohh...Too much strudel."]}
 {"who":"jim","say":"So he's kind of like santa, except dirty and worse."}
@@ -191,14 +191,14 @@
 {"who":"oscar","say":[{"act":"Continues reading"}," \"His partner, zwarte piet, or black Peter, a slave boy, often portrayed in colorful pantaloons and blackface.\""]}
 {"who":"stanley","say":"Uh-Uh. No, Dwight. No."}
 {"who":"dwight","say":["Oh, come on. We don't blindly stick to every outmoded aspect of our traditions. Come on, get with the spirit of it, you guys. ",{"act":"Texts warehouse worker, Nate, to forget showing up as zwarte piet"}]}
-{"who":"none","say":[{"act":"Nate starts walking towards the door, gets the text, and walks back to his car"}]}
+{"act":"Nate starts walking towards the door, gets the text, and walks back to his car"}
 {"scene":25}
-{"who":"none","say":[{"act":"Pete and Erin watching die hard on a computer"}]}
+{"act":"Pete and Erin watching die hard on a computer"}
 {"who":"pete","say":"Okay, Karl was actually a ballet dancer in real life. Isn't that crazy?"}
 {"who":"erin","say":["Mm. ",{"act":"Chuckles"}]}
 {"scene":26}
-{"who":"none","say":[{"act":"Daryl drinking the gluhwein in his office, with some alcohol mixed in"}]}
-{"who":"darryl","say":[{"act":"Talks drunk angry"}," Jim, that guy. ",{"act":"Scoffs"}," You gotta stick to your word! Like when you say something to a buddy, a real buddy...what are you gonna do, lie? To your buddy? ",{"act":"Sighs"}," It's awful."]}
+{"act":"Daryl drinking the gluhwein in his office, with some alcohol mixed in"}
+{"who":"darryl","mode":"talking-head","say":[{"act":"Talks drunk angry"}," Jim, that guy. ",{"act":"Scoffs"}," You gotta stick to your word! Like when you say something to a buddy, a real buddy...what are you gonna do, lie? To your buddy? ",{"act":"Sighs"}," It's awful."]}
 {"scene":27}
 {"who":"dwight","say":"Take a bowl and pass it down."}
 {"who":"phyllis","say":"Thank you, Dwight. These are nice."}
@@ -219,16 +219,16 @@
 {"who":"dwight","say":"It's a set of rubber gaskets for canning jars."}
 {"who":"phyllis","say":"I'd rather have the bowl."}
 {"who":"dwight","say":["You can't have the bowl! Oscar Martinez, cheer or fear? Belsnickel is here! I judge your year ",{"act":"looks over at Angela, then back to Oscar"},"...as impish! ",{"act":"Smacks Oscar with a stick"}]}
-{"who":"none","say":[{"act":"Angela smiles smugly"}]}
+{"act":"Angela smiles smugly"}
 {"who":"oscar","say":"Ow! You hit people with that thing?"}
 {"who":"dwight","say":["No, I'm carrying around the stick in order to look cool. For the kinder ",{"act":"puts a mouse trap in Pam's bowl"}]}
 {"who":"jim","say":"Ooh."}
 {"who":"pam","say":[{"act":"Holds the mouse trap up"}," Mouse trap."]}
 {"scene":28}
-{"who":"none","say":[{"act":"While Dwight is decided on others, he puts canning jars in Angela's bowl, and a twig in Stanley's, then a normal talking head"}]}
-{"who":"dwight","say":"In a head-to-head contest, people prefer belsnickel over santa every time. There aren't as many songs about him, but I attribute that more to rhyming difficulties. My brother and I wrote one once. it was about a fickle pickle salesman who would tickle you for a nickel."}
+{"act":"While Dwight is decided on others, he puts canning jars in Angela's bowl, and a twig in Stanley's, then a normal talking head"}
+{"who":"dwight","mode":"talking-head","say":"In a head-to-head contest, people prefer belsnickel over santa every time. There aren't as many songs about him, but I attribute that more to rhyming difficulties. My brother and I wrote one once. it was about a fickle pickle salesman who would tickle you for a nickel."}
 {"scene":29}
-{"who":"none","say":[{"act":"Kevin giggles as Dwight is poking him with a stick for being impish"}]}
+{"act":"Kevin giggles as Dwight is poking him with a stick for being impish"}
 {"who":"jim","say":"Oh, you know what? I gotta go."}
 {"who":"dwight","say":"Stop giggling."}
 {"who":"pam","say":"Oh, really? Already?"}
@@ -251,12 +251,12 @@
 {"who":"jim","say":"Ow! Ow! Okay, that is three, and you didn't hit anybody that hard."}
 {"who":"dwight","say":["They're not abandoning the party. ",{"act":"Hit's Jim again"}]}
 {"who":"jim","say":"Just-Just-Hey!"}
-{"who":"none","say":[{"act":"Dwight hits him again"}]}
+{"act":"Dwight hits him again"}
 {"who":"jim","say":[{"act":"As he's walking out"}," That's enough, I'm done! Okay? Agh!"]}
 {"who":"dwight","say":[{"act":"Hits Jim some more"}," Impish! ",{"act":"Chases Jim out"}]}
 {"who":"jim","say":"Aah! Ow!"}
 {"who":"meredith","say":["Belsnickel, I gotta run out early too. ",{"act":"Leans up against the wall as Dwight comes back in"}]}
-{"who":"none","say":[{"act":"Everyone groans. And in his office, Daryl continues to drink the gluhwein"}]}
+{"act":"Everyone groans. And in his office, Daryl continues to drink the gluhwein"}
 {"scene":30}
 {"who":"jim","say":[{"act":"In the parking lot, holding his side, walking to the taxi, Pam follows"}," Oh...what was that? Now I'm gonna be all whipped for my first day at work. God. ",{"act":"To taxi driver"}," One second. Oh..."]}
 {"who":"pam","say":"Well...this is it."}
@@ -271,22 +271,22 @@
 {"who":"jim","say":"All right."}
 {"who":"pam","say":"Love you."}
 {"who":"jim","say":"Love you."}
-{"who":"none","say":[{"act":"Jim gets in taxi and it drives away"}]}
+{"act":"Jim gets in taxi and it drives away"}
 {"scene":31}
 {"who":"pam","say":"What's going on?"}
 {"who":"dwight","say":["Party's over. You quit on Christmas, Christmas quits on you. ",{"act":"To camera"}," And guess what, kids. Belsnickel isn't real. It's me, Dwight! ",{"act":"Takes off hat and beard"}]}
 {"scene":32}
-{"who":"none","say":[{"act":"Everyone putting up normal Christmas decorations as Phyllis has a talking head"}]}
-{"who":"phyllis","say":"We found some old decorations in the warehouse. Oscar ran to the store for some food and drink, and I dipped into my stash of eggnog. I guess they needed me after all. It's like in it's a wonderful life when Jimmy Stewart realizes that all thos people at the building and loan were just jerks, and he was the real hero."}
-{"who":"none","say":[{"act":"Kevin dressed up as Santa, helps Angela down from hanging lights"}]}
+{"act":"Everyone putting up normal Christmas decorations as Phyllis has a talking head"}
+{"who":"phyllis","mode":"talking-head","say":"We found some old decorations in the warehouse. Oscar ran to the store for some food and drink, and I dipped into my stash of eggnog. I guess they needed me after all. It's like in it's a wonderful life when Jimmy Stewart realizes that all thos people at the building and loan were just jerks, and he was the real hero."}
+{"act":"Kevin dressed up as Santa, helps Angela down from hanging lights"}
 {"who":"angela","say":"Kevin. Kevin! Aaah. Stop it!"}
 {"scene":33}
 {"who":"nellie","say":"Oh, it sounds like the party's starting up out there."}
 {"who":"toby","say":"Yeah. So anyway, the entire jury wants me to vote guilty. But then I did a little research of my own, and forget everything you thought you knew about fingerprinting."}
 {"scene":34}
-{"who":"darryl","say":"Meredith's a little cute. I'm just realizing. She got, like, a Emma Stone thing."}
+{"who":"darryl","mode":"talking-head","say":"Meredith's a little cute. I'm just realizing. She got, like, a Emma Stone thing."}
 {"scene":35}
-{"who":"none","say":[{"act":"Daryl comes out of the conference room and starts dancing. Meredith joins him"}]}
+{"act":"Daryl comes out of the conference room and starts dancing. Meredith joins him"}
 {"who":"darryl","say":[{"act":"At Meredtith"}," Boo!"]}
 {"who":"pam","say":"For what it's worth, I liked your party better."}
 {"who":"dwight","say":"Everyone thought the food was gross, and that belsnickel was some darkly erotic freak."}
@@ -297,23 +297,23 @@
 {"who":"pam","say":"Zero."}
 {"who":"dwight","say":"Damn It!"}
 {"scene":36}
-{"who":"darryl","say":["I'm gonna tell Jim to go ",{"act":"Bleep"}," himself."]}
+{"who":"darryl","mode":"talking-head","say":["I'm gonna tell Jim to go ",{"act":"Bleep"}," himself."]}
 {"scene":37}
 {"who":"erin","say":"Do you think Andy would ever jump off an exploding building tied to a hose for me?"}
 {"who":"pete","say":["Yeah. Definitely. ",{"act":"Erin starts to cry"}," Hey, what's-Oh, no, come here. ",{"act":"Starts to put his arm around Erin"}," Hey, hey. Come on, huh?"]}
 {"who":"erin","say":[{"act":"Sliding away from Pete"}," I'm still Andy's girlfriend."]}
 {"who":"pete","say":"Oh, yeah, of course. I know."}
 {"who":"erin","say":"But you can leave your arm."}
-{"who":"none","say":[{"act":"Pete puts his arm back around Erin as she slides closer to him"}]}
+{"act":"Pete puts his arm back around Erin as she slides closer to him"}
 {"scene":38}
-{"who":"none","say":[{"act":"Back at the party, Angela sits on Kevin's lap, everyone talking and enjoying the party"}]}
+{"act":"Back at the party, Angela sits on Kevin's lap, everyone talking and enjoying the party"}
 {"who":"pam","say":"Dwight, want me to get you some eggnog?"}
 {"who":"dwight","say":"No, thanks. I'll just have another dumatril. Jim taught me this really cool way to take it. You crush it into a powder, and you snort it up your butt."}
 {"who":"jim","say":[{"act":"Walks back into The Office"}," Yep, I did say that."]}
 {"who":"pam","say":"Jim!"}
 {"who":"jim","say":"What's going on? Where's the belsnickel?"}
 {"who":"pam","say":"Oh-Oh my god!"}
-{"who":"none","say":[{"act":"Pam goes to hug Jim, but Dwight runs and hugs Jim first"}]}
+{"act":"Pam goes to hug Jim, but Dwight runs and hugs Jim first"}
 {"who":"jim","say":"What are you doing? Last time I saw you, you were whipping me out of the building."}
 {"who":"dwight","say":[{"act":"Holds his finger to Jim's lips"}," Shh. Let's not speak of that. The Pig Rib! We could totally break the pig rib! I'm gonna dig it out of the trash! ",{"act":"High fives Jim"}]}
 {"who":"pam","say":"What happened? Did you miss your bus?"}
@@ -321,9 +321,9 @@
 {"who":"dwight","say":[{"act":"Comes back in, holding up the pig rib"}," I found it!"]}
 {"who":"jim","say":"And I found out that there's a bus at 5:00 a.m."}
 {"scene":39}
-{"who":"none","say":[{"act":"All cheering and chanting as Jim and Dwight try and break the pig rib"}]}
+{"act":"All cheering and chanting as Jim and Dwight try and break the pig rib"}
 {"who":"dwight","say":["Oh! ",{"act":"Pig rib breaks and Jim wins, and stuff splatters people. Everyone groans"}," Damn It! Jim got the bigger half."]}
-{"who":"none","say":[{"act":"Jim fist bumps Kevin and holds up the pig rib. Daryl sits in his office"}]}
+{"act":"Jim fist bumps Kevin and holds up the pig rib. Daryl sits in his office"}
 {"who":"darryl","say":[{"act":"To himself"}," Back for more, huh? ",{"act":"Gets up and walks towards Jim"}]}
 {"who":"jim","say":["Ooh, nog it. Let me get some nog. ",{"act":"Everyone talking Phyllis pours Jim some eggnog, as Daryl walks in"}," Thanks, Phyllis. Where's Andy?"]}
 {"who":"darryl","say":"You!"}
@@ -337,10 +337,10 @@
 {"who":"darryl","say":[{"act":"Claps his hands once, spins around"}," Whoo!"]}
 {"who":"jim","say":"Go get 'em."}
 {"who":"darryl","say":[{"act":"Falls backwards onto the food table"}," Oh! Whoa!"]}
-{"who":"none","say":[{"act":"Everyone shouts alarmidly"}]}
+{"act":"Everyone shouts alarmidly"}
 {"who":"dwight","say":"Very impish."}
 {"scene":40}
-{"who":"none","say":[{"act":"Nellie and Toby back in the kitchen, Nellie looks bored and standing against the fridge. Toby walking around"}]}
+{"act":"Nellie and Toby back in the kitchen, Nellie looks bored and standing against the fridge. Toby walking around"}
 {"who":"toby","say":"Two dimes, seven nickels-Well, okay, no, that doesn't add up. It was one quarter and-"}
 {"who":"nellie","say":["Shh. ",{"act":"Puts her finger to Toby's lips"}]}
 {"who":"toby","say":"What? I was just explaining-"}
@@ -351,4 +351,4 @@
 {"who":"nellie","say":"No...more...talking."}
 {"who":"toby","say":"Are you gonna kiss me?"}
 {"who":"nellie","say":["Yes. ",{"act":"Kisses Toby"}]}
-{"who":"none","say":[{"act":"Toby takes his glasses off and him and Nellie go against fridge and start to make out"}]}
+{"act":"Toby takes his glasses off and him and Nellie go against fridge and start to make out"}

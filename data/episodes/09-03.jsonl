@@ -14,10 +14,10 @@
 {"who":"pam","say":"Jim, I got us that dinner reservation. Grico's at 7:30."}
 {"who":"fake-jim","say":["Oh great, can't wait. ",{"act":"Kisses Pam"}]}
 {"scene":2}
-{"who":"pam","say":"Jim's at the dentist this morning. And Steve is an actor friend of ours."}
+{"who":"pam","mode":"talking-head","say":"Jim's at the dentist this morning. And Steve is an actor friend of ours."}
 {"scene":3}
 {"who":"dwight","say":"I don't know who you are, but you are not Jim. This is Jim!"}
-{"who":"none","say":[{"act":"Dwight shows fake Jim of the Halpert family portrait but notices that Jim and the kids have been replaced with fake Jim and Asian kids"}]}
+{"act":"Dwight shows fake Jim of the Halpert family portrait but notices that Jim and the kids have been replaced with fake Jim and Asian kids"}
 {"who":"dwight","say":["Oh my--! Oh d--! Oh, how did--? ",{"act":"gasps"}," Huhhhhh!"]}
 {"scene":4}
 {"who":"erin","say":"Heyyy! Study buddies!"}
@@ -25,29 +25,29 @@
 {"who":"erin","say":"Getting things done. Awesome!"}
 {"who":"darryl","say":"It's all about finding ways to make yourself more efficient. Life hacking, baby. This morning, I brushed my teeth in the shower. Saved my self 90 seconds. Which I just used to explain this to you. Damn it!"}
 {"scene":5}
-{"who":"darryl","say":["Since Andy promoted me to assistant regional manager, I've been trying to step my game up, you know, be more productive. In fact, you know what? Let's knock out a few more of these sound bites while we're here. ",{"act":"pauses"}," Whoa! That person has really gotten him or herself into quite a predicament."]}
+{"who":"darryl","mode":"talking-head","say":["Since Andy promoted me to assistant regional manager, I've been trying to step my game up, you know, be more productive. In fact, you know what? Let's knock out a few more of these sound bites while we're here. ",{"act":"pauses"}," Whoa! That person has really gotten him or herself into quite a predicament."]}
 {"scene":6}
 {"who":"erin","say":[{"act":"speaking in French"}," S\"il vous plait...dites-Moi...Ugggghhh les Bleagh!"]}
 {"who":"dwight","say":"Ah, French. It's a great language. If you're a chain-smoking acrobat."}
 {"who":"erin","say":"I'm just trying to fit in better with Andy's family. They all speak more than one language. Usually when I'm there!"}
 {"who":"dwight","say":"You wanna learn a really impressive second language? Try dothraki. Win over any man in my guild."}
 {"scene":7}
-{"who":"dwight","say":"Dothraki is the native tongue of the nomadic war-mongering horse lords of Essos as featured in the superb Home Box Office series, Game of Thrones. It has a lot of nudity. Which I fast-forward through to get to the chopped-off heads."}
+{"who":"dwight","mode":"talking-head","say":"Dothraki is the native tongue of the nomadic war-mongering horse lords of Essos as featured in the superb Home Box Office series, Game of Thrones. It has a lot of nudity. Which I fast-forward through to get to the chopped-off heads."}
 {"scene":8}
 {"who":"dwight","say":"I could teach you if you want. It's a lot easier than French."}
-{"who":"erin","say":"Yeah!  Let's do it!"}
+{"who":"erin","say":"Yeah! Let's do it!"}
 {"who":"dwight","say":[{"act":"exclaims"}," Atherozar!"]}
 {"who":"erin","say":[{"act":"shocked"}," Oh!"]}
 {"who":"dwight","say":"It means \"excellent\". And we have begun."}
 {"scene":9}
 {"who":"pam","say":[{"act":"asks Nellie who is tapping a pen on her desk"},". Is everything okay?"]}
-{"who":"nellie","say":"Hmm? Oh--oh, yeah. Yeah, yeah, yeah, fine. Fine, fine, fine.  I'm mean, I d--I just don't wanna--burden you with my massive stress freak outs!"}
+{"who":"nellie","say":"Hmm? Oh--oh, yeah. Yeah, yeah, yeah, fine. Fine, fine, fine. I'm mean, I d--I just don't wanna--burden you with my massive stress freak outs!"}
 {"who":"pam","say":"Great."}
-{"who":"nellie","say":["It's just that I am taking my driver's license test in two days, and I need to practice with an experienced driver in the car. But I've had no time to do that, thanks to \"Demandy\"...",{"act":"Points to Andy's office with her thumb"},".  I just want to hit the open road and drive, man! But...in who's car?"]}
-{"who":"andy","manner":"yells","say":"Nellie! Get your wrinkly old balls in here."}
+{"who":"nellie","say":["It's just that I am taking my driver's license test in two days, and I need to practice with an experienced driver in the car. But I've had no time to do that, thanks to \"Demandy\"...",{"act":"Points to Andy's office with her thumb"},". I just want to hit the open road and drive, man! But...in who's car?"]}
+{"who":"andy","manner":"yelling","say":"Nellie! Get your wrinkly old balls in here."}
 {"who":"nellie","say":[{"act":"sighs"}]}
 {"who":"pam","say":"Nellie, I could practice with you in my car at lunchtime."}
-{"who":"nellie","say":["Oh, Pam, thank you! You are my savior!  ",{"act":"hugs Pam"}]}
+{"who":"nellie","say":["Oh, Pam, thank you! You are my savior! ",{"act":"hugs Pam"}]}
 {"who":["nellie","pam"],"as":"{nellie} and {pam}","manner":"giggling","say":"ohhhhhhhhhhhhhh!!!"}
 {"who":"pam","to":"jim","say":"I'm sorry, I'm leaving you alone for lunch."}
 {"who":"jim","say":"Don't worry about it. I have a thing. A thing of soup. Which I've been wanting to try."}
@@ -59,25 +59,25 @@
 {"who":"nellie","say":"Wife of Barack, loves gardening, wants to wipe out fat children."}
 {"who":"andy","say":[{"act":"silently mouths"}," Wow!"]}
 {"scene":11}
-{"who":"andy","say":"This is super-flattering. She's the most popular person in America. This is a big day for both of us."}
+{"who":"andy","mode":"talking-head","say":"This is super-flattering. She's the most popular person in America. This is a big day for both of us."}
 {"scene":12}
 {"who":"andy","say":"My fellow Americans, I have a feeling my approval rating is about to go through the roof. Turns out, I am related to Michelle Obama."}
 {"scene":13}
-{"who":"erin","say":"I was intimidated by Andy's family before. And now I have to see the First Lady at holidays? She's gonna be like, \"What's your stance on politics?\" Or, \"What is the best war to do?\" And, I will just be like, \"Duhhhh!\""}
+{"who":"erin","mode":"talking-head","say":"I was intimidated by Andy's family before. And now I have to see the First Lady at holidays? She's gonna be like, \"What's your stance on politics?\" Or, \"What is the best war to do?\" And, I will just be like, \"Duhhhh!\""}
 {"scene":14}
 {"who":"andy","say":"Alright! We gotta get rid of all this junk food. Get fit, America! Not sure if the buzz has reached the annex yet, but uh...I'm related to Michelle Obama."}
-{"who":"none","say":[{"act":"Clark and Peter clap"}]}
+{"act":"Clark and Peter clap"}
 {"scene":15}
-{"who":"pete","say":"Yeah we noticed early on, Andy really appreciates enthusiasm."}
-{"who":"clark","say":"So we decided the best way to get ahead here is to be his cheerleaders."}
+{"who":"pete","mode":"talking-head","say":"Yeah we noticed early on, Andy really appreciates enthusiasm."}
+{"who":"clark","mode":"talking-head","say":"So we decided the best way to get ahead here is to be his cheerleaders."}
 {"scene":16}
 {"who":"clark","say":"Oooohhhhhhhh!"}
-{"who":"none","say":[{"act":"They clap when Andy slams dunks his garbage into the bin"}]}
-{"who":"none","say":[{"act":"They clap when Andy prints a paper copy out"}]}
-{"who":"none","say":[{"act":"They clap when the water cooler jar makes bubbles while Andy is standing next to it."}]}
-{"who":"clark","say":"It's starting to have this reverse effect, though, where I really do think the stuff he does is awesome."}
-{"who":"pete","say":"Yeah, me too. It's weird. Hard to remember what's real at this point."}
-{"who":"clark","say":"Just clap through it, man."}
+{"act":"They clap when Andy slams dunks his garbage into the bin"}
+{"act":"They clap when Andy prints a paper copy out"}
+{"act":"They clap when the water cooler jar makes bubbles while Andy is standing next to it."}
+{"who":"clark","mode":"talking-head","say":"It's starting to have this reverse effect, though, where I really do think the stuff he does is awesome."}
+{"who":"pete","mode":"talking-head","say":"Yeah, me too. It's weird. Hard to remember what's real at this point."}
+{"who":"clark","mode":"talking-head","say":"Just clap through it, man."}
 {"scene":17}
 {"who":"darryl","say":"You log in sales at ten different times. If you log 'em all at once, you save a lot of time. It's called batching."}
 {"who":"jim","say":"That was really good, Darryl."}
@@ -92,7 +92,7 @@
 {"who":"darryl","say":[{"act":"chuckles in agreement"}," Huh ha! That's cool, man."]}
 {"who":"andy","say":"Right?"}
 {"scene":18}
-{"who":"andy","say":"Darryl said, \"Cool, man.\" He called me as cool man."}
+{"who":"andy","mode":"talking-head","say":"Darryl said, \"Cool, man.\" He called me as cool man."}
 {"scene":19}
 {"who":"pam","say":"You know, I really do think it would be worth it to pull over and just take ten minutes to eat."}
 {"who":"nellie","say":"Mmmm--the thing is Pam, I'm gonna be eating while I'm driving, so, I might as well get good at it."}
@@ -124,9 +124,9 @@
 {"who":"nellie","say":"Pam, I barely know how to turn on my computer."}
 {"who":"pam","say":[{"act":"laughs"}]}
 {"scene":23}
-{"who":"pam","say":"Nellie's pretty fearless. And I think she might be maybe even almost sort of fun."}
+{"who":"pam","mode":"talking-head","say":"Nellie's pretty fearless. And I think she might be maybe even almost sort of fun."}
 {"scene":24}
-{"who":"nellie","manner":"whispers","say":["Pam! ",{"act":"she pretends to slam a wrench over the tire service guy's head"},"."]}
+{"who":"nellie","manner":"whispering","say":["Pam! ",{"act":"she pretends to slam a wrench over the tire service guy's head"},"."]}
 {"who":"pam","say":[{"act":"laughs"}]}
 {"scene":25}
 {"who":"oscar","say":["Well, if there's another explanation, I don't really see what it could possibly be. I--",{"act":"gets cut by Andy barging into the convo"}]}
@@ -135,12 +135,12 @@
 {"who":"andy","say":"Why? Is it employee's day or something? I cannot keep track of these BS holidays."}
 {"who":"oscar","say":"Your connection. To Michelle Obama has certain... negative connotations. Most likely, your family were--slave owners."}
 {"who":"andy","say":"Does anyone else think it's possible that I come from slave owners?"}
-{"who":"none","say":[{"act":"everyone raises their hands."}]}
+{"act":"everyone raises their hands."}
 {"scene":26}
 {"who":"darryl","say":"Whoa! That person has really gotten him or herself into quite a predicament."}
 {"scene":27}
 {"who":"andy","say":"Hey mom, it's Andy. Give me a call when you get a chance gotta quick question for you, uhhhh no big deal just about America's national shame, thanks, Bye."}
-{"who":"none","say":[{"act":"Continues"}," Where were we? Uhhhh, yes. Okay. Your...productivity thing."]}
+{"who":"andy","say":[{"act":"Continues"}," Where were we? Uhhhh, yes. Okay. Your...productivity thing."]}
 {"who":"darryl","say":"Yes, yes, yes."}
 {"who":"andy","say":"Great. Ooo! Spreadsheets! Yum, yum!"}
 {"who":"darryl","say":"I included some time saving ideas..."}
@@ -151,14 +151,14 @@
 {"who":"erin","say":"Addor!"}
 {"who":"dwight","say":"Daraas!"}
 {"who":"erin","say":"Qazer!"}
-{"who":"dwight","say":["Daraas!  ",{"act":"asks the rest of the office"}," Does anyone here have fermented mare's milk?"]}
+{"who":"dwight","say":["Daraas! ",{"act":"asks the rest of the office"}," Does anyone here have fermented mare's milk?"]}
 {"scene":29}
 {"who":"pete","say":"Hey Erin!"}
 {"who":"erin","say":"Azem choma! Chomakka-attun!"}
 {"who":"pete","say":"Oh--okay. Sorry."}
 {"scene":30}
 {"who":"nellie","say":"Oh, still, it must great to have something else going on outside of work."}
-{"who":"pam","say":["Yeah--turn signal. It's exciting to be painting again--those are the wipers. So--the--its--just. There you go! Yeah. ",{"act":"chuckles"},"  Yeah, things get so busy with the kids--red light--that it's nice to have that creative outlet--red light! Red light! Red! Red!"]}
+{"who":"pam","say":["Yeah--turn signal. It's exciting to be painting again--those are the wipers. So--the--its--just. There you go! Yeah. ",{"act":"chuckles"}," Yeah, things get so busy with the kids--red light--that it's nice to have that creative outlet--red light! Red light! Red! Red!"]}
 {"who":"nellie","say":"That is brilliant, Pam. I would love to see some of your work."}
 {"who":"pam","say":"Well, since we're stopped at a light, uhhh, here is...the mural I did for Angela's baby."}
 {"who":"nellie","say":"That's amazing, Pam! Oh, I love the lion in the tuxedo!"}
@@ -170,15 +170,15 @@
 {"who":"erin","say":"Because of your slaves."}
 {"who":"andy","say":"Not my slaves, my ancestors'. Maybe. Probably not."}
 {"who":"erin","say":"Well, if it makes you feel any better, the dothraki word for \"slave master\", \"attafrauk!\", is a term of respect. I'm learning how to speak dothraki! Color you impressed?"}
-{"who":"andy","say":"That you're learning a made-up language from HBO's Game of Thrones?  I have a lot going on today...but this was a great nerd-out!"}
+{"who":"andy","say":"That you're learning a made-up language from HBO's Game of Thrones? I have a lot going on today...but this was a great nerd-out!"}
 {"who":"erin","say":"Dwight, you didn't tell me you were teaching me a fake language."}
 {"who":"dwight","say":"People laughed at Klingon at first, and now you can major in it."}
 {"scene":32}
 {"who":"andy","say":"Hi guys."}
 {"who":"phyllis","say":"Hey boss! I am so thirsty. Could I have a scoop of water?"}
 {"who":"andy","say":"Yeah. You don't have to ask me."}
-{"who":"none","say":[{"act":"Phyllis lets out stifled laughter"}]}
-{"who":"andy","say":["Ha ha! Okay. Great. Very funny. I get it. Just because my ancestors happen to be--",{"act":"ringtone of Dixie plays"},".  Very funny, Kevin. Changed my ringtone. Very funny. I liked the original song on my ringtone, which, you may remember, was \"Diamonds on the Soles of Her Shoes\" by Paul Simon, featurinnnngg Lady Smith--African American--Mambazo."]}
+{"act":"Phyllis lets out stifled laughter"}
+{"who":"andy","say":["Ha ha! Okay. Great. Very funny. I get it. Just because my ancestors happen to be--",{"act":"ringtone of Dixie plays"},". Very funny, Kevin. Changed my ringtone. Very funny. I liked the original song on my ringtone, which, you may remember, was \"Diamonds on the Soles of Her Shoes\" by Paul Simon, featurinnnngg Lady Smith--African American--Mambazo."]}
 {"scene":33}
 {"who":"pam","say":["Good. Very good. ",{"act":"cell phone beeping"},"Oh--no! Here. It's, uh, a text from Andy. \"New special proj. Need fam tree for evbody. Really dig up dirt A.S.A.P.\" And then in parentheses, he wrote out \"as soon as possible.\""]}
 {"who":"nellie","say":"Mm. Ugh, looks like its pretend-y time again. Write back, \"looking for dirt.\""}
@@ -206,7 +206,7 @@
 {"who":"kevin","say":"Wayne Johnson? The Rock?"}
 {"who":"andy","say":"You mean Dwayne? And no. What about Jim Halpert? Uh oh! Turns out, distant relative of the reviled, Richard Nixon!"}
 {"scene":36}
-{"who":"jim","say":["Pam always says I look like Nixon. That's crazy, right? I mean there's nothing there. True--",{"act":"touches his nose"}," Oh no."]}
+{"who":"jim","mode":"talking-head","say":["Pam always says I look like Nixon. That's crazy, right? I mean there's nothing there. True--",{"act":"touches his nose"}," Oh no."]}
 {"scene":37}
 {"who":"andy","say":["Dwight's grandfather was a--",{"act":"is interrupted by Dwight"},"."]}
 {"who":"dwight","say":["Was a member of the Bund. Which is not technically the same thing as the Nazi party. So...",{"act":"clears throat"}]}
@@ -223,16 +223,16 @@
 {"who":"andy","say":"Might've done. And how... do you figure?"}
 {"who":"oscar","say":"Your family's rich! I have to believe that a big part of the Bernard fortune was earned on the backs of slaves."}
 {"who":"andy","say":"You know, there's nothing wrong with being successful in America, Oscar! I'm not gonna apologize for my family's wealth. That wealth, could one day benefit society...if capital gains are ever taxed as the same rate as earned income."}
-{"who":"andy","say":[{"act":"ringtone of Dixie plays"},"  Okay, Kevin did that. I do not wish I was in Dixie."]}
-{"who":"andy","say":[{"act":"answers phone"},"  Hey mom, how are ya? Did any Bernards ever own a plantation in the south?"]}
-{"who":"andy","say":[{"act":"to the group"},"  She said no! Take that!"]}
-{"who":"andy","say":[{"act":"gets back on phone"},"  Follow up question. Did any Bernards, ever, make money, in an unsavory way?"]}
+{"who":"andy","say":[{"act":"ringtone of Dixie plays"}," Okay, Kevin did that. I do not wish I was in Dixie."]}
+{"who":"andy","say":[{"act":"answers phone"}," Hey mom, how are ya? Did any Bernards ever own a plantation in the south?"]}
+{"who":"andy","say":[{"act":"to the group"}," She said no! Take that!"]}
+{"who":"andy","say":[{"act":"gets back on phone"}," Follow up question. Did any Bernards, ever, make money, in an unsavory way?"]}
 {"who":"andy","say":[{"act":"speaks quietly into the phone"}," I just asked you! Why didn't you just say that?"]}
 {"who":"andy","say":[{"act":"continues speaking quietly"}," Oh, stop! Stop! Stop talking! Stop taking! That's--no! I don't wanna know that. Ok. You're interrupting a meeting I have to go. Love you. Bye."]}
 {"who":"andy","say":[{"act":"faces the group"}," Well, turns out the Bernard's of yore did not own slaves."]}
 {"who":"oscar","say":"Really?"}
 {"who":"andy","say":"We merely transported them. Which at worst, makes us amoral middlemen."}
-{"who":"none","say":[{"act":"Clark begins to clap but Pete immediately stops him."}]}
+{"act":"Clark begins to clap but Pete immediately stops him."}
 {"scene":38}
 {"who":"andy","say":"Yo, d-dog. I need your help. I'm trying to think of things I can say that make it sound like I had a more difficult childhood than I actually had."}
 {"who":"darryl","say":"You're gonna po' mouth"}
@@ -264,10 +264,10 @@
 {"who":"darryl","say":"I love Philly!"}
 {"who":"jim","say":"Right?"}
 {"who":"darryl","say":"It's not even a thought--"}
-{"who":"jim","say":"Not even a thought!  It's not even that far away! I could still commute! Exactly. Exactly! Alright!"}
+{"who":"jim","say":"Not even a thought! It's not even that far away! I could still commute! Exactly. Exactly! Alright!"}
 {"who":"darryl","say":"What? Wait, wait, wait? So what? This happening?"}
-{"who":"jim","say":"Oh, it's happening!  Let's just keep it between you and me for right now."}
-{"who":"darryl","say":"Yeah. Yeah, yeah, yeah. For sure. For sure. for sure. Man!  And Pam's into it?"}
+{"who":"jim","say":"Oh, it's happening! Let's just keep it between you and me for right now."}
+{"who":"darryl","say":"Yeah. Yeah, yeah, yeah. For sure. For sure. for sure. Man! And Pam's into it?"}
 {"who":"jim","say":"We, uh, we haven't talked about. But I think that she's--I think she understands... what this is."}
 {"who":"darryl","say":"Oh, come on, man. I thought you had something real."}
 {"who":"jim","say":"What? No, no, no! Come on! This is real!"}
@@ -279,24 +279,24 @@
 {"who":"nellie","say":"Needs something, doesn't it? I'm thinking...a mural."}
 {"who":"pam","say":"You mean me?"}
 {"who":"nellie","say":"Yes! You! You are soo talented! It's going to be my next special project. Hiring Scranton's most dangerous young muralist to paint the warehouse wall."}
-{"who":"pam","say":["Oh my god! I love it! Uh, I--Nellie, this is brilliant!  ",{"act":"sees Jim"}," Hey!"]}
+{"who":"pam","say":["Oh my god! I love it! Uh, I--Nellie, this is brilliant! ",{"act":"sees Jim"}," Hey!"]}
 {"who":"jim","say":"Hey! Can I talk you? For a second?"}
 {"who":"nellie","say":"Anything you have to say to her, you can say to me. She never loved you!"}
 {"who":"pam","say":["What?! No! I-I got this. ",{"act":"Laughs"}," Okay?"]}
 {"who":"nellie","manner":"quietly","say":"This is his fault. It is not your fault. I'm gonna find you someone better, and rich."}
 {"scene":42}
-{"who":"nellie","say":"And Filipino. But we'll break that to her later."}
+{"who":"nellie","mode":"talking-head","say":"And Filipino. But we'll break that to her later."}
 {"scene":43}
 {"who":"nellie","to":"darryl","say":"You know what this is all about."}
 {"who":"darryl","say":"Yeah. You too, huh?"}
 {"who":"nellie","say":"Yeah. Go on, spill it. Tell her all the gory details, youuuu sssnake!"}
 {"scene":44}
-{"who":"darryl","say":["Hey! He deserves this. And he said I could get in on it too.  ",{"act":"whispers"}," Yeah."]}
+{"who":"darryl","say":["Hey! He deserves this. And he said I could get in on it too. ",{"act":"whispers"}," Yeah."]}
 {"who":"nellie","say":"Ohhh, Pam, nooo! Oh, I can't bear to watch this."}
 {"scene":45}
-{"who":"jim","say":"I don't know what I was so worried about. I have the best wife in the world."}
+{"who":"jim","mode":"talking-head","say":"I don't know what I was so worried about. I have the best wife in the world."}
 {"scene":46}
-{"who":"pam","say":"I still can't believe he didn't tell me."}
+{"who":"pam","mode":"talking-head","say":"I still can't believe he didn't tell me."}
 {"scene":47}
 {"who":"pam","say":["I was helping Nellie drive--",{"act":"Stanley interrupts"}]}
 {"who":"stanley","say":"Do not care."}

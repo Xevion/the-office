@@ -16,7 +16,7 @@
 {"who":"pam","say":"I said happy birthday."}
 {"who":"michael","say":"Thank you! That's really nice."}
 {"scene":3}
-{"who":"michael","say":"Today is my B-day, and people around here just go crazy for it. I don't know why. Oh! Fun fact. I share my birthday with Eva Longoria. So, I have a perfect ice-breaker if I ever meet Terry Hatcher."}
+{"who":"michael","mode":"talking-head","say":"Today is my B-day, and people around here just go crazy for it. I don't know why. Oh! Fun fact. I share my birthday with Eva Longoria. So, I have a perfect ice-breaker if I ever meet Terry Hatcher."}
 {"scene":4}
 {"who":"michael","say":"What's up?"}
 {"who":"jim","say":"Hey. ...Oh, happy birthday."}
@@ -35,11 +35,11 @@
 {"who":"dwight","say":"Mmm. Maybe I should get one."}
 {"who":"michael","say":"Good luck. One of a kind."}
 {"who":"dwight","say":"Ebay. Hm. Question! May I be in charge of the party planning festivities?"}
-{"who":"michael","say":"Not necessary, the party planning committee is all over it.  They've been working twenty-four seven all day yesterday."}
+{"who":"michael","say":"Not necessary, the party planning committee is all over it. They've been working twenty-four seven all day yesterday."}
 {"who":"dwight","say":"Excellent. On my part, I did manage to reserve the..."}
 {"who":"michael","say":"Don't! Nope! Please, don't want to spoil it for anybody. Spoil the surprise."}
 {"who":"dwight","say":["Let's get the party started. ",{"act":"Begins 'raising the roof'"}]}
-{"who":"michael","say":["Let's get the party started.  Not the way I taught you! ",{"act":"Michael joins in"}]}
+{"who":"michael","say":["Let's get the party started. Not the way I taught you! ",{"act":"Michael joins in"}]}
 {"scene":7}
 {"who":"phyllis","say":"When should we bring out the cake, one or one thirty?"}
 {"who":"pam","say":"One's good."}
@@ -78,7 +78,7 @@
 {"who":"kelly","say":"Oh, no! I was watching Grey's Anatomy, and there was a lifeguard on it, and he had skin cancer too."}
 {"who":"jim","say":"Kelly, you know what..."}
 {"scene":11}
-{"who":"kelly","say":"I never really thought about death until Princess Diana died. That was the saddest funeral ever. That and my sister's."}
+{"who":"kelly","mode":"talking-head","say":"I never really thought about death until Princess Diana died. That was the saddest funeral ever. That and my sister's."}
 {"scene":12}
 {"who":"toby","say":"Who brought in donuts?"}
 {"who":"michael","say":"Somebody got donuts for my birthday!"}
@@ -101,7 +101,7 @@
 {"who":"pam","say":"I can sign for it."}
 {"who":"delivery-woman","say":"Oh. Thanks."}
 {"scene":15}
-{"who":"michael","say":"When I was seven, my mother hired a pony and a cart to come to my house for all the kids... and... I got a really bad rash from the pony, and all the kids got to ride the pony and I had to go inside, and my mother was rubbing cream on me... for probably three hours, and I never came outside. And by the time I got out the pony was already in the truck. And around the corner. So that was my worst birthday."}
+{"who":"michael","mode":"talking-head","say":"When I was seven, my mother hired a pony and a cart to come to my house for all the kids... and... I got a really bad rash from the pony, and all the kids got to ride the pony and I had to go inside, and my mother was rubbing cream on me... for probably three hours, and I never came outside. And by the time I got out the pony was already in the truck. And around the corner. So that was my worst birthday."}
 {"scene":16}
 {"who":"michael","say":[{"act":"eating donuts while Dwight plays the recorder"}," Stop it. Stop! What is that?"]}
 {"who":"dwight","say":"It's 'For the Longest Time,' by William Joel. It's you favorite song."}
@@ -113,9 +113,9 @@
 {"who":"jim","say":"Sometime today."}
 {"who":"pam","say":"Ohh... poor Kevin."}
 {"scene":18}
-{"who":"pam","say":"If I knew I had a week to live, I would... probably go to Europe. And South America. And the Grand Canyon. And... I would want to see the Pacific Ocean. ...It would be a pretty busy week."}
+{"who":"pam","mode":"talking-head","say":"If I knew I had a week to live, I would... probably go to Europe. And South America. And the Grand Canyon. And... I would want to see the Pacific Ocean. ...It would be a pretty busy week."}
 {"scene":19}
-{"who":"dwight","say":["Uh, that's a list price of four dollars and fifty cents.  Unfortunately, this item is on ",{"act":"watch beeps"}," back... order... ",{"act":"hangs up"}," Michael! Michael! Michael Michael Michael! Come here, come here, come here!  Come here!"]}
+{"who":"dwight","say":["Uh, that's a list price of four dollars and fifty cents. Unfortunately, this item is on ",{"act":"watch beeps"}," back... order... ",{"act":"hangs up"}," Michael! Michael! Michael Michael Michael! Come here, come here, come here! Come here!"]}
 {"who":"michael","say":"What?"}
 {"who":"dwight","say":"Listen up everyone! It is 11:23 exactly, the exact moment when you emerged from your mother's vaginal canal, so... huh?! Right, have a seat. Please."}
 {"who":"michael","say":[{"act":"grinning"}," Ohhh, God."]}
@@ -142,7 +142,7 @@
 {"who":"delivery-boy","say":"Uh, thirty-nine sixty."}
 {"who":"dwight","say":[{"act":"pulls out wallet"}," Thirty nine... sixty."]}
 {"scene":21}
-{"who":"dwight","say":"Why tip someone for a job I'm capable of doing myself? I can deliver food. I can drive a taxi. I can, and do, cut my own hair. I did, however, tip my urologist, because... I am unable to pulverize my own kidney stones."}
+{"who":"dwight","mode":"talking-head","say":"Why tip someone for a job I'm capable of doing myself? I can deliver food. I can drive a taxi. I can, and do, cut my own hair. I did, however, tip my urologist, because... I am unable to pulverize my own kidney stones."}
 {"scene":22}
 {"who":"dwight","say":"Here they come."}
 {"who":"michael","say":"Get in here... everybody."}
@@ -160,12 +160,12 @@
 {"who":"angela","say":"No."}
 {"who":"michael","say":["Mm-kay. Get whatever you want. ",{"act":"under breath"}," And choke on it."]}
 {"scene":23}
-{"who":"michael","say":"When I was sixteen, I was supposed to go out on a date with a girl named Julie. But there was another Michael in the class that she apparently thought the date was with, so she went out with him, on my birthday. And, she got him a cake, at the restaurant. And it wasn't even his birthday, but I heard about it the next day in school. So... That was the worst birthday I think I ever had."}
+{"who":"michael","mode":"talking-head","say":"When I was sixteen, I was supposed to go out on a date with a girl named Julie. But there was another Michael in the class that she apparently thought the date was with, so she went out with him, on my birthday. And, she got him a cake, at the restaurant. And it wasn't even his birthday, but I heard about it the next day in school. So... That was the worst birthday I think I ever had."}
 {"scene":24}
-{"who":"jim","say":"So. We got Kev some stuff. Um... a party pack of M&M's, his favorite candy. A DVD of American Pie 2, which is his favorite movie, and, he lent it to Creed, so, I can guarantee you he won't get that back."}
-{"who":"pam","say":"Sixty-nine cup of noodles."}
-{"who":"jim","say":"Which we realize sounds crass, but, it... is his favorite number."}
-{"who":"pam","say":"And his favorite lunch."}
+{"who":"jim","mode":"talking-head","say":"So. We got Kev some stuff. Um... a party pack of M&M's, his favorite candy. A DVD of American Pie 2, which is his favorite movie, and, he lent it to Creed, so, I can guarantee you he won't get that back."}
+{"who":"pam","mode":"talking-head","say":"Sixty-nine cup of noodles."}
+{"who":"jim","mode":"talking-head","say":"Which we realize sounds crass, but, it... is his favorite number."}
+{"who":"pam","mode":"talking-head","say":"And his favorite lunch."}
 {"scene":25}
 {"who":"dwight","say":["Hey temp, you know uh, we still got five feet of sandwich left ",{"act":"pulls ice cream cake out of freezer"},"."]}
 {"who":"ryan","say":[{"act":"making peanut butter and jelly sandwich"}," Someone ate three feet of that thing?"]}
@@ -221,7 +221,7 @@
 {"who":"toby","say":"I don't really think people are in the laughing mood."}
 {"who":"michael","say":"Why are you here? I didn't even invite you to my birthday party."}
 {"who":"toby","say":"I work here."}
-{"who":"michael","manner":"mocking voice","say":["Nyeh, I work here. ",{"act":"to Kevin"}," Alright, well, you know what, since Toby doesn't speak for everybody and I am your boss, I... think you should just go home. Take the rest of the afternoon off. Take a sick day."]}
+{"who":"michael","manner":"in a mocking voice","say":["Nyeh, I work here. ",{"act":"to Kevin"}," Alright, well, you know what, since Toby doesn't speak for everybody and I am your boss, I... think you should just go home. Take the rest of the afternoon off. Take a sick day."]}
 {"who":"kevin","say":"If I go home now, I'll just drive myself crazy."}
 {"who":"michael","say":"Well, you're pretty much driving everyone else here crazy... crazy with worry."}
 {"scene":30}
@@ -247,7 +247,7 @@
 {"who":"pam","say":"Who is that?"}
 {"who":"jim","say":"Is that Michael?"}
 {"scene":34}
-{"who":"michael","say":"Yeah, I've been pretty much skating my whole life. I thought about playing in the NHL, but, you're on the road so much. You got no time to spend with your wife and kids. And I really want a wife and kids."}
+{"who":"michael","mode":"talking-head","say":"Yeah, I've been pretty much skating my whole life. I thought about playing in the NHL, but, you're on the road so much. You got no time to spend with your wife and kids. And I really want a wife and kids."}
 {"scene":35}
 {"who":"pam","say":"I got it."}
 {"who":"michael","say":"Hey Pam, all this stuff with Kevin... um, it's pretty scary. And I'm thinking that uh, next time you're in the shower, you should check yourself out. You know, give yourself an exam. Those things are like ticking time bags. Alright? Think about it."}
@@ -259,20 +259,20 @@
 {"who":"michael","say":"Okay. Well. Live strong."}
 {"who":"kevin","say":"Okay, Michael."}
 {"who":"michael","say":"Alright."}
-{"who":"carrol","say":"Michael?"}
+{"who":"carol","say":"Michael?"}
 {"who":"michael","say":"Yeah. Carol? She sold me my condo! Hey! What, is this place on the market? Or..."}
-{"who":"carrol","say":"Uhh, no, I... don't just sell real estate. Uh, my daughter has a skating lesson."}
+{"who":"carol","say":"Uhh, no, I... don't just sell real estate. Uh, my daughter has a skating lesson."}
 {"who":"michael","say":"Oh, these... all your kids?"}
-{"who":"carrol","say":"No just the front two."}
+{"who":"carol","say":"No just the front two."}
 {"who":"michael","say":"Oh, hey guys. Whats up? You wanna go for a ride? Is that okay?"}
-{"who":"carrol","say":"Sure."}
+{"who":"carol","say":"Sure."}
 {"who":"michael","say":"Cool. Alright. Grab on. Here we go. Ready? Hang on tight. Alright. We are moving. We are reaaallly mooovin' now!"}
 {"scene":37}
 {"who":"michael","say":["Push. Good! That's great. You got it. ",{"act":"Kevin's phone rings"}," Excuse me."]}
 {"who":"kevin","say":["Hello? Yeah okay. Alright. Okay, I will, thanks. ",{"act":"hangs up"}," It was negative."]}
 {"who":"michael","say":["Oh... God... ",{"act":"stomps"}," God! ",{"act":"throws hockey stick and yellow paper bracelet down"}," We're gonna beat this, okay? We're gonna... come here ",{"act":"hugs Kevin"},"."]}
 {"scene":38}
-{"who":"michael","say":"Well, apparently in the medicine community, negative means good. Which makes absolutely no sense. In the real world community, that would... be... chaos."}
+{"who":"michael","mode":"talking-head","say":"Well, apparently in the medicine community, negative means good. Which makes absolutely no sense. In the real world community, that would... be... chaos."}
 {"scene":39}
 {"who":"kevin","say":"This is awesome. Thanks, you guys."}
 {"who":"michael","say":"Okay, who's this from? Wowwwee, look at that! Jersey!"}
@@ -285,16 +285,16 @@
 {"who":"pam","say":"This is from all of us."}
 {"who":"michael","say":"Oh! You didn't need to do that. ...Nightswept. This is... really amazing. Thank you. I love it."}
 {"scene":40}
-{"who":"pam","say":"Michael's birthday was actually pretty cool. It was a good day. I don't know... It was a good day."}
+{"who":"pam","mode":"talking-head","say":"Michael's birthday was actually pretty cool. It was a good day. I don't know... It was a good day."}
 {"scene":41,"deleted":1}
-{"who":"jim","say":"Michael's birthday. It's pretty fun to watch, actually. He gets very excited, and then he eats a lot of cake. And then he runs around the office. Then he has a sugar crash in the afternoon. And then he falls asleep. And that's when we get our work done."}
+{"who":"jim","mode":"talking-head","say":"Michael's birthday. It's pretty fun to watch, actually. He gets very excited, and then he eats a lot of cake. And then he runs around the office. Then he has a sugar crash in the afternoon. And then he falls asleep. And that's when we get our work done."}
 {"scene":42,"deleted":1}
 {"who":"dwight","say":"Let's get the party started."}
 {"who":"michael","say":["That's not how I taught you, right? ",{"act":"singing"}," My hump, my hump, my lovely lady lump Check it out ",{"act":"Dwight imitating drumbeat"}]}
 {"scene":43,"deleted":2}
-{"who":"dwight","say":"Michael's birthday is hard for me because he gets very excited. But he's also under a lot of pressure, which builds up until he's ready to explode. As his right-hand man, it's my job to release that pressure so that he can enjoy himself, if only for a moment."}
+{"who":"dwight","mode":"talking-head","say":"Michael's birthday is hard for me because he gets very excited. But he's also under a lot of pressure, which builds up until he's ready to explode. As his right-hand man, it's my job to release that pressure so that he can enjoy himself, if only for a moment."}
 {"scene":44,"deleted":3}
-{"who":"michael","say":"Okay, here's the thing about bosses and employees. A good boss will say, \"Hey, it's my birthday. Celebrate me.\" A great boss will say, \"Hey, it's my birthday. Celebrate yourselves, because you are the ones who made me great, and I will acknowledge your contributions with donuts.\""}
+{"who":"michael","mode":"talking-head","say":"Okay, here's the thing about bosses and employees. A good boss will say, \"Hey, it's my birthday. Celebrate me.\" A great boss will say, \"Hey, it's my birthday. Celebrate yourselves, because you are the ones who made me great, and I will acknowledge your contributions with donuts.\""}
 {"scene":45,"deleted":4}
 {"who":"michael","say":"Good. You know, Ryan, you didn't have to get me a present."}
 {"who":"ryan","say":"I won't."}
@@ -302,22 +302,22 @@
 {"who":"ryan","say":"Okay, good. I think I'm gonna go."}
 {"who":"michael","say":"No, I think you're gonna stay."}
 {"scene":46,"deleted":5}
-{"who":"michael","say":"On my 20th birthday, my supposed best friend, Sam Ambrose, ditched me for his twin sister's Sweet Sixteen party. And that was my worst birthday. Until today."}
+{"who":"michael","mode":"talking-head","say":"On my 20th birthday, my supposed best friend, Sam Ambrose, ditched me for his twin sister's Sweet Sixteen party. And that was my worst birthday. Until today."}
 {"scene":47,"deleted":6}
 {"who":"kevin","say":["Can you please stop staring at me? ",{"act":"Dwight continues to stare and then walks away"}]}
 {"scene":48,"deleted":6}
-{"who":"dwight","say":["To think that a man's skin could turn on him. It's brilliant, 'cause you'd never expect it. Most people think of their skin as an ally. ",{"act":"scoffs"}," Makes me rethink having skin at all."]}
+{"who":"dwight","mode":"talking-head","say":["To think that a man's skin could turn on him. It's brilliant, 'cause you'd never expect it. Most people think of their skin as an ally. ",{"act":"scoffs"}," Makes me rethink having skin at all."]}
 {"scene":49,"deleted":7}
 {"who":"michael","say":[{"act":"knock on door"}," Mmm-hmm."]}
 {"who":"ryan","say":"Hey. I got the information."}
 {"who":"michael","say":"Oh, good. Okay. Don't tell me, tell them."}
-{"who":"ryan","say":[{"act":"turns to camera"}," \"The survival rate for localized melanoma is 98%.\""]}
-{"who":"michael","say":"Oh, my God. That's a piece of cake. That's a piece of cake. Oh, 2%. Jeez, that's good."}
-{"who":"ryan","say":[{"act":"looking at camera"}," \"There was 7,800 deaths from melanoma in 2005.\""]}
-{"who":"michael","say":"Out of, like, 18 billion Americans, so, no worry."}
-{"who":"ryan","say":"\"For localized melanoma, the five-year survival rate is 98%. The survival rates for regional and...\""}
-{"who":"michael","say":"Those were probably misdiagnosed. I mean, anybody with a zit goes in and says, \"I have cancer.\""}
-{"who":"ryan","say":"\"The skin is the largest organ of the body.\""}
-{"who":"michael","say":"Untrue. The heart is bigger than the skin. If you stretched the heart out, it would cover more than the entire body."}
+{"who":"ryan","mode":"talking-head","say":[{"act":"turns to camera"}," \"The survival rate for localized melanoma is 98%.\""]}
+{"who":"michael","mode":"talking-head","say":"Oh, my God. That's a piece of cake. That's a piece of cake. Oh, 2%. Jeez, that's good."}
+{"who":"ryan","mode":"talking-head","say":[{"act":"looking at camera"}," \"There was 7,800 deaths from melanoma in 2005.\""]}
+{"who":"michael","mode":"talking-head","say":"Out of, like, 18 billion Americans, so, no worry."}
+{"who":"ryan","mode":"talking-head","say":"\"For localized melanoma, the five-year survival rate is 98%. The survival rates for regional and...\""}
+{"who":"michael","mode":"talking-head","say":"Those were probably misdiagnosed. I mean, anybody with a zit goes in and says, \"I have cancer.\""}
+{"who":"ryan","mode":"talking-head","say":"\"The skin is the largest organ of the body.\""}
+{"who":"michael","mode":"talking-head","say":"Untrue. The heart is bigger than the skin. If you stretched the heart out, it would cover more than the entire body."}
 {"scene":50,"deleted":8}
-{"who":"angela","say":"I'm not afraid of dying. I know where I'm going. But if I were Kevin, I might be terrified. Gluttony."}
+{"who":"angela","mode":"talking-head","say":"I'm not afraid of dying. I know where I'm going. But if I were Kevin, I might be terrified. Gluttony."}

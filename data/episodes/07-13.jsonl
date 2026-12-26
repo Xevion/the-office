@@ -1,15 +1,15 @@
 {"scene":1}
 {"who":"david-brent","say":"Oh, sorry, mate."}
-{"who":"michael","manner":"English accent","say":"Oh, sorry, mate. Excuse me. Mate."}
+{"who":"michael","manner":"in an English accent","say":"Oh, sorry, mate. Excuse me. Mate."}
 {"who":"david-brent","manner":"laughing","say":"What you doing?"}
 {"who":"michael","say":"English?"}
 {"who":"david-brent","say":"You picked on the wrong person, I can tell you that."}
 {"who":"michael","say":"Oh no no, I'm not picking on you at all. You're English, correct?"}
 {"who":"david-brent","say":"Yeah big time, yeah."}
-{"who":"michael","say":"I'm working on an English character. Would you mind gi...  It's called Reginald Pooftah."}
+{"who":"michael","say":"I'm working on an English character. Would you mind gi... It's called Reginald Pooftah."}
 {"who":"david-brent","say":"Ooh! David Brent, my liege. How are you?"}
 {"who":"michael","say":"Michael Scott."}
-{"who":"david-brent","say":["Oh, there you go. I do characters as well. I got a Chinese fella. He's called Ho Li ",{"act":"bleep"},".  That's what it sounds like."]}
+{"who":"david-brent","say":["Oh, there you go. I do characters as well. I got a Chinese fella. He's called Ho Li ",{"act":"bleep"},". That's what it sounds like."]}
 {"who":"michael","say":[{"act":"laughing"}]}
 {"who":"david-brent","say":"Herrow! Herrow!"}
 {"who":"michael","say":"I do Ping. Herrow. I Ping!"}
@@ -29,7 +29,7 @@
 {"who":"erin","say":"Your first student is here, Mister Bernard."}
 {"who":"andy","say":"That's actually \"Master of Ceremonies\" Bernard."}
 {"scene":3}
-{"who":"andy","say":"Last year, I went to a seminar called \"The Ten Secrets of Real Estate\". Turns out it was just a ploy to sell me time-shares in Idaho. Cut to, you know, spending a weekend in Boise, terrible time, super lonely. But I get to thinking maybe I should put on my own seminar to lure clients."}
+{"who":"andy","mode":"talking-head","say":"Last year, I went to a seminar called \"The Ten Secrets of Real Estate\". Turns out it was just a ploy to sell me time-shares in Idaho. Cut to, you know, spending a weekend in Boise, terrible time, super lonely. But I get to thinking maybe I should put on my own seminar to lure clients."}
 {"scene":4}
 {"who":"erin","say":["Oh it's... ",{"act":"points to conference room"}]}
 {"who":"michael","say":[{"act":"enters"}," ",{"act":"in a gruff voice"}," Hello, I am here for the small business seminar."]}
@@ -38,10 +38,10 @@
 {"who":"erin","say":"Ooh. Wait, Michael?"}
 {"who":"michael","say":"Okay."}
 {"scene":5}
-{"who":"michael","say":"I am the plant. Every great seminar has one. My job is to make the speaker look good, and I do this through the techniques of leading questions and laughing at all jokes. And the character \"Mikanos\", is just a little added flava. \"Mikanos\" is loosely based on another character I do, \"Spiros\", who is more about the ladies."}
+{"who":"michael","mode":"talking-head","say":"I am the plant. Every great seminar has one. My job is to make the speaker look good, and I do this through the techniques of leading questions and laughing at all jokes. And the character \"Mikanos\", is just a little added flava. \"Mikanos\" is loosely based on another character I do, \"Spiros\", who is more about the ladies."}
 {"scene":6}
 {"who":"andy","say":"Thank you so much Tuna Turner. You are simply the best."}
-{"who":"jim","say":"Listen, this isn't a favor, all right?  This is a good idea. We all win."}
+{"who":"jim","say":"Listen, this isn't a favor, all right? This is a good idea. We all win."}
 {"who":"andy","say":"Go higher. I get super flexible when I'm nervous."}
 {"who":"jim","say":["Wow. ",{"act":"sees guy at Erin's desk"}," Stop, stop, stop, stop, stop, stop. Hey, Andy, I'm really, really sorry to do this to you, but I have a meeting today that I totally forgot, so I can't be apart of this seminar."]}
 {"who":"andy","say":"No. What? You can't do that. You are a critical part of this seminar. You're the charming warm-up guy,"}
@@ -50,7 +50,7 @@
 {"who":"jim","say":"I'm really sorry. I can't do it."}
 {"who":"andy","say":"You can't. You can't."}
 {"scene":7}
-{"who":"andy","say":"I can't have this go badly. I'm a terrible salesman, and I haven't been making very many sales lately, or ever. This is my only idea on how to turn things around. If it goes badly, I might lose my job, which would suck because this is the only job I've ever been good at."}
+{"who":"andy","mode":"talking-head","say":"I can't have this go badly. I'm a terrible salesman, and I haven't been making very many sales lately, or ever. This is my only idea on how to turn things around. If it goes badly, I might lose my job, which would suck because this is the only job I've ever been good at."}
 {"scene":8}
 {"who":"jim","say":"Will you let me know when this whole seminar thing's over?"}
 {"who":"pam","say":"What's going on? Do you know that guy?"}
@@ -81,11 +81,11 @@
 {"who":"andy","say":"What? I already lost Jim. Salesmen are suppose to help each other out. We're suppose to be a team."}
 {"who":"dwight","say":"We're no more a team than the people staying in the same hotel are a team."}
 {"scene":11}
-{"who":"michael","say":"You know what might be kind of fun?  I was thinking , you know Andy is having a seminar today? What if we went in as a greek couple? Mikanos and..."}
+{"who":"michael","say":"You know what might be kind of fun? I was thinking , you know Andy is having a seminar today? What if we went in as a greek couple? Mikanos and..."}
 {"who":"holly","say":"Oh, I don't know, Michael. I'm not feeling up to that."}
 {"who":"michael","say":"Okay."}
 {"scene":12}
-{"who":"michael","say":"Holly broke up with A.J last week, which is the greatest thing that has ever happened... to me. To Holly, it's been the worst week of her life, and I know for a fact that there was a week for her in high school when she got mono and her first period ever. Too much information? That's what I thought. But, you know what? Here I am using it."}
+{"who":"michael","mode":"talking-head","say":"Holly broke up with A.J last week, which is the greatest thing that has ever happened... to me. To Holly, it's been the worst week of her life, and I know for a fact that there was a week for her in high school when she got mono and her first period ever. Too much information? That's what I thought. But, you know what? Here I am using it."}
 {"scene":13}
 {"who":"michael","say":[{"act":"as Mikanos"}," If-a you change-a you mind, why don't you talk to Mikanos?"]}
 {"who":"holly","say":"Is Mikanos greek? He sounds Italian."}
@@ -99,7 +99,7 @@
 {"who":"pam","say":"I don't think that's a word."}
 {"who":"erin","say":"I'm playing Scrabble with Gabe, and I've never won a game."}
 {"scene":15}
-{"who":"erin","say":"The winner gets to pick the movie we watch. I have won no games. So far I've seen \"The Shining\", \"Rosemary's Baby\", \"The Ring\". Not really my thing. Although, I... I do like the early parts of the movies where they have a perfect family and everything."}
+{"who":"erin","mode":"talking-head","say":"The winner gets to pick the movie we watch. I have won no games. So far I've seen \"The Shining\", \"Rosemary's Baby\", \"The Ring\". Not really my thing. Although, I... I do like the early parts of the movies where they have a perfect family and everything."}
 {"scene":16}
 {"who":"pam","say":"You want some help?"}
 {"who":"erin","say":"Really?"}
@@ -143,7 +143,9 @@
 {"scene":19}
 {"who":"andy","say":"Kevin, you open it up."}
 {"who":"kevin","say":"Yep."}
-{"who":"andy","say":"Ryan, you come in with your small biz expertise, right? And then Creed:"}
+{"who":"andy","say":"Ryan, you come in with your small biz expertise, right? And then Creed: guest speaker extraordinaire. And then I come in and just close all the sales and stuff. Um, okay, here we go. One, two three!"}
+{"who":"kevin","say":"Go."}
+{"who":"creed","say":"Creed! Ha!"}
 {"scene":20}
 {"who":"andy","say":"Welcome everybody. Awesome to see you guys. My name is Andy Bernard but you can call me The Nard Dog."}
 {"who":"older-woman","say":"Hi Nard Dog. I'm Lu Peachem."}
@@ -198,7 +200,7 @@
 {"who":"michael","say":"She will have a greekaccino."}
 {"who":"hank","say":"I don't know what that is."}
 {"who":"michael","say":"It..."}
-{"who":"holly","manner":"with accent","say":"It's a very strong coffee with milk from a goat."}
+{"who":"holly","manner":"in an accent","say":"It's a very strong coffee with milk from a goat."}
 {"who":"michael","say":[{"act":"laughs"}," I can't believe-ee. It's a miracle. She can talk!"]}
 {"who":"holly","say":"No more brain damage."}
 {"who":"michael","say":"No more brain damage!"}
@@ -207,14 +209,15 @@
 {"who":"holly","say":"I don't know."}
 {"scene":31}
 {"who":"andy","say":["Ladies and gentlemen, our special guest speaker will provoke you. He will inspire you. He is... Creed Bratton. ",{"act":"applause"}]}
-{"who":"creed","say":"Two eyes, two ears, a chin, a mouth, ten fingers, two nipples. A butt, two kneecaps, a penis. I have just described to you the Loch Ness Monster. And the reward for its capture? All the riches in Scotland. So I have one question:"}
+{"who":"creed","say":"Two eyes, two ears, a chin, a mouth, ten fingers, two nipples. A butt, two kneecaps, a penis. I have just described to you the Loch Ness Monster. And the reward for its capture? All the riches in Scotland. So I have one question: Why are you here?"}
+{"who":"andy","say":[{"act":"clapping"}," Okay. All right, ladies and gentlemen, it is now time for the rarest of things, an actual free lunch. There are sandwiches in the back. Certainly help yourselves. We'll meet back up in an hour."]}
 {"scene":32}
 {"who":"gabe","say":"I picked out our movie. It's called \"Suspiria\". It pushes all the boundaries. All your preconceived notions about what horror can be come crashing down."}
 {"who":"erin","say":"When I win..."}
 {"who":"gabe","say":"Ooh."}
 {"who":"erin","say":"We're gonna watch \"Wall-e\", where all the boundaries of color are pushed."}
 {"scene":33}
-{"who":"gabe","say":"It is hard to explain why Erin is doing so well today. The only thing I can think is Erin is living out some \"Slumdog Millionaire\" scenario, where every word she's playing has a connection to her orphan past. It's possible."}
+{"who":"gabe","mode":"talking-head","say":"It is hard to explain why Erin is doing so well today. The only thing I can think is Erin is living out some \"Slumdog Millionaire\" scenario, where every word she's playing has a connection to her orphan past. It's possible."}
 {"scene":34}
 {"who":"dwight","say":"So what's your crazy business pipe dream?"}
 {"who":"guy","say":"Well, I started my own golf supply company."}
@@ -235,7 +238,7 @@
 {"who":"darryl","manner":"whispering","say":"They're a bunch of jackals."}
 {"who":"andy","say":"What?"}
 {"who":"darryl","say":"They left you in the lurch, and if they want to jump in, it means you're almost there. You did this. Bring it home."}
-{"who":"andy","to":["dwight","stanley","phyllis"],"say":":"}
+{"who":"andy","to":["dwight","stanley","phyllis"],"say":": Let me tell you what you can do with your offer to help. You can table it and offer it up another time. Just know that I really appreciate the gesture."}
 {"scene":36}
 {"who":"andy","say":["Hi. Hope you enjoyed your lunch. Welcome back. ",{"act":"to Michael and Holly"}," Ooh. Well, hello. Welcome to the seminar. Hey, man. What's goin' on?"]}
 {"who":"dwight","manner":"whispering","say":"You're gonna blow it."}
@@ -252,7 +255,7 @@
 {"scene":38}
 {"who":"erin","say":"I played \"ape.\""}
 {"scene":39}
-{"who":"jim","manner":"on phone","say":"I just want to make a point to that last caller. I disagree. I don't think it is the running game at all. I think we do have to make a few moves in this off-season."}
+{"who":"jim","manner":"on the phone","say":"I just want to make a point to that last caller. I disagree. I don't think it is the running game at all. I think we do have to make a few moves in this off-season."}
 {"scene":40}
 {"who":"andy","say":"Wow! What a day, right? Guess you guys are probably ready to go. And you got my business card, so..."}
 {"who":"michael","say":[{"act":"as Mikanos"}," Dah, dah, dah, dah, dah. You know, I like you. I'm going to give you my secret gyro recipe. Come out here since it's a secret, and I'll tell you. ",{"act":"exits conference room"}," ",{"act":"normal voice"}," All, you have to close right now."]}
@@ -268,16 +271,16 @@
 {"who":"jim","say":"Ohh! Good-bye."}
 {"who":"pam","say":"Stop. Out with it."}
 {"scene":42}
-{"who":"pam","say":"Here's the story. That guy in there is Jim's childhood friend, Tom."}
-{"who":"jim","say":"Tom Witochkin. One of my best buddies, actually."}
-{"who":"pam","say":"And when they were both in the third grade, Jim was placed in the top reading group."}
-{"who":"jim","say":"I was blue group, so it was second from the top."}
-{"who":"pam","say":"And Tom..."}
-{"who":"jim","say":"Was in the green group."}
-{"who":"pam","say":"And Jim's mom suggested that Jim spend time hanging with the kids in his reading group, because she though that would be a good influence."}
-{"who":"jim","say":"And that's what I told him."}
-{"who":"pam","say":"Right. But how'd you say it?"}
-{"who":"jim","say":"\"My mom thinks you're too dumb to hang out with.\""}
+{"who":"pam","mode":"talking-head","say":"Here's the story. That guy in there is Jim's childhood friend, Tom."}
+{"who":"jim","mode":"talking-head","say":"Tom Witochkin. One of my best buddies, actually."}
+{"who":"pam","mode":"talking-head","say":"And when they were both in the third grade, Jim was placed in the top reading group."}
+{"who":"jim","mode":"talking-head","say":"I was blue group, so it was second from the top."}
+{"who":"pam","mode":"talking-head","say":"And Tom..."}
+{"who":"jim","mode":"talking-head","say":"Was in the green group."}
+{"who":"pam","mode":"talking-head","say":"And Jim's mom suggested that Jim spend time hanging with the kids in his reading group, because she though that would be a good influence."}
+{"who":"jim","mode":"talking-head","say":"And that's what I told him."}
+{"who":"pam","mode":"talking-head","say":"Right. But how'd you say it?"}
+{"who":"jim","mode":"talking-head","say":"\"My mom thinks you're too dumb to hang out with.\""}
 {"scene":43}
 {"who":"andy","say":"Okay, who would like to purchase this small business package from me right now? Yes, we got one. Okay, the snowball is rolling. Who else? You can put it off for a couple of days, but I guarantee you, eventually you're gonna realize you need this. So the only thing that's gonna be different is you'll be a couple of days behind where you would be if you bought this from me right now. So who's gonna buy one right now?"}
 {"who":"older-woman","say":"I'll take one."}
@@ -311,7 +314,7 @@
 {"who":"dwight","say":"Andy. I didn't think you had it in ya."}
 {"who":"andy","say":"Well, I guess when you looked in me, you forgot about my balls. They're on the outside. Don't how you missed 'em."}
 {"scene":46}
-{"who":"holly","manner":"with accent","say":"Wonderful seminar!"}
+{"who":"holly","manner":"in an accent","say":"Wonderful seminar!"}
 {"who":"michael","say":[{"act":"as Mikanos"}," Almost as good as the first day when we first met. You are the love of my life. Come to me, Necropolis. Put your lips on my lips. Come on."]}
 {"who":"holly","say":"Michael, I should get back to work."}
 {"who":"michael","say":["What? Come on. It's time for grapes. ",{"act":"regular voice"}," Real fun day."]}

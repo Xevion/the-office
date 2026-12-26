@@ -41,7 +41,7 @@
 {"who":"andy","say":"Is this Robert's attempt to embarrass me?"}
 {"who":"erin","say":["No, of course not. It's just - I think it's like if we make an exception for you, then we have to make an exception for the water guy, and then, it's like, where does it end? So just... ",{"act":"puts visitors tag on Andy"}]}
 {"scene":6}
-{"who":"andy","say":"Why is it when other people spend all their time at the office, they're rewarded for it, and when I do it, I am told it's a little much? ...Is it because I am not an employee anymore, because that's what it feels like."}
+{"who":"andy","mode":"talking-head","say":"Why is it when other people spend all their time at the office, they're rewarded for it, and when I do it, I am told it's a little much? ...Is it because I am not an employee anymore, because that's what it feels like."}
 {"scene":7}
 {"who":"jim","say":"All right, well, enjoy the alumni game."}
 {"who":"dwight","say":"Good, we have a deal?"}
@@ -66,7 +66,7 @@
 {"who":"robert","say":"Can everyone just, please... I had a one-man saturnalia last night, in celebration of the finalization of my divorce. I got into a case of Australian reds, and - how should I say this - Columbian whites. What - what is this about, uh, Binghamton?"}
 {"who":"kevin","say":"The branch closed. Forever."}
 {"scene":8}
-{"who":"robert","say":"Closing the Binghamton branch never occurred to me before today. Or, I guess, last night. But, in vino veritas as they say, I'm not gonna start doubting my drunken self now."}
+{"who":"robert","mode":"talking-head","say":"Closing the Binghamton branch never occurred to me before today. Or, I guess, last night. But, in vino veritas as they say, I'm not gonna start doubting my drunken self now."}
 {"scene":9}
 {"who":"nellie","say":"I got your voicemail. From - from last night."}
 {"who":"robert","say":"Wonderful."}
@@ -82,21 +82,21 @@
 {"who":"robert","say":"There we go."}
 {"who":"pam","say":"Okay."}
 {"scene":10}
-{"who":"none","say":[{"act":"Andy cooking food by reception, Harry walks in"}]}
+{"act":"Andy cooking food by reception, Harry walks in"}
 {"who":"harry","say":"Who the hell are Jim Halpert and Dwight Schrute?"}
 {"who":"erin","say":"Jim, Dwight, what are your last names?"}
 {"who":"dwight","say":"And you are..."}
 {"who":"harry","say":"Harry Jannerone, Dunder Mifflin Syracuse."}
-{"who":"none","say":[{"act":"shocked look from Jim"}]}
+{"act":"shocked look from Jim"}
 {"who":"harry","say":"What the hell's all this?"}
 {"who":"andy","say":"Uh, cherries jubilee over homemade gelato."}
 {"who":"harry","say":"You live well down here in P.A. I want to talk to you guys right now. Oh, and Lloyd Gross too. Which one's that guy?"}
 {"scene":11}
-{"who":"jim","say":"The salesmen have a commission cap, but we figured out a way around it."}
-{"who":"dwight","say":"Lloyd Gross is a fictional salesman we invented to - how do I put this - steal from the company. Embezzle. To commit fraud."}
-{"who":"jim","say":"Okay, it sounds sketchy, but it helps us get more money."}
-{"who":"dwight","say":"Yes."}
-{"who":"jim","say":["Pam made a drawing of Lloyd. He is a blend of all the salesman. ",{"act":"shows sketch"}]}
+{"who":"jim","mode":"talking-head","say":"The salesmen have a commission cap, but we figured out a way around it."}
+{"who":"dwight","mode":"talking-head","say":"Lloyd Gross is a fictional salesman we invented to - how do I put this - steal from the company. Embezzle. To commit fraud."}
+{"who":"jim","mode":"talking-head","say":"Okay, it sounds sketchy, but it helps us get more money."}
+{"who":"dwight","mode":"talking-head","say":"Yes."}
+{"who":"jim","mode":"talking-head","say":["Pam made a drawing of Lloyd. He is a blend of all the salesman. ",{"act":"shows sketch"}]}
 {"scene":12}
 {"who":"dwight","say":[{"act":"pointing at Toby"}," There he is. That's Lloyd."]}
 {"who":"toby","say":"Me?"}
@@ -105,7 +105,7 @@
 {"who":"harry","say":"Where do you get off crossing state lines?"}
 {"who":"toby","say":"Now, we're actually a lot closer to Binghamton than you are. Kimosabe."}
 {"scene":14}
-{"who":"toby","say":"I like to think Lloyd Gross is a no-nonsense guy who doesn't back down from anybody. And he calls people \"Kimosabe\"."}
+{"who":"toby","mode":"talking-head","say":"I like to think Lloyd Gross is a no-nonsense guy who doesn't back down from anybody. And he calls people \"Kimosabe\"."}
 {"scene":15}
 {"who":"harry","say":"They're New York. We're New York. State line is the dividing line. That's the way it's always been."}
 {"who":"jim","say":"There's actually not a rule that says that."}
@@ -145,9 +145,9 @@
 {"who":"dwight","say":"Make a decision."}
 {"who":"robert","say":["I have decided. Neither of you are to have any contact with either Prestige or any other Binghamton client until I have figured out how to divide things up. As Solomon once said... ",{"act":"Andy walks out"}]}
 {"scene":17}
-{"who":"andy","say":["Some bizarre energy in this place today. Robert is going off the rails, making some funky decisions. Like why is nobody gonna call on Prestige? That is a huge client. ",{"act":"walking to car"}," I mean, they could give their business to the first person to walk in the door. Could be any idiot. Any idiot at all."]}
+{"who":"andy","mode":"talking-head","say":["Some bizarre energy in this place today. Robert is going off the rails, making some funky decisions. Like why is nobody gonna call on Prestige? That is a huge client. ",{"act":"walking to car"}," I mean, they could give their business to the first person to walk in the door. Could be any idiot. Any idiot at all."]}
 {"scene":18}
-{"who":"robert","say":["Shaping a company is, in a sense, similar to training a geisha. You have to mold not merely the physical form, but also the character. The two must harmonize. Are they still there? ",{"act":"camera pans to right, Harry, Dwight, and Jim watching Robert in conference room"}," They want a decision who gets the big client. Well, they can wait. I'll still be talking about geishas long past their bedtime. You know, I trained as one."]}
+{"who":"robert","mode":"talking-head","say":["Shaping a company is, in a sense, similar to training a geisha. You have to mold not merely the physical form, but also the character. The two must harmonize. Are they still there? ",{"act":"camera pans to right, Harry, Dwight, and Jim watching Robert in conference room"}," They want a decision who gets the big client. Well, they can wait. I'll still be talking about geishas long past their bedtime. You know, I trained as one."]}
 {"scene":19}
 {"who":"harry","say":["Is it just me or is our boss a freakin' weirdo? ",{"act":"stands up, walks outside"}," I'm gonna get some air."]}
 {"who":"dwight","say":"Jim, you know what would be really dastardly? If we snuck out of here and got to the client first."}
@@ -195,7 +195,7 @@
 {"who":"angela","say":": I have been crunching numbers all day. Math is for boys. I need girl talk."}
 {"who":"gabe","say":"Did someone say girl talk?"}
 {"scene":25}
-{"who":"gabe","say":"Sometimes I wonder if I have ovaries in my scrotum, because I am great at girl talk."}
+{"who":"gabe","mode":"talking-head","say":"Sometimes I wonder if I have ovaries in my scrotum, because I am great at girl talk."}
 {"scene":26}
 {"who":"gabe","say":"Have you guys been watching any good Korean soap operas? I'm pretty deep into Hee-Jungcinderella girl. Although, I definitely fast-forward through the young-Tae storylines."}
 {"who":"nellie","say":"Do you think I'd like that, or is it important to have an Asian fetish?"}
@@ -295,7 +295,7 @@
 {"who":"nellie","say":"Pam, what is your address? I'm gonna send you a pair of these gold harem shoes. Oh, no. You don't -"}
 {"who":"nellie","say":"Oh yes. Come on, a little gold Arabian slipper."}
 {"scene":34}
-{"who":"nellie","say":"Things are looking up. I might be a mother soon. I have MasterCard right where I want them. And... I have a new friend. A friend. At work."}
+{"who":"nellie","mode":"talking-head","say":"Things are looking up. I might be a mother soon. I have MasterCard right where I want them. And... I have a new friend. A friend. At work."}
 {"scene":35}
 {"who":"robert","say":[{"act":"Erin opens door"}," Erin."]}
 {"who":"erin","say":"There's a call for you on line one."}

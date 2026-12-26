@@ -36,7 +36,7 @@
 {"who":"michael","say":"I would like your undivided attention, please."}
 {"who":"dwight","say":"You couldn't handle my undivided attention."}
 {"scene":3}
-{"who":"michael","say":"Over the last few weeks, things have been changing here. Sabre says it is our duty to support the sales team and the salesmen are letting it go to their heads. I think it's kind of screwed up, because the way this place used to work was:"}
+{"who":"michael","mode":"talking-head","say":"Over the last few weeks, things have been changing here. Sabre says it is our duty to support the sales team and the salesmen are letting it go to their heads. I think it's kind of screwed up, because the way this place used to work was: make friends first, make sales second, make love third, in no particular order."}
 {"scene":4}
 {"who":"dwight","say":"Listen, Michael - about what happened earlier."}
 {"who":"michael","say":"Yeah."}
@@ -46,7 +46,7 @@
 {"who":"michael","say":"Is that all you have to say to me?"}
 {"who":"dwight","say":["Yeah. You got any news on the leads? ... Okay, I'll tell you what. I'm going out on a very important sales call. You get any news about the leads, you try me. All of my numbers. All six of my numbers, okay? Including the car phone! ",{"act":"leaves office"}," Alright, Dwight out!"]}
 {"scene":5}
-{"who":"dwight","say":"Salesman is king. As the best salesman, I am king of kings. Oh, you say Jesus is king of kings? Well. What does that say to you about how I think of myself?"}
+{"who":"dwight","mode":"talking-head","say":"Salesman is king. As the best salesman, I am king of kings. Oh, you say Jesus is king of kings? Well. What does that say to you about how I think of myself?"}
 {"scene":6}
 {"who":"angela","say":"Hm-hm. Do you not answer e-mails anymore? Because I've e-mailed you four times asking you to come to my desk."}
 {"who":"phyllis","say":"Honey, if I don't have time to answer an e-mail, I definitely don't have time to walk over to your desk."}
@@ -64,7 +64,7 @@
 {"who":"michael","say":"I'm just saying, that -"}
 {"who":"jim","say":["Michael - ",{"act":"Michael signs"}," Great."]}
 {"scene":8}
-{"who":"andy","manner":"on phone","say":["Very nice. Let me just, let me just write that down real quick. ",{"act":"motions to Darryl"}," Pencil? Can you give me that pencil? Hang on Teddy... ",{"act":"covers phone"}," I'm making a sale. Sales."]}
+{"who":"andy","manner":"on the phone","say":["Very nice. Let me just, let me just write that down real quick. ",{"act":"motions to Darryl"}," Pencil? Can you give me that pencil? Hang on Teddy... ",{"act":"covers phone"}," I'm making a sale. Sales."]}
 {"who":"darryl","say":"There's other pencil's in this office."}
 {"who":"andy","say":["Give me that ",{"act":"wrestles with Darryl, Andy falls over chair and to the floor"}]}
 {"scene":9}
@@ -93,7 +93,7 @@
 {"who":"michael","say":["Alright. Then I guess I should give them out. Hold on. You know what I'm thinking? I'm thinking that I have something that you want. You guys are acting like you own this place. And you don't. Not even Sabre owns this place. It's a rental. I'm kind of sick of the attitude around here. I'm sick of the cocky walk, I am sick of you throwing your paycheck in my face, I am sick of your uppity attitude, Jim... I think I am not going to give these to you. ",{"act":"Angela, Kevin and Oscar applaud"}]}
 {"who":"stanley","say":"We need those leads, Michael. It's our job Michael. Michael!"}
 {"scene":11}
-{"who":"gabe","manner":"on phone","say":"Michael, we spent a lot of money on those leads. You have to give them out."}
+{"who":"gabe","manner":"on the phone","say":"Michael, we spent a lot of money on those leads. You have to give them out."}
 {"who":"michael","say":"Then we are just rewarding their bad behaviour. Okay. Just - imagine that instead of going to jail for murdering someone, you got an ice-cream cone. If that were the case, then in the summertime, everyone would go around killing people for the pleasure of an ice-cream cone."}
 {"who":"gabe","say":"Michael, I don't want to incentivise murder. But - we've tried to make it clear that our policy emphasises sales staff -"}
 {"who":"michael","say":"They act like I have no power."}
@@ -143,18 +143,18 @@
 {"who":"kelly","say":"It's about a family. A real-life family."}
 {"who":"ryan","say":"No, Stanley, do you -"}
 {"scene":16}
-{"who":"pam","manner":"over phone","say":"Hey baby, what's up?"}
+{"who":"pam","manner":"over the phone","say":"Hey baby, what's up?"}
 {"who":"jim","say":"I am currently reading incoherent riddles on blue index cards to find vital information that Michael has hidden all over the office. How are you?"}
 {"who":"pam","say":"Nothing but vomit and diapers over here."}
 {"who":"jim","say":"Oh my god, I couldn't envy you more."}
 {"scene":17}
-{"who":"jim","say":["Having a baby is as exhausting as they say it is. Having two babies ",{"act":"holds up index cards"}," - that's just unfair."]}
+{"who":"jim","mode":"talking-head","say":["Having a baby is as exhausting as they say it is. Having two babies ",{"act":"holds up index cards"}," - that's just unfair."]}
 {"scene":18}
 {"who":"jim","say":"How about this one - 'When arrogant salesmen are mean to my face, a certain manager will go to his moppy place.'"}
 {"who":"pam","say":"He means his mopey place, it's under that streetlamp that he thinks was in Casablanca."}
 {"who":"jim","say":"I love you."}
 {"scene":19}
-{"who":"michael","say":["Today I turned an office crisis into a teachable moment. ",{"act":"cuts to Jim fishing one of the leads out of a catering size tin of Ravioli"}," A lesser manager would have screwed this day up royally [clue next to Jim reads:"]}
+{"who":"michael","mode":"talking-head","say":["Today I turned an office crisis into a teachable moment. ",{"act":"cuts to Jim fishing one of the leads out of a catering size tin of Ravioli"}," A lesser manager would have screwed this day up royally ",{"act":"clue next to Jim reads: 'Now that's Italian!'"}," Some yokel sitting behind his desk saying take a lead, learn nothing ",{"act":"cut to scenes of chaos as everyone argues"}," Some people shouldn't be in this business."]}
 {"scene":20}
 {"who":"andy","say":"Hey. I guess you probably won't give me your leads since I'm a jerk salesman."}
 {"who":"erin","say":["Yeah. I basically wish you were dead. ",{"act":"grins"}," I hid the leads."]}
@@ -180,7 +180,7 @@
 {"who":"dwight","say":"Really."}
 {"who":"kevin","say":"I'm going to enjoy this."}
 {"who":"dwight","say":[{"act":"begins to strangle him"}," Gimme the leads. Where are my leads?"]}
-{"who":"kevin","say":[{"act":"muffled"}," I'm still enjoying  it."]}
+{"who":"kevin","say":[{"act":"muffled"}," I'm still enjoying it."]}
 {"who":"dwight","say":"Where are they?"}
 {"who":"kevin","say":"Turn the trash. Turn the trash."}
 {"who":"dwight","say":["Turn the trash ",{"act":"releases him - Kevin coughs"}," It's code. Alright, Meredith, take off your dress."]}
@@ -191,7 +191,7 @@
 {"who":"kevin","say":"What -"}
 {"who":"erin","say":"I emptied it in the dumpster. With Toby's baba ganoush."}
 {"scene":23}
-{"who":"toby","say":"If we don't patronise the only Syrian restaurant in town, there'll be nothing left but pan pizzas and make-your-own salads."}
+{"who":"toby","mode":"talking-head","say":"If we don't patronise the only Syrian restaurant in town, there'll be nothing left but pan pizzas and make-your-own salads."}
 {"scene":24}
 {"who":"dwight","say":[{"act":"dives into dumpster, rattling noises then he emerges"}," It's empty!"]}
 {"who":"michael","say":"Wait. What day is today?"}
@@ -225,7 +225,7 @@
 {"who":"kelly","say":"What drama?"}
 {"who":"jim","say":"Between the - us and you guys. It's unnecessary, right?"}
 {"who":"kelly","say":"So unnecessary."}
-{"who":"jim","say":"Oh, good, phew,  thank god you said that."}
+{"who":"jim","say":"Oh, good, phew, thank god you said that."}
 {"who":"kelly","say":"I mean, if the salesmen weren't acting like such a bunch of stuck-up losers, then this day wouldn't be so bad - did you ever think of that?"}
 {"who":"jim","say":"I have new baby pictures."}
 {"who":"kelly","say":"Don't use your cute baby to make us like you."}
@@ -237,7 +237,7 @@
 {"who":"andy","say":"Yeah."}
 {"who":"phyllis","say":"I don't know about this. I mean, I think we should hold our ground. The company's changed, and if they don't like it, they can leave. I mean, a lot of their work can be done from India."}
 {"who":"jim","say":"Can we at least all agree that this is uncomfortable, and may be heading for something bad?"}
-{"who":"andy","say":["All those who agree, say aye ",{"act":"all present - Stanley, Andy and Phyllis -  raise their hands"}," All those opposed -"]}
+{"who":"andy","say":["All those who agree, say aye ",{"act":"all present - Stanley, Andy and Phyllis - raise their hands"}," All those opposed -"]}
 {"who":"jim","say":"I don't think we need opposed."}
 {"scene":29}
 {"who":"michael","say":[{"act":"kicking through rubbish at the dump"}," You've changed, man."]}
@@ -284,13 +284,25 @@
 {"who":"phyllis","say":"So how about, guys, one percent commission a month instead of two, what do you -"}
 {"who":"jim","say":["No, we agreed, two percent for the quarter. Okay ",{"act":"others enter"}," Hey everybody!"]}
 {"who":"meredith","say":[{"act":"stares at the table filled with treats"}," Nice spread. We get it. You eat like royalty."]}
-{"who":"jim","say":"No, no - this is a representation of how we feel. And how we feel is:"}
+{"who":"jim","say":"No, no - this is a representation of how we feel. And how we feel is: really sorry."}
+{"who":"andy","say":"Yeah. We wanted to bring you in and make a peace offering."}
+{"who":"phyllis","say":["Yeah, we wanted to do the right thing. So... ",{"act":"Jim gestures for her to continue"}]}
+{"who":"oscar","say":"Way to go, guys. This was an integrity move."}
+{"who":"kevin","say":"Yeah. When we walked in here, we were all prepared to tell you to go to hell."}
+{"who":"angela","say":"Do you have any pastries without fruit?"}
+{"who":"jim","say":["Yes! We do. ",{"act":"opens box"}," Eclairs."]}
+{"who":"stanley","say":[{"act":"enters room"}," Well, you better be happy, taking two percent of our -"]}
+{"who":"jim","say":"- two percent milk! What I forgot for the coffee."}
+{"who":"phyllis","say":"Our treats, Stanley, they've accepted our simple offer of treats. Nothing more."}
+{"who":"stanley","say":[{"act":"beams"}," This is - nice! ",{"act":"pats Oscar's shoulder"}," All of us back together."]}
 {"scene":33}
 {"who":"michael","say":["This ",{"act":"picks up racquet"}," Why would somebody throw that out?"]}
 {"who":"dwight","say":["Hey ",{"act":"holds up an old sweater"}," You know who'd like this? Phyllis. Purple, much?"]}
 {"who":"michael","say":["Yeah, she does - she loves purple. ",{"act":"Dwight sniffs it"}," Does it stink?"]}
 {"who":"dwight","say":["Yeah ",{"act":"puts it back in the bath tub"}]}
 {"who":"michael","say":"Know what would be a great picture here? Just this whole dump, and in the middle, one flower. That's it. And the caption would read:"}
+{"who":"dwight","say":"Hope - grows."}
+{"who":"michael","say":"In the dump."}
 {"scene":34}
 {"who":"dwight","say":[{"act":"drives into office parking lot, honking horn. Enormous purple object strapped to the roof of their car"}," Woo hoo!"]}
 {"who":"stanley","say":"Good news that you found our leads?"}

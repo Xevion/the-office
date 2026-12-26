@@ -9,9 +9,9 @@
 {"who":"pete","say":"Oh, maybe. What do you have in mind?"}
 {"who":"erin","say":"We can do anything you want."}
 {"scene":3}
-{"who":"erin","say":"I really wanna have fun today because tomorrow is going to be a nightmare. Andy's coming back from his stupid, dumb boat trip. He's been rude. He's been selfish. I think he's a big jerk. And I'm breaking up with him. Bam, Andy! How do you like me now?... I hope as a friend."}
+{"who":"erin","mode":"talking-head","say":"I really wanna have fun today because tomorrow is going to be a nightmare. Andy's coming back from his stupid, dumb boat trip. He's been rude. He's been selfish. I think he's a big jerk. And I'm breaking up with him. Bam, Andy! How do you like me now?... I hope as a friend."}
 {"scene":4}
-{"who":"pete","say":"Erin says she's gonna break up with Andy, but I'm not sure. He's coming back tomorrow and surprise, today, she wants to do whatever I'd like. You know, when I was a kid, we had a dog who go real sick and we had to 'send him to a farm'. And on his last day, we did everything he loved."}
+{"who":"pete","mode":"talking-head","say":"Erin says she's gonna break up with Andy, but I'm not sure. He's coming back tomorrow and surprise, today, she wants to do whatever I'd like. You know, when I was a kid, we had a dog who go real sick and we had to 'send him to a farm'. And on his last day, we did everything he loved."}
 {"scene":5}
 {"who":"erin","say":[{"act":"has an idea and reveals a frisbee from under her desk"}," Wanna play catch in the parking lot?"]}
 {"who":"pete","say":[{"act":"slightly surprised"}," Sure."]}
@@ -23,9 +23,9 @@
 {"who":"dwight","say":[{"act":"talking to Andy's empty chair"}," Andy, hi. I just made another huge sale for the company that you manage. I need you to authorize that expense report and sign off on that contract."]}
 {"who":"dwight","say":[{"act":"pretending to be Andy"}," I would be happy to. It would be my pleasure, Mr. Schrute. Rick-a-dick-doo, rick-a-dick-dick-dick, rick-a-dick-doo."]}
 {"scene":7}
-{"who":"dwight","say":["I really like Andy these days. He's pretend and he does exactly as I tell him to. All that will change when real Andy comes back tomorrow. ",{"act":"thinks for a moment"}," Unless he comes back as pretend Dwight. In which case, we're in for an epic, confusing showdown."]}
+{"who":"dwight","mode":"talking-head","say":["I really like Andy these days. He's pretend and he does exactly as I tell him to. All that will change when real Andy comes back tomorrow. ",{"act":"thinks for a moment"}," Unless he comes back as pretend Dwight. In which case, we're in for an epic, confusing showdown."]}
 {"scene":8}
-{"who":"kevin","say":"Andy left a carton of milk in the fridge. So, I've been sneaking a little bit every day for the last three months. It's been yummy. But now, Andy's coming back. So, I guess it's goodbye chunky, lemon milk."}
+{"who":"kevin","mode":"talking-head","say":"Andy left a carton of milk in the fridge. So, I've been sneaking a little bit every day for the last three months. It's been yummy. But now, Andy's coming back. So, I guess it's goodbye chunky, lemon milk."}
 {"scene":9}
 {"who":"kevin","say":[{"act":"to entire office"},"OK, I'll say it. I wish Andy had stayed on his trip."]}
 {"who":"nellie","say":"I say we all have one last fun boss-less day."}
@@ -52,7 +52,7 @@
 {"who":"jim","say":"Yeah, yeah. No, totally. That's good. So, should we just get a bottle of wine later and celebrate?"}
 {"who":"pam","say":"That sounds nice."}
 {"scene":11}
-{"who":"jim","say":"I'm very excited to see Brian. Brian's a great guy. And Pam and I have gotten really close to he and his wife, Alyssa over the years. And he got fired for protecting my wife from a jerk in the warehouse. I'm sorry, but you know him. He's a good guy."}
+{"who":"jim","mode":"talking-head","say":"I'm very excited to see Brian. Brian's a great guy. And Pam and I have gotten really close to he and his wife, Alyssa over the years. And he got fired for protecting my wife from a jerk in the warehouse. I'm sorry, but you know him. He's a good guy."}
 {"scene":12}
 {"who":"nail-stylist","say":["Oh, tiny, poor lady is back. Oh, get the baby clipper. ",{"act":"other nails stylists gush over Angela"}]}
 {"who":"nail-stylist","to":"clark","say":"You take off your glasses."}
@@ -64,7 +64,7 @@
 {"who":"nellie","say":"Oh, come on!"}
 {"who":"clark","say":"She's living a lie."}
 {"scene":13}
-{"who":"nellie","say":"Turns out, I can't even be in a pretend relationship."}
+{"who":"nellie","mode":"talking-head","say":"Turns out, I can't even be in a pretend relationship."}
 {"scene":14}
 {"who":"oscar","say":[{"act":"to nail manager"}," Hi. We'd like a couples discount on a pair of foot massages."]}
 {"who":"nail-salon-manager","say":"No. No discount for two men. Two men are not a couple."}
@@ -106,17 +106,17 @@
 {"who":"andy","say":[{"act":"attempting to hug Erin as she resists"}," I have been dreaming of this moment."]}
 {"who":"erin","say":"Me too. So much. I'm so happy."}
 {"scene":18}
-{"who":"erin","say":"I am really, really bad at break ups. Technically, I'm still dating my first grade boyfriend. I mean, we just had our 20th anniversary. And, I forgot to get him something."}
+{"who":"erin","mode":"talking-head","say":"I am really, really bad at break ups. Technically, I'm still dating my first grade boyfriend. I mean, we just had our 20th anniversary. And, I forgot to get him something."}
 {"scene":19}
 {"who":"oscar","say":"What happened? We thought you were coming back tomorrow."}
-{"who":"andy","say":["Well, Valentine's surprise for Erin.  Hello? Super romantic. And I got you something. ",{"act":"removes wooden instruments from bag"}," Oh, it's a couple of pieces of bamboo. Big deal, right? No. These are musical instruments. It's so we can play island music together. Cause I have this. ",{"act":"removes güiro and begins playing and singing"}," Clop the cloppers. Yeah, clop 'em. It's called Bembe. ",{"act":"sings while Kevin echoes"}]}
+{"who":"andy","say":["Well, Valentine's surprise for Erin. Hello? Super romantic. And I got you something. ",{"act":"removes wooden instruments from bag"}," Oh, it's a couple of pieces of bamboo. Big deal, right? No. These are musical instruments. It's so we can play island music together. Cause I have this. ",{"act":"removes güiro and begins playing and singing"}," Clop the cloppers. Yeah, clop 'em. It's called Bembe. ",{"act":"sings while Kevin echoes"}]}
 {"who":"dwight","say":"Hey, Burning Man, if it's not selling out too much, you might want to throw on a tie. David Wallace is gonna be here in an hour."}
 {"who":"andy","say":["Obviously, that's why I'm here. I mean, I came back early to surprise Erin. Happy Valentine's Day, sweetheart. ",{"act":"tries to embrace Erin but she begins playing cloppers"}," But, I'm just saying, I'm also excited about the Wallace meeting."]}
 {"who":"clark","say":"Why? Isn't he just coming in to rip you a new one for being gone three months?"}
 {"who":"dwight","say":["No. Please. Come on, Clark. Wallace knows that he's been gone for the last three months. ",{"act":"Andy stalls"}," Right? Wallace does know that you've been gone for the last three months?"]}
 {"who":"andy","say":"I have no idea. I don't know what he knows or doesn't know. But we've been in touch the whole time. I mean, it's not hard to get high-speed internet in Turks de Caicos, people. It's in every Bembe cafe."}
 {"scene":20}
-{"who":"erin","say":"He only emailed me four times."}
+{"who":"erin","mode":"talking-head","say":"He only emailed me four times."}
 {"scene":21}
 {"who":"andy","say":"Question. Where's Jim?"}
 {"who":"phyllis","say":"He and Pam are having their Valentine's Day lunch."}
@@ -152,14 +152,14 @@
 {"who":"dwight","say":["No! ",{"act":"Andy makes a call"}," What do you think you're doing?"]}
 {"who":"andy","say":"Just gonna call the Scranton White Pages and clear this right up."}
 {"who":"dwight","say":"Don't you dare! Andy!"}
-{"who":"jan","manner":"on phone","say":"Hello?"}
+{"who":"jan","manner":"on the phone","say":"Hello?"}
 {"who":"andy","say":"Hey, Jan. Nard dog here."}
 {"who":"jan","say":"Oh, Andy."}
 {"who":"andy","say":"I was just looking over the paperwork. I found a little hiccup."}
 {"who":"jan","say":"Really?"}
 {"who":"andy","say":"Yeah. It appears my employee offered you a price that he was not authorized to."}
 {"who":"jan","say":"Hmm."}
-{"who":"dwight","manner":"whispers","say":"Coolio."}
+{"who":"dwight","manner":"whispering","say":"Coolio."}
 {"who":"jan","say":"Seriously? You're calling me a few weeks after finalizing our contract to gouge me now for more money? Is that what you're doing?"}
 {"who":"dwight","say":"Coolio. Coolio."}
 {"who":"andy","say":"No. No, no, no Jan I think you misunderstood."}
@@ -189,7 +189,7 @@
 {"who":"kevin","say":"He just waltzes back in here like he owns the chunky, lemon milk. Who needs him, right?"}
 {"who":"dwight","say":"God! I just don't know what we'd do. I mean, short of telling David Wallace that he was gone for three months."}
 {"scene":26}
-{"who":"dwight","say":"I'd like to rat out Andy. Unfortunately, I have a bit of a boy-who-cried-wolf dynamic with David Wallace. Except, instead of a boy, I'm a man. And instead of a wolf, I cried genetically-engineered monster wolf."}
+{"who":"dwight","mode":"talking-head","say":"I'd like to rat out Andy. Unfortunately, I have a bit of a boy-who-cried-wolf dynamic with David Wallace. Except, instead of a boy, I'm a man. And instead of a wolf, I cried genetically-engineered monster wolf."}
 {"scene":27}
 {"who":"nellie","say":"I'm not going to rat on him. No, Andy gave me a second chance. So, the least I could do is let somebody else rat on him. Meredith, why don't you?"}
 {"who":"meredith","say":"Meredith Palmer ain't never been called no nark. Floozy? Yes. Alkie? Check. Einstein sarcastically? You bet. But never no nark. Vomit mop? Sure. Floor meat? That's me. Flesh hoover?"}
@@ -292,4 +292,4 @@
 {"who":"pete","say":["Oh, you don't have to apologize. I just... I just want you to be happy. OK? ",{"act":"Erin smiles and kisses Pete"}]}
 {"scene":35}
 {"who":"erin","say":[{"act":"bursts into Andy's office"}," We're breaking up. And just so you know, I was worried that you were dead. You were gone for three months."]}
-{"who":"david-wallace","manner":"on phone","say":"Hey, Andy. It's David. Still here. What was that about three months?"}
+{"who":"david-wallace","manner":"on the phone","say":"Hey, Andy. It's David. Still here. What was that about three months?"}

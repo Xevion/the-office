@@ -1,13 +1,13 @@
 {"scene":1}
 {"who":"creed","say":[{"act":"drives up to the entrance of the building, his license plate reads \"NEW MGR\""}," It's a beautiful morning at Dunder-Mifflin, or as I like to call it, Great Bratton. ",{"act":"gets out of car, tosses his keys toward a nonexistent valet parker"}," Keep it running."]}
 {"scene":2}
-{"who":"creed","say":["Do I love being manager?... I love my kids. I love real estate. ",{"act":"slowly getting more excited"}," I love ceramics. I love my job. I-I love wrestling."]}
+{"who":"creed","mode":"talking-head","say":["Do I love being manager?... I love my kids. I love real estate. ",{"act":"slowly getting more excited"}," I love ceramics. I love my job. I-I love wrestling."]}
 {"scene":3}
 {"who":"creed","to":"jordan","say":["Find out what language this is. ",{"act":"speaking in strange language"}]}
 {"scene":4}
 {"who":"creed","say":[{"act":"running a meeting in the conference room"}," Okay, team building! On this side of the room, Stanley, Phyllis, Jim, Ted, Elroy, ",{"act":"camera switches to show only Meredith and Kevin have attended the meeting, Jim walks by and sees this"}," and this side of the room, Pam, Meredith, Phyllis, Creed..."]}
 {"scene":5}
-{"who":"jim","say":"He never called a meeting."}
+{"who":"jim","mode":"talking-head","say":"He never called a meeting."}
 {"scene":6}
 {"who":"creed","say":[{"act":"pointing at a whiteboard with BOBODDY written on the left side, vertically"}," BO-BODDY! BO-BODDY. What does the first \"B\" stand for?"]}
 {"who":"pam","say":"What are we doing?"}
@@ -15,7 +15,7 @@
 {"who":"kevin","say":"Um... Business!"}
 {"who":"creed","say":["I like it! Business! Good, Kevin! ",{"act":"writes after the first B, I, Z, N, U..."}," All right! The \"O\"..."]}
 {"scene":7}
-{"who":"pam","say":"We need a new manager."}
+{"who":"pam","mode":"talking-head","say":"We need a new manager."}
 {"scene":8}
 {"who":"jim","say":[{"act":"conducting interview"}," Your paper experience is very interesting. Do you think you could use that experience to inform decisions here?"]}
 {"who":"fred","say":"Absolutely-I, yes. In fact, I actually have a three-step plan that I believe could effectively double your profits."}
@@ -38,7 +38,7 @@
 {"who":"toby","say":[{"act":"confused"}," W-What?"]}
 {"who":"fred","say":"That's a verbal trademark. That's an agreement."}
 {"scene":9}
-{"who":"jim","say":["We are the Search Committee, hand-picked by our CEO, and tasked to find this branch's new manager. Not everyone we meet will be good, but someone's bound to be, right? ",{"act":"Andy, Kelly, and Darryl are each dressed up in suits for their interviews, Andy is also wearing an \"Andy for Manager?\" pin on his jacket"}," And, to be honest, I think a lot of the decent candidates are right here in-house, so, I'm not too worried. But I'm really excited to spend a lot of time with Toby and Gabe. ",{"act":"quietly"}," Did you know that Gabe's last name was Lewis? I had no idea."]}
+{"who":"jim","mode":"talking-head","say":["We are the Search Committee, hand-picked by our CEO, and tasked to find this branch's new manager. Not everyone we meet will be good, but someone's bound to be, right? ",{"act":"Andy, Kelly, and Darryl are each dressed up in suits for their interviews, Andy is also wearing an \"Andy for Manager?\" pin on his jacket"}," And, to be honest, I think a lot of the decent candidates are right here in-house, so, I'm not too worried. But I'm really excited to spend a lot of time with Toby and Gabe. ",{"act":"quietly"}," Did you know that Gabe's last name was Lewis? I had no idea."]}
 {"scene":10}
 {"who":"stanley","say":[{"act":"in elevator with Phyllis and Darryl, all three are smiling, to Darryl"}," Good morning."]}
 {"who":"darryl","say":"Good morning."}
@@ -47,7 +47,7 @@
 {"who":"phyllis","say":"Did you have a nice drive in?"}
 {"who":"darryl","say":"I did."}
 {"scene":11}
-{"who":"darryl","say":["I have a solid relationship with Jo, the company's owner. I have management experience. I have a good friendship with Jim, the head of the Search Committee, and it doesn't hurt that I'm... ",{"act":"in Oprah-like sing-song voice"}," bla-aaack!"]}
+{"who":"darryl","mode":"talking-head","say":["I have a solid relationship with Jo, the company's owner. I have management experience. I have a good friendship with Jim, the head of the Search Committee, and it doesn't hurt that I'm... ",{"act":"in Oprah-like sing-song voice"}," bla-aaack!"]}
 {"scene":12}
 {"who":"andy","say":[{"act":"puts up a poster in the break room with \"IF YOU ARE ON THE SEARCH COMMITTEE PLEASE CONSIDER ANDY\" on it in bold lettering"}]}
 {"who":"erin","say":[{"act":"commenting on the poster"}," It's good. I really hope you get it!"]}
@@ -57,7 +57,7 @@
 {"who":"erin","say":"You in the boss's chair!"}
 {"who":"andy","say":"EEEHHH!! No. Hehe."}
 {"scene":13}
-{"who":"andy","say":["In my family, you don't really go out and get things. If you want something, you write it on a list, and then the housekeeper goes out and gets it, on Wednesdays and Fridays. So, I don't know, I guess you could say this job is on my list, and... ",{"act":"awkwardly smiling"}," we'll see what Rosa comes back with."]}
+{"who":"andy","mode":"talking-head","say":["In my family, you don't really go out and get things. If you want something, you write it on a list, and then the housekeeper goes out and gets it, on Wednesdays and Fridays. So, I don't know, I guess you could say this job is on my list, and... ",{"act":"awkwardly smiling"}," we'll see what Rosa comes back with."]}
 {"scene":14}
 {"who":"erin","say":[{"act":"checks to see that she is alone with Phyllis"}," Did you hear anything?"]}
 {"who":"phyllis","say":["Oh, I'm sure they'll let us know when they get the results. ",{"act":"Erin crosses fingers and smiles excitedly"}]}
@@ -81,7 +81,7 @@
 {"who":"jim","say":"Heh. We think that 25 cents a mile is pretty generous."}
 {"who":"warren","say":"How about 27? And uh, when I make long-distance calls, will they be monitored or is it on the honor system?"}
 {"scene":18}
-{"who":"angela","manner":"on phone","say":["Okay. ",{"act":"hangs up, smiling"}," How odd, a very unusual phone call from the Senator's office. The Senator wants me to have lunch with him at The Botanical Gardens."]}
+{"who":"angela","manner":"on the phone","say":["Okay. ",{"act":"hangs up, smiling"}," How odd, a very unusual phone call from the Senator's office. The Senator wants me to have lunch with him at The Botanical Gardens."]}
 {"who":"kevin","say":"The Botanical Gardens, Scranton's hidden gem. Don't eat any berries you don't recognize."}
 {"scene":19}
 {"who":"toby","say":"How will your experience selling refinery equipment translate to our smaller scale here?"}
@@ -99,7 +99,7 @@
 {"who":"jim","say":"Yes."}
 {"who":"robert","say":[{"act":"more emphatically than Jim"}," Yes. You do. ",{"act":"nods at the Search Committee, then looks over at the camera with a smirk on his face"}]}
 {"scene":20}
-{"who":"jim","say":[{"act":"Robert leaves the conference room and looks at the others in the office as he grins at the camera and leaves"}," He creeps me out. ",{"act":"Toby nods"}," But, I think he might be a genius."]}
+{"who":"jim","mode":"talking-head","say":[{"act":"Robert leaves the conference room and looks at the others in the office as he grins at the camera and leaves"}," He creeps me out. ",{"act":"Toby nods"}," But, I think he might be a genius."]}
 {"scene":21}
 {"who":"andy","say":[{"act":"Jim points at Darryl to be the next interviewee"}," Good luck, Darryl."]}
 {"who":"darryl","say":[{"act":"pats Andy on the back"}," Thank you."]}
@@ -126,16 +126,19 @@
 {"who":"robert","say":"That business can't attract anyone. It's awful up there. Those people seem like they're in prison, waiting out life sentences in a... dying industry."}
 {"who":"merv","say":["Place must be horrible. I don't know if I want this job. ",{"act":"gets on elevator"}]}
 {"scene":24}
-{"who":"merv","say":[{"act":"in elevator"}," Well, if I get this job offer, and then I know that I'm gonna take it, and if I take it, I know that I'm never gonna quit, and then 25 years are gonna go by and... I'm gonna die here."]}
+{"who":"merv","mode":"talking-head","say":[{"act":"in elevator"}," Well, if I get this job offer, and then I know that I'm gonna take it, and if I take it, I know that I'm never gonna quit, and then 25 years are gonna go by and... I'm gonna die here."]}
 {"scene":25}
 {"who":"dwight","say":["What makes you feel qualified to judge a place after a mere interview? ",{"act":"Robert stares at Dwight"}," What are you doing..? ",{"act":"Dwight sits up abruptly"}," Stop trying to figure me out."]}
 {"who":"robert","say":"I just did."}
 {"who":"dwight","say":"You can't."}
 {"who":"robert","say":"It's done."}
 {"who":"dwight","say":"No, it's not."}
-{"who":"robert","say":"I know you now, your nature. I'm done. Not worth continuing. [at the same time, Dwight says:"}
+{"who":"robert","say":["I know you now, your nature. I'm done. Not worth continuing. ",{"act":"at the same time, Dwight says: You don't know me! Anything about me! Get out of my head!"}]}
+{"who":"dwight","say":["Stop trying to figure me out. ",{"act":"Robert turns to ignore Dwight"}," Do you even know anything about paper? How it's made?"]}
+{"who":"robert","say":["I saw an episode of how they make paper on Sesame Street. ",{"act":"nods at Dwight mockingly"}]}
+{"who":"dwight","say":[{"act":"standing up"}," Get out."]}
 {"scene":26}
-{"who":"dwight","say":"I'm gonna prevent inferior men from sullying my place of work with their weak, passionless leadership. Do you see my hat? No? That's because I just threw it in the ring."}
+{"who":"dwight","mode":"talking-head","say":"I'm gonna prevent inferior men from sullying my place of work with their weak, passionless leadership. Do you see my hat? No? That's because I just threw it in the ring."}
 {"scene":27}
 {"who":"merv","say":"You guys pay for relocation, though, right?"}
 {"who":"toby","say":"Well, why would you need relocation, if you already live in Scranton?"}
@@ -147,7 +150,7 @@
 {"who":"toby","say":"I'm sorry, if we did something to upset you, I'm sure it was inadvertent."}
 {"who":"merv","say":[{"act":"continues to chew, slower and slower, appears confused"}," Wait."]}
 {"scene":28}
-{"who":"merv","say":"Oh, why did I believe that weirdo in the lobby? These are the nicest people I ever met."}
+{"who":"merv","mode":"talking-head","say":"Oh, why did I believe that weirdo in the lobby? These are the nicest people I ever met."}
 {"scene":29}
 {"who":"angela","say":[{"act":"limo driver lets Angela out of the limo at the office parking lot"}," Thank you."]}
 {"scene":30}
@@ -163,14 +166,14 @@
 {"who":"pam","say":"That's not accurate."}
 {"who":"angela","say":["Then I saw flashes. Reporters were there. They always find us. And everyone was crying, even his aide. ",{"act":"camera pans and shows Oscar in disbelief"}]}
 {"scene":31}
-{"who":"oscar","say":["Angela's engaged to a gay man. As a gay man, I'm horrified. As a friend of Angela's, horrified. As a lover of elegant weddings, ",{"act":"smiles"}," I'm a little excited. ",{"act":"expression becomes serious again"}," But overall, horrified."]}
+{"who":"oscar","mode":"talking-head","say":["Angela's engaged to a gay man. As a gay man, I'm horrified. As a friend of Angela's, horrified. As a lover of elegant weddings, ",{"act":"smiles"}," I'm a little excited. ",{"act":"expression becomes serious again"}," But overall, horrified."]}
 {"scene":32}
 {"who":"jim","say":"Andy? You all set?"}
 {"who":"andy","say":"Okay, guys, it's time. It's pep talk time. Tell me what I need to hear."}
 {"who":"phyllis","say":"Are you sure this is a good idea? I hate to see you disappointed."}
 {"who":"andy","say":[{"act":"grunts"}," Augh."]}
 {"scene":33}
-{"who":"erin","say":"I think Andy should be the boss. He's just so great. If I'm being objective, then Darryl, of course."}
+{"who":"erin","mode":"talking-head","say":"I think Andy should be the boss. He's just so great. If I'm being objective, then Darryl, of course."}
 {"scene":34}
 {"who":"jim","say":"So, Andy, what improvements would you make as office manager?"}
 {"who":"andy","say":["For starters, I really think we can streamline communication around here... ",{"act":"gets cut off by Gabe"}]}
@@ -180,7 +183,7 @@
 {"who":"andy","say":"Right! I really wasn't trying to insult any, anyone."}
 {"who":"toby","say":"I didn't think you were."}
 {"scene":35}
-{"who":"gabe","say":"I have two relationships with Andy. I have a personal relationship, and I have a professional relationship. Personally, yeah, I think he's a rat, and I think he's responsible for the demise of my relationship with Erin. Professionally,... he broke up the happiest couple in this office!"}
+{"who":"gabe","mode":"talking-head","say":"I have two relationships with Andy. I have a personal relationship, and I have a professional relationship. Personally, yeah, I think he's a rat, and I think he's responsible for the demise of my relationship with Erin. Professionally,... he broke up the happiest couple in this office!"}
 {"scene":36}
 {"who":"gabe","say":"How many windows are there in New York City?"}
 {"who":"andy","say":"What?"}
@@ -192,13 +195,13 @@
 {"who":"andy","say":["Yeah! And the diameter of the Sun is 870,000 miles, which makes it 109 times wider than the Earth, and... ",{"act":"Gabe looks visibily annoyed"}," 333,000 times heavier than the Earth,..."]}
 {"who":"gabe","say":["Shut up about the Sun! SHUT UP about the SUN! ",{"act":"slams fist, hurting his hand"}]}
 {"scene":37}
-{"who":"andy","say":[{"act":"alone in his car"}," I am unhappy with the confusing and, at times, confrontational nature of that meeting. I wanted it to go better. I WANTED IT TO GO BETTER!!"]}
+{"who":"andy","mode":"talking-head","say":[{"act":"alone in his car"}," I am unhappy with the confusing and, at times, confrontational nature of that meeting. I wanted it to go better. I WANTED IT TO GO BETTER!!"]}
 {"scene":38}
-{"who":"darryl","manner":"on phone","say":["Yes, there used to be a paper clip that would pop up and say \"Looks like you are writing a letter or resume. Would you like help? I believe his name was... ",{"act":"looks embarrassed at camera"}," Clippy."]}
+{"who":"darryl","manner":"on the phone","say":["Yes, there used to be a paper clip that would pop up and say \"Looks like you are writing a letter or resume. Would you like help? I believe his name was... ",{"act":"looks embarrassed at camera"}," Clippy."]}
 {"scene":39}
-{"who":"creed","manner":"on phone","say":["First of all, I want to thank you for your years of patronizing our company. I've got some bad news. We're going out of business. ",{"act":"covers phone, whispers to Pam"}," Saving face. ",{"act":"uncovers phone"}," Yep, yep. I understand that. Basically everything is falling apart here. Pam looks around the office and realizes only she has overheard this]"]}
+{"who":"creed","manner":"on the phone","say":["First of all, I want to thank you for your years of patronizing our company. I've got some bad news. We're going out of business. ",{"act":"covers phone, whispers to Pam"}," Saving face. ",{"act":"uncovers phone"}," Yep, yep. I understand that. Basically everything is falling apart here. ",{"act":"Pam looks around the office and realizes only she has overheard this"}]}
 {"scene":40}
-{"who":"pam","say":"How is this on me?"}
+{"who":"pam","mode":"talking-head","say":"How is this on me?"}
 {"scene":41}
 {"who":"pam","say":["Hang up. ",{"act":"Creed hangs up"}," Corporate needs you to find the differences between this picture and this picture. ",{"act":"shows Creed two similar-looking photos of some building"}," Intel has told us there were at least seven."]}
 {"who":"creed","say":[{"act":"takes the pictures"}," Okay I already see one, gimme. Okay."]}
@@ -244,7 +247,7 @@
 {"scene":45}
 {"who":"oscar","say":"Pam... I think Robert is gay."}
 {"who":"pam","say":["The Senator? ",{"act":"Oscar nods"}," He was married before, and he has a kid."]}
-{"who":"oscar","manner":"whispers","say":"So!?"}
+{"who":"oscar","manner":"whispering","say":"So!?"}
 {"who":"pam","say":"And don't say that thing about how lots of gay guys have kids."}
 {"who":"oscar","say":"I have a very strong suspicion."}
 {"who":"pam","say":"Did you see him at a bathhouse?"}
@@ -261,7 +264,7 @@
 {"who":"oscar","say":"No. Why would we be talking about the Senator?"}
 {"who":"ryan","say":["'Cause he's totally gay? ",{"act":"walks away"}]}
 {"scene":47}
-{"who":"ryan","say":"Um, how do I know that Robert is gay? He \"liked\" my facebook photos at 3 o'clock in the morning."}
+{"who":"ryan","mode":"talking-head","say":"Um, how do I know that Robert is gay? He \"liked\" my facebook photos at 3 o'clock in the morning."}
 {"scene":48}
 {"who":"david-brent","say":[{"act":"on video resume on a laptop"}," Name? David Brent. Occupation? Inspirer. Status? None of your business. Young, free, and single, though. Thanks for asking. Hear you're looking for a new boss. Yeah? Someone to tell a bunch of discontented, underencouraged drones what to do every day. Is that it? Oh. Our out-of-touch powers that be? Want me to fire them, if they don't see things your way? Then I ain't that dude. Bye-bye, baby, bye-bye. Get some other corporate suit to lay down the law. What? You've changed your mind? You're now looking for a leader of men? Ipso facto, women too. ",{"act":"points at self"}," When do I start? Yeah. ",{"act":"Jim looks uninterested in this candidate"}]}
 {"scene":49}
@@ -382,7 +385,7 @@
 {"who":"jo","say":["I want to talk to Dwight Schrute for a second. I want to ask him a question. ",{"act":"Gabe gets up to leave"}," If he isn't here in sixty seconds..."]}
 {"who":"dwight","say":["Uhh. Wait. Wait! No. Stop! Stop. Jo... ",{"act":"takes off sunglasses and reveals his face"}," It's me. I'm Dwight."]}
 {"who":"jim","say":[{"act":"looks extremely confused"}," No. No! Wait, but, I mean, you're Dwight, and then... he's the... ",{"act":"trails off"}]}
-{"who":"dwight","manner":"whispers","say":"Yeah."}
+{"who":"dwight","manner":"whispering","say":"Yeah."}
 {"who":"jim","say":[{"act":"looks astonished"}," Ohhhh!"]}
 {"who":"gabe","say":"Very unprofessional, \"Jacques.\" Or, should I say, Dwight."}
 {"who":"jo","say":"Let's just say I had hired this Jack Souvenir. Then what?"}
@@ -435,7 +438,7 @@
 {"who":"erin","say":[{"act":"shrugs"}," I've done it all my life."]}
 {"who":"andy","say":"Listen, I'm really flattered, but I don't think we should."}
 {"scene":64}
-{"who":"andy","say":["Erin's my best friend in this office, hands down, but... when she asked me out, I just didn't have that feeling, you know? ",{"act":"clip jumps ahead"}," Aren't there some things that you really want to like, but you just can't... seem to like it, like, Mad Men... or football... ",{"act":"clips jumps ahead"}," Let's not forget, Erin chose Gabe over me. That happened. I'm not going to apologize for getting over her, okay? I'm sorry. ",{"act":"clip jumps ahead"}," I would go for someone who's more... she's great, though."]}
+{"who":"andy","mode":"talking-head","say":["Erin's my best friend in this office, hands down, but... when she asked me out, I just didn't have that feeling, you know? ",{"act":"clip jumps ahead"}," Aren't there some things that you really want to like, but you just can't... seem to like it, like, Mad Men... or football... ",{"act":"clips jumps ahead"}," Let's not forget, Erin chose Gabe over me. That happened. I'm not going to apologize for getting over her, okay? I'm sorry. ",{"act":"clip jumps ahead"}," I would go for someone who's more... she's great, though."]}
 {"scene":65}
 {"who":"angela","manner":"loudly","say":"Stanley, I won't be able to invite everyone to the wedding, because we want to keep it to 350."}
 {"who":"stanley","say":"I'll get over it."}
@@ -503,7 +506,7 @@
 {"who":"pam","say":"No, I want you to say that you think the 'best' person to be our new manager is a homeless person."}
 {"who":"ryan","say":"Let me guess who you want, Pam. Rachael Ray? The ladies of The View?"}
 {"scene":68}
-{"who":"ryan","say":"I got away with... everything, under the last boss, and it wasn't good for me, at all. So, I want guidance. I want leadership. But don't just, like, boss me around, you know? Like, lead me. Lead me... when I'm in the mood... to be led."}
+{"who":"ryan","mode":"talking-head","say":"I got away with... everything, under the last boss, and it wasn't good for me, at all. So, I want guidance. I want leadership. But don't just, like, boss me around, you know? Like, lead me. Lead me... when I'm in the mood... to be led."}
 {"scene":69}
 {"who":"meredith","say":"I just want, for once, a smart, professional, decisive, well-hung man in his forties."}
 {"who":"jim","say":"Hey! Hey! Hey!"}
@@ -524,7 +527,7 @@
 {"who":"erin","say":["I see it. ",{"act":"nods and smiles"}," I see it like I see a mountain that I'm standing in front of ",{"act":"voice cracks"}," and facing, and I'm like..."]}
 {"who":"phyllis","say":["Yeah. ",{"act":"Oscar looks confused"}," Yeah, Andy would be wonderful as boss. Erin made a good point. ",{"act":"brushes Erin's hair with her hand"}]}
 {"scene":70}
-{"who":"phyllis","say":["No, we're not related. I got the call. But... I'll tell her some other day. ",{"act":"smiles"}]}
+{"who":"phyllis","mode":"talking-head","say":["No, we're not related. I got the call. But... I'll tell her some other day. ",{"act":"smiles"}]}
 {"scene":71}
 {"who":"jim","say":"What about Darryl? We can all agree that he's a stand-up guy, right?"}
 {"who":"angela","say":"Well, let me be clear. I only speak for myself, and not myself and the Senator. I think we have some wonderful candidates, and there's a great, lively debate here, but let's think about-"}
@@ -542,21 +545,21 @@
 {"who":"kelly","say":"I don't care. They can just vote."}
 {"who":"jim","say":["No, they can't. That's not how this is gonna work. ",{"act":"exhales"}," We're going in this room, we're going to have a meeting. We're gonna make a recommendation to Jo, and she's gonna give you her recommendation on Monday. Okay? ",{"act":"to Kelly and Toby, as they re-enter the conference room"}," What the hell happened out there? ",{"act":"Kevin tries to follow, but the door is closed on him"}]}
 {"scene":72}
-{"who":"andy","say":"Sometimes you hear about people failing upwards. I think I'm about to do that."}
+{"who":"andy","mode":"talking-head","say":"Sometimes you hear about people failing upwards. I think I'm about to do that."}
 {"scene":73}
-{"who":"nellie","say":"This job? Oh, yeah, I'll get it. Jo's an old friend. I think... I'm her best friend. She's not my best friend."}
+{"who":"nellie","mode":"talking-head","say":"This job? Oh, yeah, I'll get it. Jo's an old friend. I think... I'm her best friend. She's not my best friend."}
 {"scene":74}
-{"who":"darryl","say":"Every day I have a blueberry muffin. Today, I did not have a blueberry muffin. Should have had the blueberry muffin... especially considering how incredibly superstitious I am."}
+{"who":"darryl","mode":"talking-head","say":"Every day I have a blueberry muffin. Today, I did not have a blueberry muffin. Should have had the blueberry muffin... especially considering how incredibly superstitious I am."}
 {"scene":75}
-{"who":"fred","say":["No, I've never been more sure of anything in my life. I will be the new boss of... ",{"act":"looks back to glance at lobby directory"}," Vance Refrigeration."]}
+{"who":"fred","mode":"talking-head","say":["No, I've never been more sure of anything in my life. I will be the new boss of... ",{"act":"looks back to glance at lobby directory"}," Vance Refrigeration."]}
 {"scene":76}
-{"who":"merv","say":"Honestly, I think I... I sabotaged myself. It's like I'm afraid of being happy. Case in point... I was supposed to start another job today."}
+{"who":"merv","mode":"talking-head","say":"Honestly, I think I... I sabotaged myself. It's like I'm afraid of being happy. Case in point... I was supposed to start another job today."}
 {"scene":77}
-{"who":"robert","say":[{"act":"chuckles"}," I will get offered the job. That's a... call I've received many times. The slight hopefulness in their voice, the pregnant pause... while they wait to hear my response, and then... my response."]}
+{"who":"robert","mode":"talking-head","say":[{"act":"chuckles"}," I will get offered the job. That's a... call I've received many times. The slight hopefulness in their voice, the pregnant pause... while they wait to hear my response, and then... my response."]}
 {"scene":78}
-{"who":"finger-lakes-guy","manner":"geeky voice","say":"I want the job. I really do. It's just, the rest of my family's in the Finger Lakes right now. I'm supposed to be in the Finger Lakes right now. I told them I was on a hike; snuck away to do this interview. I gotta get back pretty soon; they'll worry. People disappear in the Finger Lakes."}
+{"who":"finger-lakes-guy","mode":"talking-head","manner":"geeky voice","say":"I want the job. I really do. It's just, the rest of my family's in the Finger Lakes right now. I'm supposed to be in the Finger Lakes right now. I told them I was on a hike; snuck away to do this interview. I gotta get back pretty soon; they'll worry. People disappear in the Finger Lakes."}
 {"scene":79}
-{"who":"dwight","say":["I will run this branch, or I will destroy this branch, or... ",{"act":"shrugs"}," I don't know. Something always works out. ",{"act":"leaves"}]}
+{"who":"dwight","mode":"talking-head","say":["I will run this branch, or I will destroy this branch, or... ",{"act":"shrugs"}," I don't know. Something always works out. ",{"act":"leaves"}]}
 {"scene":80}
 {"who":"creed","say":"You remind me so much of my fourth-biggest client."}
 {"who":"pam","say":[{"act":"in high-pitched, damsel-like voice"}," Is that right?"]}

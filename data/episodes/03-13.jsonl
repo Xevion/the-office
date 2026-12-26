@@ -1,15 +1,15 @@
 {"scene":1}
-{"who":"dwight","say":"I have left Dunder-Mifflin after many record-breaking years and am officially on the job market. And it's very exciting."}
+{"who":"dwight","mode":"talking-head","say":"I have left Dunder-Mifflin after many record-breaking years and am officially on the job market. And it's very exciting."}
 {"scene":2}
-{"who":"dwight","say":"For your convenience, I've broken it down into three parts: professional resume, athletic and special skills resume, and Dwight Schrute trivia."}
+{"who":"dwight","mode":"talking-head","say":"For your convenience, I've broken it down into three parts: professional resume, athletic and special skills resume, and Dwight Schrute trivia."}
 {"scene":3}
-{"who":"dwight","say":"I am ready to face any challenges that might be foolish enough to face me."}
+{"who":"dwight","mode":"talking-head","say":"I am ready to face any challenges that might be foolish enough to face me."}
 {"scene":4}
-{"who":"dwight","say":"How would I describe myself? Three words. Hard-working, Alpha male, Jackhammer, Merciless, Insatiable."}
+{"who":"dwight","mode":"talking-head","say":"How would I describe myself? Three words. Hard-working, Alpha male, Jackhammer, Merciless, Insatiable."}
 {"scene":5}
-{"who":"dwight","say":"There is nothing on my horizon except everything. Everything is on my horizon."}
+{"who":"dwight","mode":"talking-head","say":"There is nothing on my horizon except everything. Everything is on my horizon."}
 {"scene":6}
-{"who":"dwight","say":[{"act":"in Staples uniform"}," I got this job to make some money while I continue my employment search. And uh, it's fine for the time being. Oops. Break's over."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"in Staples uniform"}," I got this job to make some money while I continue my employment search. And uh, it's fine for the time being. Oops. Break's over."]}
 {"scene":7}
 {"who":"andy","to":"ryan","say":["Big Turkey. ",{"act":"cellphone plays \"Rockin' Robin\""}]}
 {"who":"jim","say":"Is that you singing?"}
@@ -21,9 +21,9 @@
 {"who":"jim","say":"Yikes."}
 {"who":"andy","say":"Side note. I'd just like to say I'm thrilled to be working directly beneath you."}
 {"who":"jim","say":"Thank you."}
-{"who":"andy","say":["I feel I have a lot to learn from you, even though you're younger and have less experience.  So here's to the future... Andy and the Tuna. ",{"act":"sings"}," Andy and the tuna..."]}
+{"who":"andy","say":["I feel I have a lot to learn from you, even though you're younger and have less experience. So here's to the future... Andy and the Tuna. ",{"act":"sings"}," Andy and the tuna..."]}
 {"scene":8}
-{"who":"jim","say":"I miss Dwight. Congratulations, universe. You win."}
+{"who":"jim","mode":"talking-head","say":"I miss Dwight. Congratulations, universe. You win."}
 {"scene":9}
 {"who":"michael","say":"Yes, Dwight Schrute has left this company. More personnel turnover."}
 {"who":"andy","say":"The cost of doing business."}
@@ -52,7 +52,7 @@
 {"who":"michael","say":"Bathroom."}
 {"who":"andy","say":"Oh, well, I'm going to the kitchen, I'll walk with you."}
 {"scene":12}
-{"who":"andy","say":[{"act":"lurking by the bathroom door"}," Yeah, things are going pretty good. Gettin' a lot of face time with the boss."]}
+{"who":"andy","mode":"talking-head","say":[{"act":"lurking by the bathroom door"}," Yeah, things are going pretty good. Gettin' a lot of face time with the boss."]}
 {"scene":13}
 {"who":"angela","say":"Oscar? I have a question. Would you like to join the party planning committee?"}
 {"who":"oscar","say":"The one of all women?"}
@@ -82,7 +82,7 @@
 {"who":"michael","say":"Oh, no."}
 {"who":"andy","say":"Oh, no."}
 {"scene":16}
-{"who":"michael","say":"Love that Andy, right? Solid fellow. Seems smart enough. Likes me a lot. A lot. Too much. Like a crazy person. A little. Not super crazy... just... there's something about him that creeps me out. I can't really explain it. He's always up in my bidness. Which is ebonics for \"being in my face and annoying the bejesus out of me.\" I don't understand how someone could have so little self-awareness."}
+{"who":"michael","mode":"talking-head","say":"Love that Andy, right? Solid fellow. Seems smart enough. Likes me a lot. A lot. Too much. Like a crazy person. A little. Not super crazy... just... there's something about him that creeps me out. I can't really explain it. He's always up in my bidness. Which is ebonics for \"being in my face and annoying the bejesus out of me.\" I don't understand how someone could have so little self-awareness."}
 {"scene":17}
 {"who":"oscar","say":"I really have no preference. We don't even have to have a party."}
 {"who":"michael","say":"No, hey, hey. Don't be ridiculous. Of course we are going to have a party. A celebration of Oscar. Oscar night. And I want it to be Oscar-specific."}
@@ -106,7 +106,7 @@
 {"who":"karen","say":"Look, I've got like fifteen new clients I inherited from Dwight and each file is password protected with a different mythical creature. So, I'm sorry. I can't."}
 {"who":"jim","say":"Fine. Party pooper."}
 {"scene":21}
-{"who":"michael","say":"Who's that sportscaster that bit that lady? Marv something? Andy is like Marv Something. Great sportscaster. Big weirdo creep."}
+{"who":"michael","mode":"talking-head","say":"Who's that sportscaster that bit that lady? Marv something? Andy is like Marv Something. Great sportscaster. Big weirdo creep."}
 {"scene":22}
 {"who":"andy","say":["185 pounder. Check it out. Whew! ",{"act":"\"displays\" Jim who looks thoroughly annoyed"}]}
 {"scene":23}
@@ -126,7 +126,7 @@
 {"who":"michael","say":"Don't - don't do that. That's not nice. What about you, Phyllis? You and Dwight were close."}
 {"who":"phyllis","say":"No. Sorry."}
 {"scene":25}
-{"who":"phyllis","say":"Dwight has a big personality and I have a big personality. And a lot of times when two people like that get together it can be explosive."}
+{"who":"phyllis","mode":"talking-head","say":"Dwight has a big personality and I have a big personality. And a lot of times when two people like that get together it can be explosive."}
 {"scene":26}
 {"who":"paris","say":"Really comin' down out there. Commute's gonna be hell."}
 {"who":"dwight","say":"I have snow tires and chains. Plus exceptional hand-eye coordination."}
@@ -138,7 +138,7 @@
 {"who":"dwight","say":"Whoa. Really? Have you heard of paper?"}
 {"who":"paris","say":"You gonna be like that, huh?"}
 {"scene":27}
-{"who":"paris","say":"I don't like him, his giant head, or his beady little eyes. That's all I got to say on the matter."}
+{"who":"paris","mode":"talking-head","say":"I don't like him, his giant head, or his beady little eyes. That's all I got to say on the matter."}
 {"scene":28}
 {"who":"andy","manner":"singing","say":"In your he-ead, in your he-eyd-ed. Zombie. Zombie. Zombie. Ey, ey, ey, ey. In your he-eyd-ed."}
 {"who":"jim","say":"Would you like to pull a prank on Andy?"}
@@ -165,7 +165,7 @@
 {"who":"andy","say":"What's going on?"}
 {"who":"jim","say":"What are you talking about?"}
 {"who":"andy","say":"Where is my FREAKING phone?!"}
-{"who":"jim","say":"You know what?  Maybe it's in the ceiling."}
+{"who":"jim","say":"You know what? Maybe it's in the ceiling."}
 {"who":"andy","say":"Maybe you're in the ceiling!"}
 {"who":"jim","say":"Okay."}
 {"who":"andy","say":[{"act":"trying to look in Phyllis's desk, she slams the drawer shut"}," I don't trust you, Phyllis!"]}
@@ -183,7 +183,7 @@
 {"who":"michael","say":"No. I don't want to do any of that."}
 {"who":"andy","say":"Duh. Which is why I was just joking about doing that."}
 {"who":"michael","say":"No, just stop. Stop. Stop doing it. You're going to drive me crazy."}
-{"who":"andy","say":["Fine. I'll just sit at my desk and be quiet. Sorry I annoyed you with my friendship. ",{"act":"Andy's phone rings"}," Excuse me. And I'm also sorry that a lot of people here for some reason think it's funny to steal someone's personal property and hide it from them. Here's a little newsflash! It's not funny! In fact, it's pretty freakin' unfunny!  Oh, my GOD. ",{"act":"punches a hole in the wall"}," That... was an overreaction. Gonna hit the break room. Does anybody want anything? Pam, you good?"]}
+{"who":"andy","say":["Fine. I'll just sit at my desk and be quiet. Sorry I annoyed you with my friendship. ",{"act":"Andy's phone rings"}," Excuse me. And I'm also sorry that a lot of people here for some reason think it's funny to steal someone's personal property and hide it from them. Here's a little newsflash! It's not funny! In fact, it's pretty freakin' unfunny! Oh, my GOD. ",{"act":"punches a hole in the wall"}," That... was an overreaction. Gonna hit the break room. Does anybody want anything? Pam, you good?"]}
 {"who":"pam","say":"Yeah."}
 {"who":"andy","say":"Sure? Okay."}
 {"scene":35}
@@ -240,12 +240,12 @@
 {"who":"michael","say":["And now, ladies and gentlemen, the big finale! Sir, would you do the honor? ",{"act":"hands broom to Dwight, though Oscar thinks he's handing it to him"}]}
 {"who":"dwight","say":["Oh, man. ",{"act":"Kevin starts to put a blindfold on"}," No, no, no. I don't need it. Get out! ",{"act":"beats up pinata"}]}
 {"scene":43}
-{"who":"michael","say":"It takes a big man to admit his mistake and that's what I did. The important thing is I learned something. I don't want somebody sucking up to me because they think I'm going to help their career. I want them sucking up to me because they genuinely love me. Hmm."}
+{"who":"michael","mode":"talking-head","say":"It takes a big man to admit his mistake and that's what I did. The important thing is I learned something. I don't want somebody sucking up to me because they think I'm going to help their career. I want them sucking up to me because they genuinely love me. Hmm."}
 {"scene":44}
-{"who":"andy","say":["So Michael had a little chat with corporate and they decided to send me to management training. Anger management, technically, but still. Management material. ",{"act":"gets out of his car"}," This whole thing supposed to take ten weeks, but I can be done in five. How? Name repetition, personality mirroring, and positive reinforcement through nods and smiles. So, don't worry about old Andy Bernard. I'll be back. Just like Rambo, so."]}
+{"who":"andy","mode":"talking-head","say":["So Michael had a little chat with corporate and they decided to send me to management training. Anger management, technically, but still. Management material. ",{"act":"gets out of his car"}," This whole thing supposed to take ten weeks, but I can be done in five. How? Name repetition, personality mirroring, and positive reinforcement through nods and smiles. So, don't worry about old Andy Bernard. I'll be back. Just like Rambo, so."]}
 {"who":"marcy","say":"Oh, hi. You must be Andy."}
 {"who":"andy","say":"Oh, hi! Yes. I am and you must be... Marcy!"}
 {"who":"marcy","say":"That's right, it's so good to meet you."}
 {"who":"andy","say":"It's so good to meet you!"}
-{"who":"marcy","say":"Thanks.  Well, you ready to have some fun?"}
+{"who":"marcy","say":"Thanks. Well, you ready to have some fun?"}
 {"who":"andy","say":"Yeah."}

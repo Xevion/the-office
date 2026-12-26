@@ -2,7 +2,7 @@
 {"who":"jim","say":[{"act":"phone ringing"}," You gonna answer that, Kev?"]}
 {"who":"kevin","say":["Oh, right. Thanks. ",{"act":"reading off index card"}," Dunder Mifflin, this is Kevin. Please hold while I transfer you. ",{"act":"cupping the mouthpiece, yelling"}," Oscar, your mom!"]}
 {"scene":2}
-{"who":"jim","say":["Charles is having Kevin cover the phones for a while. How do I say this diplomatically? ",{"act":"pause"}," I think Kevin is doing exactly as well as anyone might have expected someone like him to perform in a position like that."]}
+{"who":"jim","mode":"talking-head","say":["Charles is having Kevin cover the phones for a while. How do I say this diplomatically? ",{"act":"pause"}," I think Kevin is doing exactly as well as anyone might have expected someone like him to perform in a position like that."]}
 {"scene":3}
 {"who":"kevin","say":["Please hold. ",{"act":"cupping mouthpiece and holding out the phone"}," Andy! Phone call."]}
 {"who":"jim","say":["No. ",{"act":"Andy gets up from his desk"}," Stay there. Kev, thought we nailed the whole transfer thing earlier."]}
@@ -16,7 +16,7 @@
 {"who":"dwight","say":"Hustle!"}
 {"who":"kevin","say":"Hold it."}
 {"who":"andy","say":"You are murdering the Nard-dog!"}
-{"who":"kevin","manner":"on phone","say":["This is Kevin. Please hold and I will transfer you. ",{"act":"Phyllis's phone rings"}]}
+{"who":"kevin","manner":"on the phone","say":["This is Kevin. Please hold and I will transfer you. ",{"act":"Phyllis's phone rings"}]}
 {"who":"angela","say":"You're bad at this too!"}
 {"who":"kevin","say":[{"act":"running to the phone"}," Just... don't answer that call!"]}
 {"who":"stanley","say":"Just transfer the damn call."}
@@ -59,7 +59,7 @@
 {"who":"jim","say":"... Yes."}
 {"who":"charles","say":"Good. As I was saying..."}
 {"scene":8}
-{"who":"dwight","say":["Oh no! The new boss does not find Jim adorable! Ohhhh! ",{"act":"smiles"}]}
+{"who":"dwight","mode":"talking-head","say":["Oh no! The new boss does not find Jim adorable! Ohhhh! ",{"act":"smiles"}]}
 {"scene":9}
 {"who":"pam","say":"So, what do you say we get started?"}
 {"who":"michael","say":"After breakfast."}
@@ -113,7 +113,7 @@
 {"who":"michael","say":["Yeah, I guess it's not so bad. Got a few things cookin'. ",{"act":"sits down in robe, legs spread wide"}," Umm..."]}
 {"who":"pam","say":"Hey! We need to get you dressed!"}
 {"scene":12}
-{"who":"pam","say":["I have doubts about this too. But when one person freaks out, sometimes it weirdly makes the other one calmer. That's one thing I've learned about relationships. I hate that I just used the word relationship. ",{"act":"Michael comes out in a suit"}," Hey! You look great! ",{"act":"checks something off her list"}," Let's go!"]}
+{"who":"pam","mode":"talking-head","say":["I have doubts about this too. But when one person freaks out, sometimes it weirdly makes the other one calmer. That's one thing I've learned about relationships. I hate that I just used the word relationship. ",{"act":"Michael comes out in a suit"}," Hey! You look great! ",{"act":"checks something off her list"}," Let's go!"]}
 {"who":"michael","say":"Alright."}
 {"scene":13}
 {"who":"andy","say":[{"act":"laughing at something on his computer"}]}
@@ -123,20 +123,20 @@
 {"who":"andy","say":"No way!"}
 {"who":"charles","say":"Yeah."}
 {"scene":14}
-{"who":"andy","say":"I hate soccer. But guess who doesn't hate soccer? Charles Miner."}
+{"who":"andy","mode":"talking-head","say":"I hate soccer. But guess who doesn't hate soccer? Charles Miner."}
 {"scene":15}
 {"who":"charles","say":"I was actually in Germany for the 2006 World Cup Finals."}
 {"who":"andy","say":"Ahhh. You bastard! That shoulda been me!"}
 {"who":"charles","say":"Yeah, I love the sport. I love the sport. Alright, man."}
 {"who":"andy","say":"Cool!"}
 {"scene":16}
-{"who":"jim","say":"I've never been a kiss up. I - it's just not how I operate. I mean, I've always subscribed to the idea that if you really want to impress your boss, you go in there and you do mediocre work. Half-heartedly."}
+{"who":"jim","mode":"talking-head","say":"I've never been a kiss up. I - it's just not how I operate. I mean, I've always subscribed to the idea that if you really want to impress your boss, you go in there and you do mediocre work. Half-heartedly."}
 {"scene":17}
 {"who":"pam","say":"Next on the list - open the mail."}
 {"who":"michael","say":"Oh. Wow. \"Michael Scott Paper Company.\" Okay. Very official. \"Dear Mr. Scott. Please be advised that it is in violation of your condominium agreement to conduct a business headquartered in your residence. The penalty, a forfeiture of residence.\""}
 {"who":"pam","say":"No, okay. It's fine. It's fine. We're just gonna add \"find office\"..."}
 {"who":"michael","say":"How are we gonna find an office? How can we pay for an office?"}
-{"who":"pam","say":"Next on the list --  song parodies."}
+{"who":"pam","say":"Next on the list -- song parodies."}
 {"who":"michael","say":"Okay. Okay. \"Achey Breaky Fart.\""}
 {"who":"pam","say":"Great. Let's sing it in the car."}
 {"who":"michael","say":"No! No No. No. \"My Stumps.\" Like \"My Humps\" but a guy with no legs."}
@@ -181,7 +181,7 @@
 {"who":"jim","say":"Let's... eh... see ya."}
 {"who":"charles","say":"See you on the field. Ha, ha. I can't wait!"}
 {"scene":19}
-{"who":"jim","say":"Yep, I used to play soccer in school. From second to fourth grade. I was on the orange team."}
+{"who":"jim","mode":"talking-head","say":"Yep, I used to play soccer in school. From second to fourth grade. I was on the orange team."}
 {"scene":20}
 {"who":"pam","say":[{"act":"Michael comes out with Vikram, arms raised"}," We got Vikram!"]}
 {"who":"vikram","say":"You got me."}
@@ -259,7 +259,7 @@
 {"who":"pam","say":[{"act":"mouthing to camera"}," Nana?"]}
 {"who":"nana","say":"Michael!"}
 {"scene":29}
-{"who":"michael","say":"People turn to their families all the time when they need help starting out and if my Nana's investment club can help the Michael Scott Paper Company become a reality, then I'm sure that's what she would have wanted. Does want."}
+{"who":"michael","mode":"talking-head","say":"People turn to their families all the time when they need help starting out and if my Nana's investment club can help the Michael Scott Paper Company become a reality, then I'm sure that's what she would have wanted. Does want."}
 {"scene":30}
 {"who":"michael","say":["Well I'm sure that you must all have very, very busy schedules, so I appreciate you meeting with us here today. What this is is a business that I have worked toward my entire life. Hey! ",{"act":"snaps in front of sleeping old man"}," I have assembled what I believe to be the most exciting, sought-after talent in the industry today. Ladies and gentlemen, I present to you the dream team. From our very own Scranton, Pennsylvania - Pam Beesly. Pretty Pam is always reaching for the stars and someday, she may just surprise us all and grab one. Meet Vikram. From his humble beginnings as a - stay standing - from his humble beginnings as a prominent surgeon, he risked it all to become the most successful telemarketer in the lipophedrene industry. And do not call it a comeback. The youngest vice president in the history of Dunder Mifflin, and recent bowling alley employee, Ryan Howard is about to make a splash in paper."]}
 {"who":"nana","say":"So let's hear it."}
@@ -267,7 +267,7 @@
 {"who":"nana","say":"How do you expect to turn a profit in this economy?"}
 {"who":"michael","say":"By wanting it more. By working hard-"}
 {"who":"nana","say":"What's your mission statement?"}
-{"who":"michael","say":"Mmmm-My mission is stated as follows:"}
+{"who":"michael","say":"Mmmm-My mission is stated as follows: I will not be beat. I will never give up. I am on a mission. That is the Michael Scott guarantee."}
 {"scene":31}
 {"who":"charles","say":"C'mon, Oscar. What positions do people play?"}
 {"who":"dwight","say":"Wing."}
@@ -325,7 +325,7 @@
 {"who":"pam","say":"I just keep getting bored. And I let things build up and build up and then I - I, I do something too big, like this. Who does this?"}
 {"who":"michael","say":"Well you know what? My mom always used to say that average people are the most special people in the world. And that's why God made so many."}
 {"who":"pam","say":"We don't have any money. We don't have an office. We don't have anything."}
-{"who":"michael","say":["Well we  should make a list. Lists are good. Lists are good. Lists are good. First on the list, let's get you out of the car. Alright. ",{"act":"Pam tosses list out car window"}," Okay..."]}
+{"who":"michael","say":["Well we should make a list. Lists are good. Lists are good. Lists are good. First on the list, let's get you out of the car. Alright. ",{"act":"Pam tosses list out car window"}," Okay..."]}
 {"who":"pam","say":"How come out of everyone in the office, I'm the only one that went with you? Is it because I'm that stupid? I mean, your own grandmother doesn't even believe in you!"}
 {"who":"michael","say":"I want you to listen to me. Because I want to tell you the situation that we are both in right now, kay? You quit your job. I quit my job. We both quit. Those are the facts. That's what happened. Now, what are our choices right now? Because you know, kiddo, you quit."}
 {"who":"pam","say":"Yeah."}
@@ -333,7 +333,7 @@
 {"scene":37}
 {"who":"michael","say":"You gotta have some extra space. Philly, work with me here. There's gotta be some sort of secret office that you have... lurkin' around... some awesome, free, keep it off the books... Oh, no. Not there. That would be humiliating."}
 {"scene":38}
-{"who":"michael","say":"I did what I had to do. I stepped in. I took charge. That's what being a man is. And earlier today, I was freaking out. Pam stepped up.  She was the man. Don't think a woman can be a man? Well, then that's your stereotype, not mine."}
+{"who":"michael","mode":"talking-head","say":"I did what I had to do. I stepped in. I took charge. That's what being a man is. And earlier today, I was freaking out. Pam stepped up. She was the man. Don't think a woman can be a man? Well, then that's your stereotype, not mine."}
 {"scene":39}
 {"who":"michael","say":[{"act":"walks into room"}," Okay."]}
 {"who":"pam","say":"I could work here. I could see this."}

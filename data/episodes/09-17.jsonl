@@ -7,7 +7,7 @@
 {"who":"pam","say":"Oh, Dwight. I'm so sorry. Were you guys close?"}
 {"who":"dwight","say":"I would say that she raised me, but let's not kid each other. I raised myself. She was, however, the closest thing I had to a mother."}
 {"scene":3}
-{"who":"dwight","say":"My actual mother was very cold and distant. I'd say she was the closest thing I had to an aunt."}
+{"who":"dwight","mode":"talking-head","say":"My actual mother was very cold and distant. I'd say she was the closest thing I had to an aunt."}
 {"scene":4}
 {"who":"jim","say":"My condolences."}
 {"who":"dwight","say":"Keep them."}
@@ -21,7 +21,7 @@
 {"who":"oscar","say":"I'm so sorry, Dwight. And if you want me to be there, of course I will go. I just... have a personal training session..."}
 {"who":"dwight","say":["OK. That's not... ",{"act":"tosses red dirt in Oscar's face"}]}
 {"scene":5}
-{"who":"oscar","say":"I get red dirt. Nobody is getting red dirt. I should've kept my mouth shut. We're not even that close. I've only known Dwight... 12 years. 12 years. Time is a son of a bitch."}
+{"who":"oscar","mode":"talking-head","say":"I get red dirt. Nobody is getting red dirt. I should've kept my mouth shut. We're not even that close. I've only known Dwight... 12 years. 12 years. Time is a son of a bitch."}
 {"scene":6}
 {"who":"jim","say":[{"act":"as Dwight prepares to throw dirt in his face"}," I'm sure... I'm sure she's in a better place."]}
 {"who":"dwight","say":["I really hope so. ",{"act":"unexpectedly tosses dirt in Pam's face"}]}
@@ -57,7 +57,7 @@
 {"who":"phyllis","say":"Why are you here, Todd?"}
 {"who":"todd-packer","say":"OK. Let's get right to it. I guess. My name is Todd Packer and I am in recovery. I'm working the steps. I'm on step eight of Alcoholics Anonymous and step nine of Narcotics Anonymous. I'm here to make amends. I've been hard to deal with over the past years. Kind of a jerk. I know it. I don't need you to accept my apology, but I'd love it if you did."}
 {"who":"kevin","say":["Packer, we accept. ",{"act":"others disagree"}]}
-{"who":"todd-packer","say":["Actually, they have a specific way I need to do this. And, I have to go through examples of stuff.  OK. Uh, where to begin. ",{"act":"to Pam"}," Hey. Pam-pam and her pam-pams. Wow. I have said some crude things about those. But, they are beautiful. And, I guess that's why I acted out. Pam, I'm sorry I objectified you. And, personified your breasts. Sorry, guys. ",{"act":"to Phyllis"}," Oh boy. I have not been nice to you. Philly, I'm sorry for the things I said about your size. To your face, behind your back, and in the form of drawings. Actually, that goes to all you double XLs. Stanley, Kevin, ",{"act":"points to Clark"}," this kid in a few years."]}
+{"who":"todd-packer","say":["Actually, they have a specific way I need to do this. And, I have to go through examples of stuff. OK. Uh, where to begin. ",{"act":"to Pam"}," Hey. Pam-pam and her pam-pams. Wow. I have said some crude things about those. But, they are beautiful. And, I guess that's why I acted out. Pam, I'm sorry I objectified you. And, personified your breasts. Sorry, guys. ",{"act":"to Phyllis"}," Oh boy. I have not been nice to you. Philly, I'm sorry for the things I said about your size. To your face, behind your back, and in the form of drawings. Actually, that goes to all you double XLs. Stanley, Kevin, ",{"act":"points to Clark"}," this kid in a few years."]}
 {"who":"pam","say":"Todd, you're just saying insults in the form of an apology."}
 {"who":"todd-packer","say":"Why can't I just be nice? Truth is, I really like you guys. I really do. OK. The apology's just half of it. The big thing is making amends. And, that's why I brought these. I went out to the Steamtown Mall and I got you all cupcakes. From that place 'Nipples'."}
 {"who":"pam","say":"I think it's called 'Nibbles'."}
@@ -76,7 +76,7 @@
 {"who":"dwight","say":"You had black hair and then gray hair."}
 {"who":"zeke","say":"You were the aunt to my cousins. Most of your life you were 5'4\", at the end you were 5'1\"."}
 {"scene":11}
-{"who":"oscar","say":"They're a descriptive people."}
+{"who":"oscar","mode":"talking-head","say":"They're a descriptive people."}
 {"scene":12}
 {"who":"fannie","say":[{"act":"approaches and hugs Dwight"}," I see you started without me."]}
 {"who":"dwight","say":"You were late. So, what am I supposed to do?"}
@@ -105,9 +105,9 @@
 {"who":"german-minister","say":[{"act":"approaches Fannie, offering a shotgun"}," Would you want to do the honors?"]}
 {"who":"fannie","say":"Oh, right. Uh, you know, I don't think we have to do this."}
 {"scene":13}
-{"who":"dwight","say":"We Schrutes don't need some Harvard doctor to tell us who's alive and who's dead. But, there was an unlucky streak of burying some heavy sleepers. And, when grave robbers discovered some scratch marks on the inside of some of the coffins, we decided to make sure that our dead were completely dead. Out of kindness."}
+{"who":"dwight","mode":"talking-head","say":"We Schrutes don't need some Harvard doctor to tell us who's alive and who's dead. But, there was an unlucky streak of burying some heavy sleepers. And, when grave robbers discovered some scratch marks on the inside of some of the coffins, we decided to make sure that our dead were completely dead. Out of kindness."}
 {"scene":14}
-{"who":"none","say":[{"act":"after Dwight opens coffin and begins firing into it"}]}
+{"act":"after Dwight opens coffin and begins firing into it"}
 {"who":"oscar","say":["That's it for me. ",{"act":"exits"}]}
 {"scene":15}
 {"who":"pam","say":"I don't think we should eat Packers' cupcakes. We can't give him the satisfaction."}
@@ -115,7 +115,7 @@
 {"who":"pam","say":"We can't let him buy our forgiveness with cupcakes. He was awful to us. And, he still is. How much is a cupcake? $2.50? Is that the price of our dignity?"}
 {"who":"creed","say":"$3.75 a cupcake, actually. $3.67 if you buy a dozen."}
 {"scene":16}
-{"who":"creed","say":"I never forget a number. Names? In one ear and out the other. Places? Nope. Faces? That's rich. But, numbers? I have a gift. I guess that's why I'm an accountant."}
+{"who":"creed","mode":"talking-head","say":"I never forget a number. Names? In one ear and out the other. Places? Nope. Faces? That's rich. But, numbers? I have a gift. I guess that's why I'm an accountant."}
 {"scene":17}
 {"who":"clark","say":"Hey, man. I don't think we've met. I'm Clark."}
 {"who":"todd-packer","say":"Oh. I'm Todd. Oh, sorry for calling you a fat, little runt earlier."}
@@ -137,9 +137,9 @@
 {"who":"dwight","say":[{"act":"agreeing with Shirley"}," Thank you."]}
 {"who":"shirley","say":"Jeb. A street pusher."}
 {"scene":20}
-{"who":"jeb","say":"After I left the army, I bought a 9-acre worm farm from a Californian. Turns out \"worm\" means something else out there. And, I am now in the business of... pain management. Or, the smoking of pain management."}
+{"who":"jeb","mode":"talking-head","say":"After I left the army, I bought a 9-acre worm farm from a Californian. Turns out \"worm\" means something else out there. And, I am now in the business of... pain management. Or, the smoking of pain management."}
 {"scene":21}
-{"who":"dwight","say":"I can't stand the fact that Jeb is a pot farmer. He could've grown anything. Anything in the world. He used to talk about growing a peanut-grape hybrid. One plant, one sandwhich."}
+{"who":"dwight","mode":"talking-head","say":"I can't stand the fact that Jeb is a pot farmer. He could've grown anything. Anything in the world. He used to talk about growing a peanut-grape hybrid. One plant, one sandwhich."}
 {"scene":22}
 {"who":"shirley","say":"We can't just sit by and watch our family farm disappear. So, here are my terms. Dwight, Fannie, Jeb. If you come back home, I will leave you my farm. So, there, you have it."}
 {"who":"fannie","say":["Is she crazy? ",{"act":"as Dwight considers"}," Dwight?"]}
@@ -154,7 +154,7 @@
 {"who":"dwight","say":"Oh my god."}
 {"who":"fannie","say":"That Cammy and I are drawn to. And, I don't know. The men are just... it's almost like there's a... a willing ignorance."}
 {"scene":24}
-{"who":"fannie","say":["Yes. I, thank you for asking me. I actually have written a little bit of poetry. That's crazy. And, I was recently published. Which is just... ",{"act":"reaches in to bag, removes folded paper"}," maybe I have. Yep. I do. Here it is from the um, Hartford Women's Lit Quarterly.com. A Willing Ignorance by Fannie Schrute."]}
+{"who":"fannie","mode":"talking-head","say":["Yes. I, thank you for asking me. I actually have written a little bit of poetry. That's crazy. And, I was recently published. Which is just... ",{"act":"reaches in to bag, removes folded paper"}," maybe I have. Yep. I do. Here it is from the um, Hartford Women's Lit Quarterly.com. A Willing Ignorance by Fannie Schrute."]}
 {"scene":25}
 {"who":"jeb","say":["Totally. Yep. The people here are like ",{"act":"makes farting sound, laughs"}," Like a fart. You know what I'm saying? Like a fart?"]}
 {"who":"dwight","say":"You know what? Let's take a couple of nights and stay here and think about Aunt Shirley's offer."}
@@ -163,7 +163,7 @@
 {"who":"dwight","say":"You will say 'yes' on one. Five, four, three, two, get ready to say 'yes', one. Yes."}
 {"who":"zeke","say":[{"act":"as Dwight says 'yes'"}," Absolutely."]}
 {"scene":26}
-{"who":"zeke","say":"Growing up with Dwight and Mose was not easy. Uh, Dwight was obviously the cool one. And, Mose was the visionary. Which left me to be the comedian."}
+{"who":"zeke","mode":"talking-head","say":"Growing up with Dwight and Mose was not easy. Uh, Dwight was obviously the cool one. And, Mose was the visionary. Which left me to be the comedian."}
 {"scene":27}
 {"who":"fannie","say":"That doesn't work on me."}
 {"who":"dwight","say":"OK."}
@@ -173,9 +173,9 @@
 {"who":"dwight","say":"Oui."}
 {"who":"fannie","say":"Oh my goodness."}
 {"scene":28}
-{"who":"dwight","say":[{"act":"while everyone is gathered playing and singing \"Sons & Daughters\""}," People underestimate the power of nostalgia. If baseball can use it to get people to care about that worthless sport, then I can use it to get my siblings to care about the farm. Nostalgia is truly one of the great human weaknesses. Second only to the neck."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"while everyone is gathered playing and singing \"Sons & Daughters\""}," People underestimate the power of nostalgia. If baseball can use it to get people to care about that worthless sport, then I can use it to get my siblings to care about the farm. Nostalgia is truly one of the great human weaknesses. Second only to the neck."]}
 {"scene":29}
-{"who":"fannie","say":[{"act":"after seeing Dwight lay something down in front of Esther"}," So, I forgot about this old custom. If a man is interested in courting a woman, he may throw the beaks of a crow at her. And then, if she's interested in accepting the courtship, she has to destroy the beaks. ",{"act":"Esther crushes the beaks leaving Dwight satisfied"}]}
+{"who":"fannie","mode":"talking-head","say":[{"act":"after seeing Dwight lay something down in front of Esther"}," So, I forgot about this old custom. If a man is interested in courting a woman, he may throw the beaks of a crow at her. And then, if she's interested in accepting the courtship, she has to destroy the beaks. ",{"act":"Esther crushes the beaks leaving Dwight satisfied"}]}
 {"scene":30}
 {"who":"todd-packer","say":"Hey, uh, I just wanted to say I'm sorry for screwing you."}
 {"who":"meredith","say":"I'm not sorry about it."}
@@ -190,7 +190,7 @@
 {"who":"kevin","say":"Yeah. He was the best. James Bond would love this cupcake."}
 {"who":"todd-packer","say":["Hey, you know what? It was, uh, great to see you all again. Take care. ",{"act":"exits"}]}
 {"scene":32}
-{"who":"todd-packer","say":["I am going through a twelve-step program. I'm currently on step zero. Which is have a ",{"act":"expletive"}," of fun. I spent six hours carefully removing the frosting and then layering in a variety of drugs, some legal, some not. Some laxative, some constipating. You don't fire the Pac-Man and expect to get away with it."]}
+{"who":"todd-packer","mode":"talking-head","say":["I am going through a twelve-step program. I'm currently on step zero. Which is have a ",{"act":"expletive"}," of fun. I spent six hours carefully removing the frosting and then layering in a variety of drugs, some legal, some not. Some laxative, some constipating. You don't fire the Pac-Man and expect to get away with it."]}
 {"scene":33}
 {"who":"pam","say":["Guys, I'm proud of us. I think we did the right thing. ",{"act":"after noticing Angela easting cupcake"}," Hey!"]}
 {"who":"angela","say":"What, Pam?"}

@@ -43,9 +43,9 @@
 {"who":"jim","say":"Dragging sticks."}
 {"who":"dwight","say":"Yes, nice, perfect. Dragging sticks."}
 {"who":"nellie","say":"Alright, I'm gonna eliminate three people right now, okay? Just... you three, no."}
-{"who":"todd-packer","say":"Not good enough (clicks tongue)"}
+{"who":"todd-packer","say":["Not good enough ",{"act":"clicks tongue"}]}
 {"scene":10}
-{"who":"dwight","say":["English peoples' main use today is judging American talent. ",{"act":"British accent"}," You're crap. You're wonderful. ",{"act":"back to American"}," They're mean, but they're incisive."]}
+{"who":"dwight","mode":"talking-head","say":["English peoples' main use today is judging American talent. ",{"act":"British accent"}," You're crap. You're wonderful. ",{"act":"back to American"}," They're mean, but they're incisive."]}
 {"scene":11}
 {"who":"nellie","say":"Everyone meet in the hotel bar at 7:00. I'm not allowed to say it's mandatory, so let's just call it compulsory."}
 {"who":"todd-packer","say":"I'll be there at 6:00"}
@@ -54,7 +54,7 @@
 {"who":"cathy","say":"Thank you-"}
 {"who":"gabe","say":["Wait, wait, you think she invented 'Talla-nasty?' ",{"act":"chuckles"}," no, no, no, no..."]}
 {"scene":12}
-{"who":"jim","say":["Cathy? It's been great. Fun, normal. ",{"act":"in voiceover"}," I thought I was gonna be hanging out with stanley on this trip, but he's turned out to be kind of a loose cannon."]}
+{"who":"jim","mode":"talking-head","say":["Cathy? It's been great. Fun, normal. ",{"act":"in voiceover"}," I thought I was gonna be hanging out with stanley on this trip, but he's turned out to be kind of a loose cannon."]}
 {"who":"stanley","say":["My friend and I are new here in Tallahassee. Would you like to get a cocktail? ",{"act":"Jim slowly slinks down in his seat, with the 'Jim Face'"},". Maybe go out for a little dancing. Beautiful day, no?"]}
 {"scene":13}
 {"who":"andy","say":"Okay, everybody. 5:00. Workday is over. Put your pencils down. Aaannnnddd bring 'em back up, because now, the late night work jam begins!"}
@@ -74,24 +74,24 @@
 {"scene":15}
 {"who":"todd-packer","say":"Jason Bourne would kick Bond's ass."}
 {"who":"nellie","say":"Jason Bourne has no support staff. His own government's out to get him."}
-{"who":"dwight","say":"Genghis Khan could take 'em both down 'cause he's not afraid to kill children ... What? it's true. He- He would- he would eviscerate babies and hang them from poles outside of the villages. (Jim taps Dwight on the shoulder)"}
+{"who":"dwight","say":["Genghis Khan could take 'em both down 'cause he's not afraid to kill children ... What? it's true. He- He would- he would eviscerate babies and hang them from poles outside of the villages. ",{"act":"Jim taps Dwight on the shoulder"}]}
 {"who":"todd-packer","say":"Okay, drinking game. Count of three, take three sips."}
 {"who":"dwight","say":"That's a stupid game. I got a great drinking game. Okay, everyone empty your pockets. Whoever has the most seeds is the king. Whoever has the least buttons is the hunchback."}
 {"who":"gabe","say":"What happens if you're the hunchback?"}
 {"who":"dwight","say":"Oh, you get kicked."}
 {"who":"jim","say":"How many buttons do you have?"}
-{"who":"dwight","say":"(takes out bag) 40. Always."}
+{"who":"dwight","say":[{"act":"takes out bag"}," 40. Always."]}
 {"who":"cathy","say":"Can I see?"}
-{"who":"dwight","say":"Sure. (Hands bag to Cathy)"}
+{"who":"dwight","say":["Sure. ",{"act":"Hands bag to Cathy"}]}
 {"who":"cathy","say":"So, I get to kick you now."}
 {"who":"dwight","say":"No, they're not transferrable just 'cause I handed 'em to you."}
 {"who":"cathy","say":"Well, that's how I played it in college."}
-{"who":"jim","say":"College rules (Cathy throws Jim the bag and Jim kicks Dwight)"}
+{"who":"jim","say":["College rules ",{"act":"Cathy throws Jim the bag and Jim kicks Dwight"}]}
 {"who":"dwight","say":"Aah!"}
 {"who":"todd-packer","say":"Aaaaand he host at his own lame game."}
 {"who":"nellie","say":"Ooh, double meaning! The game was lame, and now he's lame from the kick. Quick wit."}
 {"who":"todd-packer","say":"Thank you."}
-{"who":"none","say":"(Dwight looks on angrily)"}
+{"act":"Dwight looks on angrily"}
 {"scene":16}
 {"who":"ryan","say":"I'll have a glass of your oakiest chardonnay, please."}
 {"who":"erin","say":"And I will have waffle with your mapliest syrup."}
@@ -105,7 +105,7 @@
 {"who":"erin","say":"I'm young, and I can ... and if I can't, I'm still pretty young. I guess I'll always be young."}
 {"who":"ryan","say":"You come with me. We're gonna get you that waffle."}
 {"scene":17}
-{"who":"ryan","say":"Why would Erin confide in me that she's staying here in Florida if she didn't want me to make some last-ditch, nothing to lose, Kelly Ka-who run at her? (Erin walks over) Hey."}
+{"who":"ryan","mode":"talking-head","say":["Why would Erin confide in me that she's staying here in Florida if she didn't want me to make some last-ditch, nothing to lose, Kelly Ka-who run at her? ",{"act":"Erin walks over"}," Hey."]}
 {"who":"erin","say":"Hey."}
 {"scene":18}
 {"who":"pam","say":"Watson carpet and tile."}
@@ -117,7 +117,7 @@
 {"who":"darryl","say":"Processed."}
 {"who":"val","say":"And delivered."}
 {"scene":19}
-{"who":"kelly","say":"Sometimes I get so bored I just want to scream, and then sometimes I actually do scream. I just sorta feel out what the situation calls for."}
+{"who":"kelly","mode":"talking-head","say":"Sometimes I get so bored I just want to scream, and then sometimes I actually do scream. I just sorta feel out what the situation calls for."}
 {"scene":20}
 {"who":"nellie","say":"I will be right back."}
 {"who":"todd-packer","say":"I will be here."}
@@ -126,10 +126,10 @@
 {"who":"dwight","say":["Well, saddles... ",{"act":"clicks tongue, whinnies"}," ... sometimes fall off, especially if you don't properly cinch the girth."]}
 {"who":"todd-packer","say":"What? That's a joke, right? You see the way she's all over me."}
 {"scene":21}
-{"who":"dwight","say":"If anyone's having sex with Nellie for personal gain, it's me, and I'm not joking at all. If you don't tighten your saddle, you may fall off."}
+{"who":"dwight","mode":"talking-head","say":"If anyone's having sex with Nellie for personal gain, it's me, and I'm not joking at all. If you don't tighten your saddle, you may fall off."}
 {"scene":22}
 {"who":"andy","say":["Who is ready for dinner? \"oh, I bet it's pizza, or tacos, or something stupid\". No. ",{"act":"claps"}," I went south of the border for this. And then I went south of that border. And we have ourselves... ",{"act":"takes foil off tray"}," ",{"act":"Jamaican accent"}," A Jamaican feast, mon!"]}
-{"who":"none","say":[{"act":"Disapproval from everyone else"}]}
+{"act":"Disapproval from everyone else"}
 {"who":"phyllis","say":"If I wanted Jamaican food I'd just hire a bunch of bodyguards and go there."}
 {"who":"andy","say":"Additional trivia factoid, this food comes to us through Val. And our server is none other than Brandon, her boyf!"}
 {"who":"val","say":"Hey."}
@@ -154,14 +154,14 @@
 {"who":"nellie","say":"Blow in my ear."}
 {"who":"todd-packer","say":"Alright."}
 {"who":"nellie","say":"Like I'm on the beach."}
-{"who":"none","say":[{"act":"Packer blows in Nellie's ear"}]}
+{"act":"Packer blows in Nellie's ear"}
 {"who":"dwight","say":[{"act":"imitates seagull calls"}," Seagull. ",{"act":"Continues seagull calls"}]}
 {"who":"nellie","say":"And a wave crashing... a wave crashing."}
-{"who":"none","say":[{"act":"Packer and Dwight imitate waves"}]}
+{"act":"Packer and Dwight imitate waves"}
 {"who":"nellie","say":"Oh, that is lovely."}
 {"who":"jim","say":"Alright, that's gonna do it for me tonight. Have a lovely evening."}
 {"scene":24}
-{"who":"none","say":[{"act":"Cathy knocks on Jim's door and Jim answers"}]}
+{"act":"Cathy knocks on Jim's door and Jim answers"}
 {"who":"jim","say":"Hey, how's it going?"}
 {"who":"cathy","say":"Hey, uh, good. Uh, the heating system though in my room is all messed up. It's like 90 degrees in there. Maintenance is working on it. Can I hang out here?"}
 {"who":"jim","say":"Uh... yeah, I'm just watching basketball."}
@@ -172,9 +172,9 @@
 {"who":"cathy","say":"LeBron James."}
 {"who":"jim","say":"Yes, nice. Good word association"}
 {"who":"cathy","say":[{"act":"giggles"}]}
-{"who":"none","say":[{"act":"Cathy walks over to mini fridge and bends over to take something out. Jim looks away"}]}
+{"act":"Cathy walks over to mini fridge and bends over to take something out. Jim looks away"}
 {"scene":25}
-{"who":"none","say":[{"act":"Packer takes string out of his mouth"}]}
+{"act":"Packer takes string out of his mouth"}
 {"who":"nellie","say":"Impressive."}
 {"who":"dwight","say":["Oh please, anyone can tie a knot, the real skill is in untying it ",{"act":"puts string in his mouth"}]}
 {"scene":26}
@@ -194,7 +194,7 @@
 {"who":"andy","say":"Kelly, remember how you wanted to go home before?"}
 {"who":"kelly","say":"No. There's no way in hell I'm leaving. Something interesting is happening here for once in my life, I am staying here. Darryl, read the texts."}
 {"scene":27}
-{"who":"none","say":[{"act":"Knock at the door"}]}
+{"act":"Knock at the door"}
 {"who":"jim","say":["Yup, coming. ",{"act":"opens door"}," All right."]}
 {"who":"stanley","say":"My mini bar is oddly out of rum."}
 {"who":"jim","say":"We have plenty."}
@@ -217,8 +217,8 @@
 {"who":"ryan","say":"Right."}
 {"who":"erin","say":"... a measuring cup..."}
 {"who":"ryan","say":["Got that. ",{"act":"Metallic thud"}," Get down."]}
-{"who":"erin","manner":"whispers","say":"It's the fuzz!"}
-{"who":"ryan","manner":"whispers","say":"Shh! do you want us to get scolded? Shut your beautiful, beautiful mouth, please."}
+{"who":"erin","manner":"whispering","say":"It's the fuzz!"}
+{"who":"ryan","manner":"whispering","say":"Shh! do you want us to get scolded? Shut your beautiful, beautiful mouth, please."}
 {"scene":29}
 {"who":"darryl","say":"\"I got too much ice cream. You want some?\" \"Getting' my fry on.\""}
 {"who":"kelly","say":"Boring."}
@@ -237,7 +237,7 @@
 {"scene":30}
 {"who":"nellie","say":"You look like Ed Harris if they stretched him a little bit."}
 {"who":"dwight","say":["You wanna see a picture of me trapped under a tree? ",{"act":"cell phone rings"}," ...ahhmmm... excuse me... What?! Not now, I'm busy."]}
-{"who":"jim","manner":"on phone","say":"I'm sorry, I thought you'd want to know that I saw a bedbug in my room. But, never mind, sorry to interrupt."}
+{"who":"jim","manner":"on the phone","say":"I'm sorry, I thought you'd want to know that I saw a bedbug in my room. But, never mind, sorry to interrupt."}
 {"who":"dwight","say":"Wait wait wait wait, bedbugs? Oh no... Freak, I need a favor."}
 {"who":"gabe","say":"Well, then you have to call me by my name. Gabriel Susan Lewis."}
 {"who":"dwight","say":"I gotta be gone for a few minutes. You make sure that Packer does NOT sleep with Nellie."}
@@ -245,7 +245,7 @@
 {"who":"dwight","say":"You really want Packer as your boss?"}
 {"who":"gabe","say":"Got it."}
 {"scene":31}
-{"who":"dwight","say":"If Jim has bedbugs, that means they're everywhere. I can't risk them coming back to Schrute Farms. Our biggest attraction is our 200 year old mattresses."}
+{"who":"dwight","mode":"talking-head","say":"If Jim has bedbugs, that means they're everywhere. I can't risk them coming back to Schrute Farms. Our biggest attraction is our 200 year old mattresses."}
 {"scene":32}
 {"who":"dwight","say":"Where did you see it?"}
 {"who":"jim","say":"In the bed."}
@@ -277,7 +277,7 @@
 {"who":"dwight","say":["We wait. ",{"act":"Shower starts"}," Come to papa."]}
 {"who":"jim","say":"Oh."}
 {"scene":33}
-{"who":"none","say":[{"act":"Packer and Nellie are speaking softly to each other. Gabe sprays his inhaler into Packer's drink."}]}
+{"act":"Packer and Nellie are speaking softly to each other. Gabe sprays his inhaler into Packer's drink."}
 {"who":"jim","say":"I don't know, Dwight, I think maybe you should check again."}
 {"who":"dwight","say":"Nope, I wasn't bitten."}
 {"who":"jim","say":"Well, maybe it isn't warm enough in here."}
@@ -292,9 +292,9 @@
 {"who":"dwight","say":"Such a chorus girl."}
 {"who":"jim","say":"Okay, Dwight... Dwight... Dwight, Dwight Dwight!... uh..."}
 {"who":"cathy","say":[{"act":"in a bathrobe"}," Is crazy gone?"]}
-{"who":"none","say":[{"act":"Jim does his signature face"}]}
+{"act":"Jim does his signature face"}
 {"scene":34}
-{"who":"none","say":[{"act":"Nellie and Packer are dancing. Gabe winks at Dwight. Packer pukes all over Gabe's slacks and walks off."}]}
+{"act":"Nellie and Packer are dancing. Gabe winks at Dwight. Packer pukes all over Gabe's slacks and walks off."}
 {"who":"nellie","say":"Oh!"}
 {"who":"gabe","say":"They don't make these cords in boot cut anymore!"}
 {"who":"dwight","say":"Euughh... Pathetic, huh? A real man swallows his vomit when a lady is present... Hey."}
@@ -335,7 +335,7 @@
 {"who":"erin","say":"Maybe in six months-"}
 {"who":"ryan","manner":"louder","say":"Six months?... um, okay, I'm in love with Kelly."}
 {"scene":38}
-{"who":"nellie","say":"Put your forehead near mine,  and see if you can read my thoughts."}
+{"who":"nellie","say":"Put your forehead near mine, and see if you can read my thoughts."}
 {"who":"dwight","say":"Okay... Seven, one, one, nine..."}
 {"who":"nellie","say":"No, no, no, not numbers, no."}
 {"who":"dwight","say":"No, okay."}
@@ -349,13 +349,13 @@
 {"who":"dwight","say":"There you go."}
 {"who":"nellie","say":"I will see you in seven-"}
 {"who":"dwight","say":["Seven minutes. ",{"act":"Dwight and Nellie kiss"},"... Nellie, wait. Let me write my room number on the card. ",{"act":"chuckles"},". ",{"act":"Dwight writes on the key card scratches it with a magnet and hands it back to Nellie"}]}
-{"who":"dwight","say":[{"act":"in voiceover"}," Win at all costs, don't respect women. These are the tenets I was brought up with, and they have served me well. But my ancestors never worked in corporate America, and before that, hunters. And before that, time travelers. And before that, me again. At least, that's how the legend goes. The point is they never had to worry about how they got ahead. They just had to put food on the table and not alter the past."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"in voiceover"}," Win at all costs, don't respect women. These are the tenets I was brought up with, and they have served me well. But my ancestors never worked in corporate America, and before that, hunters. And before that, time travelers. And before that, me again. At least, that's how the legend goes. The point is they never had to worry about how they got ahead. They just had to put food on the table and not alter the past."]}
 {"scene":39}
 {"who":"angela","say":"1434-967, paid."}
 {"who":"darryl","say":"It has been processed."}
 {"who":"val","say":"It has been delivered."}
 {"who":"pam","say":"That's it, last one."}
-{"who":"none","say":[{"act":"Everyone applauds"}]}
+{"act":"Everyone applauds"}
 {"who":"kelly","say":"Andy this has been an amazing night. Epic."}
 {"who":"andy","say":"Cool-down fiesta begins right now. I got decaf coffee..."}
 {"who":"phyllis","say":"No way."}
@@ -365,7 +365,7 @@
 {"who":"val","say":"Okay, thanks."}
 {"who":"darryl","say":"Hey, just so you know, me and you... I don't think that's ridiculous... Dot, dot, dot... dot, dot."}
 {"scene":40}
-{"who":"none","say":[{"act":"Jim walks into his room to find a bathrobe on the floor"}]}
+{"act":"Jim walks into his room to find a bathrobe on the floor"}
 {"who":"jim","say":"All right. Now I think it's time for you to go."}
 {"who":"cathy","say":"What? Oh, Jim, I thought we talked about this. You're cool, right?"}
 {"who":"jim","say":"Cathy, go."}
@@ -388,6 +388,6 @@
 {"who":"dwight","say":"Second best Bananas Foster I've ever had."}
 {"who":"jim","say":"Oh yeah? What's the first best?"}
 {"who":"nellie","say":[{"act":"at the door, unsuccessfully trying to open it with the demagnetized key card"}," Dwight? ",{"act":"knocks"}," Hello? Dwight?"]}
-{"who":"jim","manner":"whispers","say":"Is that Nellie?"}
-{"who":"dwight","manner":"whispers","say":"Don't let-shh!"}
+{"who":"jim","manner":"whispering","say":"Is that Nellie?"}
+{"who":"dwight","manner":"whispering","say":"Don't let-shh!"}
 {"who":"nellie","say":["Are you in there? I can see the light on under your door. Hello? ",{"act":"knocks"}," ",{"act":"Dwight turns off the lights"}," Oh, look at that. The light went off, just as I said the light went on. Hello? ",{"act":"knocks"}," Dwight? ",{"act":"whispers"}," Dwight. ",{"act":"Dwight eats his Bananas Foster"}]}

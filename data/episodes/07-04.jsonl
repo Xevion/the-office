@@ -1,16 +1,16 @@
 {"scene":1}
 {"who":"dwight","say":[{"act":"driving past a line of Mexican men looking for work"}," Hola, hola. Necesito une bueno worker. Tu esporte! Come on! ",{"act":"man walks away"}," Que? QUE?"]}
 {"scene":2}
-{"who":"mexican-man","say":[{"act":"speaking Spanish"}]}
-{"who":"mexican-mans-son","say":"We don't go with that man. I've seen several men go with that man and not come back."}
-{"who":"mexican-man","say":[{"act":"speaking Spanish"}]}
-{"who":"mexican-mans-son","say":"We've lost friends."}
-{"who":"mexican-man","say":[{"act":"speaking Spanish"}]}
-{"who":"mexican-mans-son","say":"We don't know what he does with them."}
-{"who":"mexican-man","say":[{"act":"speaking Spanish"}]}
-{"who":"mexican-mans-son","say":"I don't want to talk about it anymore."}
+{"who":"mexican-man","mode":"talking-head","say":[{"act":"speaking Spanish"}]}
+{"who":"mexican-mans-son","mode":"talking-head","say":"We don't go with that man. I've seen several men go with that man and not come back."}
+{"who":"mexican-man","mode":"talking-head","say":[{"act":"speaking Spanish"}]}
+{"who":"mexican-mans-son","mode":"talking-head","say":"We've lost friends."}
+{"who":"mexican-man","mode":"talking-head","say":[{"act":"speaking Spanish"}]}
+{"who":"mexican-mans-son","mode":"talking-head","say":"We don't know what he does with them."}
+{"who":"mexican-man","mode":"talking-head","say":[{"act":"speaking Spanish"}]}
+{"who":"mexican-mans-son","mode":"talking-head","say":"I don't want to talk about it anymore."}
 {"scene":3}
-{"who":"dwight","say":"I pick up day laborers and tell them they'll get paid at six p.m. At five forty five, a certain INS agent by the name of Mose Schrute throws them in the back of a van, drops them off in the middle of Harrisburg and tells them it's Canada."}
+{"who":"dwight","mode":"talking-head","say":"I pick up day laborers and tell them they'll get paid at six p.m. At five forty five, a certain INS agent by the name of Mose Schrute throws them in the back of a van, drops them off in the middle of Harrisburg and tells them it's Canada."}
 {"scene":4}
 {"who":"nate","say":"Hola amigo."}
 {"who":"dwight","say":"Hola, tu es une buena worker?"}
@@ -48,7 +48,7 @@
 {"who":"michael","say":[{"act":"walks into the office with a large, fake mustache on"}," Good morning Erin, any mustaches? I mean messages?"]}
 {"who":"erin","say":[{"act":"giggles"}," Terrific!"]}
 {"scene":7}
-{"who":"michael","say":["There are many reasons a man would wear a fake mustache to work. ",{"act":"spinning in chair"}," He is a fan of the outrageous. He loves to surprise! He loves... other things as well."]}
+{"who":"michael","mode":"talking-head","say":["There are many reasons a man would wear a fake mustache to work. ",{"act":"spinning in chair"}," He is a fan of the outrageous. He loves to surprise! He loves... other things as well."]}
 {"scene":8}
 {"who":"phyllis","say":[{"act":"seeing a large red spot on Michael's lip"}," God! Wow!"]}
 {"who":"michael","say":[{"act":"shying away"}," Look, ",{"act":"sighs"}," It's a pimple Phyllis. Avrile Lavigne gets them all the time and she rocks harder than anyone alive."]}
@@ -56,7 +56,7 @@
 {"who":"michael","say":"You mean cancer?"}
 {"who":"pam","say":"What? No! Wait, no. Definitely not cancer."}
 {"scene":9}
-{"who":"pam","say":"It's just good to stop a Michael train of thought early before it derails and destroys the entire town."}
+{"who":"pam","mode":"talking-head","say":"It's just good to stop a Michael train of thought early before it derails and destroys the entire town."}
 {"scene":10}
 {"who":"meredith","say":"Wait, wait, wait, wait, wait. It's just a cold sore."}
 {"who":"michael","say":"It is?"}
@@ -99,9 +99,9 @@
 {"who":"dwight","say":"Then I will."}
 {"who":"michael","say":[{"act":"makes grunt in attempt to stop Dwight. Dwight hangs up"}]}
 {"scene":13}
-{"who":"dwight","say":"No, I'm no doctor, but it seems to me that we all have an obligation to the public health to track down anyone who gives us a disease, inform them of it, and take overwhelming revenge on that person. Again, I'm no doctor. I'm just a normal guy who enjoys revenge."}
+{"who":"dwight","mode":"talking-head","say":"No, I'm no doctor, but it seems to me that we all have an obligation to the public health to track down anyone who gives us a disease, inform them of it, and take overwhelming revenge on that person. Again, I'm no doctor. I'm just a normal guy who enjoys revenge."}
 {"scene":14}
-{"who":"donna","manner":"on phone","say":"Hello?"}
+{"who":"donna","manner":"on the phone","say":"Hello?"}
 {"who":"michael","say":"Hi Donna. It's Michael."}
 {"who":"donna","say":"Michael, I didn't think I'd here from you. How have you been?"}
 {"who":"michael","say":"I have a disease, for which there is no known cure, that has been sexually transmitted to me."}
@@ -130,7 +130,7 @@
 {"who":"stanley","say":[{"act":"agreement around the office"}," That's what I was thinking, you kept announcing scores."]}
 {"who":"andy","say":["It's the world's only international sport! ",{"act":"sits down"}]}
 {"scene":16}
-{"who":"holly","manner":"on phone","say":"This is Holly."}
+{"who":"holly","manner":"on the phone","say":"This is Holly."}
 {"who":"michael","say":"No this is Holly."}
 {"who":"holly","say":"No this is Holly."}
 {"who":"michael","say":"No this is Holly."}
@@ -163,12 +163,12 @@
 {"who":"holly","say":"I don't know what you're getting so upset about, we had to break up a long time ago, it was a good memory."}
 {"who":"michael","say":"Ok, alright I gotta go."}
 {"who":"holly","say":["Michael... ",{"act":"Michael hangs up"}]}
-{"who":"dwight","manner":"to the camera","say":"He forgot to mention the herpes."}
+{"who":"dwight","manner":"to camera","say":"He forgot to mention the herpes."}
 {"who":"michael","say":"It didn't come up organically."}
 {"scene":19}
 {"who":"jan","say":[{"act":"to a client"}," ...to accommodate the, uh, suppliers. ",{"act":"Seeing Michael and Dwight"}," Gentlemen! Nice to see you, it'll be just a moment. If you could show them into Conference Room B. ",{"act":"to client again"}," The pharmaceutical aspects should be able to..."]}
 {"scene":20}
-{"who":"jan","say":"How do I do it? Raise my daughter, work as director of office purchasing for this hospital and release an album of Dorris Day covers on my own label? If I knew I'd tell you."}
+{"who":"jan","mode":"talking-head","say":"How do I do it? Raise my daughter, work as director of office purchasing for this hospital and release an album of Dorris Day covers on my own label? If I knew I'd tell you."}
 {"scene":21}
 {"who":"michael","say":"It's nice to see you doing so well."}
 {"who":"jan","say":["Yeah I'm really happy. Me and Astrid against the world. ",{"act":"laughs"}," We're loving it, yeah. I'm kind of a supermom."]}
@@ -211,7 +211,7 @@
 {"who":"jan","say":"You might have learned shapes, or blocks, or clocks, or colors. Or you might have learned that we're all, sisters and brothers."}
 {"who":"michael","say":"I have herpes."}
 {"scene":24}
-{"who":"michael","say":"I used to think that she was the one. Or at least A the one. And if I called that one so wrong..."}
+{"who":"michael","mode":"talking-head","say":"I used to think that she was the one. Or at least A the one. And if I called that one so wrong..."}
 {"scene":25}
 {"who":"andy","say":"Herpes, like all STDS, is a consequence of sex. Can anyone else name any other consequences?"}
 {"who":"kevin","say":"It feels unbelievable!"}
@@ -266,7 +266,7 @@
 {"who":"darryl","say":"Condoms."}
 {"who":"andy","say":"Incorrect, the only true form of safe sex, ok? Abstinence."}
 {"who":"darryl","say":["Ohh. Ok. I didn't realize we were doing trick questions. What's the safest way to go skiing? Don't ski! ",{"act":"office laughs"}]}
-{"who":"andy","say":"I just thought I'd bring it up in case someone in here was practicing abstinence. That's all.  Anybody?"}
+{"who":"andy","say":"I just thought I'd bring it up in case someone in here was practicing abstinence. That's all. Anybody?"}
 {"who":"pam","say":"Andy that's way too personal of a question."}
 {"who":"andy","say":["Well someone could answer if they want to. ",{"act":"looks at Erin hopefully"}," Ok, in that case I will now show you how to put this condom on... using this pencil. ",{"act":"Stanley laughs"}]}
 {"who":"andy","say":"What?"}
@@ -285,17 +285,17 @@
 {"who":"michael","say":["Jerk. ",{"act":"walks off"}]}
 {"scene":30}
 {"who":"dwight","say":["Michael! ",{"act":"attempting to get out of the car on the side in which Michael parked too close to a bush. Michael ignores him and walks into a building."}]}
-{"who":"carrol","say":"So this is the chef's kitchen, which makes it perfect for real entertainers."}
+{"who":"carol","say":"So this is the chef's kitchen, which makes it perfect for real entertainers."}
 {"who":"michael","say":"Real entertainers, like Billy Joel."}
-{"who":"carrol","say":"Michael."}
+{"who":"carol","say":"Michael."}
 {"who":"michael","say":"Carroll, how are you?"}
-{"who":"carrol","say":"I'm great! How are you?"}
+{"who":"carol","say":"I'm great! How are you?"}
 {"who":"michael","say":"I'm great! I saw your-your sign outside. And I decided, I'm going to pull in, and maybe buy a house from her."}
-{"who":"carrol","say":"You didn't call my office and ask where I was?"}
+{"who":"carol","say":"You didn't call my office and ask where I was?"}
 {"who":"michael","say":"No."}
-{"who":"carrol","say":"Because the receptionist told me a man called but he only said he was my ex-lover."}
+{"who":"carol","say":"Because the receptionist told me a man called but he only said he was my ex-lover."}
 {"who":"michael","say":"Weird..."}
-{"who":"carrol","say":"Yeah."}
+{"who":"carol","say":"Yeah."}
 {"who":"michael","say":"He sounds like a nice guy."}
 {"scene":31}
 {"who":"andy","say":"I don't know, I mean people were being really mean to Meredith."}
@@ -306,24 +306,24 @@
 {"who":"gabe","say":"I'll let this slide, but I expect you to put this whole Erin thing behind you."}
 {"scene":32}
 {"who":"michael","say":"Oh wow another living room!"}
-{"who":"carrol","say":"It's a family room."}
+{"who":"carol","say":"It's a family room."}
 {"who":"michael","say":"You put the TV here, you put the family over here."}
-{"who":"carrol","say":"Michael why are you here?"}
+{"who":"carol","say":"Michael why are you here?"}
 {"who":"michael","say":"Someone told me that I romanticize relationships"}
-{"who":"carrol","say":"You know, we all do that."}
+{"who":"carol","say":"You know, we all do that."}
 {"who":"michael","say":"I have herpes."}
-{"who":"carrol","say":"What? Did you have that while we were together?"}
+{"who":"carol","say":"What? Did you have that while we were together?"}
 {"who":"michael","say":"I just found out today. It's, uh, right there."}
-{"who":"carrol","say":"Oh! Oh, that's what you're talking about?"}
+{"who":"carol","say":"Oh! Oh, that's what you're talking about?"}
 {"who":"michael","say":"Mmhmm, I'm sorry."}
-{"who":"carrol","say":"Did the doctor check it out?"}
+{"who":"carol","say":"Did the doctor check it out?"}
 {"who":"michael","say":"I'm between specialists right now."}
-{"who":"carrol","say":"Yes, yes Michael. Actually you do make a bigger deal out of things than you need to. You proposed to me on our fourth date."}
+{"who":"carol","say":"Yes, yes Michael. Actually you do make a bigger deal out of things than you need to. You proposed to me on our fourth date."}
 {"who":"michael","say":"Well I believe in love at first sight."}
-{"who":"carrol","say":"Well so do I, but we didn't love each other at first either. I don't know what you were thinking!"}
+{"who":"carol","say":"Well so do I, but we didn't love each other at first either. I don't know what you were thinking!"}
 {"who":"michael","say":"I knew what I was thinking at the time, but right now it just seems ridiculous."}
 {"who":"dwight","say":[{"act":"walking downstairs"}," Excuse me, someone died in the upstairs bathroom didn't they?"]}
-{"who":"carrol","say":"No."}
+{"who":"carol","say":"No."}
 {"scene":33}
 {"who":"darryl","say":[{"act":"Andy walks in Darryl's office"}," We should schedule meetings, because the days can slip away with chit-chat. Are you crying?"]}
 {"who":"andy","say":"No I'm just sweating."}
@@ -333,10 +333,10 @@
 {"who":"andy","say":"Ok."}
 {"who":"darryl","say":"Yeah."}
 {"scene":34}
-{"who":"darryl","say":"I have no idea what his problem is, that's just my standard advice. It's good advice right?"}
+{"who":"darryl","mode":"talking-head","say":"I have no idea what his problem is, that's just my standard advice. It's good advice right?"}
 {"scene":35}
 {"who":"holly","say":[{"act":"on answering machine"}," This is Holly Flax, I can't come to the phone right now but please leave a message after the sound of the tiny truck backing up. ",{"act":"BEEP"}]}
-{"who":"michael","say":"Hi Holly it's Michael, I just wanted to call and let you know that I was thinking about what you said. It's just. You know?  It's weird. Today I ended up seeing a lot of women that I used to date, and in my mind they were all great. And then when I actually saw them, it was mostly a freak show. And you and me, that must have been a real train wreck. You know what, Holly? You're wrong. You are wrong. I remember every second of us. And talking to them today, I don't feel for them anything like what I feel for you. I didn't joke with any of them, I joked with you. You are the only one who was actually happy to hear from me. And I don't know why you downgraded what we had but I did not make us up. Ok.  Oh, wait, and you should talk to a doctor because you might have herpes. Bye."}
+{"who":"michael","say":"Hi Holly it's Michael, I just wanted to call and let you know that I was thinking about what you said. It's just. You know? It's weird. Today I ended up seeing a lot of women that I used to date, and in my mind they were all great. And then when I actually saw them, it was mostly a freak show. And you and me, that must have been a real train wreck. You know what, Holly? You're wrong. You are wrong. I remember every second of us. And talking to them today, I don't feel for them anything like what I feel for you. I didn't joke with any of them, I joked with you. You are the only one who was actually happy to hear from me. And I don't know why you downgraded what we had but I did not make us up. Ok. Oh, wait, and you should talk to a doctor because you might have herpes. Bye."}
 {"scene":36}
 {"who":"oscar","say":"What is this about?"}
 {"who":"michael","say":"Oscar, we once sucked face in public. As part of an office presentation to destroy the stigma of gay kissing. Do you recall?"}

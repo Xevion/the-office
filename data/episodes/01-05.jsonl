@@ -3,7 +3,7 @@
 {"who":"michael","say":["All right, all right, secret sign. Hey, Ryan. ",{"act":"Ryan holds up his bag"}," Very good. Excellent, excellent."]}
 {"who":"dwight","say":"Michael!"}
 {"scene":2}
-{"who":"michael","say":"Today at lunchtime we're going to be playing the warehouse staff at a friendly little game of basketball. My idea.  Last time I was down there, I noticed they'd put up a couple of hoops, and I play basketball every weekend. So I thought, \"This might be kinda fun.\"  And so I started messing around and... I'm sinking a few, you know. Swish, swish, swish. Nothing but net. And their jaws just dropped to the floor. African-Americans! So... you know, it's really just a good friendly game, a reason to get together."}
+{"who":"michael","mode":"talking-head","say":"Today at lunchtime we're going to be playing the warehouse staff at a friendly little game of basketball. My idea. Last time I was down there, I noticed they'd put up a couple of hoops, and I play basketball every weekend. So I thought, \"This might be kinda fun.\" And so I started messing around and... I'm sinking a few, you know. Swish, swish, swish. Nothing but net. And their jaws just dropped to the floor. African-Americans! So... you know, it's really just a good friendly game, a reason to get together."}
 {"scene":3}
 {"who":"michael","say":"Pam, Pam, thank you ma'am. Messages, please. Thank you."}
 {"who":"dwight","say":"Michael, can I talk to you, please? Privately? In your office? I think I should be on the team."}
@@ -13,11 +13,11 @@
 {"who":"dwight","say":"I apologized for that."}
 {"who":"michael","to":"dwight","say":"I vouched for you."}
 {"who":"dwight","say":"Michael, I..."}
-{"who":"michael","say":"I vouched for you in front of Todd Packer, Dwight.  All right, here's what I'm going to do. The hand strikes and gives a flower. You are not going to play basketball. But I need somebody to come in and take over the holiday and weekend work calendar."}
+{"who":"michael","say":"I vouched for you in front of Todd Packer, Dwight. All right, here's what I'm going to do. The hand strikes and gives a flower. You are not going to play basketball. But I need somebody to come in and take over the holiday and weekend work calendar."}
 {"who":"dwight","say":"I can handle that."}
 {"who":"michael","say":"Good. Excellent, it'll be fun. Because corporate, uh, wants someone to be here on Saturday. And so we're going to have to have some people come in on the weekend, and I know nobody's gonna want to do it and I know everybody's gonna complain and bitch and I don't want to have to deal with that."}
 {"who":"dwight","say":"And that's why you have an assistant regional manager."}
-{"who":"michael","say":"Yes it is. Assistant to  the regional manager."}
+{"who":"michael","say":"Yes it is. Assistant to the regional manager."}
 {"who":"dwight","manner":"to camera","say":"Same thing."}
 {"who":"michael","say":"No, it's not. It's lower, so..."}
 {"who":"dwight","say":"It's close."}
@@ -26,7 +26,7 @@
 {"who":"jim","say":"God, this is so sad. This is the smallest amount of power I've ever seen go to someone's head. Phyllis, can you believe this?"}
 {"who":"phyllis","say":"Keep me out of it."}
 {"scene":5}
-{"who":"pam","say":"My fiance has plans for us this Saturday.  So I really hope that Dwight doesn't make me work. Maybe I should sleep with him? I'm kidding, kidding. Totally kidding."}
+{"who":"pam","mode":"talking-head","say":"My fiance has plans for us this Saturday. So I really hope that Dwight doesn't make me work. Maybe I should sleep with him? I'm kidding, kidding. Totally kidding."}
 {"scene":6}
 {"who":"michael","say":"All right, managing by walking around. This is our warehouse. Or, as I like to call it, the whorehouse. But don't you call it that, I've earned the right."}
 {"who":"ryan","say":"Fine, don't worry about that."}
@@ -39,11 +39,11 @@
 {"who":"darryl","say":"Darryl Philbin. Then Regis, then Rege, then Roger, then Mister Rogers."}
 {"who":"michael","say":[{"act":"laughs"}," And that is Lonny. And this is Roy. Roy dates Pam. You know, the uh, the best looking one upstairs."]}
 {"who":"ryan","say":"Yeah, yeah."}
-{"who":"michael","say":"You still getting it regular man? Huh? I mean, I can tell her it's part of the job!  Rapport!"}
+{"who":"michael","say":"You still getting it regular man? Huh? I mean, I can tell her it's part of the job! Rapport!"}
 {"scene":7}
 {"who":"pam","manner":"on the phone","say":"No, no, I know that the warranty's expired, but isn't it supposed to last longer than two years if it isn't defective? OK, fine, three years."}
 {"scene":8}
-{"who":"jim","say":"Pam gets a little down.  Her toaster oven broke. Um, which she got at her engagement shower. Um, for a wedding that still has yet to be set... and that was three years ago."}
+{"who":"jim","mode":"talking-head","say":"Pam gets a little down. Her toaster oven broke. Um, which she got at her engagement shower. Um, for a wedding that still has yet to be set... and that was three years ago."}
 {"scene":9}
 {"who":"michael","say":"So, um, one o'clock sharp and we've got a game on."}
 {"who":"darryl","say":"We're loading at one."}
@@ -123,7 +123,7 @@
 {"scene":14}
 {"who":"angela","say":["Has anyone seen the first-aid kit? ",{"act":"Dwight holds the kit up"}," How many times have I told you? I'm the safety officer, not you."]}
 {"scene":15}
-{"who":"jim","say":"Basketball? It was kind of my thing in high school. And I'm, yeah, I'm looking forward to playing. You know, I think I'm gonna impress a few people in here."}
+{"who":"jim","mode":"talking-head","say":"Basketball? It was kind of my thing in high school. And I'm, yeah, I'm looking forward to playing. You know, I think I'm gonna impress a few people in here."}
 {"scene":16}
 {"who":"jim","say":"You coming down?"}
 {"who":"pam","say":"Yeah, I'm just forwarding the phones."}
@@ -138,7 +138,7 @@
 {"who":"pam","say":"Um, I think I'm gonna be up at the lake."}
 {"who":"jim","say":"I think I'll see you at the mall. Yeah."}
 {"scene":17}
-{"who":"michael","say":"Hey, there he is! Secret weapon! All right, guys, come on, let's bring it in! Here we go!  OK, listen, this is just going to be a friendly game, right? We are all on the same team here, the Dunder Mifflin team. Of course, if you beat us, you're fired. That's a joke.  OK, let's do it."}
+{"who":"michael","say":"Hey, there he is! Secret weapon! All right, guys, come on, let's bring it in! Here we go! OK, listen, this is just going to be a friendly game, right? We are all on the same team here, the Dunder Mifflin team. Of course, if you beat us, you're fired. That's a joke. OK, let's do it."}
 {"who":"jim","say":"Have a good game man."}
 {"who":"roy","say":"Yeah, you too. Should be fun."}
 {"who":"michael","say":"All right, everybody stretch out a little bit. Stretch it. Full stretch. Ryan, you wanna stretch?"}
@@ -155,7 +155,7 @@
 {"who":"dwight","say":"You sure?"}
 {"who":"michael","say":"Yes. Uh, Pam? You kind of have your foot in both camps, why don't you do the uh, jump ball OK?"}
 {"who":"roy","say":"Don't listen to him Pam. Trust me, tip it my way or you're sleeping in the car."}
-{"who":"michael","say":["Stanley!  What? You gotta be kidding me! !?! ",{"act":"Roy steals the ball, and goes for a lay up"}," Oh... Here we go! ",{"act":"Lonny shoots and makes it"}," Who's on him? Somebody get him!"]}
+{"who":"michael","say":["Stanley! What? You gotta be kidding me! !?! ",{"act":"Roy steals the ball, and goes for a lay up"}," Oh... Here we go! ",{"act":"Lonny shoots and makes it"}," Who's on him? Somebody get him!"]}
 {"who":"teammates","say":"Yeah!"}
 {"who":"roy","say":"That's what I'm talking about."}
 {"who":"michael","say":["Yeah, yeah, yeah. Over here, over here. ",{"act":"Jim saves the ball from going out of bounds and passes to Michael"}," Here we go. Three! ",{"act":"Shoots and misses"}," Let's go to the zone! We're going to zone!"]}
@@ -171,11 +171,11 @@
 {"who":"roy","say":"OK."}
 {"who":"michael","say":["OK, I'll take it. ",{"act":"misses free throw"}," OK."]}
 {"scene":21}
-{"who":"michael","say":"When I am playing hoops all of the stress and responsibility of my job here just melts away. It's gone, I'm in the zone."}
+{"who":"michael","mode":"talking-head","say":"When I am playing hoops all of the stress and responsibility of my job here just melts away. It's gone, I'm in the zone."}
 {"scene":22}
 {"who":"michael","say":[{"act":"misses another shot"}," What is wrong with me today?!"]}
 {"scene":23}
-{"who":"michael","say":"Who am I? Am I Michael Scott? I don't know... I might just be a basketball machine. What's Dunder Mifflin? I've never heard of it. Filing? Paperwork? Who cares? Possible downsizing? Um... well, that's probably gonna happen, actually."}
+{"who":"michael","mode":"talking-head","say":"Who am I? Am I Michael Scott? I don't know... I might just be a basketball machine. What's Dunder Mifflin? I've never heard of it. Filing? Paperwork? Who cares? Possible downsizing? Um... well, that's probably gonna happen, actually."}
 {"scene":24}
 {"who":"michael","say":["Jim! Jim! Jim, right here, Jim! Give me the ball! Ryan, cut! ",{"act":"Michael looks away and misses Jim's pass"}," Whoa!"]}
 {"who":"jim","say":"My bad."}
@@ -195,7 +195,7 @@
 {"who":"madge","say":"Yeah, like that counts."}
 {"who":"michael","say":"You know what? Dwight, Dwight..."}
 {"scene":27}
-{"who":"michael","say":["Football is like rock and roll, it's just bam-bam-boo... And basketball is like jazz, you know? You're kind of... Dupee-doo, dupee-do. It's all downbeat, it's in the pocket, it's like... ",{"act":"singing"}," Dupee-do, dupee-do, dapee-dah..."]}
+{"who":"michael","mode":"talking-head","say":["Football is like rock and roll, it's just bam-bam-boo... And basketball is like jazz, you know? You're kind of... Dupee-doo, dupee-do. It's all downbeat, it's in the pocket, it's like... ",{"act":"singing"}," Dupee-do, dupee-do, dapee-dah..."]}
 {"scene":28}
 {"who":"michael","manner":"singing","say":"Du-du-du-du-dupee-do, de-do-do-do. Du-du-du-du-dupee-do, de-do-do-do. Harlem Globetrotter..."}
 {"who":"roy","say":[{"act":"steals the ball, scores, mimics singing"}," Du-du-du-du-dupee-do. Your ball."]}
@@ -204,7 +204,7 @@
 {"who":"jim","say":"You know what? Let me take Roy."}
 {"who":"michael","say":"All right, switch. Take it up a notch, come on."}
 {"scene":29}
-{"who":"michael","say":["Shoot, shoot it.  ",{"act":"Roy hits Jim in the mouth with his elbow"}," Whoa, whoa, whoa, whoa! Foul! Naked aggression!  Oh, that is... You all right Jim? Suck it up."]}
+{"who":"michael","say":["Shoot, shoot it. ",{"act":"Roy hits Jim in the mouth with his elbow"}," Whoa, whoa, whoa, whoa! Foul! Naked aggression! Oh, that is... You all right Jim? Suck it up."]}
 {"scene":30}
 {"who":"darryl","say":"Block, block, block!"}
 {"who":"madge","say":"He's afraid of you now."}
@@ -234,7 +234,7 @@
 {"who":"darryl","say":"Take your shot man!"}
 {"who":"michael","say":"No, no, no, no. That was a flagrant, personal, intentional foul. Right there."}
 {"who":"worker","say":"No it wasn't."}
-{"who":"michael","manner":"mocking voice","say":"Yes, it was. You know what, I'm just being fair."}
+{"who":"michael","manner":"in a mocking voice","say":"Yes, it was. You know what, I'm just being fair."}
 {"who":"worker","say":"Oh, really? No, I just put my arm up..."}
 {"who":"michael","say":"Game over. Game over. That is it! I'm sorry, you know? I hate to do it this way but, you know, that's just... we're having a friendly game. It's a shame. This is a damn shame, but we're like a family here and that just, that won't fly."}
 {"who":"angela","say":"This is a cold pack..."}
@@ -265,7 +265,7 @@
 {"who":"oscar","say":"What time do we have to come in?"}
 {"who":"michael","say":"Come on. Let's not be gloomy here man. We're all in this together. We're a team. You know what? Screw corporate, nobody's coming in tomorrow. You have the day off. Like coming in an extra day is gonna prevent us from being downsized. Have a good weekend."}
 {"scene":37}
-{"who":"michael","say":"The great thing about sports is that it is all about character. And you can learn lessons about life even if you don't win. But we did because we were ahead."}
+{"who":"michael","mode":"talking-head","say":"The great thing about sports is that it is all about character. And you can learn lessons about life even if you don't win. But we did because we were ahead."}
 {"scene":38,"deleted":1}
 {"who":"michael","say":[{"act":"slams palms on desk"}," Pam, Pam, thank you ma'am. Messages, please. Thank you."]}
 {"who":"pam","say":"New pants?"}
@@ -275,7 +275,7 @@
 {"who":"dwight","say":"Michael, could I talk to you for a second, please?"}
 {"who":"michael","say":"Uh..."}
 {"who":"dwight","say":["In your office? ",{"act":"in Michael's office"}," You know that is why you have an assistant regional manager."]}
-{"who":"michael","say":"Yes, yes. Assistant to  the regional manager."}
+{"who":"michael","say":"Yes, yes. Assistant to the regional manager."}
 {"who":"dwight","manner":"to camera","say":"Same thing."}
 {"who":"michael","say":"No, it's not. It's lower."}
 {"who":"dwight","say":"It's close."}
@@ -293,7 +293,7 @@
 {"who":"roy","say":"What? Iverson's not fat."}
 {"who":"michael","say":"No, neither am I. We both look good."}
 {"scene":40,"deleted":2}
-{"who":"michael","say":["Do I have a nickname on the court, um? Well, The Answer would be nice, but it's taken. So, uh, probably The Question. The Answer dishes to The Question. The Question back to The Answer. Answer over to The Question. The Answer, whew, ",{"act":"makes shooting motion"}," three points. The Question, whew, whew, ",{"act":"makes shooting motion"}," six points. Nothing but net. Question, who's the best player in the league? Answer, The Question. Or the Drunkmeister."]}
+{"who":"michael","mode":"talking-head","say":["Do I have a nickname on the court, um? Well, The Answer would be nice, but it's taken. So, uh, probably The Question. The Answer dishes to The Question. The Question back to The Answer. Answer over to The Question. The Answer, whew, ",{"act":"makes shooting motion"}," three points. The Question, whew, whew, ",{"act":"makes shooting motion"}," six points. Nothing but net. Question, who's the best player in the league? Answer, The Question. Or the Drunkmeister."]}
 {"scene":41,"deleted":3}
 {"who":"kevin","say":"I can't work Saturday."}
 {"who":"dwight","say":["Please, have a seat. ",{"act":"Kevin sits down"}," Okay, why not?"]}
@@ -324,7 +324,7 @@
 {"who":"angela","say":["They're one per person. ",{"act":"points to sign \"Please take one!!"}]}
 {"who":"dwight","say":["Would you like to have a vacation this year? That's what I thought. ",{"act":"continues eating Tootsie Rolls"}," Mmm, delicious."]}
 {"scene":44,"deleted":6}
-{"who":"pam","say":"Well, I though we were saving money for the wedding, but apparently Roy thought it was more important to buy two WaveRunners. I don't really ever get to use the other WaveRunner that's supposed to be mine because his brother uses it and they race."}
+{"who":"pam","mode":"talking-head","say":"Well, I though we were saving money for the wedding, but apparently Roy thought it was more important to buy two WaveRunners. I don't really ever get to use the other WaveRunner that's supposed to be mine because his brother uses it and they race."}
 {"scene":45,"deleted":7}
 {"who":"dwight","say":"Jim, you're the new schedule guy, huh?"}
 {"who":"jim","say":"I'm trying, yup."}
@@ -338,19 +338,20 @@
 {"who":"jim","say":"Well, then keep it."}
 {"who":"dwight","say":"Okay, I will. Okay, fine. You'll be back."}
 {"scene":46,"deleted":8}
-{"who":"michael","say":[{"act":"misses a  free throw badly"}," I... I think you can play. Like you could when you were a kid. I think you can never give up the play. Because if people stop playing, then they stop living. It's like a shark. If a shark stops playing he stops living. And sharks are very playful creatures."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"misses a free throw badly"}," I... I think you can play. Like you could when you were a kid. I think you can never give up the play. Because if people stop playing, then they stop living. It's like a shark. If a shark stops playing he stops living. And sharks are very playful creatures."]}
 {"scene":47,"deleted":9}
 {"who":"angela","say":[{"act":"Dwight holds the first aid kit up"}," I'm the safety officer, not you."]}
-{"who":"dwight","say":"Isn't that crazy? I'm a Volunteer Sheriff's Deputy. Lackawanna County says that it's okay for me to perform CPR, but for Michael my lips aren't qualified enough for his perfect little face. It's nuts."}
+{"who":"dwight","mode":"talking-head","say":"Isn't that crazy? I'm a Volunteer Sheriff's Deputy. Lackawanna County says that it's okay for me to perform CPR, but for Michael my lips aren't qualified enough for his perfect little face. It's nuts."}
 {"who":"angela","say":"Is that really necessary?"}
 {"who":"dwight","say":[{"act":"wearing a face guard"}," I've almost had my nose broken a dozen times."]}
 {"scene":48,"deleted":10}
+{"who":"michael","mode":"talking-head","say":["You know what. I think most basketball movies are great movies. Because it's a great subject. There's one about a little kid who, um, joins a professional basketball team and he's really, really good and he can dunk and he's like 3 feet tall. And he can dunk the ball. That, oh, I love that movie. That movie kind of, that movie makes me cry. I don't like to cry on camera, but that movie makes me cry. Um, because it touches a cord in me about hoops. ",{"act":"Michael's free throw is really short"}," Short, short, short! And basketball is like jazz, you know. To like pertipify it there's a jazz musician, a guy, you know... if you know jazz you know who I mean. He's uh, God what was his name? Um, he plays one of those curly horns, like those really shiny curly horns that's used in jazz a lot."]}
 {"scene":49,"deleted":10}
 {"who":"warehouse-worker","say":[{"act":"back to the basketball game"}," Let's go Lonny."]}
 {"who":"jim","say":[{"act":"Michael steals the ball"}," Yeah, Michael. Go Michael. ",{"act":"makes shot"}]}
 {"who":"dwight","say":"Yes!"}
 {"scene":50,"deleted":10}
-{"who":"michael","say":"Birdie. He's not the guy with the cheeks. Kenny G. Is... if you knew jazz, you'd know who I mean. Kenny G. God. Glad I remembered that. Jazz people know who he is."}
+{"who":"michael","mode":"talking-head","say":"Birdie. He's not the guy with the cheeks. Kenny G. Is... if you knew jazz, you'd know who I mean. Kenny G. God. Glad I remembered that. Jazz people know who he is."}
 {"scene":51,"deleted":11}
 {"who":"michael","say":[{"act":"back to the basketball game"}," Dwight, pass it to Jim! Pass it to Ryan!"]}
 {"who":"stanley","say":"Oh, my ankle!"}
@@ -360,7 +361,7 @@
 {"who":"stanley","say":[{"act":"in pain"}," Oh. Go away."]}
 {"who":"michael","say":["I'm in. I'm in. Here we go. ",{"act":"Lonny gets around Michael to score and he ends up in front of Phyllis"}," Zone, Phyllis! We're playing zone!"]}
 {"scene":52,"deleted":12}
-{"who":"none","say":[{"act":"Kevin makes seven straight shots from the free throw line"}]}
+{"act":"Kevin makes seven straight shots from the free throw line"}
 {"scene":53,"deleted":13}
 {"who":"everybody","say":[{"act":"Michael hits a half court shot"}," Ah! ",{"act":"clapping"}]}
 {"who":"michael","say":"Yes! Yes! All right. We got game!"}

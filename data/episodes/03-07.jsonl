@@ -4,7 +4,7 @@
 {"who":"karen","say":"Who are you faxing so early in the morning?"}
 {"who":"jim","say":"Oh, umm... kinda hard to explain."}
 {"scene":2}
-{"who":"jim","say":["I don't have a ton of contact with the Scranton branch, but, before I left, I took a box of Dwight's stationery, so, from time to time, I send Dwight faxes. From himself. From the future. ",{"act":"reading fax"}," \"Dwight, at 8 A.M. today, someone poisons the coffee. Do not drink the coffee. More instructions will follow. Cordially, Future Dwight.\""]}
+{"who":"jim","mode":"talking-head","say":["I don't have a ton of contact with the Scranton branch, but, before I left, I took a box of Dwight's stationery, so, from time to time, I send Dwight faxes. From himself. From the future. ",{"act":"reading fax"}," \"Dwight, at 8 A.M. today, someone poisons the coffee. Do not drink the coffee. More instructions will follow. Cordially, Future Dwight.\""]}
 {"scene":3}
 {"who":"dwight","say":["No!",{"act":"knocks coffee out of Stanley's hand."}," You'll thank me later."]}
 {"scene":4}
@@ -34,7 +34,7 @@
 {"who":"jan","say":"Our CFO believes that Josh is going to play an important role in our company's future."}
 {"who":"michael","say":"Oh really, what role is that? King of the stupid universe?"}
 {"scene":5}
-{"who":"michael","say":"It is an outrage, that's all. It's... hey're making a huge, huge mistake. Let's see Josh replace these people. Let's see Josh find another Stanley. You think Stanleys grow on trees? Well they don't. There is no Stanley tree. Do you think the world is crawling with Phyllises? Show me that farm. With Phyllises and Kevins sprouting up all over the place. Ripe for the plucking. Show me that farm."}
+{"who":"michael","mode":"talking-head","say":"It is an outrage, that's all. It's... hey're making a huge, huge mistake. Let's see Josh replace these people. Let's see Josh find another Stanley. You think Stanleys grow on trees? Well they don't. There is no Stanley tree. Do you think the world is crawling with Phyllises? Show me that farm. With Phyllises and Kevins sprouting up all over the place. Ripe for the plucking. Show me that farm."}
 {"scene":6}
 {"who":"michael","say":["Pictures. Memories. ",{"act":"Picks up a framed photo of Stanley's daughter from Stanley's desk"}," Look at that. They grow up so fast."]}
 {"scene":7}
@@ -43,7 +43,7 @@
 {"who":"dwight","say":"Sorry. I just feel like we haven't talked in awhile."}
 {"who":"michael","say":"Well... we have nothin to talk about, Dwight. Just do your work ... while you still can."}
 {"scene":8}
-{"who":"dwight","say":"When you become close with someone, you develop a kind of sixth sense. You can read their moods like a book. And right now, the title of Michael's book is, \"Something Weird is Going On.\" Colon, \"What Did Jan Say? The Michael Scott Story. By Michael Scott, with Dwight Schrute.\""}
+{"who":"dwight","mode":"talking-head","say":"When you become close with someone, you develop a kind of sixth sense. You can read their moods like a book. And right now, the title of Michael's book is, \"Something Weird is Going On.\" Colon, \"What Did Jan Say? The Michael Scott Story. By Michael Scott, with Dwight Schrute.\""}
 {"scene":9}
 {"who":"karen","say":["Hey, um... did you hear about your friends in Pennsylvania? Rumor has it that the Scranton Branch is... ",{"act":"clicks her tongue to her mouth motions chopping off a head"}]}
 {"who":"jim","say":"Really? Wow... that's bad."}
@@ -56,7 +56,7 @@
 {"who":"pam","say":"What did Jan want?"}
 {"who":"michael","say":"Nothing. Just checking in. I can't tell you, so..."}
 {"who":"pam","say":"What can't you tell me?"}
-{"who":"michael","say":["Nothing, Pam.",{"act":"whispers to himself"}," What difference does it make?  We'll be gone in a couple of weeks anyway."]}
+{"who":"michael","say":["Nothing, Pam.",{"act":"whispers to himself"}," What difference does it make? We'll be gone in a couple of weeks anyway."]}
 {"who":"pam","say":"What?!"}
 {"who":"michael","say":"What?"}
 {"who":"pam","say":"You just said that we're gonna be gone...?"}
@@ -72,24 +72,24 @@
 {"who":"angela","say":"What about us, Michael? Do we still have jobs?"}
 {"who":"michael","say":"I don't know. Probably not. This is the worst."}
 {"scene":12}
-{"who":"ryan","say":["It makes perfect sense that it would happen today because I just received this in the mail. ",{"act":"holds up cards"}," A thousand business cards with this address and phone number."]}
+{"who":"ryan","mode":"talking-head","say":["It makes perfect sense that it would happen today because I just received this in the mail. ",{"act":"holds up cards"}," A thousand business cards with this address and phone number."]}
 {"scene":13}
-{"who":"angela","say":"I don't want to blame anyone in particular. I think everyone's to blame."}
+{"who":"angela","mode":"talking-head","say":"I don't want to blame anyone in particular. I think everyone's to blame."}
 {"scene":14}
-{"who":"kelly","say":"If I get to stay and Ryan is laid off, I will kill myself. Like Romeo and Juliet, the Claire Danes one."}
+{"who":"kelly","mode":"talking-head","say":"If I get to stay and Ryan is laid off, I will kill myself. Like Romeo and Juliet, the Claire Danes one."}
 {"scene":15}
 {"who":"andy","say":[{"act":"surrounded by clapping coworkers"}," Stamford, Connecticut! Stamford, Connecticut!"]}
 {"scene":16}
-{"who":"jim","say":"I worked in Scranton for a really long time. And uh, it's going to be weird that it's all disappearing. I mean, I always knew that the branch would shut down someday. I just figured it would be because Michael sold the building for some magic beans."}
+{"who":"jim","mode":"talking-head","say":"I worked in Scranton for a really long time. And uh, it's going to be weird that it's all disappearing. I mean, I always knew that the branch would shut down someday. I just figured it would be because Michael sold the building for some magic beans."}
 {"scene":17}
-{"who":"stanley","say":["I couldn't be happier. I'm gonna take the severance and retire. My wife and I are gonna travel. ",{"act":"chuckles"}," I really couldn't be happier."]}
+{"who":"stanley","mode":"talking-head","say":["I couldn't be happier. I'm gonna take the severance and retire. My wife and I are gonna travel. ",{"act":"chuckles"}," I really couldn't be happier."]}
 {"scene":18}
-{"who":"pam","say":"It's a blessing in disguise. Actually, not even in disguise. Sometimes at home, I answer the phone, \"Dunder-Mifflin, this is Pam.\" So, maybe that'll stop now."}
+{"who":"pam","mode":"talking-head","say":"It's a blessing in disguise. Actually, not even in disguise. Sometimes at home, I answer the phone, \"Dunder-Mifflin, this is Pam.\" So, maybe that'll stop now."}
 {"scene":19}
 {"who":"roy","say":"What does that mean?"}
 {"who":"kevin","say":"Well, some of us are fired and a few are going to Connecticut."}
 {"scene":20}
-{"who":"roy","say":"I don't really want to work here without Pam. You know that Cinderella song, \"You Don't Know What You Got (Till It's Gone)\"? That pretty much says it better than how I know how to say it... in words."}
+{"who":"roy","mode":"talking-head","say":"I don't really want to work here without Pam. You know that Cinderella song, \"You Don't Know What You Got (Till It's Gone)\"? That pretty much says it better than how I know how to say it... in words."}
 {"scene":21}
 {"who":"darryl","say":"Hey Mike."}
 {"who":"michael","say":["Darryl. Noble Darryl. ",{"act":"sighs"}]}
@@ -100,9 +100,9 @@
 {"who":"darryl","say":"Actually, Bob Vance bought out the warehouse. So he's keeping on the whole crew. So, we good."}
 {"who":"michael","say":"Awesome."}
 {"scene":22}
-{"who":"michael","say":"This is my house. The CFO is taking away my house and giving it to Josh. And Josh is giving the garage to Bob Vance."}
+{"who":"michael","mode":"talking-head","say":"This is my house. The CFO is taking away my house and giving it to Josh. And Josh is giving the garage to Bob Vance."}
 {"scene":23}
-{"who":"michael","say":["All right, listen up. Some of you may have heard some rumors about the branch closing. But, I am not going to take this lying down. I have a plan and I am going to save our jobs. So just hang in there. ",{"act":"Looks at  Dwight"}," Let's go."]}
+{"who":"michael","say":["All right, listen up. Some of you may have heard some rumors about the branch closing. But, I am not going to take this lying down. I have a plan and I am going to save our jobs. So just hang in there. ",{"act":"Looks at Dwight"}," Let's go."]}
 {"who":"dwight","say":"Yes!"}
 {"who":"pam","say":"Oh, good... you're bringing Dwight."}
 {"who":"michael","say":"Yes. This might get ugly. I need backup."}
@@ -137,9 +137,9 @@
 {"scene":28}
 {"who":"ryan","to":"kelly","say":"I just feel like it could have been something special if we could have kept working together, but I'm gonna go someplace else and you're gonna go someplace else. It just doesn't make sense."}
 {"scene":29}
-{"who":"ryan","say":"This kinda worked out perfectly for me. I got some good experience. Uh, Michael's gonna write me a great recommendation. And as far as me and Kelly goes, I think it's for the best."}
+{"who":"ryan","mode":"talking-head","say":"This kinda worked out perfectly for me. I got some good experience. Uh, Michael's gonna write me a great recommendation. And as far as me and Kelly goes, I think it's for the best."}
 {"scene":30}
-{"who":"michael","say":["Okay, this is it. ",{"act":"runs up the stairs of CFO's house, with Dwight"}," This is exactly what Michael Moore does, famous documentarian. He goes up to people with a camera and he's like \"Why did you do this? Why did you pollute? You are bad. You're a bad person.\" It's very dramatic.  Although, I can't say I was a big fan of  'Bowling for Columbine', because I thought it was going to be a bowling movie, like 'Kingpin'. And it wasn't. It was something else."]}
+{"who":"michael","mode":"talking-head","say":["Okay, this is it. ",{"act":"runs up the stairs of CFO's house, with Dwight"}," This is exactly what Michael Moore does, famous documentarian. He goes up to people with a camera and he's like \"Why did you do this? Why did you pollute? You are bad. You're a bad person.\" It's very dramatic. Although, I can't say I was a big fan of 'Bowling for Columbine', because I thought it was going to be a bowling movie, like 'Kingpin'. And it wasn't. It was something else."]}
 {"scene":31}
 {"who":"jan","say":"So, Josh will be running what is now called Dunder-Mifflin ,Northeast, which is all the offices north of Stamford. And Jim, fi you want the job, you'll be his number two."}
 {"who":"josh","say":"Wow. Uh, sure. Absolutely."}
@@ -235,11 +235,11 @@
 {"who":"kelly","say":["Ahhhhh! ",{"act":"hugs Ryan"}," I'm so happy we don't have to break up now, Ryan! ",{"act":"kisses him"}," This is the best day of my whole l ife!"]}
 {"scene":42}
 {"who":"karen","say":"What you gonna do?"}
-{"who":"jim","say":"I really don't know.  How you doing with all this?"}
+{"who":"jim","say":"I really don't know. How you doing with all this?"}
 {"who":"karen","say":"You know, I'm fine. I'll be better when I know if I have a job."}
 {"who":"jim","say":"You'd actually move to Scranton?"}
 {"who":"karen","say":"Yeah, if they let me, I think I... I think I would."}
-{"who":"jim","say":"New York City is 45 minutes down the road from here. And you wanna  move to Scranton? I dunno. If I were you I'd move to New York?"}
+{"who":"jim","say":"New York City is 45 minutes down the road from here. And you wanna move to Scranton? I dunno. If I were you I'd move to New York?"}
 {"who":"karen","say":"Yeah, you know... I might do that. I, who knows? I... I might do that."}
 {"scene":43}
 {"who":"josh","say":"Hey Andy!"}
@@ -281,13 +281,13 @@
 {"who":"roy","say":"Yeah, man! I'm uh... I'm really glad you're still gonna be working here."}
 {"who":"pam","say":"Yeah, me too."}
 {"scene":47}
-{"who":"pam","say":"Maybe this is good. Finding another job is a pain. There's another annoying boss, another desk, I'd have to learn everything all over again. So, there are reasons to stay."}
+{"who":"pam","mode":"talking-head","say":"Maybe this is good. Finding another job is a pain. There's another annoying boss, another desk, I'd have to learn everything all over again. So, there are reasons to stay."}
 {"scene":48}
 {"who":"jim","say":"Hey, um, I think I am gonna take that job. And Scranton... it's not that bad. So, if they offer you a job there, I think you should take it."}
 {"who":"karen","say":"Okay, yeah. Maybe I will."}
 {"who":"jim","say":"Okay."}
 {"scene":49}
-{"who":"karen","say":"Yeah, I'm happy he said that. I mean, I don't think he's into me or anything, but, I'm kind of into him. So...there you go."}
+{"who":"karen","mode":"talking-head","say":"Yeah, I'm happy he said that. I mean, I don't think he's into me or anything, but, I'm kind of into him. So...there you go."}
 {"scene":50}
 {"who":"michael","say":"What are we still doing here? It's over. Let's go home. Get the car."}
 {"who":"dwight","say":[{"act":"picks up his beeping cell phone"}]}
@@ -308,4 +308,4 @@
 {"who":"dwight","say":"I don't ... have no idea."}
 {"who":"michael","say":"I don't understand."}
 {"scene":51}
-{"who":"toby","say":"Well for a minute there, I saw myself selling my house, moving to Costa Rica, learning how to surf. But, Costa Rica will still be there. When I'm 65."}
+{"who":"toby","mode":"talking-head","say":"Well for a minute there, I saw myself selling my house, moving to Costa Rica, learning how to surf. But, Costa Rica will still be there. When I'm 65."}

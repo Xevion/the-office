@@ -1,9 +1,9 @@
 {"scene":1}
 {"who":"michael","say":[{"act":"on Youtube video"}," There is nothing wrong, nor will there ever be wrong with any Sabre printers. Case closed. ",{"act":"phone rings, Michael picks it up"}," Michael Scott, as seen on TV."]}
-{"who":"todd-packer","say":[{"act":"high-pitched voice"}," I saw you on the news and I want to pinch your tiny wiener...  ",{"act":"normal voice"}," It's Packer!"]}
+{"who":"todd-packer","say":[{"act":"high-pitched voice"}," I saw you on the news and I want to pinch your tiny wiener... ",{"act":"normal voice"}," It's Packer!"]}
 {"who":"michael","say":"OH! Pack Man, I thought you were a girl!"}
 {"scene":2}
-{"who":"michael","say":"Apparently, there are allegations that Sabre printers can cause a fire. So they asked me to give a statement to the press. I'm like, what? All right. So I do it. It's on TV last night. And it's in the paper today. And it's online. And then I call Froggy 98.7, the request line. I talk to the host about it on the air. It's like, come on, people, enough."}
+{"who":"michael","mode":"talking-head","say":"Apparently, there are allegations that Sabre printers can cause a fire. So they asked me to give a statement to the press. I'm like, what? All right. So I do it. It's on TV last night. And it's in the paper today. And it's online. And then I call Froggy 98.7, the request line. I talk to the host about it on the air. It's like, come on, people, enough."}
 {"scene":3}
 {"who":"michael","say":"Everybody, we are at DEFCON 5. I am officially the second-most watched clip of the day on the WBRE news site."}
 {"who":"oscar","say":"What's number one?"}
@@ -34,7 +34,7 @@
 {"who":"phyllis","say":[{"act":"quietly, to Andy"}," Put your hand up, Norma Rae."]}
 {"who":"andy","say":"If you say anything, so help me God, I'll break off the temples of your glasses and stick them in your eye sockets."}
 {"scene":6}
-{"who":"andy","say":["So unfair. Even if I thought that our printers killed baby seals, I would not be a whistleblower. The Bernards, for generations, have silenced whistleblowers. It's how we made all our money. Woody Guthrie wrote a song about us. ",{"act":"sings"}," Old Mr. Bernard, old Mr. Bernard, who have you silenced today?"]}
+{"who":"andy","mode":"talking-head","say":["So unfair. Even if I thought that our printers killed baby seals, I would not be a whistleblower. The Bernards, for generations, have silenced whistleblowers. It's how we made all our money. Woody Guthrie wrote a song about us. ",{"act":"sings"}," Old Mr. Bernard, old Mr. Bernard, who have you silenced today?"]}
 {"scene":7}
 {"who":"jo","say":[{"act":"as Gabe hands out forms to everyone"}," It's a little form, says \"I did not do it.\""]}
 {"who":"michael","say":"There is no reason for anyone here to sign this, because I know everything there is to know about these people. I know when their birthdays are, I know what their favorite kind of cake is, I know what color streamers they like..."}
@@ -43,7 +43,7 @@
 {"who":"jo","say":"Why don't you come with me? We'll start out with the honcho, what'cha say?"}
 {"who":"michael","say":"Okay."}
 {"scene":8}
-{"who":"jo","say":"When Mama was working as a prison guard and something went missing, she'd ask one question:"}
+{"who":"jo","mode":"talking-head","say":"When Mama was working as a prison guard and something went missing, she'd ask one question: What do we do when we find the guilty party? And if they said, \"Come down on him with that swift hammer of justice!\", innocent. A clear conscience don't need no mercy. But if they said \"Officer Bessie, well they may have had a reason, blah blah blah blah\", well nine times out of ten, that's the anus they'd check."}
 {"scene":9}
 {"who":"jo","say":"So say we catch this whistleblower, what do you think I should do with him?"}
 {"who":"michael","say":"We should give him a one-way ticket to Montego Bay, where they keep all the al-Qaeda."}
@@ -101,7 +101,7 @@
 {"who":"darryl","say":"No."}
 {"who":"michael","say":"Oh, god, Darryl!"}
 {"scene":15}
-{"who":"michael","say":"I basically swore up and down that none of my employees did it, and then I find out that one of my best ones did. And now he's probably going to get fired for it. And if that is not poetic justice, I don't know what is."}
+{"who":"michael","mode":"talking-head","say":"I basically swore up and down that none of my employees did it, and then I find out that one of my best ones did. And now he's probably going to get fired for it. And if that is not poetic justice, I don't know what is."}
 {"scene":16}
 {"who":"jo","say":"Sounds like you were as blindsided by this as I was."}
 {"who":"toby","say":"Well, that's..."}
@@ -135,7 +135,7 @@
 {"who":"pam","say":"That fast?"}
 {"who":"michael","say":"Oh."}
 {"scene":20}
-{"who":"michael","say":"Two whistleblowers... two! I always thought Darryl and Pam might get me fired for something I said."}
+{"who":"michael","mode":"talking-head","say":"Two whistleblowers... two! I always thought Darryl and Pam might get me fired for something I said."}
 {"scene":21}
 {"who":"pam","say":[{"act":"Michael knocks on Pam's desk"}," Yeah? ",{"act":"Michael points at Pam, himself, and Meredith, mimes drinking, driving, then points to his watch and holds up five fingers"}," I weirdly know exactly what you're saying to me."]}
 {"who":"michael","say":"So see you in Meredith's van in five minutes."}
@@ -153,10 +153,10 @@
 {"who":"kelly","say":"Guys, I couldn't help it, it is so boring where we work. I mean, it's as interesting as a morgue. It might be less interesting than a morgue."}
 {"who":"michael","say":"Hey, hey, it's as interesting as a morgue."}
 {"scene":23}
-{"who":"kelly","say":"Of course I'm the leak! I think I Tweeted it! I can't control what I say to people, I spend the whole day talking! I mean, I video chat, I Skype, I text, I Tweet, I phone, I Woof..."}
+{"who":"kelly","mode":"talking-head","say":"Of course I'm the leak! I think I Tweeted it! I can't control what I say to people, I spend the whole day talking! I mean, I video chat, I Skype, I text, I Tweet, I phone, I Woof..."}
 {"scene":24}
-{"who":"ryan","say":["Woof is a site that I'm launching to be the last word in social networking. For just $12.99 a month, Woof links up all your communication portals so you are always within reach. It's part of the dog pack, as I call it. But, look, why tell you when I can show you. ",{"act":"types on his phone"}," I just sent myself a Woof. ",{"act":"fax machine makes noise, several windows pop up on computer behind Ryan with accompanying sounds, including barking"}]}
-{"who":"erin","manner":"on phone","say":"Ryan, you have a Woof on line 1."}
+{"who":"ryan","mode":"talking-head","say":["Woof is a site that I'm launching to be the last word in social networking. For just $12.99 a month, Woof links up all your communication portals so you are always within reach. It's part of the dog pack, as I call it. But, look, why tell you when I can show you. ",{"act":"types on his phone"}," I just sent myself a Woof. ",{"act":"fax machine makes noise, several windows pop up on computer behind Ryan with accompanying sounds, including barking"}]}
+{"who":"erin","manner":"on the phone","say":"Ryan, you have a Woof on line 1."}
 {"who":"ryan","say":"Thank you, Erin. Woof!"}
 {"scene":25}
 {"who":"michael","say":"Okay, here's what we do. I say we just smash all the computers. We destroy the evidence. No evidence, no case."}
@@ -174,7 +174,7 @@
 {"who":"dwight","say":[{"act":"sees Toby banging on the vending machine"}," Let me give you a hand."]}
 {"who":"toby","say":"I'm hungry."}
 {"who":"dwight","say":["Ready? ",{"act":"they pull the vending machine towards them; Dwight's phone rings"}," Got it? Oh shoot. Got it? ",{"act":"walks away, opens phone"}," Dwight Schrute."]}
-{"who":"realtor","manner":"on phone","say":"The property you're looking at is in great shape. By the way, it has a very spacious basement office."}
+{"who":"realtor","manner":"on the phone","say":"The property you're looking at is in great shape. By the way, it has a very spacious basement office."}
 {"who":"dwight","say":"Basement office? You mean like a lair?"}
 {"scene":27}
 {"who":"michael","say":"Hey Jo."}
@@ -196,7 +196,7 @@
 {"who":"michael","say":"Are you going to kill me?"}
 {"who":"jo","say":"Hahahahahaha."}
 {"scene":31}
-{"who":"realtor","manner":"on phone","say":"I just need you to come by later and sign a few forms."}
+{"who":"realtor","manner":"on the phone","say":"I just need you to come by later and sign a few forms."}
 {"who":"dwight","say":"Okay."}
 {"who":"realtor","say":["What time works for you? ",{"act":"Dwight looks across the street"}," Mr. Schrute, what time works?"]}
 {"who":"dwight","say":"Cancel it. I want you to make an offer at seventeen twenty-five Slough Avenue. Make 'em an offer they can't refuse. No, on second thought, low ball them. Don't call me 'til you have it."}
@@ -228,9 +228,10 @@
 {"who":"jo","say":"Who's Holly?"}
 {"who":"michael","say":"Holly Flax from the Nashua branch. Best HR rep that Dunder Mifflin has ever seen. It's not been a blockbuster year for me financially. My Blockbuster stock is down."}
 {"scene":35}
-{"who":"kevin","say":"Well, I think that the real question is:"}
+{"who":"kevin","say":"Well, I think that the real question is: Who is the whistleblower?"}
+{"who":"dwight","say":"Oh, just..."}
 {"scene":36}
-{"who":"david-wallace","say":"I may have heard from an old client, and I may have immediately started spreading the news to other clients and potential clients, yeah. But I'm not here to talk about that. I am here to talk about Suck It. Suck it."}
+{"who":"david-wallace","mode":"talking-head","say":"I may have heard from an old client, and I may have immediately started spreading the news to other clients and potential clients, yeah. But I'm not here to talk about that. I am here to talk about Suck It. Suck it."}
 {"scene":37}
 {"who":"andy","say":"Gabe, I told you all about the printers."}
 {"who":"jim","say":"I mean, it could be you, Gabe. I mean, that's the point."}

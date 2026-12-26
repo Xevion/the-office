@@ -20,7 +20,7 @@
 {"who":"jan","say":"Tell me what you did yesterday."}
 {"who":"michael","say":"I worked. And then I went home to my condo. And Carol came over. And then we had sex. Is that what you want to hear?"}
 {"scene":3}
-{"who":"michael","say":"Never ever, ever sleep with your boss. I am so lucky that Jan and I only got to second base."}
+{"who":"michael","mode":"talking-head","say":"Never ever, ever sleep with your boss. I am so lucky that Jan and I only got to second base."}
 {"scene":4}
 {"who":"jan","say":"Hi, Pam."}
 {"who":"pam","say":"Hi."}
@@ -28,17 +28,17 @@
 {"who":"pam","say":"Oh, I don't know if I'm..."}
 {"who":"jan","say":"Thanks Pam."}
 {"scene":5}
-{"who":"pam","say":"It's weird. Jan use to treat Michael like he was a ten year old, but lately it's like he's five."}
+{"who":"pam","mode":"talking-head","say":"It's weird. Jan use to treat Michael like he was a ten year old, but lately it's like he's five."}
 {"scene":6}
 {"who":"dwight","say":"So you excited?"}
 {"who":"ryan","say":"Yeah."}
 {"who":"dwight","say":"Very excited?"}
 {"who":"ryan","say":"Yes. I'm very excited."}
-{"who":"dwight","say":"Extremely excited? ... Just very?  That's cool."}
+{"who":"dwight","say":"Extremely excited? ... Just very? That's cool."}
 {"scene":7}
-{"who":"ryan","say":"I have spent a year here. I have to commit or get out. Dwight's the top salesman in the company and he's taking me on my first sales call today. And, um, I'm excited."}
+{"who":"ryan","mode":"talking-head","say":"I have spent a year here. I have to commit or get out. Dwight's the top salesman in the company and he's taking me on my first sales call today. And, um, I'm excited."}
 {"scene":8}
-{"who":"dwight","say":"I am very excited. Ryan hasn't made a sale yet, but more importantly, he hasn't made an ally yet. Is he going to be a slacker-loser-wise-ass like Jim was? Or is he going to join the Dwight Army of Champions?"}
+{"who":"dwight","mode":"talking-head","say":"I am very excited. Ryan hasn't made a sale yet, but more importantly, he hasn't made an ally yet. Is he going to be a slacker-loser-wise-ass like Jim was? Or is he going to join the Dwight Army of Champions?"}
 {"scene":9}
 {"who":"ryan","say":["So what if they're not talking much, then does it makes sense to kind of lead the conversation? You know, just 'till it gets to a point where they are asking questions? ",{"act":"car stops"}," So where's the sales office?"]}
 {"who":"dwight","say":"When you are ready to see the sales office, the sales office will present itself to you. Your journey begins now."}
@@ -68,9 +68,9 @@
 {"scene":14}
 {"who":"announcer","say":"Attention Scranton Business Park, there will be complimentary pretzels in the lobby from now until 4 o'clock as a thank you to our loyal tenants."}
 {"scene":15}
-{"who":"pam","say":"Once a year they bring in a little cart and they give away free pretzels. It's really not a big deal. To some people it is."}
+{"who":"pam","mode":"talking-head","say":"Once a year they bring in a little cart and they give away free pretzels. It's really not a big deal. To some people it is."}
 {"scene":16}
-{"who":"michael","say":"Productivity is important but how can I be productive if I have this one little thing in my brain? That I cannot get out. And that one little thing is a soft pretzel. So I'm just going to have my soft pretzel, then I'll get to work, and I'll be super productive. Look out for me."}
+{"who":"michael","mode":"talking-head","say":"Productivity is important but how can I be productive if I have this one little thing in my brain? That I cannot get out. And that one little thing is a soft pretzel. So I'm just going to have my soft pretzel, then I'll get to work, and I'll be super productive. Look out for me."}
 {"scene":17}
 {"who":"michael","say":[{"act":"looks at long pretzel line"}," Oh, shhh... Come on."]}
 {"scene":18}
@@ -80,10 +80,10 @@
 {"who":"ryan","say":"Uh huh."}
 {"who":"dwight","say":"It's called bull crap and a client can smell it from a mile away."}
 {"who":"ryan","say":"Gotcha."}
-{"who":"dwight","say":"Oh hey, I forgot something in my car.  I'll be right back."}
+{"who":"dwight","say":"Oh hey, I forgot something in my car. I'll be right back."}
 {"who":"ryan","say":["Ok. ",{"act":"Dwight drives away"}," Of course."]}
 {"scene":19}
-{"who":"stanley","say":"I wake up every morning in a bed that's too small, drive my daughter to a school that's too expensive, and then I go to work to a job for which I get paid too little, but on Pretzel Day? Well, I like pretzel day."}
+{"who":"stanley","mode":"talking-head","say":"I wake up every morning in a bed that's too small, drive my daughter to a school that's too expensive, and then I go to work to a job for which I get paid too little, but on Pretzel Day? Well, I like pretzel day."}
 {"scene":20}
 {"who":"kelly","say":"Because they acted all tough and everything..."}
 {"who":"michael","say":"Uh huh."}
@@ -91,20 +91,20 @@
 {"who":"michael","say":[{"act":"Phyllis embraces Bob ahead in line"}," Hey, hey, hey! Phyllis, what are you doing?"]}
 {"who":"phyllis","say":"I'm just saying hi to Bob."}
 {"who":"michael","say":"No, I think you're cutting in line."}
-{"who":"bob","say":"Well settle down, Scott."}
+{"who":"bob-vance","say":"Well settle down, Scott."}
 {"who":"michael","say":"No, I'm not going to settle down."}
 {"who":"stanley","say":"No way."}
 {"who":"michael","say":"Get in the back please."}
 {"who":"stanley","say":"Boooooo. Booooo. Back of the line."}
 {"who":"michael","say":["Boooooo. Thank you. ",{"act":"hi-five's Stanley"},". That's right."]}
-{"who":"bob","say":"What a pair of Mary's."}
+{"who":"bob-vance","say":"What a pair of Mary's."}
 {"who":"stanley","say":"This is Pretzel Day."}
 {"scene":21}
-{"who":"ryan","say":"Hey Dwight, you're a great salesman. Can you teach me? Sure, Ryan. I'll make you the ole commodor.  I'll abandon you in a beet field. Huh. That sounds great, Dwight, I'll really appreciate that. Thank you so much for your mentorship."}
+{"who":"ryan","say":"Hey Dwight, you're a great salesman. Can you teach me? Sure, Ryan. I'll make you the ole commodor. I'll abandon you in a beet field. Huh. That sounds great, Dwight, I'll really appreciate that. Thank you so much for your mentorship."}
 {"who":"dwight","say":"Congratulations resourceful salesman. You have passed the second challenge. Welcome to Schrute Farm."}
 {"scene":22}
 {"who":"karen","say":[{"act":"rocks in squeaky chair"}]}
-{"who":"jim","manner":"sings","say":"Love me, love me, say that you love me, fool me, fool me,"}
+{"who":"jim","manner":"singing","say":"Love me, love me, say that you love me, fool me, fool me,"}
 {"who":"karen","say":"stop."}
 {"who":"jim","say":"Go on and fool me. Love me, love me, say that you love me"}
 {"who":"karen","say":"This is not fair, this is going to be in my head all day. Please."}
@@ -144,7 +144,7 @@
 {"who":"ryan","say":"Is that your Cousin Mose?"}
 {"who":"dwight","say":"Yes."}
 {"scene":28}
-{"who":"dwight","say":"Mose is my cousin and he lives here. He will always be my best friend. Unless things go well with Ryan today in which case, I won't hang out with Mose so much anymore."}
+{"who":"dwight","mode":"talking-head","say":"Mose is my cousin and he lives here. He will always be my best friend. Unless things go well with Ryan today in which case, I won't hang out with Mose so much anymore."}
 {"scene":29}
 {"who":"dwight","say":"What is the greatest danger facing Dunder Mifflin?"}
 {"who":"ryan","say":"Outsourcing and consolidation of competition."}
@@ -164,7 +164,7 @@
 {"who":"dwight","say":"Final question, young Ryan Howard. What is Michael Scott's greatest fear?"}
 {"who":"ryan","say":"Um, loneliness. Maybe women."}
 {"who":"dwight","say":"Wrong. He's not afraid of anything. Also, I would have accepted snakes. Fear is what it's all about. You cannot sell while undergoing fear. You need to vanquish fear! One must wrestle fear to the ground. You will now wrestle my cousin Mose."}
-{"who":"ryan","say":"No. Ok. All right. All right. It's over. This is over.  OK."}
+{"who":"ryan","say":"No. Ok. All right. All right. It's over. This is over. OK."}
 {"who":"dwight","say":"Wrestle him to the ground."}
 {"who":"ryan","say":"No, you're a freak. I'm not doing this anymore. This is over. Goodbye."}
 {"who":"dwight","say":"Ryan. Don't. Ryan! You don't have to wrestle him. Just get in the coffin. Ryan?"}
@@ -285,7 +285,7 @@
 {"who":"pam","say":"It's actually..."}
 {"who":"jim","say":"Most apartments these days have like three."}
 {"who":"pam","say":"Three kitchens?"}
-{"who":"jim","say":"Yes!  How are you going to cook every meal of the day in one kitchen?"}
+{"who":"jim","say":"Yes! How are you going to cook every meal of the day in one kitchen?"}
 {"who":"pam","say":[{"act":"Ryan and Dwight enter"}," Hey, Ryan, are you ok?"]}
 {"who":"jim","say":"Pam?"}
 {"who":"ryan","say":"Yeah. Yeah."}
@@ -302,7 +302,7 @@
 {"who":"jim","say":"Yeah. Bye Pam."}
 {"who":"pam","say":"Bye Jim."}
 {"scene":43}
-{"who":"stanley","say":"Three hundred and sixty four days, 'till the next Pretzel Day."}
+{"who":"stanley","mode":"talking-head","say":"Three hundred and sixty four days, 'till the next Pretzel Day."}
 {"scene":44,"deleted":1}
 {"who":"jan","say":"What I want, Michael, is an hour-by-hour log of how you spend your work time."}
 {"who":"michael","say":"Well, that's really not the way I roll, because sometimes I'm in the zone, and sometimes I'm in the zoning out."}
@@ -313,7 +313,7 @@
 {"who":"jan","say":"...then maybe corporate can justify your salary."}
 {"who":"michael","say":"A woman spurned."}
 {"scene":45,"deleted":2}
-{"who":"pam","say":"It's like mommy and daddy are fighting. Except mommy outranks daddy and mommy is way scarier."}
+{"who":"pam","mode":"talking-head","say":"It's like mommy and daddy are fighting. Except mommy outranks daddy and mommy is way scarier."}
 {"scene":46,"deleted":3}
 {"who":"dwight","say":"Take a good look at this boy..."}
 {"who":"michael","say":"I always do."}
@@ -322,15 +322,15 @@
 {"who":"dwight","say":"Today is Ryan's first sales call and I am bringing this boy home a full-grown man."}
 {"who":"michael","say":["Would you look at that? ",{"act":"Hugs Ryan"}," ",{"act":"Dwight attempts hug"}," Damn it, Dwight! Come on."]}
 {"scene":47,"deleted":3}
-{"who":"pam","say":"Dwight is taking Ryan on a sales call today. So if we find Ryan's body in a heavily-wooded area tomorrow, I owe Jim $30. It's an old bet, but a deal's a deal."}
+{"who":"pam","mode":"talking-head","say":"Dwight is taking Ryan on a sales call today. So if we find Ryan's body in a heavily-wooded area tomorrow, I owe Jim $30. It's an old bet, but a deal's a deal."}
 {"scene":48,"deleted":3}
-{"who":"dwight","say":"I once saw a movie called \"Training Day\". It starred an African-American and Ethan Hawke. In it, the African-American trains Ethan Hawke with various tests and trials. Today, Ryan is Ethan Hawke, and I am the African-American."}
+{"who":"dwight","mode":"talking-head","say":"I once saw a movie called \"Training Day\". It starred an African-American and Ethan Hawke. In it, the African-American trains Ethan Hawke with various tests and trials. Today, Ryan is Ethan Hawke, and I am the African-American."}
 {"scene":49,"deleted":4}
 {"who":"dwight","say":"Get in the car."}
 {"who":"ryan","say":"I don't have a key."}
 {"who":"dwight","say":["Don't you realize the key is inside you? ",{"act":"pretends to pull key out of Ryan's ear"}]}
 {"scene":50,"deleted":4}
-{"who":"ryan","say":"He's the top salesman at the company. He's the top salesman at the company. He's the top salesman at the company. Today's gonna be great."}
+{"who":"ryan","mode":"talking-head","say":"He's the top salesman at the company. He's the top salesman at the company. He's the top salesman at the company. Today's gonna be great."}
 {"scene":51,"deleted":4}
 {"who":"dwight","say":"No, but seriously, your ears are the key. 90% of a good sales call is listening, only 10% is talking."}
 {"who":"ryan","say":"Huh."}
@@ -342,17 +342,20 @@
 {"who":"ryan","say":"Oh."}
 {"who":"dwight","say":["What is that in your ear? ",{"act":"pretends to pull beet seed out of Ryan's ear"}," A tiny beet seed. You need to clean your ears better."]}
 {"scene":53,"deleted":5}
-{"who":"ryan","say":"It's going okay. I've already learned more about beet agriculture than I ever thought I'd know."}
+{"who":"ryan","mode":"talking-head","say":"It's going okay. I've already learned more about beet agriculture than I ever thought I'd know."}
 {"scene":54,"deleted":6}
-{"who":"michael","say":"\"9:00 to 10:00, checked in with receptionist. Met with Jan, RE:"}
+{"who":"michael","say":"\"9:00 to 10:00, checked in with receptionist. Met with Jan, RE: log. Lost log. Found log.\" \"10:00 to 11:00, light salad, three points.\" That's on the wrong page."}
+{"who":"pam","say":"Hey, let's focus today. Make today all about focus. I'll help you."}
+{"who":"michael","say":["Okay. That sounds good. ",{"act":"puts banana in toy mouth that's in his mouth"}," ",{"act":"laughs"}," Yes. Actually, today's a good day to do that."]}
+{"who":"pam","say":"Yeah."}
 {"scene":55,"deleted":7}
-{"who":"ryan","say":"You know, every time I think I hit rock bottom at my job, the floor opens up, like at a carnival ride. I'm gonna retrace my steps. College, four-year degree, student loans, business school, alone in a beet field. I... there's a step missing. \"Hey, mom.\" \"Hey, Ryan. How's that five-year plan coming?\" \"Oh, it's great. Today, I knelt down in cow manure and I got abandoned in a beet field.\" \"Oh, that's cool.\" \"Yeah, that's really cool. I'm learning a lot. I'm really glad I took this full-time job.\""}
+{"who":"ryan","mode":"talking-head","say":"You know, every time I think I hit rock bottom at my job, the floor opens up, like at a carnival ride. I'm gonna retrace my steps. College, four-year degree, student loans, business school, alone in a beet field. I... there's a step missing. \"Hey, mom.\" \"Hey, Ryan. How's that five-year plan coming?\" \"Oh, it's great. Today, I knelt down in cow manure and I got abandoned in a beet field.\" \"Oh, that's cool.\" \"Yeah, that's really cool. I'm learning a lot. I'm really glad I took this full-time job.\""}
 {"scene":56,"deleted":8}
-{"who":"dwight","say":"Sales is about people, Ryan. About understanding them and learning how to get along with them. Case study:"}
+{"who":"dwight","say":["Sales is about people, Ryan. About understanding them and learning how to get along with them. Case study: me. To understand me, you have to know that I work in the city, but I live here on this small, beautiful farm. It's a family farm. Many Schrutes were born here and many of us end up here. My grandfather was a good man who did some very bad things. What the... Damn it! Those kids! ",{"act":"discovers two teenagers naked, running"}," You! You, get out of here! This is not a cheap motel! This is a farm and cemetery! Freaks! You're lucky I don't have my crossbow! Let me show you the compost pile."]}
 {"scene":57,"deleted":9}
 {"who":"kevin","say":[{"act":"in the kitchen and Stanley comes in and swipes Kevin's pretzel without Kevin seeing"}," Shoot."]}
 {"scene":58,"deleted":9}
-{"who":"stanley","say":"There's four things that I love. My wife, my daughters, Pam Grier, and a hot, chewy roll of buttered dough."}
+{"who":"stanley","mode":"talking-head","say":"There's four things that I love. My wife, my daughters, Pam Grier, and a hot, chewy roll of buttered dough."}
 {"scene":59,"deleted":10}
 {"who":"michael","say":"What makes them so good?"}
 {"who":"stanley","say":"I do not know."}

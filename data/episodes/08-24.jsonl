@@ -24,7 +24,7 @@
 {"scene":2}
 {"who":"sasha","say":"One, two, three!"}
 {"scene":3}
-{"who":"dwight","say":"I wanted to give a nice gift to the tenants in the building. At first I thought, \"muffin basket.\" Then I thought, \"What's even more precious to people than muffins?\""}
+{"who":"dwight","mode":"talking-head","say":"I wanted to give a nice gift to the tenants in the building. At first I thought, \"muffin basket.\" Then I thought, \"What's even more precious to people than muffins?\""}
 {"scene":4}
 {"who":"jake","say":"Can you just smile, please?"}
 {"who":"meredith","say":"I don't want to!"}
@@ -36,11 +36,11 @@
 {"who":"dwight","say":"Jim, you've got those two cute kids. We sure would love to see them."}
 {"who":"jim","say":"I know why you're doing this, Dwight."}
 {"scene":7}
-{"who":"jim","say":"Last week, I may have gone too far. I'll explain it quickly. Basically, I found out where he gets his clothes dry-cleaned. Custom ordered the same suit, made with tear-away Velcro. And... you can fill in the rest."}
+{"who":"jim","mode":"talking-head","say":"Last week, I may have gone too far. I'll explain it quickly. Basically, I found out where he gets his clothes dry-cleaned. Custom ordered the same suit, made with tear-away Velcro. And... you can fill in the rest."}
 {"scene":8}
 {"who":"dwight","say":[{"act":"Jim rips off his clothes"}," Wha-? ",{"act":"Stanley laughs"}," Damn it, Jim!"]}
 {"scene":9}
-{"who":"jim","say":"Now he's trying to get me to bring my children in to work. I think it's fair to be cautious."}
+{"who":"jim","mode":"talking-head","say":"Now he's trying to get me to bring my children in to work. I think it's fair to be cautious."}
 {"scene":10}
 {"who":"darryl","say":"Let me get this straight. You lost all of it. All your winnings. A hundred and fifty thousand dollars."}
 {"who":"hide","say":"Bad economy. Bad investment."}
@@ -54,7 +54,7 @@
 {"who":"calvin","say":"Come on, man. Can't you just give us a yes or a no?"}
 {"who":"darryl","say":["I don't know, man. Y'all quit with a lot of confidence. I mean, it was like, y'all came up in here dancing and everybody was- ",{"act":"sees Val"}," ooh, hold on a second. ",{"act":"sees Brandon"}," Oh."]}
 {"scene":11}
-{"who":"darryl","say":"If I were Val, I would break up with Brandon. Then I would date the hell out of me. I wouldn't give in to me too fast, let me buy myself some nice dinners and such. But when I finally did give in, I would go crazy on myself."}
+{"who":"darryl","mode":"talking-head","say":"If I were Val, I would break up with Brandon. Then I would date the hell out of me. I wouldn't give in to me too fast, let me buy myself some nice dinners and such. But when I finally did give in, I would go crazy on myself."}
 {"scene":12}
 {"who":"andy","say":[{"act":"wearing janitor outfit"}," Hi guys."]}
 {"who":"jim","say":"How's it going, man?"}
@@ -79,13 +79,13 @@
 {"who":"andy","say":"Thank you."}
 {"who":"nellie","say":"You don't need to-"}
 {"scene":13}
-{"who":"andy","say":"I have a delicious secret."}
+{"who":"andy","mode":"talking-head","say":"I have a delicious secret."}
 {"scene":14}
 {"who":"creed","say":"Good, good. This carpet's overdue for a good mopping."}
 {"who":"jim","say":"Is a mop the most efficient tool to use on a carpet?"}
 {"who":"andy","say":"Yeah, it is actually."}
 {"scene":15}
-{"who":"andy","say":"Mmm, I can't hold it in any longer. Um, I am faking this, okay? Because I convinced David Wallace to buy Dunder Mifflin back from Sabre. And at three o'clock today he's gonna walk in here and reinstate me as manager."}
+{"who":"andy","mode":"talking-head","say":"Mmm, I can't hold it in any longer. Um, I am faking this, okay? Because I convinced David Wallace to buy Dunder Mifflin back from Sabre. And at three o'clock today he's gonna walk in here and reinstate me as manager."}
 {"scene":16}
 {"who":"pam","say":[{"act":"enters with the kids"}," Family picture!"]}
 {"who":"jim","say":"Pam? No!"}
@@ -148,7 +148,7 @@
 {"who":"senator-lipton","say":"Sure."}
 {"who":"angela","say":"No. I am going to hold him because I haven't seen him all day."}
 {"scene":20}
-{"who":"angela","say":"I think that Dwight is doing this whole thing to, um, get a sample of my baby's DNA to prove he's the father. Which... is impossible... because the senator is the only man I've ever been with."}
+{"who":"angela","mode":"talking-head","say":"I think that Dwight is doing this whole thing to, um, get a sample of my baby's DNA to prove he's the father. Which... is impossible... because the senator is the only man I've ever been with."}
 {"scene":21}
 {"who":"angela","say":[{"act":"Phillip cries"}," See the duckie!"]}
 {"who":"dwight","say":"Okay, hold on for a second, folks. A few of the baby's hairs are out of place."}
@@ -156,7 +156,7 @@
 {"who":"angela","say":[{"act":"slaps Dwight's hand away"}," No. No. I like the baby's hair the way it is."]}
 {"who":"dwight","say":"Really?"}
 {"scene":22}
-{"who":"andy","say":["This is getting more and more delicious by the minute. ",{"act":"gargles alcohol, chokes, coughs"}," It's go time."]}
+{"who":"andy","mode":"talking-head","say":["This is getting more and more delicious by the minute. ",{"act":"gargles alcohol, chokes, coughs"}," It's go time."]}
 {"scene":23}
 {"who":"andy","say":"Hey Nellie, I made soup - I made you some soup."}
 {"who":"nellie","say":"Well, I don't want any soup."}
@@ -239,7 +239,7 @@
 {"who":"andy","say":"Erin, come- Come on. You know I've been talking to David Wallace."}
 {"who":"toby","say":"Do you see David Wallace in the room right now?"}
 {"scene":31}
-{"who":"dwight","manner":"into phone","say":"Operation Phoenix is a go. Just get the car ready."}
+{"who":"dwight","manner":"on the phone","say":"Operation Phoenix is a go. Just get the car ready."}
 {"scene":32}
 {"who":"kelly","say":"Now you look at me like you're adoring me, I'm gonna look at the camera like I don't even know you're there."}
 {"who":"ravi","say":"I do adore you."}
@@ -269,7 +269,7 @@
 {"who":"stanley","say":"Can we expect any payroll interruptions?"}
 {"who":"david-wallace","say":"Now that is a great question, Stanley. Right now I think all your operations or most of your operations are pretty much down in Florida, so to shift back up-"}
 {"scene":34}
-{"who":"andy","say":"I was so looking forward to that and it did not... go as I thought it would."}
+{"who":"andy","mode":"talking-head","say":"I was so looking forward to that and it did not... go as I thought it would."}
 {"scene":35}
 {"who":"phyllis","say":"So we're not gonna be a part of Sabre anymore?"}
 {"who":"david-wallace","say":"Actually, nothing is gonna be a part of Sabre anymore. Jo Bennett's planning on liquidating the rest of the company."}
@@ -296,7 +296,7 @@
 {"who":"val","say":[{"act":"stands next to him"}," Right here?"]}
 {"who":"darryl","say":"Cool."}
 {"scene":38}
-{"who":"andy","say":"Looks like I might get my delicious moment after all."}
+{"who":"andy","mode":"talking-head","say":"Looks like I might get my delicious moment after all."}
 {"scene":39}
 {"who":"nellie","say":"May I say one thing?"}
 {"who":"andy","say":"It would be rude of me not to let you say whatever's on your mind."}
@@ -306,7 +306,7 @@
 {"who":"andy","say":"Do not bring Shakespeare into this. How dare you play the bard card?"}
 {"who":"nellie","say":"It blesseth he who gives and he who takes. 'Tis mightiest in the mightiest."}
 {"scene":40}
-{"who":"andy","say":["I just want one mother",{"act":"bleep"}," delicious moment. Is that too much to ask?"]}
+{"who":"andy","mode":"talking-head","say":["I just want one mother",{"act":"bleep"}," delicious moment. Is that too much to ask?"]}
 {"scene":41}
 {"who":"andy","say":"If I were to hire you back. If. What do you think you would do well?"}
 {"who":"nellie","say":"Special projects manager, that's my background. I just go around doing whatever I want."}

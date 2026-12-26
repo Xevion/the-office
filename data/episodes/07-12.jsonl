@@ -4,7 +4,7 @@
 {"who":"jim","say":"Oh."}
 {"who":"dwight","say":"This meeting is for Knights of the Night only."}
 {"scene":2}
-{"who":"dwight","say":"Knights of the Night are volunteer crime patrollers. We're often compared to the Guardian Angels, but we could not be more different from them. Seriously, we are nothing like the Guardian Angels. I mean, broad strokes purposes, sure. Think Guardian Angels.  One of our many recent good deeds? We set out to capture the Scranton Strangler. Mission accomplished. Not by us."}
+{"who":"dwight","mode":"talking-head","say":"Knights of the Night are volunteer crime patrollers. We're often compared to the Guardian Angels, but we could not be more different from them. Seriously, we are nothing like the Guardian Angels. I mean, broad strokes purposes, sure. Think Guardian Angels. One of our many recent good deeds? We set out to capture the Scranton Strangler. Mission accomplished. Not by us."}
 {"scene":3}
 {"who":"jim","say":"I'm actually just looking for my Blackberry, so, carry on."}
 {"who":"dwight","say":"No, no, no, no, no. I see how this movie ends. You make fun of me, everyone laughs, ha, ha, ha... screw you!"}
@@ -25,12 +25,12 @@
 {"who":"dwight","say":"It was pretty awesome."}
 {"who":"jim","say":[{"act":"answers phone"}," Hey! Yeah. No, I got it. Just leaving now."]}
 {"scene":4}
-{"who":"michael","say":"January three, 2011. A day which will live in-famously. Holly Partridge Flax, otherwise known as Holly, otherwise otherwise known as a living, breathing angel, is engaged to another man. This is freaking me out. I- okay, let's switch to the happy video, okay? No, no, no, no, let's push through. We'll do this."}
+{"who":"michael","mode":"talking-head","say":"January three, 2011. A day which will live in-famously. Holly Partridge Flax, otherwise known as Holly, otherwise otherwise known as a living, breathing angel, is engaged to another man. This is freaking me out. I- okay, let's switch to the happy video, okay? No, no, no, no, let's push through. We'll do this."}
 {"scene":5}
-{"who":"michael","say":"Today will either be the best or the worst day of my life. Holly gave AJ an ultimatum. He either proposes by New Year's or they break up. Now, if she's engaged, I'm gonna go crazy, and I'm gonna start attacking people. If she's not engaged, in all honesty, I may just burn this whole place to the ground out of happiness. Either way, I am going to need some talking down. And nobody talks me down like myself in a video talking me down."}
+{"who":"michael","mode":"talking-head","say":"Today will either be the best or the worst day of my life. Holly gave AJ an ultimatum. He either proposes by New Year's or they break up. Now, if she's engaged, I'm gonna go crazy, and I'm gonna start attacking people. If she's not engaged, in all honesty, I may just burn this whole place to the ground out of happiness. Either way, I am going to need some talking down. And nobody talks me down like myself in a video talking me down."}
 {"scene":6}
 {"who":"michael","say":[{"act":"filming video"}," Michael, I know what you're thinking. Holly's engaged to another man, and you want to kill yourself. It may seem like a good idea, but it's not."]}
-{"who":"erin","say":[{"act":"giggles"}," Snot.  Sorry, it sounded like you said it's snot.  I am so sorry."]}
+{"who":"erin","say":[{"act":"giggles"}," Snot. Sorry, it sounded like you said it's snot. I am so sorry."]}
 {"who":"michael","say":["Okay, so killing yourself. ",{"act":"laughs"}," I was just thinking about snot."]}
 {"scene":7}
 {"who":"angela","say":"Good morning."}
@@ -40,9 +40,9 @@
 {"who":"phyllis","say":"I think it's good."}
 {"who":"pam","say":"It's gonna be fun."}
 {"scene":8}
-{"who":"pam","say":"I recently met Sue, the office administrator at Vance Refrigeration. She has this awesome wall full of fun initiatives and morale boosters and stuff. Sue just goes for it, she's awesome."}
+{"who":"pam","mode":"talking-head","say":"I recently met Sue, the office administrator at Vance Refrigeration. She has this awesome wall full of fun initiatives and morale boosters and stuff. Sue just goes for it, she's awesome."}
 {"scene":9}
-{"who":"phyllis","say":"I know Sue. She's not that great. And you know her husband's in a wheelchair, right?"}
+{"who":"phyllis","mode":"talking-head","say":"I know Sue. She's not that great. And you know her husband's in a wheelchair, right?"}
 {"scene":10}
 {"who":"erin","say":"Okay, champagne."}
 {"who":"michael","say":"Happy."}
@@ -59,9 +59,9 @@
 {"who":"erin","say":"And did you get the tickets?"}
 {"who":"michael","say":"I did! I did, indeed. Two front row center, to Paula Poundstone, Live in Poughkeepsie. Holly's favorite. I hope she doesn't call us up on stage. That would suck. \"Hey, you think you can do my job better?\" I don't know. \"What's your name?\" Michael."}
 {"scene":11}
-{"who":"erin","say":"I'm really excited for Michael either way. Because if Holly chooses to be with him, he will be so, so happy. And if not, he'll be avoiding the biggest mistake of his life!"}
+{"who":"erin","mode":"talking-head","say":"I'm really excited for Michael either way. Because if Holly chooses to be with him, he will be so, so happy. And if not, he'll be avoiding the biggest mistake of his life!"}
 {"scene":12}
-{"who":"pam","say":"Oh, hey, guys! I'd like to introduce you to a new little friend of mine.  His name is New Year's resolution board."}
+{"who":"pam","say":"Oh, hey, guys! I'd like to introduce you to a new little friend of mine. His name is New Year's resolution board."}
 {"who":"michael","say":"Shaaa-shut up. Hello."}
 {"who":"kelly","say":"What happened? Is there a ring?"}
 {"who":"michael","say":["So... high five me. We're back. To a happy... ",{"act":"grabs Holly's hand"}," look at those! Mittens. Are those a present?"]}
@@ -103,7 +103,7 @@
 {"who":"dwight","say":"I've achieved plenty and there's no better than the best."}
 {"who":"andy","say":"Drink less caffeine. That's a good one, Pam. Here's mine."}
 {"who":"pam","say":"Learn to cook for one!"}
-{"who":"andy","say":"Yeah. I love cooking, but I always find myself throwing out half the food that I prepare, so...  two years is time to just start preparing the right amount of food for the right number of people, which is one."}
+{"who":"andy","say":"Yeah. I love cooking, but I always find myself throwing out half the food that I prepare, so... two years is time to just start preparing the right amount of food for the right number of people, which is one."}
 {"who":"pam","say":"Well, maybe you'll meet someone."}
 {"who":"andy","say":"No, some people don't just meet someone. I'm fine with it. Really. This is not a pity party. It's not a party at all. It's just sad."}
 {"who":"pam","say":"Angela."}
@@ -125,7 +125,7 @@
 {"who":"darryl","say":"I'll come with you, show you how it's done."}
 {"who":"dwight","say":"Okay, I'll drive."}
 {"scene":15}
-{"who":"darryl","say":"My resolution is to read more. And if someone else is driving me to the bookstore, I can eat my PB&J in the car. 2011 is coming up all Darryl."}
+{"who":"darryl","mode":"talking-head","say":"My resolution is to read more. And if someone else is driving me to the bookstore, I can eat my PB&J in the car. 2011 is coming up all Darryl."}
 {"scene":16}
 {"who":"michael","say":"Hello! Oh, somebody's got a new phone!"}
 {"who":"holly","say":"Yeah."}
@@ -227,7 +227,7 @@
 {"who":"michael","say":"Or sooner."}
 {"who":"pam","say":"Yeah."}
 {"who":"michael","say":"That's not a joke."}
-{"who":"pam","say":"But that's okay. Because it's not about being perfect, it's about trying.  In fact, why don't we go around and confess some of the ways that we've fudged on some of our resolutions?"}
+{"who":"pam","say":"But that's okay. Because it's not about being perfect, it's about trying. In fact, why don't we go around and confess some of the ways that we've fudged on some of our resolutions?"}
 {"who":"kevin","say":"Well, I said that I would eat more vegetables, and I haven't yet. But it's okay. I still have time, since last year, I ate none."}
 {"who":"pam","say":"Okay, well, my confession is that today I had a sip of coffee. But that's fine."}
 {"who":"michael","say":"Is it?"}
@@ -236,7 +236,7 @@
 {"who":"kevin","say":"Well not all of us are Michael Freaking Scott."}
 {"who":"michael","say":"What is wrong with you people? Can't you stick to anything? Erin, I want you to go to the kitchen and get me some vegetables. Creed, you say you want to do a cartwheel? Nothing's stopping you. Come on, old man, do a cartwheel!"}
 {"who":"creed","say":"Well, I can't, I don't know how."}
-{"who":"michael","say":"You're just gonna somersault around for the rest of your life and you know what's going to be on your tombstone?  Loser."}
+{"who":"michael","say":"You're just gonna somersault around for the rest of your life and you know what's going to be on your tombstone? Loser."}
 {"who":"creed","say":"My tombstone's already made, thank you."}
 {"who":"michael","say":"Just do a cartwheel!"}
 {"who":"erin","say":"This is all I could find."}
@@ -303,7 +303,7 @@
 {"who":"kelly","say":"Meredith, what are you doing? I could be pregnant!"}
 {"who":"ryan","say":"Okay, no."}
 {"scene":28}
-{"who":"kelly","say":"My resolution was to get more attention."}
+{"who":"kelly","mode":"talking-head","say":"My resolution was to get more attention."}
 {"scene":29}
 {"who":"ryan","say":"No, she's lying."}
 {"who":"kevin","say":["Hey, Ryan. ",{"act":"taps board, makes farting noise"}]}
@@ -334,11 +334,11 @@
 {"who":"erin","say":"Do you want to keep this?"}
 {"who":"michael","say":"You can toss them."}
 {"scene":33}
-{"who":"michael","say":"My resolution? I never want to make Holly cry again. Unless it's from laughing too hard. Or making love too beautifully."}
+{"who":"michael","mode":"talking-head","say":"My resolution? I never want to make Holly cry again. Unless it's from laughing too hard. Or making love too beautifully."}
 {"scene":34}
-{"who":"holly","say":"We're gonna be just fine. You know how you say something over and over and the words start to sound weird? Going to be just fine... just fine... just fine... just fine..."}
+{"who":"holly","mode":"talking-head","say":"We're gonna be just fine. You know how you say something over and over and the words start to sound weird? Going to be just fine... just fine... just fine... just fine..."}
 {"scene":35}
-{"who":"holly","say":"I just think we need to cool things down for awhile.  Yeah, a break. At least until I get back to Nashua. Yeah, I'm sure."}
+{"who":"holly","mode":"talking-head","say":"I just think we need to cool things down for awhile. Yeah, a break. At least until I get back to Nashua. Yeah, I'm sure."}
 {"scene":36}
 {"who":"michael","say":"Look at where you're going to be doing the cartwheel. So look at where you're going to be placing your hands. So pick a spot."}
 {"who":"creed","say":"Mmmhm."}

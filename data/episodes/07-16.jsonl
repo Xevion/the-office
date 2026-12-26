@@ -2,15 +2,18 @@
 {"who":"delivery-guy","say":"I got a delivery for ya'."}
 {"who":"michael","say":"Leave it at reception."}
 {"who":"delivery-guy","say":["I'm supposed to deliver this one in person. ",{"act":"pulls out a gun and starts shooting at Michael, who dodges dramatically"}]}
-{"who":"michael","say":[{"act":"pulls out two handguns and kills the man with an unnecessarily large amount of bullets"}," Clean up on aisle five. [Threat Level:"]}
+{"who":"michael","say":[{"act":"pulls out two handguns and kills the man with an unnecessarily large amount of bullets"}," Clean up on aisle five. ",{"act":"Threat Level: Midnight titlescreen appears"}]}
 {"scene":2}
-{"who":"michael","say":"After three years of writing, one year of shooting, four years of re-shooting and two years of editing, I have finally completed my movie, Threat Level:"}
+{"who":"michael","mode":"talking-head","say":"After three years of writing, one year of shooting, four years of re-shooting and two years of editing, I have finally completed my movie, Threat Level: Midnight."}
 {"scene":3}
 {"who":"michael","say":"Erin... what are you doing?"}
 {"who":"erin","say":"Guys! Guys. Did you guys know that our own Michael Scott has made a movie, and that he maybe will let us watch it, but only if everybody's dying to see it."}
 {"who":"michael","say":"That's... That's. Well, don't put words in my mouth."}
 {"scene":4}
-{"who":"jim","say":"Threat Level:"}
+{"who":"jim","mode":"talking-head","say":"Threat Level: Midnight is the great lost film of Michael Scott."}
+{"who":"pam","mode":"talking-head","say":"We're all in it, from like years and years ago. It's like a home movie."}
+{"who":"jim","mode":"talking-head","say":"Yeah, if Michael Scott did your home movie!"}
+{"who":"pam","mode":"talking-head","say":["Michael screened a work in progress for us, years ago, and it didn't go well. We thought it was a comedy. ",{"act":"flashback clip of Michael angrily leaving the conference room while the whole office is laughing at the tv"}," Everything pointed to it being a comedy."]}
 {"scene":5}
 {"who":"pam","say":"We'd love to see it!"}
 {"who":"michael","say":"Sweet, I will go invite Holly."}
@@ -23,14 +26,14 @@
 {"who":"michael","say":"It's got a lot of me."}
 {"who":"holly","say":[{"act":"laughs"}," I can't wait."]}
 {"scene":7}
-{"who":"michael","say":"Ladies and gentleman, Threat Level:"}
+{"who":"michael","say":["Ladies and gentleman, Threat Level: Midnight. ",{"act":"applause"}]}
 {"scene":8}
 {"who":"narrator","say":[{"act":"Stanley's voice as the screen shows Scarn Manor"}," Michael Scarn, well that's an interesting story. ",{"act":"headlines of Michael Scarn's success are shown as well as an article reporting the death of Michael's wife, Catherine Zeta Scarn"}," He was once the best secret agent in the business. That was years ago. Where is he now? Well, that's also an interesting story."]}
 {"who":"samuel","say":[{"act":"Dwight Schrute dressed as a butler. Speaks in slow, deep voice"}," Master Scarn."]}
 {"scene":9}
-{"who":"dwight","say":["I play Samuel, Michael Scarn's robot butler. I wanted Samuel's voice- ",{"act":"robot impression"}," to be like this! ",{"act":"normally"}," But Michael thought that Samuel should be a very advance android, almost indistinguishable from a real person."]}
+{"who":"dwight","mode":"talking-head","say":["I play Samuel, Michael Scarn's robot butler. I wanted Samuel's voice- ",{"act":"robot impression"}," to be like this! ",{"act":"normally"}," But Michael thought that Samuel should be a very advance android, almost indistinguishable from a real person."]}
 {"scene":10}
-{"who":"michael","say":"Dwight does not play a robot."}
+{"who":"michael","mode":"talking-head","say":"Dwight does not play a robot."}
 {"scene":11}
 {"who":"samuel","say":[{"act":"crashes cymbals by Michael's ear"}]}
 {"who":"michael","say":[{"act":"lying on bed with a bottle of alcohol"}," I'm up."]}
@@ -41,7 +44,7 @@
 {"scene":12}
 {"who":"president","say":[{"act":"Darryl, sitting at a desk in the Oval Office"}," Scarn, you're right on time. ",{"act":"cheering from the office"}]}
 {"scene":13}
-{"who":"darryl","say":"I gave up a lot of weekends because I thought it'd be good for my daughter to see a black man as president. Even in a silly home movie. What a stupid waste of time."}
+{"who":"darryl","mode":"talking-head","say":"I gave up a lot of weekends because I thought it'd be good for my daughter to see a black man as president. Even in a silly home movie. What a stupid waste of time."}
 {"scene":14}
 {"who":"president","say":"It's your old enemy, Goldenface. He's after the NHL All Star Game. He's hidden a bomb somewhere in the stadium. Scarn, this one is personal for me. I own the stadium. I can't see it blown up. It's my retirement plan."}
 {"who":"samuel","say":"We have to search the stadium."}
@@ -53,7 +56,7 @@
 {"who":"kevin","say":[{"act":"as a hostage"}," Don't you guys get it? Nobody's coming for us."]}
 {"who":"goldenface","say":[{"act":"Jim, with his face painted with metallic gold paint"}," Oh someone's coming alright, the only man who would care. ",{"act":"Goldenface turns in his chair, holding a golden gun"}," Michael Scarn. See I'm gonna lure him here, then I kill everybody, then... I'm gonna dig up Scarn's dead wife, and I'm gonna hump her real good. ",{"act":"malicious, deep laughter"}]}
 {"scene":17}
-{"who":"jim","say":"I did not love the dialogue. Or the character.  I took the role to impress a receptionist who will remain nameless."}
+{"who":"jim","mode":"talking-head","say":"I did not love the dialogue. Or the character. I took the role to impress a receptionist who will remain nameless."}
 {"scene":18}
 {"who":"narrator","say":[{"act":"scene shows Michael Scarn driving through the rain"}," Well, the All Star Game was three days away, so naturally it was all sold out. The only way Scarn was getting in was in a uniform. Just one problem with that, Scarn didn't know a hockey stick from a Slim Jim. So he went to meet with the famed trainer... ",{"act":"Michael stops the car and gets out"}," Cherokee Jack."]}
 {"scene":19}
@@ -85,13 +88,13 @@
 {"who":"michael","say":["Not who, what. The Funky Cat is the hippest Jazz Club in town. ",{"act":"stands up with his cup of tea and walks by Samuel, pouring his tea all over him"}]}
 {"who":"samuel","say":["Oh-",{"act":"starts to freak out, but the scene is crudely cut short"}]}
 {"scene":24}
-{"who":"dwight","say":"He cut the part where my circuit board malfunctioned! What was the point of spilling the drink on me?"}
+{"who":"dwight","mode":"talking-head","say":"He cut the part where my circuit board malfunctioned! What was the point of spilling the drink on me?"}
 {"scene":25}
 {"who":"jan","say":[{"act":"acting as a jazz singer at the Funky Cat, singing"}," They call me Jasmine Winsong."]}
 {"scene":26}
 {"who":"michael","say":[{"act":"walking into the Funky Cat"}," Bingo."]}
 {"scene":27}
-{"who":"jan","say":["He finished his movie? ",{"act":"frantically trying to open her car door, as if trying to get away from the camera crew"}," No kidding. Wow, that's great. Yeah that's good for him."]}
+{"who":"jan","mode":"talking-head","say":["He finished his movie? ",{"act":"frantically trying to open her car door, as if trying to get away from the camera crew"}," No kidding. Wow, that's great. Yeah that's good for him."]}
 {"scene":28}
 {"who":"jan","say":[{"act":"singing gibberish while laying on the piano on stage"}]}
 {"who":"michael","say":[{"act":"pulls out a recording device from his pocket and clicks it on"}]}
@@ -101,7 +104,7 @@
 {"who":"pam","say":"You have to let us go Goldenface! We have families!"}
 {"who":"goldenface","say":["Ha! This is gonna show them ",{"act":"cocks his golden gun"}," that I mean business. See ya! ",{"act":"points gun to Toby the hostage's head, shoots and Toby's fake head explodes, the shot is shown repeatedly"}]}
 {"scene":30}
-{"who":"michael","say":"By far and away, the most expensive shot in the movie. But, it was integral to the story."}
+{"who":"michael","mode":"talking-head","say":"By far and away, the most expensive shot in the movie. But, it was integral to the story."}
 {"scene":31}
 {"who":"samuel","say":["Ha! ",{"act":"kicking open the gate in the stadium where the hostages and Goldenface are"}]}
 {"who":"kevin","say":"Michael Scarn!"}
@@ -123,13 +126,13 @@
 {"who":"goldenface","say":[{"act":"dodges the puck and shoots at Michael"}]}
 {"who":"samuel","say":["Noooo! ",{"act":"jumps in front of Michael to receive the bullet"}]}
 {"scene":32}
-{"who":"michael","say":"That was not scripted."}
+{"who":"michael","mode":"talking-head","say":"That was not scripted."}
 {"scene":33}
 {"who":"goldenface","say":[{"act":"re-cocks gun and shoots at Michael, who looks shocked and scared"}]}
 {"scene":34}
 {"who":"michael","say":"More Tylenol."}
 {"who":"helene","say":[{"act":"as a busty nurse"}," You've already had four."]}
-{"who":"pam","say":["Looking at her mother on screen, horrified] Oh God... ",{"act":"looks at Michael"}," So good."]}
+{"who":"pam","say":[{"act":"Looking at her mother on screen, horrified"}," Oh God... ",{"act":"looks at Michael"}," So good."]}
 {"who":"helene","say":"You're lucky to be alive."}
 {"who":"michael","say":"It'll take a lot more than a bullet to the brain, lungs, heart, back, and balls to kill Michael Scarn."}
 {"who":"helene","say":["Let's just make sure that everything's... Working properly... ",{"act":"leans in closer to Michael and the heart rate monitor, which was beating steadily, now beats very quickly"}]}
@@ -146,14 +149,14 @@
 {"who":"narrator","say":"It wasn't easy for Scarn to admit that he had lost his self-confidence. And he hadn't of course, He just wasn't using it right now."}
 {"scene":38}
 {"who":"michael","say":[{"act":"in a bar"}," Beer me Billy."]}
-{"who":"billy","say":[{"act":"Andy as a bar tender with  a Brooklyn accent"}," You don't looks so good, what's got ya down?"]}
+{"who":"billy","say":[{"act":"Andy as a bar tender with a Brooklyn accent"}," You don't looks so good, what's got ya down?"]}
 {"who":"michael","say":"I got problems Billy. Big problems..."}
 {"who":"billy","say":"You got problems?! My TV don't work! I pay thirty bucks a month for the damn satellite what's-a-whosit, I can't even get the damn game! Now you tell me, what's worse than that?"}
 {"who":"michael","say":[{"act":"laughs to himself"}," Don't ever change Billy. Goldenface is going to blow up the NHL All Star Game tomorrow."]}
 {"who":"billy","say":["I see what you mean about problems. I know what'll cheer you up. That table of bachelorettes over there bought you this drink. ",{"act":"a table with Meredith, Phyllis, Karen, and Angela all say hey to Michael"}]}
 {"who":"karen","say":["Ever banged an entire bachelorette party, baby? ",{"act":"winks"}]}
 {"scene":39}
-{"who":"karen","say":"Why are you singling my line out, like, a million years later?"}
+{"who":"karen","mode":"talking-head","say":"Why are you singling my line out, like, a million years later?"}
 {"scene":40}
 {"who":"michael","say":"I'm too depressed to save the big game Billy."}
 {"who":"billy","say":["I'm gonna cheer you up, the only ways I know hows. ",{"act":"to a small boy in overalls"}," Hey kid! Hit G-9 on the Jukebox!"]}
@@ -196,16 +199,16 @@
 {"who":"michael","say":"Yeah, you're a real pain in the ass. And I'm gonna go watch the movie with people who think it's great! And I'm sorry I called you a pain in the ass, I'm angry, and I love you."}
 {"who":"holly","say":"I love you too."}
 {"scene":44}
-{"who":"michael","say":"I am a huge Woody Allen fan. Although I've only seen Antz, but I'll tell you something. What I respect about that man, is that when he was going through all that stuff that came out in the press, about how Antz was just a rip-off of A Bug's Life, he stayed true to his films.  Or at least the film that I saw which again was Antz. The thing is... I thought Bug's Life was better, much better. Than Ants. The point is, don't listen to your critics, listen to your fans."}
+{"who":"michael","mode":"talking-head","say":"I am a huge Woody Allen fan. Although I've only seen Antz, but I'll tell you something. What I respect about that man, is that when he was going through all that stuff that came out in the press, about how Antz was just a rip-off of A Bug's Life, he stayed true to his films. Or at least the film that I saw which again was Antz. The thing is... I thought Bug's Life was better, much better. Than Ants. The point is, don't listen to your critics, listen to your fans."}
 {"scene":45}
-{"who":"michael","say":"Who likes Threat Level:"}
+{"who":"michael","say":["Who likes Threat Level: Midnight? ",{"act":"applause from the office"}," Okay then who wants to watch the rest?! ",{"act":"everyone yells approval"}]}
 {"scene":46}
 {"who":"samuel","say":"Michael! You have to get to that puck before halftime! Or the whole stadium will explode!"}
 {"who":"michael","say":"I know, it's a good thing my trainer and mentor is here to cheer me on!"}
 {"who":"samuel","say":"Cherokee Jack? Michael he died."}
 {"who":"michael","manner":"crying","say":["This one's for you Cherokee Jack. ",{"act":"Michael skates into the rink of an already in-play match"}]}
 {"scene":47}
-{"who":"michael","say":"We filmed this during an actual Scranton High School Hockey Game, trying to qualify for states."}
+{"who":"michael","mode":"talking-head","say":"We filmed this during an actual Scranton High School Hockey Game, trying to qualify for states."}
 {"scene":48}
 {"who":"jim","say":[{"act":"he office shushes Michael to hear the movie better"}," That's fine, it's great!"]}
 {"who":"michael","say":["No, no! Actually it's really screwed up because they ",{"act":"chuckles"},", they were trying to qualify, they were disqualified, they had to forfeit the game. Undefeated season. That's why there were so many people there. ",{"act":"Michael stands up, clearly realizing that his movie is not as great as he thought"}]}
@@ -236,10 +239,10 @@
 {"scene":58}
 {"who":"michael","say":[{"act":"in Scarn manor"}," Some breakfast for me ",{"act":"shows a plate of bacon and eggs"}," and some breakfast for you. ",{"act":"pulls out an oil can and oils Samuel's circuit board on his back"}]}
 {"scene":59}
-{"who":"michael","say":"Oh yeah, I guess I did let him be a robot."}
+{"who":"michael","mode":"talking-head","say":"Oh yeah, I guess I did let him be a robot."}
 {"scene":60}
 {"who":"michael","say":[{"act":"phone rings"}," I'll get it! Man I love being retired! Scarn here!"]}
-{"who":"president","manner":"on phone","say":"Michael, it's the president."}
+{"who":"president","manner":"on the phone","say":"Michael, it's the president."}
 {"who":"michael","say":"Hello sir."}
 {"who":"president","say":"I need you for another mission."}
 {"who":"michael","say":["Ugh... ",{"act":"after a little thought"}," I'm in."]}

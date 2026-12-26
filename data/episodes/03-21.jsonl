@@ -32,7 +32,7 @@
 {"who":"angela","say":"Phyllis. You're a married woman."}
 {"who":"creed","say":"The guy was just hanging brain. I mean, what's all the fuss?"}
 {"scene":3}
-{"who":"creed","say":"If that's flashing, then lock me up."}
+{"who":"creed","mode":"talking-head","say":"If that's flashing, then lock me up."}
 {"scene":4}
 {"who":"pam","manner":"whispering","say":"It's just, like, so creepy."}
 {"who":"ryan","manner":"whispering","say":["Yeah. ",{"act":"Pam and Ryan whispering"}]}
@@ -53,13 +53,13 @@
 {"who":"toby","say":"What's going on?"}
 {"who":"michael","say":["Oh, Phyllis got flashed. It's, uh... ",{"act":"laughs"}]}
 {"who":"toby","say":"I don't think laughing about it is an appropriate response."}
-{"who":"michael","say":"Oh, come on.  We are laughing at Phyllis, but she's not even here, so no harm, no foul."}
+{"who":"michael","say":"Oh, come on. We are laughing at Phyllis, but she's not even here, so no harm, no foul."}
 {"who":"toby","say":"I don't think the women in this office -"}
 {"who":"michael","say":"Incidentally, where were you during all of this? Maybe you're the flasher."}
 {"who":"toby","say":"I was at a parent-teacher conference."}
 {"who":"michael","say":["Uh-huh. Prove it. Let's see your penis. ",{"act":"everyone is shocked"}," ",{"act":"exhales"},"I... you know, as that was coming out of my mouth, I knew that it was wrong."]}
 {"scene":5}
-{"who":"michael","say":"In all the excitement, I forgot that my primary goal is to keep people safe. Women can't have fun if they don't feel safe. For example, Jan and I have a safe word in case things go too far. Foliage. And if one of us says that word, the other one has to stop. Although last time... she pretended she didn't hear me."}
+{"who":"michael","mode":"talking-head","say":"In all the excitement, I forgot that my primary goal is to keep people safe. Women can't have fun if they don't feel safe. For example, Jan and I have a safe word in case things go too far. Foliage. And if one of us says that word, the other one has to stop. Although last time... she pretended she didn't hear me."}
 {"scene":6}
 {"who":"jan","manner":"on speakerphone","say":"Michael, ..."}
 {"who":"michael","say":"Huh?"}
@@ -72,7 +72,7 @@
 {"who":"jan","say":"You know whatever. Just let my assistant know if you're coming over so he can get more vodka, OK? Hunter, are you on?"}
 {"who":"hunter","manner":"on speakerphone","say":"You got it, Jan."}
 {"scene":7}
-{"who":"dwight","say":"Employees of this office are very small and delicate. Deserve  protection from local pervs. Better 1,000 innocent men are locked up than one guilty man roam free."}
+{"who":"dwight","mode":"talking-head","say":"Employees of this office are very small and delicate. Deserve protection from local pervs. Better 1,000 innocent men are locked up than one guilty man roam free."}
 {"scene":8}
 {"who":"michael","say":[{"act":"exhales"}," I am sick over this thing. Those people out there are clearly afraid. And that can't happen. Not in my house."]}
 {"who":"dwight","say":"Agreed. Let me show you what I've been working on."}
@@ -85,11 +85,11 @@
 {"who":"michael","say":"Attention, everybody. Dwight has something he would like to say."}
 {"who":"dwight","say":"Due to a recent incident involving Phyllis, a man, a map, and his penis - I think you know what I'm referring to - Michael has authorized me to form an emergency anti-flashing task force."}
 {"who":"jim","say":[{"act":"raises hand"}," Question. Won't that interfere with your other task forces?"]}
-{"who":"dwight","say":["Answer: No, because this is being given priority one. This is a petition for the business park to upgrade their security cameras as well as install two floodlights in the parking lot. And I know... I know what you're thinking. ",{"act":"Pam nods"}," Won't that just shed more light on the penises? But that is a risk we have to take. Pam. You can draw, kind of. Why don't you work with  Phallus on drawing a picture of the exposer that I can post around the community?"]}
+{"who":"dwight","say":["Answer: No, because this is being given priority one. This is a petition for the business park to upgrade their security cameras as well as install two floodlights in the parking lot. And I know... I know what you're thinking. ",{"act":"Pam nods"}," Won't that just shed more light on the penises? But that is a risk we have to take. Pam. You can draw, kind of. Why don't you work with Phallus on drawing a picture of the exposer that I can post around the community?"]}
 {"who":"pam","say":"Phallus?"}
 {"who":"dwight","say":"Phyllis, sorry. I've got penises on the brain. Back to work, everybody."}
 {"scene":10}
-{"who":"pam","say":["I don't often miss Roy. But I can tell you one thing. I wish someone had flashed me when I was with Roy. Because that would have been the ass-kicking of the year. ",{"act":"small laugh"}," Especially if it had been Jim. He would not have wanted me to have seen Jim's... Whoo, I am... I am saying a lot of things."]}
+{"who":"pam","mode":"talking-head","say":["I don't often miss Roy. But I can tell you one thing. I wish someone had flashed me when I was with Roy. Because that would have been the ass-kicking of the year. ",{"act":"small laugh"}," Especially if it had been Jim. He would not have wanted me to have seen Jim's... Whoo, I am... I am saying a lot of things."]}
 {"scene":11}
 {"who":"phyllis","say":"I didn't really get a good look."}
 {"who":"pam","say":"That's OK. I don't feel like answering phones."}
@@ -135,16 +135,16 @@
 {"who":"michael","say":"I have to know whether you're serious or not."}
 {"who":"dwight","say":"I wish I could menstruate."}
 {"scene":13}
-{"who":"dwight","say":"If I could menstruate, I wouldn't have to deal with idiotic calendars anymore. I'd just be able to count down from my previous cycle. Plus, I'd be more in tune with the moon and the tides."}
+{"who":"dwight","mode":"talking-head","say":"If I could menstruate, I wouldn't have to deal with idiotic calendars anymore. I'd just be able to count down from my previous cycle. Plus, I'd be more in tune with the moon and the tides."}
 {"scene":14}
 {"who":"karen","say":"Can we just get back to work?"}
 {"who":"michael","say":"Ye - OK, yes."}
 {"who":"angela","say":"This is not work talk."}
 {"who":"michael","say":["You're right. You're right, you're right. And you know why? It's because of where we are. This is a masculine environment. We need to find a place where you feel comfortable. You know where we're gonna go? The Steamtown Mall. ",{"act":"Kelly gasps"}]}
 {"scene":15}
-{"who":"karen","say":"Frankly, it's kind of insulting. But I have a bunch of stuff I need to return in my car. So... I could do that."}
+{"who":"karen","mode":"talking-head","say":"Frankly, it's kind of insulting. But I have a bunch of stuff I need to return in my car. So... I could do that."}
 {"scene":16}
-{"who":"angela","say":"Malls are just awful and humiliating. They're just store after store of these horrible salespeople making a big fuss out of an adult shopping in a junior's section. There are petite adults who are sort of... smaller who need to wear... maybe a kids' size 10."}
+{"who":"angela","mode":"talking-head","say":"Malls are just awful and humiliating. They're just store after store of these horrible salespeople making a big fuss out of an adult shopping in a junior's section. There are petite adults who are sort of... smaller who need to wear... maybe a kids' size 10."}
 {"scene":17}
 {"who":"michael","say":["OK, let's go, ladies of Dunder-Mifflin. Hey, we should have a calendar printed up. Pam, put that in my good idea folder. ",{"act":"Pam nods"}," Let's go!"]}
 {"who":"dwight","say":"Have you finished with the sketch?"}
@@ -153,7 +153,7 @@
 {"who":"pam","say":"Uh, Phyllis got a good look."}
 {"who":"dwight","say":"Hmm."}
 {"scene":18}
-{"who":"dwight","say":[{"act":"Pam's sketch looks like Dwight with a mustache, but without his glasses"}," I plan on plastering this pervert's face everywhere. You can run, but you cannot hide."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"Pam's sketch looks like Dwight with a mustache, but without his glasses"}," I plan on plastering this pervert's face everywhere. You can run, but you cannot hide."]}
 {"scene":19}
 {"who":"pam","say":[{"act":"tires screeching"}," Oh."]}
 {"who":"angela","say":"Meredith, slow down! We're not gonna get there any faster if we're dead."}
@@ -182,7 +182,7 @@
 {"who":"meredith","say":"It's a little too tight. I'm gonna find another spot."}
 {"who":"michael","say":["Many women are competent drivers. ",{"act":"scraping"}," OK. Come on."]}
 {"scene":23}
-{"who":"dwight","say":[{"act":"marks Scranton  with a red pushpin on a map of Pennsylvania and exhales"}," This is what we know."]}
+{"who":"dwight","say":[{"act":"marks Scranton with a red pushpin on a map of Pennsylvania and exhales"}," This is what we know."]}
 {"scene":24}
 {"who":"jim","say":[{"act":"in women's bathroom"}," Well, I stand corrected. This is pretty cool."]}
 {"who":"kevin","say":"Yes."}
@@ -211,7 +211,7 @@
 {"who":"michael","say":"I just... I feel uncomfortable wearing the dress."}
 {"who":"angela","say":"OK. I'm gonna be at the doll store."}
 {"scene":26}
-{"who":"angela","say":"Sometimes, the clothes at GapKids are just too flashy. So I'm forced to go to the American Girl store and order clothes for large colonial dolls."}
+{"who":"angela","mode":"talking-head","say":"Sometimes, the clothes at GapKids are just too flashy. So I'm forced to go to the American Girl store and order clothes for large colonial dolls."}
 {"scene":27}
 {"who":"pam","say":"Michael, you shouldn't do anything that you're uncomfortable with."}
 {"who":"michael","say":"Jan says anything that doesn't scare us is not worth doing. I don't know. Maybe we're different people. I like cuddling and spooning and she likes videotaping us during sex."}
@@ -228,13 +228,26 @@
 {"who":"michael","say":"OK. Jan is smart. Uh, successful. Good clothes. Hot. Perfect skin. Nice butt."}
 {"who":"phyllis","say":"She does have very nice clothes."}
 {"who":"karen","say":"OK, OK. Um, cons."}
-{"who":"michael","say":"Cons. Wears too much makeup. Breasts:"}
+{"who":"michael","say":"Cons. Wears too much makeup. Breasts: not anything to write home about. Insecure about body. I'm unhappy when I'm with her. Flat-chested."}
+{"who":"pam","say":"What was the last one?"}
+{"who":"michael","say":"She's totally flat. Shrunken chesticles."}
+{"who":"phyllis","say":"No, the one before that."}
+{"who":"michael","say":"I'm unhappy when I'm with her."}
+{"who":"pam","say":"Michael... you shouldn't be with someone who doesn't make you happy."}
+{"who":"michael","say":"I'm happy sometimes. Um... when we scrapbook or right towards the end of having sex."}
+{"who":"karen","say":"Look, most relationships have their rough patches. You just have to push through it sometimes."}
+{"who":"michael","say":"Yeah, that's smart."}
+{"who":"pam","say":"Maybe. But it sounds like you're just wrong for each other."}
+{"who":"michael","say":"That sounds good too. I don't know who's right. I just don't - I don't know. I don't know."}
+{"who":"phyllis","say":"I bet you know. Don't think, just answer. What do you want to do about Jan?"}
+{"who":"michael","say":"I wanna break up with Jan. Wow. I wanna break up with Jan."}
+{"who":"phyllis","say":"My mom taught me that."}
 {"scene":29}
 {"who":"michael","say":"Wow, I cannot believe this yogurt has no calories."}
 {"who":"pam","say":"No one said it has no calories."}
 {"who":"michael","say":["Oh, hey, guys. I want to do something nice for you, because you did something so nice for me earlier. I want you to go in there. I want you to buy one item on me as a thank-you. ",{"act":"Kelly sprints inside Victoria's Secret"}," Come on. Get in here."]}
 {"scene":30}
-{"who":"michael","say":"Let's face it, most guys are from the Dark Ages. They're caveman. And they like a woman to be showing her cleavage and to be wearing 8-inch heels, and to be wearing, um, see-through underpants. But... for me, a woman looks best when she is just absolutely naked."}
+{"who":"michael","mode":"talking-head","say":"Let's face it, most guys are from the Dark Ages. They're caveman. And they like a woman to be showing her cleavage and to be wearing 8-inch heels, and to be wearing, um, see-through underpants. But... for me, a woman looks best when she is just absolutely naked."}
 {"scene":31}
 {"who":"kevin","say":[{"act":"in women's bathroom"}," This is so great, huh? We should do this much more often."]}
 {"who":"toby","say":"I-I think we hang out an appropriate amount of time."}
@@ -243,16 +256,16 @@
 {"who":"creed","say":["I pay for that privilege. ",{"act":"goes into stall"}]}
 {"who":"kevin","say":[{"act":"all get up to leave"}," OK."]}
 {"scene":32}
-{"who":"creed","say":[{"act":"wearing headphones and speaking loudly"}," I'm a pretty normal guy. I do one weird thing. I like to go in the women's room for number two. I've been caught several times and I have paid dearly."]}
+{"who":"creed","mode":"talking-head","say":[{"act":"wearing headphones and speaking loudly"}," I'm a pretty normal guy. I do one weird thing. I like to go in the women's room for number two. I've been caught several times and I have paid dearly."]}
 {"scene":33}
 {"who":"michael","say":"Mm. You don't want anything? My treat. Some panties or... pick a thong or... G-string. T-back. Get a nice bra. Padded bra. See-through, push-up, lace? Thigh-high? Bustier? Any - it just - you know what, I would love to buy you a fresh set of underwear."}
 {"who":"karen","say":"Phyllis. What do you think? Too much?"}
 {"who":"phyllis","say":["Jim's gonna love it. ",{"act":"Karen giggles"}]}
 {"scene":34}
-{"who":"pam","say":"I'm kind of in-between boyfriends right now. So I don't need anything sexy. But I do need some new hand towels. I figure I can cut up this robe."}
+{"who":"pam","mode":"talking-head","say":"I'm kind of in-between boyfriends right now. So I don't need anything sexy. But I do need some new hand towels. I figure I can cut up this robe."}
 {"scene":35}
 {"who":"angela","say":[{"act":"in the car"}," Slower. Slower. Meredith. ",{"act":"Michael's cell phone ringing My Humps"}," Slow it up."]}
-{"who":"michael","say":["Oh. Oh, no. ",{"act":"inhales sharply"},"  It's Jan. What do I do?"]}
+{"who":"michael","say":["Oh. Oh, no. ",{"act":"inhales sharply"}," It's Jan. What do I do?"]}
 {"who":"karen","say":"Answer it."}
 {"who":"pam","say":"Don't answer it."}
 {"who":"michael","say":"OK, it stopped."}
@@ -270,7 +283,7 @@
 {"who":"pam","say":"I don't think we really need that, Michael."}
 {"who":"michael","say":"Uh... you know what? I'm going to... you take care of that. I'm gonna do traffic... detail."}
 {"scene":38}
-{"who":"pam","say":["You know, I changed a tire today. All by myself. This bathrobe's already coming in handy. ",{"act":"Meredith honking"}," Coming!"]}
+{"who":"pam","mode":"talking-head","say":["You know, I changed a tire today. All by myself. This bathrobe's already coming in handy. ",{"act":"Meredith honking"}," Coming!"]}
 {"scene":39}
 {"who":"andy","say":"Think we'll find him?"}
 {"who":"dwight","say":"Yeah, I do. 'Cause justice never rests."}
@@ -285,7 +298,7 @@
 {"who":"pam","say":"Good luck, Michael."}
 {"who":"michael","say":["You know what? I need my girls with me. Pam, Karen, even Phyllis. Come on. Let's do this. Let's do it. ",{"act":"sighs"}]}
 {"who":"karen","say":"OK, remember, be strong."}
-{"who":"michael","say":"I love you guys.  Now I'm getting her voicemail."}
+{"who":"michael","say":"I love you guys. Now I'm getting her voicemail."}
 {"who":"pam","say":"Don't leave a -"}
 {"who":"michael","say":[{"act":"leaving a message"}," Hey, Jan. It's me, Michael. I'm just calling to say that I think we need a little break, permanently. And, uh, I know everybody says this, but I-I wanna remain friends. Or at least business associates who get along. Oh, just so you know, it's not me, it's you. ",{"act":"Jan walks in"}," OK, buddy. Somebody just walked in. I have to go. Um, so I'll talk to you later."]}
 {"who":"jan","say":["Michael... ",{"act":"clears throat"}," I was, um... I was really unhappy with our conversation earlier. And I... I just - I couldn't stop thinking about it. So I decided that I would drive down here and apologize to you in person. So... ",{"act":"takes Michael's hand"}," I'm sorry."]}
@@ -300,7 +313,7 @@
 {"who":"michael","say":["Maybe some Italian. ",{"act":"voice on phone"}," \"... to remain friends. Or at least business associates -\" ",{"act":"Jan takes the phone away from her ear"}," Chinese? ",{"act":"voice on phone"}," \"who get along. Oh, just so you know, it's not me, it's you. OK, buddy.\""]}
 {"who":"jan","say":["Oh. ",{"act":"door closes"}]}
 {"scene":41}
-{"who":"michael","say":[{"act":"sighs"}," Any man who says he totally understands women is a fool. Because they are un-understandable. There's a wishing fountain at the mall. And I threw a coin in for every woman in the world and made a wish. I wished for Jan to get over me. I wished for Phyllis, a plasma TV. I wished for Pam to gain courage. I wished for Angela, a heart, and for Kelly, a brain. \"Michael, how can you appreciate women so much but also dump one of them?\" You mean, how can I be so illogical and flighty and unpredictable and emotional? Well, maybe I learned something from women after all."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"sighs"}," Any man who says he totally understands women is a fool. Because they are un-understandable. There's a wishing fountain at the mall. And I threw a coin in for every woman in the world and made a wish. I wished for Jan to get over me. I wished for Phyllis, a plasma TV. I wished for Pam to gain courage. I wished for Angela, a heart, and for Kelly, a brain. \"Michael, how can you appreciate women so much but also dump one of them?\" You mean, how can I be so illogical and flighty and unpredictable and emotional? Well, maybe I learned something from women after all."]}
 {"scene":42}
 {"who":"dwight","say":[{"act":"phone rings"}," Dunder-Mifflin paper/sex predator hotline, this is Dwight Schrute."]}
 {"who":"jim","say":"Hey, Dwight. It's Jim."}
@@ -313,7 +326,7 @@
 {"who":"dwight","say":"Where?"}
 {"who":"jim","say":"In the women's bathroom, above the sink."}
 {"who":"dwight","say":[{"act":"hangs up and runs to the women's bathroom"}," Anti-flashing task force! Above the sink. Above the sink. Hmm. ",{"act":"sees himself in the mirror with two black marks on the mirror making a mustache, removes his glasses and figures it out"}," PAM!"]}
-{"scene":43}
+{"scene":43,"deleted":1}
 {"who":"jan","say":"So how are you liking the Wall Street Journal subscription?"}
 {"who":"michael","say":"Love it."}
 {"who":"jan","say":"Are you reading it everyday, like we decided you would?"}
@@ -321,50 +334,50 @@
 {"who":"jan","say":"Good, good, it's the best business reporting isn't it?"}
 {"who":"michael","say":"Uh, yeah, it's okay. Its just, I don't think the cartoons are very funny."}
 {"who":"jan","say":"Wait, wait, what cartoons?"}
-{"who":"michael","say":"The a cartoon that goes with each article.  This one says Mel Karmazin?  I don't, I don't know. I guess I get it."}
+{"who":"michael","say":"The a cartoon that goes with each article. This one says Mel Karmazin? I don't, I don't know. I guess I get it."}
 {"who":"jan","say":[{"act":"Sigh"}]}
 {"who":"michael","say":"We should really start recycling."}
 {"who":"jan","say":"Right uh, Michael."}
-{"scene":44}
+{"scene":44,"deleted":2}
 {"who":"kelly","say":"Hey, what's going on?"}
 {"who":"stanley","say":"Phyllis got flashed in the parking lot."}
 {"who":"kelly","say":[{"act":"Screams"}]}
 {"who":"stanley","say":"Okay, you need to stop that right now."}
-{"who":"bob","say":"Phyllis, you okay? You sure?"}
-{"scene":45}
+{"who":"bob-vance","say":"Phyllis, you okay? You sure?"}
+{"scene":45,"deleted":3}
 {"who":"andy","say":"Hey good lookin', what ya got cookin'?"}
-{"who":"dwight","say":"I got nothing cooking, it's cooked.  It's borscht and its served cold."}
+{"who":"dwight","say":"I got nothing cooking, it's cooked. It's borscht and its served cold."}
 {"who":"andy","say":"Hey listen, I'm sure everyone's already told you but, your presentation out there, was pretty inspiring stuff. Must be nice being a woman around here, knowing they have a protector in you."}
-{"who":"dwight","say":"If you are trying to kiss my ass, I would not suggest it.  Believe me, you do not want to kiss this ass."}
-{"scene":46}
-{"who":"andy","say":"Borscht, according to Dwight it's best served cold.  You know what else is best served cold?  Yeah, gazpacho.  You see what I'm doing?  I am establishing a mutual love of cold soups.  This is the first step in my plan to win Dwight's trust."}
-{"scene":47}
+{"who":"dwight","say":"If you are trying to kiss my ass, I would not suggest it. Believe me, you do not want to kiss this ass."}
+{"scene":46,"deleted":3}
+{"who":"andy","mode":"talking-head","say":"Borscht, according to Dwight it's best served cold. You know what else is best served cold? Yeah, gazpacho. You see what I'm doing? I am establishing a mutual love of cold soups. This is the first step in my plan to win Dwight's trust."}
+{"scene":47,"deleted":3}
 {"who":"andy","say":"I should make you my vichyssoise."}
 {"who":"dwight","say":"I will never be your vichyssoise."}
-{"scene":48}
+{"scene":48,"deleted":4}
 {"who":"michael","say":"Orgasms, why can women have them? Yep?"}
 {"who":"jim","say":"No. I'm not a lawyer, but I don't think this is the place to do this."}
-{"scene":49}
-{"who":"michael","say":"Sometimes I imagine what it would be like to be a woman.  I have a full-length mirror in my bathroom, and before I get dressed I will tuck myself between my legs just to see.  And, um, it's uncomfortable.  So maybe I do understand."}
-{"scene":50}
-{"who":"kelly","manner":"sings","say":"We're going to the mall.  Bye Ryan, bye."}
-{"scene":51}
-{"who":"dwight","say":"Lets go, fall out, let's go.  Move, move, move, move, move."}
-{"scene":52}
-{"who":"michael","say":"I got shotgun.  Damn it."}
-{"scene":53}
-{"who":"andy","say":"Let me be clear.  There's only one thing that's important to me, and its not friendship.  Its dominance, and I think I know a thing or two about dominating.  Okay, I lived with a dominatrix for three years in Stamford.  Mistress Lila.  Taught me more than any college professor I ever had, while attending Cornell, which is where I went to school."}
-{"scene":54}
+{"scene":49,"deleted":4}
+{"who":"michael","mode":"talking-head","say":"Sometimes I imagine what it would be like to be a woman. I have a full-length mirror in my bathroom, and before I get dressed I will tuck myself between my legs just to see. And, um, it's uncomfortable. So maybe I do understand."}
+{"scene":50,"deleted":5}
+{"who":"kelly","manner":"singing","say":"We're going to the mall. Bye Ryan, bye."}
+{"scene":51,"deleted":6}
+{"who":"dwight","say":"Lets go, fall out, let's go. Move, move, move, move, move."}
+{"scene":52,"deleted":6}
+{"who":"michael","say":"I got shotgun. Damn it."}
+{"scene":53,"deleted":7}
+{"who":"andy","mode":"talking-head","say":"Let me be clear. There's only one thing that's important to me, and its not friendship. Its dominance, and I think I know a thing or two about dominating. Okay, I lived with a dominatrix for three years in Stamford. Mistress Lila. Taught me more than any college professor I ever had, while attending Cornell, which is where I went to school."}
+{"scene":54,"deleted":8}
 {"who":"michael","say":"Look at that! Come on! Free underwear!"}
-{"scene":55}
-{"who":"pam","say":"It is totally inappropriate, but on the other hand..."}
-{"scene":56}
-{"who":"michael","say":"Hey, Pam, how bout something like that for you.  Could sort of cover up any imperfections in the mid section.  Just show off the twins a little bit."}
-{"scene":57}
+{"scene":55,"deleted":8}
+{"who":"pam","mode":"talking-head","say":"It is totally inappropriate, but on the other hand..."}
+{"scene":56,"deleted":8}
+{"who":"michael","say":"Hey, Pam, how bout something like that for you. Could sort of cover up any imperfections in the mid section. Just show off the twins a little bit."}
+{"scene":57,"deleted":9}
 {"who":"jim","say":"That's pretty cool."}
-{"scene":58}
-{"who":"andy","say":"You can make people believe anything.  Today I made Dwight believe I like cold soups.  Why?  I don't know.  I don't have to know.  That's what makes me so dangerous."}
-{"scene":59}
+{"scene":58,"deleted":10}
+{"who":"andy","mode":"talking-head","say":"You can make people believe anything. Today I made Dwight believe I like cold soups. Why? I don't know. I don't have to know. That's what makes me so dangerous."}
+{"scene":59,"deleted":11}
 {"who":"michael","say":"Idiot."}
-{"scene":60}
-{"who":"michael","say":"I learned a lot about women today.  And any man who says he totally understands women is a fool.  Because they are un-understandable.  Jan and I broke up. Why?  Because she didn't like one message I left on her voicemail?  But that is her peariagative.  I thought I understood women, but maybe, can't believe I'm gonna say this, maybe, women don't understand themselves."}
+{"scene":60,"deleted":12}
+{"who":"michael","mode":"talking-head","say":"I learned a lot about women today. And any man who says he totally understands women is a fool. Because they are un-understandable. Jan and I broke up. Why? Because she didn't like one message I left on her voicemail? But that is her peariagative. I thought I understood women, but maybe, can't believe I'm gonna say this, maybe, women don't understand themselves."}

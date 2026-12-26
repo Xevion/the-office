@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"toby","say":["This here is a radon test kit. ",{"act":"holding out tiny cylinder disc"}," Okay I will be putting 'em everywhere. And... please don't throw these out. ",{"act":"starts snapping towards Michael's face"}," This is a radon test kit. ",{"act":"continues snapping"}," Please don't throw these out. ",{"act":"Michael gives annoyed look"}," See them all over the office."]}
 {"scene":2}
-{"who":"michael","say":["Toby has been leaving radon kits everywhere, like he owns the place.  The first time I threw mine away, I thought it was an ant trap. ",{"act":"finds radon kit in between his blinds in his office"}," But I figured I'd rather live with ants than with his creepy little disc. ",{"act":"throws it away"}," The second time... I thought it was one of those, you know, those things you turn over and it moos. ",{"act":"finds another radon kit on top of his cabinet"}," Like a cow thing. But upon closer examination, it was another ant trap, so I threw it away. And the third time... I did it out of spite. ",{"act":"takes radon kit from the top of the blinds of his office window and slams it into the trash can"}]}
+{"who":"michael","mode":"talking-head","say":["Toby has been leaving radon kits everywhere, like he owns the place. The first time I threw mine away, I thought it was an ant trap. ",{"act":"finds radon kit in between his blinds in his office"}," But I figured I'd rather live with ants than with his creepy little disc. ",{"act":"throws it away"}," The second time... I thought it was one of those, you know, those things you turn over and it moos. ",{"act":"finds another radon kit on top of his cabinet"}," Like a cow thing. But upon closer examination, it was another ant trap, so I threw it away. And the third time... I did it out of spite. ",{"act":"takes radon kit from the top of the blinds of his office window and slams it into the trash can"}]}
 {"scene":3}
 {"who":"michael","say":"Pfffffttt."}
 {"who":"toby","say":"Come on, Michael. You're interrupting."}
@@ -26,7 +26,13 @@
 {"who":"jim","say":"Stanley, please, this is serious!"}
 {"who":"angela","say":"Is this the thing where they use an icicle so there's no evidence?"}
 {"who":"michael","say":"Yes, we stab Toby through the heart with an icicle."}
-{"who":"dwight","say":"Come on, the whole two bullet thing is a red herring. Here's how you do it:"}
+{"who":"dwight","say":["Come on, the whole two bullet thing is a red herring. Here's how you do it: You line them all up, you take one bullet, shoot them all through the throat at the same time. Watch this. ",{"act":"stands up and points to Phyllis"}," Phyllis, you're Hitler. Come up here. Toby, you're Toby. Andy, you're Bin Laden. Line up, throats together."]}
+{"who":"toby","say":"I don't wanna do this."}
+{"who":"michael","manner":"shouting","say":"Toby, just do it! God!"}
+{"who":"dwight","say":["Toby, come on. ",{"act":"Andy lines up to the right of Toby and Phyllis is on his left"}]}
+{"who":"dwight","say":["Ready, one bullet. And boom! ",{"act":"makes shooting noises and mimics a bullet with his fingers tapping Phyllis' throat, then Toby's, and finally Andy's"}]}
+{"who":"everyone","say":"Yeah, that works. That works!"}
+{"who":"michael","say":["Good work. ",{"act":"clapping"}]}
 {"scene":4}
 {"who":"pam","say":["What flavors did you get? ",{"act":"yawns"}]}
 {"who":"erin","say":"It's so exciting Pam. The Eagles are doing a theme of ice creams in honor of turning 60."}
@@ -100,12 +106,12 @@
 {"who":"michael","say":"That... exists?"}
 {"who":"pam","say":"Yes."}
 {"who":"michael","say":"Okay, well, I'll have to take a rain check, but thanks for the offer."}
-{"who":"pam","manner":"shouts","say":"Michael Scott, are you still seeing Donna?"}
+{"who":"pam","manner":"shouting","say":"Michael Scott, are you still seeing Donna?"}
 {"who":"michael","say":"Okay, Pam... she's not invisible so stop asking silly questions."}
 {"who":"phyllis","say":"Oh Michael."}
 {"who":"michael","say":"Since when is this an office where we delve into each other's personal lives?"}
 {"scene":12}
-{"who":"michael","say":"I like Donna. Is it wrong to keep seeing her? Depends on who you ask. I mean, if you ask her husband... or you took a random poll, yeah, it's wrong."}
+{"who":"michael","mode":"talking-head","say":"I like Donna. Is it wrong to keep seeing her? Depends on who you ask. I mean, if you ask her husband... or you took a random poll, yeah, it's wrong."}
 {"scene":13}
 {"who":"meredith","say":"That is something I would never do."}
 {"who":"michael","say":"Well, I think we all know what you're capable of Meredith."}
@@ -128,7 +134,7 @@
 {"who":"andy","say":"So you're just making a giant assumption. You don't even know the guy."}
 {"who":"michael","say":"You know what? You know what? I am declaring a moment of silence right now. Ten minutes of silence honoring Michael Jackson. just sit there and think about Michael jackson."}
 {"scene":16}
-{"who":"andy","say":"My name is Andy Bernard and I am a cuckold. For those of you unfamiliar with William Shakespeare, a cuckold is a man whose woman is cheating on him. I've lived the part. And let me tell you, I'd so much rather play the part on stage."}
+{"who":"andy","mode":"talking-head","say":"My name is Andy Bernard and I am a cuckold. For those of you unfamiliar with William Shakespeare, a cuckold is a man whose woman is cheating on him. I've lived the part. And let me tell you, I'd so much rather play the part on stage."}
 {"scene":17}
 {"who":"andy","say":"So... here's the thing about infidelity."}
 {"who":"michael","say":"Mm, no, when are you people going to stop casting the first stone? I am not in the wrong here. I am the good guy."}
@@ -191,7 +197,7 @@
 {"who":"lawyer","say":"So essentially, this comes down to damages. Now, there is some precedence for the range of $30,000."}
 {"who":"dwight","say":"What?"}
 {"scene":22}
-{"who":"dwight","say":"I don't have $30,000 lying around. I have it buried very deeply, and I don't want to dig past a certain someone to get it."}
+{"who":"dwight","mode":"talking-head","say":"I don't have $30,000 lying around. I have it buried very deeply, and I don't want to dig past a certain someone to get it."}
 {"scene":23}
 {"who":"andy","say":"Chase Dixon is up. Could be a big play."}
 {"who":"michael","say":"You have no idea what you're talking about."}
@@ -212,7 +218,7 @@
 {"who":"lawyer","say":"Look, I don't think that's actually legal."}
 {"who":"dwight","say":["Agreed. ",{"act":"shakes hands with Angela"}]}
 {"scene":25}
-{"who":"dwight","say":"Five times for $30,000? Not a bad stud fee. Better than most horses."}
+{"who":"dwight","mode":"talking-head","say":"Five times for $30,000? Not a bad stud fee. Better than most horses."}
 {"scene":26}
 {"who":"dwight","say":"But not in your bed. It's lumpy."}
 {"who":"angela","say":"Those lumps are cats, and those cats have names, and those names are Ember, Milky Way, Diane, and Lumpy."}
@@ -229,7 +235,7 @@
 {"who":"andy","say":"You guys are awesome! Best game I've ever seen in my life."}
 {"who":"shane","say":"Yeah, right. You must be rootin' for the other guys."}
 {"who":"andy","say":"Ha. The other guys can go die."}
-{"who":"michael","manner":"whispers","say":"Okay."}
+{"who":"michael","manner":"whispering","say":"Okay."}
 {"who":"andy","say":"Baseball! Go talk to him."}
 {"who":"michael","say":"No. God. You go talk to him."}
 {"scene":28}
@@ -298,7 +304,7 @@
 {"who":"michael","say":["I don't care. I have an appetite for life! ",{"act":"eats cake"}," Mmm. Mmm! Oh, god. That's Lemon."]}
 {"who":"ryan","say":"Good for you, man. Good for you."}
 {"scene":31}
-{"who":"ryan","say":"He takes what he wants."}
+{"who":"ryan","mode":"talking-head","say":"He takes what he wants."}
 {"scene":32}
 {"who":"ryan","say":"You know what? I think you're attractive, and I wanna sleep with you."}
 {"who":"erin","say":"What about Kelly?"}
@@ -309,14 +315,14 @@
 {"who":"ryan","say":"It's hard to live that way man. You gotta really not care what people think about you. I-I don't know how you do it, Michael, I-I-I can't be that cold."}
 {"who":"michael","say":"You'll learn, baby. You'll learn."}
 {"scene":34}
-{"who":"dwight","say":[{"act":"pressing buttons to start microwave and moves towards his crotch"}," I am an honorable man, and I will honor the contract. But I don't have to give her the good stuff. Schrute sperm are strong, ",{"act":"banging on his crotch with drum sticks"}," but they're no match for a grown Schrute man. ",{"act":"drops yellow pages against his crotch"}," ",{"act":"screaming"}," ",{"act":"chuckling"}," Let's see what she gets. ",{"act":"bouncing crotch on bike and crashes into glass door"}," ",{"act":"thud"}," Aah!"]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"pressing buttons to start microwave and moves towards his crotch"}," I am an honorable man, and I will honor the contract. But I don't have to give her the good stuff. Schrute sperm are strong, ",{"act":"banging on his crotch with drum sticks"}," but they're no match for a grown Schrute man. ",{"act":"drops yellow pages against his crotch"}," ",{"act":"screaming"}," ",{"act":"chuckling"}," Let's see what she gets. ",{"act":"bouncing crotch on bike and crashes into glass door"}," ",{"act":"thud"}," Aah!"]}
 {"scene":35}
 {"who":"creed","say":[{"act":"Michael leaving copy machine"}," Uh, boss, we're out of paper."]}
 {"who":"michael","say":"Yeah, I noticed that."}
 {"who":"creed","say":"Are you gonna add any more?"}
 {"who":"michael","say":"Nope."}
 {"scene":36}
-{"who":"creed","say":"He don't give an \"F\" about nothin'!"}
+{"who":"creed","mode":"talking-head","say":"He don't give an \"F\" about nothin'!"}
 {"scene":37}
 {"who":"michael","say":"I have got big balls."}
 {"scene":38}
@@ -352,7 +358,7 @@
 {"who":"angela","say":"Well, it better work."}
 {"who":"dwight","say":["Oh, it'll work. ",{"act":"Jim and Pam look shocked and disturbed"}," Mm. Stop kissing me. It's not in the contract."]}
 {"scene":41}
-{"who":"michael","say":[{"act":"driving in car; returns to office; grabs ice cream out of freezer"}," How do I feel about breaking up with Donna? Good. Moral. I feel proud. ",{"act":"beeping; cut to Donna who is waiting in the parking lot of the motel"}," Like a grownup.",{"act":"Donna receives text from phone"}," That was not easy because I really liked her a lot. And I'm a little bit emotional right now because I know that I absolutely made the right decision. ",{"act":"Donna has disappointed look; cut back to Michael in his office opening ice cream"}," At the end of the day, we have to do what's right. And it was either living with myself or... being happy. And I picked... the... former."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"driving in car; returns to office; grabs ice cream out of freezer"}," How do I feel about breaking up with Donna? Good. Moral. I feel proud. ",{"act":"beeping; cut to Donna who is waiting in the parking lot of the motel"}," Like a grownup.",{"act":"Donna receives text from phone"}," That was not easy because I really liked her a lot. And I'm a little bit emotional right now because I know that I absolutely made the right decision. ",{"act":"Donna has disappointed look; cut back to Michael in his office opening ice cream"}," At the end of the day, we have to do what's right. And it was either living with myself or... being happy. And I picked... the... former."]}
 {"scene":42}
 {"who":"reporter","say":"Michael Scott?"}
 {"who":"michael","say":"Yes?"}

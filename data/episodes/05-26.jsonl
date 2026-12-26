@@ -1,13 +1,13 @@
 {"scene":1}
-{"who":"erin","say":[{"act":"phone rings, whispering"},"  Dunder Mifflin, this is Erin... He's not available right now... Uh huh... Yes... Sure, I'll give him the message when he gets up- gets back."]}
+{"who":"erin","say":[{"act":"phone rings, whispering"}," Dunder Mifflin, this is Erin... He's not available right now... Uh huh... Yes... Sure, I'll give him the message when he gets up- gets back."]}
 {"scene":2}
-{"who":"jim","say":"Michael had chicken potpie for lunch. Actually, let me rephrase that, Michael had an entire chicken pot pie for lunch, and- let me be more specific. Michael ate an entire family-sized chicken potpie for lunch and then he promptly fell asleep, so we're all trying to be very quiet so as to not wake him up before 5:00 pm. Which, actually, should be in about... ten minutes."}
+{"who":"jim","mode":"talking-head","say":"Michael had chicken potpie for lunch. Actually, let me rephrase that, Michael had an entire chicken pot pie for lunch, and- let me be more specific. Michael ate an entire family-sized chicken potpie for lunch and then he promptly fell asleep, so we're all trying to be very quiet so as to not wake him up before 5:00 pm. Which, actually, should be in about... ten minutes."}
 {"scene":3}
 {"who":"jim","manner":"whispering","say":"Okay, I'm gonna go in there and change the computer. Are you sure you can change his watch?"}
 {"who":"pam","manner":"whispering","say":"I can do it."}
 {"who":"dwight","manner":"whispering","say":"What do you need from me?"}
 {"scene":4}
-{"who":"dwight","say":["Normally I don't condone leaving early, but I have an appointment with the horse doctor. How that horse became a doctor, I don't know. ",{"act":"laughs heartily"}," No, I'm kidding. He's just a regular doctor who shoots your horse in the head when its leg is broken."]}
+{"who":"dwight","mode":"talking-head","say":["Normally I don't condone leaving early, but I have an appointment with the horse doctor. How that horse became a doctor, I don't know. ",{"act":"laughs heartily"}," No, I'm kidding. He's just a regular doctor who shoots your horse in the head when its leg is broken."]}
 {"scene":5}
 {"who":"michael","say":[{"act":"mumbles in his sleep as Pam and Jim change the clocks in his office"}]}
 {"scene":6}
@@ -27,14 +27,14 @@
 {"who":"pam","say":"Okay."}
 {"who":"jim","say":["Wait, should I have left the car running? ",{"act":"both laugh"}]}
 {"scene":10}
-{"who":"pam","say":"Oh, don't get us wrong, we like picnics."}
-{"who":"jim","say":"Come on, who doesn't like a picnic?"}
-{"who":"pam","say":"Tell them what happened last year."}
-{"who":"jim","say":"I had this huge spider in my baseball mitt."}
-{"who":"pam","say":"No, no, that guy who hit on me."}
-{"who":"jim","say":"Oh, right, some drunk guy hit on Pam last year. Said he was grabbing her for balance."}
-{"who":"pam","say":["Yeah, you don't grab these ",{"act":"gestures to her chest"}," for balance."]}
-{"who":"jim","say":"Well..."}
+{"who":"pam","mode":"talking-head","say":"Oh, don't get us wrong, we like picnics."}
+{"who":"jim","mode":"talking-head","say":"Come on, who doesn't like a picnic?"}
+{"who":"pam","mode":"talking-head","say":"Tell them what happened last year."}
+{"who":"jim","mode":"talking-head","say":"I had this huge spider in my baseball mitt."}
+{"who":"pam","mode":"talking-head","say":"No, no, that guy who hit on me."}
+{"who":"jim","mode":"talking-head","say":"Oh, right, some drunk guy hit on Pam last year. Said he was grabbing her for balance."}
+{"who":"pam","mode":"talking-head","say":["Yeah, you don't grab these ",{"act":"gestures to her chest"}," for balance."]}
+{"who":"jim","mode":"talking-head","say":"Well..."}
 {"scene":11}
 {"who":"dwight","say":"I'm gonna say 30."}
 {"who":"rolf","say":"Ah, 40. Insect repellent, which we clearly need, reduces the effectiveness of SPF."}
@@ -42,7 +42,7 @@
 {"who":"rolf","say":"Woah. Homemade?"}
 {"who":"dwight","say":["Of course. You think the EPA would ever allow that much DEET? ",{"act":"both laugh"}]}
 {"scene":12}
-{"who":"dwight","say":"Rolf is my best friend. We met in a shoe store. I heard him asking for a shoe that could increase his speed and not leave any tracks."}
+{"who":"dwight","mode":"talking-head","say":"Rolf is my best friend. We met in a shoe store. I heard him asking for a shoe that could increase his speed and not leave any tracks."}
 {"scene":13}
 {"who":"kevin","say":"Michael, isn't that Holly?"}
 {"who":"michael","say":["We're just friends. ",{"act":"approaches Holly and AJ"}," Hey, hey, wait a second. Who let you in here, is what I want to know."]}
@@ -59,7 +59,7 @@
 {"who":"aj","say":"I'd love an iced tea, actually."}
 {"who":"michael","say":["You can go to hell. ",{"act":"laughs"}," I'm kidding. Um, sure, I will get you the best iced tea in the world."]}
 {"scene":14}
-{"who":"michael","say":"I lied to Kevin. Holly and I can never be just friends. I wrote down a list of bullet points why Holly and I should be together, and I'm going to find the perfect moment today and I am going to tell her. Number one:"}
+{"who":"michael","mode":"talking-head","say":"I lied to Kevin. Holly and I can never be just friends. I wrote down a list of bullet points why Holly and I should be together, and I'm going to find the perfect moment today and I am going to tell her. Number one: \"Holly, you and I are soup snakes.\" The-and the reason is... because... in terms of the soup, we like to- that doesn't make any sense. We're soul mates. Holly and I are soul mates."}
 {"scene":15}
 {"who":"charles","say":"Jim. Pam."}
 {"who":"jim","say":"Hey, how are you?"}
@@ -123,7 +123,7 @@
 {"who":"dwight","say":"Rule violation. Ball is ours. Give it to me. Our point. Okay. Hey, Pam, how ya doin? Hey, do you know if you're right-handed or left-handed? Or do you even know? What hand do you use to answer the phone?"}
 {"who":"pam","say":["Back off, Dwight. ",{"act":"serves"}," Hyuh! ",{"act":"the opposing team misses the ball, the Scranton team cheers"}," What?"]}
 {"scene":22}
-{"who":"pam","say":"Maybe I played a little in junior high... and in high school... maybe a little in college... and went to volleyball camp most summers."}
+{"who":"pam","mode":"talking-head","say":"Maybe I played a little in junior high... and in high school... maybe a little in college... and went to volleyball camp most summers."}
 {"scene":23}
 {"who":"pam","say":[{"act":"serves"}," Hyuh! ",{"act":"other team misses and Scranton cheers"}," Well, look at that, we win!"]}
 {"who":"jim","say":"Nice job, Beesly."}
@@ -203,7 +203,7 @@
 {"who":"holly","say":"That is correct!"}
 {"who":"michael","say":"Yes!"}
 {"scene":30}
-{"who":"stanley","say":"I usually don't enjoy the theater, but this is delightful."}
+{"who":"stanley","mode":"talking-head","say":"I usually don't enjoy the theater, but this is delightful."}
 {"scene":31}
 {"who":"holly","say":"The economic downturn has been difficult recently, forcing the closures of both Camden and Yonkers, to be followed soon by what other branch? For five-hundred thousand dollars, is it A.) Scranton, B.) Buffalo, C.) Utica, or D.) toothbrush!"}
 {"who":"michael","say":"I will say B, Buffalo! Final answer!"}
@@ -215,7 +215,7 @@
 {"who":"david-wallace","say":"Uh, okay everyone, we're at a picnic today..."}
 {"who":"man-from-buffalo","say":"Are we losing our jobs or not, David?"}
 {"who":"holly","say":"They didn't know?"}
-{"who":"michael","manner":"whispers","say":"I guess not."}
+{"who":"michael","manner":"whispering","say":"I guess not."}
 {"who":"david-wallace","say":"I'm sorry, this certainly wasn't the time or the place to announce this sort of thing, but there have been talks about closing the Buffalo branch."}
 {"who":"woman-from-buffalo","say":"And?"}
 {"who":"david-wallace","say":"We're- we're closing the Buffalo branch."}
@@ -239,7 +239,12 @@
 {"who":"charles","say":["Look who just woke up! ",{"act":"laughs, scores a point on the next play"}," I've been up for a while."]}
 {"who":"kevin","say":["It's six to six. It's a nail-biter. ",{"act":"ball hits Kevin"}]}
 {"who":"angela","say":"Kevin! Now it's seven-six, or is that too much accounting for you?"}
-{"who":"rolf","say":"Here's an accounting question for you:"}
+{"who":"rolf","say":"Here's an accounting question for you: what does one fiance plus one lover equal? Answer: one whore."}
+{"who":"dwight","say":"Okay, knock it off, Rolph."}
+{"who":"rolf","say":"What? She is sitting there, casting aspersions-"}
+{"who":"dwight","say":"Rolph, please. I am asking nicely-"}
+{"who":"rolf","say":"No way! You don't mean that!"}
+{"who":"dwight","say":"Rolph, leave it alone!"}
 {"scene":35}
 {"who":"erin","say":[{"act":"hits the ball over the net and scores a point"}," Yeah! Boo-yah!"]}
 {"scene":36}
@@ -293,7 +298,7 @@
 {"who":"michael","say":["Good to see you. ",{"act":"they hug"}," AJ."]}
 {"who":"aj","say":["Michael. ",{"act":"they shake hands"}]}
 {"scene":40}
-{"who":"michael","say":"I didn't find a perfect moment, because I think that today was just about just having today. And I think that we are one of those couples with a long story, when people ask how they found each other. I will see her every now and then, and... Maybe one year she'll be with somebody, and the next year, I'll be with somebody, and it's gonna take a long time... And then it's perfect. I'm in no rush."}
+{"who":"michael","mode":"talking-head","say":"I didn't find a perfect moment, because I think that today was just about just having today. And I think that we are one of those couples with a long story, when people ask how they found each other. I will see her every now and then, and... Maybe one year she'll be with somebody, and the next year, I'll be with somebody, and it's gonna take a long time... And then it's perfect. I'm in no rush."}
 {"scene":41}
 {"who":"david-wallace","say":"Dwight, come on now, it's time to put in the subs."}
 {"who":"charles","say":"Yeah, it looks like Pam won't make it back. Okay?"}

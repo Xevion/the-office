@@ -4,8 +4,12 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { buildScenes } from '../derive';
 import { loadOffice } from '../index';
-import { isSceneHeader, parseJsonlLine } from '../schema';
+import { isLine, isSceneHeader, parseJsonlLine } from '../schema';
 import type { CharactersFile, JsonlRecord } from '../schema';
+import type { Direction, Quote, Scene } from '../../../../app/types';
+
+const isQuote = (entry: Quote | Direction): entry is Quote => 'speaker' in entry;
+const quotesOf = (scene: Scene) => scene.entries.filter(isQuote);
 
 const repoRoot = fileURLToPath(new URL('../../../../', import.meta.url));
 const dataDir = join(repoRoot, 'data');
@@ -29,7 +33,7 @@ function readAllRecords(): JsonlRecord[] {
 const manualLineTally = new Map<string, number>();
 let totalLines = 0;
 for (const record of readAllRecords()) {
-  if (isSceneHeader(record)) continue;
+  if (!isLine(record)) continue;
   totalLines += 1;
   for (const slug of Array.isArray(record.who) ? record.who : [record.who]) {
     manualLineTally.set(slug, (manualLineTally.get(slug) ?? 0) + 1);
@@ -70,8 +74,8 @@ describe('office.characters()', () => {
   const office = loadOffice(dataDir);
   const characters = office.characters();
 
-  it('has exactly 93 roster entries', () => {
-    expect(characters.length).toBe(93);
+  it('has exactly 111 roster entries', () => {
+    expect(characters.length).toBe(111);
   });
 
   it('is sorted by appearances desc, then name asc', () => {
@@ -112,7 +116,7 @@ describe('derivations', () => {
       seasons: 9,
       episodes: 186,
       quotes: totalLines,
-      characters: 93,
+      characters: 111,
     });
   });
 });
@@ -122,20 +126,17 @@ describe('accessor tolerance and referential integrity', () => {
   const records01 = readEpisodeRecords('01-01');
   const whoSlugs01 = new Set<string>();
   for (const record of records01) {
-    if (isSceneHeader(record)) continue;
+    if (!isLine(record)) continue;
     (Array.isArray(record.who) ? record.who : [record.who]).forEach((s) => whoSlugs01.add(s));
   }
 
-  it('tolerates dialogue speakers absent from the 93-character roster', () => {
+  it('tolerates dialogue speakers absent from the character roster', () => {
     expect(whoSlugs01.has('man')).toBe(true);
     expect(whoSlugs01.has('documentary-crew-member')).toBe(true);
     expect(office.character('michael')).toBeDefined();
     expect(office.character('man')).toBeUndefined();
     expect(office.character('documentary-crew-member')).toBeUndefined();
-    const quotes = office
-      .episode('01-01')!
-      .scenes()
-      .flatMap((scene) => scene.quotes);
+    const quotes = office.episode('01-01')!.scenes().flatMap(quotesOf);
     expect(quotes.length).toBeGreaterThan(0);
     for (const quote of quotes) expect(quote.speaker.length).toBeGreaterThan(0);
   });
@@ -154,7 +155,7 @@ describe('legacy-DTO adapter', () => {
     const labels = office
       .episode('02-02')!
       .scenes()
-      .flatMap((scene) => scene.quotes)
+      .flatMap(quotesOf)
       .filter((quote) => quote.isAnnotated && 'kevin' in quote.characters)
       .map((quote) => quote.speaker);
     expect(labels).toContain("{kevin}'s Computer");
@@ -162,7 +163,7 @@ describe('legacy-DTO adapter', () => {
 
   it('carries the delivery beside the dialogue text', () => {
     const scenes = office.episode('01-01')!.scenes();
-    const quote = scenes[0]!.quotes[5]!;
+    const quote = quotesOf(scenes[0]!)[5]!;
     expect(quote.isAnnotated).toBe(false);
     if (quote.isAnnotated) return;
     expect(quote.character).toBe('michael');
@@ -177,12 +178,12 @@ describe('legacy-DTO adapter', () => {
 describe('addressees and delivery', () => {
   const characters: CharactersFile = {
     jim: { name: 'Jim Halpert', type: 'main' },
-    pam: { name: 'Pam Beasley', type: 'main' },
+    pam: { name: 'Pam Beesly', type: 'main' },
     dwight: { name: 'Dwight Schrute', type: 'main' },
   };
   const addressees = (records: JsonlRecord[]) =>
     buildScenes(characters, [{ scene: 1 }, ...records]).flatMap((scene) =>
-      scene.quotes.map((quote) => quote.to),
+      quotesOf(scene).map((quote) => quote.to),
     );
 
   it.each<[string, JsonlRecord[], (string[] | undefined)[]]>([
@@ -230,10 +231,23 @@ describe('addressees and delivery', () => {
     expect(addressees(records)).toEqual(expected);
   });
 
+  it('keeps a direction in place without counting it as the previous line', () => {
+    const [scene] = buildScenes(characters, [
+      { scene: 1 },
+      { who: 'dwight', say: 'Quiet.' },
+      { who: 'jim', say: 'No.' },
+      { act: 'Pam walks in' },
+      { who: 'pam', to: 'jim', mode: 'talking-head', say: 'Agreed.' },
+    ]);
+    expect(scene!.entries[2]).toEqual({ direction: 'Pam walks in' });
+    expect(scene!.entries[3]).toMatchObject({ speaker: 'Pam Beesly', mode: 'talking-head' });
+    expect(scene!.entries[3]).not.toHaveProperty('to');
+  });
+
   it('refers only to characters or speakers that exist', () => {
     const speakers = new Set([...manualLineTally.keys()]);
     const unknown = readAllRecords()
-      .flatMap((record) => (isSceneHeader(record) || !record.to ? [] : [record.to].flat()))
+      .flatMap((record) => (isLine(record) && record.to ? [record.to].flat() : []))
       .filter((slug) => !speakers.has(slug));
     expect(unknown).toEqual([]);
   });
@@ -252,7 +266,7 @@ describe('companions', () => {
       };
       for (const record of readEpisodeRecords(file.slice(0, -'.jsonl'.length))) {
         if (isSceneHeader(record)) close();
-        else for (const slug of [record.who].flat()) speakers.add(slug);
+        else if (isLine(record)) for (const slug of [record.who].flat()) speakers.add(slug);
       }
       close();
     }
@@ -282,7 +296,7 @@ describe('exchanges', () => {
 
   it('points at the scene it was taken from', () => {
     for (const { episode, sceneIndex, quotes } of exchanges) {
-      expect(office.episodeBySlug(episode.slug)!.scenes()[sceneIndex]!.quotes).toEqual(quotes);
+      expect(office.episodeBySlug(episode.slug)!.scenes()[sceneIndex]!.entries).toEqual(quotes);
     }
   });
 });

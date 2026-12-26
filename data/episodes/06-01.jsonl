@@ -31,7 +31,7 @@
 {"who":"female-intern","say":[{"act":"confused"}," Mm-kay."]}
 {"who":"dwight","say":"Then come back here for your next assignment concerning their order."}
 {"scene":3}
-{"who":"pam","say":["This is the last day of our summer interns. It's been nice. We haven't had interns for a while, ever since Michael's Monica Lewinsky incident. ",{"act":"interns are shown gathered around Kelly's desk, one holding a box of tissues, as Kelly cries and wipes tears"}," He didn't do anything sexual. ",{"act":"female intern opens a jar of salsa for Michael"}," He just made far, far too many Monica Lewinsky jokes. ",{"act":"Meredith rubs her breasts into Maurie's back"}," It was just easier for corporate to shut down the program."]}
+{"who":"pam","mode":"talking-head","say":["This is the last day of our summer interns. It's been nice. We haven't had interns for a while, ever since Michael's Monica Lewinsky incident. ",{"act":"interns are shown gathered around Kelly's desk, one holding a box of tissues, as Kelly cries and wipes tears"}," He didn't do anything sexual. ",{"act":"female intern opens a jar of salsa for Michael"}," He just made far, far too many Monica Lewinsky jokes. ",{"act":"Meredith rubs her breasts into Maurie's back"}," It was just easier for corporate to shut down the program."]}
 {"scene":4}
 {"who":"meredith","say":[{"act":"to Oscar, motioning to male intern and female intern"}," Think she did him?"]}
 {"who":"oscar","say":"I bet there's something there. I was with them in the kitchen yesterday, and they were all too happy to be cleaning the freezer."}
@@ -46,15 +46,15 @@
 {"who":"phyllis","say":"There's nothing to know, it's just gossip."}
 {"who":"michael","say":[{"act":"shaking head disgustedly"}," Okay... okay. ",{"act":"leaves room"}]}
 {"scene":5}
-{"who":"pam","say":[{"act":"talking head with Jim"}," We haven't told anyone I'm pregnant."]}
-{"who":"jim","say":"Well, with her being unmarried... knocked up by some guy, I mean the yakity-yaks in this office would have a field day."}
-{"who":"pam","say":"Yeah, we don't want them at the wedding thinking Jim's being marched down the aisle by my dad with a shotgum."}
-{"who":"jim","say":"Wait, there's not gonna be a shotgun?"}
-{"who":"pam","say":"Nope."}
-{"who":"jim","say":"No shotgun... 'cause that changes everything."}
-{"who":"pam","say":"Can't back out now, Halpert."}
-{"who":"jim","say":"What are you gonna do about it? There's no shotgun, so... free at last, free at last!"}
-{"who":"pam","say":"No, keep it up."}
+{"who":"pam","mode":"talking-head","say":[{"act":"with Jim"}," We haven't told anyone I'm pregnant."]}
+{"who":"jim","mode":"talking-head","say":"Well, with her being unmarried... knocked up by some guy, I mean the yakity-yaks in this office would have a field day."}
+{"who":"pam","mode":"talking-head","say":"Yeah, we don't want them at the wedding thinking Jim's being marched down the aisle by my dad with a shotgum."}
+{"who":"jim","mode":"talking-head","say":"Wait, there's not gonna be a shotgun?"}
+{"who":"pam","mode":"talking-head","say":"Nope."}
+{"who":"jim","mode":"talking-head","say":"No shotgun... 'cause that changes everything."}
+{"who":"pam","mode":"talking-head","say":"Can't back out now, Halpert."}
+{"who":"jim","mode":"talking-head","say":"What are you gonna do about it? There's no shotgun, so... free at last, free at last!"}
+{"who":"pam","mode":"talking-head","say":"No, keep it up."}
 {"scene":6}
 {"who":"michael","say":[{"act":"approaches Dwight's desk"}," You'll never guess what I know."]}
 {"who":"dwight","say":[{"act":"typing"}," Okay, let me finish this thought."]}
@@ -63,7 +63,7 @@
 {"who":"michael","say":[{"act":"annoyed"}," How do you know this?"]}
 {"who":"dwight","say":[{"act":"still typing"}," People tell me things. I guess I have a face you can trust. I think it's because of my low cheekbones. And... boom. ",{"act":"finishes typing, turns to face Michael"}," Okay, what is it, what can't I guess?"]}
 {"scene":7}
-{"who":"michael","say":"I hate, hate, hate being left out. Whether it's not being picked for a team, or being picked for a team and showing up and realizing the team doesn't exist. Or that the sport doesn't exist? I should've known. Poopball?"}
+{"who":"michael","mode":"talking-head","say":"I hate, hate, hate being left out. Whether it's not being picked for a team, or being picked for a team and showing up and realizing the team doesn't exist. Or that the sport doesn't exist? I should've known. Poopball?"}
 {"scene":8}
 {"who":"michael","say":[{"act":"to Maurie, the Asian intern"}," Man, I know how you feel. Third wheel. I have been the third wheel so many times in my life. My mom told me something once that made me feel a lot better. She said \"The third wheel is what makes it a tricycle.\""]}
 {"who":"maurie","say":"What are you talking about?"}
@@ -108,9 +108,9 @@
 {"who":"michael","say":[{"act":"approaching Kelly's desk, whispering"}," Stanley is having an affir."]}
 {"who":"kelly","say":"WHAT??"}
 {"scene":12}
-{"who":"michael","say":["I am very happy right now. Thrilled perhaps, to be part of the office, to be part of the conversation. When you have somebody's attenton, and their eyes are lighting up because they are very interested in what you have to say, ",{"act":"Michael is seen whispering to Jim, then Pam"}," that is a great feeling, and I experienced that firsthand today. It is wonderful to be the center of attention."]}
+{"who":"michael","mode":"talking-head","say":["I am very happy right now. Thrilled perhaps, to be part of the office, to be part of the conversation. When you have somebody's attenton, and their eyes are lighting up because they are very interested in what you have to say, ",{"act":"Michael is seen whispering to Jim, then Pam"}," that is a great feeling, and I experienced that firsthand today. It is wonderful to be the center of attention."]}
 {"scene":13}
-{"who":"michael","say":[{"act":"motioning to pad of paper with hangman game, spelling out  \"S_an_ey is chea_in_ _n _eri"}," That and that are the same letter."]}
+{"who":"michael","say":[{"act":"motioning to pad of paper with hangman game, spelling out \"S_an_ey is chea_in_ _n _eri"}," That and that are the same letter."]}
 {"who":"kevin","say":"Q."}
 {"who":"michael","say":"No... no. He's holding a pencil. He could be doing a crossword puzzle with that pencil. What's that letter, right there? Same letter here and here. What haven't you guessed?"}
 {"who":"kevin","say":"T."}
@@ -155,7 +155,7 @@
 {"who":"kevin","say":"Reeeeally."}
 {"who":"michael","say":["Uh huh. ",{"act":"gestures to Kevin to keep it quiet"}," Alright?"]}
 {"scene":17}
-{"who":"michael","say":"How do you un-tell something? You can't. You can't put words back in your mouth. What you can do is spread false gossip so that people think that everything that's been said is untrue, including \"Stanley is having an affair.\" It's like the end of Spartacus. I've seen that movie half a dozen times, and I still don't know who the real Spartacus is, and that is what makes that movie a classic whodunit."}
+{"who":"michael","mode":"talking-head","say":"How do you un-tell something? You can't. You can't put words back in your mouth. What you can do is spread false gossip so that people think that everything that's been said is untrue, including \"Stanley is having an affair.\" It's like the end of Spartacus. I've seen that movie half a dozen times, and I still don't know who the real Spartacus is, and that is what makes that movie a classic whodunit."}
 {"scene":18}
 {"who":"erin","say":"Kelly has an eating disorder?"}
 {"who":"michael","say":"Yeah."}
@@ -187,7 +187,7 @@
 {"who":"andy","say":"WHAT??"}
 {"who":"kevin","say":"Because you're gay."}
 {"who":"andy","say":[{"act":"serious"}," Who told you that? Was it Broccoli Rob? Someone from Chi Psi? Or did you run into someone from my high school?"]}
-{"who":"andy","say":["This is not the first time rumors about me being gay have come up. Twice before, actually. Just a weird coincidence... a little too weird. ",{"act":"chuckles nervously"}," Almost makes you wonder if it's not a coincidence at all. Whoa! Which it is, of course. ",{"act":"long pause"}," But it makes you wonder."]}
+{"who":"andy","mode":"talking-head","say":["This is not the first time rumors about me being gay have come up. Twice before, actually. Just a weird coincidence... a little too weird. ",{"act":"chuckles nervously"}," Almost makes you wonder if it's not a coincidence at all. Whoa! Which it is, of course. ",{"act":"long pause"}," But it makes you wonder."]}
 {"scene":21}
 {"who":"andy","say":[{"act":"to Oscar in break room"}," Did you hear the rumor about me? That I'm gay?"]}
 {"who":"oscar","say":[{"act":"nodding"}," I did. Yes."]}
@@ -252,7 +252,7 @@
 {"who":"pam","say":"Nobody!"}
 {"who":"creed","say":[{"act":"approaching Jim and Pam"}," Hey, did one of you tell Stanley I have asthma? Because I don't, and if it gets out, they won't let me scuba."]}
 {"scene":24}
-{"who":"creed","say":"If I can't scuba, then what's this all been about? What am I working toward?"}
+{"who":"creed","mode":"talking-head","say":"If I can't scuba, then what's this all been about? What am I working toward?"}
 {"scene":25}
 {"who":"oscar","to":"andy","say":"What? You think I'm the voice of the Taco Bell dog?"}
 {"who":"toby","to":["phyllis","stanley"],"say":"What are you guys talking about? I have a daughter. How can I be a virgin?"}
@@ -323,7 +323,7 @@
 {"who":"kelly","say":"It's true!"}
 {"who":"michael","say":["Look at that! ",{"act":"grabs sonogram from Pam"}," That is the inside of your vagina! ",{"act":"Jim takes sonogram from Michael"}]}
 {"scene":28}
-{"who":"pam","say":[{"act":"talking head with Jim"}," It's clear why we were trying not to tell people. That's clear now. ",{"act":"Jim nods, looking at floor"}]}
+{"who":"pam","mode":"talking-head","say":[{"act":"with Jim"}," It's clear why we were trying not to tell people. That's clear now. ",{"act":"Jim nods, looking at floor"}]}
 {"scene":29}
 {"who":"michael","to":["jim","pam"],"say":"How long have you known about the pregnancy?"}
 {"who":["jim","pam"],"as":"{jim} & {pam}","say":[{"act":"look at each other uncertainly"}]}
@@ -351,13 +351,13 @@
 {"who":"michael","say":"Hold on a second, Cynthia."}
 {"who":"jim","say":[{"act":"hangs up Michael's phone, leaves room"}]}
 {"scene":30}
-{"who":"michael","say":["Well, it turns out that Teri was already suspicious, because she had caught Stanley and Cynthia a few months ago. So Stanley promised that he would stop, and he did, end of story. Well, not exactly. ",{"act":"camera pans down from Michael's office window to parking lot below, Stanley is seen destroying Michael's Sebring with a crowbar"}," Uhh, Cynthia kept calling him, she would not stop calling him, and she was in love with him. Oh, and get this. Cynthia, also married. So... you can't stop love, I guess ",{"act":"Jim is seen displaying fetus picture on his desk as Pam smiles"}," and quite frankly, I don't think you should ever try."]}
+{"who":"michael","mode":"talking-head","say":["Well, it turns out that Teri was already suspicious, because she had caught Stanley and Cynthia a few months ago. So Stanley promised that he would stop, and he did, end of story. Well, not exactly. ",{"act":"camera pans down from Michael's office window to parking lot below, Stanley is seen destroying Michael's Sebring with a crowbar"}," Uhh, Cynthia kept calling him, she would not stop calling him, and she was in love with him. Oh, and get this. Cynthia, also married. So... you can't stop love, I guess ",{"act":"Jim is seen displaying fetus picture on his desk as Pam smiles"}," and quite frankly, I don't think you should ever try."]}
 {"scene":31}
-{"who":"maurie","say":[{"act":"talking head with Eric and Megan"}," I learned that a company can describe their internship as \"full of exciting experiences,\" even if that's a lie. There's no regulation."]}
-{"who":"megan","say":"I learned that half these people's email password is \"password.\""}
-{"who":"eric","say":"I learned that a ream of paper is 300 sheets."}
-{"who":"megan","say":"I thought it was 500."}
-{"who":"eric","say":"Oh... I guess I didn't learn anything."}
-{"who":"maurie","say":"I learned that if you look even the tiniest bit like Jet Li, Michael will call you \"Jet Li\" all summer."}
-{"who":"megan","say":[{"act":"raises hand"}," Julia Stiles."]}
-{"who":"eric","say":[{"act":"raises hand"}," Alan Thicke."]}
+{"who":"maurie","mode":"talking-head","say":[{"act":"with Eric and Megan"}," I learned that a company can describe their internship as \"full of exciting experiences,\" even if that's a lie. There's no regulation."]}
+{"who":"megan","mode":"talking-head","say":"I learned that half these people's email password is \"password.\""}
+{"who":"eric","mode":"talking-head","say":"I learned that a ream of paper is 300 sheets."}
+{"who":"megan","mode":"talking-head","say":"I thought it was 500."}
+{"who":"eric","mode":"talking-head","say":"Oh... I guess I didn't learn anything."}
+{"who":"maurie","mode":"talking-head","say":"I learned that if you look even the tiniest bit like Jet Li, Michael will call you \"Jet Li\" all summer."}
+{"who":"megan","mode":"talking-head","say":[{"act":"raises hand"}," Julia Stiles."]}
+{"who":"eric","mode":"talking-head","say":[{"act":"raises hand"}," Alan Thicke."]}

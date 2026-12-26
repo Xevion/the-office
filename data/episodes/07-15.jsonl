@@ -24,13 +24,13 @@
 {"who":"holly","say":"Okay, one more quick one."}
 {"who":"michael","say":"Don't go. I don't want you to go. Oh don't go. Don't go."}
 {"scene":3}
-{"who":"michael","say":["Holly and I are dating. It's been a week, and I still can't believe it. ",{"act":"sighs"}," It goes to show that everything you want in life, you get. And you can't work for it. It just comes to you."]}
+{"who":"michael","mode":"talking-head","say":["Holly and I are dating. It's been a week, and I still can't believe it. ",{"act":"sighs"}," It goes to show that everything you want in life, you get. And you can't work for it. It just comes to you."]}
 {"scene":4}
 {"who":"gabe","say":"And what do we have here?"}
 {"who":"erin","say":"From my secret admirer. That's you!"}
 {"who":"gabe","say":"Come on."}
 {"scene":5}
-{"who":"gabe","say":"I dominate Valentine's Day. I practically make romance into a science."}
+{"who":"gabe","mode":"talking-head","say":"I dominate Valentine's Day. I practically make romance into a science."}
 {"scene":6}
 {"who":"erin","say":"\"Roses are red. Violets are blue. Look in the vase to find your first clue.\" Oh, my gosh. It's a romantic scavenger hunt!"}
 {"who":"gabe","say":"Oh, close. It's a romantic treasure hunt. A scavenger hunt is where you find items from a master list. This is where you follow clues that lead to a prize. Common misuse. Good luck."}
@@ -55,13 +55,13 @@
 {"who":"jim","say":"What?"}
 {"who":"pam","say":["I'm missing my scarf. Oh. ",{"act":"both laugh"}]}
 {"scene":9}
-{"who":"jim","say":"We decided to have a Valentine's day lunch and then that way we can spend the entire night with Cece and avoid the Valentine's day dinner thing. It's a whole thing."}
-{"who":"pam","manner":"loudly","say":"Yeah, lunch was wonderful!"}
-{"who":"jim","say":"Shh."}
-{"who":"pam","say":"Um, there was an amazing buffet and there was a chocolate fondue... station. And what else was there?"}
-{"who":"jim","say":"Um, bottomless champagne."}
-{"who":"pam","say":"Yes. Never found that bottom, did we?"}
-{"who":"jim","say":"No."}
+{"who":"jim","mode":"talking-head","say":"We decided to have a Valentine's day lunch and then that way we can spend the entire night with Cece and avoid the Valentine's day dinner thing. It's a whole thing."}
+{"who":"pam","mode":"talking-head","manner":"loudly","say":"Yeah, lunch was wonderful!"}
+{"who":"jim","mode":"talking-head","say":"Shh."}
+{"who":"pam","mode":"talking-head","say":"Um, there was an amazing buffet and there was a chocolate fondue... station. And what else was there?"}
+{"who":"jim","mode":"talking-head","say":"Um, bottomless champagne."}
+{"who":"pam","mode":"talking-head","say":"Yes. Never found that bottom, did we?"}
+{"who":"jim","mode":"talking-head","say":"No."}
 {"scene":10}
 {"who":"erin","say":"Psst! Psst!"}
 {"who":"andy","say":"What's up?"}
@@ -77,7 +77,7 @@
 {"who":"andy","say":["D...d...d...d...don't look. I accidentally did his Sudoku. ",{"act":"Stanley glares at Andy"}]}
 {"who":"erin","say":"Andy."}
 {"scene":11}
-{"who":"jim","manner":"on phone","say":["All right, I will fax over it to you. Whoop. I will fax it over to you. Okay. Thank you. ",{"act":"chuckles"}]}
+{"who":"jim","manner":"on the phone","say":["All right, I will fax over it to you. Whoop. I will fax it over to you. Okay. Thank you. ",{"act":"chuckles"}]}
 {"who":"dwight","say":["Okay, my name is j...j...j...j...j...j...j...j Jim Halpert and I will fax it in to you... under you. I'll fax it under you. Oh, excuse me. I just p...p...p...p pissed my pants. Not really. I didn't really. ",{"act":"clears throat"}]}
 {"who":"jim","say":[{"act":"goes to hand Dwight a valentines card"}," Wait."]}
 {"who":"dwight","say":"You're just filling that out right now. That wasn't meant for me. I will not be your Valentine."}
@@ -119,7 +119,7 @@
 {"who":"michael","say":"Oh, yeah."}
 {"who":"holly","say":"A little lower."}
 {"scene":15}
-{"who":"holly","say":"I cannot keep myself from Michael. Everything he does is sexy. He has this undeniable animal magnetism. He's a jungle cat. The man exudes sex. He can put both his legs behind his head."}
+{"who":"holly","mode":"talking-head","say":"I cannot keep myself from Michael. Everything he does is sexy. He has this undeniable animal magnetism. He's a jungle cat. The man exudes sex. He can put both his legs behind his head."}
 {"scene":16}
 {"who":"gabe","say":"Thank you all for meeting on such sort notice."}
 {"who":"michael","say":[{"act":"clears throat"}]}
@@ -157,14 +157,35 @@
 {"who":"michael","say":"Whispering and tickling have their place in business."}
 {"who":"darryl","say":"That thing were you softly exhale on her neck."}
 {"who":"michael","say":"I... Okay, yeah, that's pretty hot. I will give you that. Look, you are all hypocrites. You all do it."}
-{"who":"dwight","say":"Michael. Confession:"}
+{"who":"dwight","say":"Michael. Confession: I have done PDA in the office."}
+{"who":"michael","say":"Thank you."}
+{"who":"dwight","say":"I've had intercourse in the office."}
+{"who":"michael","say":"All right."}
+{"who":"dwight","say":"As has Angela!"}
+{"who":"angela","say":"Dwight!"}
+{"who":"dwight","say":["As has Ryan. As has Kelly. As has Meredith. As has Phyllis. As has Darryl. As has Creed. ",{"act":"Creed smiles and nods"}," As has Michael and as has Holly."]}
+{"who":"kevin","say":"As has Kevin!"}
+{"who":"angela","say":"With who?"}
+{"who":"kevin","say":"She goes to another school."}
+{"who":"michael","say":"Okay. Fine. No more PDA."}
+{"who":"oscar","say":"Good."}
+{"who":"michael","say":"You win. But here's what we are going to do. We are going to designate one of our closets as a hook-up zone."}
+{"who":"angela","say":"No."}
+{"who":"michael","say":"Anything goes."}
+{"who":"oscar","say":"Just leave it how you said..."}
+{"who":"dwight","say":"Michael, that's absurd. What if two couples want to go at the same time?"}
+{"who":"michael","say":"Okay, then we have two closets. No, no, we're gonna have three closets, one for each base, no homers. Yes?"}
+{"who":"dwight","say":"And what is the hook-up zone policy on masturbation?"}
+{"who":"michael","say":"Pro."}
+{"who":"dwight","say":"Yes!"}
+{"who":"michael","say":"What? Problem solved."}
 {"scene":18}
 {"who":"michael","say":"No, no, it's great. I love working at Dunder Mifflin, a division of Taliban enterprises."}
 {"scene":19}
-{"who":"pam","say":"That's weird. I mean, that's weird to have sex in the office. That's where you work, right?"}
-{"who":"jim","say":"Mm-hmm."}
-{"who":"pam","say":"You know, you're in a meeting, and nobody knows that you've had sex there, except for you and him."}
-{"who":"jim","say":[{"act":"snorts"}," Ew."]}
+{"who":"pam","mode":"talking-head","say":"That's weird. I mean, that's weird to have sex in the office. That's where you work, right?"}
+{"who":"jim","mode":"talking-head","say":"Mm-hmm."}
+{"who":"pam","mode":"talking-head","say":"You know, you're in a meeting, and nobody knows that you've had sex there, except for you and him."}
+{"who":"jim","mode":"talking-head","say":[{"act":"snorts"}," Ew."]}
 {"scene":20}
 {"who":"erin","say":"Don't mind us. You keep working."}
 {"who":"darryl","say":"Okay. I'll keep working."}
@@ -200,7 +221,7 @@
 {"who":"michael","say":"Oh. Okay. Well, if it makes you uncomfortable, then we'll stop."}
 {"who":"holly","say":"Okay."}
 {"scene":22}
-{"who":"michael","say":"Holly and I are like Romeo and Juliet. And this office is like the dragon that kept them apart."}
+{"who":"michael","mode":"talking-head","say":"Holly and I are like Romeo and Juliet. And this office is like the dragon that kept them apart."}
 {"scene":23}
 {"who":"michael","say":"Hey, you know why people here are complaining? They are jealous of two people in love on Valentine's Day."}
 {"who":"holly","say":"Two people in love?"}
@@ -211,7 +232,7 @@
 {"who":"michael","say":["I am really disappointed in the office's policy on PDA at this moment. I love you. ",{"act":"shakes Holly's hand"}]}
 {"who":"holly","say":"I love you."}
 {"scene":24}
-{"who":"michael","say":"Yeah, whatever. No big deal. Just the hottest girl in the world loves me."}
+{"who":"michael","mode":"talking-head","say":"Yeah, whatever. No big deal. Just the hottest girl in the world loves me."}
 {"scene":25}
 {"who":"andy","say":"Okay, Ryan's the temp. What does he do at night?"}
 {"who":"erin","say":"I guess we just have to wait until night and see."}
@@ -241,10 +262,10 @@
 {"who":"pam","say":"That was so embarrassing. I'm gonna die."}
 {"who":"jim","say":"That was really rough."}
 {"scene":27}
-{"who":"pam","say":"Let me make something clear. Jim and I have never and will never have sex in the office."}
-{"who":"jim","say":"No, because the office isn't what I'd consider a romantic place."}
-{"who":"pam","say":"Besides, we have something those other people don't have, which is a home and a bed."}
-{"who":"jim","say":"And a shower."}
+{"who":"pam","mode":"talking-head","say":"Let me make something clear. Jim and I have never and will never have sex in the office."}
+{"who":"jim","mode":"talking-head","say":"No, because the office isn't what I'd consider a romantic place."}
+{"who":"pam","mode":"talking-head","say":"Besides, we have something those other people don't have, which is a home and a bed."}
+{"who":"jim","mode":"talking-head","say":"And a shower."}
 {"scene":28}
 {"who":"michael","say":"Hello, Holly."}
 {"who":"holly","say":"Hello."}
@@ -270,7 +291,11 @@
 {"who":"michael","say":"Never."}
 {"who":"holly","say":"You said you would."}
 {"who":"michael","say":"I did say I would, but I was wrong. I can't stop. You don't what it is like to love a woman and have her love you back. It is a feeling that cannot and will not, and frankly, cannot be contained."}
-{"who":"gabe","say":"No one is a bigger fan of sexual touching than me. But with you two, it's reaching the level of a complex. I can think of three explanations. One:"}
+{"who":"gabe","say":"No one is a bigger fan of sexual touching than me. But with you two, it's reaching the level of a complex. I can think of three explanations. One: You're taking MDMA. Street name, ecstasy. I've done it, and I know the feeling."}
+{"who":"holly","say":"No, I don't think so."}
+{"who":"gabe","say":"Number two: You're desperately trying to fit in a whole relationship before Toby comes back from jury duty and Holly has to go back to Nashua. Or three: You're at an age where your sexual climaxes aren't as powerful so you need to overcompensate with foreplay, taboo behavior."}
+{"who":"michael","say":"Yes, it was that. It's that one."}
+{"who":"holly","say":"Yes. Number three."}
 {"scene":30}
 {"who":"holly","say":"Give me all your money and take off your clothes."}
 {"who":"michael","say":"We're not supposed to PDA."}
@@ -351,18 +376,18 @@
 {"who":"kevin","say":"Suck it, Oscar. This must kill you."}
 {"who":"oscar","say":"I just told them to do it!"}
 {"scene":36}
-{"who":"jim","say":"What?"}
-{"who":"pam","say":"No."}
-{"who":"jim","say":"No. We took a walk."}
-{"who":"pam","say":"We took a walk."}
+{"who":"jim","mode":"talking-head","say":"What?"}
+{"who":"pam","mode":"talking-head","say":"No."}
+{"who":"jim","mode":"talking-head","say":"No. We took a walk."}
+{"who":"pam","mode":"talking-head","say":"We took a walk."}
 {"scene":37}
-{"who":"dwight","say":"My perfect Valentine's Day? I'm at home, three cell phones in front of me, fielding desperate calls from people who want to buy one of the 50 restaurant reservations I made over six months ago."}
+{"who":"dwight","mode":"talking-head","say":"My perfect Valentine's Day? I'm at home, three cell phones in front of me, fielding desperate calls from people who want to buy one of the 50 restaurant reservations I made over six months ago."}
 {"scene":38}
-{"who":"ryan","say":"Anybody can be Prince Charming one day a year with the dinner and the flowers and all that. But you know what impresses me? When a guy can do that no days a year."}
+{"who":"ryan","mode":"talking-head","say":"Anybody can be Prince Charming one day a year with the dinner and the flowers and all that. But you know what impresses me? When a guy can do that no days a year."}
 {"scene":39}
-{"who":"kelly","say":"Flowers, diamonds, three-course meal, violinist comes to my table to serenade me..."}
+{"who":"kelly","mode":"talking-head","say":"Flowers, diamonds, three-course meal, violinist comes to my table to serenade me..."}
 {"scene":40}
-{"who":"kevin","say":"Pizza, soda, the moon, someone to share it with."}
+{"who":"kevin","mode":"talking-head","say":"Pizza, soda, the moon, someone to share it with."}
 {"scene":41}
 {"who":"michael","say":"What are our plans for tonight? Umm..."}
 {"who":"holly","say":[{"act":"imitates a squeaky bed"}," ",{"act":"laughter"}]}

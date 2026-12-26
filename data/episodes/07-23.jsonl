@@ -6,10 +6,10 @@
 {"who":"dwight","say":["Wait, wait. All in favor of the knapsack filled with canned goods, chainsaw, gasoline, and emergency radio in case he wakes up post-apocalypse? ",{"act":"Dwight raises his hand"}]}
 {"who":"jim","say":"Nope. Baskets have it."}
 {"scene":2}
-{"who":"jim","say":["So as it turns out, unless you're a young child or a prison inmate, you don't need anyone supervising you. People just come in and do their work on their schedule. Imagine that - people like us allowed to sell paper. Unsupervised. ",{"act":"Darryl, Phyllis, Stanley, and Oscar are working while Andy and Ryan play on a foosball table"}," And yet, somehow it works. It must be because the stakes are so high."]}
+{"who":"jim","mode":"talking-head","say":["So as it turns out, unless you're a young child or a prison inmate, you don't need anyone supervising you. People just come in and do their work on their schedule. Imagine that - people like us allowed to sell paper. Unsupervised. ",{"act":"Darryl, Phyllis, Stanley, and Oscar are working while Andy and Ryan play on a foosball table"}," And yet, somehow it works. It must be because the stakes are so high."]}
 {"scene":3}
-{"who":"jim","manner":"on phone","say":["Well, I really appreciate the offer, but I'm just happy the way things are. Okay. Thank you. ",{"act":"to Pam"}," That was Jo, asking me if I wanted to take over as acting manager while they find a replacement. I told her... I don't want to mess this up, right? There's a consensus, people are happy."]}
-{"who":"dwight","manner":"on phone","say":["Dwight Schrute. Yes, I would. Thank you. ",{"act":"hangs up"}," Jordan, gather my things from my desk. ",{"act":"Dwight walks to the manager's office, rubs the door frame, sits at the desk reverently"}]}
+{"who":"jim","manner":"on the phone","say":["Well, I really appreciate the offer, but I'm just happy the way things are. Okay. Thank you. ",{"act":"to Pam"}," That was Jo, asking me if I wanted to take over as acting manager while they find a replacement. I told her... I don't want to mess this up, right? There's a consensus, people are happy."]}
+{"who":"dwight","manner":"on the phone","say":["Dwight Schrute. Yes, I would. Thank you. ",{"act":"hangs up"}," Jordan, gather my things from my desk. ",{"act":"Dwight walks to the manager's office, rubs the door frame, sits at the desk reverently"}]}
 {"who":"jim","say":"Wait..."}
 {"who":"pam","say":"What have you done?"}
 {"who":"dwight","say":"Mose... you'll never guess where I am right now."}
@@ -20,7 +20,7 @@
 {"who":"pam","say":"Do I at least get to go with you in this fantasy?"}
 {"who":"jim","say":"You'd slow me down."}
 {"scene":5}
-{"who":"jim","say":["Dwight has been acting manager for three months now. No. A week. Just feels like three months. Let's see, we all have to punch in to a time clock, which is very old, very strong, and has a slot about the size of a finger. ",{"act":"Jim puts a pencil into the time clock and pulls it out broken in half"}," We were all given new business cards big enough to set us apart from the competition, which is how I learned that our titles are all now Junior Employee. Our lunch breaks are staggered to prevent wasting time. Mine's at 10:30, and I find that the first hour of the day goes by a lot quicker than the second seven hours."]}
+{"who":"jim","mode":"talking-head","say":["Dwight has been acting manager for three months now. No. A week. Just feels like three months. Let's see, we all have to punch in to a time clock, which is very old, very strong, and has a slot about the size of a finger. ",{"act":"Jim puts a pencil into the time clock and pulls it out broken in half"}," We were all given new business cards big enough to set us apart from the competition, which is how I learned that our titles are all now Junior Employee. Our lunch breaks are staggered to prevent wasting time. Mine's at 10:30, and I find that the first hour of the day goes by a lot quicker than the second seven hours."]}
 {"who":"pam","say":"Stop stalling! Come on."}
 {"scene":6}
 {"who":"all","say":"I pledge allegiance to the flag of the United States of America, and to the republic for which it stands, one nation..."}
@@ -65,15 +65,15 @@
 {"who":"dwight","say":"You expect me to believe that you're starting a rebellion?"}
 {"who":"jim","say":["Nope. Social club. God, I hate when everybody calls us a rebellion. ",{"act":"Darryl enters and brandishes his fist, Jim returns the gesture"}]}
 {"who":"dwight","say":"Okay, you know what? I would love to join The Fist."}
-{"who":"jim","say":["And we would love to have you. But not today. Unfortunately, it's a bad day, what with Operation Overthrow and everything, but I have noted it.  ",{"act":"Dwight tears the sign down, Jim hangs two signs in its place"}]}
+{"who":"jim","say":["And we would love to have you. But not today. Unfortunately, it's a bad day, what with Operation Overthrow and everything, but I have noted it. ",{"act":"Dwight tears the sign down, Jim hangs two signs in its place"}]}
 {"scene":10}
 {"who":"kevin","say":[{"act":"inputting numbers into the copier and holding up the line"}," One..."]}
 {"scene":11}
-{"who":"stanley","say":"[refills his coffee near a sign that reads \"Honor System:"}
+{"who":"stanley","say":[{"act":"refills his coffee near a sign that reads \"Honor System: $0.50\" with a camera pointed at it"}]}
 {"scene":12}
 {"who":"andy","say":["Pam, I have to show you this video. You're gonna love it. It's Beyonce falling with a fart mixed in. ",{"act":"buzzer to indicate a blocked web site"}]}
 {"scene":13}
-{"who":"dwight","say":"I will never be happier than I am right now. I will also never be less happy. I will be at my current maximum happiness for the rest of my life. Because I am manager of the Scranton Branch of Dunder Mifflin. Acting Manager."}
+{"who":"dwight","mode":"talking-head","say":"I will never be happier than I am right now. I will also never be less happy. I will be at my current maximum happiness for the rest of my life. Because I am manager of the Scranton Branch of Dunder Mifflin. Acting Manager."}
 {"scene":14}
 {"who":"kevin","say":[{"act":"looking at empty vending machine"}," No food now? Someone has to do something about Dwight!"]}
 {"who":"creed","say":"He put some snacks in the freezer for us."}
@@ -81,7 +81,7 @@
 {"who":"creed","say":"No. The blueberry Slurpee pouch."}
 {"who":"phyllis","say":"He means the ice pack."}
 {"scene":15}
-{"who":"erin","manner":"on phone","say":["2:00 should probably be okay. I can either take your number or - ",{"act":"Gabe ends the call"}]}
+{"who":"erin","manner":"on the phone","say":["2:00 should probably be okay. I can either take your number or - ",{"act":"Gabe ends the call"}]}
 {"who":"gabe","say":"I'm sorry. This can't wait."}
 {"who":"erin","say":"He's just gonna call back."}
 {"who":"gabe","say":["Erin, I am in love with you. I don't believe in much, okay? I don't believe in horoscopes. I don't believe in Christmas. Uh, uh, I sure as hell don't believe in God. ",{"act":"Erin and Angela both look taken aback"}]}
@@ -90,7 +90,7 @@
 {"who":"erin","say":"Dwight doesn't trust robots to give us our messages."}
 {"who":"gabe","say":["Well... it's just... ",{"act":"ringing"}," it messes up my rhythm."]}
 {"scene":16}
-{"who":"erin","say":"I'm taking a break from dating. Gabe was a great guy with so many wonderful qualities, but it was a challenge being touched by him."}
+{"who":"erin","mode":"talking-head","say":"I'm taking a break from dating. Gabe was a great guy with so many wonderful qualities, but it was a challenge being touched by him."}
 {"scene":17}
 {"who":"jim","say":"Wow, you've really embraced the whole Bond villain aesthetic."}
 {"who":"dwight","say":"Ah, Jim, Jim, Jim. The gun is a Beaumont-Adams. Jo collects them. I thought we could have some nice small talk about it. And the piranha's a rescue."}
@@ -107,7 +107,7 @@
 {"who":"jim","manner":"quietly","say":"If you get promoted, and if you haven't fallen in love with me by then."}
 {"who":"dwight","say":"What?"}
 {"scene":18}
-{"who":"jim","say":"If I had thought that there was a real chance that Dwight would be permanent manager, I would have pre-quit. And you might be saying to yourself, \"Well that's pretty premature to think,\" but I always say, it's better to be pre-pre-preprepared."}
+{"who":"jim","mode":"talking-head","say":"If I had thought that there was a real chance that Dwight would be permanent manager, I would have pre-quit. And you might be saying to yourself, \"Well that's pretty premature to think,\" but I always say, it's better to be pre-pre-preprepared."}
 {"scene":19}
 {"who":"dwight","say":"How you doing, Jordan?"}
 {"who":"jordan","say":"I'm good."}
@@ -181,7 +181,7 @@
 {"who":"phyllis","say":"How's your hearing?"}
 {"who":"andy","say":"Temporary deafness in one ear. It was both ears. I couldn't hear a thing Darryl was saying while we were in the waiting room."}
 {"scene":24}
-{"who":"darryl","say":["I was talking like this. ",{"act":"mouths words while pointing to his ear"}," I don't feel good about it, but he just kept calling himself a gunshot victim and it got to me."]}
+{"who":"darryl","mode":"talking-head","say":["I was talking like this. ",{"act":"mouths words while pointing to his ear"}," I don't feel good about it, but he just kept calling himself a gunshot victim and it got to me."]}
 {"scene":25}
 {"who":"kelly","say":"Dwight, I would like tomorrow off so that I can go on my American Idol audition."}
 {"who":"dwight","say":"American Idol? What? No."}

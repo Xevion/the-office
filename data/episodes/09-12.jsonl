@@ -1,10 +1,10 @@
 {"scene":1}
-{"who":"dwight","say":"Gotta clear out these file cabinets people, a lot of these are dead accounts. \"Scranton Mimeograph Corp?\" I don't think we're doing business with them any time soon. That's odd.  A letter from Robert Dunder. \"A valuable artifact has come into my possession. I have hidden it until such time as a person of strong intellect may safely recover it. This golden chalice is of immeasurable historical and religious significance.\" The Holy Grail."}
+{"who":"dwight","say":"Gotta clear out these file cabinets people, a lot of these are dead accounts. \"Scranton Mimeograph Corp?\" I don't think we're doing business with them any time soon. That's odd. A letter from Robert Dunder. \"A valuable artifact has come into my possession. I have hidden it until such time as a person of strong intellect may safely recover it. This golden chalice is of immeasurable historical and religious significance.\" The Holy Grail."}
 {"scene":2}
-{"who":"pam","manner":"on phone","say":": Did you send Dwight on a quest for the Holy Grail?"}
+{"who":"pam","manner":"on the phone","say":": Did you send Dwight on a quest for the Holy Grail?"}
 {"who":"jim","say":["I think I'm a little too busy these days to s-- ",{"act":"whispering"}," Oh ,my God. I did send Dwight on a quest for the Holy Grail."]}
 {"scene":3}
-{"who":"jim","say":"The Dunder Code! I completely forgot about that prank. That had to be like six or seven years ago. Stayed late every night for a month. Had a lot more free time back then."}
+{"who":"jim","mode":"talking-head","say":"The Dunder Code! I completely forgot about that prank. That had to be like six or seven years ago. Stayed late every night for a month. Had a lot more free time back then."}
 {"scene":4}
 {"who":"kevin","say":"I don't get it."}
 {"who":"dwight","say":"Aha! A lightbulb."}
@@ -13,7 +13,7 @@
 {"who":"kevin","say":"Whoa."}
 {"who":"dwight","say":"\"Higher than numbers go.\" The ceiling above accounting!"}
 {"who":"angela","say":"Dwight! Down, Dwight! Dwight!"}
-{"who":"jim","manner":"on phone","say":": Man, I wish I was there to see his face when he gets to the end ..."}
+{"who":"jim","manner":"on the phone","say":": Man, I wish I was there to see his face when he gets to the end ..."}
 {"scene":5}
 {"who":"jim","say":"...and finds the... fake grail? No grail?"}
 {"scene":6}
@@ -53,14 +53,14 @@
 {"who":"nellie","say":"You two are geniuses. And I am a genius putting you two together."}
 {"who":"erin","say":"All right."}
 {"scene":16}
-{"who":"erin","say":"Pete and I work well together -- not that there's anything special about Pete. It could be any guy... or girl- not that I'm into girls. Not that I'm into Pete. Ugh! What was the question?"}
+{"who":"erin","mode":"talking-head","say":"Pete and I work well together -- not that there's anything special about Pete. It could be any guy... or girl- not that I'm into girls. Not that I'm into Pete. Ugh! What was the question?"}
 {"scene":17}
 {"who":"jim","say":"Hey."}
 {"who":"coworker","say":"Hey Jim. Peter Rowley at Bridgeport Capital requested a meeting at lunch."}
 {"who":"jim","say":"Okay. Can we keep it on the early side, though? I got that thing in Scranton later."}
-{"who":"co-worker","say":"Uh sure. No problem."}
+{"who":"coworker","say":"Uh sure. No problem."}
 {"scene":18}
-{"who":"jim","say":"Cece's ballet recital is today. I cannot wait. I've been working with her on her move. It's called the Cece Spin and Kiss. Do you want to see it? It's kind of like this. It's pretty cute, right?"}
+{"who":"jim","mode":"talking-head","say":"Cece's ballet recital is today. I cannot wait. I've been working with her on her move. It's called the Cece Spin and Kiss. Do you want to see it? It's kind of like this. It's pretty cute, right?"}
 {"scene":19}
 {"who":"dwight","say":"Pfft, \"Athlead\"? Please. They're too lazy to call it Athletes Lead? Jim should just call it \"Stumpany,\" for \"Stupid Company.\""}
 {"who":"darryl","say":"Nothing stupid about working for yourself. Hanging out with pro athletes, getting free tickets to the games. That's why I'm doing it."}
@@ -69,7 +69,7 @@
 {"who":"dwight","say":"What?"}
 {"who":"darryl","say":"Yep."}
 {"scene":20}
-{"who":"dwight","manner":"on phone","say":"Hey, Halpert, what's the big idea? First you jump ship. Now you're stealing Darryl too. When will it end?"}
+{"who":"dwight","manner":"on the phone","say":"Hey, Halpert, what's the big idea? First you jump ship. Now you're stealing Darryl too. When will it end?"}
 {"who":"jim","say":"Well, take your worst fear and multiply it by infinity."}
 {"who":"dwight","say":"You won't stop until you've poached us all."}
 {"who":"jim","say":"Yeah. Even you."}
@@ -83,7 +83,7 @@
 {"who":"pam","say":"Oh, no, Kevin, it's not a joke. Angela's husband put me up for a- um, just never mind."}
 {"who":"angela","say":"I have no information. But I'm sure as soon as they know, they'll call you."}
 {"scene":23}
-{"who":"pam","say":"Senator Lipton helped me submit my design for a new mural on a building downtown. Now I'm just waiting to hear from the selection committee. But, you know, let's be realistic. There are a ton of great artists in Scranton with way more experience. I mean, who are they gonna go with -- some nobody like me or a big name like Tracy Fleeb?"}
+{"who":"pam","mode":"talking-head","say":"Senator Lipton helped me submit my design for a new mural on a building downtown. Now I'm just waiting to hear from the selection committee. But, you know, let's be realistic. There are a ton of great artists in Scranton with way more experience. I mean, who are they gonna go with -- some nobody like me or a big name like Tracy Fleeb?"}
 {"scene":24}
 {"who":"pam","say":"Well, I'm heading out to Cece's dance recital."}
 {"who":"oscar","say":"Aw."}
@@ -91,7 +91,7 @@
 {"who":"pam","say":"Hey, Cece, Daddy's gonna have dinner with us tonight after he comes to your recital. Are you excited?"}
 {"who":"cece","say":"Yeah."}
 {"who":"pam","say":"Let's call him."}
-{"who":"none","say":[{"act":"line trilling"}]}
+{"act":"line trilling"}
 {"who":"jim","say":"Hey. I was just about to call you."}
 {"who":"pam","say":"Hey, Hon, are you close?"}
 {"who":"jim","say":"I am still in Philly, actually."}
@@ -107,7 +107,7 @@
 {"who":"jim","say":"Okay, okay, you know, just sometimes you're not the best with the phone."}
 {"who":"pam","say":"I know how to operate my phone, okay? Listen, we're getting close. We will talk to you later. Say, \"Bye, Daddy.\""}
 {"who":"cece","say":"Bye, Daddy."}
-{"who":"jim","say":["Bye.  ",{"act":"pause"}," Yep. See, you've still got to press \"End,\" Pam."]}
+{"who":"jim","say":["Bye. ",{"act":"pause"}," Yep. See, you've still got to press \"End,\" Pam."]}
 {"who":"cece","say":"Press \"End.\""}
 {"scene":26}
 {"who":"pete","say":"Oh, check it out. This is our first real \"Like.\""}
@@ -122,7 +122,7 @@
 {"who":"erin","say":"No, you go -- okay."}
 {"who":"pete","say":"All right, all right.Okay, start over."}
 {"scene":27}
-{"who":"nellie","say":"Oh, no, no, no, no. Oh God. Andy has just started to be nice to me, I just sent his girlfriend into the arms of a younger man.  \"Our social media presence should be hot, hot, hot. Go at it vigorously.\" I did everything but unzip their pants for them. Oh, God, Nellie."}
+{"who":"nellie","mode":"talking-head","say":"Oh, no, no, no, no. Oh God. Andy has just started to be nice to me, I just sent his girlfriend into the arms of a younger man. \"Our social media presence should be hot, hot, hot. Go at it vigorously.\" I did everything but unzip their pants for them. Oh, God, Nellie."}
 {"scene":28}
 {"who":"dwight","say":"Hey, everybody. Uh, coffee order is going around -- on me. Just sign your name below."}
 {"who":"all","say":[{"act":"murmuring"}]}
@@ -134,9 +134,9 @@
 {"who":"dwight","say":"Yeah, we'll see about that."}
 {"scene":29}
 {"who":"dwight","say":"Bust out your complaint files. I need everything you've got on Darryl since he started working for Jim in the last few weeks. Break it down by keyword, okay? \"Infuriating, irresponsible\"..."}
-{"who":"clark","say":"They got us set up with Windows 95,  so you're kind of dreaming here."}
+{"who":"clark","say":"They got us set up with Windows 95, so you're kind of dreaming here."}
 {"who":"dwight","say":"Okay, I'm gonna need you to print it out."}
-{"who":"none","say":[{"act":"dot matrix printer beeping and whirring loudly"}]}
+{"act":"dot matrix printer beeping and whirring loudly"}
 {"scene":30}
 {"who":"dwight","say":[{"act":"writing on white board"}," Customer Loyalty. What is it? Can you hold it in your hand? Can you nudge it with your finger? Can you dump it on a woman? No. Why? Because it's an idea. But what does it mean?"]}
 {"who":"kevin","say":"Ooh, it's when you get a free sandwich after you've already eaten ten sandwiches."}
@@ -144,7 +144,7 @@
 {"who":"mr-romanko","say":"I wouldn't say a rage."}
 {"who":"darryl","say":"Mr. Romanko, we were a day late on one of your deliveries, but two of our trucks were down for repairs. It's very unlikely it would happen again."}
 {"who":"mr-romanko","say":"Thank you. Thank you."}
-{"who":"dwight","say":"No, you're not going anywhere, okay? You are angry, and we are gonna hear you out, all right? Because business is about relationships, and the key to relationships is what, Darryl?  L-"}
+{"who":"dwight","say":"No, you're not going anywhere, okay? You are angry, and we are gonna hear you out, all right? Because business is about relationships, and the key to relationships is what, Darryl? L-"}
 {"who":"darryl","say":"Loyalty."}
 {"who":"dwight","say":"Loyalty."}
 {"who":"nellie","say":"Loyalty is exactly right."}
@@ -168,9 +168,9 @@
 {"who":"kevin","say":"Okay, this is really hard to follow. Can we just say Pete because that's the guy that Erin's flirting with?"}
 {"scene":31}
 {"who":"dance-teacher","say":"Ladies and gentlemen, the Little Ladybug Ballerinas."}
-{"who":"none","say":[{"act":"Twinkle, Twinkle, Little Star plays"}]}
+{"act":"Twinkle, Twinkle, Little Star plays"}
 {"who":"ballerinas","say":"One, two, three."}
-{"who":"none","say":[{"act":"Pam's cell phone ringing"}]}
+{"act":"Pam's cell phone ringing"}
 {"who":"parent-in-audience","say":"Really?"}
 {"who":"pam","say":"Oh, I'm sorry. Sorry."}
 {"who":"ballerinas","say":"One, two, three."}
@@ -199,15 +199,15 @@
 {"who":"erin","say":"Nellie, you have to shut down the task force. I'm not sure if you need to start a new task force to do that, but please just shut down the task force."}
 {"who":"nellie","say":"I suppose that will- that will be all right, yeah."}
 {"scene":35}
-{"who":"nellie","say":"Most relationships eventually die on their own, but sometimes they just need a little pillow over the face. You're welcome, Andy. And you're welcome, my own ass."}
+{"who":"nellie","mode":"talking-head","say":"Most relationships eventually die on their own, but sometimes they just need a little pillow over the face. You're welcome, Andy. And you're welcome, my own ass."}
 {"scene":36}
 {"who":"investor","say":"Listen, I appreciate you taking the time with me."}
 {"who":"coworker","say":"Peter, please. We completely understand your concerns here. Let us just show you the latest projections. Jim?"}
 {"who":"jim","say":"Uh, Wade actually has those on the road, but he's gonna be calling in with those numbers any second. So just hold on one s-"}
-{"who":"none","say":[{"act":"cell phone vibrates"}]}
+{"act":"cell phone vibrates"}
 {"who":"jim","say":"Oh, actually... uh, nope. That is my wife. Again, he'll be calling in any second."}
 {"scene":37}
-{"who":"pam","manner":"on phone","say":"Hey, uh, give me a call back when you get a chance. Cece did great, and I want to tell you something."}
+{"who":"pam","manner":"on the phone","say":"Hey, uh, give me a call back when you get a chance. Cece did great, and I want to tell you something."}
 {"scene":38}
 {"who":"lonny","say":"Hey boss, you gotta jump on a delivery."}
 {"who":"darryl","say":"I don't do that anymore."}
@@ -218,7 +218,7 @@
 {"who":"dwight","say":["You looking for fun? It just found you! Woo! ",{"act":"laughs"}," Here we go! Yeah!"]}
 {"scene":40}
 {"who":"dwight","say":"Yes, we will be delivering a shipment of paper today, but I will also be delivering you a big shipment of fun!"}
-{"who":"none","say":[{"act":"We are young plays on radio"}]}
+{"act":"We are young plays on radio"}
 {"who":"darryl","say":["How far is this place? ",{"act":"turns off radio"}]}
 {"who":"dwight","say":["Uh, not far at all, but I thought along the way, we could play some sports. ",{"act":"throws small ball at Darryl"}]}
 {"who":"darryl","say":"Fun."}
@@ -235,7 +235,7 @@
 {"who":"nellie","say":"\"What we have\"?"}
 {"who":"toby","say":"Mm-hmm."}
 {"scene":42}
-{"who":"nellie","say":"I just remembered... I kissed that man. Oh, no. Oh, no."}
+{"who":"nellie","mode":"talking-head","say":"I just remembered... I kissed that man. Oh, no. Oh, no."}
 {"scene":43}
 {"who":"dwight","say":"Yes. Fast food. I'll take a burger over a gross Philly cheese-steak any day."}
 {"who":"darryl","say":"They have fast food in Philly."}
@@ -245,7 +245,7 @@
 {"who":"dwight","say":"Thank you."}
 {"who":"darryl","say":"It's 30 degrees out. You drinkin' a mildshake?"}
 {"who":"dwight","say":["Nope. ",{"act":"throwing milkshake"}," Fire in the hole! ",{"act":"laughs"}," Oh, yeah! Now that's what working at a paper company's all about!"]}
-{"who":"none","say":[{"act":"Darryl take keys out of ignition"}]}
+{"act":"Darryl take keys out of ignition"}
 {"who":"dwight","say":"Wait, what you doing? No, I need the k- We have to go."}
 {"who":"darryl","say":"You just threw a milkshake in a restaurant where they make minimum wage."}
 {"who":"dwight","say":"It's a youtube thing! Let's go. Let's go. Come on, they're coming."}
@@ -256,7 +256,7 @@
 {"who":"pam","say":"All right, you don't have to."}
 {"who":"kevin","say":"Let's get this over with, Pam."}
 {"who":"pam","say":"Okay."}
-{"who":"none","say":[{"act":"sound of applause on phone"}]}
+{"act":"sound of applause on phone"}
 {"who":"oscar","say":"Oh."}
 {"who":"pam","say":"Wait. What?"}
 {"who":"pam","say":[{"act":"recorded on phone"}," Excuse me, I have to get back to work."]}
@@ -265,7 +265,7 @@
 {"who":"angela","say":"Oscar, don't rub it in. I'm sure Pam is already kicking herself for choosing a phone call over her child."}
 {"who":"pam","say":"Well, it was an important phone call."}
 {"scene":45}
-{"who":"pam","say":["I haven't told anyone here about the mural yet. I want Jim to be the first to know. Whenever I tell him good news, he's always like, \"Beesly!\" I love that. Only thing better than getting the job- \"Beesly!\" ",{"act":"chuckles"}]}
+{"who":"pam","mode":"talking-head","say":["I haven't told anyone here about the mural yet. I want Jim to be the first to know. Whenever I tell him good news, he's always like, \"Beesly!\" I love that. Only thing better than getting the job- \"Beesly!\" ",{"act":"chuckles"}]}
 {"scene":46}
 {"who":"pete","say":"Hey."}
 {"who":"erin","say":"Hello, Peter."}
@@ -294,7 +294,7 @@
 {"who":"pam","say":"Night"}
 {"who":"creed","say":"Night"}
 {"who":"pam","say":"Night, Creed."}
-{"who":"none","say":[{"act":"cell phone rings"}]}
+{"act":"cell phone rings"}
 {"who":"pam","say":"Hey."}
 {"who":"jim","say":"Hey."}
 {"who":"pam","say":"So, how's it going?"}

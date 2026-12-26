@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"michael","say":[{"act":"sitting on the roof of the office building"}," Well, I'm moving to Colorado to start my new life with Holly. Just up here, getting used to the altitude."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"sitting on the roof of the office building"}," Well, I'm moving to Colorado to start my new life with Holly. Just up here, getting used to the altitude."]}
 {"who":"dwight","say":[{"act":"walking up"}," Michael?"]}
 {"who":"michael","say":"Yes?"}
 {"who":"dwight","say":"I've got a treat for you!"}
@@ -34,7 +34,7 @@
 {"scene":3}
 {"who":"deangelo","say":"Dead man walking."}
 {"scene":4}
-{"who":"michael","say":"Sad? No, no, no. I don't leave 'til tomorrow, so... Tomorrow I will be a wreck."}
+{"who":"michael","mode":"talking-head","say":"Sad? No, no, no. I don't leave 'til tomorrow, so... Tomorrow I will be a wreck."}
 {"scene":5}
 {"who":"gabe","say":[{"act":"sees Andy walk into the Men's Room and follows him in"}," Stay away from Erin! ",{"act":"cornering him in the bathroom"}]}
 {"who":"andy","say":"Hey!"}
@@ -74,13 +74,13 @@
 {"who":"pam","say":"Hot fudge?"}
 {"who":"michael","say":["Sounds good. Fudge it up! ",{"act":"all seem surprised at Michael's behavior"}]}
 {"scene":10}
-{"who":"michael","say":[{"act":"holding up his \"World's Best Boss Mug\""}," I bought this for myself. And yesterday, they gave me this. ",{"act":"holds up a Dundie that reads, 'World's Best Boss 2011, Michael G. Scott', throws his mug into the garbage can and places his Dundie at the front of his desk"}," I still need something to drink out of though."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"holding up his \"World's Best Boss Mug\""}," I bought this for myself. And yesterday, they gave me this. ",{"act":"holds up a Dundie that reads, 'World's Best Boss 2011, Michael G. Scott', throws his mug into the garbage can and places his Dundie at the front of his desk"}," I still need something to drink out of though."]}
 {"scene":11}
 {"who":"michael","say":[{"act":"pulls out a list of everyone in the office, then puts it back in his jacket"}," Attention everyone, before I leave tomorrow I would like to reveal a secret I have kept for over twenty years. A secret about Phyllis."]}
 {"who":"phyllis","say":"Please Michael."}
 {"who":"michael","say":["When Phyllis was in high school, she was so... cute. ",{"act":"Phyllis looks relieved"}," And she still is."]}
 {"scene":12}
-{"who":"phyllis","say":"I thought he knew about the baby I gave away."}
+{"who":"phyllis","mode":"talking-head","say":"I thought he knew about the baby I gave away."}
 {"scene":13}
 {"who":"phyllis","say":[{"act":"holds up mittens she's knitting"}," Look Michael, it's a going away present so your hands won't get cold."]}
 {"who":"michael","say":"Ahh."}
@@ -89,7 +89,7 @@
 {"who":"phyllis","say":["It's cute. ",{"act":"plays with it"}]}
 {"who":"michael","say":["Stanley, you love your Sudoku and your puzzles, I bestow upon you, my felt. ",{"act":"gives Stanley a small felt table"}," May you never lose the fun loving quality in life."]}
 {"who":"stanley","say":"Where's the rest of it, it's got no balls."}
-{"who":"michael","say":["Well, okay... And Andy, Andy who needs confidence  that he is a great salesman. I give you, my clients, our ten most important accounts. ",{"act":"other salesmen look outraged"}]}
+{"who":"michael","say":["Well, okay... And Andy, Andy who needs confidence that he is a great salesman. I give you, my clients, our ten most important accounts. ",{"act":"other salesmen look outraged"}]}
 {"who":"andy","say":"Wow."}
 {"who":"stanley","say":[{"act":"angry"}," Yeah wow!"]}
 {"who":"andy","say":"You know I'm the worst salesman here right?"}
@@ -104,9 +104,9 @@
 {"who":"andy","say":"No."}
 {"who":"phyllis","to":"dwight","say":"Do you believe that?!"}
 {"scene":14}
-{"who":"dwight","say":"I've given up expecting Michael to do the right thing. Or the decent thing. Or even the comprehensible thing."}
+{"who":"dwight","mode":"talking-head","say":"I've given up expecting Michael to do the right thing. Or the decent thing. Or even the comprehensible thing."}
 {"scene":15}
-{"who":"deangelo","say":["I used to be obese. Once you've conquered obesity, everything else is easy. Life literally moves in slow motion. I'm not saying I'm superman, but, let me just put it this way. If I were shot in the head, I'm pretty sure everything would be fine. I almost welcome it. ",{"act":"winks"}]}
+{"who":"deangelo","mode":"talking-head","say":["I used to be obese. Once you've conquered obesity, everything else is easy. Life literally moves in slow motion. I'm not saying I'm superman, but, let me just put it this way. If I were shot in the head, I'm pretty sure everything would be fine. I almost welcome it. ",{"act":"winks"}]}
 {"scene":16}
 {"who":"michael","say":"Kevin, I have something for you."}
 {"who":"kevin","say":["Oh! ",{"act":"Michael unrolls it to reveal it is a caricature of Kevin as a pig eating pizza"}]}
@@ -123,7 +123,7 @@
 {"who":"michael","say":[{"act":"quietly groans"}," Okay, you know what? Just do your best buddy! Okay, Oscar, you are very smart, and you have a gigantic education. And, I think of you as my scarecrow, because you gave me a brain. So that's why I made you this. ",{"act":"takes a sack tied in the upper middle making a crude head, with a face drawn on, obviously the product of poor craftsmanship, Oscar pretends to like it"}]}
 {"who":"oscar","say":"Thank you Michael. It's beautiful."}
 {"scene":17}
-{"who":"michael","manner":"laughing","say":["It looks like a ",{"act":"more laughing"}," It looks like it was made by a two year old monkey on a farm! He just accepted, accepted that I put all this work into it! ",{"act":"laughs more"}," He has the lowest opinion of me, of anybody!"]}
+{"who":"michael","mode":"talking-head","manner":"laughing","say":["It looks like a ",{"act":"more laughing"}," It looks like it was made by a two year old monkey on a farm! He just accepted, accepted that I put all this work into it! ",{"act":"laughs more"}," He has the lowest opinion of me, of anybody!"]}
 {"scene":18}
 {"who":"michael","say":"Was it just me, or did you think that we were going to have sex at some point?"}
 {"who":"angela","say":"It was just you..."}
@@ -170,8 +170,8 @@
 {"who":"kevin","say":["No, it's just... that old shredder sucks. ",{"act":"Michael looks tearful"}," Just get one that'll shred magazines."]}
 {"who":"pam","say":"I don't think any of them are supposed to shred magazines."}
 {"scene":23}
-{"who":"michael","manner":"crying","say":["I can't do this. All the channels are gonna be different there. I'm not gonna be able to find my shows. I'm not going to start improv at level one, and I don't think my credits will transfer. Ugh, and you know what? I just figured out where I was supposed to go to vote. ",{"act":"picks World's Best Boss mug out of the trashcan and puts it back on his desk"}," I gotta call her, and I'm going to tell her, that I cannot come. ",{"act":"dials on his phone"}]}
-{"who":"holly","manner":"on phone","say":"Hello there!"}
+{"who":"michael","mode":"talking-head","manner":"crying","say":["I can't do this. All the channels are gonna be different there. I'm not gonna be able to find my shows. I'm not going to start improv at level one, and I don't think my credits will transfer. Ugh, and you know what? I just figured out where I was supposed to go to vote. ",{"act":"picks World's Best Boss mug out of the trashcan and puts it back on his desk"}," I gotta call her, and I'm going to tell her, that I cannot come. ",{"act":"dials on his phone"}]}
+{"who":"holly","manner":"on the phone","say":"Hello there!"}
 {"who":"michael","say":"Hi. What is the name of our town?"}
 {"who":"holly","say":"Boulder. Is something wrong? Are you okay?"}
 {"who":"michael","say":"No, no. I just needed to hear your voice."}
@@ -182,7 +182,7 @@
 {"who":"holly","say":"Well I'll see you tonight. I'll pick you up outside baggage claim."}
 {"who":"michael","say":"Okay. I'll see you tonight. I love you."}
 {"who":"holly","say":"I love you too."}
-{"who":"michael","say":[{"act":"hangs up and composes himself"}," Yes, so I know I told everybody that tomorrow is my last day, but I'm, I'm gonna be leaving tonight. I head to the airport at four. ",{"act":"looks at the list of members of the office, with some names crossed out"}," And I have said goodbye to half of them."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"hangs up and composes himself"}," Yes, so I know I told everybody that tomorrow is my last day, but I'm, I'm gonna be leaving tonight. I head to the airport at four. ",{"act":"looks at the list of members of the office, with some names crossed out"}," And I have said goodbye to half of them."]}
 {"scene":24}
 {"who":"toby","say":"Well you know Michael, I have a brother in Boulder. Rory Flenderson. You should look him up."}
 {"who":"michael","say":[{"act":"grimaces and nods, Toby nods back at him"}," Okay."]}
@@ -296,13 +296,13 @@
 {"who":"dwight","say":"Yes."}
 {"who":"michael","say":["So I wanted to give you that. ",{"act":"hands him the envelope"}," It's a letter of recommendation. ",{"act":"Dwight looks eager. Michael nods to him and walks away"}]}
 {"scene":37}
-{"who":"dwight","say":["This is gonna be good. ",{"act":"eagerly reading the letter"}," To whom it may concern. ",{"act":"off to the side"}," Good, real personal. Thanks Michael. ",{"act":"reading again"}," The dictionary defines superlative as:"]}
+{"who":"dwight","say":["This is gonna be good. ",{"act":"eagerly reading the letter"}," To whom it may concern. ",{"act":"off to the side"}," Good, real personal. Thanks Michael. ",{"act":"reading again"}," The dictionary defines superlative as: of the highest kind, quality, or order, surpassing all else, or others. Supreme. ",{"act":"to the side again"}," That's great, if I wanted the dictionary definition I'd buy a dictionary. ",{"act":"reading again, slowly gets sadder"}," I define it as Dwight Schrute. As a sales executive, as a leader, as a man, and as a friend, he is of the highest kind, quality, and order. Supreme. ",{"act":"holding back tears"}," Lot's more like that, really repetitive. What's this? ",{"act":"pulling out a small card from the envelope. Reads it"}," Two forty five, behind the building. Paintball. ",{"act":"checks his watch quickly"}," Ohhh, yeah."]}
 {"scene":38}
 {"who":"dwight","say":[{"act":"opening his trunk excitedly and gets out his paintball gear, takes his gun and looks for Michael, gives up, Michael jumps out of the dumpster shooting, they shoot each other, yell, laugh, and taunt, having a great time"}]}
 {"scene":39}
 {"who":"michael","say":[{"act":"in the office, crosses Dwight off his list. He has paint in his messed up hair, and is containing his laughter"}]}
 {"scene":40}
-{"who":"deangelo","say":[{"act":"giving his and Andy's pitch to a client"}," I would just like to start off saying, I have not worked with Mr. Andy Bernard for very long, I can say, is that he is no Michael Scott. I can't sit here and tell you he's gonna be a success. I can't sit here and tell you that he's even the best man for the job. ",{"act":"Andy looks awkward"}," But I can say this:"]}
+{"who":"deangelo","say":[{"act":"giving his and Andy's pitch to a client"}," I would just like to start off saying, I have not worked with Mr. Andy Bernard for very long, I can say, is that he is no Michael Scott. I can't sit here and tell you he's gonna be a success. I can't sit here and tell you that he's even the best man for the job. ",{"act":"Andy looks awkward"}," But I can say this: He's got potential. Sure. You know, I always say: go big, or go home. You go with This guy, you could be making the biggest mistake of your life, OR, the biggest, Good decision of your life. It's either gonna be the best thing you ever did, or the worst thing you ever did. If you want some boring, white bread clock-watcher who's gonna get you your paper when you ordered it, for the agreed upon price, ",{"act":"Andy looks hopeful"}," Andy's not your guy. ",{"act":"Andy deflates"}," You ever play Russian Roulette? ",{"act":"scoffs"}," Time to spin the chamber horse. By signing up for another year. ",{"act":"hands the client a folder he needs signed for another year's contract"}]}
 {"scene":41}
 {"who":"jim","say":[{"act":"Michael walks into the office, still a mess"}," Ahh, what happened to you?"]}
 {"who":"michael","say":"You should see the other guy."}
@@ -315,7 +315,7 @@
 {"scene":43}
 {"who":"michael","say":[{"act":"in his office talking to Creed, Gabe, and Meredith in that order"}," Whether you're scared of dying, or dying Alone, or dying drunk in a ditch. Don't be. It's going to be okay."]}
 {"scene":44}
-{"who":"michael","say":"Yeah I was tripling up. There's not enough time in the day to have a special moment with everybody."}
+{"who":"michael","mode":"talking-head","say":"Yeah I was tripling up. There's not enough time in the day to have a special moment with everybody."}
 {"scene":45}
 {"who":"michael","say":[{"act":"Gabe is still standing in front of Michael's desk"}," And you, why are you still here."]}
 {"who":"gabe","say":[{"act":"sounding hurt"}," I'm either going to quit today, or stay to make sure that Andy's career is destroyed."]}
@@ -372,11 +372,11 @@
 {"who":"creed","say":[{"act":"drinking from Michael's World's Best Boss mug"}," See ya tomorrow boss!"]}
 {"who":"michael","say":["Later guys. ",{"act":"leaves the office"}]}
 {"scene":50}
-{"who":"michael","say":["Got almost everybody. So... Holly's my family now. ",{"act":"you see video of Michael getting into the cab, and driving off. As the cab leaves, Pam drives in"}," She's my family. The babies that I make with her, will be my children. The people that you work with, are just... when you get down to it... your very best friends. They say, on your deathbed, you never wish you spent more time at the office. But I will. Gotta be a lot better than a deathbed. ",{"act":"You see Michael getting out and entering the airport, and going through security"}," I actually don't understand deathbeds. I mean, who would buy that?"]}
+{"who":"michael","mode":"talking-head","say":["Got almost everybody. So... Holly's my family now. ",{"act":"you see video of Michael getting into the cab, and driving off. As the cab leaves, Pam drives in"}," She's my family. The babies that I make with her, will be my children. The people that you work with, are just... when you get down to it... your very best friends. They say, on your deathbed, you never wish you spent more time at the office. But I will. Gotta be a lot better than a deathbed. ",{"act":"You see Michael getting out and entering the airport, and going through security"}," I actually don't understand deathbeds. I mean, who would buy that?"]}
 {"scene":51}
-{"who":"michael","say":[{"act":"putting his shoes back on, talking to the camera crew"}," Well, I guess this is it. Hey will you guys let me know if this ever airs? Thank you. Alright... Oh! ",{"act":"pulls out his mic from his shirt"}," This is gonna feel so good, getting this thing off my chest. ",{"act":"he hands them the body mic, when he speaks it is inaudible now"}," That's what she said! ",{"act":"waves goodbye and walks off to his gate, halfway there Pam comes running up to him and they hug for a while. They say their goodbyes to each other, and Michael walks off for good"}]}
+{"who":"michael","mode":"talking-head","say":[{"act":"putting his shoes back on, talking to the camera crew"}," Well, I guess this is it. Hey will you guys let me know if this ever airs? Thank you. Alright... Oh! ",{"act":"pulls out his mic from his shirt"}," This is gonna feel so good, getting this thing off my chest. ",{"act":"he hands them the body mic, when he speaks it is inaudible now"}," That's what she said! ",{"act":"waves goodbye and walks off to his gate, halfway there Pam comes running up to him and they hug for a while. They say their goodbyes to each other, and Michael walks off for good"}]}
 {"scene":52}
-{"who":"pam","say":[{"act":"watching Michael's plane take off. Crying and has smeared make up on"}," No he wasn't sad. He was full of hope. About Colorado, and he was hoping to get an upgrade as an award's member. And he said he was just real excited to get home and see Holly."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"watching Michael's plane take off. Crying and has smeared make up on"}," No he wasn't sad. He was full of hope. About Colorado, and he was hoping to get an upgrade as an award's member. And he said he was just real excited to get home and see Holly."]}
 {"scene":53}
 {"who":"deangelo","say":[{"act":"all are in the conference room for Michael's party. Michael isn't there. Jim gives the camera a knowing look"}," Well if he's not gonna make it at least we should go ahead and eat the cake. ",{"act":"Kevin nods"}," I for one love the corners. ",{"act":"cuts a corner piece, picks it up with his bare hands, and takes a bite"}," Why'd I just do that? It's not even that good. I don't even want it. I had cake for lunch. ",{"act":"throws the piece in the garbage"}," No, you know what? I've been good. I deserve this. ",{"act":"grabs a piece from another corner. The office groans"}," What am I doing? ",{"act":"chucks it into the trashcan"}," Come on DeAngelo! ",{"act":"DeAngelo tries to lick the cake, everybody yells no"}]}
 {"who":"dwight","to":"jim","say":["Uh oh... ",{"act":"Jim, tearful, nods"}]}

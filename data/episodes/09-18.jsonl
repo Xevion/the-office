@@ -1,9 +1,9 @@
 {"scene":1}
-{"who":"kevin","say":"Uh oh. She's doing it again."}
+{"who":"kevin","mode":"talking-head","say":"Uh oh. She's doing it again."}
 {"scene":2}
-{"who":"pam","say":"Phyllis has gotten into audio books and lately she's been listening to 50 Shades of Grey.  Which, if you don't know what it is, it's a book about um..."}
-{"who":"clark","say":"It's porn."}
-{"who":"pam","say":"Yeah."}
+{"who":"pam","mode":"talking-head","say":"Phyllis has gotten into audio books and lately she's been listening to 50 Shades of Grey. Which, if you don't know what it is, it's a book about um..."}
+{"who":"clark","mode":"talking-head","say":"It's porn."}
+{"who":"pam","mode":"talking-head","say":"Yeah."}
 {"scene":3}
 {"who":"dwight","say":[{"act":"Phyllis rocks her chair into his provocatively"}," Seriously. Ugh. Ok, this is unacceptable. It's officially a hostile work environment."]}
 {"who":"phyllis","say":"Why?"}
@@ -15,7 +15,7 @@
 {"who":"andy","say":"What?"}
 {"who":"dwight","say":"Phyllis is masturbating. In the office right now as we speak."}
 {"who":"angela","say":"Can we skip the color commentary and just have Andy go out there and fire her?"}
-{"who":"toby","say":"He- he can't do that.  Turns out she's allowed to have feelings of sexual arousal.  It doesn't become a violation until she physically acts on it."}
+{"who":"toby","say":"He- he can't do that. Turns out she's allowed to have feelings of sexual arousal. It doesn't become a violation until she physically acts on it."}
 {"who":"group","say":"No!"}
 {"who":"oscar","say":"Toby, how do you propose that we-"}
 {"who":"andy","say":"Whoa, whoa, whoa, wait a minute. Why is Phyllis so aroused?"}
@@ -26,7 +26,7 @@
 {"who":"dwight","say":"It's OK guys, she's no longer horny."}
 {"who":"andy","say":["Excuse me, dirty birdie ",{"act":"takes Phyllis' iPod"}]}
 {"who":"phyllis","say":"Wait, what?"}
-{"who":"andy","say":["You can have this back at the end of the day.  ",{"act":"cut to Andy listening to the iPod and looking aroused, water is dumped on him"}," Oh!!"]}
+{"who":"andy","say":["You can have this back at the end of the day. ",{"act":"cut to Andy listening to the iPod and looking aroused, water is dumped on him"}," Oh!!"]}
 {"scene":5}
 {"who":"dwight","say":"Clark, I need your advice. I'm having some lady troubles."}
 {"who":"clark","say":"What's her name?"}
@@ -42,9 +42,9 @@
 {"who":"clark","say":"God, one of my buddies is going through the same thing right now. Something in the air."}
 {"who":"angela","say":"Here you go. And good for you Dwight, I'm so glad you found someone. I bet she's got kind eyes."}
 {"scene":6}
-{"who":"angela","say":["Dwight is dating a brussel sprout farmer named Esther.  She's coming here this afternoon with her father.  Who knows? Maybe she'll be pulling the horse cart! ",{"act":"laughs"}]}
+{"who":"angela","mode":"talking-head","say":["Dwight is dating a brussel sprout farmer named Esther. She's coming here this afternoon with her father. Who knows? Maybe she'll be pulling the horse cart! ",{"act":"laughs"}]}
 {"scene":7}
-{"who":"pam","manner":"on phone","say":"Cici has been calling me 'Pamela'. Like four times this week."}
+{"who":"pam","manner":"on the phone","say":"Cici has been calling me 'Pamela'. Like four times this week."}
 {"who":"jim","say":["Oh man. ",{"act":"laughs"}]}
 {"who":"pam","say":"I wonder if she'll start calling you 'Jim'."}
 {"who":"jim","say":"Oh boy, please don't. Let's not let that happen."}
@@ -68,7 +68,7 @@
 {"who":"promo-voice","say":[{"act":"Music begins, Michael Scott is shown"}," The boss. ",{"act":"Pam and Dwight are shown in episodes past"}," The workers. ",{"act":"Ryan and Michael are shown"}," The lives. ",{"act":"Jim and Pam and Dwight and Angela are shown"}," The loves. ",{"act":"More flashback clips"}," The people. The paper. The Office: An American Workplace. Coming soon on WVIA."]}
 {"who":"kevin","say":"Whoa. You go to the bathroom for 45 minutes and everything changes."}
 {"scene":9}
-{"who":"kevin","say":"This is a documentary? Oh, I always thought we were like specimens in a human zoo."}
+{"who":"kevin","mode":"talking-head","say":"This is a documentary? Oh, I always thought we were like specimens in a human zoo."}
 {"scene":10}
 {"who":"kevin","say":[{"act":"Angela is rewatching the promo and looks nervous about the part with her and Dwight"}," Did you see this? ",{"act":"lifts monitor in her direction"}]}
 {"who":"angela","say":"Your screen is all black. You just unplugged your computer."}
@@ -77,7 +77,7 @@
 {"who":"pam","say":"Uh huh."}
 {"who":"clark","say":["Jeez, you fell in love with that hair? Really? ",{"act":"laughs"}," Yikes. That is awful."]}
 {"who":"pam","say":"It wasn't so bad."}
-{"who":"andy","say":"Guys, are you reading the online comments? Somebody commented on my banjo playing. \"Banjo at 0:19 is aight\" Internet, calm down! I must be really connected with this guy.  I mean that's the guy's name, right? ChobbleGobbler?"}
+{"who":"andy","say":"Guys, are you reading the online comments? Somebody commented on my banjo playing. \"Banjo at 0:19 is aight\" Internet, calm down! I must be really connected with this guy. I mean that's the guy's name, right? ChobbleGobbler?"}
 {"scene":12}
 {"who":"jim","say":"Hey man, how you doin'? Jim Halpert."}
 {"who":"ryan","say":"Nice to meet you. Eat Fresh."}
@@ -86,7 +86,7 @@
 {"who":"jim","say":"Let's go to the conference room."}
 {"scene":13}
 {"who":"dwight","say":"Esther's on her way up. I wonder if she wants a snack. Let's see, I know she likes apples and carrots."}
-{"who":"angela","say":"I bet she does.  I bet she'll eat them right out of your hand with those big strong teeth."}
+{"who":"angela","say":"I bet she does. I bet she'll eat them right out of your hand with those big strong teeth."}
 {"who":"dwight","say":"Did I tell you about her teeth?"}
 {"who":"erin","say":"Hey Dwight, you have some guests. I think they're from the forest where we harvest our paper."}
 {"who":"angela","say":"Yes."}
@@ -96,7 +96,7 @@
 {"who":"dwight","say":"Yes. Esther, you look radiant as always."}
 {"who":"esther","say":["Thank you. ",{"act":"Dwight kisses her forehead"}]}
 {"scene":15}
-{"who":"angela","say":"I guess men find Esther attractive.  I mean if there are chubby chasers, then there are men that like that....thing."}
+{"who":"angela","mode":"talking-head","say":"I guess men find Esther attractive. I mean if there are chubby chasers, then there are men that like that....thing."}
 {"scene":16}
 {"who":"pam","say":"Weird to see how we used to look in those promos. Some of us have changed so much."}
 {"who":"stanley","say":[{"act":"eating soft pretzel"}," We've all changed."]}
@@ -112,7 +112,7 @@
 {"who":"jim","say":"Wow."}
 {"who":"ryan","say":"I actually wrote a screenplay, it's called \"The Big Piece\""}
 {"who":"jim","say":"Based on his nickname. Like it already. Let me guess, it's autobiographical."}
-{"who":"ryan","say":"Half biopic and half superhero movie.  A mild mannered professional baseball player, Ryan Howard-"}
+{"who":"ryan","say":"Half biopic and half superhero movie. A mild mannered professional baseball player, Ryan Howard-"}
 {"who":"jim","say":"OK"}
 {"who":"ryan","say":"-hits a home run into outer space. Ball comes back with space dust on it, which transforms him into: The Big Piece."}
 {"who":"darryl","say":"The space dust does it."}
@@ -154,14 +154,14 @@
 {"who":"angela","say":"Oscar."}
 {"who":"oscar","say":"I'm sorry sweetie. This whole thing is just freaking me out."}
 {"scene":21}
-{"who":"oscar","say":"I have been very honest with you guys.  In a way that could seriously impact the political career of a very good friend of mine.  You're not going to use any of that, are you?"}
+{"who":"oscar","mode":"talking-head","say":"I have been very honest with you guys. In a way that could seriously impact the political career of a very good friend of mine. You're not going to use any of that, are you?"}
 {"scene":22}
 {"who":"andy","say":"People, relax! We are killing it online. Have you guys checked the comments? SmokeThatSkinwagon says: \"You guys are killing it!\" I mean, we're internet sensations guys!"}
 {"who":"angela","say":"I think we need to figure out what's going on. I might just take a little walk."}
 {"who":"stanley","say":["Yes, a little walk sounds like a good idea. ",{"act":"groups moves to warehouse and you can hear Erin whispering something"}]}
 {"who":"oscar","say":"Ok everyone, turn off your mikes."}
 {"who":"angela","say":"We need to know more. Did their shots have sound? What exactly did they get on tape?"}
-{"who":"erin","say":"I sneezed into my hands without using Purell and then dipped into the candy jar.  Did they film that?"}
+{"who":"erin","say":"I sneezed into my hands without using Purell and then dipped into the candy jar. Did they film that?"}
 {"who":"nellie","say":["My first week here I sneezed directly into the candy jar because I thought I'd get more ",{"act":"Angela and Oscar make disgusted faces"}," I thought I'd get more screen time than anyone."]}
 {"who":"pete","say":"Ok, Pam. Why don't you visit your buddy, the crew guy that got fired? Find out what they got."}
 {"who":"pam","say":"Brian?"}
@@ -187,7 +187,7 @@
 {"who":"clark","say":"Oh, yeah. Yeah."}
 {"who":"ruger-sister","say":"You would be a great one to buy an auger with."}
 {"scene":25}
-{"who":"stanley","manner":"on phone","say":"Hello, honey? I just spoke to the TV repair man, he says we need to keep our TVs turned off for a couple of months. Something about the wiring."}
+{"who":"stanley","manner":"on the phone","say":"Hello, honey? I just spoke to the TV repair man, he says we need to keep our TVs turned off for a couple of months. Something about the wiring."}
 {"scene":26}
 {"who":"andy","say":["Oh! Seven new comments. \"The guy at 0:19 is hawt!\" ",{"act":"typing"}," \"Hi Bongripper, it's me, Andy. The guy from 0:19, I'm glad that you enjoyed my work in that promo. I really enjoyed your comment, going to read some more comments now. Have a great day!\"",{"act":"reading"}," \"He's not hawt, he's gay.\" ",{"act":"typing"}," \"Dear JasonJasonJason, it's me, Andy. Nice name. Not! Guess what? I'm not gay! So you are an IDIOT. And I am hawt, according to people on this site who have a brain. Never comment on this page ever again.\" ",{"act":"reading"}," \"He is hawt!\" See, thank you, that's more like it. \"He is butt.\" God dammit! I'm about to lose my FREAKING MIND! Screw you TexasPoonTappa! Uh!"]}
 {"scene":27}
@@ -204,7 +204,7 @@
 {"who":"dwight","say":"What? Don't you cap that pen. Do not cap that pen! Do not! Ugh! You capped it. Wow. You are serious. Ok, you've got two minutes and then the cap comes off."}
 {"who":"clark","say":"Dude, we're being conned."}
 {"who":"dwight","say":"Go on."}
-{"who":"clark","say":"These chicks are way too hot to be into us.  Esther's just pretending to like you so that you'll buy her daddy a new tractor."}
+{"who":"clark","say":"These chicks are way too hot to be into us. Esther's just pretending to like you so that you'll buy her daddy a new tractor."}
 {"who":"dwight","say":"No."}
 {"who":"clark","say":"Yes. Her sister's trying to seduce me into buying an auger with her."}
 {"who":"dwight","say":"What? Has the warranty expired on the auger you have now?"}
@@ -278,7 +278,7 @@
 {"who":"jim","say":"\"Together we will win this baseball game against the evil space Yankees. Eat Fresh.\""}
 {"who":"ryan","say":"That'll pay for the exploding helicopter."}
 {"who":"jim","say":"Smart."}
-{"who":"ryan","say":"\"Suddenly, the evil thugs break in to the stadium.  The Big Piece hits baseballs at the evil thugs.\""}
+{"who":"ryan","say":"\"Suddenly, the evil thugs break in to the stadium. The Big Piece hits baseballs at the evil thugs.\""}
 {"who":"jim","say":"\"Buy me some peanuts and cracker jacks.\""}
 {"who":"ryan","say":"Come on man, sell it!"}
 {"who":"darryl","say":"Yeah, Jim."}
@@ -322,7 +322,7 @@
 {"who":"dwight","say":["Post hole digging. ",{"act":"points and laughs with Esther"}]}
 {"who":"esther","say":"Stupid."}
 {"scene":33}
-{"who":"senator-lipton","manner":"On speakerphone","say":["You've reached Senator Robert Lipton, please leave a message. ",{"act":"beep"}]}
+{"who":"senator-lipton","manner":"on speakerphone","say":["You've reached Senator Robert Lipton, please leave a message. ",{"act":"beep"}]}
 {"who":["angela","oscar"],"as":"{angela} & {oscar}","say":"Hi honey!"}
 {"who":"oscar","say":"Oh you?"}
 {"who":"angela","say":"No you go. Hi honey!"}

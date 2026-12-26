@@ -3,19 +3,19 @@
 {"who":"erin","say":["Buenos dias, Miguel. ",{"act":"phone rings"}," Hello, Dunder-Mifflin."]}
 {"who":"michael","say":"No, no, no, no. Solamente en espanol, por favor."}
 {"scene":2}
-{"who":"michael","say":"I believe that every man, woman, and child in this country should learn how to speak Spanish. They are our neighbors to the South, and this would be a healing thing for... for all of North America. And... I am going on vacation next week to Cancun."}
+{"who":"michael","mode":"talking-head","say":"I believe that every man, woman, and child in this country should learn how to speak Spanish. They are our neighbors to the South, and this would be a healing thing for... for all of North America. And... I am going on vacation next week to Cancun."}
 {"scene":3}
 {"who":"michael","say":"Buenos dias, Jaime."}
 {"who":"jim","say":"Buenos dias, Miguel. Como estas? Bien? Claro que si! Yo estoy fantastico. Que pasa?"}
 {"who":"michael","say":"Ha ha! Buenos dias, Dwight!"}
 {"who":"dwight","say":"Guten tag, Herr Michael."}
 {"scene":4}
-{"who":"dwight","say":"I don't understand why Michael is wasting his time with Spanish. I have it on very good authority that within 20 years, everyone will be speaking German. Or a Chinese-German hybrid."}
+{"who":"dwight","mode":"talking-head","say":"I don't understand why Michael is wasting his time with Spanish. I have it on very good authority that within 20 years, everyone will be speaking German. Or a Chinese-German hybrid."}
 {"scene":5}
 {"who":"michael","say":"La telefona."}
 {"who":"oscar","say":"El telefono."}
 {"scene":6}
-{"who":"oscar","say":["Michael's having a hard time with the gender part of Spanish. So I told him to mark everything with the international symbol for gender. And, um... ",{"act":"holds up two blurred-out drawings of male and female genitalia"}," I should have been more specific."]}
+{"who":"oscar","mode":"talking-head","say":["Michael's having a hard time with the gender part of Spanish. So I told him to mark everything with the international symbol for gender. And, um... ",{"act":"holds up two blurred-out drawings of male and female genitalia"}," I should have been more specific."]}
 {"scene":7}
 {"who":"oscar","say":"Your office is full of genitalia."}
 {"who":"michael","say":[{"act":"clears throat"}," Oh. Eso es lo que dice, el!"]}
@@ -32,7 +32,7 @@
 {"who":"dwight","say":"You know what? I should be getting this client, Michael. My numbers are better than either of theirs."}
 {"who":"michael","say":"I went with the people I thought would put the best face on the company."}
 {"who":"dwight","say":"If you want people to put the best face on something, why would you get two people who probably never cut the face off of anything in their lives?"}
-{"who":"jim","manner":"whispers","say":"That's a good point."}
+{"who":"jim","manner":"whispering","say":"That's a good point."}
 {"scene":9}
 {"who":"pam","say":"This is our first joint sales pitch. I think we're gonna work really well together."}
 {"who":"jim","say":"Yeah I think we have complimentary strengths. We understand each other."}
@@ -48,7 +48,7 @@
 {"who":"donna","manner":"laughing","say":"Oh, stop that."}
 {"who":"michael","say":"Hi. How are you?"}
 {"scene":11}
-{"who":"michael","say":"There's this woman I met a few weeks ago. Her name is Donna, the manager of Sid & Dexter's and, right now, we're in the midst of a passionate love affair. Um, no. But she is coming by today. Maybe to buy some printers, so..."}
+{"who":"michael","mode":"talking-head","say":"There's this woman I met a few weeks ago. Her name is Donna, the manager of Sid & Dexter's and, right now, we're in the midst of a passionate love affair. Um, no. But she is coming by today. Maybe to buy some printers, so..."}
 {"scene":12}
 {"who":"michael","say":"Right here, we have the wonder twins, Jim and Pam Halpert. They will be assisting you today."}
 {"who":"donna","say":"You look exactly alike."}
@@ -85,9 +85,9 @@
 {"who":"gabe","say":"Well..."}
 {"who":"darryl","say":["I like the sound of this. ",{"act":"looks at Dwight"}," Maybe one day I'll be sitting in Michael's chair. Wouldn't that be something?"]}
 {"scene":15}
-{"who":"dwight","say":"One minority from this branch is going to get into this program. Who would I refer? Hmm... the competent, hardworking one who does things his own way, or the malleable simpleton who can be bought for a few fashion magazines?"}
+{"who":"dwight","mode":"talking-head","say":"One minority from this branch is going to get into this program. Who would I refer? Hmm... the competent, hardworking one who does things his own way, or the malleable simpleton who can be bought for a few fashion magazines?"}
 {"scene":16}
-{"who":"kelly","manner":"on phone","say":"This is the second time that you've sent me the wrong size. I mean, I know what a four feels like. I've been a four my whole life. You know what? You can go to Hell. All right? Thanks for nothing."}
+{"who":"kelly","manner":"on the phone","say":"This is the second time that you've sent me the wrong size. I mean, I know what a four feels like. I've been a four my whole life. You know what? You can go to Hell. All right? Thanks for nothing."}
 {"who":"dwight","say":"Oh, man. White people, right?"}
 {"who":"kelly","say":"I don't know if she was white."}
 {"who":"dwight","say":"Well, you can kinda tell from the voice."}
@@ -107,7 +107,7 @@
 {"who":"michael","say":["And that would be a display ",{"act":"image from a catalog of a man wearing only white boxers pops up"}," of the crisp, gorgeous black."]}
 {"who":"donna","say":"Yeah."}
 {"scene":18}
-{"who":"michael","say":"It's subtle. That's how it works. I show her an image that turns her on. \tAnd then she looks at me, then back at me, then back at the image. Soon, she doesn't know what is me, what is the image. She just knows that she's turned on."}
+{"who":"michael","mode":"talking-head","say":"It's subtle. That's how it works. I show her an image that turns her on. And then she looks at me, then back at me, then back at the image. Soon, she doesn't know what is me, what is the image. She just knows that she's turned on."}
 {"scene":19}
 {"who":"michael","say":"This is a place that I like to go to be alone with my thoughts. I've never taken anybody there before."}
 {"who":"donna","say":"Who took the photo?"}
@@ -129,7 +129,7 @@
 {"who":"jim","say":"Okay. Well, all that is irrelevant."}
 {"who":"pam","say":"Maybe Michael has a point. I mean, if she was really that upset, she wouldn't still be here."}
 {"scene":21}
-{"who":"donna","say":"Was it professional? No. But I work in the nightlife industry. I get hit on all the time. In my 20's it would have been annoying. In my late 20's, I find it really flattering."}
+{"who":"donna","mode":"talking-head","say":"Was it professional? No. But I work in the nightlife industry. I get hit on all the time. In my 20's it would have been annoying. In my late 20's, I find it really flattering."}
 {"scene":22}
 {"who":"michael","say":"Look, I know that I screwed up in there. I know that I probably messed up your sale. I just want to go in and fix it."}
 {"who":"pam","say":"What if I back out and you finish the pitch with Jim?"}
@@ -152,7 +152,10 @@
 {"who":["michael","donna"],"as":"{michael} and {donna}","say":[{"act":"indistinct chatter inside conference room"}]}
 {"who":"kevin","say":[{"act":"looking it"}," Look at that. She's totally flirting with him."]}
 {"who":"phyllis","say":"You don't know that. Some people can't help oozing sexuality."}
-{"who":"creed","say":"You ever notice you can ooze two things:"}
+{"who":"creed","say":"You ever notice you can ooze two things: sexuality and pus. Man, I tell ya."}
+{"who":"phyllis","say":"She just crossed her arms together... that's bad."}
+{"who":"pam","say":"Maybe she's just pushing her breasts together to make them look bigger."}
+{"who":"kevin","say":[{"act":"tries it by crossing his arms"}," Like that? ",{"act":"to Andy"}]}
 {"scene":26}
 {"who":"donna","say":"Is this... is this the best you can do right there?"}
 {"who":"jim","say":"Uh, for that printer, yes. Unfortunately we don't have a lot of flexibility."}
@@ -194,7 +197,7 @@
 {"who":"kelly","say":"When I become executive, I'm gonna make Ryan manager."}
 {"who":"ryan","say":"And then the two of us are cleanin' house."}
 {"scene":30}
-{"who":"dwight","say":"Kelly will be even worse than Darryl. If you'd have told me this morning that today I'd be creating a monster capable f my own destruction, I 'd have thought you were referring to the bull Mose and I are trying to reanimate."}
+{"who":"dwight","mode":"talking-head","say":"Kelly will be even worse than Darryl. If you'd have told me this morning that today I'd be creating a monster capable f my own destruction, I 'd have thought you were referring to the bull Mose and I are trying to reanimate."}
 {"scene":31}
 {"who":"michael","say":"So corporate approval of this contract is contingent upon buyer and seller..."}
 {"who":"donna","say":"Mm-hmm."}
@@ -228,7 +231,7 @@
 {"who":"pam","say":"Really unlikely. But I can't say that it's impossible."}
 {"who":"jim","say":"What?"}
 {"scene":33}
-{"who":"pam","say":"I'm not saying she's in love with him. But she could have left a while ago. Most printer sales are done over the phone, Ms. Boob shirt."}
+{"who":"pam","mode":"talking-head","say":"I'm not saying she's in love with him. But she could have left a while ago. Most printer sales are done over the phone, Ms. Boob shirt."}
 {"scene":34}
 {"who":"michael","say":"I'm going with Pam's group."}
 {"who":"jim","say":"Wait."}
@@ -239,7 +242,7 @@
 {"who":"michael","say":"No, guys, guys, guys. Guys, just... thank you for talking. Wish me luck."}
 {"who":"jim","say":"No."}
 {"scene":35}
-{"who":"michael","say":"What sort of movie would Rudy have been if he had just stopped, given up, after two rejections? Would have been a lot shorter. Probably been a lot funnier. But it would have ultimately been a disappointment. I still would have seen it, but that's not... the point."}
+{"who":"michael","mode":"talking-head","say":"What sort of movie would Rudy have been if he had just stopped, given up, after two rejections? Would have been a lot shorter. Probably been a lot funnier. But it would have ultimately been a disappointment. I still would have seen it, but that's not... the point."}
 {"scene":36}
 {"who":"dwight","say":"Kelly is disqualified!"}
 {"who":"gabe","say":"What?"}
@@ -248,7 +251,7 @@
 {"who":"dwight","say":"Well, obviously, she is brownish. But come on, I mean, Darryl is far more ethnic."}
 {"who":"gabe","say":"Darryl withdrew his application. He said the Yale program interfered with his softball league, you know? He's gone."}
 {"scene":37}
-{"who":"darryl","say":"I got my whole life to be a minority executive. I only have about a year left in these knees, though."}
+{"who":"darryl","mode":"talking-head","say":"I got my whole life to be a minority executive. I only have about a year left in these knees, though."}
 {"scene":38}
 {"who":"dwight","say":"Kelly is the only applicant."}
 {"who":"gabe","say":"Yeah, unless somebody else applies today."}
@@ -268,7 +271,7 @@
 {"who":"donna","say":"Thank you. Did I... get everything?"}
 {"who":"michael","say":"I don't know. I think so."}
 {"who":"donna","say":"Yeah, I think so."}
-{"who":"michael","manner":"whispers","say":"Okay. So... Oh, Donna?"}
+{"who":"michael","manner":"whispering","say":"Okay. So... Oh, Donna?"}
 {"who":"donna","say":"Yeah? Do you need validation? We don't... we don't validate."}
 {"who":"donna","say":"No, it's just in the lot, so..."}
 {"who":"michael","say":"Thank you so much."}
@@ -299,7 +302,14 @@
 {"scene":41}
 {"who":"kelly","say":"For hobbies, um, yoga, belly dancing, snake charming. Beds of nails. I like lying on them."}
 {"who":"dwight","say":"Whoa, whoa. Whoa, whoa, whoa! This is Hide Toshi Hasagawa. He would like to apply for the Sabre minority executive training program \"print in all colors\" initiative."}
-{"who":"kelly","say":"Dwight:"}
+{"who":"kelly","say":"Dwight: What are you doing?"}
+{"who":"dwight","say":"Helping heal America in a dramatic fashion in the 11th hour."}
+{"who":"kelly","say":["God, I hate you so much! ",{"act":"gets up, leaves"}]}
+{"who":"dwight","say":["Caucasians, am I right? ",{"act":"to Hide"}," Have a seat. I'll translate."]}
+{"who":"hide","say":"Why? I don't need translator."}
+{"who":"dwight","say":"You don't know what you need. Just..."}
+{"who":"gabe","say":"Well, uh... why don't you just tell me a little about yourself, Hide."}
+{"who":"hide","say":"In Japan, heart surgeon, number one. Steady hand."}
 {"scene":42}
 {"who":"pam","say":["Hey, Michael. ",{"act":"Michael is sitting on couch outside his office"}," How you doing?"]}
 {"who":"michael","say":"I don't know. I don't know. Can't really trust my feelings anymore."}
@@ -333,7 +343,7 @@
 {"scene":44}
 {"who":"gabe","say":["Everyone, it is my pleasure to announce our newest member of the Sabre minority executive training program. Kelly Rajnigandha Kapoor. ",{"act":"clapping"}," All right."]}
 {"scene":45}
-{"who":"gabe","say":"They're going to be pretty pleased in Tallahassee that I snagged an Indian for the program. She'll be the first. The program's mostly black. It's almost too black. That didn't sound right."}
+{"who":"gabe","mode":"talking-head","say":"They're going to be pretty pleased in Tallahassee that I snagged an Indian for the program. She'll be the first. The program's mostly black. It's almost too black. That didn't sound right."}
 {"scene":46}
 {"who":"kelly","say":[{"act":"puts a bindi on Erin's forehead"}," And the best part is is that I get a business stipend to buy all new clothes. So you can totally buy any of my old clothes that I'm not gonna need anymore."]}
 {"who":"erin","say":"Oh, my God, thank you so much. I love that denim jumpsuit you have. How much?"}
@@ -346,7 +356,7 @@
 {"who":"dwight","say":"Gosh. He he."}
 {"who":"kelly","say":"Because I never forget anything."}
 {"scene":47}
-{"who":"dwight","say":"Just once, I would like to be a puppet master and have nothing go wrong. Is that too much to ask?"}
+{"who":"dwight","mode":"talking-head","say":"Just once, I would like to be a puppet master and have nothing go wrong. Is that too much to ask?"}
 {"scene":48}
 {"who":"michael","say":"You know what? Everybody told me that you weren't interested. Everybody. And I didn't believe 'em. And they were right. So... there's your barrette."}
 {"who":"donna","say":"No, y-you were... right."}
@@ -365,4 +375,4 @@
 {"who":"phyllis","say":"Oh, Michael."}
 {"who":"michael","say":["No, I'm serious. It... this happened. I went down to the parking lot and I was... I returned her barrette ",{"act":"holds up barrette"}," We ki... We did. Okay. We did. We did."]}
 {"scene":50}
-{"who":"michael","say":["You know what? It doesn't matter. Because I know it happened. And that is all that counts. ",{"act":"shouts"}," I did do it!"]}
+{"who":"michael","mode":"talking-head","say":["You know what? It doesn't matter. Because I know it happened. And that is all that counts. ",{"act":"shouts"}," I did do it!"]}

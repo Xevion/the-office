@@ -10,7 +10,7 @@
 {"who":"phyllis","say":"Dwight, get out of here!"}
 {"who":"stanley","say":"What are you doing?"}
 {"scene":2}
-{"who":"jim","say":["I got 500 feet of red wire at a flea market up by Dunmore High School. 20 bucks for the whole spool. Crazy, what a deal. ",{"act":"behind Jim, Dwight climbs telephone pole"}," Oh he'll be fine. I made it up there."]}
+{"who":"jim","mode":"talking-head","say":["I got 500 feet of red wire at a flea market up by Dunmore High School. 20 bucks for the whole spool. Crazy, what a deal. ",{"act":"behind Jim, Dwight climbs telephone pole"}," Oh he'll be fine. I made it up there."]}
 {"scene":3}
 {"who":"michael","say":["What you talking bout, Wallace? ",{"act":"imitating What you talking bout Willis"}]}
 {"who":"david-wallace","say":"Hi Michael how are you?"}
@@ -59,7 +59,7 @@
 {"who":"dwight","say":"You'll fall in love with her."}
 {"who":"michael","say":"Yeah, so what if I did? That would take precedence and I would expect your support."}
 {"who":"dwight","say":"Okay, let's go over the plan again."}
-{"who":"michael","say":["Alright, I am a local business owner. ",{"act":"Dwight nods along"}," I need to buy paper.  I find out everything about their prices and policies"]}
+{"who":"michael","say":["Alright, I am a local business owner. ",{"act":"Dwight nods along"}," I need to buy paper. I find out everything about their prices and policies"]}
 {"who":"dwight","say":"Your fictitious name?"}
 {"who":"michael","say":"Michael Scarn."}
 {"who":"dwight","say":"I am a paper salesman looking for a new job. I find out everything about their expenses and salaries."}
@@ -97,7 +97,7 @@
 {"who":"dwight","say":"Yeah."}
 {"who":"michael","say":["Good. Here come the sharks. ",{"act":"they imitate jaws theme sounds and Dwight makes shark fin on his forehead"}]}
 {"scene":8}
-{"who":"michael","say":"In nature, there is something called a food chain; it's where the shark eats a little shark. And the little shark eats a littler shark. And so on and so on. Until you get down to the single cell shark. So now replace sharks with paper companies and that is all you need to know about business."}
+{"who":"michael","mode":"talking-head","say":"In nature, there is something called a food chain; it's where the shark eats a little shark. And the little shark eats a littler shark. And so on and so on. Until you get down to the single cell shark. So now replace sharks with paper companies and that is all you need to know about business."}
 {"scene":9}
 {"who":"michael","say":"Hello."}
 {"who":"prince-family","say":"Hello, hi."}
@@ -116,7 +116,12 @@
 {"who":"michael","say":"Oh Vietnam, I hear it's lovely ."}
 {"who":"prince-grandfather","say":[{"act":"muted"}," Mmhmm. ",{"act":"shrugs"}]}
 {"scene":10}
-{"who":"andy","say":"Each side will have three minutes to prepare opening arguments. Topic:"}
+{"who":"andy","say":"Each side will have three minutes to prepare opening arguments. Topic: Hillary Swank is attractive."}
+{"who":"everyone","say":"Hot!"}
+{"who":"kevin","say":"The debate is whether she is hot."}
+{"who":"stanley","say":"What difference does it make? Attractive, beautiful, hot, we're talking about the same thing here."}
+{"who":"kevin","say":"Huge difference. A painting can be beautiful, but I don't want to bang a painting."}
+{"who":"andy","say":"Okay, TMI."}
 {"scene":11}
 {"who":"michael","say":"So, even specialty paper, say 94 brightness double-bonded, you would put that on the same truck as your conventional stock?"}
 {"who":"prince-grandfather","say":"You sure know a lot about paper for a lawyer."}
@@ -127,7 +132,7 @@
 {"who":"prince-grandfather","say":"Hi, I'm afraid we're not hiring right now."}
 {"who":"dwight","say":["Why don't you just get rid of this guy? ",{"act":"points to Prince Son"}]}
 {"who":"prince-grandfather","say":"That's my son."}
-{"who":"dwight","say":"I'm your son now; you can visit him on holidays. Dwight Schrute, I'm a paper salesman at a second tier paper company called Dunder Mifflin.  I'm the top salesman there and I'm looking for a new challenge. I would say you guys have what, 40 high full volume clients?"}
+{"who":"dwight","say":"I'm your son now; you can visit him on holidays. Dwight Schrute, I'm a paper salesman at a second tier paper company called Dunder Mifflin. I'm the top salesman there and I'm looking for a new challenge. I would say you guys have what, 40 high full volume clients?"}
 {"who":"michael","say":"Try 80."}
 {"who":"dwight","say":"Pshaw, that's nothing. I've 90 clients myself. You had better look out, someone might run you out of business."}
 {"who":"prince-grandfather","say":"I sure hope not."}
@@ -143,7 +148,21 @@
 {"who":"angela","say":"Oh my God."}
 {"who":"jim","say":[{"act":"fingers opened an inch"}," This close."]}
 {"scene":13}
-{"who":"prince","say":"Grandfather:"}
+{"who":"prince-grandfather","say":"So why are you considering leaving Dunder Mifflin?"}
+{"who":"dwight","say":["My boss, his insensitivity might border on cruel. This is a man who does not listen to the needs his underlings. ",{"act":"Michael takes offense and charges over"}]}
+{"who":"michael","say":"Hey, hey, how is your interview going?"}
+{"who":"dwight","say":"It's going very well."}
+{"who":"michael","say":"Don't blow it. Hey Linda, can I get a picture of you?"}
+{"who":"linda","say":"You want a picture of me?"}
+{"who":"michael","say":["I would, could you just stand over here? That would be great ",{"act":"positioning her towards sign of Prince Family Paper customers"}," Just a little something to remember the trip by. A little to your left ",{"act":"positions Linda to get better picture"}]}
+{"who":"linda","say":"Can I get a copy of that?"}
+{"who":"prince-granddaughter","say":"Grandma, I can't do this."}
+{"who":"michael","say":"What's going on? Little homework over here? Lets see if I can help. Huh, math, that's not so hard. Ok. There are 4 of these, ignore the parenthesis, right?"}
+{"who":"prince-granddaughter","say":"Right."}
+{"who":"michael","say":"Why is this little 2 so small? It's, it's weird, you don't, you just go by the x. The x means times. 4 times x 2. What is double 4?"}
+{"who":"prince-granddaughter","say":"8"}
+{"who":"michael","say":["Excellent! Way to go! Nice! ",{"act":"Michael and granddaughter Prince exchange high fives"}]}
+{"who":"prince-grandmother","say":["Don't put that. ",{"act":"granddaughter Prince erases and corrects answer"}]}
 {"scene":14}
 {"who":"kevin","say":"Ladies and gentlemen, even though the penis was fake, I was expecting a second plot twist where we found out Hilary Swank was a boy."}
 {"who":"pam","say":[{"act":"disapprovingly"}," Kevin!"]}
@@ -184,7 +203,7 @@
 {"who":"michael","say":"No no, we are fine. You have done enough already."}
 {"who":"dwight","say":"You've done more then you can possibly know."}
 {"who":"michael","say":"Just, shut up. You know we are just going to call a tow truck, so..."}
-{"who":"prince-grandfather","say":"A tow truck is going to charge you one hundred bucks to take you a mile.  Let me take a look."}
+{"who":"prince-grandfather","say":"A tow truck is going to charge you one hundred bucks to take you a mile. Let me take a look."}
 {"who":"michael","say":"No, no, really not necessary."}
 {"who":"dwight","say":"He drove over the divider and then backed over it and caused the.."}
 {"who":"prince-grandfather","say":"I'll be right back I'm just going to grab my tool box."}
@@ -222,7 +241,7 @@
 {"who":"michael","say":"It's from James Bond."}
 {"who":"dwight","say":"It doesn't make sense, of course I'm alive."}
 {"who":"michael","say":"I'm not going to make this call."}
-{"who":"dwight","say":"Michael, you have to. Have you ever seen a lioness devour its cub? Have you ever seen a baboon devour its mate?  Have you ever seen a raccoon devour a squirrel?"}
+{"who":"dwight","say":"Michael, you have to. Have you ever seen a lioness devour its cub? Have you ever seen a baboon devour its mate? Have you ever seen a raccoon devour a squirrel?"}
 {"who":"michael","say":"My heart says..."}
 {"who":"dwight","say":"Your heart is a wonderful thing, Michael. But it has made some terrible decisions."}
 {"who":"michael","say":"That is true."}
@@ -232,7 +251,7 @@
 {"who":"michael","say":"Jan... Ryan."}
 {"who":"dwight","say":"Yeah, save your heart for love, and use your brain for business, right? If we don't do this to prince paper, someone else will. Worse yet, someone else will do it to us."}
 {"scene":23}
-{"who":"stanley","say":"I am trying to be more optimistic in life. I've got what, 20 or 30 years left. And my family history says I have less. Now, the old Stanley Hudson would have found something wrong this actress. But that is no way to live life. Look at this healthy sexy pretty strong young woman. C'mon people! She is hot."}
+{"who":"stanley","mode":"talking-head","say":"I am trying to be more optimistic in life. I've got what, 20 or 30 years left. And my family history says I have less. Now, the old Stanley Hudson would have found something wrong this actress. But that is no way to live life. Look at this healthy sexy pretty strong young woman. C'mon people! She is hot."}
 {"scene":24}
 {"who":"dwight","say":"There was a terrible war, ugh, so many died. Far too many died. But if Frodo hadn't destroyed the ring, then goodness itself might have died."}
 {"who":"michael","say":"You're right."}
@@ -263,7 +282,7 @@
 {"who":"david-wallace","say":"Look I'll be in touch, thanks buddy."}
 {"who":"michael","say":"Okay, bye bye."}
 {"who":"dwight","say":"Guess whose stock just went up, golden boy?"}
-{"who":"michael","say":"I guess this is what they call a bittersweet moment. It is bitter because I slightly destroyed a wonderful little family. But sweet because David Wallace thought I did a good job. That's what I hate bittersweet chocolate. I don't even... what's the point of that? Why not just sweet? Who are you helping?"}
+{"who":"michael","mode":"talking-head","say":"I guess this is what they call a bittersweet moment. It is bitter because I slightly destroyed a wonderful little family. But sweet because David Wallace thought I did a good job. That's what I hate bittersweet chocolate. I don't even... what's the point of that? Why not just sweet? Who are you helping?"}
 {"scene":27}
 {"who":"michael","say":"Oh, hey what is this?"}
 {"who":"pam","say":"Hillary swank."}

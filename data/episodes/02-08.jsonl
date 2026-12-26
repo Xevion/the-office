@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"dwight","say":[{"act":"bouncing on an exercise ball"}," You should get one of these."]}
-{"who":"jim","say":"No.  Thank you."}
-{"who":"dwight","say":"Do you even know what this is?  It is a fitness orb and it has completely changed my life.  Forget everything you thought you knew about ab workouts."}
+{"who":"jim","say":"No. Thank you."}
+{"who":"dwight","say":"Do you even know what this is? It is a fitness orb and it has completely changed my life. Forget everything you thought you knew about ab workouts."}
 {"who":"jim","say":"Done."}
 {"who":"dwight","say":["This ab workout is specifically designed to strengthen your core. ",{"act":"knocks things around Jim's desk"}," Sorry."]}
 {"who":"jim","say":"S'ok."}
@@ -10,80 +10,80 @@
 {"who":"dwight","say":["Plus, improves your reflexes ",{"act":"knocks over more stuff"}," see, I would have caught that."]}
 {"who":"jim","say":"Ok, you know what, uh, how much is that?"}
 {"who":"dwight","say":"It's only twenty-five bucks."}
-{"who":"jim","say":["Wow.  Um, ok. ",{"act":"pops Dwight's orb with scissors"}]}
+{"who":"jim","say":["Wow. Um, ok. ",{"act":"pops Dwight's orb with scissors"}]}
 {"scene":2}
 {"who":"michael","say":"Pam, could I see you in my office?"}
 {"scene":3}
-{"who":"pam","say":"It's performance review day, company-wide.  Last year, my performance review started with Michael asking me what my hopes and dreams were, and it ended with him telling me he could bench-press 190 pounds.  So, I don't really know what to expect."}
+{"who":"pam","mode":"talking-head","say":"It's performance review day, company-wide. Last year, my performance review started with Michael asking me what my hopes and dreams were, and it ended with him telling me he could bench-press 190 pounds. So, I don't really know what to expect."}
 {"scene":4}
 {"who":"michael","say":"Pam, you're trustworthy-"}
 {"who":"pam","say":"Thank you."}
 {"who":"michael","say":"And a woman-"}
 {"who":"pam","say":"Oh, no."}
-{"who":"michael","say":["And I want you to listen to a voicemail from my boss. ",{"act":"Jan on recording"}," \"Michael, it's Jan. I guess I missed you.  I'll, uh, be there this afternoon for performance reviews.  I hope it's understood that that will be our only topic of discussion. See you soon.\"  First impressions?"]}
+{"who":"michael","say":["And I want you to listen to a voicemail from my boss. ",{"act":"Jan on recording"}," \"Michael, it's Jan. I guess I missed you. I'll, uh, be there this afternoon for performance reviews. I hope it's understood that that will be our only topic of discussion. See you soon.\" First impressions?"]}
 {"who":"pam","say":"Uh, just off the top... I think she'll be here this afternoon."}
 {"scene":5}
-{"who":"michael","say":["My boss is coming in today, the lovely Jan Levinson-Gould will, well, no Gould. The Gould has been ",{"act":"makes slashing neck hand motion"}," swack, divorced.  Um, the awkward part is that this will be the first time that we'll be seeing each other since, well, uh, it was really nothing.  We just sort of got caught up in the moment.  The vulnerable divorcee gives herself to the understanding, with rugged good-looks, office manager.  Just, uh, she didn't want it to continue for some reason.  It, we both, I didn't want it, we both didn't want it to continue.  Was not professional.  Um, when people say something's mutual, it never is.  But this was mutual."]}
+{"who":"michael","mode":"talking-head","say":["My boss is coming in today, the lovely Jan Levinson-Gould will, well, no Gould. The Gould has been ",{"act":"makes slashing neck hand motion"}," swack, divorced. Um, the awkward part is that this will be the first time that we'll be seeing each other since, well, uh, it was really nothing. We just sort of got caught up in the moment. The vulnerable divorcee gives herself to the understanding, with rugged good-looks, office manager. Just, uh, she didn't want it to continue for some reason. It, we both, I didn't want it, we both didn't want it to continue. Was not professional. Um, when people say something's mutual, it never is. But this was mutual."]}
 {"scene":6}
-{"who":"michael","say":[{"act":"playing Jan's message"}," \"I guess I missed you.\" I guess I missed you.  So, she misses me?"]}
+{"who":"michael","say":[{"act":"playing Jan's message"}," \"I guess I missed you.\" I guess I missed you. So, she misses me?"]}
 {"who":"pam","say":"She missed you."}
-{"who":"michael","say":"But then she goes on to say \"that will be our only topic of discussion\".  That doesn't mean anything, those are just words."}
+{"who":"michael","say":"But then she goes on to say \"that will be our only topic of discussion\". That doesn't mean anything, those are just words."}
 {"who":"pam","say":"I have one idea of what it means."}
 {"who":"michael","say":"Ok. Yeah, what, what?"}
 {"who":"pam","say":"Well I don't think you're gonna be very happy with this."}
-{"who":"michael","say":"Ohhh, great.  Well, now I'm in a terrible mood.  Let's do your performance review-"}
-{"who":"pam","say":"Because she's conflicted.  She has to be professional, but she's fighting feelings... for you."}
-{"who":"michael","say":"Ah, why, that's great news?   That, that, then why would, why would I not like that?"}
+{"who":"michael","say":"Ohhh, great. Well, now I'm in a terrible mood. Let's do your performance review-"}
+{"who":"pam","say":"Because she's conflicted. She has to be professional, but she's fighting feelings... for you."}
+{"who":"michael","say":"Ah, why, that's great news? That, that, then why would, why would I not like that?"}
 {"who":"pam","say":"Um, just cause, that, you work together, and it might be awkward."}
-{"who":"michael","say":["Oh, wow, wow.  Alright, let's listen to that again. ",{"act":"plays Jan's message"}," \"Michael, it's Jan.  I guess I missed you\"."]}
+{"who":"michael","say":["Oh, wow, wow. Alright, let's listen to that again. ",{"act":"plays Jan's message"}," \"Michael, it's Jan. I guess I missed you\"."]}
 {"scene":7}
-{"who":"dwight","say":"Oh, hey, listen, Jim.  Here's a little tip for your performance review."}
+{"who":"dwight","say":"Oh, hey, listen, Jim. Here's a little tip for your performance review."}
 {"who":"jim","say":"Ok."}
 {"who":"dwight","say":"Tell Michael that we should be stocking more of the double-tabbed manila file folders."}
 {"who":"jim","say":"We don't have double-tabbed manila file folders."}
 {"who":"dwight","say":"Oh, yes, we do."}
 {"who":"jim","say":"No, we don't."}
-{"who":"dwight","say":"Yeah, it's a new product.  So, you should just suggest that to him and he'll be sure to give you a raise."}
+{"who":"dwight","say":"Yeah, it's a new product. So, you should just suggest that to him and he'll be sure to give you a raise."}
 {"who":"jim","say":"Alright... well, I'm not asking for a raise. I'm gonna actually be asking for a pay decrease."}
-{"who":"dwight","say":"Uh, that is so stupid.  What if he gives it to you?"}
+{"who":"dwight","say":"Uh, that is so stupid. What if he gives it to you?"}
 {"who":"jim","say":"I win."}
-{"who":"dwight","say":"Ugh, you know what?  I am going to zone you out for the rest of today.  I need to stay focused, and I don't have to see you tomorrow or Sunday and please don't call me, and we'll see how things go on Monday.  Uh, stupid."}
-{"who":"jim","say":"Wait, wait; one thing.  Uh, by tomorrow, you mean Saturday, right?"}
+{"who":"dwight","say":"Ugh, you know what? I am going to zone you out for the rest of today. I need to stay focused, and I don't have to see you tomorrow or Sunday and please don't call me, and we'll see how things go on Monday. Uh, stupid."}
+{"who":"jim","say":"Wait, wait; one thing. Uh, by tomorrow, you mean Saturday, right?"}
 {"who":"dwight","say":"Uh, duh."}
 {"who":"jim","say":"Duh."}
 {"scene":8}
-{"who":"jim","say":"Today is Thursday.  But Dwight thinks that it's Friday.  And that's what I'll be working on this afternoon."}
+{"who":"jim","mode":"talking-head","say":"Today is Thursday. But Dwight thinks that it's Friday. And that's what I'll be working on this afternoon."}
 {"scene":9}
 {"who":"stanley","say":"Sometimes women say more in their pauses than they say in their words."}
 {"who":"michael","say":"Really?"}
-{"who":"stanley","say":"Oh, yes.  Let's listen to it again.  And this time, really listen to the pauses."}
-{"who":"michael","say":"God, Stanley, that's frickin' brilliant. How do you know that?  Did you learn that on the streets?  Sorry."}
-{"who":"stanley","say":"Oh, no, that's ok.  I did learn it on the streets.  On the ghetto, in fact."}
+{"who":"stanley","say":"Oh, yes. Let's listen to it again. And this time, really listen to the pauses."}
+{"who":"michael","say":"God, Stanley, that's frickin' brilliant. How do you know that? Did you learn that on the streets? Sorry."}
+{"who":"stanley","say":"Oh, no, that's ok. I did learn it on the streets. On the ghetto, in fact."}
 {"who":"michael","say":"No kidding."}
 {"scene":10}
-{"who":"stanley","say":"It's all about my bonus."}
+{"who":"stanley","mode":"talking-head","say":"It's all about my bonus."}
 {"scene":11}
 {"who":"pam","say":"Michael and Jan definitely made out."}
 {"who":"jim","say":"Ohh..."}
 {"who":"pam","say":"Maybe more."}
-{"who":"jim","say":"Eck!... Oh! Also, it is Thursday, but Dwight thinks it's Friday.  So, keep that goin'."}
+{"who":"jim","say":"Eck!... Oh! Also, it is Thursday, but Dwight thinks it's Friday. So, keep that goin'."}
 {"who":"pam","say":"Oh, yea!"}
 {"scene":12}
-{"who":"michael","say":"Good work, Stanley. Great performance review.  Stanley in the house, everybody.  Woo!  Angela, your turn."}
+{"who":"michael","say":"Good work, Stanley. Great performance review. Stanley in the house, everybody. Woo! Angela, your turn."}
 {"scene":13}
-{"who":"angela","say":"I actually look forward to performance reviews.  I did the youth beauty pageant circuit.  And I enjoyed that quite a bit.  I really enjoy being judged.  I believe I hold up very well to even severe scrutiny."}
+{"who":"angela","mode":"talking-head","say":"I actually look forward to performance reviews. I did the youth beauty pageant circuit. And I enjoyed that quite a bit. I really enjoy being judged. I believe I hold up very well to even severe scrutiny."}
 {"scene":14}
 {"who":"pam","say":"Michael?"}
 {"who":"michael","say":"Yeah?"}
 {"who":"pam","say":"Jan's on the phone for you."}
 {"who":"michael","say":"Oh; Angela, you were totally satisfactory this year."}
 {"scene":15}
-{"who":"michael","say":["Interesting.  Jan is calling me.  Maybe it wasn't so mutual after all. ",{"act":"puts Jan on speakerphone"}," Yeah?"]}
+{"who":"michael","say":["Interesting. Jan is calling me. Maybe it wasn't so mutual after all. ",{"act":"puts Jan on speakerphone"}," Yeah?"]}
 {"who":"jan","say":"Michael."}
-{"who":"michael","say":"Jan!  To what do I owe this pleasure?"}
+{"who":"michael","say":"Jan! To what do I owe this pleasure?"}
 {"who":"jan","say":"I am returning your many calls."}
-{"who":"michael","say":"Well, hello to you, too.  Um, yeah, I was just um, I just wanted to get some closure on uh, what transpired between us at the meeting we had in the parking lot of the Chili's."}
-{"who":"jan","say":"No. No, we won't be discussing that, Michael.  The only things I wanna talk about during your performance review are your concrete ideas to improve your branch."}
+{"who":"michael","say":"Well, hello to you, too. Um, yeah, I was just um, I just wanted to get some closure on uh, what transpired between us at the meeting we had in the parking lot of the Chili's."}
+{"who":"jan","say":"No. No, we won't be discussing that, Michael. The only things I wanna talk about during your performance review are your concrete ideas to improve your branch."}
 {"who":"michael","say":"Well, surely this uh, review is a formality because of what happened uh, at our meeting in the parking lot of Chili's."}
 {"who":"jan","say":"Uh, your review is anything but a formality, Michael."}
 {"who":"michael","say":"Oh."}
@@ -96,39 +96,39 @@
 {"who":"jan","say":"Are the cameras with you..."}
 {"who":"michael","say":"No."}
 {"who":"jan","say":"...in your office?"}
-{"who":"michael","say":["They are not.  Yes, they are. ",{"act":"Jan hangs up"},"  That's my girlfriend."]}
+{"who":"michael","say":["They are not. Yes, they are. ",{"act":"Jan hangs up"}," That's my girlfriend."]}
 {"scene":16}
 {"who":"kevin","say":"I heard they made out and had sex."}
-{"who":"oscar","say":"No, they just made out.  That's it."}
+{"who":"oscar","say":"No, they just made out. That's it."}
 {"who":"kevin","say":"Well, I heard they made out and had sex."}
-{"who":"angela","say":"Don't talk about it.  Office romances are nobody's business but the people involved."}
+{"who":"angela","say":"Don't talk about it. Office romances are nobody's business but the people involved."}
 {"who":"kevin","say":"Romances?"}
 {"scene":17}
-{"who":"michael","say":"Pam, I have ideas on a daily basis. I know I do.  I have a clear memory of telling people my ideas.  Um, is there any chance you wrote any of my ideas down?  In a folder?  A \"Michael-idea\" folder?"}
+{"who":"michael","say":"Pam, I have ideas on a daily basis. I know I do. I have a clear memory of telling people my ideas. Um, is there any chance you wrote any of my ideas down? In a folder? A \"Michael-idea\" folder?"}
 {"who":"pam","say":"Sorry."}
-{"who":"michael","say":"That's unfortunate.  How 'bout the suggestion box?  There's tons of ideas in there."}
+{"who":"michael","say":"That's unfortunate. How 'bout the suggestion box? There's tons of ideas in there."}
 {"who":"pam","say":"What suggestion box?"}
-{"who":"michael","say":"The suggestion box that I put out, and people could be put in suggestions anonymously?  Maybe there's prizes?"}
+{"who":"michael","say":"The suggestion box that I put out, and people could be put in suggestions anonymously? Maybe there's prizes?"}
 {"who":"pam","say":"Oh, yeah. Uh, I think I remember that from back from when I first started."}
-{"who":"michael","say":"Why don't you find it and tell people to get theirs... never mind, I'll tell them.  Hello, everybody?  Yeah, uh, attention, please.  Jan Levinson's coming, very soon, and so, we're going to have our weekly suggestion box meeting, so you can all get your constructive compliments in a.s.a.p."}
+{"who":"michael","say":"Why don't you find it and tell people to get theirs... never mind, I'll tell them. Hello, everybody? Yeah, uh, attention, please. Jan Levinson's coming, very soon, and so, we're going to have our weekly suggestion box meeting, so you can all get your constructive compliments in a.s.a.p."}
 {"who":"ryan","say":"Don't you mean constructive criticism?"}
 {"who":"michael","say":"What did I say?"}
 {"who":"kelly","say":"You said \"constructive complements\"; that doesn't make any sense."}
 {"who":"michael","say":"Well, Kelly, that was neither constructive nor a compliment, so maybe you should stop criticizing my English and start making some suggestions. 'K?"}
 {"scene":18}
-{"who":"jim","manner":"on phone","say":"Hey, Dan, this is Jim, and it is about 11:15, and I wanted to know what you were up to tomorrow, which is the fifteenth, and that is a..."}
+{"who":"jim","manner":"on the phone","say":"Hey, Dan, this is Jim, and it is about 11:15, and I wanted to know what you were up to tomorrow, which is the fifteenth, and that is a..."}
 {"who":"dwight","say":"Saturday."}
 {"who":"jim","say":[{"act":"pumps fist"}," ...Saturday, so just let me know what you're doing tomorrow, Saturday, for lunch. Ok, talk to you soon."]}
 {"scene":19}
-{"who":"jan","manner":"on phone","say":["We'll address this in the meeting then. Ok. Ok, bye-bye. ",{"act":"to Pam"},"  Could you please tell Michael that I'm here?"]}
+{"who":"jan","manner":"on the phone","say":["We'll address this in the meeting then. Ok. Ok, bye-bye. ",{"act":"to Pam"}," Could you please tell Michael that I'm here?"]}
 {"who":"pam","say":"Sure."}
-{"who":"michael","say":"Hi, Jan.  How are you?"}
+{"who":"michael","say":"Hi, Jan. How are you?"}
 {"who":"jan","say":"I'm good; how are you?"}
 {"who":"michael","say":"Good to see you."}
 {"who":"jan","say":"Nice to see you."}
-{"who":"michael","say":["Ok. ",{"act":"tries to kiss Jan's hand"}," Ok, why don't we just step into my office?  We're gonna go in here."]}
+{"who":"michael","say":["Ok. ",{"act":"tries to kiss Jan's hand"}," Ok, why don't we just step into my office? We're gonna go in here."]}
 {"who":"jan","say":"Can we please go in your office?"}
-{"who":"michael","say":["Yep, right after you.  Apres-vous. ",{"act":"mouths to Pam"}," No calls."]}
+{"who":"michael","say":["Yep, right after you. Apres-vous. ",{"act":"mouths to Pam"}," No calls."]}
 {"who":"kevin","say":"Oooo."}
 {"scene":20}
 {"who":"michael","say":["Alright ",{"act":"takes Jan's coat"},"."]}
@@ -138,17 +138,17 @@
 {"who":"michael","say":"Really?"}
 {"who":"jan","say":"Not like that."}
 {"who":"michael","say":"Oh, well."}
-{"who":"jan","say":"You know Michael, I think I need to make something clear right off the top.  I'm not going to discuss anything with you other than Dunder-Mifflin business."}
+{"who":"jan","say":"You know Michael, I think I need to make something clear right off the top. I'm not going to discuss anything with you other than Dunder-Mifflin business."}
 {"who":"michael","say":"Alright."}
 {"who":"jan","say":"Period."}
 {"who":"michael","say":"Yep."}
 {"who":"jan","say":"Do we understand each other."}
 {"who":"michael","say":"Absolutely."}
 {"scene":21}
-{"who":"michael","say":"I'm a little confused.  'Cause first it's all like kissy-kissy.  And then it's like all regret.  Because \"Oh, I regret that.\"  But, \"Wait, I'm still gonna call you.\"  But, but, \"We're just gonna talk business.  And I may come down and fire you if you don't do your job.\"  But what were talking about when we first kissed?  Business."}
+{"who":"michael","mode":"talking-head","say":"I'm a little confused. 'Cause first it's all like kissy-kissy. And then it's like all regret. Because \"Oh, I regret that.\" But, \"Wait, I'm still gonna call you.\" But, but, \"We're just gonna talk business. And I may come down and fire you if you don't do your job.\" But what were talking about when we first kissed? Business."}
 {"scene":22}
 {"who":"jan","say":"So are you still in the middle of the performance reviews then?"}
-{"who":"michael","say":["No, no, no, I finished all of that.  I'm very fast.  I'm not too fast.  Not like wham-bam-thank ya ma'am.  But I do say thank ya ma'am.  But, I'm, I'm not like wham-bam.  Not that there's anything wrong with wham-bam.  If it's consensual.  ",{"act":"cold Jan stare"},"  We're talking about office stuff.  Can I ask you a question?"]}
+{"who":"michael","say":["No, no, no, I finished all of that. I'm very fast. I'm not too fast. Not like wham-bam-thank ya ma'am. But I do say thank ya ma'am. But, I'm, I'm not like wham-bam. Not that there's anything wrong with wham-bam. If it's consensual. ",{"act":"cold Jan stare"}," We're talking about office stuff. Can I ask you a question?"]}
 {"who":"jan","say":"No."}
 {"who":"michael","say":"This is a business question. It's nothing personal, I promise."}
 {"who":"jan","say":"Fine."}
@@ -163,11 +163,11 @@
 {"who":"jim","say":"Course, it's on every Thursday night, so how could I miss it?"}
 {"who":"pam","say":"Can you believe who Trump fired?"}
 {"who":"jim","say":"No, that was unbelievable."}
-{"who":"dwight","say":"Who?  Who was it?  Who did he fire?"}
+{"who":"dwight","say":"Who? Who was it? Who did he fire?"}
 {"who":"pam","say":"You didn't see it?"}
-{"who":"dwight","say":"No, I went out and got drunk with my laser tag team last night.  Crap!  I never go out on a Thursday night; what the hell was I thinking?"}
+{"who":"dwight","say":"No, I went out and got drunk with my laser tag team last night. Crap! I never go out on a Thursday night; what the hell was I thinking?"}
 {"scene":24}
-{"who":"michael","say":["I don't understand- ",{"act":"phone rings"}," Hold on.  Sorry. ",{"act":"answers"},"  Yes, Pam."]}
+{"who":"michael","say":["I don't understand- ",{"act":"phone rings"}," Hold on. Sorry. ",{"act":"answers"}," Yes, Pam."]}
 {"who":"pam","say":"Michael, it's time for the suggestion box meeting."}
 {"who":"michael","say":"I'm kind of in the middle of something. I wish you wouldn't interrupt."}
 {"who":"pam","say":"You told me to buzz you about the suggestion box meeting when Jan was here."}
@@ -175,9 +175,43 @@
 {"who":"jan","say":["Uh, I'd like to sit in on that meeting ",{"act":"to Pam"}," is it happening right now?"]}
 {"who":"michael","say":"No, it's in like ten minutes."}
 {"who":"pam","say":"Everyone's waiting in the conference room."}
-{"who":"jan","say":"Great.  Very good."}
+{"who":"jan","say":"Great. Very good."}
 {"scene":25}
-{"who":"michael","say":"Why are we here?  Because I value your opinions.  Now, I know a lot of don't think that I read your suggestions, but I do.  I just sift through them every week and I really look and scrutinize to see what you guys are writing.  Um, so, let's, uh, just read some of these suckers.  Alright.  Number one:"}
+{"who":"michael","say":"Why are we here? Because I value your opinions. Now, I know a lot of don't think that I read your suggestions, but I do. I just sift through them every week and I really look and scrutinize to see what you guys are writing. Um, so, let's, uh, just read some of these suckers. Alright. Number one: \"What should we do to prepare for Y2K?\""}
+{"who":"dwight","say":"What should we do to prepare for Y2K?"}
+{"who":"kelly","say":"I thought you read these every week."}
+{"who":"michael","say":["Well, obviously this one got stuck in the box. ",{"act":"to Jan"}," That happens occasionally."]}
+{"who":"dwight","say":"It happens occasionally."}
+{"who":"michael","say":"And, um, one down. Next suggestion: \"we need better outreach for employees fighting depression\". Ok, alright, enough with the jokes. Nobody in here is suffering from depression."}
+{"who":"jan","say":"That sounds serious, Michael."}
+{"who":"michael","say":"Oh, ok, well, yeah, who wrote it?"}
+{"who":"dwight","say":"Tom?"}
+{"who":"michael","say":"Tom. Then it is a joke because there is nobody in here named Tom."}
+{"who":"phyllis","say":["Tom? He worked in accounting up until about a year ago. ",{"act":"blank stares"}," Tom? ",{"act":"acts like she's shooting herself in the head"}," Pow."]}
+{"who":"michael","say":"Oh, that guy? That guy was weird. Alright, next suggestion."}
+{"who":"dwight","say":"Next suggestion."}
+{"who":"michael","say":"Arrr, dooby dooby do. \"You need to do something about your B.O.\""}
+{"who":"dwight","say":"You need to do something about your B.O."}
+{"who":"michael","say":"Ok, I don't know who this suggestion is meant for, but it's more of a personal suggestion and it's not an office suggestion. Far be it for me to use this as a platform to embarrass anybody."}
+{"who":"toby","say":"Aren't the suggestions meant for you?"}
+{"who":"michael","say":"Well, Toby, if by me you are inferring that I have B.O., then I would say that is a very poor choice of words."}
+{"who":"creed","say":"Uh, Michael, he wasn't inferring, he was implying. You were inferring."}
+{"who":"michael","say":"Was I, Creed?! Ok, well, you know what? I am implying is that when we're on an elevator together, I should maybe take the stairs, because talk about stank. Not that I would ever say something like that in public, and I never have, and I never will. I just think it's something that we should all be aware of. Ok? Now that we've learned this, let's continue. See, this is good, we're learning and we're figuring some stuff out. \"You need to do something about your coffee breath\"-"}
+{"who":"dwight","say":"You need-"}
+{"who":"michael","say":"Ok."}
+{"who":"dwight","say":"To do something about-"}
+{"who":"michael","say":"Shut up, shut up, shut up, Dwight, OK. I don't think you people are grasping the concept of the suggestion box."}
+{"who":"angela","say":"Sometimes you talk to us real close."}
+{"who":"michael","say":"Yeah, is that hard for you? Alright, well-"}
+{"who":"angela","say":"Well, when you have coffee breath-"}
+{"who":"michael","say":"I'll work on that-"}
+{"who":"angela","say":"It's hard."}
+{"who":"michael","say":"Let's keep going. Keep it going. Yep. What do we have here? We have somebody's piece of gum. Somebody put a piece of gum in there. This is not a, a garbage can, this is the future of our company. This is not a place for gum. I don't wanna have to read these tomorrow."}
+{"who":"dwight","say":"Yeah, who wants to come in on a Saturday?"}
+{"who":"michael","say":"Yeah, what? Uh, alright, next suggestion."}
+{"who":"dwight","say":"Next suggestion."}
+{"who":"michael","say":["\"Don't sl-\", ok, that's blank ",{"act":"Dwight picks up note"}," Don't, just put it-"]}
+{"who":"dwight","say":"\"Don't sleep with your boss\"? Do you think this is referring to you boning Jan?"}
 {"scene":26}
 {"who":"jan","say":"I can't, I can't-"}
 {"who":"michael","say":"I don't understand why you're so upset."}
@@ -190,35 +224,53 @@
 {"who":"jan","say":"What, Michael."}
 {"who":"michael","say":"Where did you get your outfit?"}
 {"scene":27}
-{"who":"dwight","say":[{"act":"loud metal music playing in a stairwell; Dwight pacing"}," You are giving me this raise!  I deserve this raise! ",{"act":"plays air guitar"}," Yes! ",{"act":"kicks"}," Yes! Yes! Hiya!  The least you can do is keep my salary consistent with inflation! Keeya eyah!  Yes!  Why are you gonna give me this raise?  Why?  Because... I'm awesome! I am awesome!"]}
+{"who":"dwight","say":[{"act":"loud metal music playing in a stairwell; Dwight pacing"}," You are giving me this raise! I deserve this raise! ",{"act":"plays air guitar"}," Yes! ",{"act":"kicks"}," Yes! Yes! Hiya! The least you can do is keep my salary consistent with inflation! Keeya eyah! Yes! Why are you gonna give me this raise? Why? Because... I'm awesome! I am awesome!"]}
 {"scene":28}
 {"who":"michael","say":"I just don't understand why you have to pretend like nothing happened."}
-{"who":"jan","say":"Because nothing did, Michael.  It, I'm not going to say anything more about it, and I would advise that you do the same"}
+{"who":"jan","say":"Because nothing did, Michael. It, I'm not going to say anything more about it, and I would advise that you do the same"}
 {"who":"michael","say":"Look-"}
 {"who":"dwight","say":"Michael?"}
 {"who":"michael","say":"Oh my God..."}
-{"who":"dwight","say":"I'm sorry, am I interrupting?  Oh God; were you guys making out?"}
+{"who":"dwight","say":"I'm sorry, am I interrupting? Oh God; were you guys making out?"}
 {"who":"jan","say":"No, Dwight; come in."}
 {"who":"dwight","say":"Great."}
 {"who":"michael","say":"What do you want Dwight?"}
 {"who":"dwight","say":"I am ready for my performance review."}
-{"who":"michael","say":"Ok, great.  Your performance has been adequate.  You may leave; goodbye."}
+{"who":"michael","say":"Ok, great. Your performance has been adequate. You may leave; goodbye."}
 {"who":"jan","say":"Is this how you've been conducting all the reviews, Michael?"}
 {"who":"michael","say":"You wanna talk now, good; OK, Dwight, leave."}
 {"who":"dwight","say":"Uh, wait, I would like to discuss my raise?"}
 {"who":"michael","say":"Why on earth would we give you a raise?"}
-{"who":"dwight","say":"That is an excellent question. Thank you for asking.  Let me bring up one word:"}
+{"who":"dwight","say":["That is an excellent question. Thank you for asking. Let me bring up one word: dedication. ",{"act":"points to graphs"}," I have never been late. Also, I have never missed a day due to illness. ",{"act":"Michael sighs"}," Even when I had walking pneumonia. I even come in on holidays."]}
+{"who":"michael","say":"You do? How do you get in?"}
+{"who":"dwight","say":"I have a copy of your key."}
+{"who":"jan","say":"That's a serious offense!"}
+{"who":"michael","say":"That is a serious offense. Very serious. As is toying with a man's heart."}
+{"who":"jan","say":"Oh! Michael, for God sakes!"}
+{"who":"dwight","say":"I'd also further like to talk about my merits in the workplace."}
+{"who":"michael","say":"Ok, third wheel, why don't you do that?"}
+{"who":"dwight","say":"For instance, the time I brought in deer jerky for the whole office."}
+{"who":"michael","say":"That was deer!? Gross, oh!"}
+{"who":"dwight","say":"You liked it!"}
+{"who":"michael","say":"Oh, did not!"}
+{"who":"dwight","say":"Jan, have you ever had deer?"}
+{"who":"jan","say":"No."}
+{"who":"dwight","say":"It's a delicacy. And you know what? It's an aphrodisiac. So when we're done here, you guys could go over to The Antler Lodge, sample some deer and talk about my raise."}
+{"who":"michael","say":"What do you say, Jan?"}
+{"who":"jan","say":"Ok! Here's what I'm gonna do: I'm gonna step outside, collect my thoughts, and I will return in about ten minutes."}
+{"who":"michael","say":"Ok. You just, uh, clear your head."}
+{"who":"jan","say":[{"act":"Dwight opens door"}," Thank you, Dwight."]}
 {"scene":29}
-{"who":"jan","say":["Look, I know it's your job, I know you have to ask, but I promise you, I'm not gonna discuss it with him, I'm certainly not gonna discuss it with you.  ",{"act":"digs a cigarette out of her purse"}," Do you have a light?"]}
+{"who":"jan","mode":"talking-head","say":["Look, I know it's your job, I know you have to ask, but I promise you, I'm not gonna discuss it with him, I'm certainly not gonna discuss it with you. ",{"act":"digs a cigarette out of her purse"}," Do you have a light?"]}
 {"scene":30}
 {"who":"dwight","say":"And in conclusion, I think that Lex Luthor said it best when he said \"Dad, you have no idea what I'm capable of\"."}
 {"who":"michael","say":"That's from Superman?"}
-{"who":"dwight","say":"Smallville.  And that is why, I feel, that I deserve this raise."}
+{"who":"dwight","say":"Smallville. And that is why, I feel, that I deserve this raise."}
 {"scene":31}
 {"who":"pam","say":"Do you think Michael and Jan actually..."}
-{"who":"jim","say":"I don't really wanna picture it.  But thank you, Pam."}
+{"who":"jim","say":"I don't really wanna picture it. But thank you, Pam."}
 {"who":"pam","say":"How do you come back from that?"}
-{"who":"jim","say":"Um, you don't, I don't think, come all the way back, you know.  Especially working together."}
+{"who":"jim","say":"Um, you don't, I don't think, come all the way back, you know. Especially working together."}
 {"who":"pam","say":"No, I mean doing that with Michael. How do you come back from that?"}
 {"who":"jim","say":"Oh-"}
 {"who":"pam","say":"As a human being."}
@@ -236,17 +288,17 @@
 {"who":"michael","say":"I just want to know, from the horse's mouth, what is the dealio?"}
 {"who":"jan","say":"Michael, it has nothing-"}
 {"who":"michael","say":"Am I too short?"}
-{"who":"jan","say":"With your looks, ok?  It's your personality.  I mean, you're obnoxious, and rude, and, and, and stupid, and you do have coffee breath, by the way, and, and I don't agree about the b.o., but you are very, very inconsiderate."}
+{"who":"jan","say":"With your looks, ok? It's your personality. I mean, you're obnoxious, and rude, and, and, and stupid, and you do have coffee breath, by the way, and, and I don't agree about the b.o., but you are very, very inconsiderate."}
 {"who":"michael","say":"Really?"}
-{"who":"jan","say":"Really.  You're, you're, you're a great guy, ok?"}
+{"who":"jan","say":"Really. You're, you're, you're a great guy, ok?"}
 {"who":"michael","say":"I appreciate that, thank you."}
 {"who":"jan","say":"And you were very sweet, and you stayed up with me and talked with me, cried with me, and I appreciate that-"}
 {"who":"michael","say":"No, I wasn't, I didn't cry-"}
-{"who":"jan","say":"At this time in my life.  I just am not in the place right now where I'm looking for a relationship, so we can still work together, we can still be friends but... ok?"}
+{"who":"jan","say":"At this time in my life. I just am not in the place right now where I'm looking for a relationship, so we can still work together, we can still be friends but... ok?"}
 {"who":"michael","say":"So my looks have nothing to do with it?"}
 {"who":"jan","say":"Ohhh, God."}
 {"scene":33}
-{"who":"michael","say":"Jan is not in a place where she feels she can have a relationship right now.  And it doesn't matter how great a guy I am.  And that is all I needed; I'm good.  I can go home now."}
+{"who":"michael","mode":"talking-head","say":"Jan is not in a place where she feels she can have a relationship right now. And it doesn't matter how great a guy I am. And that is all I needed; I'm good. I can go home now."}
 {"scene":34}
 {"who":"michael","say":"Hey, it's 12:20; where the hell's Dwight?"}
 {"who":"jim","say":"Ummm... no idea."}
@@ -257,7 +309,7 @@
 {"scene":36,"deleted":1}
 {"who":"michael","say":"Oscar, I'm ready for you."}
 {"scene":37,"deleted":1}
-{"who":"oscar","say":"Today is performance-review day, company-wide, and I'm a little concerned about my review. I exceeded my sick days and my personal days because I just couldn't take it. And I don't have a good answer for him, when he asks me."}
+{"who":"oscar","mode":"talking-head","say":"Today is performance-review day, company-wide, and I'm a little concerned about my review. I exceeded my sick days and my personal days because I just couldn't take it. And I don't have a good answer for him, when he asks me."}
 {"scene":38,"deleted":1}
 {"who":"michael","say":"So..."}
 {"who":"oscar","say":"Michael, I don't know what to say."}
@@ -276,7 +328,7 @@
 {"who":"jim","say":"Really?"}
 {"who":"dwight","say":"Yeah."}
 {"who":"jim","say":"You have a better idea?"}
-{"who":"dwight","say":"Yeah, magnificent worker, marvelous worker, more money for this worker. Man, I like this worker. Mighty worker.  That's good. That's good."}
+{"who":"dwight","say":"Yeah, magnificent worker, marvelous worker, more money for this worker. Man, I like this worker. Mighty worker. That's good. That's good."}
 {"who":"jim","say":"I'll use that."}
 {"scene":40,"deleted":3}
 {"who":"jan","say":"I am not going to discuss anything with you other than Dunder Mifflin business."}
@@ -286,7 +338,7 @@
 {"who":"jan","say":"Do we understand each other?"}
 {"who":"michael","say":"Absolutely."}
 {"scene":41,"deleted":3}
-{"who":"michael","say":"\"I am not going to discuss anything outside of Dunder Mifflin business, period.\" Okay. Now, why would Jan say she only wants to talk business and then make it clear that she is on her period? God, I don't understand women. How about a clear signal, right? Is that too much to ask?"}
+{"who":"michael","mode":"talking-head","say":"\"I am not going to discuss anything outside of Dunder Mifflin business, period.\" Okay. Now, why would Jan say she only wants to talk business and then make it clear that she is on her period? God, I don't understand women. How about a clear signal, right? Is that too much to ask?"}
 {"scene":42,"deleted":4}
 {"who":"jim","say":"So, that's... It's great."}
 {"who":"michael","say":"Yes, it is."}
@@ -371,11 +423,11 @@
 {"scene":46,"deleted":8}
 {"who":"dwight","say":[{"act":"Wild Side playing"}," You are gonna give me this raise. Ya! Yes, you are. You are gonna give me this raise. Ya! Ya! The least you can do is keep my salary consistent with inflation, right? You are gonna give me this raise! Why? Because I'm awesome, awesome, yes! Yes! Yes! Thank you for your time, dude. Champ. My lord, mi amigo. Mi amor. Ha! Wild side! I am ready. ",{"act":"groans"}]}
 {"scene":47,"deleted":9}
-{"who":"michael","say":"Yeah, that got a little out of control. Jan's taking a break, which is fine. I'm doing the same, just chilling. Getting my mind off of us. She's right. I need to be more professional at the office. When I'm at work, I need to focus on work. I should call her ex-husband."}
+{"who":"michael","mode":"talking-head","say":"Yeah, that got a little out of control. Jan's taking a break, which is fine. I'm doing the same, just chilling. Getting my mind off of us. She's right. I need to be more professional at the office. When I'm at work, I need to focus on work. I should call her ex-husband."}
 {"scene":48,"deleted":9}
 {"who":"michael","say":"Hello, is this R. Gould? Hi there. My name is Michael Scott, I work at Dunder Mifflin. I believe I work with your wife, ex-wife, Jan. Yeah, that's right, yes. Um... I was wondering if I could ask a personal question about her. Mmm-hmm. Okay, well, could I ask anyway? Uh-huh. Well, I'm just gonna ask. When you guys were dating was she sort of easy to get and then really hard to get?"}
 {"scene":49,"deleted":9}
-{"who":"michael","say":"Yeah, that Gould is a real interesting guy, a gem. I can see why he and Jan are no longer together. If my conversation with him is any measure of their relationship, he was verbally abusive, he was curt. He was... He had an inability to communicate, shall I say? He was emotionally unavailable. I don't know how she dealt with that as long as she did."}
+{"who":"michael","mode":"talking-head","say":"Yeah, that Gould is a real interesting guy, a gem. I can see why he and Jan are no longer together. If my conversation with him is any measure of their relationship, he was verbally abusive, he was curt. He was... He had an inability to communicate, shall I say? He was emotionally unavailable. I don't know how she dealt with that as long as she did."}
 {"scene":50,"deleted":10}
 {"who":"michael","say":"Never..."}
 {"who":"jan","say":"Never for me always means never, ever, ever."}
@@ -387,7 +439,7 @@
 {"who":"jan","say":"Did you call my ex?"}
 {"who":"michael","say":"No, I did not."}
 {"who":"jan","say":"Gould, you said, Gould."}
-{"who":"michael","say":"Maybe I did. Maybe I  called him, I don't know."}
+{"who":"michael","say":"Maybe I did. Maybe I called him, I don't know."}
 {"who":"jan","say":"How dare you, Michael? My personal life is off-limits to you."}
 {"who":"michael","say":"I..."}
 {"who":"jan","say":"Okay, how dare you do that?"}
@@ -398,4 +450,4 @@
 {"scene":51,"deleted":11}
 {"who":"ryan","say":"\"Look under the suggestion box.\" \"I can't believe I kept this up all day.\" Signed, me."}
 {"scene":52,"deleted":11}
-{"who":"michael","say":"What is an office? Is it a group of people? Maybe. Is it an idea? Of course, yes. Is it a living organism? Exactly, yes. And any single cell organism has to have a spine, and that's me. But the spine is always controlled by a brain, and that is Jan. But the brain needs a heart, and that is me again. So ironic. You know what? The heart is smarter than the brain. But the brain is so effing hot."}
+{"who":"michael","mode":"talking-head","say":"What is an office? Is it a group of people? Maybe. Is it an idea? Of course, yes. Is it a living organism? Exactly, yes. And any single cell organism has to have a spine, and that's me. But the spine is always controlled by a brain, and that is Jan. But the brain needs a heart, and that is me again. So ironic. You know what? The heart is smarter than the brain. But the brain is so effing hot."}

@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"phyllis","say":"Whoo! Wow, it is raining cats and dogs out there. Holy moley."}
 {"scene":2}
-{"who":"jim","say":"Phyllis says the same twelve clichés every time it rains. So, I promised everyone that if she says them all by noon today, I will send out for hot chocolates."}
+{"who":"jim","mode":"talking-head","say":"Phyllis says the same twelve clichés every time it rains. So, I promised everyone that if she says them all by noon today, I will send out for hot chocolates."}
 {"scene":3}
 {"who":"darryl","say":"So how was the drive in?"}
 {"who":"phyllis","say":"Oh, nobody knows how to drive in the rain."}
@@ -23,7 +23,7 @@
 {"who":"phyllis","say":"Lots of things are cozy in the rain."}
 {"who":"jim","say":["And that's noon. Exactly. ",{"act":"others groan"}]}
 {"scene":7}
-{"who":"phyllis","say":"I mean, normally the rain would make me want to stay home, curled up with a good book. But everybody's being so nice to me today.  I'm really happy being here."}
+{"who":"phyllis","mode":"talking-head","say":"I mean, normally the rain would make me want to stay home, curled up with a good book. But everybody's being so nice to me today. I'm really happy being here."}
 {"scene":8}
 {"who":"andy","manner":"singing","say":"My girlfriend's back and there's gonna be trouble-"}
 {"who":["andy","erin"],"as":"{andy} & {erin}","say":"Hey la, hey la..."}
@@ -39,7 +39,7 @@
 {"who":"andy","say":"What happened to old salty?"}
 {"who":"dwight","say":"Nellie let me bobble-ize him. His name is now Captain Mutato."}
 {"scene":9}
-{"who":"dwight","say":"I've written quite a bit of X-Men fan fiction. Captain Mutato is half man, half mermaid. So he can fight crime as a man and make love as a mermaid. Most of my writing involves the latter."}
+{"who":"dwight","mode":"talking-head","say":"I've written quite a bit of X-Men fan fiction. Captain Mutato is half man, half mermaid. So he can fight crime as a man and make love as a mermaid. Most of my writing involves the latter."}
 {"scene":10}
 {"who":"andy","say":["Okey dokey. ",{"act":"knocks on door"}]}
 {"who":"nellie","say":"Yes?"}
@@ -59,13 +59,13 @@
 {"who":"jim","say":"That's it."}
 {"who":"kelly","say":"It's no bother, you guys are our friends."}
 {"scene":12}
-{"who":"pam","say":"Ravi, our amazing pediatrician, was asking us if we knew any girls and I said I know the perfect girl."}
-{"who":"jim","say":"Yep. Because Kelly is Indian and... oh, that's it."}
-{"who":"pam","say":"Race had nothing to do with it. I just knew they'd be good together."}
+{"who":"pam","mode":"talking-head","say":"Ravi, our amazing pediatrician, was asking us if we knew any girls and I said I know the perfect girl."}
+{"who":"jim","mode":"talking-head","say":"Yep. Because Kelly is Indian and... oh, that's it."}
+{"who":"pam","mode":"talking-head","say":"Race had nothing to do with it. I just knew they'd be good together."}
 {"scene":13}
-{"who":"pam","say":[{"act":"talks over flashbacks"}," Kelly has been a handful in the past."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"talks over flashbacks"}," Kelly has been a handful in the past."]}
 {"who":"kelly","say":[{"act":"cries, slams fist on desk"}," Why?"]}
-{"who":"pam","say":[{"act":"Ryan and Kelly make out in the nook"}," But she's had a bad influence. She's like an addict. ",{"act":"Ryan and Kelly argue"}," And I just had to get her clean."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"Ryan and Kelly make out in the nook"}," But she's had a bad influence. She's like an addict. ",{"act":"Ryan and Kelly argue"}," And I just had to get her clean."]}
 {"who":"kevin","say":[{"act":"Ryan and Kelly make out on Oscar's desk"}," Get lower."]}
 {"scene":14}
 {"who":"ryan","say":"Um, also, little tip, never shake the baby."}
@@ -78,7 +78,7 @@
 {"who":"pam","say":"Yeah, I'm glad you said something."}
 {"who":"ryan","say":"Me too."}
 {"scene":15}
-{"who":"ryan","say":"Kelly and I broke up and she can do whatever she wants. And her new boyfriend seems awesome, if you're into Indian people. I'm not."}
+{"who":"ryan","mode":"talking-head","say":"Kelly and I broke up and she can do whatever she wants. And her new boyfriend seems awesome, if you're into Indian people. I'm not."}
 {"scene":16}
 {"who":"ryan","say":"Hey, um, what's the deal with this guy? He's really into Kelly, huh?"}
 {"who":"pam","say":"Yeah, they're really great together."}
@@ -93,7 +93,7 @@
 {"who":"nellie","say":"Well, Bobby, get accustomed to it because then it feels so good when they finally say yes."}
 {"who":"robert","say":"You're both adults. I'm sure you can figure this out between yourselves."}
 {"scene":18}
-{"who":"robert","say":"I never allow sexual desire to influence a business decision. So I find it best to excuse myself temporarily until I've had a chance to make love and then go back and analyze the situation rationally. Buffett operates the same way."}
+{"who":"robert","mode":"talking-head","say":"I never allow sexual desire to influence a business decision. So I find it best to excuse myself temporarily until I've had a chance to make love and then go back and analyze the situation rationally. Buffett operates the same way."}
 {"scene":19}
 {"who":"nellie","say":"I'm gonna count down from five and if you are not out of my office, I'm going to dock your pay one hundred dollars."}
 {"who":"andy","manner":"chuckling","say":"Okay."}
@@ -112,8 +112,8 @@
 {"who":"angela","say":"You got it."}
 {"who":"andy","say":"Seriously, Angela?"}
 {"scene":20}
-{"who":"andy","say":"I got a little bit of an anger problem. Got me in some trouble a couple years ago."}
-{"who":"erin","say":"When I see him start to get mad, I just put my hand on his arm like this."}
+{"who":"andy","mode":"talking-head","say":"I got a little bit of an anger problem. Got me in some trouble a couple years ago."}
+{"who":"erin","mode":"talking-head","say":"When I see him start to get mad, I just put my hand on his arm like this."}
 {"scene":21}
 {"who":"nellie","say":["I know what, let's go... ten thousand dollars! ",{"act":"Andy laughs"}," Five... four..."]}
 {"who":"andy","say":"You're just saying numbers. It's meaningless."}
@@ -136,7 +136,7 @@
 {"who":"kelly","say":"God I don't even remember what that fight was about."}
 {"who":"ryan","say":"You were being really bratty about where we would go out to dinner. But all I remember is how pretty you looked, taking those pictures of me. Anyway, if you want to order prints of your own, I can send you the link."}
 {"scene":25}
-{"who":"ryan","say":"I'm in love with Kelly Kapoor. And I don't know how I'm gonna feel tomorrow or the next day or the day after that, but I do know that right here, right now, all I can think about is spending the rest of my life with her. Again, that could change."}
+{"who":"ryan","mode":"talking-head","say":"I'm in love with Kelly Kapoor. And I don't know how I'm gonna feel tomorrow or the next day or the day after that, but I do know that right here, right now, all I can think about is spending the rest of my life with her. Again, that could change."}
 {"scene":26}
 {"who":"erin","say":"When you lost the manager job-"}
 {"who":"dwight","say":"Yes?"}
@@ -157,17 +157,17 @@
 {"who":"pam","say":"Yeah, he's so great. Remember how it felt when he cheated on you though?"}
 {"who":"kelly","say":"Which time?"}
 {"scene":28}
-{"who":"pam","say":"I am not going to let Kelly throw her life away on Ryan. And it has nothing to do with access to my pediatrician. Why you would even ask or were going to ask, because I- I felt like that question was coming."}
+{"who":"pam","mode":"talking-head","say":"I am not going to let Kelly throw her life away on Ryan. And it has nothing to do with access to my pediatrician. Why you would even ask or were going to ask, because I- I felt like that question was coming."}
 {"scene":29}
-{"who":"dwight","say":"One of Toby's eyes is getting smaller. So there's that. Gabe bragged about having an extra ticket to the air show this weekend and Meredith said she was interested and then Gabe said immediately that his friend might be taking the ticket. So I'll keep you posted on that."}
+{"who":"dwight","mode":"talking-head","say":"One of Toby's eyes is getting smaller. So there's that. Gabe bragged about having an extra ticket to the air show this weekend and Meredith said she was interested and then Gabe said immediately that his friend might be taking the ticket. So I'll keep you posted on that."}
 {"scene":30}
-{"who":"dwight","say":"Every day I brief Nellie on what's going on in the office. Most of it's irrelevant. But a good informer doesn't judge what's worth passing on."}
+{"who":"dwight","mode":"talking-head","say":"Every day I brief Nellie on what's going on in the office. Most of it's irrelevant. But a good informer doesn't judge what's worth passing on."}
 {"scene":31}
 {"who":"dwight","say":"Oh, and Andy lost his masculinity, so congratulations on that."}
 {"who":"nellie","say":"What do you mean?"}
 {"who":"dwight","say":"Erin made it clear to me that he was unable to perform sexually last night. By contrast, I went to sleep with an erection so large it was like I was wearing no blanket at all. Wow, I knew you'd win, but you just demolished him! I'm a little bit jealous, actually. Reduced him to a mere ant."}
 {"scene":32}
-{"who":"nellie","say":"I just wanted to take the man's job, not his manhood."}
+{"who":"nellie","mode":"talking-head","say":"I just wanted to take the man's job, not his manhood."}
 {"scene":33}
 {"who":"nellie","say":"Okay, I would like to invite everyone into the conference room."}
 {"who":"andy","say":["You can't call a meeting. ",{"act":"laughs"}," But I would like to have a meeting in the conference room right now! So let's get in the conference room. Thank you. Good. Thank you for coming to my meeting."]}
@@ -178,7 +178,7 @@
 {"who":"robert","say":"Andrew, not everyone here is important. And the word is \"impotence.\""}
 {"who":"nellie","say":"Which is important in its own way. So if you'd just like to take a seat, Andy."}
 {"scene":34}
-{"who":"nellie","say":"\"Take a man's job, but leave him his balls.\" Margaret Thatcher said that... probably. Don't know. Don't read. Didn't see the movie."}
+{"who":"nellie","mode":"talking-head","say":"\"Take a man's job, but leave him his balls.\" Margaret Thatcher said that... probably. Don't know. Don't read. Didn't see the movie."}
 {"scene":35}
 {"who":"nellie","say":"This meeting is not about any one person in particular. It is a human problem."}
 {"who":"dwight","say":"It's not just a human problem. Flounders frequently experience impotence, especially when converting from male to female and then back again to male."}
@@ -197,7 +197,7 @@
 {"who":"angela","say":"Stop that! Dwight! Stop that, stop it."}
 {"who":"andy","say":"Fine, it was me. I couldn't- I had a problem with Erin last night. Happy?"}
 {"scene":36}
-{"who":"andy","say":"I had a lot on my mind last night. And I didn't perform. Okay? It happens to plenty of guys. It's usually not followed by a giant workplace discussion and an interview."}
+{"who":"andy","mode":"talking-head","say":"I had a lot on my mind last night. And I didn't perform. Okay? It happens to plenty of guys. It's usually not followed by a giant workplace discussion and an interview."}
 {"scene":37}
 {"who":"andy","say":"Every guy in this room has been touched by this affliction. Tuna? T-dog?"}
 {"who":"jim","say":"Um..."}
@@ -224,7 +224,7 @@
 {"who":"jim","say":"I was very drunk."}
 {"who":"phyllis","say":"If it makes you feel any better, I never had an orgasm until I was forty-two. And then when I did, it lasted 'til I was forty-four."}
 {"scene":38}
-{"who":"phyllis","say":["Forty-three was ju- I got nothing done. ",{"act":"laughs"}]}
+{"who":"phyllis","mode":"talking-head","say":["Forty-three was ju- I got nothing done. ",{"act":"laughs"}]}
 {"scene":39}
 {"who":"gabe","say":"I've read- and I don't know anything about this personally- but they say prostate stimulation can help."}
 {"who":"angela","say":"Ugh."}
@@ -239,7 +239,7 @@
 {"who":"toby","say":"Erin, HR is a joke. I can't do anything about anything."}
 {"who":"nellie","say":"The most important thing to remember is not to stress about this. Stress just makes it worse, and then you stress more. And that's a vicious spiral."}
 {"scene":40}
-{"who":"robert","say":["I almost didn't come in today. ",{"act":"laughs"}]}
+{"who":"robert","mode":"talking-head","say":["I almost didn't come in today. ",{"act":"laughs"}]}
 {"scene":41}
 {"who":"andy","manner":"on the phone","say":"Dad, don't think of it as a demotion. Just think of it as a promotion to a lower level. I don't think you have to tell your friends anything. It hasn't been decided yet."}
 {"who":"nellie","say":"Erin, on phone memos you're writing the date American style. Month, day, year. I prefer it day, month, year. Small, bigger, biggest. Oh, sexual innuendo. Not intentional."}
@@ -279,7 +279,7 @@
 {"who":"kevin","say":"Yeah, man, he's absolutely gorgeous! Please leave her alone."}
 {"who":"ryan","say":"You see, Kelly? Our love scares them. It screws up their cookie-cutter world."}
 {"scene":44}
-{"who":"kelly","say":"Ravi makes me incredibly happy. And Ryan puts me through so much drama. So I guess I just have to decide which of those is more important to me."}
+{"who":"kelly","mode":"talking-head","say":"Ravi makes me incredibly happy. And Ryan puts me through so much drama. So I guess I just have to decide which of those is more important to me."}
 {"scene":45}
 {"who":"robert","say":["Andy, we're going to go with Nellie as manager and put you back on the sales team. I promise you, in time, we'll all laugh about this incident. I already think it's kind of funny. ",{"act":"chuckles"}]}
 {"who":"andy","say":"No."}
@@ -317,7 +317,7 @@
 {"who":"robert","say":"Look, Andrew, we can discuss the specifics of the job."}
 {"who":"andy","say":"No."}
 {"who":"nellie","say":"It's the apology. I really have to insist."}
-{"who":"andy","manner":"British accent","say":"No."}
+{"who":"andy","manner":"in a British accent","say":"No."}
 {"who":"nellie","say":"Stop saying no."}
 {"who":"andy","say":"No."}
 {"who":"robert","say":"Andrew, if you say no one more time, you're fired. So... is there anything else you wanna say?"}

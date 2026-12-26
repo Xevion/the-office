@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"pam","say":"I'm looking forward to 'Take Your Daughter to Work' day. I am not great with kids, but I wanna get better. Because I'm getting married. So, I put out a bunch of extra candy out on my desk so the kids will come talk to me. ...Like the witch in Hanzel and Gretel."}
+{"who":"pam","mode":"talking-head","say":"I'm looking forward to 'Take Your Daughter to Work' day. I am not great with kids, but I wanna get better. Because I'm getting married. So, I put out a bunch of extra candy out on my desk so the kids will come talk to me. ...Like the witch in Hanzel and Gretel."}
 {"scene":2}
 {"who":"jim","say":"Bribery. Nice."}
 {"who":"pam","say":["Oh, I have more. ",{"act":"Holds up bags of candy"}]}
@@ -8,7 +8,7 @@
 {"who":"michael","say":"... Oh, God is that today?"}
 {"who":"pam","say":"I reminded you last night."}
 {"scene":3}
-{"who":"michael","say":"Listen, I like kids. But this is not a kid's environment. This is like HBO, no limits. Who knows what I'm going to say? Crazy stuff. And it is R rated, it is not rated G. I am like Eddie Murphy in \"Raw,\" and they are trying to make me into Eddie Murphy in \"Daddy Daycare.\" both great movies, but, still."}
+{"who":"michael","mode":"talking-head","say":"Listen, I like kids. But this is not a kid's environment. This is like HBO, no limits. Who knows what I'm going to say? Crazy stuff. And it is R rated, it is not rated G. I am like Eddie Murphy in \"Raw,\" and they are trying to make me into Eddie Murphy in \"Daddy Daycare.\" both great movies, but, still."}
 {"scene":4}
 {"who":"michael","say":"Well, I'll be in my office."}
 {"who":"pam","say":"Don't you think you should say something?"}
@@ -18,15 +18,15 @@
 {"who":["jim","dwight"],"as":"{jim} and {dwight}","manner":"in unison","say":"That's Batman."}
 {"who":"michael","say":"Okay, I'm Aquaman. Where does he live, guys?"}
 {"who":"jim","say":"The ocean."}
-{"who":"michael","manner":"under his breath","say":"I work with a bunch of nerds."}
+{"who":"michael","manner":"under their breath","say":"I work with a bunch of nerds."}
 {"scene":5}
 {"who":"dwight","say":[{"act":"looks at Sasha"}," Mmm... hello tiny one."]}
 {"who":"toby","to":"sasha","say":"Come on."}
 {"who":"dwight","say":"You are the future!"}
 {"scene":6}
-{"who":"kevin","say":"This... is my file cabinet. Uhm... oh. This... is the partition... between my desk... and Angela's."}
+{"who":"kevin","mode":"talking-head","say":"This... is my file cabinet. Uhm... oh. This... is the partition... between my desk... and Angela's."}
 {"scene":7}
-{"who":"kevin","say":"Abby's my fiancee Stacy's daughter, I think she'll have a good time. I just hope she doesn't look on my computer. ...Actually, I'd better go check."}
+{"who":"kevin","mode":"talking-head","say":"Abby's my fiancee Stacy's daughter, I think she'll have a good time. I just hope she doesn't look on my computer. ...Actually, I'd better go check."}
 {"scene":8}
 {"who":"stanley","say":"Michael, you remember my daughter, Melissa."}
 {"who":"michael","say":"Oh, yes, hello, how are you? Good to see you. Wow, you've really grown up. You know what? Don't mind me saying so, she is turning into a stone cold fox. Better keep the... frat boys away from her."}
@@ -35,13 +35,13 @@
 {"who":"stanley","say":"She's in middle school."}
 {"who":"michael","say":"Yeah, middle school's amazing. It is extraordinary. An extraordinary time."}
 {"scene":9}
-{"who":"michael","say":"It's not that children make me uncomfortable, it's just that, why be a dad when you can be a fun uncle? I've never heard of anyone rebelling against their fun uncle."}
+{"who":"michael","mode":"talking-head","say":"It's not that children make me uncomfortable, it's just that, why be a dad when you can be a fun uncle? I've never heard of anyone rebelling against their fun uncle."}
 {"scene":10}
 {"who":"michael","say":[{"act":"while Jake is throwing things at Michael"}," They want how many spiral pads?"]}
 {"who":"meredith","say":"Um, fif-well, fifty... I... over ordered because they had a back order."}
 {"who":"michael","say":"Okay."}
 {"scene":11}
-{"who":"meredith","say":"I got permission to bring Jake into work, which is great because he got suspended this week and now I don't have to pay for a sitter."}
+{"who":"meredith","mode":"talking-head","say":"I got permission to bring Jake into work, which is great because he got suspended this week and now I don't have to pay for a sitter."}
 {"scene":12}
 {"who":"angela","say":"Can you put that down there?"}
 {"who":"kelly","say":["Yep. ",{"act":"spreads tablecloth"}]}
@@ -53,14 +53,14 @@
 {"who":"angela","say":"I guess I wouldn't mind a pair of small, well-behaved boys."}
 {"who":"kelly","say":"God I cannot wait to get pregnant and have babies!"}
 {"scene":13}
-{"who":"ryan","say":"Kelly and I both agreed that we would just have fun, and, I'm learning that fun for Kelly is... getting married and having babies. Immediately. With me."}
+{"who":"ryan","mode":"talking-head","say":"Kelly and I both agreed that we would just have fun, and, I'm learning that fun for Kelly is... getting married and having babies. Immediately. With me."}
 {"scene":14}
-{"who":"michael","manner":"on phone","say":["Just compare last year's order to this year's. Uh-huh. Yeah, I'm looking at it right now. ",{"act":"Sasha walks in the door"}," ... Yes. We-yeah, they're very-they're different. ",{"act":"Sasha walks out"}," Yeah, we can stick with last year's, you're just going to have to supplement it, somehow."]}
+{"who":"michael","manner":"on the phone","say":["Just compare last year's order to this year's. Uh-huh. Yeah, I'm looking at it right now. ",{"act":"Sasha walks in the door"}," ... Yes. We-yeah, they're very-they're different. ",{"act":"Sasha walks out"}," Yeah, we can stick with last year's, you're just going to have to supplement it, somehow."]}
 {"scene":15}
 {"who":"pam","say":"Hey, Abby! Do you want to help me shred some old documents? It's actually pretty cool."}
 {"who":"abby","say":"No thanks."}
 {"scene":16}
-{"who":"pam","say":"I only have one goal today. To make one kid like me. Just one."}
+{"who":"pam","mode":"talking-head","say":"I only have one goal today. To make one kid like me. Just one."}
 {"scene":17}
 {"who":"jim","say":"What are you reading?"}
 {"who":"abby","say":"From the Mixed-Up Files of Mrs. Basil E. Frankweiler."}
@@ -78,7 +78,7 @@
 {"who":"abby","say":"Alright."}
 {"who":"jim","say":"Let's start with... your mom."}
 {"scene":18}
-{"who":"michael","manner":"on phone","say":["Yes. Well... we can... ",{"act":"Sasha walks in, begins playing with Michael's toy train"}," uhm... hey, uh, you know what? Can I call you back? I'll call you right back. Yes, I promise. ...Hello, can I help you? ... You can pick that up, if you want. That's-- that's alright. ",{"act":"Sasha moves the train to Michael's desk"}," Want to bring it over... here, make some room. My name's Michael. What's your name?"]}
+{"who":"michael","manner":"on the phone","say":["Yes. Well... we can... ",{"act":"Sasha walks in, begins playing with Michael's toy train"}," uhm... hey, uh, you know what? Can I call you back? I'll call you right back. Yes, I promise. ...Hello, can I help you? ... You can pick that up, if you want. That's-- that's alright. ",{"act":"Sasha moves the train to Michael's desk"}," Want to bring it over... here, make some room. My name's Michael. What's your name?"]}
 {"who":"sasha","say":"Sasha."}
 {"who":"michael","say":"Nice to meet you."}
 {"who":"sasha","say":["Ooh! ",{"act":"picks up train whistle"}]}
@@ -122,9 +122,9 @@
 {"who":"stanley","say":"Boy have you lost your mind? 'Cause I'll help you find it! Whatcha lookin' for, ain't nobody gonna help you out there! Jesus could come through that door and he's not gonna help you if you don't stop sniffing after my child!"}
 {"who":"ryan","say":"Okay."}
 {"scene":24}
-{"who":"ryan","say":"Stanley yelled at me today. That was one of the most frightening experiences of my life."}
+{"who":"ryan","mode":"talking-head","say":"Stanley yelled at me today. That was one of the most frightening experiences of my life."}
 {"scene":25}
-{"who":"dwight","say":[{"act":"plays the recorder"}," That was Greensleeves. A traditional English Ballad about the beheaded Anne Boleyn. And now, a very special treat... a book my Grandmutter used to read me when I was a kid.  This is a very special story, it's called Struwwelpeter, by Heinrich Hoffman from 1864. ",{"act":"reading from book"}," The great tall tailor always comes to little girls that suck their thumbs-- are you listening, Sasha? Right? And 'ere they dream when he's about, he takes his great sharp scissors out, and then cuts their thumbs clean off!"]}
+{"who":"dwight","say":[{"act":"plays the recorder"}," That was Greensleeves. A traditional English Ballad about the beheaded Anne Boleyn. And now, a very special treat... a book my Grandmutter used to read me when I was a kid. This is a very special story, it's called Struwwelpeter, by Heinrich Hoffman from 1864. ",{"act":"reading from book"}," The great tall tailor always comes to little girls that suck their thumbs-- are you listening, Sasha? Right? And 'ere they dream when he's about, he takes his great sharp scissors out, and then cuts their thumbs clean off!"]}
 {"who":"michael","say":"Dwight! Dwight!"}
 {"who":"dwight","say":"There's a photo..."}
 {"who":"michael","say":"What the hell are you reading to them?"}
@@ -143,9 +143,9 @@
 {"who":"michael","say":"Alright. There goes Mister Poop. Now, who likes Dane Cook?"}
 {"who":"kids","say":[{"act":"raising hands"}," I do, I do!"]}
 {"scene":26}
-{"who":"michael","say":["Children cannot lie. They are innocent, and they speak the truth, and out of the mouths of babes, Michael Scott is freaking cool. ",{"act":"cracks up"}]}
+{"who":"michael","mode":"talking-head","say":["Children cannot lie. They are innocent, and they speak the truth, and out of the mouths of babes, Michael Scott is freaking cool. ",{"act":"cracks up"}]}
 {"scene":27}
-{"who":"angela","say":["You know, I never misbehaved in front of my father because he was a very strict disciplinarian. I can only hope my mate has some of those same qualities ",{"act":"makes eye contact with Dwight"},"."]}
+{"who":"angela","mode":"talking-head","say":["You know, I never misbehaved in front of my father because he was a very strict disciplinarian. I can only hope my mate has some of those same qualities ",{"act":"makes eye contact with Dwight"},"."]}
 {"scene":28}
 {"who":"michael","say":["This is where the magic happens! Right over here, let me show you this. See all these? ",{"act":"pets shelf of paper"}," You know what that is? That's paper. This is where paper comes from. Any questions?"]}
 {"who":"melissa","say":"So... you cut the paper and dye it and stuff."}
@@ -187,7 +187,7 @@
 {"scene":30}
 {"who":"michael","to":"abby","say":"Alright, nowwww... what kind... of pizza do you like?"}
 {"scene":31}
-{"who":"michael","say":"I don't get why parents are always complaining about how tough it is to raise kids. You joke around with them, you give them pizza, you give them candy, you let them live their lives... They're adults, for God's sake."}
+{"who":"michael","mode":"talking-head","say":"I don't get why parents are always complaining about how tough it is to raise kids. You joke around with them, you give them pizza, you give them candy, you let them live their lives... They're adults, for God's sake."}
 {"scene":32}
 {"who":"michael","say":"I am going to give you a little blast from the past of Michael Gary Scott when he was a child star, and a show that you might remember called 'Fundle Bundle.' Okay? Without further ado, Ryan?"}
 {"who":"miss-trudy","say":[{"act":"from TV"}," ...Bundle, are you ready to come on in? ",{"act":"TV children cheer"}," Let's have some fun!"]}
@@ -236,7 +236,7 @@
 {"who":"roy","say":[{"act":"wrestling with Jake"}," Pam! Pam! I love this guy! ",{"act":"laughs"}," Come on!"]}
 {"scene":34}
 {"who":"pam","say":"So, Melissa... I met your mom a couple times. She's so nice."}
-{"who":"melissa","say":"Who?  Terry?"}
+{"who":"melissa","say":"Who? Terry?"}
 {"who":"pam","say":"Mmhmm."}
 {"who":"melissa","say":"That woman is not my mother. That is my step-mother."}
 {"scene":35}
@@ -284,7 +284,7 @@
 {"who":"jake","say":"That's so awesome!"}
 {"who":"pam","say":"I know."}
 {"scene":39}
-{"who":"michael","say":["Yes, it is true. I, Michael Scott, am signing up with an online dating service. Thousands of people have done it, and I am going to do it. I need a username. And... I have a great one ",{"act":"types"},". Little kid lover. That way, people will know exactly where my priorities are at."]}
+{"who":"michael","mode":"talking-head","say":["Yes, it is true. I, Michael Scott, am signing up with an online dating service. Thousands of people have done it, and I am going to do it. I need a username. And... I have a great one ",{"act":"types"},". Little kid lover. That way, people will know exactly where my priorities are at."]}
 {"scene":40}
 {"who":"kevin","say":"Go ahead."}
 {"who":"abby","say":"Do you want to come over for dinner tonight?"}
@@ -302,7 +302,7 @@
 {"who":"dwight","say":"And they do, your parents, love you very much."}
 {"who":"michael","say":["One more time. ",{"act":"singing"}," You..."]}
 {"scene":41}
-{"who":"dwight","say":["The Schrutes consider children very valuable. In the olden days, the women would bear many children, so we would have enough laborers to work the fields. And if it was an especially cold winter, and there weren't enough grains or vegetables, they would eat the weakest of the brood. ",{"act":"Laughs"}," They didn't eat the children."]}
+{"who":"dwight","mode":"talking-head","say":["The Schrutes consider children very valuable. In the olden days, the women would bear many children, so we would have enough laborers to work the fields. And if it was an especially cold winter, and there weren't enough grains or vegetables, they would eat the weakest of the brood. ",{"act":"Laughs"}," They didn't eat the children."]}
 {"scene":42,"deleted":1}
 {"who":"angela","say":"Okay. I think five plain and one veggie should be fine."}
 {"who":"phyllis","say":"How about pepperoni?"}
@@ -313,13 +313,13 @@
 {"who":"angela","say":"Fine. The first lesson we'll teach children will be about obesity."}
 {"who":"ryan","say":"Thank you."}
 {"scene":43,"deleted":2}
-{"who":"jim","say":"I'm pretty excited about today. I baby-sit Toby's daughter Sasha sometimes. So, she's the coolest kid. She has seen me play with dolls, though, so I don't know how cool she thinks I am."}
+{"who":"jim","mode":"talking-head","say":"I'm pretty excited about today. I baby-sit Toby's daughter Sasha sometimes. So, she's the coolest kid. She has seen me play with dolls, though, so I don't know how cool she thinks I am."}
 {"scene":44,"deleted":3}
 {"who":"stanley","say":"Put that away and learn."}
 {"who":"melissa","say":"Learn what?"}
 {"who":"stanley","say":"Learn why Daddy's so cranky when he comes home from work."}
 {"scene":45,"deleted":3}
-{"who":"stanley","say":"I brought my daughter Melissa in. That girl is very spoiled. That child has no idea what I have to deal with so she can have her little cell phone and spend all my money at that Steamtown Mall."}
+{"who":"stanley","mode":"talking-head","say":"I brought my daughter Melissa in. That girl is very spoiled. That child has no idea what I have to deal with so she can have her little cell phone and spend all my money at that Steamtown Mall."}
 {"scene":46,"deleted":4}
 {"who":"abby","say":"I'm gonna go read my book now."}
 {"who":"kevin","manner":"whispering","say":"Angela. Is it okay if I'm the head accountant today?"}
@@ -339,7 +339,7 @@
 {"who":"michael","say":"Hey, don't touch him, please!"}
 {"who":"darryl","say":"Man, you have got to be kidding me."}
 {"scene":48,"deleted":5}
-{"who":"michael","say":["Didn't do background checks of the warehouse guys. ",{"act":"exclaims"}," Well, I'm sure it'll be fine."]}
+{"who":"michael","mode":"talking-head","say":["Didn't do background checks of the warehouse guys. ",{"act":"exclaims"}," Well, I'm sure it'll be fine."]}
 {"scene":49,"deleted":6}
 {"who":"jake","say":"Can I have a quarter? I promise I'll pay you back."}
 {"who":"michael","say":"Sure."}
@@ -379,5 +379,5 @@
 {"who":"jim","say":"Yup."}
 {"who":"dwight","say":"Oh. Okay. Fine. Well done."}
 {"who":"jim","say":"All right."}
-{"scene":56}
-{"who":"jim","say":"\"A7557962.\" Totally nonsense numbers, but you do what you have to do."}
+{"scene":56,"deleted":12}
+{"who":"jim","mode":"talking-head","say":"\"A7557962.\" Totally nonsense numbers, but you do what you have to do."}

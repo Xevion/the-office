@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"pam","say":[{"act":"surveying an untidy office"}," The building's custodian is on vacation for the month and Dwight is too cheap to hire a replacement. So, instead, we're living in filth. But, not for long. Because I have created the chore wheel."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"surveying an untidy office"}," The building's custodian is on vacation for the month and Dwight is too cheap to hire a replacement. So, instead, we're living in filth. But, not for long. Because I have created the chore wheel."]}
 {"scene":2}
 {"who":"kevin","say":[{"act":"viewing the chore wheel for the first time"}," Oh, yeah! Can I spin first?"]}
 {"who":"pam","say":"Well, it doesn't spin. We'll just move the wheel one notch each morning and... you see what chore you get that day."}
@@ -20,7 +20,7 @@
 {"scene":4}
 {"who":"pam","say":["I've been through several rounds of development with the team and here's where we stand with the chore wheel. ",{"act":"introducing a third 'chore wheel', excited"}," We've got prizes! Ten bucks, candy bar, manager for an hour but, there are also penalties. Like, no internet, Stanley gets your lunch. The one thing that is not on the chore wheel is chores. But they were right; it's more fun this way."]}
 {"scene":5}
-{"who":"pam","say":[{"act":"everyone cheers as Meredith spins and lands on 'tiny wheel'"}," The tiny wheel actually does have chores. It's so cute no one seems to mind."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"everyone cheers as Meredith spins and lands on 'tiny wheel'"}," The tiny wheel actually does have chores. It's so cute no one seems to mind."]}
 {"scene":6}
 {"who":"pam","say":[{"act":"referencing the 'tiny wheel'"}," Toilets! ",{"act":"everyone cheers as Meredith accepts her chore"}]}
 {"scene":7}
@@ -48,7 +48,7 @@
 {"who":"nellie","say":[{"act":"distributing paperwork to the office"}," Get excited. The special projects fairy has arrived."]}
 {"who":"creed","say":"I know you don't really exist."}
 {"scene":10}
-{"who":"nellie","say":"Today, I launch my big charity initiative 'Operation Give Back'. Andy has shot down all of my special projects thus far but, this one is about charity. So, I'd like to see him piss on that one."}
+{"who":"nellie","mode":"talking-head","say":"Today, I launch my big charity initiative 'Operation Give Back'. Andy has shot down all of my special projects thus far but, this one is about charity. So, I'd like to see him piss on that one."}
 {"scene":11}
 {"who":"roy","say":[{"act":"at Roy's wedding"}," Darryl! Ha-ha! What's happening?"]}
 {"who":"darryl","say":"Congratulations, baby!"}
@@ -65,7 +65,7 @@
 {"who":"jim","say":"Uh, my ex-fiancé."}
 {"who":"pam","manner":"sarcastically","say":"Ha-ha."}
 {"scene":13}
-{"who":"jim","say":"I started a new business with my college friend. But, Pam doesn't know. Um... actually I did tell Pam and we decided 'no'. But, then I decided 'yes' anyway. So, I'm thinking there's another conversation coming. And, it's hard to know when that will be."}
+{"who":"jim","mode":"talking-head","say":"I started a new business with my college friend. But, Pam doesn't know. Um... actually I did tell Pam and we decided 'no'. But, then I decided 'yes' anyway. So, I'm thinking there's another conversation coming. And, it's hard to know when that will be."}
 {"scene":14}
 {"who":"nellie","say":"With Operation Give Back, you pick the charities Dunder-Mifflin supports."}
 {"who":"kevin","say":[{"act":"grinning"}," Oh boy! What's happening?"]}
@@ -89,7 +89,7 @@
 {"who":"nellie","say":[{"act":"everyone groans"}," Oh, for goodness' sake, Dwight."]}
 {"who":"dwight","say":"Yeah. The Taliban in Afa-ghanistan."}
 {"scene":15}
-{"who":"creed","say":"The Taliban is the worst. Great heroine, though."}
+{"who":"creed","mode":"talking-head","say":"The Taliban is the worst. Great heroine, though."}
 {"scene":16}
 {"who":"nellie","say":"Dwight, I cannot have the Taliban on the roster of Operation Give Back."}
 {"who":"dwight","say":["Well, it looks like there won't be any Operation Give Back. Ha, ha. The nanny state is over, ladies and gentlemen. You're welcome. ",{"act":"wads up Nellie's charity sheet and tosses it toward her"}]}
@@ -112,7 +112,7 @@
 {"who":"kenny","say":["Hey bro, stop wasting time with this haircut. ",{"act":"referring to Jim"}," He's got a fifty-thousand dollar sports car. Cheers."]}
 {"who":"jim","say":"OK, Kenny."}
 {"scene":18}
-{"who":"clark","manner":"talking on phone","say":["Duncan, listen, I would love to help you out but where am I gonna find somebody that's pretty, smart and well-informed? Huh? Hold on, hold on. ",{"act":"covers phone's receiver"}," Erin, do you know anybody that might want... ",{"act":"has realization"}," Oh my gosh. You love the news, right?"]}
+{"who":"clark","manner":"on the phone","say":["Duncan, listen, I would love to help you out but where am I gonna find somebody that's pretty, smart and well-informed? Huh? Hold on, hold on. ",{"act":"covers phone's receiver"}," Erin, do you know anybody that might want... ",{"act":"has realization"}," Oh my gosh. You love the news, right?"]}
 {"who":"erin","say":"Well, it depends. I mean, sometimes I find out things that are really sad."}
 {"who":"clark","say":"Well, I got a buddy that's a big time local news producer and I can't tell you his name, but it'd blow your mind."}
 {"who":"pete","say":"Uh, is it Duncan?"}
@@ -124,9 +124,9 @@
 {"who":"erin","say":"Whoo!"}
 {"who":"clark","say":["Think it over. ",{"act":"punches Pete"}]}
 {"scene":19}
-{"who":"pete","say":"No, Clark's not my friend. He is the douche that sits next to me at the office. My friends are Scott, Glenn, and Rob. But, you don't know them."}
+{"who":"pete","mode":"talking-head","say":"No, Clark's not my friend. He is the douche that sits next to me at the office. My friends are Scott, Glenn, and Rob. But, you don't know them."}
 {"scene":20}
-{"who":"erin","say":"I never really thought much about being more than a receptionist. But, why? Because I happened to answer help wanted ad to be a receptionist? I mean, what if the ad had been for a CEO? Or for a brain surgeon?"}
+{"who":"erin","mode":"talking-head","say":"I never really thought much about being more than a receptionist. But, why? Because I happened to answer help wanted ad to be a receptionist? I mean, what if the ad had been for a CEO? Or for a brain surgeon?"}
 {"scene":21}
 {"who":"roy","say":["So, ah, it was a year ago today that I met Laura. I thought she was my waitress and, uh, took her three weeks to tell me that she actually owned the place. You are full of surprises. You are my beautiful mystery girl. And, today, I have a surprise for you. ",{"act":"approaches piano"}]}
 {"who":"jim","say":"He plays piano?"}
@@ -160,9 +160,9 @@
 {"who":"nellie","say":["Will you join me then in a pledge to live by Taliban law in this office? ",{"act":"offers Dwight a contract"}]}
 {"who":"dwight","say":[{"act":"takes contract"}," Absolutely, I will."]}
 {"scene":25}
-{"who":"dwight","say":["I feared Nellie had some sort of a plan but she used a ridiculous font. Huh. ",{"act":"in a fake English accent"}," You don't have a plan."]}
+{"who":"dwight","mode":"talking-head","say":["I feared Nellie had some sort of a plan but she used a ridiculous font. Huh. ",{"act":"in a fake English accent"}," You don't have a plan."]}
 {"scene":26}
-{"who":"nellie","say":"When you use a ridiculous font, no one thinks you have a plan."}
+{"who":"nellie","mode":"talking-head","say":"When you use a ridiculous font, no one thinks you have a plan."}
 {"scene":27}
 {"who":"nellie","say":[{"act":"holds up pen as Dwight searches his desk"}," Looking for this?"]}
 {"who":"dwight","say":["What the? ",{"act":"follows Nellie into the break room"}]}
@@ -215,14 +215,14 @@
 {"scene":32}
 {"who":"jim","say":[{"act":"in the stairwell on his phone"}," Right. And did you show them the market? Yeah. And what'd they say? That's awesome! That, oh my god! Wow!"]}
 {"scene":33}
-{"who":"jim","say":"It's not even real yet. And I'm not gonna tell her 'til it's real."}
+{"who":"jim","mode":"talking-head","say":"It's not even real yet. And I'm not gonna tell her 'til it's real."}
 {"scene":34}
-{"who":"pam","say":"I think maybe there actually is something I don't know about Jim."}
+{"who":"pam","mode":"talking-head","say":"I think maybe there actually is something I don't know about Jim."}
 {"scene":35}
 {"who":"darryl","say":"Everyone, we have a voluntary meeting in the conference room to discuss Erin's confidence."}
 {"who":"andy","say":["Her body. We're gonna talk about her body. ",{"act":"to Darryl"}," Good. Great job."]}
 {"scene":36}
-{"who":"darryl","say":"Andy made me his consigliere. Which means Assistant Regional Manager. I guess he thought I'd be into The Godfather 'cause I'm black. Wrong! I'm into The Godfather 'cause I'm a cinephile. I like Scarface 'cause I'm black."}
+{"who":"darryl","mode":"talking-head","say":"Andy made me his consigliere. Which means Assistant Regional Manager. I guess he thought I'd be into The Godfather 'cause I'm black. Wrong! I'm into The Godfather 'cause I'm a cinephile. I like Scarface 'cause I'm black."}
 {"scene":37}
 {"who":"andy","say":[{"act":"to a full conference room"}," Erin has an audition to be a newscaster. ",{"act":"general acknowledgement"}]}
 {"who":"andy","say":"Uh-huh. And I want her to feel very comfortable in her very sexy skin. So, everybody say something that you like about her body. All right? Darryl."}
@@ -320,7 +320,7 @@
 {"who":"erin","say":"OK."}
 {"who":"andy","to":"clark","say":"So this is a single."}
 {"scene":46}
-{"who":"erin","say":"Hey, even if this doesn't work out for me, I'm just glad I had the guts to do it. And, maybe it'll work out for Andy."}
+{"who":"erin","mode":"talking-head","say":"Hey, even if this doesn't work out for me, I'm just glad I had the guts to do it. And, maybe it'll work out for Andy."}
 {"scene":47}
 {"who":"dwight","say":[{"act":"as he and Nellie watch the movie"}," Oh god."]}
 {"who":"nellie","say":"That is absolutely revolting!"}

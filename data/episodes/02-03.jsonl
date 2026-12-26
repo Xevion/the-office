@@ -16,7 +16,7 @@
 {"who":"jim","say":[{"act":"looks bored. Taps finger on desk. Head falls to desk"}]}
 {"who":"pam","say":[{"act":"laughs"}]}
 {"scene":4}
-{"who":"pam","say":"Every so often, Jim dies of boredom. I think today it was the expense reports that did him in. And our deal is that, it's up to me to revive him."}
+{"who":"pam","mode":"talking-head","say":"Every so often, Jim dies of boredom. I think today it was the expense reports that did him in. And our deal is that, it's up to me to revive him."}
 {"scene":5}
 {"who":"pam","say":"You see Dwight's coffee mug?"}
 {"who":"jim","say":"Mm-hmm."}
@@ -52,7 +52,7 @@
 {"who":"dwight","say":"Same thing."}
 {"who":"michael","say":"No it is not."}
 {"scene":7}
-{"who":"dwight","say":"I have been Michael's #2 guy for about 5 years. And we make a great team. We're like one of those classic famous teams. He's like Mozart, and I'm like Mozart's friend. No. I'm like Butch Cassidy, and Michael is like Mozart. You try and hurt Mozart; you're going to get a bullet in your head courtesy of Butch Cassidy."}
+{"who":"dwight","mode":"talking-head","say":"I have been Michael's #2 guy for about 5 years. And we make a great team. We're like one of those classic famous teams. He's like Mozart, and I'm like Mozart's friend. No. I'm like Butch Cassidy, and Michael is like Mozart. You try and hurt Mozart; you're going to get a bullet in your head courtesy of Butch Cassidy."}
 {"scene":8}
 {"who":"michael","say":"Oh, most honorable Pamera. Not offensive, because that's the way they talk in movies."}
 {"who":"pam","say":"You headed out?"}
@@ -68,14 +68,14 @@
 {"who":"pam","say":"Yes, I changed your Cracked magazine subscription."}
 {"who":"michael","say":"How about, uh, Fine Arts? Aficionado Monthly?"}
 {"who":"pam","say":[{"act":"shakes head"}]}
-{"who":"michael","say":"NO, well can you get on that, because I don't just read Cracked.  Thank you."}
+{"who":"michael","say":"NO, well can you get on that, because I don't just read Cracked. Thank you."}
 {"who":"pam","say":"Yeah."}
 {"who":"michael","say":"Ok. See you soon."}
 {"scene":9}
 {"who":"dwight","say":"What kind of shocks you got on this baby?"}
 {"who":"michael","say":"I don't know, regular. Normal ones. Nothing fancy. Not my style. What are you doing?"}
 {"who":"dwight","say":[{"act":"tries to open sun roof"}," I want to put the top down."]}
-{"who":"michael","say":"What? No, Dwight. It's fifty degrees outside.  Don't... please..."}
+{"who":"michael","say":"What? No, Dwight. It's fifty degrees outside. Don't... please..."}
 {"who":"dwight","say":"But then no one can see us."}
 {"who":"michael","say":["I... Just... Would you put it up? ",{"act":"roof opens"}," Ok. Fine. Just leave it down. Whiner."]}
 {"who":"dwight","say":["Check it out. ",{"act":"points at sunglasses"}," Terminator."]}
@@ -93,13 +93,13 @@
 {"who":"jim","say":"Really?"}
 {"who":"oscar","say":"Yeah."}
 {"who":"kevin","say":"Or when we're bored."}
-{"who":"jim","say":"Oh my God!  Wait, this goes back two years."}
+{"who":"jim","say":"Oh my God! Wait, this goes back two years."}
 {"who":"kevin","say":"We're bored a lot."}
 {"scene":11}
 {"who":"jim","say":[{"act":"flicks football onto Kevin's desk"}," OH!"]}
 {"who":"kevin","say":"Oh!"}
 {"who":"oscar","say":"Sweet!"}
-{"who":"jim","say":"Yes!  So close.  I really love the paper triangle flicking and hitting things game.  Yeah."}
+{"who":"jim","say":"Yes! So close. I really love the paper triangle flicking and hitting things game. Yeah."}
 {"who":"kevin","say":"We call it Hate Ball."}
 {"who":"jim","say":"Why?"}
 {"who":"kevin","say":"Because of how much Angela hates it."}
@@ -114,19 +114,19 @@
 {"scene":13}
 {"who":"jim","say":[{"act":"bounces ball off wall with Toby"}," So that's what this sound is all day."]}
 {"scene":14}
-{"who":"carrol","say":"Michael, this is Bill. He's the head of the condo association."}
+{"who":"carol","say":"Michael, this is Bill. He's the head of the condo association."}
 {"who":"michael","say":"Oh, how are you? Nice to meet you, Bill. Bill. Mr. Bill. OHHH NOOO. MR. BILL. OHHH! SNL? When they pull him apart? He'd always get rolled over by something."}
 {"who":"bill","say":"Nice to meet you."}
 {"who":"michael","say":"Nice to meet you too."}
 {"who":"dwight","say":"This is smaller than your old place."}
 {"who":"michael","say":"Yeah, small. I'm buying it and I'm not renting it. So, it's still an upgrade. He doesn't know anything about property ownership. Kind of an idiot. Um."}
 {"scene":15}
-{"who":"dwight","say":"Actually, I do own property. My grandfather left me a 60 acre working beet farm. I run it with my cousin, Mose. We sell beets to local stores and restaurants. It's a nice little farm. Sometimes teenagers use it for sex."}
+{"who":"dwight","mode":"talking-head","say":"Actually, I do own property. My grandfather left me a 60 acre working beet farm. I run it with my cousin, Mose. We sell beets to local stores and restaurants. It's a nice little farm. Sometimes teenagers use it for sex."}
 {"scene":16}
-{"who":"carrol","say":"Are we ready to sign some papers?"}
+{"who":"carol","say":"Are we ready to sign some papers?"}
 {"who":"dwight","say":"Actually, no. We have a couple of questions, about the neighborhood."}
 {"who":"bill","say":"It's very safe. It's very clean. Also, it's very accepting of all lifestyles."}
-{"who":"carrol","say":"It's a very gay-friendly neighborhood."}
+{"who":"carol","say":"It's a very gay-friendly neighborhood."}
 {"who":"michael","say":"Oh. Good. That's good. It's good to be accommodating of that."}
 {"who":"dwight","say":"Let's go check out the master bedroom."}
 {"scene":17}
@@ -150,16 +150,16 @@
 {"who":"jim","say":"Yes it does. Yes it does my friend. Ok, we will be competing for gold, silver and bronze yogurt lids."}
 {"who":"pam","say":"Now the bronze are really blue, and they're also the back side of the gold, so no flipping. K? Honor system."}
 {"scene":20}
-{"who":"angela","say":"I do play games. I sing and I dangle things in front of my cats. I play lots of games. Just not at work."}
+{"who":"angela","mode":"talking-head","say":"I do play games. I sing and I dangle things in front of my cats. I play lots of games. Just not at work."}
 {"scene":21}
 {"who":"jim","say":["Let the games begin. ",{"act":"sings Olympic theme"}]}
 {"scene":22}
-{"who":"carrol","say":"And then, I just need you to sign here at this arrow."}
+{"who":"carol","say":"And then, I just need you to sign here at this arrow."}
 {"who":"dwight","say":"What kind of mortgage did you get?"}
 {"who":"michael","say":"Uh... Ten year."}
-{"who":"carrol","say":"Well, ten over thirty, so thirty year total."}
+{"who":"carol","say":"Well, ten over thirty, so thirty year total."}
 {"who":"michael","say":"What? Wha? You said ten."}
-{"who":"carrol","say":"Ten year fixed, over thirty. Thirty year total."}
+{"who":"carol","say":"Ten year fixed, over thirty. Thirty year total."}
 {"who":"dwight","say":"Ho, thirty years."}
 {"who":"michael","say":"Ok, ok, ok."}
 {"who":"dwight","say":"Wow, you'll be paying this off in your mid-seventies."}
@@ -167,17 +167,17 @@
 {"who":"dwight","say":"Forget about retiring when you're 65. Hey, I've got an idea. You know that extra bedroom? If the whole girlfriend thing never happens, that's where the nurse can live."}
 {"who":"michael","say":"Ok. Alright. Oh boy."}
 {"who":"dwight","say":"Well, this is it."}
-{"who":"carrol","say":"Whenever you're ready."}
+{"who":"carol","say":"Whenever you're ready."}
 {"who":"michael","say":["Um. Oh. ",{"act":"moves stove burner"}," Oh, ok. Is that suppose to come off?"]}
-{"who":"carrol","say":"Actually yes."}
+{"who":"carol","say":"Actually yes."}
 {"who":"dwight","say":"Hey, look! Cool. Carpenter ants."}
 {"who":"michael","say":"Um. I'm going to take a little breather for a second. Excuse me."}
 {"who":"dwight","say":"We'll be here waiting for you."}
 {"who":"michael","say":"Oh, man."}
 {"scene":23}
-{"who":"dwight","say":"A thirty year mortgage at Michael's age essentially means that he's buying a coffin. If I were buying my coffin, I would get one with thicker walls so you couldn't hear the other dead people."}
+{"who":"dwight","mode":"talking-head","say":"A thirty year mortgage at Michael's age essentially means that he's buying a coffin. If I were buying my coffin, I would get one with thicker walls so you couldn't hear the other dead people."}
 {"scene":24}
-{"who":"carrol","say":"Whenever you're ready, Michael."}
+{"who":"carol","say":"Whenever you're ready, Michael."}
 {"who":"michael","say":["Uh. ",{"act":"breathes deeply, head at knees"}]}
 {"scene":25}
 {"who":"jim","say":"You have what is the national sport of Icelandic paper companies. And I'm blanking on the name, can you help me out Pam?"}
@@ -186,34 +186,34 @@
 {"who":"pam","say":"In English, box of paper snowshoe racing."}
 {"who":"jim","say":"Fair enough, but I like Flonkerton."}
 {"scene":26}
-{"who":"pam","say":"The thing about Jim, is when he's excited about something, like the Office Olympics, he gets really into it and he does a really great job. But the problem with Jim is that he works here, so that hardly ever happens."}
+{"who":"pam","mode":"talking-head","say":"The thing about Jim, is when he's excited about something, like the Office Olympics, he gets really into it and he does a really great job. But the problem with Jim is that he works here, so that hardly ever happens."}
 {"scene":27}
 {"who":"jim","say":"So, who will be challenging Kevin in Flonkerton? Anyone?"}
 {"who":"phyllis","say":"I'll do it."}
 {"who":"jim","say":["Yes! Phyllis! ",{"act":"claps"}," Phyllis, just put your foot right through here ",{"act":"lifts strap on box of paper"},". Right through the flonk."]}
 {"scene":28}
 {"who":"michael","say":"The ceilings are lower than they were last week. That, I don't... I don't..."}
-{"who":"carrol","say":"What?"}
+{"who":"carol","say":"What?"}
 {"who":"michael","say":"...know if you showed me this same unit or not."}
-{"who":"carrol","say":"Michael, this is the unit you saw and..."}
+{"who":"carol","say":"Michael, this is the unit you saw and..."}
 {"who":"michael","say":"Where are all the hot people? I was told that there would be all these attractive singles."}
-{"who":"carrol","say":"Who told you that?"}
+{"who":"carol","say":"Who told you that?"}
 {"who":"michael","say":"As far as I can tell, I'm the best-looking person here."}
 {"scene":29}
-{"who":"michael","say":"There's a basic principle in real estate, that you should never be the best-looking person in the development. It's just sorta common sense, because if you are, then you've no place to go but down."}
+{"who":"michael","mode":"talking-head","say":"There's a basic principle in real estate, that you should never be the best-looking person in the development. It's just sorta common sense, because if you are, then you've no place to go but down."}
 {"scene":30}
-{"who":"carrol","say":"Is this a financial thing? If it's a financial thing, what some people do is they rent out the third bedroom."}
+{"who":"carol","say":"Is this a financial thing? If it's a financial thing, what some people do is they rent out the third bedroom."}
 {"who":"michael","say":"No, no, no."}
-{"who":"carrol","say":"That's some extra income for you."}
+{"who":"carol","say":"That's some extra income for you."}
 {"who":"michael","say":"I am not going to rent the third bedroom. I want a price reduction or I am a-walkin."}
-{"who":"carrol","say":"You will lose $7,000 if you walk away right now."}
+{"who":"carol","say":"You will lose $7,000 if you walk away right now."}
 {"who":"michael","say":"Ehhhh...."}
 {"scene":31}
 {"who":"michael","say":"I made the right decision. I'm glad I signed. I'm a homeowner. Right? Good to be a homeowner. Diversifying. This is good. This is fun. We're having fun."}
 {"who":"dwight","say":["Totally having fun. Can you imagine those poor saps stuck at the office today? ",{"act":"laughs"}]}
 {"scene":32}
-{"who":"jim","say":"Here we go.  Here we go."}
-{"who":"pam","say":"Go!  Go!  Go!"}
+{"who":"jim","say":"Here we go. Here we go."}
+{"who":"pam","say":"Go! Go! Go!"}
 {"who":"oscar","say":"Pair of shoes!"}
 {"who":"jim","say":"Dig deep, dig deep! OHHHhhh! It's Phyllis!"}
 {"who":"pam","say":"It's Phyllis!"}
@@ -229,7 +229,7 @@
 {"who":"dwight","say":"You didn't have to..."}
 {"who":"michael","say":"No, no. I insist. I insist. Because you've really done some great work. Great work. And that is why, I am going to let you move into my third bedroom and pay me rent."}
 {"scene":35}
-{"who":"michael","say":"Why did I do it? Because I believe in rewarding people for their efforts. Ah. I rewarded Dwight with the room, and he is rewarding me back, ah, with $500 plus utilities."}
+{"who":"michael","mode":"talking-head","say":"Why did I do it? Because I believe in rewarding people for their efforts. Ah. I rewarded Dwight with the room, and he is rewarding me back, ah, with $500 plus utilities."}
 {"scene":36}
 {"who":"dwight","say":"I don't even know what to say."}
 {"who":"michael","say":"I'm thinking, lock into a four year commitment, we'll go month to month after that. Or, until I start dating, have a girlfriend, then you're, you know, you're gone."}
@@ -260,7 +260,7 @@
 {"who":"dwight","say":"Question. Who is the primary on the fire insurance?"}
 {"who":"michael","say":"EHHHHNT. Game over. Offer revoked. Dwight. I'm sorry, but you reach out and you try to be a nice guy, and help out a friend, and this is what happens. This is what I get. Oh god. I'm ... Ok."}
 {"scene":39}
-{"who":"dwight","say":"Thank god. It was nice of him to offer, but I live in a nine bedroom farm house. I have my own crossbow range. It's a perfect situation for me. Although two bathrooms would have been nice, we just have the one. And it's under the porch."}
+{"who":"dwight","mode":"talking-head","say":"Thank god. It was nice of him to offer, but I live in a nine bedroom farm house. I have my own crossbow range. It's a perfect situation for me. Although two bathrooms would have been nice, we just have the one. And it's under the porch."}
 {"scene":40}
 {"who":"oscar","say":"Ah..."}
 {"who":"everyone","say":"OH!"}
@@ -275,7 +275,7 @@
 {"who":"pam","say":[{"act":"sees Angela making check mark on tally sheet"}]}
 {"who":"stanley","say":"A little bit more and I would have had it."}
 {"scene":42}
-{"who":"dwight","say":"You know you can always refinance your mortgage. We had a 15 year on our beet farm.  We paid it off early."}
+{"who":"dwight","say":"You know you can always refinance your mortgage. We had a 15 year on our beet farm. We paid it off early."}
 {"who":"michael","say":"Yeah, well, you know what? Nobody cares about your stupid beet farm. Beets are the worst."}
 {"who":"dwight","say":"People love beets."}
 {"who":"michael","say":"Nobody likes beets."}
@@ -296,9 +296,9 @@
 {"who":"jim","say":[{"act":"hands expense report to Oscar"}," Here you go. All done."]}
 {"who":"oscar","say":"Great."}
 {"scene":45}
-{"who":"jim","say":"Yeah, I filled out the expense reports. That took about five minutes and then I closed two sales at lunch time. So, about as productive as any other day. If not more so."}
+{"who":"jim","mode":"talking-head","say":"Yeah, I filled out the expense reports. That took about five minutes and then I closed two sales at lunch time. So, about as productive as any other day. If not more so."}
 {"scene":46}
-{"who":"ryan","say":"I figured I could throw it away now, or I could keep it for a couple of months and then throw it away. I mean, it was really nice of Pam to make them, but what am I going to do with a gold medal made of paper clips and an old yogurt lid?"}
+{"who":"ryan","mode":"talking-head","say":"I figured I could throw it away now, or I could keep it for a couple of months and then throw it away. I mean, it was really nice of Pam to make them, but what am I going to do with a gold medal made of paper clips and an old yogurt lid?"}
 {"scene":47}
 {"who":"jim","say":"Hey."}
 {"who":"pam","say":"I have 59 voicemails."}
@@ -319,7 +319,7 @@
 {"who":"michael","say":"Really?"}
 {"scene":49}
 {"who":"michael","say":"What's this?"}
-{"who":"jim","say":["These are the Closing Ceremonies. Step up. You're on the top one.  ",{"act":"Michael stands on podium"}," Congratulations to Michael, because he closed on his condo. So, gold medal. ",{"act":"everyone claps"}]}
+{"who":"jim","say":["These are the Closing Ceremonies. Step up. You're on the top one. ",{"act":"Michael stands on podium"}," Congratulations to Michael, because he closed on his condo. So, gold medal. ",{"act":"everyone claps"}]}
 {"who":"michael","say":"I don't really know what to say. Um, I'm not one for making speeches, but ah, my heart is very full at this moment."}
 {"who":"jim","say":"And for Dwight Schrute, the silver medal."}
 {"who":"michael","say":"Get up here, Dwight."}
@@ -372,7 +372,7 @@
 {"who":"dwight","say":"Does it have a deck?"}
 {"who":"michael","say":"I think it has a... Yeah, it has a deck. They call it a porch, but it has a deck."}
 {"scene":54,"deleted":4}
-{"who":"michael","say":"When a man is laying on his deathbed there are four things that go through his mind. Was I well-loved? Check. Did I express myself? Did I let my light shine through? Check. Will an attractive woman cry at my funeral? Check. Probably more than one. Check. Check, check, check, check. Lastly, did I achieve success and own real estate? And when I close on this condo, I will be able to check that one as well."}
+{"who":"michael","mode":"talking-head","say":"When a man is laying on his deathbed there are four things that go through his mind. Was I well-loved? Check. Did I express myself? Did I let my light shine through? Check. Will an attractive woman cry at my funeral? Check. Probably more than one. Check. Check, check, check, check. Lastly, did I achieve success and own real estate? And when I close on this condo, I will be able to check that one as well."}
 {"scene":55,"deleted":5}
 {"who":"jim","say":"What do you call it? Schruteball?"}
 {"who":"pam","say":"Okay. How about skeet Schruteing?"}
@@ -428,12 +428,12 @@
 {"who":"toby","say":"Yeah, Michael asked about it once. I just pretended not to hear him. He left."}
 {"scene":59,"deleted":9}
 {"who":"michael","say":["I think I'm going to make myself some microwave popcorn. ",{"act":"humming"}," Press \"Popcorn.\" Oh, that's gonna be delicious. I just love having popcorn in the middle of the afternoon. You know what? I could do with some hot chocolate as well. Oh, drat. I can't make hot chocolate and popcorn at the same time, unless, I can. Boom! Second microwave for le hot chocolat."]}
-{"who":"carrol","say":"Hello."}
+{"who":"carol","say":"Hello."}
 {"who":"michael","say":"Oh, Carol. Hello, how are you?"}
-{"who":"carrol","say":"Hello, hi. Hey, Michael."}
+{"who":"carol","say":"Hello, hi. Hey, Michael."}
 {"who":"michael","say":"Good to see you."}
 {"scene":60,"deleted":10}
-{"who":"dwight","say":"Oh, boy. This whole condo's shifting. It's like this place was built on ancient Indian burial ground."}
+{"who":"dwight","mode":"talking-head","say":"Oh, boy. This whole condo's shifting. It's like this place was built on ancient Indian burial ground."}
 {"scene":61,"deleted":11}
 {"who":"jim","say":"Hey, Phyllis, Do you have any games that you play in the office?"}
 {"who":"phyllis","say":"What do you mean?"}
@@ -459,10 +459,10 @@
 {"who":"dwight","say":"I smell mold."}
 {"who":"michael","say":"No, you don't."}
 {"scene":63,"deleted":13}
-{"who":"dwight","say":"Living on a farm, your sense of smell gets very sharp. For example, there are beets in the condo two doors down that way. And someone over there, I believe, is a big fan of olives."}
+{"who":"dwight","mode":"talking-head","say":"Living on a farm, your sense of smell gets very sharp. For example, there are beets in the condo two doors down that way. And someone over there, I believe, is a big fan of olives."}
 {"scene":64,"deleted":14}
 {"who":"michael","say":"I'm gonna back out of the deal. Nothing personal, but I feel like I have been taken advantage of here."}
-{"who":"carrol","say":"How?"}
+{"who":"carol","say":"How?"}
 {"who":"michael","say":"This smells of fraud to me. This whole thing just kind of stinks."}
 {"scene":65,"deleted":15}
 {"who":"dwight","say":[{"act":"looking into his coffee mug"}," What the hell?"]}

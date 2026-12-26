@@ -1,7 +1,7 @@
 {"scene":1}
-{"who":"michael","say":["Ok, well I did not get the job in New York, but I got the real prize, domestic bliss. Jan made me breakfast this morning... well she bought the milk. It's soy. ",{"act":"walks into bedroom, Jan sleeping on bed"}," This is why I do it, that's what I have to come home to. ",{"act":"sighs"}," She probably won't be up for a few hours."]}
+{"who":"michael","mode":"talking-head","say":["Ok, well I did not get the job in New York, but I got the real prize, domestic bliss. Jan made me breakfast this morning... well she bought the milk. It's soy. ",{"act":"walks into bedroom, Jan sleeping on bed"}," This is why I do it, that's what I have to come home to. ",{"act":"sighs"}," She probably won't be up for a few hours."]}
 {"scene":2}
-{"who":"michael","say":["This is going to be a very good year. Very good. Jan is at home. Jim is back. My protege Ryan is at corporate. Good stuff. Um... Andy and Dwight are rockin' the sales team. I feel very blessed. ",{"act":"slams on breaks, camera turns, Meredith rolls off the hood"}]}
+{"who":"michael","mode":"talking-head","say":["This is going to be a very good year. Very good. Jan is at home. Jim is back. My protege Ryan is at corporate. Good stuff. Um... Andy and Dwight are rockin' the sales team. I feel very blessed. ",{"act":"slams on breaks, camera turns, Meredith rolls off the hood"}]}
 {"scene":3}
 {"who":"it-tech-guy","say":"You know generally it's not a good idea to click on offers that you haven't requested. What was the exact offer?"}
 {"who":"pam","say":"It was for a video."}
@@ -14,13 +14,13 @@
 {"who":"jim","say":"You paid for it?"}
 {"who":"pam","say":"It all happened so fast."}
 {"scene":4}
-{"who":"jim","say":"I broke up with Karen after the job interview, and uh... it was a little awkward when she came back from the city. She told me, very clearly, just because we were broken up didn't mean she was going anywhere, because she worked really hard for her career. But the next day her desk was empty, and as for me and my current romantic life, I uh... I'm single now and looking, so if you know anybody."}
+{"who":"jim","mode":"talking-head","say":"I broke up with Karen after the job interview, and uh... it was a little awkward when she came back from the city. She told me, very clearly, just because we were broken up didn't mean she was going anywhere, because she worked really hard for her career. But the next day her desk was empty, and as for me and my current romantic life, I uh... I'm single now and looking, so if you know anybody."}
 {"scene":5}
-{"who":"pam","say":"Jim and I went to dinner a few times when he got back from New York. I talked him through his break up. It's really nice to be good friends again."}
+{"who":"pam","mode":"talking-head","say":"Jim and I went to dinner a few times when he got back from New York. I talked him through his break up. It's really nice to be good friends again."}
 {"scene":6}
-{"who":"kevin","say":["Are you kidding me, Pam and Jim are totally hooking up. All they do is smile; they're just keeping it a secret. Right? ",{"act":"looks at Oscar"}]}
-{"who":"oscar","say":"I don't know, there is no evidence of intimacy. They've been in remarkably good moods. It could be other things."}
-{"who":"kevin","say":"Are you kidding me?"}
+{"who":"kevin","mode":"talking-head","say":["Are you kidding me, Pam and Jim are totally hooking up. All they do is smile; they're just keeping it a secret. Right? ",{"act":"looks at Oscar"}]}
+{"who":"oscar","mode":"talking-head","say":"I don't know, there is no evidence of intimacy. They've been in remarkably good moods. It could be other things."}
+{"who":"kevin","mode":"talking-head","say":"Are you kidding me?"}
 {"scene":7}
 {"who":"pam","say":"And Sunday I'm thinking of going to that flea-market at the drive-in."}
 {"who":"jim","say":"Oh that sounds fun. I'm mountain biking on Sunday. On Montage Mountain."}
@@ -43,7 +43,7 @@
 {"who":"jim","say":"Who was driving?"}
 {"who":"pam","say":"Oh, Michael."}
 {"scene":9}
-{"who":"jim","say":"One day Michael came in complaining about a speed bump on the highway. I wonder who he ran over then."}
+{"who":"jim","mode":"talking-head","say":"One day Michael came in complaining about a speed bump on the highway. I wonder who he ran over then."}
 {"scene":10}
 {"who":"dwight","say":"It's only Meredith."}
 {"who":"michael","say":"Yeah, it's only Meredith, thank God. But did you see the way they looked at me? Like I was a murderer or something."}
@@ -67,7 +67,7 @@
 {"who":"pam","to":"angela","say":"Are you coming?"}
 {"who":"angela","say":"I can't, Sprinkles is sick."}
 {"scene":12}
-{"who":"angela","say":"She's been sick for some time. Thank you for asking, no one asks... about Sprinkles."}
+{"who":"angela","mode":"talking-head","say":"She's been sick for some time. Thank you for asking, no one asks... about Sprinkles."}
 {"scene":13}
 {"who":"angela","say":"I have to give her her meds, I have to pet her, and who will she eat lunch with?"}
 {"who":"pam","say":"Can't your other cats keep her company."}
@@ -78,7 +78,7 @@
 {"who":"michael","say":"My lord my liege."}
 {"who":"ryan","say":"Yes Michael?"}
 {"scene":15}
-{"who":"michael","say":"So Ryan got promoted to corporate, where he is a little fish in a big pond. Whereas back here in Scranton I am still top dog, in a fairly large pond. So who is the real boss? The dog or a fish?"}
+{"who":"michael","mode":"talking-head","say":"So Ryan got promoted to corporate, where he is a little fish in a big pond. Whereas back here in Scranton I am still top dog, in a fairly large pond. So who is the real boss? The dog or a fish?"}
 {"scene":16}
 {"who":"michael","say":"So I need a little treat for the gang. Something to win their affections back."}
 {"who":"ryan","say":"Back? Why is that Michael?"}
@@ -91,7 +91,7 @@
 {"who":"michael","say":"Oh, right, I'm sorry. What is: we are fine?"}
 {"who":"ryan","say":[{"act":"sigh"}]}
 {"scene":17}
-{"who":"ryan","say":"People keep calling me a \"Wunderkind\"; I don't even know what that means. I mean, I know what it means, it means very successful for your age, so I guess it makes sense, but... it's a weird word."}
+{"who":"ryan","mode":"talking-head","say":"People keep calling me a \"Wunderkind\"; I don't even know what that means. I mean, I know what it means, it means very successful for your age, so I guess it makes sense, but... it's a weird word."}
 {"scene":18}
 {"who":"angela","say":"Hey D."}
 {"who":"dwight","say":"Hey monkey, what's up?"}
@@ -130,7 +130,7 @@
 {"who":"stanley","say":"You can't be serious. You ran a woman over this morning."}
 {"who":"michael","say":"Everyone inside the car was fine, Stanley!"}
 {"scene":20}
-{"who":"michael","say":"Guess what, I have flaws. What are they? Oh, I don't know. I sing in the shower. Sometimes I spend too much time volunteering. Occasionally I'll hit somebody with my car. So sue me... No, don't sue me. That is the opposite of the point that I'm trying to make."}
+{"who":"michael","mode":"talking-head","say":"Guess what, I have flaws. What are they? Oh, I don't know. I sing in the shower. Sometimes I spend too much time volunteering. Occasionally I'll hit somebody with my car. So sue me... No, don't sue me. That is the opposite of the point that I'm trying to make."}
 {"scene":21}
 {"who":"michael","say":"Eww. I hate hospitals. In my mind they are associated with sickness. Oh... She looks like an angel."}
 {"who":"kelly","say":"She looks awful."}
@@ -166,11 +166,11 @@
 {"who":"meredith","say":"You cracked my pelvis"}
 {"who":"michael","say":"Look, I just... I don't understand what is preventing you from laughing this off and giving me a big hug."}
 {"who":"meredith","say":"You're not forgiven."}
-{"who":"michael","say":"Come on. [starts to climb onto the bed with meredith."}
+{"who":"michael","say":["Come on. ",{"act":"starts to climb onto the bed with Meredith"}]}
 {"who":"pam","say":"Michael! Michael!"}
 {"who":"meredith","say":[{"act":"screams"}]}
 {"scene":22}
-{"who":"michael","say":"Do I need to be liked? Absolutely not. I like to be liked. I enjoy being liked. I have to be liked. But it's not like a compulsive need to be liked. Like my need to be praised."}
+{"who":"michael","mode":"talking-head","say":"Do I need to be liked? Absolutely not. I like to be liked. I enjoy being liked. I have to be liked. But it's not like a compulsive need to be liked. Like my need to be praised."}
 {"scene":23}
 {"who":"angela","say":"Hey."}
 {"who":"dwight","say":"Hey monkey."}
@@ -197,7 +197,7 @@
 {"who":"angela","say":[{"act":"nods"}]}
 {"who":"michael","say":[{"act":"sighs"}," Oh, sh... I'm sorry Angela. Man what a day huh? How could it get any worse? Her computer crashes with the porn, and then Meredith with the accident, and then... Sprinkles! God, that's 3 things. I'll tell you what's going on. This office is cursed, and we need to do something about it."]}
 {"scene":25}
-{"who":"michael","say":"Well, I am taking responsibility. It is up to me to get rid of the curse that hit Meredith with my car. I'm not superstitious, but... I'm... I am a little-stitious."}
+{"who":"michael","mode":"talking-head","say":"Well, I am taking responsibility. It is up to me to get rid of the curse that hit Meredith with my car. I'm not superstitious, but... I'm... I am a little-stitious."}
 {"scene":26}
 {"who":"michael","say":"Did anyone do anything involving an Indian burial ground?"}
 {"who":"oscar","say":"Like what?"}
@@ -231,7 +231,7 @@
 {"who":"phyllis","say":"I'm a Lutheran and Bob's a Unitarian. It keeps things spicy."}
 {"who":"angela","say":"That's why we're cursed."}
 {"scene":27}
-{"who":"creed","say":"I've been involved in a number of cults, both as a leader and a follower. You have more fun as a follower, but you make more money as a leader."}
+{"who":"creed","mode":"talking-head","say":"I've been involved in a number of cults, both as a leader and a follower. You have more fun as a follower, but you make more money as a leader."}
 {"scene":28}
 {"who":"michael","say":"Kelly, you are Hindu, so you believe in Buddha."}
 {"who":"kelly","say":"That's Buddhist."}
@@ -241,7 +241,7 @@
 {"who":"it-tech-guy","say":"Well if you're going to reduce my identity to my religion then I'm Sikh, but I also like Hip-hop and NPR, and I'm restoring a 1967 Corvette in my spare time."}
 {"who":"michael","say":"OK, 1 Sikh, and..."}
 {"scene":29}
-{"who":"dwight","say":"As a farmer, I know that when an animal is sick, sometimes the right thing to do is to put it out of its misery. With the electricity we're using to keep Meredith alive we could power a small fan for 2 days. You tell me what's unethical."}
+{"who":"dwight","mode":"talking-head","say":"As a farmer, I know that when an animal is sick, sometimes the right thing to do is to put it out of its misery. With the electricity we're using to keep Meredith alive we could power a small fan for 2 days. You tell me what's unethical."}
 {"scene":30}
 {"who":"dwight","say":"Blink once if you want me to pull the plug."}
 {"who":"meredith","say":"Don't pull any plugs."}
@@ -274,7 +274,7 @@
 {"who":"jim","say":"Six of one, really."}
 {"who":"michael","say":["Turns out Meredith has been exposed to rabies. Which is like 10 times worse than a little crack in your pelvis. Thanks to me she went to the hospital and I saved her life. Curse is broken. Curse is broken people! ",{"act":"Kevin claps"}," Oh... there is a God, and he has a plan for us after all. So go home get some rest, very very good work today. We got a lot accomplished."]}
 {"scene":33}
-{"who":"michael","say":"Is there a God? If not, what are all the churches for? And who is Jesus' dad?"}
+{"who":"michael","mode":"talking-head","say":"Is there a God? If not, what are all the churches for? And who is Jesus' dad?"}
 {"scene":34}
 {"who":"kevin","say":[{"act":"Pam walks out of the office into the parking lot alone. Kevin pops up from the back seat of his car as if spying"}," Oh well, if they aren't together now, then they probably never will be. I thought they'd be good together, like PB&J. Pam Beasley and Jim. What a waste. What - A - Waste!"]}
 {"who":"pam","say":[{"act":"Pam's car pulls out of parking lot and then off to the side of the road"}," I told you I'm not dating anyone. And even if I was, I don't think it's anyone's business. I mean, when I do fall in love, like when it's for real, the last person I'm gonna talk about it too is a camera crew, or my co-workers. ",{"act":"Jim gets into the passenger side"}," Almost marrying Roy Anderson was as close to Pamela Anderson as I ever want to be. ",{"act":"Jim leans over and kisses Pam"}," Trust me, when I fall in love, you'll know."]}
@@ -283,7 +283,7 @@
 {"who":"michael","say":"Pro-Am."}
 {"who":"pam","say":"Pro-Am race for the... They hung up."}
 {"scene":36}
-{"who":"michael","say":"A woman shouldn't have to be hit by a car, to learn that she may have rabies. But that is where we are in America. And that does not sit right with me. And that is why I'm hosting a fun run race for the cure for rabies. To raise awareness of the fact that there is a cure for rabies. A disease that has largely been eradicated in the US. But not very many people know that."}
+{"who":"michael","mode":"talking-head","say":"A woman shouldn't have to be hit by a car, to learn that she may have rabies. But that is where we are in America. And that does not sit right with me. And that is why I'm hosting a fun run race for the cure for rabies. To raise awareness of the fact that there is a cure for rabies. A disease that has largely been eradicated in the US. But not very many people know that."}
 {"scene":37}
 {"who":"stanley","manner":"on the phone","say":"No, rabies... Babies would be a good idea. Can I put you down for a dime?"}
 {"who":"michael","say":"Hi Stanley, how many sponsors so far?"}
@@ -308,11 +308,11 @@
 {"who":"kevin","say":"I just don't want to run. I didn't bring my sneakers or my clothes."}
 {"who":"michael","say":"Well, you're going to have to run, or you're going to be in a lot of trouble. It is not olden times anymore."}
 {"scene":38}
-{"who":"andy","say":[{"act":"in bathroom"}," I'm petrified of nipple chafing. Once it starts it is a vicious circle. If you have sensitive nipples, they chafe, so they become more sensitive, so they chafe more. So... I take precautions. ",{"act":"tapes a cotton ball to each nipple"}]}
+{"who":"andy","mode":"talking-head","say":[{"act":"in bathroom"}," I'm petrified of nipple chafing. Once it starts it is a vicious circle. If you have sensitive nipples, they chafe, so they become more sensitive, so they chafe more. So... I take precautions. ",{"act":"tapes a cotton ball to each nipple"}]}
 {"scene":39}
 {"who":"andy","say":["Hey Angela. Hey, um... I'm sorry about your cat. ",{"act":"Angela starts to cry"}]}
 {"scene":40}
-{"who":"angela","say":["This is Sprinkles. ",{"act":"holds up a picture"}," She was my best friend. I kept her going through countless ailments. I asked Dwight Schrute to feed her once, and she is now deceased. This is Halloween last year, ",{"act":"picture of Angela holding Sprinkles"}," just a couple of kittens ",{"act":"starts to cry"}," out on the town."]}
+{"who":"angela","mode":"talking-head","say":["This is Sprinkles. ",{"act":"holds up a picture"}," She was my best friend. I kept her going through countless ailments. I asked Dwight Schrute to feed her once, and she is now deceased. This is Halloween last year, ",{"act":"picture of Angela holding Sprinkles"}," just a couple of kittens ",{"act":"starts to cry"}," out on the town."]}
 {"scene":41}
 {"who":"angela","say":"Pssst. I'm having relationship problems. And since you're always having relationship problems, I thought you'd be able to give me some advice."}
 {"who":"pam","say":"What's wrong?"}
@@ -336,15 +336,15 @@
 {"who":"pam","say":"Cause they're just stupid."}
 {"who":"jim","say":[{"act":"looks at camera"}," What?"]}
 {"scene":43}
-{"who":"jim","say":[{"act":"Pam and Jim watch video of their kiss on the tv"}," Oh, ah... No that's not... I mean that wasn't, ah..."]}
-{"who":"pam","say":"Yeah... That was um..."}
-{"who":"jim","say":"I mean I can see how it would seem a bit like we uh... How it looks like um... I mean now a days you can edit anything, right? I mean you can edit anything to look like um... anything."}
-{"who":"pam","say":"Yeah, I gave him a ride home because..."}
-{"who":"jim","say":"Right!"}
-{"who":"pam","say":"... We're dating."}
-{"who":"jim","say":"Wow! There it is."}
-{"who":"pam","say":["Ah, yeah. We haven't told anybody, but it's going really great. ",{"act":"looks at Jim"}," Right?"]}
-{"who":"jim","say":"It is going really great."}
+{"who":"jim","mode":"talking-head","say":[{"act":"Pam and Jim watch video of their kiss on the tv"}," Oh, ah... No that's not... I mean that wasn't, ah..."]}
+{"who":"pam","mode":"talking-head","say":"Yeah... That was um..."}
+{"who":"jim","mode":"talking-head","say":"I mean I can see how it would seem a bit like we uh... How it looks like um... I mean now a days you can edit anything, right? I mean you can edit anything to look like um... anything."}
+{"who":"pam","mode":"talking-head","say":"Yeah, I gave him a ride home because..."}
+{"who":"jim","mode":"talking-head","say":"Right!"}
+{"who":"pam","mode":"talking-head","say":"... We're dating."}
+{"who":"jim","mode":"talking-head","say":"Wow! There it is."}
+{"who":"pam","mode":"talking-head","say":["Ah, yeah. We haven't told anybody, but it's going really great. ",{"act":"looks at Jim"}," Right?"]}
+{"who":"jim","mode":"talking-head","say":"It is going really great."}
 {"scene":44}
 {"who":"dwight","say":[{"act":"Angela runs into Dwight"}," Oww!"]}
 {"who":"angela","say":"Shut up."}
@@ -406,7 +406,7 @@
 {"who":"michael","say":"That's not gross, it is the human body. What is your problem? Pam you're an artist, right? Think of me as one of your models. OK, you know what, I don't want this to detract from what we really need to be thinking about today, it's not fair to people with rabies. And that's the point, right? OK, let's go have some fun."}
 {"who":"jim","say":"Alright."}
 {"scene":48}
-{"who":"pam","say":"They say if you're nervous around someone you should picture them naked. I do not recommend this strategy. Try picturing them with more clothes on... or a funny coat."}
+{"who":"pam","mode":"talking-head","say":"They say if you're nervous around someone you should picture them naked. I do not recommend this strategy. Try picturing them with more clothes on... or a funny coat."}
 {"scene":49}
 {"who":"jim","say":[{"act":"naked from chest up"}," Oh, I'm sorry, is this a working office, and not a French beach?"]}
 {"scene":50}
@@ -417,7 +417,7 @@
 {"who":"jan","say":"There's no prize money."}
 {"who":"creed","say":"What, is any of this real?"}
 {"scene":51}
-{"who":"michael","say":["Check that out. ",{"act":"points to Toby"}," Look at me, I'm Toby, I'm stretching, I know what I'm doing. Why is he even here?"]}
+{"who":"michael","mode":"talking-head","say":["Check that out. ",{"act":"points to Toby"}," Look at me, I'm Toby, I'm stretching, I know what I'm doing. Why is he even here?"]}
 {"scene":52}
 {"who":"jan","say":"So I heard that you were peeping on Michael."}
 {"who":"pam","say":"What? Look, no it was not..."}
@@ -447,9 +447,9 @@
 {"who":"creed","say":"That's my boss! Yeah-ha baby!"}
 {"who":"michael","say":["I am fast! I'm very fast! I'm like Forrest Gump, except I am not an idiot. ",{"act":"Creed, Stanley, and Oscar get into a cab"}]}
 {"scene":56}
-{"who":"stanley","say":"Oh yes I will work out today. I will work out a way to avoid running for a stupid cause."}
+{"who":"stanley","mode":"talking-head","say":"Oh yes I will work out today. I will work out a way to avoid running for a stupid cause."}
 {"scene":57}
-{"who":"andy","say":["I've walked 2 marathons. Pretty sure I can handle a 5k. Key is drafting, eliminate wind resistance. ",{"act":"running right behind Kevin"}]}
+{"who":"andy","mode":"talking-head","say":["I've walked 2 marathons. Pretty sure I can handle a 5k. Key is drafting, eliminate wind resistance. ",{"act":"running right behind Kevin"}]}
 {"scene":58}
 {"who":"pam","say":["Yeah. ",{"act":"laughs"}," Oh we're in last place."]}
 {"who":"jim","say":"Oh, would you look at that."}
@@ -459,7 +459,7 @@
 {"who":"michael","say":"No, no water for me. Not while rabies causes fear of water... solidarity!"}
 {"who":"jan","say":"Michael that's irrational."}
 {"scene":60}
-{"who":"michael","say":"Rabies victims... have to live with an irrational hatred of water their entire lives. So... least I could do."}
+{"who":"michael","mode":"talking-head","say":"Rabies victims... have to live with an irrational hatred of water their entire lives. So... least I could do."}
 {"scene":61}
 {"who":"andy","say":"Oh God! My nipples, it's starting."}
 {"scene":62}
@@ -474,7 +474,7 @@
 {"who":"dwight","say":"You've got nothing to worry about, I put Imodium in Toby's coffee before the race."}
 {"who":"michael","say":[{"act":"laughs"}," Excellent! ...Simpsons. Wait, Imodium or Ex-lax?"]}
 {"scene":64}
-{"who":"toby","say":"I'm makin' great time. Usually I have to take a bathroom break half way through a race like this, but not today."}
+{"who":"toby","mode":"talking-head","say":"I'm makin' great time. Usually I have to take a bathroom break half way through a race like this, but not today."}
 {"scene":65}
 {"who":"jim","say":"Ooo! An estate sale. Wanna go in?"}
 {"who":"pam","say":"I don't know I'm really committed to winning."}
@@ -484,7 +484,7 @@
 {"who":"pam","say":"Yeah."}
 {"who":"jim","say":"Right. Let's do some good."}
 {"scene":66}
-{"who":"ryan","say":[{"act":"Ryan looks at the phone as it rings... [Pam's voice"}," ",{"act":"You have reached the offices of Dunder-Mifflin, Scranton, currently the entire staff is out doing the Michael Scott, DM FM PMC rabies awareness Pro-Am fun run race... [Michael's voice"}," for the cure... ",{"act":"Pam's voice"}," leave a message\" Ryan hangs up]"]}
+{"who":"ryan","say":[{"act":"Ryan looks at the phone as it rings... Pam's voice"}," \"You have reached the offices of Dunder-Mifflin, Scranton, currently the entire staff is out doing the Michael Scott, DM FM PMC rabies awareness Pro-Am fun run race... ",{"act":"Michael's voice"}," for the cure... ",{"act":"Pam's voice"}," leave a message\" ",{"act":"Ryan hangs up"}]}
 {"scene":67}
 {"who":"michael","say":[{"act":"Burp"}," Oh God, Oh, alfredo sauce. I'm getting a stitch. ",{"act":"groans"}]}
 {"scene":68}
@@ -550,7 +550,7 @@
 {"who":"pam","say":"I know you Michael, I saw you naked."}
 {"who":"michael","say":["You don't, you don't know me. You've just seen my penis. I can make a difference, remember, I'm the one who started this whole thing off by hitting Meredith with my car. And I owe it to her to finish this... GD 5k ",{"act":"gets up groaning, Jim tries to help"}," No, no!"]}
 {"scene":74}
-{"who":"michael","say":"Finishing that 5k, was the hardest thing I have ever had to do. I ate more fettuccine alfredo and drank less water, than I have in my entire life. People always talk about triumphs of the human spirit, well today I had a triumph of the human body. That's why everybody was applauding for me at the end. My guts and my heart, and while I eventually puked my guts out, I never puked my heart out. And I'm very, very proud of that."}
+{"who":"michael","mode":"talking-head","say":"Finishing that 5k, was the hardest thing I have ever had to do. I ate more fettuccine alfredo and drank less water, than I have in my entire life. People always talk about triumphs of the human spirit, well today I had a triumph of the human body. That's why everybody was applauding for me at the end. My guts and my heart, and while I eventually puked my guts out, I never puked my heart out. And I'm very, very proud of that."}
 {"scene":75}
 {"who":"meredith","say":"Hey Michael."}
 {"who":"michael","say":"Hey Mer. How ya doing?"}
@@ -560,8 +560,8 @@
 {"who":"michael","say":["Thanks, I'm not mad at you anymore. ",{"act":"sighs, takes sucker out of his mouth"}," Wanna share?"]}
 {"who":"meredith","say":"Sure."}
 {"who":"michael","say":["I'm not really sick. ",{"act":"Meredith takes a lick and hands back to Michael"}," Nah, I'm good."]}
-{"scene":76}
-{"who":"michael","say":"Did you ever think of this?  Would a sober person walk in front of a car?"}
+{"scene":76,"deleted":1}
+{"who":"michael","say":"Did you ever think of this? Would a sober person walk in front of a car?"}
 {"who":"andy","say":"Ay-o!"}
 {"who":"jim","say":"I'm sorry, are you saying that Meredith was drunk at 9 AM?"}
 {"who":"michael","say":"Well..."}
@@ -572,81 +572,81 @@
 {"who":"michael","say":"That's not..."}
 {"who":"kevin","say":"That seems early, even for her."}
 {"who":"michael","say":"That's not what...no, no, I'm not saying that, that's disgusting."}
-{"scene":77}
-{"who":"meredith","say":"Drunk?  No!  You can't get drunk off Kahlua.  It's just a kind of coffee."}
-{"scene":78}
+{"scene":77,"deleted":1}
+{"who":"meredith","say":"Drunk? No! You can't get drunk off Kahlua. It's just a kind of coffee."}
+{"scene":78,"deleted":1}
 {"who":"andy","say":"Then... what are you saying?"}
-{"who":"michael","say":"I am saying... that... maybe I was drunk.  Did you ever think of that?"}
+{"who":"michael","say":"I am saying... that... maybe I was drunk. Did you ever think of that?"}
 {"who":"jim","say":"Definitely not."}
 {"who":"kevin","say":"That'd be DUI."}
 {"who":"phyllis","say":"That's..."}
 {"who":"michael","say":"Okay."}
-{"scene":79}
-{"who":"michael","say":"Maybe she hit me.  You ever think of that?  She hit me?  I don't know whose fault it was.  I wasn't exactly looking at the road."}
-{"scene":80}
+{"scene":79,"deleted":1}
+{"who":"michael","mode":"talking-head","say":"Maybe she hit me. You ever think of that? She hit me? I don't know whose fault it was. I wasn't exactly looking at the road."}
+{"scene":80,"deleted":1}
 {"who":"pam","say":["Hey, Toby. ",{"act":"walks past him to Kelly's cubicle"}]}
 {"who":"toby","say":"Hey."}
-{"who":"pam","say":["Kelly, we're going to visit Meredith at lunch.  ",{"act":"Kelly's lying down on floor, head unseen under desk.  She rolls to her side, away from Pam"},"  Kelly?"]}
-{"scene":81}
-{"who":"toby","say":["Well, Kelly's been so upset about Ryan dumping her, that she can't even talk. ",{"act":"grins"}]}
-{"who":"kelly","say":[{"act":"from under desk"},"  I don't want to talk to anybody about Ryan!  Please, go away!"]}
-{"scene":82}
-{"who":"angela","say":"They don't have this kind of technology at the vet's.  It's not far."}
+{"who":"pam","say":["Kelly, we're going to visit Meredith at lunch. ",{"act":"Kelly's lying down on floor, head unseen under desk. She rolls to her side, away from Pam"}," Kelly?"]}
+{"scene":81,"deleted":1}
+{"who":"toby","mode":"talking-head","say":["Well, Kelly's been so upset about Ryan dumping her, that she can't even talk. ",{"act":"grins"}]}
+{"who":"kelly","say":[{"act":"from under desk"}," I don't want to talk to anybody about Ryan! Please, go away!"]}
+{"scene":82,"deleted":2}
+{"who":"angela","say":"They don't have this kind of technology at the vet's. It's not far."}
 {"who":"oscar","say":"It's fair."}
-{"who":"michael","say":"You know what, why don't go around the room and say one memory of Meredith.  I'll start.  I liked her jumpers.  They reminded me of Kindergarten.  Jim?"}
-{"who":"kevin","say":"I'll always remember Meredith's back.  That's all I can see from my desk.  All that red hair, over a nice strong back.  Sometimes I pretend it's Carrot Top, and he's going to turn around and tell a joke."}
-{"who":"andy","say":["So, how's the view old girl?  ",{"act":"looking out windows"},"  Oh!  There's a cemetery.  You think that's affiliated with the hospital, or is it a like a separate feature..."]}
-{"who":"michael","say":"Hey! Okay, okay, okay,    You can just close that."}
-{"who":"angela","say":"Bye, Meredith.  Here you go.  We got you some balloons."}
+{"who":"michael","say":"You know what, why don't go around the room and say one memory of Meredith. I'll start. I liked her jumpers. They reminded me of Kindergarten. Jim?"}
+{"who":"kevin","say":"I'll always remember Meredith's back. That's all I can see from my desk. All that red hair, over a nice strong back. Sometimes I pretend it's Carrot Top, and he's going to turn around and tell a joke."}
+{"who":"andy","say":["So, how's the view old girl? ",{"act":"looking out windows"}," Oh! There's a cemetery. You think that's affiliated with the hospital, or is it a like a separate feature..."]}
+{"who":"michael","say":"Hey! Okay, okay, okay, You can just close that."}
+{"who":"angela","say":"Bye, Meredith. Here you go. We got you some balloons."}
 {"who":"meredith","say":["See you guys. ",{"act":"chorus of goodbyes, all but Michael file out as he's talking, Creed takes Meredith's pills"}]}
-{"who":"michael","say":"Let's just... Why can't you just forgive... Why, why are you having such a hard time laughing this off?  How do you know that you weren't born with some sort of abnormal pelvis that it was just bound to crack at some point?"}
+{"who":"michael","say":"Let's just... Why can't you just forgive... Why, why are you having such a hard time laughing this off? How do you know that you weren't born with some sort of abnormal pelvis that it was just bound to crack at some point?"}
 {"who":"meredith","say":"Oh please, Michael."}
 {"who":"michael","say":"I'm not going to leave until you forgive me."}
 {"who":"meredith","say":"You're gonna be here a long time."}
 {"who":"michael","say":[{"act":"standing for a while, sighs, turns to walk out"}," Oh, okay."]}
-{"who":"meredith","say":"Nurse!  I just need some water.  And my pills.  Thank you."}
+{"who":"meredith","say":"Nurse! I just need some water. And my pills. Thank you."}
 {"who":"nurse","say":"There you go."}
 {"who":"meredith","say":"There's nothing in here."}
-{"scene":83}
-{"who":"michael","say":["This office is cursed.  ",{"act":"sighs"},"  And we need to do something about it."]}
+{"scene":83,"deleted":3}
+{"who":"michael","say":["This office is cursed. ",{"act":"sighs"}," And we need to do something about it."]}
 {"who":"jim","say":"Conference room?"}
-{"who":"michael","say":["Maybe the conference room, maybe the annex.  I'm just saying, at least right here ",{"act":"indicates floor in front of his office"}," is cursed.  Conference room, 10 minutes."]}
-{"scene":84}
-{"who":"michael","say":"On the one hand, it's a relief to know that it's not just me, the whole office is cursed.  On the other hand, I may have to deal with the dark unknown."}
-{"scene":85}
+{"who":"michael","say":["Maybe the conference room, maybe the annex. I'm just saying, at least right here ",{"act":"indicates floor in front of his office"}," is cursed. Conference room, 10 minutes."]}
+{"scene":84,"deleted":3}
+{"who":"michael","mode":"talking-head","say":"On the one hand, it's a relief to know that it's not just me, the whole office is cursed. On the other hand, I may have to deal with the dark unknown."}
+{"scene":85,"deleted":3}
 {"who":"dwight","say":"Question: Has anyone recently offended a Gypsy?"}
 {"who":"michael","say":"We have to have done something wrong."}
 {"who":"stanley","say":"You ran over an employee."}
 {"who":"michael","say":"That was the curse, Stanley, and we are trying to find the cause of the curse."}
-{"who":"dwight","say":["Mmm.  ",{"act":"nods"}]}
+{"who":"dwight","say":["Mmm. ",{"act":"nods"}]}
 {"who":"michael","say":"Oscar, are you Santaria?"}
 {"who":"oscar","say":"I was raised Catholic, but I'm agnostic now, so I guess I'm a secular humanist."}
-{"who":"michael","say":"Oh.  Great.  We have a secular humanist here, that is disgusting."}
+{"who":"michael","say":"Oh. Great. We have a secular humanist here, that is disgusting."}
 {"who":"oscar","say":"Michael, do you know what secular humanism is?"}
-{"who":"michael","say":"Yes.  It is a philosophy which says people can improve their lives by using reason instead of religion or superstition."}
+{"who":"michael","say":"Yes. It is a philosophy which says people can improve their lives by using reason instead of religion or superstition."}
 {"who":"oscar","say":"Oh."}
 {"who":"michael","say":"Stupid."}
-{"scene":86}
-{"who":"dwight","say":"My cousin Mose's best friend was a dog.  One day, he was foaming at the mouth, so I had to shoot him dead.  Turns out, he had only eaten one of Mose's cream pies.  Did I feel bad for killing him?  No.  That's how you deal with a thief."}
-{"scene":87}
-{"who":"michael","say":["Yeah, the, uh, the charity's having some financial problems.  What do I look like to you, Paul Newman?  That's actually not a good example, because I have been compared to a young Paul Newman, my eyes and my face.  And I make my own salad dressing.  I mix Newman's Ranch with Newman's Italian.  Sell it at flea markets for a slight loss.  I could make... I could make a profit if I changed one of the ingredients to Wishbone ",{"act":"shakes head"}," but I won't do it."]}
-{"scene":88}
-{"who":"michael","say":"Whoa, 'scuse me!  Oh!"}
+{"scene":86,"deleted":4}
+{"who":"dwight","mode":"talking-head","say":"My cousin Mose's best friend was a dog. One day, he was foaming at the mouth, so I had to shoot him dead. Turns out, he had only eaten one of Mose's cream pies. Did I feel bad for killing him? No. That's how you deal with a thief."}
+{"scene":87,"deleted":4}
+{"who":"michael","mode":"talking-head","say":["Yeah, the, uh, the charity's having some financial problems. What do I look like to you, Paul Newman? That's actually not a good example, because I have been compared to a young Paul Newman, my eyes and my face. And I make my own salad dressing. I mix Newman's Ranch with Newman's Italian. Sell it at flea markets for a slight loss. I could make... I could make a profit if I changed one of the ingredients to Wishbone ",{"act":"shakes head"}," but I won't do it."]}
+{"scene":88,"deleted":4}
+{"who":"michael","say":"Whoa, 'scuse me! Oh!"}
 {"who":"bob-vance","say":"Let... let's pick it up, Phyllis!"}
-{"who":"michael","say":["Oh, slow!  Oh, ho, ho, ho. ",{"act":"laughing as he passes Phyllis and Bob"},"  You guys are going so slow..."]}
+{"who":"michael","say":["Oh, slow! Oh, ho, ho, ho. ",{"act":"laughing as he passes Phyllis and Bob"}," You guys are going so slow..."]}
 {"who":"phyllis","say":"Go get him Bobby!"}
 {"who":"michael","say":"Come on, I'm going backwards."}
 {"who":"phyllis","say":"Sic him!"}
-{"who":"michael","say":"Oh, all right!  All right!  All right!  All right!"}
+{"who":"michael","say":"Oh, all right! All right! All right! All right!"}
 {"who":"phyllis","say":"Sic him!"}
 {"who":"michael","say":["Okay! ",{"act":"Bob Vance and Michael in an all-out sprint, Michael grunting"}]}
-{"scene":89}
-{"who":"pediatrician","say":"You're gonna be just fine, Michael!  You're gonna have a good life."}
+{"scene":89,"deleted":5}
+{"who":"pediatrician","say":"You're gonna be just fine, Michael! You're gonna have a good life."}
 {"who":"michael","say":"Thanks."}
 {"who":"pediatrician","say":"Lots of people suffer dehydration; they all recover just fine."}
-{"scene":90}
-{"who":"pediatrician","say":"I'm Michael's pediatrician.  Dehydration's pretty simple.  He could also have been treated by a Boy Scout leader, a coach, or a, a... a water bottle."}
-{"scene":91}
-{"who":"michael","say":"Well, apparently, my insurance will not be covering this hospital stay.  I will be paying out-of-pocket.  Um... I kinda wish I'd been hit by a car."}
-{"scene":92}
-{"who":"michael","say":["Hey, doc?  You forgetting something? ",{"act":"pediatrician takes a lollypop from his pocket and gives it to Michael"},"  Thank you."]}
+{"scene":90,"deleted":5}
+{"who":"pediatrician","mode":"talking-head","say":"I'm Michael's pediatrician. Dehydration's pretty simple. He could also have been treated by a Boy Scout leader, a coach, or a, a... a water bottle."}
+{"scene":91,"deleted":5}
+{"who":"michael","mode":"talking-head","say":"Well, apparently, my insurance will not be covering this hospital stay. I will be paying out-of-pocket. Um... I kinda wish I'd been hit by a car."}
+{"scene":92,"deleted":5}
+{"who":"michael","say":["Hey, doc? You forgetting something? ",{"act":"pediatrician takes a lollypop from his pocket and gives it to Michael"}," Thank you."]}

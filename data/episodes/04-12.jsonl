@@ -46,7 +46,7 @@
 {"who":"dwight","say":["And... go. ",{"act":"Michael sticks his face in the cement"}," Force it in as deep as you can."]}
 {"who":"michael","say":[{"act":"muffled"}," That's what she said."]}
 {"scene":3}
-{"who":"michael","say":"Today is a very special day for me. And it's really not about me, it's about my grandkids, it's about my great grandkids... I can come back here when I'm 100, and I can find that piece of cement and say, \"That's me. Look kids, your daddy left that face hole...\" I dunno, it's a good feeling."}
+{"who":"michael","mode":"talking-head","say":"Today is a very special day for me. And it's really not about me, it's about my grandkids, it's about my great grandkids... I can come back here when I'm 100, and I can find that piece of cement and say, \"That's me. Look kids, your daddy left that face hole...\" I dunno, it's a good feeling."}
 {"scene":4}
 {"who":"andy","say":[{"act":"playing with Madlibs"}," Okay, adjective..."]}
 {"who":"angela","say":"Um... tall. No, no, uh, nice."}
@@ -56,9 +56,9 @@
 {"who":"angela","manner":"laughing","say":"It's a man eating cat food."}
 {"who":"andy","say":"What about a cat eating man food?"}
 {"scene":5}
-{"who":"dwight","say":"Andy and Angela seem very happy... I hope nothing horrible ever happens to them."}
+{"who":"dwight","mode":"talking-head","say":"Andy and Angela seem very happy... I hope nothing horrible ever happens to them."}
 {"scene":6}
-{"who":"pam","say":[{"act":"wearing glasses"}," Um... yeah, I slept over at a, uh, friend's house and, I forgot my contact solution, so... I had to wear my backup glasses... Shut up."]}
+{"who":"pam","mode":"talking-head","say":[{"act":"wearing glasses"}," Um... yeah, I slept over at a, uh, friend's house and, I forgot my contact solution, so... I had to wear my backup glasses... Shut up."]}
 {"scene":7}
 {"who":"michael","say":"All right, everybody... Oh my God, Pam, those make you look so ugly. Um, Pam, in order to get hotter, you take the glasses off. You're moving in the wrong direction..."}
 {"who":"pam","say":"I don't have my contacts..."}
@@ -95,9 +95,15 @@
 {"who":"toby","say":"Yeah."}
 {"who":"michael","say":"We were joshin around, the two of us, and he said \"did I stutter,\" and I said \"wha-wha-wha-wha-what, dawg?\" It was joking, Toby, alright?"}
 {"who":"toby","say":"He didn't seem like he was joking."}
-{"who":"michael","say":"Well you don't get it, because Stanley is a beautiful, sassy, powerful black man, and you're... you. If you had any friends, you would understand. Friends joke with one another:"}
+{"who":"michael","say":"Well you don't get it, because Stanley is a beautiful, sassy, powerful black man, and you're... you. If you had any friends, you would understand. Friends joke with one another: \"Hey um, you're poor.\" \"Well hey, you're mama's dead.\" That's what friends do. It's... you're so white."}
+{"who":"toby","say":"Alright... Well, um, if you really believe that Stanley was joking..."}
+{"who":"michael","say":"Mmhmm."}
+{"who":"toby","say":"Um, why don't you go ask him that?"}
+{"who":"michael","say":"Okay, I will... I'm not feeling very well right now though. My stomach hurts, so I may be going home early today, but..."}
+{"who":"toby","say":"You know, Michael, sometimes my daughter's stomach hurts when there's a mean girl at school..."}
+{"who":"michael","say":"Well sometimes my stomach hurts when you come into my office, so it's probably psychological."}
 {"scene":10}
-{"who":"andy","say":"You meet a lot of ladies driving an Xterra, because you pull up to a stoplight, and look over and there's an Xterra next to you. They're always driven by chicks, so there's your icebreaker."}
+{"who":"andy","mode":"talking-head","say":"You meet a lot of ladies driving an Xterra, because you pull up to a stoplight, and look over and there's an Xterra next to you. They're always driven by chicks, so there's your icebreaker."}
 {"scene":11}
 {"who":"dwight","say":[{"act":"kicks the car"}," Unh! Scratch."]}
 {"who":"andy","say":"That's a racing stripe."}
@@ -105,7 +111,24 @@
 {"who":"andy","say":"Mmm, I doubt that very much."}
 {"who":"dwight","say":"This car's crap. I will buy it for next to nothing."}
 {"who":"andy","say":"How next to?"}
-{"who":"dwight","say":"Well, here are your options:"}
+{"who":"dwight","say":"Well, here are your options: you can sell it for parts, drive it off a cliff... you can donate it to a person that you'd like to see die in a car crash, or, you can sell it to me, and I'll use it as I would a wagon on my farm. It will be towed by a donkey."}
+{"who":"andy","say":"I have to pick one of those?"}
+{"who":"dwight","say":"Yes."}
+{"who":"andy","say":"Can you go over those options again?"}
+{"who":"dwight","say":"You know what? You knock $1500 of the price right now, and I will take it off your hands. It's gotta be now."}
+{"who":"andy","say":"Well I have the, the blue book value..."}
+{"who":"dwight","say":"Seal the deal. Let's do it. Let's do this thing. Three, two, one-"}
+{"who":"andy","say":"Can I think about it?"}
+{"who":"dwight","say":"Five, four, three, two..."}
+{"who":"andy","say":"Let me think about it-"}
+{"who":"dwight","say":"Now. Now. Now."}
+{"who":"andy","say":"Let me think about it-"}
+{"who":"dwight","say":"Say it. Do it. Now."}
+{"who":"andy","say":"I'm thinking about it-"}
+{"who":"dwight","say":"Do it now."}
+{"who":"andy","say":"Thinking-"}
+{"who":"dwight","say":"Do it. Shake my hand. You will sell me this car. Shake my hand."}
+{"who":"andy","say":"Yeah. All right!"}
 {"scene":12}
 {"who":"stanley","say":"What."}
 {"who":"michael","say":"I, uh, see that you... gave me that form that I asked you to give me, Stanley the manly, so thank you for that. I guess we are back to normal."}
@@ -113,7 +136,7 @@
 {"who":"michael","say":"Well, you know, uh, the thing that you said earlier, that you didn't mean, um, and that I forgive you for. The whole thing's silly, isn't it? Friends don't need to apologize to friends as far as I'm concerned, so we are cool."}
 {"who":"stanley","say":"I am not going to apologize to you."}
 {"scene":13}
-{"who":"stanley","say":"It's like I used to tell my wife, I do not apologize unless I think I'm wrong, and if you don't like it you can leave. And I say the same thing to my current wife, and I'll say it to my next one too."}
+{"who":"stanley","mode":"talking-head","say":"It's like I used to tell my wife, I do not apologize unless I think I'm wrong, and if you don't like it you can leave. And I say the same thing to my current wife, and I'll say it to my next one too."}
 {"scene":14}
 {"who":"dwight","say":"Jim is in charge of Stanley only in sales-related matters, hence the green line-green for money-sales, get it?"}
 {"who":"michael","say":"Uh huh..."}
@@ -146,7 +169,7 @@
 {"who":"kevin","say":"Could you just say, \"these are due back Thursday\"?"}
 {"who":"pam","say":["No. ",{"act":"Kevin leaves; Pam takes off her glasses; phone rings"}," Dunder Mifflin, this is Pam. Okay, go ahead. ",{"act":"puts a notepad close to her face and writes message"}]}
 {"scene":16}
-{"who":"creed","say":"A lot of jazz cats are blind, but they can play the piano like nobody's business. I'd like to put the piano in front of Pam without her glasses and see what happens. I'd also like to see her topless."}
+{"who":"creed","mode":"talking-head","say":"A lot of jazz cats are blind, but they can play the piano like nobody's business. I'd like to put the piano in front of Pam without her glasses and see what happens. I'd also like to see her topless."}
 {"scene":17}
 {"who":"darryl","say":"Mike."}
 {"who":"michael","say":"Hey."}
@@ -163,7 +186,16 @@
 {"who":"darryl","say":"Yeah them, and the Latin Kings... the Warriors..."}
 {"who":"michael","say":"Okay."}
 {"who":"darryl","say":"Newsies."}
-{"who":"michael","say":"Okay, so dig this:"}
+{"who":"michael","say":"Okay, so dig this: you're on the street, and one of your gang disses you."}
+{"who":"darryl","say":"Oh my goodness."}
+{"who":"michael","say":"Yeah, right, so what do you do to get them to make it right?"}
+{"who":"darryl","say":"Well see, um... in the gang world, we use something called Fluffy Fingers."}
+{"who":"michael","say":"What is that?"}
+{"who":"darryl","say":"That's when somebody really gets in your face, you know, you just... start tickling them."}
+{"who":"michael","say":"Really?"}
+{"who":"darryl","say":"Yeah, and then he starts tickling you. You know, pretty soon you're laughing and hugging. Before you know it, you've forgotten the whole thing. Ya'll can just go to church together... get an ice cream cone."}
+{"who":"michael","say":"I would've never thought that gangs would be tickling each other."}
+{"who":"darryl","say":"Well, it's effective."}
 {"scene":18}
 {"who":"ryan","say":[{"act":"to Toby"}," I think it's self-explanatory. ",{"act":"to Jim"}," Hey, Jim, come here for a second. Can you answer me something, as, as a true Eagles fan?"]}
 {"who":"jim","say":"Oh boy..."}
@@ -177,7 +209,7 @@
 {"who":"jim","say":"I'm sorry, then do you mind explaining a little better? Cause I'm not sure what's really..."}
 {"who":"ryan","say":"Woah, don't get all defensive, alright? It's just a warning. If you want the details, Toby can provide them. You take it easy, alright?"}
 {"scene":19}
-{"who":"toby","say":"I'd say all the goofing around at Pam's desk, and, and hanging out with Pam, has finally caught up to him... w-with Pam"}
+{"who":"toby","mode":"talking-head","say":"I'd say all the goofing around at Pam's desk, and, and hanging out with Pam, has finally caught up to him... w-with Pam"}
 {"scene":20}
 {"who":"pam","say":"Hey, what happened? What did Ryan want?"}
 {"who":"jim","say":"Oh we were just... talking about, bureaucratic stuff..."}
@@ -191,7 +223,7 @@
 {"who":"andy","say":"I gave you a deal... based on what you said to me."}
 {"who":"dwight","say":"Yeah, well... seller beware. Now if you'll excuse me, I've got to monitor a three-way bidding war for my car on eBay."}
 {"scene":23}
-{"who":"dwight","say":"I've got a Madlib for you:"}
+{"who":"dwight","mode":"talking-head","say":"I've got a Madlib for you: a stupid, idiotic, numbskull named Andy Bernard sold his Xterra to a smart and capable man named Dwight. This is shaping up to be an awesome day for Dwight."}
 {"scene":24}
 {"who":"michael","say":"Okay, everybody, shh! So, earlier today, Stanley sassed me, and Toby gave me some suggestions on how to discipline him. They did not work, obviously, because they were stupid, so I am now going to fake fire him."}
 {"who":"pam","say":"What does that mean?"}
@@ -233,61 +265,65 @@
 {"who":"jim","say":"Okay, you know what? Why don't you take my hand, and leave them, and let's get out of here."}
 {"who":"pam","say":"Okay, okay."}
 {"scene":26}
-{"who":"kevin","manner":"chuckling","say":"It's Michael versus Stanley, and it is the clash of the titans. In one corner, you have Michael, and he is mad. And then, in the other corner, you have Stanley, and he's mad. So that's about it!"}
+{"who":"kevin","mode":"talking-head","manner":"chuckling","say":"It's Michael versus Stanley, and it is the clash of the titans. In one corner, you have Michael, and he is mad. And then, in the other corner, you have Stanley, and he's mad. So that's about it!"}
 {"scene":27}
 {"who":"michael","say":[{"act":"starts to cry"}," I don't understand why you keep picking on me."]}
 {"who":"stanley","say":"Oh, for the love of God."}
 {"who":"michael","say":"You just, do, and I don't know why, so... please help me understand."}
-{"who":"stanley","say":"Fine. Here it is:"}
+{"who":"stanley","say":"Fine. Here it is: you are a person I do not respect. The things you say, your actions, your methods, and style. Everything you would do, I would do it the opposite way."}
+{"who":"michael","say":"Well Stanley, maybe you're feeling that you don't respect me because you don't know me very well."}
+{"who":"stanley","say":"Michael I have known you a very long time, and the more I've gotten to know you, the less I've come to respect you. Any other theories?"}
+{"who":"michael","say":"All right, you don't respect me. I accept that. But listen to me, you can't talk to me that way in this office, you just can't. I am your boss. Can't allow it."}
+{"who":"stanley","say":"Fair enough."}
 {"scene":28}
-{"who":"michael","say":["I am good person, and sometimes, good people don't get no respect. Rodney Dangerfield. ",{"act":"as Rodney Dangerfield"}," Hey, I don't get no respect. No respect at all. When I was in the sandbox as a kid, I got not respect. My wife likes to talk after sex, so she called me from a hotel room, and said, \"I don't respect you!\" Ahh, thoughtless. Aw, you know what don't get no respect? Airplane food. Why don't they just make the plane out of the airline food? My wife don't get no respect, some-take her, please, for example. ",{"act":"as Jeff Foxworthy"}," If you don't get no respect, you might be redneck. ",{"act":"as Borat"}," Respect is niiice. Borat. ",{"act":"as Rodney Dangerfield"}," What's the deal with Grapenuts? No grapes, no nuts. I don't get no respect!"]}
+{"who":"michael","mode":"talking-head","say":["I am good person, and sometimes, good people don't get no respect. Rodney Dangerfield. ",{"act":"as Rodney Dangerfield"}," Hey, I don't get no respect. No respect at all. When I was in the sandbox as a kid, I got not respect. My wife likes to talk after sex, so she called me from a hotel room, and said, \"I don't respect you!\" Ahh, thoughtless. Aw, you know what don't get no respect? Airplane food. Why don't they just make the plane out of the airline food? My wife don't get no respect, some-take her, please, for example. ",{"act":"as Jeff Foxworthy"}," If you don't get no respect, you might be redneck. ",{"act":"as Borat"}," Respect is niiice. Borat. ",{"act":"as Rodney Dangerfield"}," What's the deal with Grapenuts? No grapes, no nuts. I don't get no respect!"]}
 {"scene":29}
 {"who":"michael","say":"So I'm thinking, as a reward for our loyal clients, that we contact their assistants, and we find out where they live. And then, we go to their houses, in the middle of the summer, and go caroling. It is a summer Christmas sale-abration. And we call it, a summer sales-a-lot. Feedback? Anybody? Stanley?"}
 {"who":"stanley","say":["Has potential to be your best idea yet. ",{"act":"Michael smiles"}]}
 {"who":"phyllis","say":["That's the dumbest thing I ever heard. ",{"act":"laughs"}]}
 {"who":"michael","say":"Dammit, Phyllis. Alright, everybody out except Phyllis."}
-{"scene":30}
-{"who":"michael","say":"You know, I don't care what he did to me.  He's mean to other people, that's what gets me.  He's just..."}
+{"scene":30,"deleted":1}
+{"who":"michael","say":"You know, I don't care what he did to me. He's mean to other people, that's what gets me. He's just..."}
 {"who":"jim","say":"Who else is he mean to?"}
-{"who":"michael","say":"Everybody.  He just, he's always, he's always talking about people behind their backs to me."}
+{"who":"michael","say":"Everybody. He just, he's always, he's always talking about people behind their backs to me."}
 {"who":"pam","say":"What kind of stuff does Stanley say?"}
 {"who":"michael","say":"Like that people are stupid, and that they're idiots, and that they're sluts."}
 {"who":"kelly","say":"Why would he say that?"}
-{"who":"michael","say":"Because he's mean.  He's, he's like a really mean-spirited guy.  He talks about how gay Oscar is..."}
+{"who":"michael","say":"Because he's mean. He's, he's like a really mean-spirited guy. He talks about how gay Oscar is..."}
 {"who":"jim","say":"Mm-hmm."}
 {"who":"michael","say":["And that Angela's a midget, and that ",{"act":"indicates Jim"}," your chin is too big."]}
 {"who":"jim","say":"Hey."}
-{"who":"michael","say":"I know, I know.  I think it's tiny.  I think it's too small if anything.  And that your glasses make you look ugly."}
+{"who":"michael","say":"I know, I know. I think it's tiny. I think it's too small if anything. And that your glasses make you look ugly."}
 {"who":"jim","say":"She's never worn these glasses before."}
 {"who":"michael","say":"Well, he's just mean."}
-{"who":"pam","say":"Michael, I think that what Stanley did to you was rude.  Maybe you should just get him aside and tell him that he was behaving badly."}
-{"who":"michael","say":"It's complicated, Pam.  I mean, the world looks a lot easier from behind your reception desk."}
-{"who":"jim","say":"Well, I actually agree with her, I think you should talk to him.  And you also might want to explain to Andy that no one wants to help him decide whether or not he has a rash."}
-{"who":"kelly","say":"Oh, yeah, and then, yell at Creed, because you know what?  Looking can be as bad as touching."}
+{"who":"pam","say":"Michael, I think that what Stanley did to you was rude. Maybe you should just get him aside and tell him that he was behaving badly."}
+{"who":"michael","say":"It's complicated, Pam. I mean, the world looks a lot easier from behind your reception desk."}
+{"who":"jim","say":"Well, I actually agree with her, I think you should talk to him. And you also might want to explain to Andy that no one wants to help him decide whether or not he has a rash."}
+{"who":"kelly","say":"Oh, yeah, and then, yell at Creed, because you know what? Looking can be as bad as touching."}
 {"who":"michael","say":"Okay."}
-{"scene":31}
-{"who":"michael","say":"I put Stanley on a pedestal, for a long time.  But sometimes he can just be a big, fat jerk.  I... jerks don't deserve to be on pedestals.  Jerks should be placed up somewhere where everybody can see how jerky they are.  Big marble... jerk stand."}
-{"scene":32}
+{"scene":31,"deleted":1}
+{"who":"michael","mode":"talking-head","say":"I put Stanley on a pedestal, for a long time. But sometimes he can just be a big, fat jerk. I... jerks don't deserve to be on pedestals. Jerks should be placed up somewhere where everybody can see how jerky they are. Big marble... jerk stand."}
+{"scene":32,"deleted":2}
 {"who":"michael","say":"Pam, stand up."}
-{"who":"pam","say":"Hi everyone.  My name is Pam, and I wear glasses."}
+{"who":"pam","say":"Hi everyone. My name is Pam, and I wear glasses."}
 {"who":"meredith","say":"Hi, Pam."}
 {"who":"michael","say":"Pretty disgusting."}
-{"scene":33}
+{"scene":33,"deleted":2}
 {"who":"phyllis","say":"I like your frames."}
-{"who":"pam","say":"Thanks, Phyllis.  Yours, too."}
-{"who":"phyllis","say":"Oh, well, I'm already married.  Boys don't make passes at girls who wear glasses."}
+{"who":"pam","say":"Thanks, Phyllis. Yours, too."}
+{"who":"phyllis","say":"Oh, well, I'm already married. Boys don't make passes at girls who wear glasses."}
 {"who":"kelly","say":"Ignore her, those glasses are so cool."}
 {"who":"pam","say":"Really?"}
-{"who":"kelly","say":"Yeah, you look like Lisa Loeb or Tina Fey or someone.  You should definitely wear them all the time."}
-{"who":"pam","say":"Huh.  Maybe I will."}
-{"scene":34}
+{"who":"kelly","say":"Yeah, you look like Lisa Loeb or Tina Fey or someone. You should definitely wear them all the time."}
+{"who":"pam","say":"Huh. Maybe I will."}
+{"scene":34,"deleted":2}
 {"who":"kelly","say":"Guess who just became the cutest girl in the office."}
-{"scene":35}
-{"who":"pam","say":"What's it like without my glasses?  Um, well, here, I'll show you.  Unfocus your lens.  A lot.  I'm 20/400.  You got it?  Okay, I'm gonna spend the rest of the day like this.  I can't see any of the things that would bother me on a normal day.  I can't see anything disgusting, or ugly, or Michael... it's great."}
-{"scene":36}
+{"scene":35,"deleted":2}
+{"who":"pam","mode":"talking-head","say":"What's it like without my glasses? Um, well, here, I'll show you. Unfocus your lens. A lot. I'm 20/400. You got it? Okay, I'm gonna spend the rest of the day like this. I can't see any of the things that would bother me on a normal day. I can't see anything disgusting, or ugly, or Michael... it's great."}
+{"scene":36,"deleted":2}
 {"who":"ryan","say":"Yo!"}
 {"who":"pam","say":"Hi, can I help you?"}
-{"who":"ryan","say":"Haha, nice!  I guess I have been a stranger lately."}
+{"who":"ryan","say":"Haha, nice! I guess I have been a stranger lately."}
 {"who":"pam","say":[{"act":"pointing"}," Ryan!"]}
 {"who":"ryan","say":["Hey, Pam, do you want a bagel? ",{"act":"throws it"}]}
 {"who":"pam","say":"Yeah."}
@@ -297,15 +333,15 @@
 {"who":"pam","say":["I've heard that. ",{"act":"reaches down to pick up bagel from the floor"}]}
 {"who":"ryan","say":"Same with coffee, and women."}
 {"who":"pam","say":"Okay."}
-{"who":"ryan","say":["I'm gonna go find Toby.  Oh, here's what you do.  ",{"act":"takes her bagel"}," You scoop out the middle, like that, and then you just eat the shell.  You know? ",{"act":"pats his belly, points to Pam"},"  Fewer carbs."]}
-{"scene":37}
-{"who":"pam","say":"Yeah, if I could have seen what he just did, I think I would have gotten angry."}
-{"scene":38}
+{"who":"ryan","say":["I'm gonna go find Toby. Oh, here's what you do. ",{"act":"takes her bagel"}," You scoop out the middle, like that, and then you just eat the shell. You know? ",{"act":"pats his belly, points to Pam"}," Fewer carbs."]}
+{"scene":37,"deleted":2}
+{"who":"pam","mode":"talking-head","say":"Yeah, if I could have seen what he just did, I think I would have gotten angry."}
+{"scene":38,"deleted":2}
 {"who":"jim","say":"A formal warning, seriously?"}
 {"who":"toby","say":"Well, as you know, Dwight has filed a lot of complaints against you over the years."}
 {"who":"jim","say":"And no one cared."}
 {"who":"toby","say":"But now it's being looked at as more of a productivity issue."}
-{"who":"jim","say":"Productivity?  My numbers are good."}
+{"who":"jim","say":"Productivity? My numbers are good."}
 {"who":"toby","say":"I know, um, but Ryan thinks that, uh, they're not good enough."}
-{"scene":39}
-{"who":"ryan","say":["Wallace likes Jim.  So going after him - that's a risky move for me, but in business, you gotta take risks.  Sometimes you gotta get out on the open highway, with the top down ",{"act":"pushes button about eight times to get the top down.  Finally it comes down and it's all bunched up.  As he's fixing it, the car rolls backwards a bit."}]}
+{"scene":39,"deleted":2}
+{"who":"ryan","mode":"talking-head","say":["Wallace likes Jim. So going after him - that's a risky move for me, but in business, you gotta take risks. Sometimes you gotta get out on the open highway, with the top down ",{"act":"pushes button about eight times to get the top down. Finally it comes down and it's all bunched up. As he's fixing it, the car rolls backwards a bit."}]}

@@ -2,7 +2,7 @@
 {"who":"pam","say":[{"act":"answering the phone"}," Dunder Mifflin, this is Pam. I'm sorry, he's not in yet. Would you like his voicemail?"]}
 {"who":"michael","say":[{"act":"heard yelling from the street"}," Yeah! Yeah! Yeah, okay! Twelve miles an hour. Eat that, Carl Lewis!"]}
 {"scene":2}
-{"who":"pam","say":"Angela made several 911 calls about cars going too fast in front of the building, so the police put up a radar gun. It's actually caused a bit of a traffic hazard."}
+{"who":"pam","mode":"talking-head","say":"Angela made several 911 calls about cars going too fast in front of the building, so the police put up a radar gun. It's actually caused a bit of a traffic hazard."}
 {"scene":3}
 {"who":"dwight","say":[{"act":"yelling as he runs past the radar gun"}," Aah!"]}
 {"who":"phyllis","say":"Wow, thirteen!"}
@@ -19,16 +19,38 @@
 {"who":"oscar","say":"That's impossible."}
 {"who":"michael","say":"Beat it!"}
 {"scene":4}
-{"who":"michael","say":["Today's a big day. My presence has been requested by ",{"act":"in an authoritative voice"}," Chief Financial Officer, David Wallace. ",{"act":"in normal voice"}," He says that he wants to talk about big picture stuff. And, I'll be honest, I have little or no idea what that means, so... probably bad."]}
+{"who":"michael","mode":"talking-head","say":["Today's a big day. My presence has been requested by ",{"act":"in an authoritative voice"}," Chief Financial Officer, David Wallace. ",{"act":"in normal voice"}," He says that he wants to talk about big picture stuff. And, I'll be honest, I have little or no idea what that means, so... probably bad."]}
 {"scene":5}
-{"who":"pam","say":"Quick announcement:"}
+{"who":"pam","say":"Quick announcement: new year, new candy."}
+{"who":"kevin","say":"Whoo-hoo!"}
+{"who":"pam","say":"Okay, be careful, Kevin. They're kind of spicy."}
+{"who":"kevin","say":"Hot tamales."}
+{"who":"pam","say":"Yeah."}
+{"who":"kevin","say":"Uh oh."}
+{"who":"pam","say":"So, maybe just try one at first, and then if it's okay, have a couple more..."}
+{"who":"andy","say":[{"act":"entering the office"}," Excuse me, everyone, can I have the floor please? Um, this is insanely awkward. It's kind of the elephant in the room, so I'll just... ",{"act":"sighs"}," No one has RSVP'ed to our wedding yet, and the deadline was yesterday."]}
+{"who":"michael","say":"Wait, you still don't know..."}
+{"who":"jim","say":[{"act":"getting up quickly to silence Michael"}," No, no. Nope."]}
+{"who":"andy","say":"Hmm?"}
+{"who":"jim","say":"Nothing."}
+{"who":"michael","say":"You still don't know."}
+{"who":"jim","say":"Why don't... Let's..."}
+{"who":"michael","say":[{"act":"to Jim"}," What are you doing?"]}
+{"who":"jim","say":"How about we just... Just have to talk to you for a second..."}
+{"who":"michael","say":"Andy."}
+{"who":"jim","say":["Ahh! ",{"act":"ushers Michael into his office"}]}
+{"who":"andy","say":"No, no one has RSVP'ed, and I don't understand it, and now, you're shutting me out. You're not even listening. That's really considerate. Thank you."}
+{"who":"michael","say":[{"act":"from inside his office"}," No, what I'm saying is..."]}
+{"who":"jim","say":"No, no."}
+{"who":"michael","say":"No, that's not it."}
+{"who":"jim","say":"I know."}
 {"scene":6}
-{"who":"jim","say":"Andy still doesn't know that Angela's having an affair with Dwight. And it's been seventeen days. I mean, eventually he'll figure it out, when their kids have giant heads and beet-stained teeth. But right now it's just... awkward."}
+{"who":"jim","mode":"talking-head","say":"Andy still doesn't know that Angela's having an affair with Dwight. And it's been seventeen days. I mean, eventually he'll figure it out, when their kids have giant heads and beet-stained teeth. But right now it's just... awkward."}
 {"scene":7}
 {"who":"michael","say":[{"act":"sighs"}," How can he still not know?"]}
 {"who":"jim","say":"We can't figure that out."}
 {"who":"michael","say":"I can't take it anymore."}
-{"who":"dwight","say":"Wait, what?  You can't take what?"}
+{"who":"dwight","say":"Wait, what? You can't take what?"}
 {"who":"michael","say":"I am telling Andy."}
 {"who":"dwight","say":"No. You can't do that. It shouldn't come from you."}
 {"who":"michael","say":"Who should it come from, then?"}
@@ -54,7 +76,7 @@
 {"who":"jim","say":"Please stop."}
 {"who":"dwight","say":[{"act":"grabs a spoon from Jim's coffee cup and checks behind him with it"}," I need a soup spoon."]}
 {"scene":10}
-{"who":"dwight","say":"Rule 17:"}
+{"who":"dwight","mode":"talking-head","say":["Rule 17: don't turn your back on bears, men you have wronged, or the dominant turkey during mating season. There are forty rules all Schrute boys must learn before the age of five. ",{"act":"sings"}," Learn your rules. You better learn your rules. If you don't, you'll be eaten in your sleep. ",{"act":"makes chomping sound"}]}
 {"scene":11}
 {"who":"dwight","say":[{"act":"moves his bobblehead from one side of his nameplate to the other and clears his throat to get Angela's attention"}]}
 {"scene":12}
@@ -159,11 +181,11 @@
 {"who":"david-wallace","say":["Utica, Albany, all the other branches are struggling, but your branch is reporting strong numbers. ",{"act":"Michael smiles"}," Look, you're not our most traditional guy, but clearly, something you are doing... is right. And I just, I need to get a sense of what that is."]}
 {"who":"michael","say":"David, here it is. My philosophy is basically this. And this is something that I live by. And I always have. And I always will. Don't ever, for any reason, do anything to anyone, for any reason, ever, no matter what. No matter... where. Or who, or who you are with, or, or where you are going, or... or where you've been... ever. For any reason, whatsoever."}
 {"scene":19}
-{"who":"michael","say":"Sometimes I'll start a sentence, and I don't even know where it's going. I just hope I find it along the way. Like an improv conversation. An improversation."}
+{"who":"michael","mode":"talking-head","say":"Sometimes I'll start a sentence, and I don't even know where it's going. I just hope I find it along the way. Like an improv conversation. An improversation."}
 {"scene":20}
 {"who":"michael","say":"This is going to sound sort of high-maintenance, but could we have it, like, three degrees cooler in here? I always think better when it's cooler."}
 {"scene":21}
-{"who":"david-wallace","say":"Here's the thing. Michael is doing something right. And in this economic climate, no method of success can be ignored. It's not really time for executives to start getting judgmental now. It's Hail Mary time."}
+{"who":"david-wallace","mode":"talking-head","say":"Here's the thing. Michael is doing something right. And in this economic climate, no method of success can be ignored. It's not really time for executives to start getting judgmental now. It's Hail Mary time."}
 {"who":"michael","say":[{"act":"pokes his head in"}," Hey, what say we order up some pasta?"]}
 {"who":"david-wallace","say":"What say we do."}
 {"scene":22}
@@ -222,7 +244,7 @@
 {"who":"dwight","say":"That is stupid. I will use a sword and I will cut off your bare hands."}
 {"who":"andy","say":"Then I'll get something too."}
 {"scene":24}
-{"who":"meredith","say":"I've had two men fight over me before. Usually it's over which one gets to hold the camcorder."}
+{"who":"meredith","mode":"talking-head","say":"I've had two men fight over me before. Usually it's over which one gets to hold the camcorder."}
 {"scene":25}
 {"who":"pam","say":"Angela, you have to put a stop to this right now."}
 {"who":"angela","say":[{"act":"thinks for a moment"}," I will respect the results of the duel."]}
@@ -233,7 +255,7 @@
 {"who":"andy","manner":"softly","say":"What a coincidence."}
 {"who":"dwight","say":"Mm."}
 {"scene":26}
-{"who":"jim","say":"So, I either get more involved, or I take a sick day... leaving Dwight in charge. Oh God."}
+{"who":"jim","mode":"talking-head","say":"So, I either get more involved, or I take a sick day... leaving Dwight in charge. Oh God."}
 {"scene":27}
 {"who":"jim","say":[{"act":"collects Dwight's weapons from around the office; holds up a hand scythe"}]}
 {"who":"dwight","say":[{"act":"innocently"}," How'd that get there?"]}
@@ -298,6 +320,6 @@
 {"who":"dwight","say":[{"act":"picks up his bobblehead and throws it in the trash can"}]}
 {"who":"andy","say":["Thank you. ",{"act":"hangs up"}]}
 {"scene":33}
-{"who":"michael","say":["Wow, what a day! Haha! I thought I was gong to get chewed out, but, hold on! Here's an attaboy for ya! What? Rollercoaster ride! Rollercoaster! It just goes to show, you leave Scranton, exciting things can happen. ",{"act":"sighs"}," Ahh!"]}
+{"who":"michael","mode":"talking-head","say":["Wow, what a day! Haha! I thought I was gong to get chewed out, but, hold on! Here's an attaboy for ya! What? Rollercoaster ride! Rollercoaster! It just goes to show, you leave Scranton, exciting things can happen. ",{"act":"sighs"}," Ahh!"]}
 {"scene":34}
 {"who":"dwight","say":[{"act":"as Jim is collecting weapons, runs to the couch near reception and pulls out a crossbow; Jim catches him and he hands it over"}]}

@@ -1,134 +1,134 @@
 {"scene":1}
 {"who":"andy","say":"Good morning, Pam."}
 {"who":"pam","say":"Oh, welcome back, Andy."}
-{"who":"andy","say":"Drew.  I'm Drew now."}
-{"who":"pam","say":"Oh.  Drew.  Sorry."}
-{"who":"andy","say":["Apology not... accepted.  Because it wasn't even necessary in the first place. ",{"act":"laughs"}]}
+{"who":"andy","say":"Drew. I'm Drew now."}
+{"who":"pam","say":"Oh. Drew. Sorry."}
+{"who":"andy","say":["Apology not... accepted. Because it wasn't even necessary in the first place. ",{"act":"laughs"}]}
 {"scene":2}
-{"who":"andy","say":["Several weeks ago, Andy Bernard had an incident. ",{"act":"cut to shot of Andy punching a hole in the wall"}," But after five weeks in Anger Management, I'm back.  And I've got a new attitude.  And a new name.  And... a bunch of new techniques for dealing with the grumpies."]}
+{"who":"andy","mode":"talking-head","say":["Several weeks ago, Andy Bernard had an incident. ",{"act":"cut to shot of Andy punching a hole in the wall"}," But after five weeks in Anger Management, I'm back. And I've got a new attitude. And a new name. And... a bunch of new techniques for dealing with the grumpies."]}
 {"scene":3}
 {"who":"andy","say":"Mornin' Jim."}
-{"who":"jim","say":"Hey, Andy.  How are you, man?"}
-{"who":"andy","say":"Good.  Drew."}
+{"who":"jim","say":"Hey, Andy. How are you, man?"}
+{"who":"andy","say":"Good. Drew."}
 {"who":"jim","say":"What's that?"}
 {"who":"andy","say":"Dr-- You can call me Drew."}
 {"who":"jim","say":"No, I'm not gonna call you that."}
-{"who":"andy","say":"Cool.  I can't control what you do.  I can only control what I do."}
+{"who":"andy","say":"Cool. I can't control what you do. I can only control what I do."}
 {"who":"jim","say":"Andy."}
-{"who":"andy","say":["Drew. ",{"act":"walks to Dwight"}," Dwight.  How's it goin' man?"]}
+{"who":"andy","say":["Drew. ",{"act":"walks to Dwight"}," Dwight. How's it goin' man?"]}
 {"scene":4}
-{"who":"dwight","say":"Yes, I have decided to shun Andy Bernard for the next three years.  Which I'm looking forward to.  It's an Amish technique.  It's like slapping someone with silence.  I was shunned from the age of four until my sixth birthday... for not saving the excess oil from a can of tuna."}
+{"who":"dwight","mode":"talking-head","say":"Yes, I have decided to shun Andy Bernard for the next three years. Which I'm looking forward to. It's an Amish technique. It's like slapping someone with silence. I was shunned from the age of four until my sixth birthday... for not saving the excess oil from a can of tuna."}
 {"scene":5}
 {"who":"dwight","say":"Jim, could you please inform Andy Bernard that he is being shunned."}
 {"who":"jim","say":"Andy, Dwight says welcome back, and he could use a hug."}
 {"who":"dwight","say":"Ok, tell him that's not true."}
 {"who":"jim","say":"Dwight says that he actually doesn't know one single fact about bear attacks."}
 {"who":"andy","say":"You guys..."}
-{"who":"dwight","say":"Ok, no.  Jim, tell him that bears can climb faster than they can run.  Jim!  Tell him!"}
-{"who":"jim","manner":"half-heartedly","say":"Andy!  Nah, that's too far."}
+{"who":"dwight","say":"Ok, no. Jim, tell him that bears can climb faster than they can run. Jim! Tell him!"}
+{"who":"jim","manner":"half-heartedly","say":"Andy! Nah, that's too far."}
 {"who":"dwight","say":"Damn you."}
 {"scene":6}
-{"who":"michael","say":"Today is Safety Training Day.  Toby is leading ours upstairs.  Yeauck.  But, I am giving everyone a little bit of a treat.  We are going to listen in on Darryl's presentation to the warehouse.  And if I know Darryl, it gonna be zoppity."}
+{"who":"michael","mode":"talking-head","say":"Today is Safety Training Day. Toby is leading ours upstairs. Yeauck. But, I am giving everyone a little bit of a treat. We are going to listen in on Darryl's presentation to the warehouse. And if I know Darryl, it gonna be zoppity."}
 {"scene":7}
-{"who":"darryl","say":["Now, this is the forklift.  You need-- ",{"act":"Michael rattles it"}," You need a license to operate this machine.  That means the upstairs office workers can't drive it. ... Quiz!  Mike."]}
+{"who":"darryl","say":["Now, this is the forklift. You need-- ",{"act":"Michael rattles it"}," You need a license to operate this machine. That means the upstairs office workers can't drive it. ... Quiz! Mike."]}
 {"who":"michael","say":"Hmm."}
 {"who":"darryl","say":"Should you drive the forklift?"}
 {"who":"michael","say":"I can, and I have."}
-{"who":"darryl","say":"No! No no no no no!  I said should you.  You should not drive it.  You should not drive the forklift, you understand?"}
+{"who":"darryl","say":"No! No no no no no! I said should you. You should not drive it. You should not drive the forklift, you understand?"}
 {"who":"lonny","say":"You're not allowed to drive the forklift."}
 {"who":"darryl","say":"It's not safe, you don't have a license."}
-{"who":"michael","say":["Guys, I'm not the only one who's driven the forklift.  ",{"act":"points"}," Pudge has driven the forklift."]}
+{"who":"michael","say":["Guys, I'm not the only one who's driven the forklift. ",{"act":"points"}," Pudge has driven the forklift."]}
 {"who":"madge","say":"Madge."}
 {"who":"michael","say":"I thought your name was Pudge?"}
 {"who":"madge","say":"No, it's always been Madge."}
-{"who":"michael","say":"Okay.  Um, her."}
-{"who":"darryl","say":"Her.  Yes, \"her\" is qualified to work a dangerous machine.  You are not.  Okay?"}
+{"who":"michael","say":"Okay. Um, her."}
+{"who":"darryl","say":"Her. Yes, \"her\" is qualified to work a dangerous machine. You are not. Okay?"}
 {"who":"michael","say":"Ah, fine."}
 {"who":"darryl","say":"Do you understand that?"}
 {"who":"michael","say":"Yeeesh."}
 {"scene":8}
-{"who":"darryl","say":"We do safety training every year, or after an accident. ... We've never made it a full year.  This particular time, I was reaching for a supply box on the top shelf, when one office worker, who shall remain nameless, kicked the ladder out from under me and yelled..."}
+{"who":"darryl","mode":"talking-head","say":"We do safety training every year, or after an accident. ... We've never made it a full year. This particular time, I was reaching for a supply box on the top shelf, when one office worker, who shall remain nameless, kicked the ladder out from under me and yelled..."}
 {"scene":9}
-{"who":"michael","say":[{"act":"barely keeping his composure"}," \"Hey Darryl, how's it hangin'?!\" ",{"act":"laughs"}]}
+{"who":"michael","mode":"talking-head","say":[{"act":"barely keeping his composure"}," \"Hey Darryl, how's it hangin'?!\" ",{"act":"laughs"}]}
 {"scene":10}
-{"who":"darryl","say":"And I fell and busted my ankle.  I'm legitimately scared for my workers."}
+{"who":"darryl","mode":"talking-head","say":"And I fell and busted my ankle. I'm legitimately scared for my workers."}
 {"scene":11}
-{"who":"darryl","say":"The baler can flatten a car engine.  It can cut off your arm and crush your entire body without skipping a beat."}
+{"who":"darryl","say":"The baler can flatten a car engine. It can cut off your arm and crush your entire body without skipping a beat."}
 {"who":"dwight","say":"Yeah!"}
 {"who":"andy","say":"It's on!"}
 {"who":"darryl","say":"How many people a year do you think get their arms cut off in a baler?"}
-{"who":"michael","say":"Bail'er?  I hardly know her."}
-{"who":"lonny","say":"Dammit, Michael.  Pay attention, man."}
-{"who":"darryl","say":"Anybody wanna take a guess?  Anybody?"}
+{"who":"michael","say":"Bail'er? I hardly know her."}
+{"who":"lonny","say":"Dammit, Michael. Pay attention, man."}
+{"who":"darryl","say":"Anybody wanna take a guess? Anybody?"}
 {"who":"kevin","say":"Five bucks says it's over 50."}
 {"who":"jim","say":"You really wanna bet?"}
 {"who":"darryl","say":"Anybody?"}
 {"who":"kevin","say":"Ever since March Madness ended, I am so bored."}
 {"who":"guy","say":"How many?"}
 {"who":"jim","say":"Ok, you're on."}
-{"who":"darryl","say":"Ten people, Michael. Ten people.  Would you like to be one of them?"}
+{"who":"darryl","say":"Ten people, Michael. Ten people. Would you like to be one of them?"}
 {"who":"kevin","say":[{"act":"mouths"}," Damn..."]}
-{"who":"darryl","manner":"in background","say":"You have to be alert, and calm. And always careful..."}
-{"who":"jim","say":"No, don't worry about it.  We'll just got double or nothin'."}
+{"who":"darryl","manner":"in the background","say":"You have to be alert, and calm. And always careful..."}
+{"who":"jim","say":"No, don't worry about it. We'll just got double or nothin'."}
 {"who":"kevin","say":"On what?"}
 {"who":"jim","say":"I don't know, we'll figure somethin' out."}
 {"who":"kevin","say":"Nice."}
 {"who":"oscar","say":"What are you guys talkin' about?"}
 {"who":"darryl","say":"These are very dangerous machines down here, and the upstairs workers, Michael, should not go anywhere near them."}
-{"who":"michael","say":"Yes, yes.  But it wouldn't be the worst thing in the world... if somebody..."}
-{"who":"darryl","say":"It would be the worst thing in the world!  It would!  Very much so."}
+{"who":"michael","say":"Yes, yes. But it wouldn't be the worst thing in the world... if somebody..."}
+{"who":"darryl","say":"It would be the worst thing in the world! It would! Very much so."}
 {"who":"lonny","say":"What the hell is wrong with this man?"}
 {"who":"michael","say":"It's a big red trash compactor!"}
 {"who":"lonny","say":"What are you--"}
-{"who":"darryl","say":"It's not a trash compactor!  It's a baler!"}
+{"who":"darryl","say":"It's not a trash compactor! It's a baler!"}
 {"who":"lonny","say":"Don't disrespect the baler!"}
-{"who":"michael","say":"Okay, okay!  I got it.  I got it.  ...  Only on the rarest of occasions..."}
+{"who":"michael","say":"Okay, okay! I got it. I got it. ... Only on the rarest of occasions..."}
 {"who":"darryl","say":"No do not touch it!"}
 {"who":"michael","say":"...would I go near--"}
 {"who":"darryl","say":"There is no occasion for you to go near this stuff, okay?"}
 {"scene":12}
-{"who":"michael","say":"Toby now has the floor...  and he is going to try not to screw this up, like everything else in his life.  Let me rephrase that.  I believe that you can do safety training and make it sound just as good as Darryl.  Here we go!"}
-{"who":"toby","say":"Ok, um, one thing that you're gonna want to look out for is carpal tunnel syndrome.  It's recommended that you take a ten minute break from typing every hour.  For your circulation, you're gonna want to get up out of your chairs and uh, and move around about ten minutes every hour."}
-{"who":"michael","say":"Yes, good.  Fine.  Like stretching and..."}
-{"who":"toby","say":"Um, yeah.  You're computer screen can be a big strain on your eyes, so uh, it's also recommended that you step away for about... about ten minutes every hour."}
-{"who":"michael","say":"Wow, that is... that time really adds up.  That's like... a half an hour, every hour?"}
+{"who":"michael","say":"Toby now has the floor... and he is going to try not to screw this up, like everything else in his life. Let me rephrase that. I believe that you can do safety training and make it sound just as good as Darryl. Here we go!"}
+{"who":"toby","say":"Ok, um, one thing that you're gonna want to look out for is carpal tunnel syndrome. It's recommended that you take a ten minute break from typing every hour. For your circulation, you're gonna want to get up out of your chairs and uh, and move around about ten minutes every hour."}
+{"who":"michael","say":"Yes, good. Fine. Like stretching and..."}
+{"who":"toby","say":"Um, yeah. You're computer screen can be a big strain on your eyes, so uh, it's also recommended that you step away for about... about ten minutes every hour."}
+{"who":"michael","say":"Wow, that is... that time really adds up. That's like... a half an hour, every hour?"}
 {"who":"darryl","say":"Take them at the same time."}
-{"who":"michael","say":"Ok, you know what?  You're making it sound kind of lame. So, skip ahead to the really dangerous stuff.  Like sometimes computers can explode, can they not?"}
-{"who":"toby","say":"No, no.  Um, you always want to keep a sweater or cardigan of some sort, in case it gets drafty."}
+{"who":"michael","say":"Ok, you know what? You're making it sound kind of lame. So, skip ahead to the really dangerous stuff. Like sometimes computers can explode, can they not?"}
+{"who":"toby","say":"No, no. Um, you always want to keep a sweater or cardigan of some sort, in case it gets drafty."}
 {"who":"ryan","say":"What about a long sleeve T?"}
 {"who":"toby","say":"Well, that'll work."}
-{"who":"kevin","say":"Long johns?  A shaw?"}
+{"who":"kevin","say":"Long johns? A shaw?"}
 {"who":"toby","say":"You know, anything that warms you."}
-{"who":"michael","say":["Ok, you know what?  I think that everybody is going to vomit due to boredom.  ",{"act":"to warehouse guys"},"  Sorry, he is very lame.  ",{"act":"takes book from Toby"}," Um, let's see.  \"Seasonal affective disorder!  A depression that includes weight gain, fatigue, irritability, brought on by the low light of winter.\""]}
+{"who":"michael","say":["Ok, you know what? I think that everybody is going to vomit due to boredom. ",{"act":"to warehouse guys"}," Sorry, he is very lame. ",{"act":"takes book from Toby"}," Um, let's see. \"Seasonal affective disorder! A depression that includes weight gain, fatigue, irritability, brought on by the low light of winter.\""]}
 {"who":"darryl","say":"Thank God we only had a baler to deal with."}
 {"who":"lonny","say":"Yeah, that dim light is a bitch, ain't it?"}
-{"who":"michael","say":"Ok guys, you know what?  I didn't-- I didn't interrupt when you were having your presentation."}
+{"who":"michael","say":"Ok guys, you know what? I didn't-- I didn't interrupt when you were having your presentation."}
 {"who":"darryl","say":"Actually, you did."}
-{"who":"michael","say":"Yes.  Okay, let's do another one.  This is a good one.  \"A particular concern for office workers is a sedimentary life style, which can contribute--\""}
+{"who":"michael","say":"Yes. Okay, let's do another one. This is a good one. \"A particular concern for office workers is a sedimentary life style, which can contribute--\""}
 {"who":"toby","say":"Sedentary."}
-{"who":"michael","say":"Yes.  \"Which can contribute to heart disease.\"  Heart disease kills more people that balers."}
+{"who":"michael","say":"Yes. \"Which can contribute to heart disease.\" Heart disease kills more people that balers."}
 {"who":"lonny","say":"That's called having a fat butt, Michael."}
 {"who":"michael","say":"Mmmm, no, no, it's... sedentary..."}
-{"who":"lonny","say":"Yeah, yeah.  That's, that's fat butt disease.  That's what you suffer from?"}
+{"who":"lonny","say":"Yeah, yeah. That's, that's fat butt disease. That's what you suffer from?"}
 {"who":"michael","say":"No."}
 {"who":"lonny","say":"Fat butt disease, Michael?"}
 {"who":"kelly","say":"Excuse me, sea monster, you weigh like a thousand pounds."}
-{"who":"lonny","say":"Yeah?  I bet you'd like to swim with this sea monster, wouldn't you?"}
+{"who":"lonny","say":"Yeah? I bet you'd like to swim with this sea monster, wouldn't you?"}
 {"who":"kelly","say":"Ryan?"}
 {"who":"lonny","say":"Dude, tell your girl to shut up."}
 {"who":"kelly","say":"What?!"}
-{"who":"ryan","say":"Kelly, you insulted the gentleman.  Please apologize."}
+{"who":"ryan","say":"Kelly, you insulted the gentleman. Please apologize."}
 {"who":"kelly","say":"Are you kidding me?"}
 {"who":"darryl","say":"Alright, we outta here."}
-{"who":"michael","say":"Darryl, I did not walk out in the middle of yours.  So, I--"}
+{"who":"michael","say":"Darryl, I did not walk out in the middle of yours. So, I--"}
 {"who":"lonny","say":"Yeah, but ours was real, Michael."}
-{"who":"darryl","say":"That's what I've been trying to tell you, Mike.  It's serious down there.  We do dangerous stuff, man.  This is shenanigans, foolishness, Nerf-ball.  You live a sweet, little, Nerf-y life.  Sittin' on your biscuit.  Never havin' to risk it."}
-{"who":"michael","say":"Okay.  ... What, Nerf isn't cool anymore?"}
+{"who":"darryl","say":"That's what I've been trying to tell you, Mike. It's serious down there. We do dangerous stuff, man. This is shenanigans, foolishness, Nerf-ball. You live a sweet, little, Nerf-y life. Sittin' on your biscuit. Never havin' to risk it."}
+{"who":"michael","say":"Okay. ... What, Nerf isn't cool anymore?"}
 {"scene":13}
-{"who":"michael","say":"Darryl thinks he is such a man because he works in a warehouse.  I worked in a warehouse.  Men's Warehouse.  I was a greeter.  I'd like to see Darryl greet people.  Probably make 'em feel like wimps.  Not me, I...  \"Hello, I'm Michael.  Welcome to Men's Warehouse.  We have a special on khaki pants today.\" ... This is one example."}
+{"who":"michael","mode":"talking-head","say":"Darryl thinks he is such a man because he works in a warehouse. I worked in a warehouse. Men's Warehouse. I was a greeter. I'd like to see Darryl greet people. Probably make 'em feel like wimps. Not me, I... \"Hello, I'm Michael. Welcome to Men's Warehouse. We have a special on khaki pants today.\" ... This is one example."}
 {"scene":14}
 {"who":"kevin","say":[{"act":"Pam is holding a jar of jellybeans"}," Ten."]}
-{"who":"oscar","say":"Really, ten?  That's your guess?  You're a professional accountant."}
+{"who":"oscar","say":"Really, ten? That's your guess? You're a professional accountant."}
 {"who":"jim","say":"There's like ten green ones."}
 {"who":"oscar","say":"Forty-two."}
 {"who":"jim","say":"I'm gonna say fifty."}
@@ -140,54 +140,54 @@
 {"who":"karen","say":"Thank you."}
 {"who":"kevin","say":"Oh, geeze."}
 {"scene":15}
-{"who":"pam","say":"I don't know how the whole betting thing started, but it's fun."}
+{"who":"pam","mode":"talking-head","say":"I don't know how the whole betting thing started, but it's fun."}
 {"scene":16}
 {"who":"pam","say":"Ten..."}
 {"who":"jim","say":"Kev's out."}
 {"who":"kevin","say":"Damn it."}
 {"who":"pam","say":"47, 48, 49! Jim wins!"}
 {"who":"everyone","say":["Oooh! ",{"act":"Jim claps"}]}
-{"who":"kevin","say":"That is not fair.  He has spent hours up here at reception with you.  Hours and hours."}
+{"who":"kevin","say":"That is not fair. He has spent hours up here at reception with you. Hours and hours."}
 {"who":"jim","say":"Okay, okay."}
-{"who":"kevin","say":"No, constantly.  Like, for years."}
+{"who":"kevin","say":"No, constantly. Like, for years."}
 {"who":"jim","say":"Okay."}
 {"scene":17}
 {"who":"michael","say":"Pam, depression is as scary as a baler, right?"}
 {"who":"pam","say":"I don't understand the question."}
-{"who":"michael","say":"Working in an office can lead to depression.  Which can lead to suicide.  I mean this is really serious stuff."}
+{"who":"michael","say":"Working in an office can lead to depression. Which can lead to suicide. I mean this is really serious stuff."}
 {"who":"pam","say":"Yeah..."}
-{"who":"michael","say":"I-- I--  Nobody commits suicide because they work with a baler, and yet those guys are makin' fun of me, calling me a Nerf, that..."}
-{"who":"pam","say":"It's really hard to demonstrate depression.  Their safety training had visuals."}
-{"who":"michael","say":"Yeah... you are... ah, so right.  They had visual aids.  And all we had were the facts.  You don't go to the science museum and get handed a pamphlet on electricity.  You go to the science museum and you put your hand on a metal ball, your hair sticks up straight... and you know science."}
+{"who":"michael","say":"I-- I-- Nobody commits suicide because they work with a baler, and yet those guys are makin' fun of me, calling me a Nerf, that..."}
+{"who":"pam","say":"It's really hard to demonstrate depression. Their safety training had visuals."}
+{"who":"michael","say":"Yeah... you are... ah, so right. They had visual aids. And all we had were the facts. You don't go to the science museum and get handed a pamphlet on electricity. You go to the science museum and you put your hand on a metal ball, your hair sticks up straight... and you know science."}
 {"who":"pam","say":"So, you're okay?"}
 {"who":"michael","say":"Indubitably."}
 {"scene":18}
-{"who":"michael","say":"They use props.  They use visual aids, and they just made us look like dopes."}
-{"who":"dwight","say":"Idiots!  God, what are we gonna do!?"}
-{"who":"michael","say":"I don't know, I don't know.  Because you know what our killer is?  Depression--"}
+{"who":"michael","say":"They use props. They use visual aids, and they just made us look like dopes."}
+{"who":"dwight","say":"Idiots! God, what are we gonna do!?"}
+{"who":"michael","say":"I don't know, I don't know. Because you know what our killer is? Depression--"}
 {"who":"dwight","say":"Wolves."}
 {"who":"michael","say":"Nn-- Depression."}
 {"scene":19}
 {"who":"dwight","say":"Visual aids."}
 {"who":"michael","say":"Yes."}
-{"who":"dwight","say":"A quilt.  Depression quilt?"}
-{"who":"michael","say":"No time to sew a quilt.  ... I got it.  Give me the number for the Giant Big Box Toy Store."}
+{"who":"dwight","say":"A quilt. Depression quilt?"}
+{"who":"michael","say":"No time to sew a quilt. ... I got it. Give me the number for the Giant Big Box Toy Store."}
 {"scene":20}
-{"who":"michael","say":"You may be asking yourself, \"What am I doing on a trampoline?\"  Well, I thought I'd bounce here for a while, relieve some stress, and then move on with my day.  Not!  Here's the plan.  Dwight, is going to gather all of the office workers and all of the warehouse guys, we're going to have another safety seminar.  Only this time, where's Michael?  Oh my God!  He is on the roof!  Now I have got their attention.  I... tell them, about the cold hard facts of depression.  And then I say, \"Hey!  You ever seen a suicide?\"  And I jump.  And they freak out.  And they get to see... the dangers of depression with their own eyes.  Nice side note:"}
+{"who":"michael","mode":"talking-head","say":["You may be asking yourself, \"What am I doing on a trampoline?\" Well, I thought I'd bounce here for a while, relieve some stress, and then move on with my day. Not! Here's the plan. Dwight, is going to gather all of the office workers and all of the warehouse guys, we're going to have another safety seminar. Only this time, where's Michael? Oh my God! He is on the roof! Now I have got their attention. I... tell them, about the cold hard facts of depression. And then I say, \"Hey! You ever seen a suicide?\" And I jump. And they freak out. And they get to see... the dangers of depression with their own eyes. Nice side note: They might think \"Hey, I should have been nicer to Michael.\" But that's... not why I'm doing this... Then, I land on the trampoline, take a couple extra bounces for fun. I climb off, walk around the corner... Ta-freakin'-da! ",{"act":"Dwight nods"}]}
 {"scene":21}
-{"who":"kelly","say":["So then the next movie moves to the top of the queue.  So number five becomes number four, number six becomes number five, ",{"act":"Ryan checks his watch"},"number three becomes number two, etc, etc.  And let's just say that I just sent back Love Actually, which was awesome.  ",{"act":"Karen lays money down on the desk next to Ryan"}," And they sent me Uptown Girls, which is also awesome.  But guess what, now I want to see love actually again, ",{"act":"Phyllis throws her money down"}," but it's at the bottom of the que!  Oh no, what do I do!? ",{"act":"Creed throws his money down"}," What I do, is this.  I go online, I go click, click, click.  And I change the order of the que, so that I can see Love Actually ",{"act":"Pam throws her money down"}," as soon as I want to.  It's so easy, Ryan.  Do you really not know how Netflix works? ",{"act":"Jim throws his money down"}]}
+{"who":"kelly","say":["So then the next movie moves to the top of the queue. So number five becomes number four, number six becomes number five, ",{"act":"Ryan checks his watch"},"number three becomes number two, etc, etc. And let's just say that I just sent back Love Actually, which was awesome. ",{"act":"Karen lays money down on the desk next to Ryan"}," And they sent me Uptown Girls, which is also awesome. But guess what, now I want to see love actually again, ",{"act":"Phyllis throws her money down"}," but it's at the bottom of the que! Oh no, what do I do!? ",{"act":"Creed throws his money down"}," What I do, is this. I go online, I go click, click, click. And I change the order of the que, so that I can see Love Actually ",{"act":"Pam throws her money down"}," as soon as I want to. It's so easy, Ryan. Do you really not know how Netflix works? ",{"act":"Jim throws his money down"}]}
 {"who":"ryan","say":["I guess I forgot. ",{"act":"kisses Kelly, gathers up all the money"}]}
 {"who":"kelly","say":"You're such a ditz."}
-{"who":"kevin","say":"Ryan, well done.  Two minutes, forty-two seconds.  Additionally, Pam, you win ten because she said \"awesome\" 12 times, and Jim, you win five because she mentioned six romantic comedies."}
+{"who":"kevin","say":"Ryan, well done. Two minutes, forty-two seconds. Additionally, Pam, you win ten because she said \"awesome\" 12 times, and Jim, you win five because she mentioned six romantic comedies."}
 {"scene":22}
-{"who":"dwight","say":[{"act":"on the roof"}," Okay, let's do this thing!  I'll go summon the troops!"]}
-{"who":"michael","say":"Maybe we should test it first.  Letterman-style.  Throw a TV over, or..."}
+{"who":"dwight","say":[{"act":"on the roof"}," Okay, let's do this thing! I'll go summon the troops!"]}
+{"who":"michael","say":"Maybe we should test it first. Letterman-style. Throw a TV over, or..."}
 {"who":"dwight","say":"We measured it once..."}
 {"who":"michael","say":"Go buy some watermelons."}
 {"who":"dwight","say":"Seedless?"}
 {"who":"michael","say":"Just..."}
 {"scene":23}
-{"who":"toby","say":[{"act":"Creed takes a bite of an apple"}," Creed is eating an apple.  I found a potato."]}
+{"who":"toby","say":[{"act":"Creed takes a bite of an apple"}," Creed is eating an apple. I found a potato."]}
 {"who":"pam","say":"Hey Creed."}
 {"who":"creed","say":"Hey!"}
 {"who":"pam","say":"Hey."}
@@ -196,14 +196,14 @@
 {"who":"kevin","say":["Here you go. ",{"act":"hands money"}]}
 {"who":"toby","say":"Nice."}
 {"scene":24}
-{"who":"karen","say":"I don't know this place as well as I thought I did.  I'm getting cleaned out."}
+{"who":"karen","mode":"talking-head","say":"I don't know this place as well as I thought I did. I'm getting cleaned out."}
 {"scene":25}
 {"who":"dwight","say":"Ready?"}
-{"who":"michael","say":"Let's do it!  Drop that sucker."}
+{"who":"michael","say":"Let's do it! Drop that sucker."}
 {"who":"dwight","say":[{"act":"drops watermelon, watermelon bounces off trampoline, onto a car, bursts, car alarm sounds"}]}
-{"who":"michael","say":"BINGO!  WHOA WHOA WHOA!  Oh... crap.  Deactivate the car alarm.  Clean up the mess."}
+{"who":"michael","say":"BINGO! WHOA WHOA WHOA! Oh... crap. Deactivate the car alarm. Clean up the mess."}
 {"who":"dwight","say":"Okay."}
-{"who":"michael","say":"Find out whose car that is.  If it's Stanley's, call the offices of James P. Albini, see if he handles hate crimes."}
+{"who":"michael","say":"Find out whose car that is. If it's Stanley's, call the offices of James P. Albini, see if he handles hate crimes."}
 {"who":"dwight","say":"Got it."}
 {"who":"michael","say":"Also, take apart the trampoline, stick it in the baler."}
 {"who":"dwight","say":"We're not allowed to use the baler."}
@@ -212,55 +212,55 @@
 {"scene":26}
 {"who":"dwight","say":"I'm temporarily lifting the shun."}
 {"who":"andy","say":"Thank you."}
-{"who":"dwight","say":"It means nothing.  I need you to do something for me."}
+{"who":"dwight","say":"It means nothing. I need you to do something for me."}
 {"who":"andy","say":"Anything."}
-{"who":"dwight","say":"Okay, calm down.  I need you to acquire an inflatable house, and/or castle."}
+{"who":"dwight","say":"Okay, calm down. I need you to acquire an inflatable house, and/or castle."}
 {"who":"andy","say":"You mean a moon bounce."}
-{"who":"dwight","say":"What do you think?  You've got an hour."}
+{"who":"dwight","say":"What do you think? You've got an hour."}
 {"who":"andy","say":"I'm gonna need... I'm gonna need petty cash."}
 {"who":"dwight","say":"Shunning resumed."}
 {"who":"andy","say":"Do you, do you want a drawbridge?"}
-{"who":"dwight","say":"Un-shun.  Yeah that sounds good.  Re-shun."}
+{"who":"dwight","say":"Un-shun. Yeah that sounds good. Re-shun."}
 {"scene":27}
-{"who":"dwight","say":"Oh yeah, this is much better.  Safer.  Excellent decision."}
+{"who":"dwight","say":"Oh yeah, this is much better. Safer. Excellent decision."}
 {"who":"michael","say":"Yes, thank you for seeing that."}
-{"who":"dwight","say":"When you land, try and land like an eight year-old.  These bouncy castles are not designed for adults."}
+{"who":"dwight","say":"When you land, try and land like an eight year-old. These bouncy castles are not designed for adults."}
 {"who":"michael","say":"I don't know if I wanna do this."}
-{"who":"dwight","say":"Do you wanna do another test?  I got plenty of watermelons in my trunk!"}
-{"who":"michael","say":"No.  No more.  The tests are going terrible.  If we keep doing it, we're not gonna want to jump.  This is about doing, not thinking."}
-{"who":"dwight","say":"That's right!  Doing!  Totally doing!  It's rock n' roll!"}
+{"who":"dwight","say":"Do you wanna do another test? I got plenty of watermelons in my trunk!"}
+{"who":"michael","say":"No. No more. The tests are going terrible. If we keep doing it, we're not gonna want to jump. This is about doing, not thinking."}
+{"who":"dwight","say":"That's right! Doing! Totally doing! It's rock n' roll!"}
 {"who":"michael","say":"Rock n' roll!"}
 {"who":"dwight","say":"Yeah!"}
-{"who":"michael","say":"That's right!  I am not thinking."}
+{"who":"michael","say":"That's right! I am not thinking."}
 {"who":"dwight","manner":"imitating the sound and playing an air guitar","say":"Near near near near near!"}
-{"who":"michael","say":"Yes!  Yeah!"}
-{"who":"dwight","manner":"singing","say":"Michael is awesome!  Jumpin' off the roof!"}
+{"who":"michael","say":"Yes! Yeah!"}
+{"who":"dwight","manner":"singing","say":"Michael is awesome! Jumpin' off the roof!"}
 {"who":"michael","say":"Woo!"}
-{"who":"dwight","manner":"singing","say":"Bouncin' on the bouncy bounce!  Show 'em who's boss!"}
+{"who":"dwight","manner":"singing","say":"Bouncin' on the bouncy bounce! Show 'em who's boss!"}
 {"who":"michael","say":"Woo!"}
 {"who":"dwight","manner":"singing","say":"Rip a hole in the suuuuuuun!"}
-{"who":"michael","say":["I am ready to do this!  I am ready to make a point! ",{"act":"Dwight continues air guitar"}]}
+{"who":"michael","say":["I am ready to do this! I am ready to make a point! ",{"act":"Dwight continues air guitar"}]}
 {"scene":28}
-{"who":"dwight","say":[{"act":"out of breath"}," Guys!  Listen up!  Michael is up on the roof, and acting strange!"]}
-{"who":"andy","say":"Whoa!  What's the situation?"}
-{"who":"dwight","say":[{"act":"hesitates"}," Un-shun.  I think he's suffering from depression. Re-shun."]}
+{"who":"dwight","say":[{"act":"out of breath"}," Guys! Listen up! Michael is up on the roof, and acting strange!"]}
+{"who":"andy","say":"Whoa! What's the situation?"}
+{"who":"dwight","say":[{"act":"hesitates"}," Un-shun. I think he's suffering from depression. Re-shun."]}
 {"who":"andy","say":"Ok, when's the shunning thing gonna end?"}
-{"who":"dwight","say":"Un-shun.  Never.  Re-shun.  I think he wants you all to come out to the parking lot and watch him die!"}
+{"who":"dwight","say":"Un-shun. Never. Re-shun. I think he wants you all to come out to the parking lot and watch him die!"}
 {"who":"stanley","say":"Is it nice outside?"}
-{"who":"dwight","say":"It's gorgeous.  Let's go!"}
+{"who":"dwight","say":"It's gorgeous. Let's go!"}
 {"who":"stanley","say":"Do I need my jacket?"}
-{"who":"dwight","say":"No really, it's, it's very nice.  Come on!"}
+{"who":"dwight","say":"No really, it's, it's very nice. Come on!"}
 {"who":"ryan","say":"Will I be too warm in a long sleeve T?"}
-{"who":"dwight","say":"Everybody's gonna be fine in exactly what they're wearing, let's go!  Let's go!"}
+{"who":"dwight","say":"Everybody's gonna be fine in exactly what they're wearing, let's go! Let's go!"}
 {"scene":29}
 {"who":"dwight","say":[{"act":"outside"}," Come on, hurry up you guys!"]}
-{"who":"michael","say":[{"act":"on the roof"}," My life!  Oh, my life..."]}
+{"who":"michael","say":[{"act":"on the roof"}," My life! Oh, my life..."]}
 {"who":"dwight","say":[{"act":"on megaphone"}," Michael, what's wrong?!"]}
-{"who":"michael","say":"Everything's wrong.  The stress of my modern office, has caused me to go into a depression."}
-{"who":"dwight","say":"Depression?  Isn't that just a fancy word for feeling bummed out?"}
-{"who":"michael","say":"Dwight, you ignorant slut.  Depression is a very serious illness.  Over 32 thousand people commit suicide every year!  According to a 2004 study!"}
+{"who":"michael","say":"Everything's wrong. The stress of my modern office, has caused me to go into a depression."}
+{"who":"dwight","say":"Depression? Isn't that just a fancy word for feeling bummed out?"}
+{"who":"michael","say":"Dwight, you ignorant slut. Depression is a very serious illness. Over 32 thousand people commit suicide every year! According to a 2004 study!"}
 {"who":"dwight","say":"Is that the last year the data was available?"}
-{"who":"michael","say":"Yes!  My head is in such pain!  And turmoil!"}
+{"who":"michael","say":"Yes! My head is in such pain! And turmoil!"}
 {"who":"dwight","say":"Don't do anything rash!"}
 {"who":"michael","say":"Wait, where are the warehouse guys?"}
 {"who":"dwight","say":["I didn't... ",{"act":"Dwight runs up to the side of the building"}," I didn't think you needed them for this part."]}
@@ -276,66 +276,66 @@
 {"who":"jim","say":"I'd say like... 10,000 to 1?"}
 {"who":"kevin","say":"Okay, I'd like ten bucks on those odds."}
 {"scene":32}
-{"who":"kevin","say":"If someone gives you 10,000 to 1 on anything, you take it.  If John Mellencamp ever wins an Oscar, I am going to be a very rich dude."}
+{"who":"kevin","mode":"talking-head","say":"If someone gives you 10,000 to 1 on anything, you take it. If John Mellencamp ever wins an Oscar, I am going to be a very rich dude."}
 {"scene":33}
 {"who":"dwight","say":"Michael's up on the roof and he's acting strange!"}
 {"who":"michael","say":"Oooooh, my life!"}
-{"who":"dwight","say":"Michael!  What's wrong?"}
-{"who":"michael","say":"Everything is wrong, Dwight.  The stress of my modern office, has made me depressed."}
-{"who":"dwight","say":"Depressed?  Isn't that just a fancy word for feeling bummed out?"}
+{"who":"dwight","say":"Michael! What's wrong?"}
+{"who":"michael","say":"Everything is wrong, Dwight. The stress of my modern office, has made me depressed."}
+{"who":"dwight","say":"Depressed? Isn't that just a fancy word for feeling bummed out?"}
 {"who":"michael","say":"Dwight, you ignorant slut."}
 {"scene":34}
-{"who":"jim","say":"Well, you know, the first performance was a little off.  But I really think they hit their stride, in the second show.  Um, might even bring my parents tomorrow, to the matinee."}
+{"who":"jim","mode":"talking-head","say":"Well, you know, the first performance was a little off. But I really think they hit their stride, in the second show. Um, might even bring my parents tomorrow, to the matinee."}
 {"who":"michael","say":"And that is why, I am going to jump off this roof!"}
-{"who":"jim","say":"Oh, excuse me.  It's my... favorite part."}
+{"who":"jim","mode":"talking-head","say":"Oh, excuse me. It's my... favorite part."}
 {"scene":35}
 {"who":"angela","say":"This is just offensive."}
 {"who":"ryan","say":"At least we're outside."}
 {"scene":36}
 {"who":"creed","say":[{"act":"zipping up his pants"}," Hey, check it out, there's a... there's a castle over there."]}
 {"who":"jim","say":"Oh my God, there is a castle."}
-{"who":"dwight","say":"No, there's nothing to see over there, people!  There's nothing to see.  ...They found the castle, Michael."}
+{"who":"dwight","say":"No, there's nothing to see over there, people! There's nothing to see. ...They found the castle, Michael."}
 {"who":"michael","say":"Damn it."}
 {"scene":37}
-{"who":"pam","say":"Oh... God.  Oh my God, he's gonna jump."}
-{"who":"jim","say":"Oh.  He's going to kill himself, pretending to kill himself."}
+{"who":"pam","say":"Oh... God. Oh my God, he's gonna jump."}
+{"who":"jim","say":"Oh. He's going to kill himself, pretending to kill himself."}
 {"who":"pam","say":"Yeah..."}
 {"scene":38}
-{"who":"jim","say":"Hey uh, Michael.  Don't jump on the bouncy castle.  You can't do that, because you're going to get horribly, horribly injured."}
-{"who":"pam","say":"Hey Michael!  I have a present for you, but you have to come down and get it."}
+{"who":"jim","say":"Hey uh, Michael. Don't jump on the bouncy castle. You can't do that, because you're going to get horribly, horribly injured."}
+{"who":"pam","say":"Hey Michael! I have a present for you, but you have to come down and get it."}
 {"who":"michael","say":"What is it?"}
 {"who":"pam","say":"Come down and... open it and you'll see."}
 {"who":"michael","say":"Dwight, find out what the present is."}
-{"who":"dwight","say":"Okay, uh... I don't see anything.  She might be bluffing."}
+{"who":"dwight","say":"Okay, uh... I don't see anything. She might be bluffing."}
 {"who":"jim","say":"Dwight..."}
 {"who":"pam","say":"Dwight, what are you--"}
 {"who":"dwight","say":"Oh... It's uh, a Repliee Q1 Expo female robot, they're only available in Japan."}
-{"who":"michael","say":"Dwight, you are such a liar.  Pam, really, what is it?"}
-{"who":"darryl","say":"Mike, this is the opposite of safety.  You jump, you're gonna serious hurt yourself."}
+{"who":"michael","say":"Dwight, you are such a liar. Pam, really, what is it?"}
+{"who":"darryl","say":"Mike, this is the opposite of safety. You jump, you're gonna serious hurt yourself."}
 {"who":"michael","say":"You told me, that I lead a... cushy, wimpy, Nerf life."}
 {"who":"darryl","say":"Yeah, but I never said you had nothing to live for."}
 {"who":"michael","say":"What do I have to live for?"}
-{"who":"darryl","say":"A lot... of things.  Uh, you, uh... What about Jan?  Lovely, lovely, lovely Jan, man.  It's goin' good, right?"}
-{"who":"michael","say":"It's complicated with Jan.  And I don't know where I stand, or what I want.  The sex isn't nearly as good as it used to be."}
-{"who":"darryl","say":"Mike, you're a very brave man.  I mean, it takes courage just to be you.  To get out of bed every single day, knowing full well, you gotta be you."}
+{"who":"darryl","say":"A lot... of things. Uh, you, uh... What about Jan? Lovely, lovely, lovely Jan, man. It's goin' good, right?"}
+{"who":"michael","say":"It's complicated with Jan. And I don't know where I stand, or what I want. The sex isn't nearly as good as it used to be."}
+{"who":"darryl","say":"Mike, you're a very brave man. I mean, it takes courage just to be you. To get out of bed every single day, knowing full well, you gotta be you."}
 {"who":"michael","say":"Do you really mean that?"}
-{"who":"darryl","say":"I couldn't do it. I-- I ain't that strong.  And I ain't that brave."}
+{"who":"darryl","say":"I couldn't do it. I-- I ain't that strong. And I ain't that brave."}
 {"who":"michael","say":"I'm braver than you?"}
-{"who":"darryl","say":"Way braver!  You Braveheart, man."}
-{"who":"michael","say":"I Braveheart.  I am."}
+{"who":"darryl","say":"Way braver! You Braveheart, man."}
+{"who":"michael","say":"I Braveheart. I am."}
 {"who":"darryl","say":"Come down, okay?"}
-{"who":"michael","say":"Okay.  Pam, I'm coming down to get my present."}
+{"who":"michael","say":"Okay. Pam, I'm coming down to get my present."}
 {"scene":39}
-{"who":"michael","say":"An office... is as safe as the people in it.  And sometimes those people can drive you to do crazy things to show the dangers of the office.  That's the danger I found myself in today.  I saved a life.  My own.  Am I a hero?  I really can't say.  But, yes."}
-{"scene":40}
-{"who":"andy","say":"When people think of Andy, they think of hate and anger. When people think of Drew, they think of baked goods."}
+{"who":"michael","mode":"talking-head","say":"An office... is as safe as the people in it. And sometimes those people can drive you to do crazy things to show the dangers of the office. That's the danger I found myself in today. I saved a life. My own. Am I a hero? I really can't say. But, yes."}
+{"scene":40,"deleted":1}
+{"who":"andy","mode":"talking-head","say":"When people think of Andy, they think of hate and anger. When people think of Drew, they think of baked goods."}
 {"who":"kelly","say":"Oh my God, these cookies have no flavor. How is that possible?"}
 {"who":"kevin","say":"They are the worst. Who's this Drew chick?"}
 {"who":"phyllis","say":"Drew isn't a girl... She's Andy."}
 {"who":"andy","say":["Oh no, nobody likes my cookies. I'm so angry, argh I want to hit something. ",{"act":"laughs"}," Totally kidin' guys."]}
-{"scene":41}
-{"who":"andy","say":"Little device I learned to diffuse tension, be the first to make fun of yourself, because if they make fun of you before you do... Then you might lose your mind."}
-{"scene":42}
+{"scene":41,"deleted":1}
+{"who":"andy","mode":"talking-head","say":"Little device I learned to diffuse tension, be the first to make fun of yourself, because if they make fun of you before you do... Then you might lose your mind."}
+{"scene":42,"deleted":1}
 {"who":"kevin","say":[{"act":"pours the last of the coffee into his mug"}]}
 {"who":"andy","say":"Ahhh... Is that the last of it?"}
 {"who":"kevin","say":"I'm sorry."}
@@ -344,15 +344,15 @@
 {"who":"andy","say":["Is it fresh? ",{"act":"winks"}]}
 {"who":"kevin","say":"Are you going to beat me up?"}
 {"who":"andy","say":["Umm... ",{"act":"draws back arm"}," No. ",{"act":"laughs"}]}
-{"scene":43}
-{"who":"andy","say":"People don't need to be afraid of me. I can't achieve anger any more, and I have a new car. Toyota Prius, because Andy didn't care about fuel efficiency, but Drew has seen \"An Inconvenient Truth\". Nearly twice."}
-{"scene":44}
+{"scene":43,"deleted":1}
+{"who":"andy","mode":"talking-head","say":"People don't need to be afraid of me. I can't achieve anger any more, and I have a new car. Toyota Prius, because Andy didn't care about fuel efficiency, but Drew has seen \"An Inconvenient Truth\". Nearly twice."}
+{"scene":44,"deleted":1}
 {"who":"angela","say":[{"act":"walks around Andy's new car keying it"}]}
-{"scene":45}
+{"scene":45,"deleted":2}
 {"who":"michael","say":"OK, come on everybody, go time. Pam let's go."}
 {"who":"pam","say":"I thought I'd stay and answer the phones."}
 {"who":"michael","say":["Don't worry Pam, you will be answering phones for the rest of your life... Your long lovely life. ",{"act":"whispers to camera"}," saved it."]}
-{"scene":46}
+{"scene":46,"deleted":2}
 {"who":"michael","say":"Here we go."}
 {"who":"dwight","say":"Come on."}
 {"who":"michael","say":"Field Trip."}
@@ -363,7 +363,7 @@
 {"who":"dwight","say":"Single... OK."}
 {"who":"michael","say":"I've been told that I'm a tactile learner."}
 {"who":"dwight","say":"Buddy system, everyone buddy up, find a buddy."}
-{"scene":47}
+{"scene":47,"deleted":3}
 {"who":"kelly","say":"You should work out Ryan, you would look so hot."}
 {"who":"ryan","say":"Totally, we should both work out."}
 {"who":"kelly","say":"Screw you."}
@@ -373,7 +373,7 @@
 {"who":"larry","say":"Try."}
 {"who":"darryl","say":"Summing up."}
 {"who":"michael","say":"Sum it up Darryl, sum it up."}
-{"scene":48}
+{"scene":48,"deleted":4}
 {"who":"michael","say":"We got beat today, Dwight."}
 {"who":"dwight","say":[{"act":"sighs"}]}
 {"who":"michael","say":"But it was not a fair fight."}
@@ -384,13 +384,13 @@
 {"who":"dwight","say":"Argh!"}
 {"who":"michael","say":"... because they had a much scarier safety presentation."}
 {"who":"dwight","say":"Ghaaa!"}
-{"scene":49}
-{"who":"michael","say":["You know what's funny? Robin Williams. ",{"act":"sighs"}," When a cat gets stuck in a washing machine. City Slickers. Talking like Borat. You know what's not funny? Safety, or making fun of the person trying to talk about safety. ",{"act":"in Borat voice"}," Not nice. I must show people how dangerous office can be. High five... Now that's funny."]}
-{"scene":50}
-{"who":"michael","say":"How do you make depression sexy? How do you... How do you get people interested in depression? That is the conon... the conun... the conumbery"}
-{"scene":51}
-{"who":"michael","say":["Those warehouse guys, think that we are all flabby, middle management, nerf balls. Well I'm going to show them that we have nerfs of steel. ",{"act":"winks"}]}
-{"scene":52}
+{"scene":49,"deleted":5}
+{"who":"michael","mode":"talking-head","say":["You know what's funny? Robin Williams. ",{"act":"sighs"}," When a cat gets stuck in a washing machine. City Slickers. Talking like Borat. You know what's not funny? Safety, or making fun of the person trying to talk about safety. ",{"act":"in Borat voice"}," Not nice. I must show people how dangerous office can be. High five... Now that's funny."]}
+{"scene":50,"deleted":5}
+{"who":"michael","mode":"talking-head","say":"How do you make depression sexy? How do you... How do you get people interested in depression? That is the conon... the conun... the conumbery"}
+{"scene":51,"deleted":5}
+{"who":"michael","mode":"talking-head","say":["Those warehouse guys, think that we are all flabby, middle management, nerf balls. Well I'm going to show them that we have nerfs of steel. ",{"act":"winks"}]}
+{"scene":52,"deleted":6}
 {"who":"andy","say":[{"act":"Michael, Andy, and Dwight are standing around a trampoline"}," You know guys, I recently learned some pretty cool stuff about the difference between feeling something and... acting on that thing."]}
 {"who":"dwight","say":"Can you tell Andy to focus on the springs? Please."}
 {"who":"michael","say":"Yeah, Drew."}
@@ -398,14 +398,14 @@
 {"who":"michael","say":"You know Drew, why don't you go inside. Dwight come here. Where should we put this?"}
 {"who":"dwight","say":"OK, ahh, turn around, and do a broad jump for me on go. Ready... Go! One Mississ... OK, you went that far on one Mississ. Ippi would take you to here. This trajectory times the propulsion from your quadriceps would be about three Mississippi, maybe three and a quarter. So one Mississ... correct... ippi, two Mississippi, three Mississippi... e. Right here."}
 {"who":"michael","say":"OK, good. Thank you. Wanna take our time, do this right."}
-{"scene":53}
-{"who":"phyllis","say":[{"act":"phone rings"}," Hello?  Hi Bob Vance. ",{"act":"laughs"}]}
+{"scene":53,"deleted":7}
+{"who":"phyllis","say":[{"act":"phone rings"}," Hello? Hi Bob Vance. ",{"act":"laughs"}]}
 {"who":"karen","say":"That's three times in ten minutes."}
 {"who":"stanley","say":"Where's my five dollars?"}
 {"who":"phyllis","say":"You are my little teddy bear. I wantcha."}
-{"scene":54}
-{"who":"stanley","say":"I always knew my co-workers were annoying. I never realized I could profit from it. Go ahead Bob Vance, call Phyllis, all day."}
-{"scene":55}
+{"scene":54,"deleted":7}
+{"who":"stanley","mode":"talking-head","say":"I always knew my co-workers were annoying. I never realized I could profit from it. Go ahead Bob Vance, call Phyllis, all day."}
+{"scene":55,"deleted":8}
 {"who":"andy","say":[{"act":"Michael is up on the roof of the building"}," Michael, go ahead, we're listening."]}
 {"who":"michael","say":"I'm going to wait. I don't want to say this twice, it's too painful and I'm too depressed."}
 {"who":"creed","say":[{"act":"talking through bullhorn"}," Michael, you can not fly, you can not, I've seen this too many times."]}
@@ -434,12 +434,12 @@
 {"who":"pam","say":"Hey!"}
 {"who":"jim","say":["OK. careful, thanks. ",{"act":"takes bullhorn from Andy"}]}
 {"who":"andy","say":"Grab a comet and kiss the moon! Kiss it!"}
-{"scene":56}
-{"who":"kevin","say":"See this is why you always take ten thousand to one. You never know."}
-{"scene":57}
+{"scene":56,"deleted":8}
+{"who":"kevin","mode":"talking-head","say":"See this is why you always take ten thousand to one. You never know."}
+{"scene":57,"deleted":8}
 {"who":"darryl","say":"You own a convertible. Come on man that's, that's hot. Women love that stuff right?"}
 {"who":"dwight","say":"It's only leased, and it's got rust damage, he'll never get his deposit back."}
-{"scene":58}
-{"who":"michael","say":["Coal miners, crab fishermen, Dog the bounty hunter, all dangerous jobs. But also upper middle management. ",{"act":"takes deep breath"}," Wow! I could have fallen off a roof today... And you don't worry about falling off a roof when you work on a crab boat... And there are no roofs in coal mines."]}
-{"scene":59}
+{"scene":58,"deleted":9}
+{"who":"michael","mode":"talking-head","say":["Coal miners, crab fishermen, Dog the bounty hunter, all dangerous jobs. But also upper middle management. ",{"act":"takes deep breath"}," Wow! I could have fallen off a roof today... And you don't worry about falling off a roof when you work on a crab boat... And there are no roofs in coal mines."]}
+{"scene":59,"deleted":10}
 {"who":"andy","say":[{"act":"in parking lot"}," Goodnight Stanley. ",{"act":"sees his car is keyed, just nods his head"}]}

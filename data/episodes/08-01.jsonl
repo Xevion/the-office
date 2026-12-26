@@ -1,24 +1,24 @@
 {"scene":1}
 {"who":"oscar","say":["Oh, for God's sake. ",{"act":"notices Erin planking on parking lot curb"}]}
 {"scene":2}
-{"who":"oscar","say":"Planking is a very stupid and dangerous trend. Basically, you lie like a plank in weird places. That's it. Sometimes you get run over. Welcome to the Internet."}
+{"who":"oscar","mode":"talking-head","say":"Planking is a very stupid and dangerous trend. Basically, you lie like a plank in weird places. That's it. Sometimes you get run over. Welcome to the Internet."}
 {"scene":3}
-{"who":"erin","say":"Planking is one of those things where, eh, you either get it or you don't.  And I don't.  But I am so excited to be a part of it."}
+{"who":"erin","mode":"talking-head","say":"Planking is one of those things where, eh, you either get it or you don't. And I don't. But I am so excited to be a part of it."}
 {"scene":4}
 {"who":"andy","say":[{"act":"exiting elevator"}," After you my good sir."]}
 {"who":"dwight","say":"No, I insist."}
 {"who":"andy","say":"I insist."}
 {"scene":5}
-{"who":"jim","say":"The Search Committee finally decided, after a lot of deliberation, on Robert California... for the manager position. Who took one look around and left.  He drove down to Florida and convinced Joe to make him CEO... CEO... her own job. He talked her out of her own job. And I don't really know how someone does that. But, anyway, then the position was his to fill.   And he chose..."}
+{"who":"jim","mode":"talking-head","say":"The Search Committee finally decided, after a lot of deliberation, on Robert California... for the manager position. Who took one look around and left. He drove down to Florida and convinced Joe to make him CEO... CEO... her own job. He talked her out of her own job. And I don't really know how someone does that. But, anyway, then the position was his to fill. And he chose..."}
 {"scene":6}
-{"who":"andy","say":[{"act":"drumroll with hands"}," I... it's unbelievable. True, I may have been the second choice, but I was the first-choice's first choice. And, about Dwight, I sensed that he might have some resentment about not getting the job so I sat him down and we had a talk. And I told him, \"I need a really strong number two. I want you to be my enforcer.\" Smart, right?"]}
-{"who":"kelly","say":"(planking on top of cabinet] Very smart."}
+{"who":"andy","mode":"talking-head","say":[{"act":"drumroll with hands"}," I... it's unbelievable. True, I may have been the second choice, but I was the first-choice's first choice. And, about Dwight, I sensed that he might have some resentment about not getting the job so I sat him down and we had a talk. And I told him, \"I need a really strong number two. I want you to be my enforcer.\" Smart, right?"]}
+{"who":"kelly","say":[{"act":"planking on top of cabinet"}," Very smart."]}
 {"who":"andy","say":"Uh, this has got to stop."}
 {"who":"kelly","say":"I can't get down."}
 {"scene":7}
 {"who":"dwight","say":["K... Kevin! ",{"act":"Kevin planking on Dwight's desk"}]}
 {"scene":8}
-{"who":"dwight","say":"Yeah, at first, I was really disappointed, but I've got a great daily routine going right now. I have upped my karate to eight times a week. I've added boxing - lunches and on weekends. I do kickboxing three times a week. Krav Maga four times a week. An hour of meditation every morning at sunrise and again at sunset. So yeah, I'm doin' great."}
+{"who":"dwight","mode":"talking-head","say":"Yeah, at first, I was really disappointed, but I've got a great daily routine going right now. I have upped my karate to eight times a week. I've added boxing - lunches and on weekends. I do kickboxing three times a week. Krav Maga four times a week. An hour of meditation every morning at sunrise and again at sunset. So yeah, I'm doin' great."}
 {"scene":9}
 {"who":"dwight","say":"K, I'm gonna need some help. Pam?"}
 {"who":"pam","say":"I don't think I should."}
@@ -41,7 +41,7 @@
 {"scene":14}
 {"who":"stanley","say":"It might be easier if you take a deep breath, lift from the knees, and shove it up your butt."}
 {"scene":15}
-{"who":"stanley","say":"I came up with a new thing this summer. I act like I'm telling someone how to do somethin'. I go on with a long description and then I say, \"and shove it up your butt.\" It's stupid, but it's my thing now."}
+{"who":"stanley","mode":"talking-head","say":"I came up with a new thing this summer. I act like I'm telling someone how to do somethin'. I go on with a long description and then I say, \"and shove it up your butt.\" It's stupid, but it's my thing now."}
 {"scene":16}
 {"who":"jim","say":"No one should be planking at all."}
 {"who":"andy","say":"Thank you, yes. Dwight, my enforcer, my number two, can you take care of this?"}
@@ -54,7 +54,7 @@
 {"who":"jim","say":"He's got a bank vault. That's a start."}
 {"who":"pam","say":"Not enough though."}
 {"scene":19}
-{"who":"jim","say":"The new CEO works out of the conference room about half the time. But whenever he takes a break, he does these weird walks around the office. And you never know who he's gonna zero in on for these really intense small-talks. You just hope it's not you. And yet, you hope it is you too. It's strange."}
+{"who":"jim","mode":"talking-head","say":"The new CEO works out of the conference room about half the time. But whenever he takes a break, he does these weird walks around the office. And you never know who he's gonna zero in on for these really intense small-talks. You just hope it's not you. And yet, you hope it is you too. It's strange."}
 {"scene":20}
 {"who":"erin","say":"Here we go."}
 {"who":"robert","say":"Hello."}
@@ -65,7 +65,7 @@
 {"who":"erin","say":"Very smart, very smart. Suddenly, I was awake. And I've been doing this thing-"}
 {"who":"andy","say":"Hey, Robert. We have that 9:30am casual chit-chat scheduled. I emailed you about it last night to confirm. And again this morning."}
 {"scene":21}
-{"who":"andy","say":"First item on the agenda: can I get everyone an extra long Columbus Day weekend. Item number two, connect with the guy. Robert California, what does he think of me? Don't know, super care. Number three, time permitting, we lost our biggest client."}
+{"who":"andy","mode":"talking-head","say":"First item on the agenda: can I get everyone an extra long Columbus Day weekend. Item number two, connect with the guy. Robert California, what does he think of me? Don't know, super care. Number three, time permitting, we lost our biggest client."}
 {"scene":22}
 {"who":"erin","say":["Pam, pam. Psst. Pam. ",{"act":"motions her over, both looking at Robert's notebook"}]}
 {"who":"pam","say":["Jim. ",{"act":"motions him over"}]}
@@ -217,7 +217,7 @@
 {"who":"andy","say":"Yeah?"}
 {"who":"dwight","say":"Oh, we did. It was the best time. And you know what? Now it's over. Back to work everyone. You too Andy."}
 {"scene":35}
-{"who":"kevin","say":"I knew it. I just knew, my whole life, that everyone was wrong about me. My parents, my teachers, my friends, the doctors. Everyone."}
+{"who":"kevin","mode":"talking-head","say":"I knew it. I just knew, my whole life, that everyone was wrong about me. My parents, my teachers, my friends, the doctors. Everyone."}
 {"scene":36}
 {"who":"jim","say":"Well, that was certainly an odd lunch. Is everything alright?"}
 {"who":"pam","say":"Yeah, I'm fine."}
@@ -225,11 +225,11 @@
 {"who":"kevin","say":[{"act":"spraying Meredith and Creed with water gun"}," Loser. Losers. ",{"act":"Dwight holding up \"L\" to his forehead"}]}
 {"who":"meredith","say":[{"act":"on the phone, while getting sprayed"}," Just take the casserole out of the- Take it out of the refrigerator and put it in the oven. It'll be fine, just leave it in for 20 minutes."]}
 {"scene":38}
-{"who":"andy","say":"When I was a salesman I could just be like \"Not my job, not my prob. I'm going to the warehouse to polish my knob.\" Metaphorically, of course. But now, it is my job and my prob."}
+{"who":"andy","mode":"talking-head","say":"When I was a salesman I could just be like \"Not my job, not my prob. I'm going to the warehouse to polish my knob.\" Metaphorically, of course. But now, it is my job and my prob."}
 {"scene":39}
 {"who":"andy","say":"Hi, Robert? Can you come out here please it's really important. Just wanted to clarify something. Some people here are under the misconception that some people may be considered, uh, let's say top-tier and others would be second-tier."}
 {"who":"robert","say":"I never said that."}
-{"who":"andy","say":"Thank you. Great.  Robert. I said winners and losers. Is that what you're talking about?"}
+{"who":"andy","say":"Thank you. Great. Robert. I said winners and losers. Is that what you're talking about?"}
 {"who":"andy","say":"Oh, that, it might- That might actually be what I'm thinking of. Can you clarify that?"}
 {"who":"robert","say":"Let me tell you some things I find productive. Positive reinforcement. Negative reinforcement. Honesty. I'll tell you some things I find unproductive. Constantly worrying about where you stand based on inscrutable social clues. And then, inevitably reframing it all in a reassuring way so that you can get to sleep at night. No, I do not believe in that at all. If I invited you to lunch, I think you're a winner. If I didn't, I don't. But I just met you all. Life is long, opinions change. Winners prove me right. Losers, prove me wrong."}
 {"who":"phyllis","say":"Whew, well. I guess that's that."}
@@ -246,7 +246,7 @@
 {"who":"jim","say":"Shhh."}
 {"who":"andy","say":"Erin Hannon, the receptionist and my closest confidant. A winner if there ever was one."}
 {"scene":41}
-{"who":"erin","say":"I like my new group. I liked my old group."}
+{"who":"erin","mode":"talking-head","say":"I like my new group. I liked my old group."}
 {"scene":42}
 {"who":"robert","say":"Are we done?"}
 {"who":"andy","say":"Yes. No! The Friday before Columbus Day, we're gonna take a half-day, so that everyone can get a jump on the long weekend."}
@@ -268,36 +268,36 @@
 {"who":"jim","say":"Alright, I'm gonna go warm up the car."}
 {"who":"pam","say":"Okay. Oh, uh, you dropped something. Jim?"}
 {"scene":45}
-{"who":"pam","say":["Okay, I know I've been crying easily today, but- ",{"act":"shows unfolded paper Jim dropped, shows two lists, \"Pam\" and \"Cece\" on one side, \"Everything else\" on the other"}," I mean, that's just pretty killer, right? I mean, maybe it's stupid. No. ",{"act":"starts crying"}," It's wonderful. I'm gonna frame it. I can always unframe it."]}
-{"scene":46}
+{"who":"pam","mode":"talking-head","say":["Okay, I know I've been crying easily today, but- ",{"act":"shows unfolded paper Jim dropped, shows two lists, \"Pam\" and \"Cece\" on one side, \"Everything else\" on the other"}," I mean, that's just pretty killer, right? I mean, maybe it's stupid. No. ",{"act":"starts crying"}," It's wonderful. I'm gonna frame it. I can always unframe it."]}
+{"scene":46,"deleted":1}
 {"who":"andy","say":"I gotta say, I think it's kinda cool not knowing. It's like one of those movies that ends on a note of mystery. Did the butler do it? Are they ghosts? You know? It's kinda sophisticated."}
 {"who":"kelly","say":"Everybody hates those endings!"}
 {"who":"pam","say":[{"act":"weepy"}," Yeah, I hate those endings."]}
-{"scene":47}
+{"scene":47,"deleted":1}
 {"who":"oscar","say":["I- ",{"act":"Sees Kevin looking at the list upside down and turns it."}]}
 {"who":"kevin","say":"I was looking for patterns."}
 {"who":"oscar","say":"I know."}
-{"scene":48}
+{"scene":48,"deleted":1}
 {"who":"ryan","say":"It's all a mind game. He wanted us to see the list. He's a genius. You guys just don't get him."}
 {"who":"creed","say":"I made a list like this for Congress when I worked in Hollywood in the 50's, they're meaningless."}
 {"who":"toby","say":"Guys. Really, it's ok. Everyone has made a really solid first impression, I don't think there's any reason for anybody to worry."}
-{"scene":49}
-{"who":"toby","say":"I am on the wrong side, and I am freaking out here."}
-{"scene":50}
+{"scene":49,"deleted":1}
+{"who":"toby","mode":"talking-head","say":"I am on the wrong side, and I am freaking out here."}
+{"scene":50,"deleted":2}
 {"who":"dwight","say":[{"act":"grunting, trying with Jim to lift Kevin planking on his desk"}," Man, it's like hoisting a manatee. I can't get a grip it's so vast."]}
 {"who":"jim","say":"Ryan? A little help?"}
 {"who":"dwight","say":"God. How do whalers do it?"}
-{"scene":51}
-{"who":"ryan","say":"Here's the way trends move across the country. They start in Japan. L.A. And New York get it soon after that. Seattle looks at it, decides not to do it. Chicago gets it three months later. Then it travels down the Mississippi, OK? All the red states start doing it. Good Morning America does a piece about it. And then, it shows up in Scranton."}
-{"scene":52}
+{"scene":51,"deleted":2}
+{"who":"ryan","mode":"talking-head","say":"Here's the way trends move across the country. They start in Japan. L.A. And New York get it soon after that. Seattle looks at it, decides not to do it. Chicago gets it three months later. Then it travels down the Mississippi, OK? All the red states start doing it. Good Morning America does a piece about it. And then, it shows up in Scranton."}
+{"scene":52,"deleted":2}
 {"who":"andy","say":["Creed! Wha- ",{"act":"Shoves Creed with his foot, Creed grunts"}," This is a safety issue with you. There's no way to know if you're dead!"]}
-{"scene":53}
+{"scene":53,"deleted":2}
 {"who":"gabe","say":["Good morning. ",{"act":"suitcase falls and he laughs awkwardly"}]}
-{"scene":54}
-{"who":"gabe","say":"Corporate wants me up here, Dunder Mifflin wants me down there. What they worked out is that Monday, Wednesday and Friday I'm here in Scranton, Tuesday Thursday I'm in Tallahassee, I mean I feel like Vera Farmiga in Up in the Air, you know? More money more problems. Although, I didn't get a raise, so you know. Same money, more problems."}
-{"scene":55}
+{"scene":54,"deleted":2}
+{"who":"gabe","mode":"talking-head","say":"Corporate wants me up here, Dunder Mifflin wants me down there. What they worked out is that Monday, Wednesday and Friday I'm here in Scranton, Tuesday Thursday I'm in Tallahassee, I mean I feel like Vera Farmiga in Up in the Air, you know? More money more problems. Although, I didn't get a raise, so you know. Same money, more problems."}
+{"scene":55,"deleted":2}
 {"who":"ryan","say":"It's called owling. You'll read about it in like eight months."}
-{"scene":56}
+{"scene":56,"deleted":3}
 {"who":"jim","say":"Uh, I will have the chicken piccata with a side salad."}
 {"who":"robert","say":"That sounds good."}
 {"who":"kevin","say":"Chicken piccata, side salad."}
@@ -309,10 +309,10 @@
 {"who":"dwight","say":"Steak. Rare."}
 {"who":"robert","say":"Jim, you alright? What are you doing?"}
 {"who":"jim","say":"Good. What? Nothin'"}
-{"scene":57}
+{"scene":57,"deleted":3}
 {"who":"pam","say":"Oh! Text from Jim. \"This is...\" hmm."}
 {"who":"ryan","say":"Profound man, your husband."}
-{"scene":58}
+{"scene":58,"deleted":3}
 {"who":"dwight","say":"One more. To our boss!"}
 {"who":"all","say":"Hey!"}
 {"who":"jim","say":["I don't think we have to do this again cause it's gonna take a whole. ",{"act":"everyone clinks glasses"}]}
@@ -325,10 +325,10 @@
 {"who":"dwight","say":"Oh, tips are expected?"}
 {"who":"waiter","say":"Yes sir."}
 {"who":"dwight","say":"Then expect to be shocked. Jim, you owe me $14.75. Oscar, $14.75. Darryl...."}
-{"scene":59}
+{"scene":59,"deleted":3}
 {"who":"gabe","say":"My entire childhood, I was the one left out, and I said to myself: Gabe, if you just achieve some success, you'll be part of them. You'll be part of the happy ones. But instead, people just used my success as a new way to shut me out."}
 {"who":"meredith","say":"Hey, this ain't no Breakfast Club, bitch."}
-{"scene":60}
+{"scene":60,"deleted":3}
 {"who":"dwight","say":"Whoo! Yeah! Yeah!"}
 {"who":"jim","say":"Come on, man."}
 {"who":"dwight","say":"Winners!"}

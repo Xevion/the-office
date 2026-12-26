@@ -4,7 +4,7 @@
 {"who":"kelly","say":"It's not a dress. It's a kurta."}
 {"who":"michael","manner":"laughing","say":"OK."}
 {"scene":2}
-{"who":"michael","say":["Tonight, one of our most ethnic co-workers, Kelly, has invited us all to a Diwali celebration put on by her community. What is Diwali, you may ask? Well, to have Kelly explain it ",{"act":"girly voice"}," it's ada blah blah blah, it's so super fun and it's going to be great. ",{"act":"normal voice"}," Lot of gods with unpronounceable names. Twenty minutes later you find out that is essentially a Hindu Halloween."]}
+{"who":"michael","mode":"talking-head","say":["Tonight, one of our most ethnic co-workers, Kelly, has invited us all to a Diwali celebration put on by her community. What is Diwali, you may ask? Well, to have Kelly explain it ",{"act":"girly voice"}," it's ada blah blah blah, it's so super fun and it's going to be great. ",{"act":"normal voice"}," Lot of gods with unpronounceable names. Twenty minutes later you find out that is essentially a Hindu Halloween."]}
 {"scene":3}
 {"who":"kelly","say":"You look so handsome."}
 {"who":"pam","say":"Really you do. I love the material."}
@@ -34,7 +34,7 @@
 {"who":"stanley","say":"I don't celebrate Kwanzaa."}
 {"who":"michael","say":"Wha? Really? You should! It's fun."}
 {"scene":8}
-{"who":"michael","say":"I love the people here. And if there was one thing I di... don't really care for is that they can be terribly, terribly ignorant about other cultures. And I don't want them embarrassing me in front of my girlfriend, Carol."}
+{"who":"michael","mode":"talking-head","say":"I love the people here. And if there was one thing I di... don't really care for is that they can be terribly, terribly ignorant about other cultures. And I don't want them embarrassing me in front of my girlfriend, Carol."}
 {"scene":9}
 {"who":"michael","say":"Diwali is a very important holiday for the Hindus. But, frankly, I'm a little appalled that none of you know very much about Indian culture. So, without further ado, Kelly you are on."}
 {"who":"kelly","say":"Um... Diwali is awesome... and there's food... and there's going to be dancing... and... Oh! I got the raddest outfit. It has, um..."}
@@ -51,12 +51,12 @@
 {"scene":10}
 {"who":"jim","say":"Sorry."}
 {"scene":11}
-{"who":"jim","say":"I started biking into work. Josh does it and he lives a lot farther away than I do. And also it saves gas money, keeps me in shape... helps the environment. And now I know it makes me really sweaty for work."}
+{"who":"jim","mode":"talking-head","say":"I started biking into work. Josh does it and he lives a lot farther away than I do. And also it saves gas money, keeps me in shape... helps the environment. And now I know it makes me really sweaty for work."}
 {"scene":12}
 {"who":"karen","say":"Nice basket."}
 {"who":"jim","say":"Thank you."}
 {"scene":13}
-{"who":"michael","say":["Now, a lot of people say that Kelly is one in a million and that's true, but it's also not true. Because, frankly, there are literally billions of people just like Kelly in the world.  Here are some famous Indians. ",{"act":"slide show"}," Subrahmanyan Chandrasekhar. He is a Nobel prize-winning physicist. Impressive. Apu from the Simpsons. Hilarious. Indian. M. Night Shyamalan. 'The Village', 'Unbreakable', 'Sixth Sense', 'Sig... '"]}
+{"who":"michael","say":["Now, a lot of people say that Kelly is one in a million and that's true, but it's also not true. Because, frankly, there are literally billions of people just like Kelly in the world. Here are some famous Indians. ",{"act":"slide show"}," Subrahmanyan Chandrasekhar. He is a Nobel prize-winning physicist. Impressive. Apu from the Simpsons. Hilarious. Indian. M. Night Shyamalan. 'The Village', 'Unbreakable', 'Sixth Sense', 'Sig... '"]}
 {"who":"dwight","say":"I see dead people."}
 {"who":"michael","say":"Okay. Spoiler... alert."}
 {"who":"dwight","say":"He was dead the whole time."}
@@ -87,14 +87,14 @@
 {"who":"toby","say":"Yes."}
 {"who":"michael","say":"No. This is delightful, charming culture."}
 {"scene":17}
-{"who":"michael","say":"My Indian Culture Seminar was going great until Toby decided that he was too immature to deal with culturally explicit images. It's just sex. People... everybody does it. I'm doing it... with Carol! Probably tonight."}
+{"who":"michael","mode":"talking-head","say":"My Indian Culture Seminar was going great until Toby decided that he was too immature to deal with culturally explicit images. It's just sex. People... everybody does it. I'm doing it... with Carol! Probably tonight."}
 {"scene":18}
 {"who":"josh","say":"All right. Think you guys should be all set. Oh, here's the corporate card for dinner."}
 {"who":"karen","say":"Thanks."}
 {"who":"josh","say":"And Karen? Let's keep it to twenty dollars a person this time."}
 {"who":"karen","say":"Got it."}
 {"scene":19}
-{"who":"jim","say":"Once a quarter, the sales staff at this branch has to stay late to do order form consolidation... which, amazingly, is even less interesting than it sounds."}
+{"who":"jim","mode":"talking-head","say":"Once a quarter, the sales staff at this branch has to stay late to do order form consolidation... which, amazingly, is even less interesting than it sounds."}
 {"scene":20}
 {"who":"andy","say":"You guys ready to party?"}
 {"who":"jim","say":"What's that?"}
@@ -104,9 +104,9 @@
 {"who":"angela","say":"I wish some of us still had our shoes on."}
 {"who":"kevin","say":"Stop it. It's a disease! I've told you."}
 {"scene":22}
-{"who":"carrol","say":[{"act":"wearing cheerleader costume"}," I thought you said this was a costume party!"]}
+{"who":"carol","say":[{"act":"wearing cheerleader costume"}," I thought you said this was a costume party!"]}
 {"who":"michael","say":[{"act":"points at woman"}," What does that look like to you?"]}
-{"who":"carrol","say":"An Indian woman in a sari."}
+{"who":"carol","say":"An Indian woman in a sari."}
 {"who":"michael","say":"No one's even going to notice."}
 {"who":"kevin","say":"Nice outfit."}
 {"who":"michael","say":"Hey, Kevin. It's a costume. Why don't you just cool it, okay? Carol? Carol."}
@@ -117,9 +117,9 @@
 {"who":"angela","say":"I'll just have some bread. You used your hands."}
 {"scene":24}
 {"who":"michael","say":["Oh, yuck. ",{"act":"spits out food"}]}
-{"who":"carrol","say":"What? Too spicy?"}
+{"who":"carol","say":"What? Too spicy?"}
 {"who":"michael","say":"No. These s'mores are disgusting."}
-{"who":"carrol","say":"They're not s'mores. They're samosas."}
+{"who":"carol","say":"They're not s'mores. They're samosas."}
 {"who":"michael","say":"Do you think they have any s'mores?"}
 {"scene":25}
 {"who":"michael","say":"All they are is chocolate, graham cracker, and marshmallow. How difficult would that have been?"}
@@ -134,14 +134,14 @@
 {"scene":27}
 {"who":"pam","say":"Very official."}
 {"scene":28}
-{"who":"pam","say":"I decided to come. Uh... I feel a little under-dressed... but at least I'm not dressed like a slutty cheerleader, right? Is that mean?"}
+{"who":"pam","mode":"talking-head","say":"I decided to come. Uh... I feel a little under-dressed... but at least I'm not dressed like a slutty cheerleader, right? Is that mean?"}
 {"scene":29}
 {"who":"dwight","say":"Temp! Temp! Pflut! Pflut!"}
 {"scene":30}
 {"who":"kelly","say":"I don't even want to hear it. Okay. I didn't come this Diwali to get yelled at!"}
-{"who":"kelly","as":"{kelly}'s Mom","say":"Stop it right now. Ryan is a temporary worker, makes no money. Wally is a whole doctor. So handsome."}
+{"who":"mrs-kapoor","say":"Stop it right now. Ryan is a temporary worker, makes no money. Wally is a whole doctor. So handsome."}
 {"who":"kelly","say":"Uh... excuse me. I want to get a..."}
-{"who":"kelly","as":"{kelly}'s Mom","say":"He's a perfect match."}
+{"who":"mrs-kapoor","say":"He's a perfect match."}
 {"scene":31}
 {"who":"andy","say":"Hey, Big Tuna, you ready?"}
 {"who":"jim","say":"Yep."}
@@ -154,42 +154,42 @@
 {"who":"overhead","say":[{"act":"song by Beyonce Knowles"}," Looking so crazy, my baby. I'm not myself lately. I'm foolish. I don't do this. I've been playing myself. Baby I don't care. Cuz your love got the best of me. And baby you're making a fool of me."]}
 {"scene":33}
 {"who":"michael","say":"Wow, thirty years? And you two only met once before the wedding night?"}
-{"who":"kelly","as":"{kelly}'s Father","say":"Yes."}
+{"who":"mr-kapoor","say":"Yes."}
 {"who":"michael","say":"Wow."}
-{"who":"kelly","as":"{kelly}'s Father","say":"How long have you been married to the cheerleader?"}
+{"who":"mr-kapoor","say":"How long have you been married to the cheerleader?"}
 {"who":"michael","say":"Oh! She's not a cheerleader. She thought this was a costume party! Um... no, we're not married... yet!"}
-{"who":"kelly","as":"{kelly}'s Mom","say":"She is very fair."}
+{"who":"mrs-kapoor","say":"She is very fair."}
 {"who":"michael","say":"She is. Very fair and very kind. So... um... tell me, is your marriage the kind of thing where when you die she has to throw herself on a fire? No? Okay. It's still very cool. Ok. Thanks!"}
 {"scene":34}
 {"who":"andy","say":"One. Two. Three. Shot!"}
 {"who":"jim","say":"Oh."}
 {"scene":35}
-{"who":"carrol","say":"Are you okay?"}
+{"who":"carol","say":"Are you okay?"}
 {"who":"michael","say":["I'm going to be. ",{"act":"to DJ"}," Hi, I'm just going to get this for a sec... just a sec. ",{"act":"speaks in microphone"}," Um... everyone? I'm sorry, could I have your attention, please. Thank you. Ah-hah... Hi. Sorry. I just have an announcement to make. Um... okay. I have learned a lot about Indian culture tonight. But I have learned even more about love. And I know you're all thinking 'who is this crazy gringo and what is he talking about?' Well, I'm not crazy. Maybe I'm crazy in love. So without further ado, Carol? Carol Stills. I would like you to do me the honor of making me your husband."]}
 {"who":"crowd","say":"Awww!"}
-{"who":"carrol","say":"Oh, Michael."}
+{"who":"carol","say":"Oh, Michael."}
 {"who":"michael","say":"What do you say?"}
-{"who":"carrol","say":"Can we talk about this in private?"}
+{"who":"carol","say":"Can we talk about this in private?"}
 {"who":"michael","say":["I didn't hear you. ",{"act":"laughs"}]}
-{"who":"carrol","manner":"louder","say":"Can we talk about this in private?"}
+{"who":"carol","manner":"louder","say":"Can we talk about this in private?"}
 {"who":"michael","say":[{"act":"lowers microphone"}," Oh, you've got to be kidding me. Okay."]}
 {"scene":36}
 {"who":"michael","say":"No. I get it. I get it. You're not ready. We'll wait. This is a classic..."}
-{"who":"carrol","say":"This is the ninth date, Michael."}
+{"who":"carol","say":"This is the ninth date, Michael."}
 {"who":"michael","say":"Yeah, well, but I ... I feel like I've known you many lifetimes. Maybe I'm Hindu after all. Okay, I'm not Hindu, but... Carol. Carol, I just... I feel like... I just like you so much."}
-{"who":"carrol","say":"I better go. Okay, you can find a way home, all right?"}
+{"who":"carol","say":"I better go. Okay, you can find a way home, all right?"}
 {"who":"michael","say":"Yes."}
-{"who":"carrol","say":"Okay."}
+{"who":"carol","say":"Okay."}
 {"who":"michael","say":["Ok. Okay. Good night. ",{"act":"louder"}," Hey, you know what? Why don't I come with you. Cause I've got this book called the Kama Sutra."]}
-{"who":"carrol","say":"Okay, good night, Michael."}
+{"who":"carol","say":"Okay, good night, Michael."}
 {"who":"michael","say":"All right. Good night."}
 {"scene":37}
 {"who":"ryan","say":"Well, I was a Temp but I got promoted. So, um... the compensation is a lot more competitive."}
-{"who":"kelly","as":"{kelly}'s Mom","say":"So you're saving money..."}
+{"who":"mrs-kapoor","say":"So you're saving money..."}
 {"who":"ryan","say":"Yes."}
-{"who":"kelly","as":"{kelly}'s Mom","say":"...to start a family and home."}
+{"who":"mrs-kapoor","say":"...to start a family and home."}
 {"who":"ryan","say":"Oh, um... or travel. And,um... and buy an Xbox."}
-{"who":"kelly","as":"{kelly}'s Father","say":"Is there anything you wanted to ask us tonight?"}
+{"who":"mr-kapoor","say":"Is there anything you wanted to ask us tonight?"}
 {"scene":38}
 {"who":"pam","say":"Can you believe my boss proposed to his girlfriend in public? That is so Michael."}
 {"who":"young-man","say":"Is it? He's really outgoing, huh?"}
@@ -203,7 +203,7 @@
 {"scene":40}
 {"who":"andy","say":[{"act":"sings Indigo Girls"}," I went to the doctor. I went to the mountains. I looked to the children..."]}
 {"who":"karen","say":"Andy, no acappella."}
-{"who":"andy","manner":"sings","say":"I looked to the children, I drank from the fountain."}
+{"who":"andy","manner":"singing","say":"I looked to the children, I drank from the fountain."}
 {"who":["andy","jim"],"as":"{andy} and {jim}","say":[{"act":"sing"}," There's more than one answer to these questions pointing me in a crooked line"]}
 {"who":"andy","say":"Wait, wait."}
 {"who":["andy","jim"],"as":"{andy} and {jim}","say":[{"act":"sing"}," the less I seek my source..."]}
@@ -254,7 +254,7 @@
 {"who":"pam","say":"You say one more word; I'm stopping the car."}
 {"who":"michael","say":"Sorry."}
 {"scene":45}
-{"who":"michael","say":["This is going out to Indians everywhere. It's a tribute to one of the greats... Mr. Adam Sandler. ",{"act":"sings"}," Diwali is a festival of lights. Let me tell you something. Tonight has been one crazy night. So put on your saris, it's time to celebrate Diwali. Everybody looks so jolly. But it's not Christmas, it's Diwali. The goddess of destruction Kali stopped by to celebrate Diwali. Don't invite any zombies to a celebration of Diwali. Along came Polly to have some fun at Diwali. If you're Indian and you love to party, have a  happy, happy, happy, happy Diwali. Happy Diwali!"]}
+{"who":"michael","say":["This is going out to Indians everywhere. It's a tribute to one of the greats... Mr. Adam Sandler. ",{"act":"sings"}," Diwali is a festival of lights. Let me tell you something. Tonight has been one crazy night. So put on your saris, it's time to celebrate Diwali. Everybody looks so jolly. But it's not Christmas, it's Diwali. The goddess of destruction Kali stopped by to celebrate Diwali. Don't invite any zombies to a celebration of Diwali. Along came Polly to have some fun at Diwali. If you're Indian and you love to party, have a happy, happy, happy, happy Diwali. Happy Diwali!"]}
 {"who":"crowd","say":[{"act":"loud clapping, cheering, and whistling"}]}
 {"scene":46,"deleted":1}
 {"who":"michael","say":"How do I explain this to Jan?"}
@@ -262,7 +262,7 @@
 {"who":"michael","say":"Oh, please, stop talking. Three words or less."}
 {"who":"kelly","say":"Like, an Indian Halloween?"}
 {"who":"michael","say":["An Indian Halloween. Okay, great. ",{"act":"to phone"}," Pam, could you put Jan on, please?"]}
-{"who":"pam","manner":"on phone","say":"Michael, you're on with Jan."}
+{"who":"pam","manner":"on the phone","say":"Michael, you're on with Jan."}
 {"who":"michael","say":"Hello, Jan."}
 {"who":"jan","say":"Michael, what is this about you letting everyone leave work early today?"}
 {"who":"michael","say":"Well, I was letting everybody go to the big Diwali party."}
@@ -293,7 +293,7 @@
 {"who":"kelly","say":"She's so wonderful."}
 {"who":"michael","say":"Yeah, you should see her naked."}
 {"scene":47,"deleted":1}
-{"who":"michael","say":["I had promised Carol a romantic evening on the town. Um, I wanted to take her on this spooky hay ride thing, but it was like seventy dollars a person, and she's allergic to hay. So I said, \"Pop a Claritin, and I will spot you the seventy bucks,\" and she's like \"I don't like to borrow money or take unnecessary medication.\"  And I'm like, \"Well you're really not gonna like what I slipped in your drink last night.\" And she's like, \"What the hell are you talking about?\" And I'm like, \"I'm kidding. I didn't put a roof...\" ",{"act":"cracks himself up"}," ... We laughed so hard... It was hilarious... oh... ",{"act":"calms down"}," So yes, I'm very excited about the Diwali party."]}
+{"who":"michael","mode":"talking-head","say":["I had promised Carol a romantic evening on the town. Um, I wanted to take her on this spooky hay ride thing, but it was like seventy dollars a person, and she's allergic to hay. So I said, \"Pop a Claritin, and I will spot you the seventy bucks,\" and she's like \"I don't like to borrow money or take unnecessary medication.\" And I'm like, \"Well you're really not gonna like what I slipped in your drink last night.\" And she's like, \"What the hell are you talking about?\" And I'm like, \"I'm kidding. I didn't put a roof...\" ",{"act":"cracks himself up"}," ... We laughed so hard... It was hilarious... oh... ",{"act":"calms down"}," So yes, I'm very excited about the Diwali party."]}
 {"scene":48,"deleted":2}
 {"who":"kevin","say":"For Diwali 07, you must consider Scrantonicity. For a fraction of the cost of this DJ, you could have the rocking sound stylings of a Police cover band."}
 {"who":"mrs-kapoor","say":"No Police cover."}
@@ -301,22 +301,22 @@
 {"who":"mr-kapoor","say":[{"act":"nods"}]}
 {"who":"kevin","say":"Excellent."}
 {"scene":49,"deleted":3}
-{"who":"carrol","say":"You're the temp!"}
+{"who":"carol","say":"You're the temp!"}
 {"who":"ryan","say":["Um, yeah. ",{"act":"shakes her hand"}," Ryan."]}
-{"who":"carrol","say":"Hi, I'm Carol."}
+{"who":"carol","say":"Hi, I'm Carol."}
 {"who":"ryan","say":"Hi, nice to meet you."}
-{"who":"carrol","say":"The wavy brown hair and blue eyes."}
+{"who":"carol","say":"The wavy brown hair and blue eyes."}
 {"who":"ryan","say":"Ah."}
-{"who":"carrol","say":"Michael talks about you... a lot."}
+{"who":"carol","say":"Michael talks about you... a lot."}
 {"who":"ryan","say":"Yeah."}
-{"who":"carrol","say":"Top of your class at business school, and you live on Shady Hill Road, right?"}
+{"who":"carol","say":"Top of your class at business school, and you live on Shady Hill Road, right?"}
 {"who":"ryan","say":"Wow, um... Sorry you had to..."}
 {"who":"dwight","say":"Does Michael talk about me a lot?"}
-{"who":"carrol","say":[{"act":"pause"}," Yes."]}
+{"who":"carol","say":[{"act":"pause"}," Yes."]}
 {"who":"dwight","say":"He does? What does he say."}
-{"who":"carrol","say":"He says... \"I love him.\" He loves you."}
+{"who":"carol","say":"He says... \"I love him.\" He loves you."}
 {"scene":50,"deleted":4}
-{"who":"andy","say":"At Cornell, in my fraternity, my house name was \"Hubble\" because I was so good at finding a party. I was like a powerful space telescope, so... Freshman year, when my skin was still really bad, they called me El Guapo."}
+{"who":"andy","mode":"talking-head","say":"At Cornell, in my fraternity, my house name was \"Hubble\" because I was so good at finding a party. I was like a powerful space telescope, so... Freshman year, when my skin was still really bad, they called me El Guapo."}
 {"scene":51,"deleted":4}
 {"who":"andy","say":"Yeah. Big Tuna, tuna?"}
 {"who":"jim","say":"Nope, I got eel."}

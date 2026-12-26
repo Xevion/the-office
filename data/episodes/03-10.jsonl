@@ -17,7 +17,7 @@
 {"who":"toby","say":"Oh, Dwight, we talked about this."}
 {"who":"dwight","say":"No, Toby, this is different. He's already dead."}
 {"scene":2}
-{"who":"dwight","say":"Once I brought in a duck. To prepare for lunch. And people got upset. Apparently, they got attached to the duck and didn't want to see it killed."}
+{"who":"dwight","mode":"talking-head","say":"Once I brought in a duck. To prepare for lunch. And people got upset. Apparently, they got attached to the duck and didn't want to see it killed."}
 {"scene":3}
 {"who":"dwight","say":"He was already dead. And we Schrutes use every part of the goose. The meat has a delicious, smoky, rich flavor. Plus you can use the molten goose grease and save it in the refrigerator, thus saving you a trip to the store for a can of expensive goose grease."}
 {"who":"jim","say":"Wow. Win-Win."}
@@ -40,7 +40,7 @@
 {"who":"pam","say":"Can I help you, Michael?"}
 {"who":"michael","say":"I'm looking for the toy drive box."}
 {"who":"pam","say":"It's behind you."}
-{"who":"michael","say":"OK...  Well, I need to put this bike in there. I hope it'll fit, with all these little knickknacks."}
+{"who":"michael","say":"OK... Well, I need to put this bike in there. I hope it'll fit, with all these little knickknacks."}
 {"who":"jim","say":"Wow. What kind of bike is that?"}
 {"who":"michael","say":"Umm... I don't know? Average kind?"}
 {"who":"kevin","say":"The tires look pretty worn."}
@@ -56,56 +56,56 @@
 {"who":"pam","say":"Yup."}
 {"who":"michael","say":"Terrific. Good."}
 {"scene":5}
-{"who":"michael","say":["This is going to be the best Christmas ever. My girlfriend Carol is coming to our party tonight, and I have a little surprise for her. ",{"act":"singing"}," I've got two tickets to paradise! Pack your bags, we're leaving the day-after-tomorrow! Um,  taking her to Sandals, Jamaica, all-inclusive. All-inclusive. You know what that means? Right? Yeah."]}
+{"who":"michael","mode":"talking-head","say":["This is going to be the best Christmas ever. My girlfriend Carol is coming to our party tonight, and I have a little surprise for her. ",{"act":"singing"}," I've got two tickets to paradise! Pack your bags, we're leaving the day-after-tomorrow! Um, taking her to Sandals, Jamaica, all-inclusive. All-inclusive. You know what that means? Right? Yeah."]}
 {"scene":6}
 {"who":"jim","say":[{"act":"Creed takes toy from toy drive box."}," Oh, I think you're supposed to put a toy in the box, Creed."]}
 {"who":"creed","say":"And a happy holiday to you."}
 {"scene":7}
 {"who":"jim","say":[{"act":"Carol walks through door looking upset"}," ",{"act":"waves"}," Carol."]}
-{"who":"carrol","say":"Hi, is Michael around here?"}
+{"who":"carol","say":"Hi, is Michael around here?"}
 {"who":"michael","say":["There she is. A Christmas Carol. Hello ",{"act":"kisses Carol"}," You're about five hours early to the party. You're such a blonde. ",{"act":"laughs"}]}
-{"who":"carrol","say":"Michael."}
+{"who":"carol","say":"Michael."}
 {"who":"michael","say":"Hey, everybody. I don't know who you haven't met yet, but I think this is one of them. This is my girlfriend - Carol. This is just the front of her. Show 'em, show 'em the other side."}
-{"who":"carrol","manner":"whispers","say":"What?"}
+{"who":"carol","manner":"whispering","say":"What?"}
 {"who":"michael","say":["Turn around, turn around. Come on. ",{"act":"making a body turning gesture"}]}
-{"who":"carrol","say":"Get outta here."}
+{"who":"carol","say":"Get outta here."}
 {"who":"michael","say":"No, you get outta here."}
 {"who":"andy","say":"Michael"}
 {"who":"michael","say":"Yes."}
 {"who":"andy","say":"If I may say. She's even prettier that you described her."}
 {"who":"dwight","say":[{"act":"standing up"}," Oh, ouch. Michael, I don't think there is anything wrong with the way you described her."]}
 {"who":"michael","say":"Thank you."}
-{"who":"carrol","say":["I really need a moment alone with you. ",{"act":"Carol heads towards Michael's office."}]}
+{"who":"carol","say":["I really need a moment alone with you. ",{"act":"Carol heads towards Michael's office."}]}
 {"who":"michael","say":["Not as much as I need a moment alone with you. ",{"act":"puts finger on her back and reaches for her butt"}," Berp."]}
 {"scene":8}
-{"who":"carrol","say":["What is this? ",{"act":"Holds up a Christmas photo"}]}
+{"who":"carol","say":["What is this? ",{"act":"Holds up a Christmas photo"}]}
 {"who":"michael","say":"That is my Christmas card. It's a picture of you and me and your kids on a ski trip, having a blast. Ski-sons Greetings."}
-{"who":"carrol","say":"No. See, we never went on a ski trip."}
+{"who":"carol","say":"No. See, we never went on a ski trip."}
 {"who":"michael","say":"I know."}
-{"who":"carrol","say":"I went on a ski trip."}
+{"who":"carol","say":"I went on a ski trip."}
 {"who":"michael","say":"Right."}
-{"who":"carrol","say":"Two years ago with my kids and my ex-husband."}
+{"who":"carol","say":"Two years ago with my kids and my ex-husband."}
 {"who":"michael","say":"Yes, but what you didn't realize at the time was that I was with you in a sense. I was in your heart..."}
-{"who":"carrol","say":"Michael."}
+{"who":"carol","say":"Michael."}
 {"who":"michael","say":"And next to your kids. What?"}
-{"who":"carrol","say":"This is so weird."}
+{"who":"carol","say":"This is so weird."}
 {"who":"michael","say":"I don't understand?"}
 {"scene":9}
-{"who":"jim","say":["It's a bold move, to Photoshop yourself into a picture with your girlfriend and her kids on a ski trip with their real father. But then again, Michael's a bold guy. ",{"act":"Towards unseen cameraman"}," Is bold the right word?"]}
+{"who":"jim","mode":"talking-head","say":["It's a bold move, to Photoshop yourself into a picture with your girlfriend and her kids on a ski trip with their real father. But then again, Michael's a bold guy. ",{"act":"Towards unseen cameraman"}," Is bold the right word?"]}
 {"scene":10}
-{"who":"carrol","say":"I think you're a really sweet guy."}
+{"who":"carol","say":"I think you're a really sweet guy."}
 {"who":"michael","say":"OK"}
-{"who":"carrol","say":["But, um, I don't know how to deal with, with this thing ",{"act":"waves Christmas card"},". And, and the proposal. And I don't think things are going to work out with us."]}
+{"who":"carol","say":["But, um, I don't know how to deal with, with this thing ",{"act":"waves Christmas card"},". And, and the proposal. And I don't think things are going to work out with us."]}
 {"who":"michael","say":["No, no no no Ok, OK, You know what, you're not thinking straight. You know what you need? You need to think this through in ",{"act":"making drum noise"}," Jamaica's largest fresh water pool."]}
-{"who":"carrol","say":"What are you talking about?"}
+{"who":"carol","say":"What are you talking about?"}
 {"who":"michael","say":["I got us tickets to Sandals, Jamaica, We leave day after tomorrow. ",{"act":"Carol shakes head in disappointment"},". You better find the skimpiest bikini there is."]}
-{"who":"carrol","say":"Oh, no. Michael."}
+{"who":"carol","say":"Oh, no. Michael."}
 {"who":"michael","say":"And it's all inclusive."}
-{"who":"carrol","say":"Michael..."}
+{"who":"carol","say":"Michael..."}
 {"who":"michael","say":"Yes."}
-{"who":"carrol","say":"I'm sorry."}
+{"who":"carol","say":"I'm sorry."}
 {"who":"michael","say":"No, Carol. You walk out that door and it is over."}
-{"who":"carrol","say":["I know. ",{"act":"Closes door."}]}
+{"who":"carol","say":["I know. ",{"act":"Closes door."}]}
 {"scene":11}
 {"who":"pam","say":["Psst. Jim. ",{"act":"Jim turns around. Pam nods head towards her for him to come over"}," Um, hey. I need to give you your Christmas gift now because, well, I'll just tell you."]}
 {"who":"jim","say":"What?"}
@@ -121,7 +121,7 @@
 {"who":"jim","say":"It just feels a little bit, like..."}
 {"who":"pam","say":["No, I get it, of course. OK. ",{"act":"holds out hand for folder. Jim gives Pam back the folder."}]}
 {"scene":12}
-{"who":"jim","say":"I feel like there's a chance for me to start over. And if I fall back into the same kind of things I used to do., then ... what am I doing?"}
+{"who":"jim","mode":"talking-head","say":"I feel like there's a chance for me to start over. And if I fall back into the same kind of things I used to do., then ... what am I doing?"}
 {"scene":13}
 {"who":"michael","say":"I'd like everybody's attention. Christmas is canceled."}
 {"who":"stanley","say":"You can't cancel a holiday."}
@@ -181,9 +181,9 @@
 {"who":"dwight","say":["Oh, look at this, she saved you two thousand dollars 'cause they failed to report a mold problem. ",{"act":"Continues to sift through papers"}," But wouldn't that affect the final... How did she? Oh, oh, I see what she did. That is good. Wow. Carol is one smart cookie."]}
 {"who":"michael","manner":"singing","say":["Goodbye my lover. Goodbye my friend. ",{"act":"hits repeat again"}]}
 {"scene":18}
-{"who":"michael","say":"This is an old adage, but they say when you find true love, you know within the first 24 hours. With Carol, I knew within the first 24 minutes of the second day I met her."}
+{"who":"michael","mode":"talking-head","say":"This is an old adage, but they say when you find true love, you know within the first 24 hours. With Carol, I knew within the first 24 minutes of the second day I met her."}
 {"scene":19}
-{"who":"pam","say":"I feel like I've been kinda cold to Karen and there's no real reason for it. I mean it's not like she's ever done anything to me. So, I think I probably shouldn't be cold to her."}
+{"who":"pam","mode":"talking-head","say":"I feel like I've been kinda cold to Karen and there's no real reason for it. I mean it's not like she's ever done anything to me. So, I think I probably shouldn't be cold to her."}
 {"scene":20}
 {"who":"pam","say":"Hey, Karen. Sorry about that meeting today, that was really crazy."}
 {"who":"karen","say":"Yeah, right? I'm so glad you said that. Because, I don't know how those meetings usually go."}
@@ -254,7 +254,7 @@
 {"who":"jim","say":["OK. ",{"act":"to Ryan"}," Wow, thanks for taking all the excuses, dude."]}
 {"who":"ryan","say":["Doctor appointment, car trouble, plantar warts, granddad fought in World War II. Use your head, man. I keep mine in here. ",{"act":"Holds up blackberry."}," Look alive, Halpert. Welcome back."]}
 {"scene":26}
-{"who":"michael","say":"Bros before hos. Why? Because your bros are always there for you. They have got your back after your ho rips your heart out for no good reason. And you were nothing but great to your ho and you told her she was the only ho for you. And that she was better than all the other hos in the world. And then ... and then suddenly she's not yo' ho no mo'."}
+{"who":"michael","mode":"talking-head","say":"Bros before hos. Why? Because your bros are always there for you. They have got your back after your ho rips your heart out for no good reason. And you were nothing but great to your ho and you told her she was the only ho for you. And that she was better than all the other hos in the world. And then ... and then suddenly she's not yo' ho no mo'."}
 {"scene":27}
 {"who":"andy","say":["So she looks really hot, so I said, \"You look hotter than usual today.\" ",{"act":"to waitress"}," Thank you. Michael ",{"act":"gesturing to sit down."}," Head of the table."]}
 {"who":"dwight","say":["Get out Jim. ",{"act":"Dwight tries to sit between Andy and Jim"}," Actually, um... ",{"act":"to two other people at the table"}," Sir, I'm going to need take this chair."]}
@@ -267,11 +267,11 @@
 {"who":"michael","say":"She would get this little foam mustache..."}
 {"who":"dwight","say":[{"act":"still off screen"}," Carol had a mustache?"]}
 {"who":"michael","say":"And I used to say \"Hey, got latte?\" And she'd say, that's not funny."}
-{"who":"dwight","manner":"off screen","say":"What are you guys talking about?"}
+{"who":"dwight","manner":"off camera","say":"What are you guys talking about?"}
 {"who":"michael","say":"She totally got me. She understood that we didn't have to laugh to enjoy --"}
 {"who":"dwight","say":"Michael! Repeat what you said louder!"}
 {"scene":28}
-{"who":"dwight","say":["It is my job to be there for Michael. How can I be there for Michael if I'm here for Michael? ",{"act":"food is thrown at Dwight's face"}]}
+{"who":"dwight","mode":"talking-head","say":["It is my job to be there for Michael. How can I be there for Michael if I'm here for Michael? ",{"act":"food is thrown at Dwight's face"}]}
 {"scene":29}
 {"who":"michael","say":"I'm already starting to forget what color eyes she had. I can't, OK, I'm gonna call her. I am gonna call and find out..."}
 {"who":"andy","say":"No."}
@@ -281,7 +281,7 @@
 {"who":"waitress","say":"What can I get for 'ya?"}
 {"who":"andy","say":["I think we'll start with a round of noga-sakes. ",{"act":"waitress gives confused look"}]}
 {"scene":30}
-{"who":"andy","say":"One part eggnog, three parts sake. Some places won't make it for you though, because eggnog is seasonal."}
+{"who":"andy","mode":"talking-head","say":"One part eggnog, three parts sake. Some places won't make it for you though, because eggnog is seasonal."}
 {"scene":31}
 {"who":"phyllis","say":["You should, you should put out salt for the rims ",{"act":"referring to margaritas"}]}
 {"who":"pam","say":"That's a great idea."}
@@ -291,9 +291,9 @@
 {"who":"angela","say":"Pam, don't tell her what to do! Phyllis."}
 {"who":"phyllis","say":"OK."}
 {"scene":32}
-{"who":"kevin","say":"I think I'll go to Angela's party, because that's the party I know."}
+{"who":"kevin","mode":"talking-head","say":"I think I'll go to Angela's party, because that's the party I know."}
 {"scene":33}
-{"who":"ryan","say":"I miss the days when there was only one party I didn't want to go to."}
+{"who":"ryan","mode":"talking-head","say":"I miss the days when there was only one party I didn't want to go to."}
 {"scene":34}
 {"who":"roy","say":"So I only use three?"}
 {"who":"pam","say":"If you're using more than three pieces of tape to wrap a present, you're doing it wrong."}
@@ -343,7 +343,7 @@
 {"who":"pam","say":"We have vodka!"}
 {"who":"karen","say":["Lots of it! ",{"act":"Meredith leaves to break room party."}]}
 {"scene":39}
-{"who":"kevin","say":["I hear Angela's party will have double-fudge brownies. It will also have Angela. Double fudge... Angela... double fudge... Angela ",{"act":"puts out hands to weigh his options"}," Hmmm..."]}
+{"who":"kevin","mode":"talking-head","say":["I hear Angela's party will have double-fudge brownies. It will also have Angela. Double fudge... Angela... double fudge... Angela ",{"act":"puts out hands to weigh his options"}," Hmmm..."]}
 {"scene":40}
 {"who":"angela","say":["Brownies. Cupcakes. ",{"act":"Kevin walks toward conference room"}]}
 {"who":"kevin","say":"Don't push it."}
@@ -351,7 +351,7 @@
 {"who":"karen","say":["Are we taking this too far? You know what, I don't think we're taking this far enough. ",{"act":"Pam and Karen look at each other"}," What?"]}
 {"who":"pam","say":"I got goose bumps."}
 {"scene":42}
-{"who":"angela","say":"I don't back down. My sister and I used to be best friends, and we haven't talked in 16 years. Over some disagreement, I don't even remember. So... yeah. I'm pretty good."}
+{"who":"angela","mode":"talking-head","say":"I don't back down. My sister and I used to be best friends, and we haven't talked in 16 years. Over some disagreement, I don't even remember. So... yeah. I'm pretty good."}
 {"scene":43}
 {"who":"michael","say":["Ahh, damn this chicken is good. My compliments to the chef. ",{"act":"points to chef"}," Which is you! Right? Hahahaha. Awesome! I need some meat. I want some steak. ",{"act":"leans over to neighboring man's plate"}," I see steak."]}
 {"who":"man","say":"Excuse me."}
@@ -372,7 +372,7 @@
 {"who":"jim","say":"And she's trying to correctly butcher a goose, but she's having trouble coming up with it."}
 {"who":"dwight","say":["Oh, OK. Cindy! Yo, Cindy! Cindy! Hold its neck back and insert the knife below the jaw. Bring it all the way around, there's going to be a good amount of blood. ",{"act":"Cindy looks confused. Woman next to Dwight is disgusted"}," Don't let it bother you. Have a bucket there, for the blood... and the innards... and the feathers."]}
 {"scene":44}
-{"who":"jim","say":"Oh no, this is different. The CIA thing, that was a prank on Dwight. This is more like a umm... OK, it's pretty much the same thing."}
+{"who":"jim","mode":"talking-head","say":"Oh no, this is different. The CIA thing, that was a prank on Dwight. This is more like a umm... OK, it's pretty much the same thing."}
 {"scene":45}
 {"who":"kelly","say":["What d'ya think? ",{"act":"to Stanley about his drink"}]}
 {"who":"stanley","say":"Fruity and delicious."}
@@ -394,7 +394,7 @@
 {"who":"hannah","say":[{"act":"tries to break nut on a Nutcracker doll"}," These nuts are really hard to crack."]}
 {"who":"angela","say":["Try harder then. ",{"act":"Hannah smashes Nutcracker on top of nut. Sees Kevin take another brownie"}," Uh uh. No one has seconds until everyone's had some."]}
 {"who":"kevin","say":"You've got to be kidding!"}
-{"who":"angela","say":"You've got to be kidding. {Kevin takes bite of brownie]"}
+{"who":"angela","say":["You've got to be kidding. ",{"act":"Kevin takes bite of brownie"}]}
 {"scene":46}
 {"who":"phyllis","say":"Cold, huh?"}
 {"who":"ryan","say":["Huh? ",{"act":"puts on jacket"}]}
@@ -420,8 +420,8 @@
 {"who":"andy","say":"My new girlfriend."}
 {"who":"angela","say":"Where's Dwight?"}
 {"who":"cindy","say":"Is he the hot one or the giant baby?"}
-{"who":"michael","manner":"whispers","say":"The giant baby. Wow, I am so sorry, I had no idea this party would be so lame."}
-{"who":"phyllis","manner":"under her breath","say":"There's another party in the break room."}
+{"who":"michael","manner":"whispering","say":"The giant baby. Wow, I am so sorry, I had no idea this party would be so lame."}
+{"who":"phyllis","manner":"under their breath","say":"There's another party in the break room."}
 {"who":"michael","say":"Oh, party in the break room! Let's go, let's go! Thank God! Let's go to the break room."}
 {"who":"angela","say":["Hey, excuse me! Waitress lady! Hey, where do you think you're going with that? ",{"act":"refers to toy she just took from table"}]}
 {"who":"cindy","say":"I thought I could have it."}
@@ -434,7 +434,7 @@
 {"scene":52}
 {"who":"michael","say":["I just think there are two, two specific kinds of people in the world. People who own houses and people who own condos. ",{"act":"turns to reach for pretzel while Second Cindy turns other direction"}," And... my question to you ",{"act":"points and pulls away other waitress"}," is do you agree?"]}
 {"who":"waitress","say":"Do I agree about what?"}
-{"who":"michael","say":["Do you agree about what? ",{"act":"laughs"}," Wow. You're  lucky you're so darn cute."]}
+{"who":"michael","say":["Do you agree about what? ",{"act":"laughs"}," Wow. You're lucky you're so darn cute."]}
 {"who":"waitress","say":"What're you talking about?"}
 {"who":"michael","say":"What're you talking about?"}
 {"scene":53}
@@ -443,7 +443,7 @@
 {"scene":54}
 {"who":"angela","say":"Did you have fun at Benihana's?"}
 {"who":"dwight","say":["No. It was awful. I couldn't hear anything. ",{"act":"cheers from other party"}]}
-{"who":"angela","say":["I've had the worse day here ",{"act":"turns up Nutcracker music on the stereo. [Sighs. Dwight reaches for and holds Angela's hand"}]}
+{"who":"angela","say":["I've had the worse day here ",{"act":"turns up Nutcracker music on the stereo. Sighs. Dwight reaches for and holds Angela's hand"}]}
 {"who":"karen","say":[{"act":"Karen and Pam enter"}," Dwight, you won the raffle! ",{"act":"holds out gift"}]}
 {"who":"dwight","say":"No... way! Yeah!"}
 {"who":"karen","say":["Open it! Open it ! Open it! ",{"act":"Dwight rips open present. Angela is upset and Pam notices"}]}
@@ -481,7 +481,7 @@
 {"who":"kevin","say":"Dude, you should know."}
 {"who":"michael","say":"Yeah... well, it's been hard, they're wearing the exact same uniform. And I've been drinking. And you know how all waitresses look alike."}
 {"scene":59}
-{"who":"michael","say":"I honestly don't see what the big deal is. Stevie Wonder is married. Are you going to tell me that Stevie Wonder doesn't love his wife just because he's not sure what she looks like?"}
+{"who":"michael","mode":"talking-head","say":"I honestly don't see what the big deal is. Stevie Wonder is married. Are you going to tell me that Stevie Wonder doesn't love his wife just because he's not sure what she looks like?"}
 {"scene":60}
 {"who":"michael","say":"Hey. Where's my girl? Is she in the fridge? Where is she hiding? I don't know where she is. 'Cause I'm drunk, I can't even find her."}
 {"who":"cindy","say":"You know where I am."}
@@ -529,11 +529,11 @@
 {"who":"michael","say":"I had rebound? Yeah."}
 {"who":"jim","say":"Yeah. Which, don't get me wrong, can be a really fun distraction, but, when it's over, you're left thinking about the girl you really like, the one that broke your heart."}
 {"scene":67}
-{"who":"michael","say":"I totally rebounded. Someone else shoots and I take the ball and I score. Well, I guess I didn't score and I'm not sure who's actually shooting, but, whatever. Doesn't matter. It's all good. Or as my ex might say. Domo arigato, Mr. Scott-o."}
+{"who":"michael","mode":"talking-head","say":"I totally rebounded. Someone else shoots and I take the ball and I score. Well, I guess I didn't score and I'm not sure who's actually shooting, but, whatever. Doesn't matter. It's all good. Or as my ex might say. Domo arigato, Mr. Scott-o."}
 {"scene":68}
 {"who":"angela","say":[{"act":"singing, with Dwight holding up microphone"}," Little baby, parum pum pum pum. I am a poor boy too, parum pum pum pum. I have no gift to bring, parum pum pum pum. That's fit to give our King, parum pum pum pum.."]}
 {"scene":69}
-{"who":"michael","manner":"on phone","say":"Yes, I just wanted to see if, uh you would like to come to Jamaica with me. There's this resort called Sandals. Really? OK. All right. I promise you won't be disappointed. Umm, It's all-inclusive..."}
+{"who":"michael","manner":"on the phone","say":"Yes, I just wanted to see if, uh you would like to come to Jamaica with me. There's this resort called Sandals. Really? OK. All right. I promise you won't be disappointed. Umm, It's all-inclusive..."}
 {"scene":70}
 {"who":"angela","manner":"singing","say":["... Shall I play for you, parum pum pum pum ",{"act":"Oscar and Gil walk through door"}]}
 {"who":"oscar","say":["Too soon. ",{"act":"both turn back around and walk out"}]}
@@ -551,11 +551,11 @@
 {"scene":72}
 {"who":"dwight","say":[{"act":"Cell phone beeps"}," What the? ",{"act":"Reading text message"}," \"You have been compromised. Abort mission. Destroy phone.\" Destroy phone? ",{"act":"Dwight throws phone off of the roof and walks away"}]}
 {"scene":73,"deleted":1}
-{"who":"michael","say":"William Randolph Shakespeare once wrote in one of his plays, and I'm paraphrasing here, \"Love doth be poison.\" Brilliant. And a lot of people don't give Shakespeare enough credit. They think it was somebody else. A-holes."}
+{"who":"michael","mode":"talking-head","say":"William Randolph Shakespeare once wrote in one of his plays, and I'm paraphrasing here, \"Love doth be poison.\" Brilliant. And a lot of people don't give Shakespeare enough credit. They think it was somebody else. A-holes."}
 {"scene":74,"deleted":2}
-{"who":"angela","say":"When Michael suggested canceling Christmas, I was outraged, not on my behalf, but on behalf of baby Jesus. I mean, would he cancel Christmas because he got dumped or he was two weeks behind on his party planning, on top of the fact that his cats were ill? I think not. I think baby Jesus would suck it up and plan his party."}
+{"who":"angela","mode":"talking-head","say":"When Michael suggested canceling Christmas, I was outraged, not on my behalf, but on behalf of baby Jesus. I mean, would he cancel Christmas because he got dumped or he was two weeks behind on his party planning, on top of the fact that his cats were ill? I think not. I think baby Jesus would suck it up and plan his party."}
 {"scene":75,"deleted":3}
-{"who":"karen","say":"We didn't have a party planning committee in Stamford. Somebody would just volunteer to run out to Carvel and pick up an ice cream cake. So the fact that they have a committee here, fascinating."}
+{"who":"karen","mode":"talking-head","say":"We didn't have a party planning committee in Stamford. Somebody would just volunteer to run out to Carvel and pick up an ice cream cake. So the fact that they have a committee here, fascinating."}
 {"scene":76,"deleted":4}
 {"who":"angela","say":"This is ridiculous. I... I've spent so much time, like I always do. And for that little trollop to come in here and throw her own party... Are you even listening to me?"}
 {"who":"toby","say":"Angela, what do you want me to do?"}
@@ -573,16 +573,16 @@
 {"who":"toby","say":["That really hurt. I'm writing you up. ",{"act":"Angela makes an angry face"}," Hey, you are not allowed to touch other employees. Am I being clear?"]}
 {"who":"angela","say":"Michael was so right about you. You are pathetic."}
 {"scene":77,"deleted":5}
-{"who":"creed","say":"I don't care which party I go to. Once you've danced naked at a hash bonfire with the spirits of the dead, all parties seem pretty much the same."}
+{"who":"creed","mode":"talking-head","say":"I don't care which party I go to. Once you've danced naked at a hash bonfire with the spirits of the dead, all parties seem pretty much the same."}
 {"scene":78,"deleted":6}
-{"who":"kevin","say":"I think I'll go to Angela's party, because that's the party I know."}
+{"who":"kevin","mode":"talking-head","say":"I think I'll go to Angela's party, because that's the party I know."}
 {"scene":79,"deleted":7}
 {"who":"phyllis","say":"Where would you like the Rice Krispy Treat stars?"}
 {"who":"angela","say":"They're Sugarplum fairy wands."}
 {"who":"phyllis","say":"Sugarplum fairy wands."}
 {"who":"angela","say":"It's like you weren't even at the meeting."}
 {"scene":80,"deleted":8}
-{"who":"stanley","say":"I'm going to the party in the break room, because they have more chairs in there. If I have to stand around a long time, I get real unpleasant to be around."}
+{"who":"stanley","mode":"talking-head","say":"I'm going to the party in the break room, because they have more chairs in there. If I have to stand around a long time, I get real unpleasant to be around."}
 {"scene":81,"deleted":9}
 {"who":"angela","say":[{"act":"Phyllis puts down phone"}," Hmm hmm. ",{"act":"Phyllis gets up and goes to Angela's party"}]}
 {"scene":82,"deleted":10}
@@ -591,7 +591,7 @@
 {"who":"michael","say":"Yeah. You know what? I am. I'm gonna call her. That's a good idea."}
 {"who":"dwight","say":[{"act":"from across the table"}," Where's Michael going? Michael? Is he sick? Is he choking?"]}
 {"scene":83,"deleted":10}
-{"who":"michael","say":[{"act":"on [phone"}," No, I don't think I'm asking too much. I think it's only fair that you tell me exactly what I did wrong. Okay. Uh huh. Well that... yeah. Uh huh. All right. Well, could you tell me something that I did right?"]}
+{"who":"michael","say":[{"act":"on the phone"}," No, I don't think I'm asking too much. I think it's only fair that you tell me exactly what I did wrong. Okay. Uh huh. Well that... yeah. Uh huh. All right. Well, could you tell me something that I did right?"]}
 {"scene":84,"deleted":11}
 {"who":"ryan","say":[{"act":"knocks on office wall"}," Hey."]}
 {"who":"kelly","say":"Hello, Ryan."}

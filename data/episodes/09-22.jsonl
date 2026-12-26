@@ -2,7 +2,7 @@
 {"who":"erin","say":"The tea in Nepal is very hot."}
 {"who":"kevin","say":["But the coffee in Peru is much hotter. ",{"act":"Erin buzzes him into the office"}]}
 {"scene":2}
-{"who":"dwight","say":"Last week I finally became permanent manager of Dunder Mifflin Scranton. My first project: increase security. I got these doors from a jewelry store that had recently gone out of business. Now they're protecting America's real treasure, paper. Every morning I email the day's security codes. Something that's been really missing from my life has been writing secret codes. It's not the KGB, but it's a start."}
+{"who":"dwight","mode":"talking-head","say":"Last week I finally became permanent manager of Dunder Mifflin Scranton. My first project: increase security. I got these doors from a jewelry store that had recently gone out of business. Now they're protecting America's real treasure, paper. Every morning I email the day's security codes. Something that's been really missing from my life has been writing secret codes. It's not the KGB, but it's a start."}
 {"scene":3}
 {"who":"erin","say":"The tea in Nepal is very hot."}
 {"who":"dwight","say":"But the coffee in Peru is far hotter."}
@@ -15,7 +15,7 @@
 {"who":"erin","say":["But, that's three wrong, so I gotta give you the steam. ",{"act":"Dwight begins to protest"}," Unless you want me to break protocol?"]}
 {"who":"dwight","say":"No, no. Give me the steam."}
 {"scene":4}
-{"who":"dwight","say":"It's just harmless steam to panic intruders. I'd like to get harmful steam, but the prices are absurd."}
+{"who":"dwight","mode":"talking-head","say":"It's just harmless steam to panic intruders. I'd like to get harmful steam, but the prices are absurd."}
 {"scene":5}
 {"who":"dwight","say":[{"act":"while getting steamed"}," Break protocol! Break protocol! Break protocol!"]}
 {"who":"creed","say":[{"act":"carrying in clothes on hangers"}," Oh, I'm saving a fortune on dry cleaning."]}
@@ -24,20 +24,20 @@
 {"who":"oscar","say":"Angela, someone wants you."}
 {"who":"angela","say":"Ok, coming. Hi, baby."}
 {"scene":7}
-{"who":"oscar","say":"Angela's divorce from the senator has been very difficult for her. When she got kicked out of her apartment, I invited her to move in with me. Ironic that it's Angela who's living in the closet. Hey-o."}
+{"who":"oscar","mode":"talking-head","say":"Angela's divorce from the senator has been very difficult for her. When she got kicked out of her apartment, I invited her to move in with me. Ironic that it's Angela who's living in the closet. Hey-o."}
 {"scene":8}
-{"who":"oscar","say":"Saddle shoes. With denim? I will literally call child services."}
+{"who":"oscar","mode":"talking-head","say":"Saddle shoes. With denim? I will literally call child services."}
 {"scene":9}
 {"who":"esther","say":"Go get 'em, honey."}
 {"who":"dwight","say":"Oh, don't worry. They'll get got."}
 {"scene":10}
-{"who":"dwight","say":"Manager of Dunder Mifflin? Check. Owner of a 1600-acre beet farm? Check. Engaged to be married to an actual milkmaid? Check... on that later today. This is my grandmother's ring. It was made from a bullet I took out of her left buttock. She was a moonshiner shot by Adolph Coors. This is my grandmother's buttock bullet ring."}
+{"who":"dwight","mode":"talking-head","say":"Manager of Dunder Mifflin? Check. Owner of a 1600-acre beet farm? Check. Engaged to be married to an actual milkmaid? Check... on that later today. This is my grandmother's ring. It was made from a bullet I took out of her left buttock. She was a moonshiner shot by Adolph Coors. This is my grandmother's buttock bullet ring."}
 {"scene":11}
 {"who":"andy","say":"Hello, good morning. My name is Andrew Bernard. You might know me from a TV documentary that's premiering tonight. I also killed it in local theater and I am fresh off of a hot industrial flick."}
 {"who":"check-in-guy","say":"Ok, thanks. Go ahead and get in the back of the line."}
 {"who":"andy","say":"Yes!"}
 {"scene":12}
-{"who":"andy","say":"Well, burned all my bridges at Dunder Mifflin, and time to become the next American Idol. By winning America's Next A Cappella Sensation. On channel TBD. It's a really cool show, it's like a revision of the whole American Idol, Voice, Sing-Off phenomenon. On this show, all three judges are mean!"}
+{"who":"andy","mode":"talking-head","say":"Well, burned all my bridges at Dunder Mifflin, and time to become the next American Idol. By winning America's Next A Cappella Sensation. On channel TBD. It's a really cool show, it's like a revision of the whole American Idol, Voice, Sing-Off phenomenon. On this show, all three judges are mean!"}
 {"scene":13}
 {"who":"jim","say":"Sales form for you to sign."}
 {"who":"dwight","say":["You know what to do. ",{"act":"waits for Jim to put form in inbox, signs it and returns it to outbox"}," Ok"]}
@@ -56,9 +56,9 @@
 {"who":"pam","say":"Maybe you should call back?"}
 {"who":"jim","say":"I will. I will."}
 {"scene":16}
-{"who":"jim","say":"The guys at Athlead are still bugging me about this three month roadshow thing. Meeting athletes on their home turf, building relationships. Yeah, it sounds exciting. But I said no, and that's final. I almost lost Pam over this business. I'm not risking that again."}
+{"who":"jim","mode":"talking-head","say":"The guys at Athlead are still bugging me about this three month roadshow thing. Meeting athletes on their home turf, building relationships. Yeah, it sounds exciting. But I said no, and that's final. I almost lost Pam over this business. I'm not risking that again."}
 {"scene":17}
-{"who":"pam","say":"When Jim decided to come back to Scranton full-time, I was relieved, but I also feel a little guilty. I mean, he's giving up this big thing for me. But he seems happy. I mean, he's certainly been goofing around a lot. I love goofy Jim."}
+{"who":"pam","mode":"talking-head","say":"When Jim decided to come back to Scranton full-time, I was relieved, but I also feel a little guilty. I mean, he's giving up this big thing for me. But he seems happy. I mean, he's certainly been goofing around a lot. I love goofy Jim."}
 {"scene":18}
 {"who":"dwight","say":"Welcome."}
 {"who":"jim","say":"He welcomes you."}
@@ -79,16 +79,16 @@
 {"who":"dwight","say":"Ok. Um, new agenda item. Phillip will be joining us in the office today."}
 {"who":"jim","say":"Gotta write that down. Ok, big day today. Airing of the documentary. Who's excited?"}
 {"scene":19}
-{"who":"meredith","say":"I'd better come out of this smelling like a rose. I've been on my best behavior for nine years. If it wasn't for the cameras, I would've done some truly vulgar crap."}
+{"who":"meredith","mode":"talking-head","say":"I'd better come out of this smelling like a rose. I've been on my best behavior for nine years. If it wasn't for the cameras, I would've done some truly vulgar crap."}
 {"scene":20}
-{"who":"stanley","say":"Over the course of this documentary I've had three affairs. If you find my body in a ditch, let me save the police some trouble: my wife did it."}
+{"who":"stanley","mode":"talking-head","say":"Over the course of this documentary I've had three affairs. If you find my body in a ditch, let me save the police some trouble: my wife did it."}
 {"scene":21}
 {"who":"dwight","say":"I'm letting you all off half an hour early to view the documentary. So you can make it up to me by working an extra half an hour tomorrow, or a minute extra for the rest of the month."}
 {"who":"kevin","say":"Ooh, announcement! Some of us whose televisions got broken during an all-you-can-eat shrimp commercial will be watching tonight at Poor Richard's. But note, all are welcome, not just those whose saw an all-you-can-eat shrimp commercial and charged their televisions."}
 {"scene":22}
-{"who":"oscar","say":"I can't believe the doc is finally going to air. When this thing started, I was still having sex with women. As was Kevin, I believe."}
+{"who":"oscar","mode":"talking-head","say":"I can't believe the doc is finally going to air. When this thing started, I was still having sex with women. As was Kevin, I believe."}
 {"scene":23}
-{"who":"creed","say":"This airs tonight? Oh my god. If my parents see this, I am toast."}
+{"who":"creed","mode":"talking-head","say":"This airs tonight? Oh my god. If my parents see this, I am toast."}
 {"scene":24}
 {"who":"andy","say":"This is really huge. This is like the March on Washington but for a singing show. Can you imagine if Martin Luther King were here? And sang \"I Dreamed a Dream\" from Les Mis? With that baritone? That would be historic."}
 {"who":"casey","say":["Whoo-hoo! Casey Dean! Cincinnati, Ohio! ",{"act":"singing"}," Doctor, doctor, gimme the news, I got a great Casey Dean for you."]}
@@ -115,7 +115,7 @@
 {"who":"oscar","say":"Seriously, Kevin. I'm just gonna have to go to the store."}
 {"who":"angela","say":"Ok, you go to the store."}
 {"scene":26}
-{"who":"kevin","say":"Philllip, Phillip, Phillip. It's all about Phillip. I hate Phillip."}
+{"who":"kevin","mode":"talking-head","say":"Philllip, Phillip, Phillip. It's all about Phillip. I hate Phillip."}
 {"scene":27}
 {"who":"dwight","say":"Not now! Private time!"}
 {"who":"jim","say":"I love Star Wars as much as the next guy--"}
@@ -176,13 +176,13 @@
 {"who":"dwight","say":"You don't need to repeat right now, when I'm saying it."}
 {"who":"jim","say":"Alright."}
 {"scene":31}
-{"who":"jim","say":"By 2:00, Dwight will chose himself to be assistant to his own assistant, me."}
+{"who":"jim","mode":"talking-head","say":"By 2:00, Dwight will chose himself to be assistant to his own assistant, me."}
 {"scene":32}
 {"who":"darryl","say":"What up?"}
 {"who":"glenn","say":"What's going on? How was the delivery?"}
 {"who":"darryl","say":"Delivered all my furniture to Philly. Hey, keep it down, though. Nobody knows I'm here."}
 {"scene":33}
-{"who":"darryl","say":"I hate goodbyes, so last week, when I left Dunder Mifflin for good, I pulled the old Irish Exit. Just slipped out without making a big deal. No hard feelings. No feelings at all."}
+{"who":"darryl","mode":"talking-head","say":"I hate goodbyes, so last week, when I left Dunder Mifflin for good, I pulled the old Irish Exit. Just slipped out without making a big deal. No hard feelings. No feelings at all."}
 {"scene":34}
 {"who":"jim","say":"A good assistant knows what their superior is thinking before they even think it. Meredith, what number am I thinking of right now?"}
 {"who":"meredith","say":"Uh, two."}
@@ -308,7 +308,7 @@
 {"who":"stanley","say":"He ain't coming."}
 {"who":"erin","say":"Oh, god!"}
 {"scene":43}
-{"who":"darryl","say":"These dudes are definitely in a weird mood. Picked the wrong day to return a truck."}
+{"who":"darryl","mode":"talking-head","say":"These dudes are definitely in a weird mood. Picked the wrong day to return a truck."}
 {"scene":44}
 {"who":"darryl","say":"Well, it's been great."}
 {"who":"phyllis","say":"Eleven years. A guy is in your life for 11 years and then he's gone for who knows how long."}
@@ -354,11 +354,11 @@
 {"who":"dwight","say":["Oink the pigs, that is very important. ",{"act":"watching Phillip"}]}
 {"who":"esther","say":"Dwight, I'm telling you about all the things that ma said after the horse kicked her in the head. Where are you? Dwight?"}
 {"scene":48}
-{"who":"dwight","say":"The way that boy looks at the Galactica is precisely the way I look at the Galactica. And he eats the same kind of paper I do. Hmm."}
+{"who":"dwight","mode":"talking-head","say":"The way that boy looks at the Galactica is precisely the way I look at the Galactica. And he eats the same kind of paper I do. Hmm."}
 {"scene":49}
 {"who":"dwight","say":[{"act":"puts his grandmother's ring away"}," Thank you, Esther."]}
 {"who":"esther","say":"Bye."}
-{"who":"none","say":[{"act":"Dwight throws \"Now\" beanie at Jim's head"}]}
+{"act":"Dwight throws \"Now\" beanie at Jim's head"}
 {"who":"jim","say":"You threw the summoning bag at me, sir?"}
 {"who":"dwight","say":"I need you to perform a test."}
 {"who":"jim","say":"Perform a test."}
@@ -446,7 +446,7 @@
 {"who":"kevin","say":"You wanna play with the cactus?"}
 {"who":"angela","say":"No, no!"}
 {"scene":57}
-{"who":"kevin","say":"So, me and Phillip were just talking and we decided we're gonna be best friends. He's a little standoffish at first. But once he starts buying you things, man, you can tell he likes you."}
+{"who":"kevin","mode":"talking-head","say":"So, me and Phillip were just talking and we decided we're gonna be best friends. He's a little standoffish at first. But once he starts buying you things, man, you can tell he likes you."}
 {"scene":58}
 {"who":"erin","say":"We have our decision."}
 {"who":"darryl","say":"You chose one thing?"}
@@ -490,14 +490,14 @@
 {"who":"jim","say":"So what is the problem?"}
 {"who":"dwight","say":"Angela."}
 {"scene":62}
-{"who":"none","say":[{"act":"Pam hesitates but puts the DVD into the laptop to watch"}]}
+{"act":"Pam hesitates but puts the DVD into the laptop to watch"}
 {"scene":63}
 {"who":"jim","say":"I don't know what you want me to tell you, man. All I know is that every time I've been faced with a tough decision, there's only one thing that outweighs every other concern. One thing that will make you give up on everything you thought you knew, every instinct, every rational calculation."}
 {"who":"dwight","say":"Some sort of virus?"}
 {"who":"jim","say":"Love."}
 {"who":"dwight","say":"Oh."}
 {"scene":64}
-{"who":"none","say":[{"act":"Pam starts the video; title screen reads \"Beesly--You think I'll have regrets. I asked the doc crew to help me show you why I won't...\"; highlights of Pam and Jim from the documentary play over Snow Patrol's \"Open Your Eyes\""}]}
+{"act":"Pam starts the video; title screen reads \"Beesly--You think I'll have regrets. I asked the doc crew to help me show you why I won't...\"; highlights of Pam and Jim from the documentary play over Snow Patrol's \"Open Your Eyes\""}
 {"scene":65}
 {"who":"jim","say":"Dwight, listen: no matter what happens, you gotta forget about all the other stuff. You gotta forget about logic and fear and doubt. You just gotta do everything you can to get to the one woman who's gonna make all this worth it. At the end of the day, you gotta jump. You love Angela, Dwight. I think you always have."}
 {"who":"dwight","say":"You're a good assistant, Jim."}
@@ -515,7 +515,7 @@
 {"who":"erin","say":"Ok, everybody ready?"}
 {"who":"phyllis","say":["Hit it, red! ",{"act":"\"Boogie Wonderland\" by Earth Wind & Fire plays as Darryl dances with each member of the office"}]}
 {"scene":68}
-{"who":"darryl","say":"I wanted to leave quietly. It seemed dignified. But having Kevin grind up on my front while Erin pretends to hump me from behind is a more accurate tribute to my years here. I'm gonna miss these guys."}
+{"who":"darryl","mode":"talking-head","say":"I wanted to leave quietly. It seemed dignified. But having Kevin grind up on my front while Erin pretends to hump me from behind is a more accurate tribute to my years here. I'm gonna miss these guys."}
 {"scene":69}
 {"who":"oscar","say":"Ok, I've got my--"}
 {"who":"meredith","say":"See you guys at Poor Richard's, all right?"}

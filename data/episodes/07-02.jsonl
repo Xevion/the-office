@@ -4,7 +4,7 @@
 {"who":"dwight","say":"Why didn't I think of this before? Did you know that there is a daycare center opening right here in this building?"}
 {"who":"jim","say":"Is there really?"}
 {"scene":2}
-{"who":"dwight","say":["Now that I own the building, I'm looking for new sources of revenue. And a daycare center... Ha ha ha ",{"act":"laughing maniacally"}," Well I guess it's not an evil idea. It's just a regular idea. But there is no good laugh for a regular idea."]}
+{"who":"dwight","mode":"talking-head","say":["Now that I own the building, I'm looking for new sources of revenue. And a daycare center... Ha ha ha ",{"act":"laughing maniacally"}," Well I guess it's not an evil idea. It's just a regular idea. But there is no good laugh for a regular idea."]}
 {"scene":3}
 {"who":"dwight","say":"Welcome to the Sesame Avenue Daycare Center for infants and toddlers."}
 {"who":"jim","say":"Aaah!"}
@@ -36,9 +36,9 @@
 {"who":"toby","say":"What's something that you..."}
 {"who":"michael","say":"This is the worst! You are the worst! I hate looking at your face! I wanna smash it!"}
 {"scene":5}
-{"who":"michael","say":"Ok, you know what? I made a mistake. I committed corporate punishment. My bad. It's over. It's done. But my punishment is ... um ... worse than hell."}
+{"who":"michael","mode":"talking-head","say":"Ok, you know what? I made a mistake. I committed corporate punishment. My bad. It's over. It's done. But my punishment is ... um ... worse than hell."}
 {"scene":6}
-{"who":"toby","say":"Michael has been assigned six hours of mandatory counseling with a trained professional. I actually have a degree in social work. I mean, I know a lot of people would ask a few standard questions, and check off a few boxes, but I've got a chance to do some good here."}
+{"who":"toby","mode":"talking-head","say":"Michael has been assigned six hours of mandatory counseling with a trained professional. I actually have a degree in social work. I mean, I know a lot of people would ask a few standard questions, and check off a few boxes, but I've got a chance to do some good here."}
 {"scene":7}
 {"who":"michael","say":"I know what you want to ask me. \"Did your mom ever see you naked?\""}
 {"who":"toby","say":"We can do this with more privacy."}
@@ -55,16 +55,16 @@
 {"scene":9}
 {"who":"toby","say":"I'd like you to imagine a place where you feel very peaceful. For me, it's the walk from the yogurt shop to my car after I drop my daughter off on Sunday afternoons."}
 {"scene":10}
-{"who":"phyllis","say":"I'm glad Michael is getting help. He as a lot of issues, and he's stupid."}
+{"who":"phyllis","mode":"talking-head","say":"I'm glad Michael is getting help. He as a lot of issues, and he's stupid."}
 {"scene":11}
-{"who":"pam","manner":"on phone","say":"Look, I'm not going to tell you that we have lower prices. Is price something that is important to you? Ok, well let me know if anything changes."}
+{"who":"pam","manner":"on the phone","say":"Look, I'm not going to tell you that we have lower prices. Is price something that is important to you? Ok, well let me know if anything changes."}
 {"who":"jim","say":"Pam?"}
 {"who":"pam","say":"I can't do this. I don't have this sales gene, or whatever it is. Tell me everything is going to be ok."}
 {"who":"jim","say":"Everything is going to be ok."}
 {"who":"pam","say":"Tell me I'm good at sales."}
 {"who":"jim","say":"You're good... you're good at sales."}
 {"scene":12}
-{"who":"pam","say":"The unfair thing about working in sales is that your salary is almost all commission. So, you suck at sales, you make almost no money. I guess that's fair."}
+{"who":"pam","mode":"talking-head","say":"The unfair thing about working in sales is that your salary is almost all commission. So, you suck at sales, you make almost no money. I guess that's fair."}
 {"scene":13}
 {"who":"andy","say":"Dwight?"}
 {"who":"dwight","say":"What?"}
@@ -84,7 +84,7 @@
 {"who":"jim","say":"Wait, wait, wait. That's actually a really good idea Kelly."}
 {"who":"kelly","say":"What did I say?"}
 {"scene":14}
-{"who":"kelly","say":"I talk a lot, so I've learned to just tune myself out."}
+{"who":"kelly","mode":"talking-head","say":"I talk a lot, so I've learned to just tune myself out."}
 {"scene":15}
 {"who":"jim","say":"Dwight, how about this? Instead of boycotting, you and I, together, go down to that store and we teach those snobs a lesson."}
 {"who":"andy","say":"No, you and I... and I. I'm going to come with you."}
@@ -103,7 +103,7 @@
 {"who":"michael","say":"You know, do you have any idea how angry this is making me?"}
 {"who":"toby","say":"Tell me!"}
 {"scene":18}
-{"who":"toby","say":"I think we might be about to maybe really get somewhere."}
+{"who":"toby","mode":"talking-head","say":"I think we might be about to maybe really get somewhere."}
 {"scene":19}
 {"who":"michael","say":"Yes, I will. I will talk alright. Be careful what you wish for Toby."}
 {"scene":20}
@@ -124,7 +124,7 @@
 {"who":"window-treatment-guy","say":"Can I show you a few samples?"}
 {"who":"pam","say":"Oh, we're not interested. We're not interested at all."}
 {"scene":22}
-{"who":"pam","say":"There are a few ways to get promoted. One is to wait for an opening and apply for it. That's the main way. But this could work."}
+{"who":"pam","mode":"talking-head","say":"There are a few ways to get promoted. One is to wait for an opening and apply for it. That's the main way. But this could work."}
 {"scene":23}
 {"who":"michael","say":"Toby, can I really tell you anything?"}
 {"who":"toby","say":"Of course."}
@@ -151,7 +151,7 @@
 {"who":"dwight","say":"Really?"}
 {"who":"oscar","say":"Maybe something not so monochromatic. Not so matching."}
 {"who":"dwight","say":"Wait. Less matching to appear more rich?"}
-{"who":"ryan","say":["The glasses are a little...  ",{"act":"Dwight drops glasses to the floor, stomps on them"}]}
+{"who":"ryan","say":["The glasses are a little... ",{"act":"Dwight drops glasses to the floor, stomps on them"}]}
 {"who":"pam","say":"I liked them."}
 {"who":"kelly","say":"I thought they were kind of cute."}
 {"who":"ryan","say":"Yeah, I liked them too."}
@@ -190,7 +190,7 @@
 {"who":"dwight","say":"Thank you."}
 {"who":"erin","say":["Dwight ",{"act":"snaps a picture with a disposable camera, then drops the camera in the trash can"}]}
 {"scene":30}
-{"who":"erin","say":"Disposable cameras are fun, although it does seem wasteful and you don't ever get to see your pictures. If it's an important even that you want to remember, I recommend using a real camera. But I don't care if I forget today."}
+{"who":"erin","mode":"talking-head","say":"Disposable cameras are fun, although it does seem wasteful and you don't ever get to see your pictures. If it's an important even that you want to remember, I recommend using a real camera. But I don't care if I forget today."}
 {"scene":31}
 {"who":"toby","say":"We can play something more complicated if you like."}
 {"who":"michael","say":"This is plenty complicated."}
@@ -232,7 +232,7 @@
 {"scene":35}
 {"who":"pam","say":["Hey Michael, um... about three months ago, I was talking to... ",{"act":"Michael grabs form and signs it without reading."}]}
 {"scene":36}
-{"who":"pam","say":"There are a lot of one person departments here, so, there's a lot of department heads. But I'm off to a good start. Oh, man! If I could pull this off, it will be scam of all scams. And yet very helpful to everyone."}
+{"who":"pam","mode":"talking-head","say":"There are a lot of one person departments here, so, there's a lot of department heads. But I'm off to a good start. Oh, man! If I could pull this off, it will be scam of all scams. And yet very helpful to everyone."}
 {"scene":37}
 {"who":"gabe","say":"So, Corporate got your evaluations, and they want me to check, is that really how you feel about Michaels situation?"}
 {"who":"toby","say":"Yes."}
@@ -266,7 +266,7 @@
 {"who":"gabe","say":"Nope."}
 {"who":"pam","say":"I'll get it right away."}
 {"scene":40}
-{"who":"pam","say":"The first lesson of watching World Poker Tour at 2:00 AM, you play the opponent. Not the cards."}
+{"who":"pam","mode":"talking-head","say":"The first lesson of watching World Poker Tour at 2:00 AM, you play the opponent. Not the cards."}
 {"scene":41}
 {"who":"jim","say":"Is that what you were here for? A crystal wizard? I like it."}
 {"who":"dwight","say":"It is a pewter wizard holding a crystal."}

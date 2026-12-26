@@ -3,7 +3,7 @@
 {"who":"kelly","say":"I heard your momma had more bacteria per square inch than a toilet seat."}
 {"who":"michael","say":"That's true, that's true. I dated her momma, and you know what-"}
 {"who":"jim","say":"Stop."}
-{"who":"michael","manner":"under his breath","say":"Um... kay. Uh, alright."}
+{"who":"michael","manner":"under their breath","say":"Um... kay. Uh, alright."}
 {"who":"pam","say":"One of the simplest ways to cut down on the spread of germs is to use something called the vampire cough."}
 {"who":"erin","say":"Di-Did you say vampire?"}
 {"who":"pam","say":["Oh, no, it's just that if a vampire had to cough, he would do it like this. ",{"act":"coughs into elbow"}]}
@@ -20,7 +20,7 @@
 {"who":"dwight","say":"Yes. I would welcome it."}
 {"who":"jim","say":[{"act":"sneezes on Dwight, looks at camera"}," You're welcome."]}
 {"scene":2}
-{"who":"dwight","say":"The principle is sound. To avoid illness, expose yourself to germs, enabling your immune system to develop antibodies. I don't know why everyone doesn't do this. Maybe they have something against living forever."}
+{"who":"dwight","mode":"talking-head","say":"The principle is sound. To avoid illness, expose yourself to germs, enabling your immune system to develop antibodies. I don't know why everyone doesn't do this. Maybe they have something against living forever."}
 {"scene":3}
 {"who":"angela","say":["Jim. Pam. ",{"act":"gasps, speaks in baby voice"}," And the precious bundle of God's gift to everything. ",{"act":"back to her normal voice"}," I wish you both a pleasant day. ",{"act":"baby voice"}," And you too. Yes. Praise God. Ok."]}
 {"scene":4}
@@ -34,15 +34,15 @@
 {"who":"ryan","say":"Hope you brought your pipes. We're about to smoke the opium of the masses."}
 {"who":"michael","say":["Oh, yes. ",{"act":"mimicking smoking"}," Doobie-doobie doo."]}
 {"scene":6}
-{"who":"michael","say":"I invited everyone in the office because it's not a day for just Jim or Pam or the baby or me. It is about us all. And I thought we should all celebrate... my joy. And our, all of ours joys."}
+{"who":"michael","mode":"talking-head","say":"I invited everyone in the office because it's not a day for just Jim or Pam or the baby or me. It is about us all. And I thought we should all celebrate... my joy. And our, all of ours joys."}
 {"scene":7}
 {"who":"andy","say":[{"act":"looking at Cece, under his breath"}," Ah, man. ",{"act":"looks at Erin talking to Gabe"}]}
 {"scene":8}
-{"who":"andy","say":"Does the Nard-dog want Nard-pups? Yeah. I want a big ol' litter of Nard-pups. All jumping around, sucking on the teet. Put 'em in a box, give 'em to my neighbors. Yeah, I want kids."}
+{"who":"andy","mode":"talking-head","say":"Does the Nard-dog want Nard-pups? Yeah. I want a big ol' litter of Nard-pups. All jumping around, sucking on the teet. Put 'em in a box, give 'em to my neighbors. Yeah, I want kids."}
 {"scene":9}
 {"who":"dwight","say":[{"act":"handing out cards"}," For all your paper and printer needs. For all your paper and printer needs. For all your paper and printer needs."]}
 {"scene":10}
-{"who":"toby","say":"Sunday church service... it's been a few years. The Big Guy and I, we got some catching up to do."}
+{"who":"toby","mode":"talking-head","say":"Sunday church service... it's been a few years. The Big Guy and I, we got some catching up to do."}
 {"scene":11}
 {"who":"michael","say":[{"act":"in an old man mobster voice"}," Hey. Hey. I got an offer that you can't refuse. Scooch over."]}
 {"who":"pam","say":"Oh, Michael, this is just for family."}
@@ -63,7 +63,7 @@
 {"who":"michael","say":"No, I have plenty of friends, so... all right, well, you have great seats. Enjoy the show."}
 {"who":"pam","say":"Okay. Thank you for coming, Michael."}
 {"scene":12}
-{"who":"michael","say":"I don't even know how to say this, but Cece is turning out to be a little b-i-t-c-h. And that's not true, but her parents are kind of boxing me out."}
+{"who":"michael","mode":"talking-head","say":"I don't even know how to say this, but Cece is turning out to be a little b-i-t-c-h. And that's not true, but her parents are kind of boxing me out."}
 {"scene":13}
 {"who":"church-congregation","manner":"singing","say":"We ask you, Lord, come to our aid."}
 {"who":"pastor","say":"Good morning."}
@@ -99,7 +99,7 @@
 {"who":"jim","say":"I did... say that."}
 {"who":"pastor","say":"At this time, will the families please come join me?"}
 {"scene":19}
-{"who":"michael","say":"Jim and Pam and Cece really seem to be clicking. They are totally gelling. It's as if they leave my office and they go to another office that sells happiness. And good for them. That's great, because, you know, the paper industry's not gonna last forever."}
+{"who":"michael","mode":"talking-head","say":"Jim and Pam and Cece really seem to be clicking. They are totally gelling. It's as if they leave my office and they go to another office that sells happiness. And good for them. That's great, because, you know, the paper industry's not gonna last forever."}
 {"scene":20}
 {"who":"pastor","say":"Before we go, I'd like to remind everyone that the \"Halberts\" have been kind enough to host a reception next door immediately following the service."}
 {"who":"jim","say":"Mm. No. Wrong on both counts."}
@@ -119,7 +119,7 @@
 {"who":"michael","say":[{"act":"walking around and greeting people"}," How are you? Good morning. Good morning."]}
 {"who":"lady","say":"Good morning."}
 {"scene":24}
-{"who":"michael","say":"I am feeling this. Call it the Holy Spirit or the passion of the Christ. I am loving these people."}
+{"who":"michael","mode":"talking-head","say":"I am feeling this. Call it the Holy Spirit or the passion of the Christ. I am loving these people."}
 {"scene":25}
 {"who":"jim","say":"Hey."}
 {"who":"doug","say":"I'm Doug Mcpherson, Davey's uncle."}
@@ -279,7 +279,7 @@
 {"who":"kevin","say":[{"act":"reaching into her purse"}," Give me the baby!"]}
 {"who":"angela","say":"What? Kevin!"}
 {"who":"helene","say":[{"act":"holding the baby, walks up to Jim"}," Hi, honey. I was just changing the baby."]}
-{"who":"jim","manner":"baby voice","say":"Hi."}
+{"who":"jim","manner":"in a baby voice","say":"Hi."}
 {"who":"pam","say":[{"act":"walks up"}," Honey."]}
 {"who":"jim","say":[{"act":"to Cece"}," Hi. ",{"act":"to everyone"}," All right. Travel safe, Angela."]}
 {"who":"angela","say":"Did you think I stole your baby?"}

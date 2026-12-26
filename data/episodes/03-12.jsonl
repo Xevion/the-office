@@ -33,7 +33,7 @@
 {"who":"angela","say":"Is it a big deal? Is it Kevin?"}
 {"who":"kevin","say":"... Do you really not know? Because it is a big deal."}
 {"scene":3}
-{"who":"andy","say":"Five of us transferred from Stamford. There are two of us left. Me and Karen. It's like we are touring Willy Wonka's Chocolate Factory and dropping off one by one. Well, guess what? I am not falling in a chocolate river."}
+{"who":"andy","mode":"talking-head","say":"Five of us transferred from Stamford. There are two of us left. Me and Karen. It's like we are touring Willy Wonka's Chocolate Factory and dropping off one by one. Well, guess what? I am not falling in a chocolate river."}
 {"scene":4}
 {"who":"angela","say":["Everything ok? ",{"act":"Takes candy from Pam's desk"}]}
 {"who":"dwight","say":"Everything is fine. You are in the clear."}
@@ -55,13 +55,13 @@
 {"who":"michael","say":"You can't pass. You've got to pick somebody."}
 {"who":"stanley","say":"... I'll take the kid."}
 {"scene":6}
-{"who":"ryan","say":"I am very flattered. I was his second choice after \"Pass.\""}
+{"who":"ryan","mode":"talking-head","say":"I am very flattered. I was his second choice after \"Pass.\""}
 {"scene":7}
 {"who":"michael","say":"So that just leaves Dwight and Jim."}
 {"who":"dwight","say":"Ok, wait. Does anyone want to trade?"}
 {"who":"jim","say":"Yup. I'll trade."}
 {"scene":8}
-{"who":"jim","say":"Dwight and I used to go on sales calls all the time. In fact, I have a picture to remember that time. Oh young Jim. There is just so much I need to warn you about. And yet, tragically, I cannot."}
+{"who":"jim","mode":"talking-head","say":"Dwight and I used to go on sales calls all the time. In fact, I have a picture to remember that time. Oh young Jim. There is just so much I need to warn you about. And yet, tragically, I cannot."}
 {"scene":9}
 {"who":"andy","say":"Sebring by Chrysler. Heck of a... motor... carriage."}
 {"who":"michael","say":"Dwight?"}
@@ -89,7 +89,7 @@
 {"scene":11}
 {"who":"michael","say":"Here we go."}
 {"scene":12}
-{"who":"andy","say":"In order to take down Dwight, I have to chip away at his ally, which, in this case, is Michael. Here's the good news. Every success I've ever had at my job or with the lady-folk has come from my ability to slowly and painfully wear someone down."}
+{"who":"andy","mode":"talking-head","say":"In order to take down Dwight, I have to chip away at his ally, which, in this case, is Michael. Here's the good news. Every success I've ever had at my job or with the lady-folk has come from my ability to slowly and painfully wear someone down."}
 {"scene":13}
 {"who":"andy","say":"What's the deal with Dwight doing your laundry?"}
 {"who":"michael","say":"Ugh... that is a long story. Um, couple of months ago, Dwight tried to go behind my back with Jan and get my job and I am now having him do my laundry as punishment."}
@@ -116,7 +116,7 @@
 {"who":"andy","say":"I think you have assembled an amazing team at Scranton. It's really a pleasure to be a part of it. It's like, everyone has their own special skill, you know, just like the Superfriends. Except for Dwight, who is more like a SuperDud. I mean, he would be a Superfriend if there was a Superfriend whose super power was always being late. You know?"}
 {"who":"michael","say":"Hawkman."}
 {"scene":19}
-{"who":"andy","say":"My plan is taking longer than I thought but I don't give up easily. I have walked two marathons."}
+{"who":"andy","mode":"talking-head","say":"My plan is taking longer than I thought but I don't give up easily. I have walked two marathons."}
 {"who":"michael","say":[{"act":"Walks out of the Ladies' Restroom"}," Let's go. The men's room was disgusting."]}
 {"scene":20}
 {"who":"jim","say":"After you sir."}
@@ -156,7 +156,7 @@
 {"who":"phyllis","say":"It's a big order. Thanks Kenny."}
 {"who":"karen","say":"Yeah, thank you."}
 {"who":"phyllis","say":"Hey, how's Annie?"}
-{"who":"kenny","say":"Oh, she's great. This is us last year in Bermuda. Lovely place. You ever been to Bermuda?"}
+{"who":"salesman-kenny","say":"Oh, she's great. This is us last year in Bermuda. Lovely place. You ever been to Bermuda?"}
 {"scene":26}
 {"who":"julius","say":"Stanley Hudson."}
 {"who":"stanley","say":"Ah, Julius, how's it goin'?"}
@@ -175,7 +175,7 @@
 {"who":"man","say":"Yeah, sure, go ahead."}
 {"who":"dwight","say":"Thanks."}
 {"who":"jim","say":"Let me talk to you about a few of the other things we can offer. Namely, we know the tax season is coming up, so by April 1st we can have you fully stocked."}
-{"who":"dwight","manner":"On Phone","say":"One..."}
+{"who":"dwight","manner":"on the phone","say":"One..."}
 {"who":"jim","say":"We have discount prices on ink cartridges..."}
 {"who":"dwight","say":"Three..."}
 {"who":"jim","say":"And, also, any forms that you are going to need..."}
@@ -212,7 +212,7 @@
 {"who":"andy","say":"That's weird. Because I was just walking past his desk and I saw this, which is a tollbooth receipt from New York City, stamped really early this morning. So, why would Dwight go to New York without telling anyone? Do you think he went to see Jan? That's not like him. Is it? Someone told me a story about this, with, like, laundry and betrayal. Did you betray Dwight and try to steal his job or something?"}
 {"who":"michael","say":"No, you are remembering it wrong."}
 {"scene":32}
-{"who":"michael","say":"Dwight betrayed me once before. So this is his strike two. You know what they say? Fool me once, strike one. But fool me twice, strike three."}
+{"who":"michael","mode":"talking-head","say":"Dwight betrayed me once before. So this is his strike two. You know what they say? Fool me once, strike one. But fool me twice, strike three."}
 {"scene":33}
 {"who":"dwight","say":"I like Karen. She's pretty and appears intelligent."}
 {"who":"jim","say":"Well, I like pretty women who have the appearance of intelligence."}
@@ -258,18 +258,58 @@
 {"scene":39}
 {"who":"dwight","say":"Ahem-hem-hem. May I have your attention please? This will only take a moment of your time. Although I love this company more than almost anything in the world, I have decided to step down from my post and spend more time with my family. I do not fear the unknown and I will meet my new challenges head-on and I will succeed. And I will laugh in the faces of those who doubt me. It has been a pleasure working with some of you and I will not forget those of you soon but remember, while today it is me, we all shall fall. In other words, I am quitting. So... ."}
 {"scene":40}
-{"who":"andy","say":"Oompa-Loompa Doompity-Dawesome, Dwight is now gone which is totally awesome.  Why was he gone, he was such a nice guy?  No, he was not.  He was a total douche.  Doompity-doomp."}
+{"who":"andy","say":"Oompa-Loompa Doompity-Dawesome, Dwight is now gone which is totally awesome. Why was he gone, he was such a nice guy? No, he was not. He was a total douche. Doompity-doomp."}
 {"scene":41}
 {"who":"dwight","say":"I would like to give the rest of my belongings to Michael Scott. Just take them. Except this."}
 {"who":"michael","say":"Good luck."}
 {"scene":42}
-{"who":"ryan","say":"Dwight will be missed. Not by me so much, but, he will be missed."}
+{"who":"ryan","mode":"talking-head","say":"Dwight will be missed. Not by me so much, but, he will be missed."}
 {"scene":43}
-{"who":"angela","say":"Dwight, from sales, was one of the most honorable and efficient employees this company has ever had."}
+{"who":"angela","mode":"talking-head","say":"Dwight, from sales, was one of the most honorable and efficient employees this company has ever had."}
 {"scene":44}
-{"who":"dwight","say":"One of my life goals was to die right here in my desk chair. And today, that dream was shattered."}
+{"who":"dwight","mode":"talking-head","say":"One of my life goals was to die right here in my desk chair. And today, that dream was shattered."}
 {"scene":45}
 {"who":"jim","say":["Hey man. ",{"act":"Dwight hugs Jim and leaves"}]}
 {"who":"karen","say":"What happened on your sales call?"}
 {"scene":46}
-{"who":"andy","say":["Um, am I happy the way things turned out? Oh, well, happy's such an ugly word. But, um, I saw what needed to be done and I did it and now I'm thrilled. So, it's pretty... ",{"act":"camera had focused in on Angela watching"}," Hello? Pretty good."]}
+{"who":"andy","mode":"talking-head","say":["Um, am I happy the way things turned out? Oh, well, happy's such an ugly word. But, um, I saw what needed to be done and I did it and now I'm thrilled. So, it's pretty... ",{"act":"camera had focused in on Angela watching"}," Hello? Pretty good."]}
+{"scene":47,"rerun":true}
+{"who":"pam","say":["Dunder Mifflin, this is Pam. ",{"act":"excited"}," This is Pam. I did?"]}
+{"scene":48,"rerun":true}
+{"who":"pam","mode":"talking-head","say":"Yeah I did a watercolor of Frances Willard Elementary School for a contest they were having. They were calling with the results. And I won. I won! My painting won. So I like to thank my mom for always encouraging me. And I like to thank my dad for buying me my first set of art pencils. And I'd like to thank the sixth grade class that picked me."}
+{"scene":49,"rerun":true}
+{"who":"pam","say":"Hey Kev, guess what. I won an art contest today."}
+{"who":"kevin","say":"How much did you win?"}
+{"who":"pam","say":"$100."}
+{"who":"kevin","say":"I won $400 bucks on the Celtics game last night."}
+{"who":"pam","say":"Cool. Congratulations."}
+{"who":"kevin","say":"Thanks, so sweet."}
+{"scene":50,"rerun":true}
+{"who":"pam","say":"Hey, Angela. I got good news today too. I won an art contest."}
+{"who":"angela","say":"That's great Pam. I like having these little moments with you. You know what? Sprinkles recently had kittens."}
+{"who":"pam","say":"Oh."}
+{"who":"angela","say":"I would like to offer you the dominant male. His name is Ash."}
+{"who":"pam","say":"Oh?"}
+{"who":"angela","say":"Mmm-hmm."}
+{"who":"pam","say":"Hmm. I don't think so. But thanks. My building manager... is... You understand."}
+{"who":"angela","say":"Well then. Have a nice day."}
+{"scene":51,"rerun":true}
+{"who":"jim","say":"Beesley, coffee?"}
+{"who":"pam","say":"No, thanks. I had some already."}
+{"who":"jim","say":"All right."}
+{"who":"pam","say":"Oh, but, hey, Jim."}
+{"who":"jim","say":"Yeah."}
+{"who":"pam","say":"I won an art contest today."}
+{"who":"jim","say":["No way! All right Pam. Congratulations. ",{"act":"high five"}]}
+{"who":"pam","say":"Thanks."}
+{"who":"jim","say":"Which one was it?"}
+{"who":"pam","say":"I sent in one of my watercolors."}
+{"who":"jim","say":"Cool."}
+{"who":"pam","say":"It was the new one I did."}
+{"who":"jim","say":"Oh"}
+{"who":"karen","say":"You ready Jim?"}
+{"who":"jim","say":"Yeah. Can I see it when I get back?"}
+{"who":"pam","say":"Yeah."}
+{"who":"jim","say":"Congratulations."}
+{"who":"pam","say":"Thanks."}
+{"who":"jim","say":"Big deal."}

@@ -1,27 +1,27 @@
 {"scene":1}
 {"who":"pam","manner":"on the phone","say":"Well, I should go."}
-{"who":"jim","say":"Alright.  I'll tell everybody here that you say hi."}
-{"who":"pam","say":"No, don't.  I'm mad at them."}
+{"who":"jim","say":"Alright. I'll tell everybody here that you say hi."}
+{"who":"pam","say":"No, don't. I'm mad at them."}
 {"who":"jim","say":"Why, what happened?"}
 {"who":"pam","say":"Not one of them called to congratulate me on our engagement."}
-{"who":"jim","say":"Ah.  That... they might be off the hook for because I... didn't tell them."}
-{"who":"pam","say":"What?  Why not?"}
+{"who":"jim","say":"Ah. That... they might be off the hook for because I... didn't tell them."}
+{"who":"pam","say":"What? Why not?"}
 {"who":"jim","say":"I just didn't, you know, want a deal."}
 {"who":"pam","say":"Come on, it won't be that bad."}
-{"who":"jim","say":["OK.  You know what?  Here we go. ",{"act":"stands up"}," Uh, everybody?  I just want to make an announcement.  Pam and I are engaged."]}
+{"who":"jim","say":["OK. You know what? Here we go. ",{"act":"stands up"}," Uh, everybody? I just want to make an announcement. Pam and I are engaged."]}
 {"who":"pam","say":[{"act":"speakerphone"}," Hi everyone!"]}
 {"who":"oscar","say":"I thought you were already engaged."}
 {"who":"jim","say":"Nope."}
-{"who":"angela","say":"That was Roy.  She was engaged to Roy."}
+{"who":"angela","say":"That was Roy. She was engaged to Roy."}
 {"who":"jim","say":"Thank you Angela."}
-{"who":"kevin","say":"I got a gift for Pam and Roy.  Do I have to get another one?"}
+{"who":"kevin","say":"I got a gift for Pam and Roy. Do I have to get another one?"}
 {"who":"jim","say":"Yes."}
 {"who":"andy","say":"A little close to my engagement there Tuna, what's your game here?"}
 {"who":"jim","say":"To get married."}
 {"who":"dwight","say":[{"act":"raises hand"}," She's not a virgin, you know."]}
 {"who":"pam","say":"Wow."}
 {"who":"michael","say":[{"act":"walking in"}," What's going on?"]}
-{"who":"pam","say":["No, nothing.  Nothing Michael!  Just saying hi. ",{"act":"Michael waves \"hi\" at the phone"}]}
+{"who":"pam","say":["No, nothing. Nothing Michael! Just saying hi. ",{"act":"Michael waves \"hi\" at the phone"}]}
 {"who":"creed","say":"The tall guy got engaged."}
 {"who":"michael","to":"jim","say":"To be married?"}
 {"who":"jim","say":["Yep. ",{"act":"Michael hugs/tackles Jim"}]}
@@ -29,124 +29,124 @@
 {"scene":2}
 {"who":"holly","say":["Pencils down! ",{"act":"Dwight quickly puts his pencil down"}," Just kidding, take your time."]}
 {"scene":3}
-{"who":"holly","say":"Today is ethics day.  After they finish their quiz I'm going to run my first ethics meeting here.  It's gonna be insaaaaane.  No, it's not.  I have to read from the binder."}
+{"who":"holly","mode":"talking-head","say":"Today is ethics day. After they finish their quiz I'm going to run my first ethics meeting here. It's gonna be insaaaaane. No, it's not. I have to read from the binder."}
 {"scene":4}
 {"who":"dwight","say":[{"act":"trying to assist Michael, who is trying to press play on a CD player"}," I got it, I got it. ",{"act":"Olivia Newton-John's \"Let's Get Physical\" starts to play as Holly and Michael jog into the meeting room, dancing"}]}
-{"who":["michael","holly"],"as":"{michael} & {holly}","say":"Let's get ethical!  Ethical!  I wanna get ethical!  Let's get into Ethics yeah!  Let me hear that Dunder Mifflin talk!  Your body talk.  Let me hear your body talk."}
-{"who":"michael","say":"WOO!  Alright!"}
+{"who":["michael","holly"],"as":"{michael} & {holly}","say":"Let's get ethical! Ethical! I wanna get ethical! Let's get into Ethics yeah! Let me hear that Dunder Mifflin talk! Your body talk. Let me hear your body talk."}
+{"who":"michael","say":"WOO! Alright!"}
 {"scene":5}
-{"who":"michael","say":"\"Why are you helping her?  You're not even dating.\"  She's my friend... and... ultimately my strategy is to merge this into a relationship... without her even knowing. Uh..."}
+{"who":"michael","mode":"talking-head","say":"\"Why are you helping her? You're not even dating.\" She's my friend... and... ultimately my strategy is to merge this into a relationship... without her even knowing. Uh..."}
 {"scene":6}
 {"who":"michael","say":["Ok, let's give it for Miss... Holly Flaaaax! ",{"act":"everyone claps"}]}
 {"who":"holly","say":["Thanks Michael. ",{"act":"Michael groans exhaustingly"}," Today we're going to have a business ethics seminar because recently, without mentioning any names, there has been some misconduct at corporate and we have a very strict ethics policy and that employee has been fired."]}
-{"who":"kevin","say":["Oh come on!  He's right there. ",{"act":"points at Ryan"}," He was hired.  ",{"act":"to Jim"}," Oh check it out, \"Hired Guy.\""]}
+{"who":"kevin","say":["Oh come on! He's right there. ",{"act":"points at Ryan"}," He was hired. ",{"act":"to Jim"}," Oh check it out, \"Hired Guy.\""]}
 {"who":"jim","say":["Nice. ",{"act":"they bump fists"}]}
-{"who":"ryan","say":["Ok, elephant in the room.  Let's talk about it.  Do I regret what I did?  Of course I do.  Even though it was an amazing ride, and I'll give you an example.  Anyone see Survivor season six? ",{"act":"Dwight raises his hand"}," Anyone know Joanna on that show? ",{"act":"Dwight nods"}," In New York City, I hooked up with a girl who looked exactly like that.  Indistinguishable. So..."]}
-{"who":"michael","say":[{"act":"clapping"}," Ok.  Well done.  Good speech Ryan, you're a good guy."]}
-{"who":"holly","say":"Let's start discussing those questionnaires that you filled in this morning.  It is wrong to make personal calls during work hours. Now, some of you marked that you very strongly agree.  But ideally you would have selected totally agree."}
+{"who":"ryan","say":["Ok, elephant in the room. Let's talk about it. Do I regret what I did? Of course I do. Even though it was an amazing ride, and I'll give you an example. Anyone see Survivor season six? ",{"act":"Dwight raises his hand"}," Anyone know Joanna on that show? ",{"act":"Dwight nods"}," In New York City, I hooked up with a girl who looked exactly like that. Indistinguishable. So..."]}
+{"who":"michael","say":[{"act":"clapping"}," Ok. Well done. Good speech Ryan, you're a good guy."]}
+{"who":"holly","say":"Let's start discussing those questionnaires that you filled in this morning. It is wrong to make personal calls during work hours. Now, some of you marked that you very strongly agree. But ideally you would have selected totally agree."}
 {"who":"phyllis","say":"I thought very strongly agree sounded stronger than totally agree."}
 {"who":"holly","say":"Corporate would like to emphasize that ideally you would all totally agree with that statement."}
 {"who":"michael","say":["Well, I think we can all totally agree that Holly is totally fantastic. ",{"act":"claps"}]}
-{"who":"holly","say":"Thank you.  In fact, spending a half hour at the water cooler during work hours is a form of stealing."}
+{"who":"holly","say":"Thank you. In fact, spending a half hour at the water cooler during work hours is a form of stealing."}
 {"who":"kelly","say":"What?"}
-{"who":"holly","say":"Yes, it's called time theft, and it's the same as taking money from the company.  Can anyone think of examples of things that are over the line time wasters?"}
+{"who":"holly","say":"Yes, it's called time theft, and it's the same as taking money from the company. Can anyone think of examples of things that are over the line time wasters?"}
 {"who":"stanley","say":"This meeting."}
 {"who":"andy","say":"Hey-oh!"}
 {"who":"dwight","say":"Yes."}
 {"who":"michael","to":"holly","say":"Can't set 'em up like that."}
-{"who":"kelly","say":"Why is ok for smokers to take breaks all the time?  If I want to go outside and hang out once an hour, then I'll just take up smoking.  I'll do it.  I don't care."}
-{"who":"meredith","say":"I'll smoke with you.  I got a bag of cigars in my purse."}
+{"who":"kelly","say":"Why is ok for smokers to take breaks all the time? If I want to go outside and hang out once an hour, then I'll just take up smoking. I'll do it. I don't care."}
+{"who":"meredith","say":"I'll smoke with you. I got a bag of cigars in my purse."}
 {"who":"holly","say":"Stealing office supplies is another big ethical area that there seems to be some confusion about."}
-{"who":"michael","say":["Can we have a moment?  ",{"act":"whispering"}," Can I talk to you for a sec?  Lot of good stuff. And you look... you look fantastic."]}
+{"who":"michael","say":["Can we have a moment? ",{"act":"whispering"}," Can I talk to you for a sec? Lot of good stuff. And you look... you look fantastic."]}
 {"who":"dwight","say":"Michael."}
 {"who":"michael","say":"Yeah."}
 {"who":"dwight","say":"What should we be working on while you guys are talking?"}
-{"who":"michael","say":["Do some... do some work. ",{"act":"whispering to Holly"}," People expect a lot from these meetings.  Laughter, sudden twists.  Surprise endings.  You need to be Robin Williams and M. Night Shyamalan.  You need to be Robin Shyamalan."]}
+{"who":"michael","say":["Do some... do some work. ",{"act":"whispering to Holly"}," People expect a lot from these meetings. Laughter, sudden twists. Surprise endings. You need to be Robin Williams and M. Night Shyamalan. You need to be Robin Shyamalan."]}
 {"who":"holly","say":"Well, I just have to get through the binder."}
 {"who":"michael","say":"Do you... just... you're kind of losing them."}
 {"who":"holly","say":"I am?"}
-{"who":"michael","say":"Yeah, don't think about the stakes.  It'll freak you out."}
-{"who":"holly","say":["Ok. ",{"act":"to everyone"}," Michael makes a really good point so, uh, let's just open this up a little bit. Say my name is Lauren and here I am shopping in a supermarket and I steal a pencil.  That's not right."]}
+{"who":"michael","say":"Yeah, don't think about the stakes. It'll freak you out."}
+{"who":"holly","say":["Ok. ",{"act":"to everyone"}," Michael makes a really good point so, uh, let's just open this up a little bit. Say my name is Lauren and here I am shopping in a supermarket and I steal a pencil. That's not right."]}
 {"who":"michael","say":[{"act":"coughs to hide his words"}," Lauren, ",{"act":"coughs"}," enough with the pencils."]}
-{"who":"holly","say":"No, I have to go over pencils and office supplies.  It's part of the ethics thing."}
-{"who":"oscar","say":"That isn't ethics.  Ethics is a real discussion of the competing conceptions of the good.  This is just the corporate anti-shoplifting rules."}
-{"who":"andy","say":"I'll drop an ethics bomb on you.  Would you steal bread to feed your family? ... Boom!"}
+{"who":"holly","say":"No, I have to go over pencils and office supplies. It's part of the ethics thing."}
+{"who":"oscar","say":"That isn't ethics. Ethics is a real discussion of the competing conceptions of the good. This is just the corporate anti-shoplifting rules."}
+{"who":"andy","say":"I'll drop an ethics bomb on you. Would you steal bread to feed your family? ... Boom!"}
 {"who":"oscar","say":"Exactly, Andy."}
-{"who":"andy","say":"Yeah, I took intro to philosophy, twice.  No big deal."}
-{"who":"dwight","say":"It's a trick question.  The bread is poisoned.  Also, it's not your real family.  You've been cuckolded by a stronger, smarter male."}
+{"who":"andy","say":"Yeah, I took intro to philosophy, twice. No big deal."}
+{"who":"dwight","say":"It's a trick question. The bread is poisoned. Also, it's not your real family. You've been cuckolded by a stronger, smarter male."}
 {"who":"andy","say":"No that's... not how it works."}
-{"who":"michael","say":"I would not... steal the bread.  And I would not let my family go hungry."}
-{"who":"holly","say":"Ok, but we should get back to business.  Have any of you ever faced any ethical dilemmas in the workplace."}
-{"who":"michael","say":"Anybody?  This is a chance for you to say something without any repercussions.  Stanley?  Oscar, come on."}
+{"who":"michael","say":"I would not... steal the bread. And I would not let my family go hungry."}
+{"who":"holly","say":"Ok, but we should get back to business. Have any of you ever faced any ethical dilemmas in the workplace."}
+{"who":"michael","say":"Anybody? This is a chance for you to say something without any repercussions. Stanley? Oscar, come on."}
 {"who":"oscar","say":"Pass."}
-{"who":"michael","say":"I will go first.  When I discovered YouTube I didn't work for five days.  I did nothing.  I viewed Cookie Monster sings Chocolate Rain about a thousand times."}
+{"who":"michael","say":"I will go first. When I discovered YouTube I didn't work for five days. I did nothing. I viewed Cookie Monster sings Chocolate Rain about a thousand times."}
 {"who":"holly","say":"What was the dilemma?"}
-{"who":"michael","say":"To tell you or not.  And I'm glad I did.  I feel very very good.  Cathartic.  I promise you that you are not going to get into trouble.  You can say anything you want with total and complete immunity."}
+{"who":"michael","say":"To tell you or not. And I'm glad I did. I feel very very good. Cathartic. I promise you that you are not going to get into trouble. You can say anything you want with total and complete immunity."}
 {"who":"holly","say":"Oh-- no no no."}
-{"who":"michael","say":["Yeah, ",{"act":"interrupting gibberish"},".  Come on, anybody.  Let it fly."]}
+{"who":"michael","say":["Yeah, ",{"act":"interrupting gibberish"},". Come on, anybody. Let it fly."]}
 {"who":"oscar","say":"Ok, once in a while I'll take a long lunch."}
 {"who":"michael","say":"A siesta!"}
-{"who":"dwight","say":"Time thief.  Time thief!  Fire him!"}
+{"who":"dwight","say":"Time thief. Time thief! Fire him!"}
 {"who":"jim","say":"Dwight, you've really never stolen any company time?"}
 {"who":"dwight","say":"Never!"}
-{"who":"michael","say":"You are a thief of joy.  Anybody else.  Yeah?"}
+{"who":"michael","say":"You are a thief of joy. Anybody else. Yeah?"}
 {"who":"kelly","say":"Sometimes I download pirated music onto my work computer."}
-{"who":"michael","say":"Who hasn't?  Good.  Good!  What else?"}
+{"who":"michael","say":"Who hasn't? Good. Good! What else?"}
 {"who":"holly","say":"No-- I, I'd like to hear more about that."}
 {"who":"michael","say":"Mmm..."}
-{"who":"angela","say":"I once reported Oscar to the INS.  Turns out he's clean, but I'm glad I did it."}
+{"who":"angela","say":"I once reported Oscar to the INS. Turns out he's clean, but I'm glad I did it."}
 {"who":"michael","say":"Well, let's keep this party movin' on."}
-{"who":"meredith","say":"I'll go.  Have you guys ever met Bruce Meyers, the Scranton rep for Hammermill?"}
+{"who":"meredith","say":"I'll go. Have you guys ever met Bruce Meyers, the Scranton rep for Hammermill?"}
 {"who":"michael","say":"Bruuuuuuuuuce."}
 {"who":"meredith","say":"Well for the past six years I have been sleeping with him in exchange for discounts on our supplies and Outback Steakhouse gift certificates."}
 {"who":"jim","say":"Jackpot."}
 {"who":"michael","say":"Ach! Wuh--"}
-{"who":"holly","say":"Meredith, that is serious.  I mean not only that a conflict of interests, there's also an exchange of goods."}
-{"who":"meredith","say":"Exchange of steak.  Have you ever had sirloin steak, honey?"}
-{"who":"michael","say":["That's crazy.  That's crazy talk!  Meredith!  The Merenator, sleepin' with suppliers!  Hoo-ooh!  Wow!  What time we got? ",{"act":"checks watch"}," You know what?  That's a good place to end it.  Right there.  This, I think, was a great ethics seminar.  She has given us a lot of wonderful things to think about.  Right... what is wrong.  Who's to say?  Really.  In the end.  I mean because it is... unknowable.  But, let's give her a round of applause.  Holly, everybody.  Holly!  Get back to work. ",{"act":"everyone applauds, then leaves"}," ",{"act":"to Holly"}," Great job.  I am truly impressed.  That, uh, you really pulled that one out.  Classic.  Classic meeting.  We should celebrate."]}
+{"who":"holly","say":"Meredith, that is serious. I mean not only that a conflict of interests, there's also an exchange of goods."}
+{"who":"meredith","say":"Exchange of steak. Have you ever had sirloin steak, honey?"}
+{"who":"michael","say":["That's crazy. That's crazy talk! Meredith! The Merenator, sleepin' with suppliers! Hoo-ooh! Wow! What time we got? ",{"act":"checks watch"}," You know what? That's a good place to end it. Right there. This, I think, was a great ethics seminar. She has given us a lot of wonderful things to think about. Right... what is wrong. Who's to say? Really. In the end. I mean because it is... unknowable. But, let's give her a round of applause. Holly, everybody. Holly! Get back to work. ",{"act":"everyone applauds, then leaves"}," ",{"act":"to Holly"}," Great job. I am truly impressed. That, uh, you really pulled that one out. Classic. Classic meeting. We should celebrate."]}
 {"who":"holly","say":"Michael, there is some serious issues with Meredith."}
 {"who":"michael","say":"Oh..."}
 {"who":"holly","say":"I mean all of you have done things I wouldn't have done myself but Meredith's actions are really over the line."}
-{"who":"michael","say":"Nnyeah.  What ya gonna do?"}
+{"who":"michael","say":"Nnyeah. What ya gonna do?"}
 {"scene":7}
 {"who":"holly","say":"So, regarding this supplier, approximately how many liaisons have there been?"}
-{"who":"meredith","say":"Liaisons, you mean meet-ups?  I don't know, once a month for six years.  Something like that."}
-{"who":"michael","say":"Meredith, why don't you tell Holly... it's not what she thinks.  Nothing unethical happened... and that you just like to sleep around."}
+{"who":"meredith","say":"Liaisons, you mean meet-ups? I don't know, once a month for six years. Something like that."}
+{"who":"michael","say":"Meredith, why don't you tell Holly... it's not what she thinks. Nothing unethical happened... and that you just like to sleep around."}
 {"who":"meredith","say":"Am I in trouble here or something?"}
 {"who":"michael","say":"No... no, this is just a stupid formality."}
-{"who":"holly","say":"No, it's not a formality.  Now, were these, um, meet-ups just personal?  Unrelated to business?"}
-{"who":"meredith","say":"Nah, I wouldn't have done it if it wasn't for the discount paper.  There's not a lot of fruit in those looms."}
-{"who":"michael","say":"Ughh!  For the love of God we're trying to help you... stupid bag."}
-{"who":"holly","say":"What I don't understand is... why the steak coupons?  I mean, if you were already getting the discounted paper?"}
-{"who":"meredith","say":["Well it's funny.  Maybe it's a girl thing, but after we did it, and he would give me those coupons, I just felt good about myself. ",{"act":"Holly begins to write in her notebook"}," Hey what's going on here?  I thought I had immunity?"]}
-{"who":"holly","say":"Well unfortunately immunity or something being off the record does not really exist in the workplace.  I mean I've never heard of anyone who's kept their job after something like this."}
+{"who":"holly","say":"No, it's not a formality. Now, were these, um, meet-ups just personal? Unrelated to business?"}
+{"who":"meredith","say":"Nah, I wouldn't have done it if it wasn't for the discount paper. There's not a lot of fruit in those looms."}
+{"who":"michael","say":"Ughh! For the love of God we're trying to help you... stupid bag."}
+{"who":"holly","say":"What I don't understand is... why the steak coupons? I mean, if you were already getting the discounted paper?"}
+{"who":"meredith","say":["Well it's funny. Maybe it's a girl thing, but after we did it, and he would give me those coupons, I just felt good about myself. ",{"act":"Holly begins to write in her notebook"}," Hey what's going on here? I thought I had immunity?"]}
+{"who":"holly","say":"Well unfortunately immunity or something being off the record does not really exist in the workplace. I mean I've never heard of anyone who's kept their job after something like this."}
 {"who":"meredith","say":"Well... I'm not quitting."}
 {"scene":8}
-{"who":"jim","say":[{"act":"starts a stopwatch as Dwight yawns, stops it when Dwight is done"}," Yawn.  Four seconds."]}
+{"who":"jim","say":[{"act":"starts a stopwatch as Dwight yawns, stops it when Dwight is done"}," Yawn. Four seconds."]}
 {"who":"dwight","say":"What are you doing?"}
 {"who":"jim","say":"Oh you had said that you don't do anything personal during work time so... I'm just making sure."}
-{"who":"dwight","say":["Oh, so wait a minute, you're going to time me every time I yawn?  That's absurd. ",{"act":"Jim smiles and starts the stopwatch"}," Really? ",{"act":"in a mocking voice"}," Oh hey look, monkey knows how to use a stopwatch everybody!  He's ti-- ",{"act":"Dwight conceeds and goes back to work, Jim stops the watch"}]}
-{"who":"jim","say":"Personal conversation.  Seventeen seconds."}
+{"who":"dwight","say":["Oh, so wait a minute, you're going to time me every time I yawn? That's absurd. ",{"act":"Jim smiles and starts the stopwatch"}," Really? ",{"act":"in a mocking voice"}," Oh hey look, monkey knows how to use a stopwatch everybody! He's ti-- ",{"act":"Dwight conceeds and goes back to work, Jim stops the watch"}]}
+{"who":"jim","say":"Personal conversation. Seventeen seconds."}
 {"who":"dwight","say":["There is no way that that was-- ",{"act":"Jim starts the watch"}]}
 {"who":"jim","say":[{"act":"stops the watch"}," One second."]}
-{"who":"michael","say":"Well, well.  Holly... lujah!  It's a miracle, you're at your desk."}
+{"who":"michael","say":"Well, well. Holly... lujah! It's a miracle, you're at your desk."}
 {"who":"holly","say":"It's Mike-raculous."}
-{"who":"michael","say":"Hoo-ooh!  Reaching!  You'll get there.  Anyway, I was giving it some thought, and there's no reason that two attractive, good looking, intelligent, funny, attractive people can't, you know, just... sit down and work this whole Meredith thing out."}
+{"who":"michael","say":"Hoo-ooh! Reaching! You'll get there. Anyway, I was giving it some thought, and there's no reason that two attractive, good looking, intelligent, funny, attractive people can't, you know, just... sit down and work this whole Meredith thing out."}
 {"who":"holly","say":"Sounds good."}
-{"who":"michael","say":"Good.  Would you care to bang it out over lunch?"}
+{"who":"michael","say":"Good. Would you care to bang it out over lunch?"}
 {"who":"holly","say":"Oh I already bought this..."}
-{"who":"michael","say":["Oh no, no, no.  Your food is no good here, my lady.  ",{"act":"sweeps her food into the trash can, misses"},"  Sorry!  You know what?  Let's go out!  Dunder Mifflin's treat.  Um, actually you're not a client... so... we'll just split it?  Ethical."]}
+{"who":"michael","say":["Oh no, no, no. Your food is no good here, my lady. ",{"act":"sweeps her food into the trash can, misses"}," Sorry! You know what? Let's go out! Dunder Mifflin's treat. Um, actually you're not a client... so... we'll just split it? Ethical."]}
 {"scene":9}
 {"who":"holly","say":"So, I've gone over corporate policy."}
-{"who":"michael","say":"What do you think?  What do you think of this place?"}
+{"who":"michael","say":"What do you think? What do you think of this place?"}
 {"who":"holly","say":"Oh, it's very nice."}
-{"who":"michael","say":"Istn't it?  Yeah, it's kind of... business/romantic.  So you're from Des Moines?"}
+{"who":"michael","say":"Istn't it? Yeah, it's kind of... business/romantic. So you're from Des Moines?"}
 {"who":"holly","say":"Mmm."}
 {"who":"michael","say":"Wow, that sounds so... warm."}
 {"who":"holly","say":"In Summer."}
-{"who":"michael","say":"Here too.  You know what my favorite season is?"}
+{"who":"michael","say":"Here too. You know what my favorite season is?"}
 {"who":"holly","say":"Maybe we should talk about Meredith first."}
-{"who":"michael","say":"Yeah, get the boring stuff out of the way.  Autumn was what I was going to say.  When the leaves change.  It's just, I... I think it is the most contemplative of seasons."}
+{"who":"michael","say":"Yeah, get the boring stuff out of the way. Autumn was what I was going to say. When the leaves change. It's just, I... I think it is the most contemplative of seasons."}
 {"who":"holly","say":"Ok, so I have gone over this and I have thought about it and I just don't think there is any way I can write a report that doesn't end with her being terminated."}
 {"who":"michael","say":"Wow, terminator, terminator."}
 {"who":"holly","say":"I'm from da future."}
@@ -155,81 +155,81 @@
 {"who":"jim","say":"Hey, Andy."}
 {"who":"andy","say":"Yo."}
 {"who":"jim","say":"By any chance, did you see Battlestar Galactica last night?"}
-{"who":"andy","say":"No, I did not.  Was that any good?"}
-{"who":"jim","say":"Actually not.  It was really so-so."}
+{"who":"andy","say":"No, I did not. Was that any good?"}
+{"who":"jim","say":"Actually not. It was really so-so."}
 {"who":"dwight","say":["Ok. ",{"act":"Dwight turns around, but Jim holds up the stopwatch, threatening to start it"}]}
-{"who":"jim","say":["I mean I like all the crazy monsters and stuff.  You know, like klingons and wookies and all that but... ",{"act":"Dwight begins to turn around again, Jim holds up the watch"}," Sorry, was there something you wanted to add, Dwight?"]}
+{"who":"jim","say":["I mean I like all the crazy monsters and stuff. You know, like klingons and wookies and all that but... ",{"act":"Dwight begins to turn around again, Jim holds up the watch"}," Sorry, was there something you wanted to add, Dwight?"]}
 {"who":"andy","say":"Is that anything like the original Battlestar Galactica?"}
-{"who":"jim","say":"You know, it's weird.  It's practically a shot for shot remake."}
+{"who":"jim","say":"You know, it's weird. It's practically a shot for shot remake."}
 {"who":"andy","say":["Really? ",{"act":"Dwight closes his eyes, clutches the paper in his hands"}," Huh, that's cool."]}
-{"who":"jim","say":"Story's kinda bland.  It's about this guy named Dumbledore Calrissian who needs to return the ring back to Mordor."}
-{"who":"andy","say":"Really?  That doesn't sound right."}
+{"who":"jim","say":"Story's kinda bland. It's about this guy named Dumbledore Calrissian who needs to return the ring back to Mordor."}
+{"who":"andy","say":"Really? That doesn't sound right."}
 {"scene":11}
-{"who":"michael","say":"I just don't want my employees thinking that their jobs depend on performance.  I mean, what sort of place is that to call home?  And Meredith needs this job.  This is her main source of money."}
-{"who":"holly","say":"Well, that's very sweet but we have to follow the protocol.  Those are the rules."}
-{"who":"michael","say":"Ok, new idea.  We don't report it at all.  We just punish her."}
+{"who":"michael","say":"I just don't want my employees thinking that their jobs depend on performance. I mean, what sort of place is that to call home? And Meredith needs this job. This is her main source of money."}
+{"who":"holly","say":"Well, that's very sweet but we have to follow the protocol. Those are the rules."}
+{"who":"michael","say":"Ok, new idea. We don't report it at all. We just punish her."}
 {"who":"holly","say":"We punish her?"}
 {"who":"michael","say":"Mmhmm, tell her she can't have sex for six months."}
 {"who":"holly","say":"I don't think we could enforce that."}
-{"who":"michael","say":"I don't know.  I saw this thing, like a belt with a key."}
+{"who":"michael","say":"I don't know. I saw this thing, like a belt with a key."}
 {"who":"holly","say":"A chastity belt."}
-{"who":"michael","say":"No, it's more of a underwear garment that has little spikes like made of, sometimes they are made of metal.  You know what I am talking about.  You unlock a little door that... down... where you, where you put, where you put the..."}
+{"who":"michael","say":"No, it's more of a underwear garment that has little spikes like made of, sometimes they are made of metal. You know what I am talking about. You unlock a little door that... down... where you, where you put, where you put the..."}
 {"scene":12}
-{"who":"jim","say":"He has not stopped working for a second.  At 12:45 he sneezed while keeping his eyes open, which I always thought was impossible.  At 1:32 he peed, and I know that because he did it in an open soda bottle under the desk while filling out expense reports.  And on the flip side, I have been so busy watching him that I haven't even started work.  It's exhausting, being this vigilant.  I'll probably have to go home early today."}
+{"who":"jim","mode":"talking-head","say":"He has not stopped working for a second. At 12:45 he sneezed while keeping his eyes open, which I always thought was impossible. At 1:32 he peed, and I know that because he did it in an open soda bottle under the desk while filling out expense reports. And on the flip side, I have been so busy watching him that I haven't even started work. It's exhausting, being this vigilant. I'll probably have to go home early today."}
 {"scene":13}
 {"who":"michael","say":"I am just saying that I don't think that you understand what I am saying."}
 {"who":"holly","say":"No, you are saying that we should sweep it under the carpet, accept the discount on supplies, not fire Meredith and pretend like the whole thing never happened."}
 {"who":"michael","say":"Yes."}
 {"who":"holly","say":"What am I saying?"}
-{"who":"michael","say":"Well... bleh busted.  I don't..."}
+{"who":"michael","say":"Well... bleh busted. I don't..."}
 {"who":"holly","say":"I'm saying that her behavior is unethical and a little icky and I don't think I want to work in an environment where that sort of conduct is tolerated."}
 {"who":"michael","say":"Well, you have to tolerate a lot when you are part of a family."}
-{"who":"holly","say":"It's not a family.  It's a workplace."}
+{"who":"holly","say":"It's not a family. It's a workplace."}
 {"scene":14}
-{"who":"michael","say":["I will be honest with you.  That car ride did not go well and that was not my fault.  The only reason I am standing out here right now is because I don't want to take the elevator with her.  And I am holding on to her leftovers. ",{"act":"throws Holly's leftovers in the trash"}]}
+{"who":"michael","mode":"talking-head","say":["I will be honest with you. That car ride did not go well and that was not my fault. The only reason I am standing out here right now is because I don't want to take the elevator with her. And I am holding on to her leftovers. ",{"act":"throws Holly's leftovers in the trash"}]}
 {"scene":15}
-{"who":"jim","say":[{"act":"Dwight walks back to his desk"}," 19 minutes and 48 seconds.  What were we doing for 19 minutes and 48 seconds?"]}
+{"who":"jim","say":[{"act":"Dwight walks back to his desk"}," 19 minutes and 48 seconds. What were we doing for 19 minutes and 48 seconds?"]}
 {"who":"dwight","say":"None of your business."}
 {"who":"jim","say":"So I guess I can assume that was personal."}
 {"who":"dwight","say":[{"act":"Dwight stares at Angela, buttoning the top button of her blouse"}," Fine."]}
 {"who":"jim","say":"So maybe you're not completely ethical after all."}
 {"who":"dwight","say":["Yes, maybe I'm not. ",{"act":"Dwight grins and gives a sly look at the camera"}]}
 {"scene":16}
-{"who":"holly","say":"It's been a little tense.  People are suspicious of me.  And my best friend in the office won't even talk to me. Turns out being the morality police does not make you popular.  I should know because in middle school I was the hall monitor and the kids used to stuff egg salad in my locker.  I was just hoping middle school was over."}
+{"who":"holly","mode":"talking-head","say":"It's been a little tense. People are suspicious of me. And my best friend in the office won't even talk to me. Turns out being the morality police does not make you popular. I should know because in middle school I was the hall monitor and the kids used to stuff egg salad in my locker. I was just hoping middle school was over."}
 {"scene":17}
 {"who":"ryan","say":"Kendall from corporate HR is on line one and Holly is on her way in too."}
 {"who":"michael","say":"What's the only thing worse than one HR rep?"}
 {"who":"ryan","say":"Two HR reps."}
 {"who":"michael","say":"You get me."}
 {"who":"holly","say":"Can I sit?"}
-{"who":"michael","say":"I don't know.  Can you?  Kendall, my main man."}
+{"who":"michael","say":"I don't know. Can you? Kendall, my main man."}
 {"who":"kendall","manner":"on speakerphone","say":"Listen, Holly, Michael, I just got the report that your branch submitted and there's a lot of stuff about a relationship Meredith is having with.."}
 {"who":"holly","say":"Yes, that came out during the ethics seminar."}
 {"who":"michael","say":"Let the record show that it was during the immunity part of the seminar."}
 {"who":"kendall","say":"Well, I'm not sure these circumstances warrant any action."}
 {"who":"holly","say":"Oh, I think it is pretty clear that it was unethical."}
-{"who":"kendall","say":"Well, from what I can gather it seems like a gray area.  Look, to be honest the company is getting a discount at a tough time in our balance sheet and I don't know that the right thing to do for the company is to turn our noses up at that."}
+{"who":"kendall","say":"Well, from what I can gather it seems like a gray area. Look, to be honest the company is getting a discount at a tough time in our balance sheet and I don't know that the right thing to do for the company is to turn our noses up at that."}
 {"who":"holly","say":"Umm, Kendall, I understand that the discount is good for the company but I'm just not happy about the way we are getting it."}
-{"who":"kendall","say":"I thought it was clear with you, Holly.  Your task was to get signatures from the employees showing that they completed the training."}
+{"who":"kendall","say":"I thought it was clear with you, Holly. Your task was to get signatures from the employees showing that they completed the training."}
 {"who":"holly","say":"No, I understand."}
 {"who":"kendall","say":"Every other branch has managed to get this to us so if it's not something you can handle then that's a different discussion."}
-{"who":"holly","say":"No.  I can do it."}
+{"who":"holly","say":"No. I can do it."}
 {"who":"kendall","say":"Good."}
 {"scene":18}
-{"who":"michael","say":"How do you tell somebody that you care about deeply, \"I told you so.\"  Gently with a rose?  In a funny way, like it's a hilarious joke?  Or do you just let it go, because saying it would just make things worse? ... Probably the funny way."}
+{"who":"michael","mode":"talking-head","say":"How do you tell somebody that you care about deeply, \"I told you so.\" Gently with a rose? In a funny way, like it's a hilarious joke? Or do you just let it go, because saying it would just make things worse? ... Probably the funny way."}
 {"scene":19}
-{"who":"holly","say":"Can I have everyone's attention?  Excuse me, may I have everyone's attention, please.  We need to finish the ethics seminar."}
+{"who":"holly","say":"Can I have everyone's attention? Excuse me, may I have everyone's attention, please. We need to finish the ethics seminar."}
 {"who":"andy","say":"No way, lady."}
 {"who":"kevin","say":"It's a trap."}
 {"who":"holly","say":"Everyone, please, I just need your signatures to show corporate that I gave you the training."}
 {"who":"meredith","say":"Don't sign anything."}
-{"who":"michael","say":"Ok, everybody listen up.  If you are not in that conference room in two minutes I am going to kill you."}
+{"who":"michael","say":"Ok, everybody listen up. If you are not in that conference room in two minutes I am going to kill you."}
 {"who":"stanley","say":"It's a quarter to five and I have started to gather my things."}
 {"who":"michael","say":["Get in there right now or I'm gonna lose it! ",{"act":"everyone gets up to go in the conference room"}]}
 {"who":"meredith","say":"Am I getting fired?"}
 {"who":"michael","say":"Now is really not the time, Meredith."}
 {"scene":20}
-{"who":"holly","say":"In this next section we examine the difference between sick days and personal days.  Sick days are only to be used when an illness precludes you form doing your job or can spread to your coworkers.  Personal days, on the other hand, are much more flexible."}
+{"who":"holly","say":"In this next section we examine the difference between sick days and personal days. Sick days are only to be used when an illness precludes you form doing your job or can spread to your coworkers. Personal days, on the other hand, are much more flexible."}
 {"scene":21}
 {"who":"phyllis","say":"Thank you, Meredith, this was delicious."}
 {"who":"meredith","say":"Hey, where is the steak sauce?"}
@@ -237,57 +237,57 @@
 {"who":"meredith","say":"I got some in my minivan somewhere."}
 {"who":"andy","say":"Wait a second, how does the steak factor in again?"}
 {"who":"kevin","say":"I think she got it as a tip, but I don't know why she didn't just take cash."}
-{"who":"phyllis","say":"I don't care what she's doing.  I just hope she keeps doing it."}
-{"who":"stanley","say":"Amen.  Just keep the ribs coming."}
-{"scene":22}
+{"who":"phyllis","say":"I don't care what she's doing. I just hope she keeps doing it."}
+{"who":"stanley","say":"Amen. Just keep the ribs coming."}
+{"scene":22,"deleted":1}
 {"who":"holly","say":"Stealing office supplies is another big ethical area that there seems to be some confusion about."}
 {"who":"oscar","say":"That's a big ethical area?"}
-{"scene":23}
-{"who":"oscar","say":"Listen, I would love to have an honest conversation with management about ethics.  Why isn't the company doing better?  Mmm... it could be the pad of Post-its I took home last week.  Or it could be the twelve million dollars in deferred compensation in stock options they paid the CEO for a year of substandard performance.  I'm sure we'll cover both in the seminar."}
-{"scene":24}
-{"who":"creed","say":"I've done some things I'm not proud of.  Committed some atrocities in Vietnam, uh, two years ago.  Princess Cruise Lines."}
-{"scene":25}
-{"who":"phyllis","say":"During our honeymoon safari in Africa, Bob and I were driving late at night, and he'd been drinking, and suddenly thump.  We hit something with our jeep.  It was probably a man.  We didn't know what to do.  We heard the police were corrupt and they might beat us, so we just kept driving as fast as we could.  We bribed the airline, got on a plane that night, and fled home.  Maybe it was just an ostrich.  In a soccer uniform."}
-{"scene":26}
+{"scene":23,"deleted":1}
+{"who":"oscar","mode":"talking-head","say":"Listen, I would love to have an honest conversation with management about ethics. Why isn't the company doing better? Mmm... it could be the pad of Post-its I took home last week. Or it could be the twelve million dollars in deferred compensation in stock options they paid the CEO for a year of substandard performance. I'm sure we'll cover both in the seminar."}
+{"scene":24,"deleted":1}
+{"who":"creed","mode":"talking-head","say":"I've done some things I'm not proud of. Committed some atrocities in Vietnam, uh, two years ago. Princess Cruise Lines."}
+{"scene":25,"deleted":1}
+{"who":"phyllis","mode":"talking-head","say":"During our honeymoon safari in Africa, Bob and I were driving late at night, and he'd been drinking, and suddenly thump. We hit something with our jeep. It was probably a man. We didn't know what to do. We heard the police were corrupt and they might beat us, so we just kept driving as fast as we could. We bribed the airline, got on a plane that night, and fled home. Maybe it was just an ostrich. In a soccer uniform."}
+{"scene":26,"deleted":2}
 {"who":"holly","say":"Have any of you ever faced any ethical dilemmas in the work place?"}
 {"who":"michael","say":"Let's keep this rollin'... Ryan?"}
 {"who":"jim","say":"Oh, but you mean other than embezzling?"}
 {"who":"ryan","say":"Fraud, Jim, Fraud."}
 {"who":"jim","say":"Fraud."}
-{"who":"ryan","say":"Sure, last year you guys were riding me really hard for the website and I just peeled out my Z3 and I knocked the mirror off somebody's car.  I never said a thing."}
+{"who":"ryan","say":"Sure, last year you guys were riding me really hard for the website and I just peeled out my Z3 and I knocked the mirror off somebody's car. I never said a thing."}
 {"who":"kevin","say":"Wait, what?"}
-{"scene":27}
+{"scene":27,"deleted":2}
 {"who":"kevin","say":"You knocked the mirror off of my car."}
 {"who":"ryan","say":"Yeah, isn't that messed up?"}
 {"who":"kevin","say":"Yeah."}
 {"who":"ryan","say":"That guy did a lot of things I'm not proud of."}
 {"who":"kevin","say":"Wait, when you say \"that guy\", you mean you?"}
-{"who":"ryan","say":["I mean the guy I used to be.  I'm Ryan 2.0 and if it makes you feel any better, that guy did a lot of messed up stuff to me too. ",{"act":"tries to walk away"}]}
+{"who":"ryan","say":["I mean the guy I used to be. I'm Ryan 2.0 and if it makes you feel any better, that guy did a lot of messed up stuff to me too. ",{"act":"tries to walk away"}]}
 {"who":"kevin","say":"No, you mean that you did a lot of messed up stuff to you... too?"}
-{"who":"ryan","say":"Look, I feel you okay?  That guy took no responsibility for his actions."}
+{"who":"ryan","say":"Look, I feel you okay? That guy took no responsibility for his actions."}
 {"who":"kevin","say":"But are, are you gonna pay for my mirror?"}
 {"who":"ryan","say":["If I have to answer for everything that guy did... ",{"act":"shakes head"}," I'm never gonna move on."]}
 {"who":"kevin","say":"It was like two hundred dollars."}
 {"who":"ryan","say":["We're never going to get what need from that guy. ",{"act":"still shaking head, pats Kevin on the shoulder and walks out of the kitchen"}]}
-{"scene":28}
+{"scene":28,"deleted":2}
 {"who":"ryan","say":"Hey, anybody see a pair of sunglasses?"}
-{"who":"kevin","say":["Umm... I think I saw some in the kitchen. ",{"act":"toaster oven bell rings, Ryan opens it as smoke rolls out and he see's his melted sunglasses on the tray, Ryan takes cooked sunglasses to Kevin"}," Oh! I didn't do that.  That was Kevin 1.0, but he hurt a lot of people Ryan, and I can't accept responsibility for what he did. ",{"act":"Ryan walks away and throws his sunglasses in the trash, Kevin smiles"}]}
-{"scene":29}
+{"who":"kevin","say":["Umm... I think I saw some in the kitchen. ",{"act":"toaster oven bell rings, Ryan opens it as smoke rolls out and he see's his melted sunglasses on the tray, Ryan takes cooked sunglasses to Kevin"}," Oh! I didn't do that. That was Kevin 1.0, but he hurt a lot of people Ryan, and I can't accept responsibility for what he did. ",{"act":"Ryan walks away and throws his sunglasses in the trash, Kevin smiles"}]}
+{"scene":29,"deleted":3}
 {"who":"meredith","say":"What are we gonna do?"}
 {"who":"stanley","say":"About what?"}
-{"who":"meredith","say":"Holly.  She's on the warpath.  She is gunning for all our jobs.  Do you guys have any dirt on her?"}
+{"who":"meredith","say":"Holly. She's on the warpath. She is gunning for all our jobs. Do you guys have any dirt on her?"}
 {"who":"phyllis","say":"Mmm... sometimes her stockings have a run in them."}
-{"who":"meredith","say":"No.  Something I can blackmail her with."}
+{"who":"meredith","say":"No. Something I can blackmail her with."}
 {"who":"phyllis","say":"One time I said good morning to her, and she didn't say it back."}
 {"who":"meredith","say":"Stanley, didn't she say a bunch of racist stuff to you?"}
 {"who":"stanley","say":"No, that was you."}
-{"who":"meredith","say":"You weren't even in the room!  Thanks for nothing."}
-{"scene":30}
+{"who":"meredith","say":"You weren't even in the room! Thanks for nothing."}
+{"scene":30,"deleted":3}
 {"who":"meredith","say":"Hey, how did it go?"}
-{"who":"michael","say":"Oh, cr..., oh, God.  Meredith, you know what?  I just need a minute, okay?"}
+{"who":"michael","say":"Oh, cr..., oh, God. Meredith, you know what? I just need a minute, okay?"}
 {"who":"meredith","say":["Okay. ",{"act":"remains sitting"}]}
 {"who":"michael","say":"What do you need?"}
-{"who":"meredith","say":"I'm getting fired, aren't I?  I can't get fired.  I got nothing else.  Nothing.  No skill set.  Can't type, bad on the phone, not great with people."}
+{"who":"meredith","say":"I'm getting fired, aren't I? I can't get fired. I got nothing else. Nothing. No skill set. Can't type, bad on the phone, not great with people."}
 {"who":"michael","say":"I... really want to keep you."}
 {"who":"meredith","say":"Where else am I gonna get another job that lets me come it at eleven and leave at four?"}
 {"who":"michael","say":"Wait, what?"}

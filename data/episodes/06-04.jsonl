@@ -2,16 +2,16 @@
 {"who":"pam","say":"I'm sorry. You guys have probably noticed my stomach's a little more sensitive lately. So, if you wouldn't mind wearing a little less perfume... and if your lunch is especially pungent, maybe have it in the break room?"}
 {"who":"jim","say":"We would really appreciate it."}
 {"scene":2}
-{"who":"dwight","say":"Pam is constantly throwing up because of the pregnancy. If she eats something the fetus doesn't like she is screwed. It's amazing. A three ounce fetus is calling the shots. It's so bad ass."}
+{"who":"dwight","mode":"talking-head","say":"Pam is constantly throwing up because of the pregnancy. If she eats something the fetus doesn't like she is screwed. It's amazing. A three ounce fetus is calling the shots. It's so bad ass."}
 {"scene":3}
 {"who":"pam","say":"Phyllis, if you could switch to a different soap, just for a month or two? Yours is kind of perfumy."}
 {"who":"phyllis","say":"Now this is getting ridiculous."}
 {"who":"dwight","say":"Oh, gee, I'm sorry. I guess I missed the meeting where we all all voted for you to get pregnant. No! I reserve the right to peel my hard-boiled eggs at my desk."}
 {"who":"meredith","say":"All morning I look forward to my afternoon cigars and I'm not stopping for anyone."}
 {"scene":4}
-{"who":"pam","say":"I don't think I'm asking for too much. I guess it's just the end of courtesy in the workplace."}
+{"who":"pam","mode":"talking-head","say":"I don't think I'm asking for too much. I guess it's just the end of courtesy in the workplace."}
 {"scene":5}
-{"who":"andy","say":[{"act":"Dwight peels a hard-boiled egg at his desk, sniffs it and takes a bite; Pam stares at him, picks up her trash can and pukes into it"}," Watching people get sick always makes me sick. And... frankly so does talking about it. So... wow...  ",{"act":"Andy, Phyllis, Meredith, Erin, Oscar and Angela all proceed to throw up in various places while Creed looks on eating a bowl of noodles; Dwight stares shocked; Pam wipes her mouth with a satisfied look"}]}
+{"who":"andy","mode":"talking-head","say":[{"act":"Dwight peels a hard-boiled egg at his desk, sniffs it and takes a bite; Pam stares at him, picks up her trash can and pukes into it"}," Watching people get sick always makes me sick. And... frankly so does talking about it. So... wow... ",{"act":"Andy, Phyllis, Meredith, Erin, Oscar and Angela all proceed to throw up in various places while Creed looks on eating a bowl of noodles; Dwight stares shocked; Pam wipes her mouth with a satisfied look"}]}
 {"scene":6}
 {"who":"michael","say":[{"act":"standing next to a car decorated for leaving a wedding"}," What do you think? I spent all morning on it."]}
 {"who":"jim","say":"It is really special."}
@@ -56,7 +56,7 @@
 {"who":"dwight","say":"It's easy. That's what I'm saying."}
 {"who":"michael","say":"This is what I'm talking about. When we leave here and go up to Niagara Falls we are representing Dunder Mifflin, everyone. This is a very important wedding for the branch. The most important wedding until I get married. So, I want you all on your best behavior or so help me, God. So... I will see you up there in Viagra Falls!"}
 {"scene":9}
-{"who":"michael","say":"Pam and Jim's wedding will be the single best pick up destination in the history of the universe."}
+{"who":"michael","mode":"talking-head","say":"Pam and Jim's wedding will be the single best pick up destination in the history of the universe."}
 {"scene":10}
 {"who":"dwight","say":"I stole the guest list from Jim's desk and I search engined every female on both sides of the family."}
 {"who":"michael","say":"Get out of here."}
@@ -73,14 +73,14 @@
 {"who":"dwight","say":"Well, if this is in fact her because it is a very common name."}
 {"who":"michael","say":"You're an idiot."}
 {"scene":11}
-{"who":"kevin","say":["People don't think of me as one of the sharper dressers in the office... but I'm going ot turn that around at this wedding. I thought, how could I take it to the next level? The hair. ",{"act":"Angela beeps her car horn."}," It's the hair- ",{"act":"beeps again."}," Ok. Ok. I'm going. ",{"act":"long beep"}," God."]}
+{"who":"kevin","mode":"talking-head","say":["People don't think of me as one of the sharper dressers in the office... but I'm going ot turn that around at this wedding. I thought, how could I take it to the next level? The hair. ",{"act":"Angela beeps her car horn."}," It's the hair- ",{"act":"beeps again."}," Ok. Ok. I'm going. ",{"act":"long beep"}," God."]}
 {"scene":12}
-{"who":"andy","say":[{"act":"in Andy's car, Andy driving"}," Hey, do one of you guys want to sit up front with me so I have someone to talk to?  It's like a five hour drive-ish, you know."]}
+{"who":"andy","say":[{"act":"in Andy's car, Andy driving"}," Hey, do one of you guys want to sit up front with me so I have someone to talk to? It's like a five hour drive-ish, you know."]}
 {"who":"kelly","say":"This is so much cooler. We feel like wer're in a limo and you're our driver."}
 {"who":"andy","say":"Mmm-hmm. Erin?"}
 {"who":"erin","say":"Oh no. That wouldn't be fair to leave Kelly alone in back."}
 {"scene":13}
-{"who":"andy","say":"Not only is Erin really sweet and cute... she smell's like my mom."}
+{"who":"andy","mode":"talking-head","say":"Not only is Erin really sweet and cute... she smell's like my mom."}
 {"scene":14}
 {"who":"pam","say":[{"act":"in car"}," Hey, my aunt told me something neat."]}
 {"who":"jim","say":"Yeah?"}
@@ -108,7 +108,7 @@
 {"who":"dwight","say":"Yeah. It's practical."}
 {"who":"michael","say":"No. No. That's not how it works."}
 {"scene":16}
-{"who":"jim","say":"Niagara Falls used to be, like, a spiritual experience for people. They stayed in tents and it blew their minds. It's really kitchy now, which is a lot of fun."}
+{"who":"jim","mode":"talking-head","say":"Niagara Falls used to be, like, a spiritual experience for people. They stayed in tents and it blew their minds. It's really kitchy now, which is a lot of fun."}
 {"scene":17}
 {"who":"front-desk-clerk","say":"Halpert..."}
 {"who":"jim","say":"And Beesly. Tonight we're in two seperate rooms and tomorrow night is the honeymoon suite."}
@@ -137,7 +137,7 @@
 {"who":"front-desk-clerk","say":"Here's your key, Mr. Schrute."}
 {"who":"michael","say":"Dwight. Dwight, Dwight. I need to stay in your room."}
 {"who":"dwight","say":"No way. What if I meet someone?"}
-{"who":"michael","say":"I'm staying in your-  Come on, Dwight."}
+{"who":"michael","say":"I'm staying in your- Come on, Dwight."}
 {"who":"dwight","say":"No. No."}
 {"who":"michael","say":"I would do the same for you."}
 {"who":"dwight","say":"You would?"}
@@ -159,7 +159,7 @@
 {"who":"dwight","say":"It worked."}
 {"who":"michael","say":"Jerk."}
 {"scene":19}
-{"who":"michael","say":"When Mary was denied a room at the inn... Jesus was born. When Michael was denied a room at the inn, we don't know what happens because that story hasn't been told yet."}
+{"who":"michael","mode":"talking-head","say":"When Mary was denied a room at the inn... Jesus was born. When Michael was denied a room at the inn, we don't know what happens because that story hasn't been told yet."}
 {"scene":20}
 {"who":"stanley","say":"Mr. and Mrs. Stanley Hudson."}
 {"who":"michael","say":"Hey. Stanley? Can I stay in your room tonight?"}
@@ -242,18 +242,18 @@
 {"who":"michael","say":"What am I supposed to do with that, Dwight?"}
 {"who":"dwight","say":"That's a very good record."}
 {"scene":29}
-{"who":"pete","say":"Alright, so I'll be like, 'You're so sweet guys and so kind'."}
-{"who":"tom","say":"That's when I'll do the face, like-"}
-{"who":"pete","say":"Like, 'What? What?'. And then we'll just give him a little punch in the back and-"}
-{"who":"tom","say":"A noogie?"}
-{"who":"pete","say":"You know what? Never too married for a noogie."}
+{"who":"pete-halpert","say":"Alright, so I'll be like, 'You're so sweet guys and so kind'."}
+{"who":"tom-halpert","say":"That's when I'll do the face, like-"}
+{"who":"pete-halpert","say":"Like, 'What? What?'. And then we'll just give him a little punch in the back and-"}
+{"who":"tom-halpert","say":"A noogie?"}
+{"who":"pete-halpert","say":"You know what? Never too married for a noogie."}
 {"scene":30}
-{"who":"michael","say":"They have hilarious material and they are going to totally deliver it wrong. I would kill with the brother stuff. It should be me... up there. It should be me and Pete, not Pete and Tom."}
+{"who":"michael","mode":"talking-head","say":"They have hilarious material and they are going to totally deliver it wrong. I would kill with the brother stuff. It should be me... up there. It should be me and Pete, not Pete and Tom."}
 {"scene":31}
-{"who":"tom","say":"Pam, you've got the greatest smile and you're body is really fine."}
-{"who":"pete","say":"Smoking."}
-{"who":"tom","say":"Hoping it'll make our wives take it up a notch."}
-{"who":"pete","say":"A little mo' cardio."}
+{"who":"tom-halpert","say":"Pam, you've got the greatest smile and you're body is really fine."}
+{"who":"pete-halpert","say":"Smoking."}
+{"who":"tom-halpert","say":"Hoping it'll make our wives take it up a notch."}
+{"who":"pete-halpert","say":"A little mo' cardio."}
 {"who":"michael","say":"That's not appropriate. Hello. Hi, everybody. I promised I wasn't gonna make a toast and I'm not going to. Just going to do a little free standing comedy and if at the end everybody wants to raise their glasses to Pam and Jim, then so be it. Hey, what is the deal with the Smart Car? How smart is that? Those things are tiny. Can you even drive them in traffic? 'I'm so smart. E=mc... squared. I drive a Smart Car.' That's not smart in my book. The real smart car is Kitt from Knight Rider."}
 {"who":"dwight","say":"Knight Rider."}
 {"who":"michael","say":"That's a car that can talk. Can Smart Car talk? Nope."}
@@ -264,10 +264,10 @@
 {"who":"jim","say":"No."}
 {"who":"michael","say":"Yeah. Go ahead."}
 {"who":"jim","say":"Alright. Hey, everyone. Thanks for coming."}
-{"who":"pete","say":"Douche."}
+{"who":"pete-halpert","say":"Douche."}
 {"who":"jim","say":["Aw, thanks, Pete. That was really nice. I just want to say how happy we are that all of you are here tonight. And I want to especially thank those of you who traveled from far away to be here with us tonight... especially the Flordia cousins who, obviously, can't take a hint. ",{"act":"laughter"}," Four years ago, I was just a guy who had a crush on a girl who had a boyfriend. And I had to do the hardest thing that I've ever had to do... which was just to wait. Uh, don't get me wrong. I flirted with her. Pam, I can now admit in front of my friends and family that I do know how to make a photo copy. Didn't need your help that many times. And do you remember how long it took you to teach me how to drive a stick?"]}
 {"who":"pam","say":"Like... a year."}
-{"who":"jim","say":"I've been driving stick since high school. So... yes. For a really long time that's all I had. I just had little moments with a girl who saw me as friend. And a lot of people told me I was crazy to wait this long for a date with a girl who I worked with, but I think even then I knew that... I was waiting for my wife. So...  I would like to propose a toast. So if you'd all raise your glasses. Not Pam, for obvious reasons, but everyone else. If you would raise your glasses-"}
+{"who":"jim","say":"I've been driving stick since high school. So... yes. For a really long time that's all I had. I just had little moments with a girl who saw me as friend. And a lot of people told me I was crazy to wait this long for a date with a girl who I worked with, but I think even then I knew that... I was waiting for my wife. So... I would like to propose a toast. So if you'd all raise your glasses. Not Pam, for obvious reasons, but everyone else. If you would raise your glasses-"}
 {"who":"sylvia","say":"What's obvious? Why can't Pam drink?"}
 {"who":"jim","say":"Pam can't drink? I didn't- I shouldn't have said that. I don't know why I did. She can do whatever she wants, though she shouldn't. She shouldn't because she's an alcoholic. Pam is an alcoholic. That's not true. I- no. What we want- the real reason is that, that Pam's pregnant."}
 {"who":"michael","say":[{"act":"clears throat"}," Ok. Ok. Hey. What I think Jim is trying to say is that... they had an accident and you know what? These two people, they're living together, they're having lots of consentual sex-"]}
@@ -305,7 +305,7 @@
 {"who":"sylvia","say":"Oh. You're that foul guy that kept talking about intercourse."}
 {"who":"michael","say":"Yes. Yep. One in the same. May I?"}
 {"scene":35}
-{"who":"michael","say":"I am actually great with old women. In fact, for the longest time, my best friend was my grandma... and then she met Harriet and now she thinks she's better than everybody."}
+{"who":"michael","mode":"talking-head","say":"I am actually great with old women. In fact, for the longest time, my best friend was my grandma... and then she met Harriet and now she thinks she's better than everybody."}
 {"scene":36}
 {"who":"sylvia","say":"I want to go to bed but I can't. I can't turn that television off."}
 {"who":"michael","say":["Oh. Ok. Well... hook you up, there. ",{"act":"turns off tv"}]}
@@ -328,9 +328,9 @@
 {"who":"kevin","say":"That sounds epic. Can we bring anything?"}
 {"who":"andy","say":"Nothing. Except $40 for beer and any hot chicks you know. 'Cause that would help me deliver on some promises I made. Woo!"}
 {"scene":38}
-{"who":"andy","say":"No one from the office has been to a real Bernard throw down."}
+{"who":"andy","mode":"talking-head","say":"No one from the office has been to a real Bernard throw down."}
 {"scene":39}
-{"who":"andy","say":"If I was girl, I would seriously reconsdier coming to this party. But don't tell anyone that I said that, 'cause I want them to come."}
+{"who":"andy","mode":"talking-head","say":"If I was girl, I would seriously reconsdier coming to this party. But don't tell anyone that I said that, 'cause I want them to come."}
 {"scene":40}
 {"who":"angela","say":"And where do you think you're going?"}
 {"who":"pam","say":"I was just going to go down to the hotel bar for a little bit."}
@@ -358,7 +358,7 @@
 {"who":"isabel","say":"Wait. You're worried about your horses? That's cool. How many horses do you have?"}
 {"who":"dwight","say":"Nine and three-quarters."}
 {"scene":44}
-{"who":"dwight","say":"I invented a device called 'Burger on the Go'. It allows you to obtain 6 regular size hamburgers, or 12 sliders, from a horse without killing the animal. George Foreman is still considering it. Sharper Image is still considering it. Sky Mall's considering it. Hammacher Schlemer is still considering it. Sears said, 'No'."}
+{"who":"dwight","mode":"talking-head","say":"I invented a device called 'Burger on the Go'. It allows you to obtain 6 regular size hamburgers, or 12 sliders, from a horse without killing the animal. George Foreman is still considering it. Sharper Image is still considering it. Sky Mall's considering it. Hammacher Schlemer is still considering it. Sears said, 'No'."}
 {"scene":45}
 {"who":"michael","say":[{"act":"talking to an attractive woman"}," Toy Story, Finding Nemo, Up. I ball the entire time. I can not watch Pixar."]}
 {"who":"dwight","say":"Michael."}
@@ -388,65 +388,65 @@
 {"who":"andy","say":"I tore my scrotum. I need you to take me to the hospital."}
 {"scene":49}
 {"who":"pam","say":"Andy, I am getting married in 8 hours."}
-{"who":"andy","say":"Everyone else is too drunk.  Just don't let me die here."}
-{"who":"pam","manner":"on the phone","say":"Hey, hey! Where are you?  Can you take Andy to the hospital?"}
-{"who":"jim","manner":"over phone","say":"What?"}
+{"who":"andy","say":"Everyone else is too drunk. Just don't let me die here."}
+{"who":"pam","manner":"on the phone","say":"Hey, hey! Where are you? Can you take Andy to the hospital?"}
+{"who":"jim","manner":"over the phone","say":"What?"}
 {"who":"pam","say":"He tore his scrotum dancing."}
-{"who":"jim","manner":"over phone","say":"What?"}
+{"who":"jim","manner":"over the phone","say":"What?"}
 {"who":"pam","say":"He is in my room icing his balls."}
-{"who":"jim","manner":"over phone","say":"What?"}
-{"who":"pam","say":"Please stop saying what.  Can you take him?"}
+{"who":"jim","manner":"over the phone","say":"What?"}
+{"who":"pam","say":"Please stop saying what. Can you take him?"}
 {"who":"jim","say":"Look, I would so take him in any other circumstance, but I'm pretty certain I'm completely wasted."}
 {"who":"pam","say":"Your brothers took you out drinking?"}
 {"who":"jim","say":"Uh..."}
-{"who":"michael","manner":"over phone","say":"Is that Pam?  Hey, have her come out!  Have her come out!  It would be like Coyote Ugly."}
-{"who":"pam","say":"That's Michael.  You're out with Michael?"}
-{"who":"jim","manner":"over phone","say":"And Dwight."}
-{"who":"dwight","manner":"over phone","say":"Hey-O!"}
+{"who":"michael","manner":"over the phone","say":"Is that Pam? Hey, have her come out! Have her come out! It would be like Coyote Ugly."}
+{"who":"pam","say":"That's Michael. You're out with Michael?"}
+{"who":"jim","manner":"over the phone","say":"And Dwight."}
+{"who":"dwight","manner":"over the phone","say":"Hey-O!"}
 {"who":"jim","say":"Pam, it just happened."}
-{"who":"pam","say":"Okay, fine.  I'll take him."}
-{"who":"jim","say":"I love you.  Okay, I gotta-I gotta go!"}
-{"who":"michael","manner":"over phone","say":["I love you! ",{"act":"laughs"}]}
+{"who":"pam","say":"Okay, fine. I'll take him."}
+{"who":"jim","say":"I love you. Okay, I gotta-I gotta go!"}
+{"who":"michael","manner":"over the phone","say":["I love you! ",{"act":"laughs"}]}
 {"who":"pam","say":"Are you pushing me off the phone?"}
 {"who":"jim","say":"No. Let's talk for a long time."}
 {"who":"pam","say":["Goodbye. ",{"act":"hangs up phone"}]}
 {"scene":50}
-{"who":"michael","say":["Mmm!  It's after midnight. ",{"act":"points at Jim"}]}
+{"who":"michael","say":["Mmm! It's after midnight. ",{"act":"points at Jim"}]}
 {"who":["michael","dwight"],"as":"{michael} and {dwight}","say":["You're married. ",{"act":"hugs Jim"}," He's married!"]}
 {"who":"dwight","say":"Congratulations."}
 {"who":"jim","say":"That's not how that works."}
 {"who":"dwight","say":"Oh my goodness."}
-{"who":"michael","say":"Oh my God.  You're not going to be able to talk back."}
+{"who":"michael","say":"Oh my God. You're not going to be able to talk back."}
 {"who":"dwight","say":"You'll have Pam to answer to."}
-{"who":"michael","say":["She'll be sitting home saying, \"Jim... take the baby to the zoo cause I want to sit at home and eat bon-bons.\"  ",{"act":"Dwight laughs"}," \"And... and clip my toenails.\""]}
-{"who":"dwight","say":"\"Jim... hey why don't you braid my hair.  I want to watch TV.\""}
+{"who":"michael","say":["She'll be sitting home saying, \"Jim... take the baby to the zoo cause I want to sit at home and eat bon-bons.\" ",{"act":"Dwight laughs"}," \"And... and clip my toenails.\""]}
+{"who":"dwight","say":"\"Jim... hey why don't you braid my hair. I want to watch TV.\""}
 {"who":"michael","say":"Now you sound like Kermit."}
 {"scene":51}
 {"who":"andy","say":"Are you sure this is the right way?"}
-{"who":"pam","say":"Nope.  I, like you, have never been here before."}
+{"who":"pam","say":"Nope. I, like you, have never been here before."}
 {"who":"andy","say":"Well, at least slow down a little bit because every little bump in the road is major pain on... my scrotum."}
 {"who":"pam","say":"Look, I'm not the one who asked you to do a split when you've never done one before."}
-{"who":"andy","say":"I was trying to liven things up a little bit.  I was kinda doing your job so-"}
-{"who":"pam","say":"My job?  My job is to get married in the morning.  That's my job."}
+{"who":"andy","say":"I was trying to liven things up a little bit. I was kinda doing your job so-"}
+{"who":"pam","say":"My job? My job is to get married in the morning. That's my job."}
 {"who":"andy","say":"Well it's also to make sure that we have a great time at your stupid wedding, so-"}
 {"who":"andy","say":[{"act":"Pam swerves the car back and forth"}," Ow, ow!"]}
 {"scene":52}
-{"who":"andy","say":[{"act":"snickers"}," I spent the night with the bride the night before the wedding.  Ah yeah.  She stepped on my hand on her way to the bathroom."]}
+{"who":"andy","say":[{"act":"snickers"}," I spent the night with the bride the night before the wedding. Ah yeah. She stepped on my hand on her way to the bathroom."]}
 {"who":"pam","say":"Andy, did I dream that you were crying through the night?"}
-{"who":"andy","say":"No.  No that was real."}
+{"who":"andy","say":"No. No that was real."}
 {"scene":53}
-{"who":"michael","say":[{"act":"folding his pants on top of the ice machine, man walks in with ice bucket"}," Why don't you take a picture.  It'll last longer.  God.  Can't I get a little privacy?"]}
+{"who":"michael","say":[{"act":"folding his pants on top of the ice machine, man walks in with ice bucket"}," Why don't you take a picture. It'll last longer. God. Can't I get a little privacy?"]}
 {"scene":54}
-{"who":"hotel-employee","say":[{"act":"Kevin rings bell at the front desk"}," Good morning.  How can I help you?"]}
+{"who":"hotel-employee","say":[{"act":"Kevin rings bell at the front desk"}," Good morning. How can I help you?"]}
 {"who":"kevin","say":"I left a pair of dress shoes in a bag outside my door last night to be cleaned at polished, but they haven't been returned yet."}
-{"who":"hotel-employee","say":"You  must be Mr. Malone.  One moment please."}
+{"who":"hotel-employee","say":"You must be Mr. Malone. One moment please."}
 {"who":"kevin","say":"Thank you."}
-{"who":"hotel-employee","say":[{"act":"whispers to manager"}," Sir.  It's the man with the shoes."]}
-{"who":"hotel-manager","say":"Mr. Malone.  Your shoes are gone."}
+{"who":"hotel-employee","say":[{"act":"whispers to manager"}," Sir. It's the man with the shoes."]}
+{"who":"hotel-manager","say":"Mr. Malone. Your shoes are gone."}
 {"who":"kevin","say":"They were stolen?"}
 {"who":"hotel-manager","say":"No. Destroyed."}
 {"who":"kevin","say":"What?"}
-{"who":"hotel-manager","say":"The bag was opened by our shoe shine and the smell overcame him.  I too smelled them and made the choice that they must be thrown away.  Incinerated actually."}
+{"who":"hotel-manager","say":"The bag was opened by our shoe shine and the smell overcame him. I too smelled them and made the choice that they must be thrown away. Incinerated actually."}
 {"who":"kevin","say":"But that was my only pair of shoes."}
 {"who":"hotel-manager","say":"It became a safety issue, sir."}
 {"who":"kevin","say":"Well... well damn-it."}
@@ -455,142 +455,142 @@
 {"scene":55}
 {"who":"dwight","say":[{"act":"walking out of hotel room with a woman"}," You have everything?"]}
 {"who":"isabel","say":"Hmm-hmm."}
-{"who":"dwight","say":"Cell phone?  Charger?"}
-{"who":"isabel","say":"Yeah.  So you sure you don't want breakfast?  It's the most important meal of the day."}
-{"who":"dwight","say":"It really is.  I'm not hungry.  I ate a whole bunch of sunflower seeds after you went to sleep.  And besides, I wouldn't want to take you away from Pam on the morning of her wedding.  She needs you Isabel."}
-{"who":"isabel","say":"That's really sweet, Dwight.  So I'll see you at the wedding?"}
+{"who":"dwight","say":"Cell phone? Charger?"}
+{"who":"isabel","say":"Yeah. So you sure you don't want breakfast? It's the most important meal of the day."}
+{"who":"dwight","say":"It really is. I'm not hungry. I ate a whole bunch of sunflower seeds after you went to sleep. And besides, I wouldn't want to take you away from Pam on the morning of her wedding. She needs you Isabel."}
+{"who":"isabel","say":"That's really sweet, Dwight. So I'll see you at the wedding?"}
 {"who":"dwight","say":"You know it."}
-{"who":"isabel","say":["K.  ",{"act":"they kiss"}]}
+{"who":"isabel","say":["K. ",{"act":"they kiss"}]}
 {"who":"dwight","say":"Okay, get out of here."}
 {"who":"isabel","say":"Bye."}
 {"who":"dwight","say":"Okay."}
-{"who":"michael","say":[{"act":"passes Isabel"}," Hey, good morning.  ",{"act":"to Dwight"}," It's about damn time.  I haven't gone to the bathroom in a day and a half.  ",{"act":"walks into hotel room"},"  Oh my God, Dwight.  This room is a pit."]}
-{"who":"dwight","say":[{"act":"lays on bed"}," Really?  I hadn't noticed.  Too busy knocking boots."]}
+{"who":"michael","say":[{"act":"passes Isabel"}," Hey, good morning. ",{"act":"to Dwight"}," It's about damn time. I haven't gone to the bathroom in a day and a half. ",{"act":"walks into hotel room"}," Oh my God, Dwight. This room is a pit."]}
+{"who":"dwight","say":[{"act":"lays on bed"}," Really? I hadn't noticed. Too busy knocking boots."]}
 {"scene":56}
 {"who":"michael","say":[{"act":"watching Dwight eat breakfast"}," How can you eat like that?"]}
-{"who":"dwight","say":"I'm ravenous after a night of love making.  You?"}
+{"who":"dwight","say":"I'm ravenous after a night of love making. You?"}
 {"who":"michael","say":"Yeah, I'm hungry, but I'm not going to make a pig out of myself."}
 {"who":"dwight","say":"Hey, what was she like?"}
-{"who":"michael","say":"She was cute.  You know?  She was hot.  She was very hot.  She made love like a tiger."}
-{"who":"dwight","say":"Brides side or grooms side?  Or townie?"}
+{"who":"michael","say":"She was cute. You know? She was hot. She was very hot. She made love like a tiger."}
+{"who":"dwight","say":"Brides side or grooms side? Or townie?"}
 {"who":"michael","say":"She was from Europe."}
 {"who":"dwight","say":"No kidding."}
 {"who":"michael","say":"Uh-huh."}
 {"who":"dwight","say":"I bet she had hairy armpits."}
 {"who":"michael","say":"No."}
 {"who":"dwight","say":"Isabel was nice, but I hope she doesn't think this is going anywhere."}
-{"who":"michael","say":"Wait a second.  You're not into her?  Are you kidding me?"}
+{"who":"michael","say":"Wait a second. You're not into her? Are you kidding me?"}
 {"who":"dwight","say":"No."}
-{"who":"michael","say":"She's Pam's best friend.  You guys could double date.  Swap maybe?"}
-{"who":"dwight","say":"Oh please.  Put a gun in my mouth."}
+{"who":"michael","say":"She's Pam's best friend. You guys could double date. Swap maybe?"}
+{"who":"dwight","say":"Oh please. Put a gun in my mouth."}
 {"who":"michael","say":"No... you're crazy."}
-{"who":"dwight","say":"Look.  She's a dental hygienist from Carbondale and she makes love like one.  She's a bumpkin.  Pass."}
-{"who":"michael","say":"She's- okay.  Do you know how hard it is to be a hygienist?  You have to take x-rays.  You have to scrape the plaque off of people's teeth.  You have to tell kids when to spit and make sure they're not scared when the dentist comes in.  It- it-"}
+{"who":"dwight","say":"Look. She's a dental hygienist from Carbondale and she makes love like one. She's a bumpkin. Pass."}
+{"who":"michael","say":"She's- okay. Do you know how hard it is to be a hygienist? You have to take x-rays. You have to scrape the plaque off of people's teeth. You have to tell kids when to spit and make sure they're not scared when the dentist comes in. It- it-"}
 {"who":"dwight","say":"You should ask her out."}
-{"who":"michael","say":[{"act":"stands up and walks away"},"  I already have my European girlfriend."]}
+{"who":"michael","say":[{"act":"stands up and walks away"}," I already have my European girlfriend."]}
 {"scene":57}
 {"who":"stanley","say":"If your hat hits me in the face one more time-"}
-{"who":"phyllis","say":["That's funny.  Your wife loved this hat the last time she saw it. ",{"act":"glares at Stanley's date"}]}
+{"who":"phyllis","say":["That's funny. Your wife loved this hat the last time she saw it. ",{"act":"glares at Stanley's date"}]}
 {"scene":58}
 {"who":"angela","say":[{"act":"sees Kevin's toupee"}," Oh my God."]}
 {"who":"oscar","say":"Oh..."}
-{"who":"kevin","say":"Oscar.  Angela."}
+{"who":"kevin","say":"Oscar. Angela."}
 {"scene":59}
 {"who":"erin","say":"Are you in a lot of pain?"}
-{"who":"andy","say":"Oh cause of last night?  No way.  Reports have been exaggerated.  Weddings make me very emotional.  I um-I just have that side to me."}
+{"who":"andy","say":"Oh cause of last night? No way. Reports have been exaggerated. Weddings make me very emotional. I um-I just have that side to me."}
 {"who":"erin","say":"People say you cry all the time."}
 {"who":"andy","say":"Well that's not-"}
-{"who":"meredith","say":"Crotch injuries are the worst.  You don't need to tell me."}
+{"who":"meredith","say":"Crotch injuries are the worst. You don't need to tell me."}
 {"who":"andy","say":"I wasn't telling you."}
 {"who":"meredith","say":"Is there still something there?"}
 {"who":"andy","say":"Excuse me?"}
 {"who":"meredith","say":"It didn't get torn off?"}
-{"who":"andy","say":"No, it didn't-nothing got torn off.  Who told you that?"}
+{"who":"andy","say":"No, it didn't-nothing got torn off. Who told you that?"}
 {"scene":60}
-{"who":"jim","say":"I may have told some people that.  I'm nervous.  I'm about to get married."}
+{"who":"jim","mode":"talking-head","say":"I may have told some people that. I'm nervous. I'm about to get married."}
 {"scene":61}
-{"who":"erin","say":["If you want to sit on this- ",{"act":"hands Andy her wrap"}," I was thinking the wood might be too hard on your damaged penis.  Make it softer."]}
-{"who":"andy","say":"It was my scrotum.  Um, and it was.  Thank you."}
-{"who":"michael","say":["Oh, here we go.  They asked for cash, but you know... I give them cash every week, so- how much cash does a person need?  I have taken it upon myself to do something a little more special.  I have painted a portrait of the two of them from memory.  ",{"act":"holds up painting"},"  And I have another one of them in the nude.  But that one is for me."]}
+{"who":"erin","say":["If you want to sit on this- ",{"act":"hands Andy her wrap"}," I was thinking the wood might be too hard on your damaged penis. Make it softer."]}
+{"who":"andy","say":"It was my scrotum. Um, and it was. Thank you."}
+{"who":"michael","mode":"talking-head","say":["Oh, here we go. They asked for cash, but you know... I give them cash every week, so- how much cash does a person need? I have taken it upon myself to do something a little more special. I have painted a portrait of the two of them from memory. ",{"act":"holds up painting"}," And I have another one of them in the nude. But that one is for me."]}
 {"scene":62}
-{"who":"dwight","say":"I got them a set of turtle boiling pots, a shell hammer and bibs."}
+{"who":"dwight","mode":"talking-head","say":"I got them a set of turtle boiling pots, a shell hammer and bibs."}
 {"scene":63}
 {"who":"penny","say":"Is it zipping over your belly? Don't squish the baby."}
 {"who":"pam","say":"Thank you weirdo."}
-{"who":"helene","say":"everybody see Kristie's stupid blonde extensions?  It's like they were made from a plastic broom."}
+{"who":"helene","say":"everybody see Kristie's stupid blonde extensions? It's like they were made from a plastic broom."}
 {"who":"pam","say":["Okay, here I come. ",{"act":"walks out in her wedding dress"}]}
-{"who":"helene","say":"Oh darling!  You look beautiful."}
+{"who":"helene","say":"Oh darling! You look beautiful."}
 {"who":"pam","say":"Thanks mom."}
 {"who":"helene","say":"Oh, I hope he deserves you."}
 {"who":"pam","say":"He does."}
-{"who":"helene","say":"Are you sure?  Remember you don't have to do this.  You don't."}
-{"who":"penny","say":"Mom, you're totally projecting.  You're being a drag."}
+{"who":"helene","say":"Are you sure? Remember you don't have to do this. You don't."}
+{"who":"penny","say":"Mom, you're totally projecting. You're being a drag."}
 {"who":"pam","say":"Yes. Thank you, mom."}
 {"who":"isabel","say":"Hey, I'm going to go outside and talk to Dwight."}
-{"who":"pam","say":["Okay great.  ",{"act":"Isabel kisses her cheek"}," Yeah, I'll see you in a second.  ",{"act":"pauses"}," Wait, what? ",{"act":"tries to follow, but veil gets caught on wall and tears"}," Oh! Oh no!"]}
+{"who":"pam","say":["Okay great. ",{"act":"Isabel kisses her cheek"}," Yeah, I'll see you in a second. ",{"act":"pauses"}," Wait, what? ",{"act":"tries to follow, but veil gets caught on wall and tears"}," Oh! Oh no!"]}
 {"scene":64}
 {"who":"jim","say":[{"act":"answers cell phone"}," Hey!"]}
 {"who":"pam","say":"Can you come here please?"}
 {"who":"jim","say":"Is this allowed?"}
-{"who":"pam","say":"No.  No, but I'm allowing it.  Just come here."}
+{"who":"pam","say":"No. No, but I'm allowing it. Just come here."}
 {"scene":65}
 {"who":"dwight","say":[{"act":"talking to a woman"}," That was an intelligent comment."]}
-{"who":"isabel","say":"Hello stranger.  How do I look?"}
-{"who":"dwight","say":["Oh.  Fine.  Isabel, ",{"act":"holds out hand"}," nice to see you.  What do you want?"]}
-{"who":"isabel","say":["Um... ",{"act":"shakes head"}," nothing.  Anymore."]}
+{"who":"isabel","say":"Hello stranger. How do I look?"}
+{"who":"dwight","say":["Oh. Fine. Isabel, ",{"act":"holds out hand"}," nice to see you. What do you want?"]}
+{"who":"isabel","say":["Um... ",{"act":"shakes head"}," nothing. Anymore."]}
 {"who":"dwight","say":[{"act":"turns back to other woman"}," So, uh tell me again the difference between Filene's and Filene's basement."]}
-{"who":"michael","to":"isabel","say":"Hey, hey... He's not sitting with me either.  Where are you sitting?  You need a seat buddy?"}
-{"who":"isabel","say":"I'm standing.  I'm a bridesmaid."}
-{"who":"michael","say":"Oh, I wish I was a bridesmaid.  Where am I gonna go?"}
+{"who":"michael","to":"isabel","say":"Hey, hey... He's not sitting with me either. Where are you sitting? You need a seat buddy?"}
+{"who":"isabel","say":"I'm standing. I'm a bridesmaid."}
+{"who":"michael","say":"Oh, I wish I was a bridesmaid. Where am I gonna go?"}
 {"scene":66}
 {"who":"pam","say":"Hey."}
-{"who":"jim","say":"Wow.  You look-"}
+{"who":"jim","say":"Wow. You look-"}
 {"who":"pam","say":"Terrible."}
-{"who":"jim","say":["So beautiful. ",{"act":"Pam's starts to cry.  Jim pulls up chair to sit next to her"}," Hey-"]}
-{"who":"pam","say":"My veil tore.  I knew when we were getting married and I'm five months pregnant that I'm not going to be able to wear the dress that I always wanted or high heels-"}
-{"who":"jim","say":[{"act":"takes her hand"}," Hey.  You look just as I imagined you would.  Pam, you're so pretty."]}
+{"who":"jim","say":["So beautiful. ",{"act":"Pam's starts to cry. Jim pulls up chair to sit next to her"}," Hey-"]}
+{"who":"pam","say":"My veil tore. I knew when we were getting married and I'm five months pregnant that I'm not going to be able to wear the dress that I always wanted or high heels-"}
+{"who":"jim","say":[{"act":"takes her hand"}," Hey. You look just as I imagined you would. Pam, you're so pretty."]}
 {"who":"pam","say":[{"act":"sighs"}," Thank you."]}
-{"who":"jim","say":"And who cares?  It's a stupid veil, right?"}
+{"who":"jim","say":"And who cares? It's a stupid veil, right?"}
 {"who":"pam","say":["No, this was the one thing I was supposed to be able to control, was this veil and- ",{"act":"Jim cuts off half his tie"}]}
-{"who":"jim","say":["There.  Now we're even.  ",{"act":"Pam laughs and mimes taking a picture, they kiss"}]}
-{"who":"pam","say":[{"act":"sighs"}," Everyone's driving me crazy.  I know way too much about Andy's scrotum.  ",{"act":"Jim chuckles"}," And my mom won't stop freaking out about my dad's new girlfriend.  ",{"act":"sighs"}," This is supposed to be our wedding day.  Why did we invite all these people?"]}
+{"who":"jim","say":["There. Now we're even. ",{"act":"Pam laughs and mimes taking a picture, they kiss"}]}
+{"who":"pam","say":[{"act":"sighs"}," Everyone's driving me crazy. I know way too much about Andy's scrotum. ",{"act":"Jim chuckles"}," And my mom won't stop freaking out about my dad's new girlfriend. ",{"act":"sighs"}," This is supposed to be our wedding day. Why did we invite all these people?"]}
 {"scene":67}
-{"who":"phyllis","say":"I think Pam ran away because she knew deep down  she wouldn't be a good wife."}
+{"who":"phyllis","say":"I think Pam ran away because she knew deep down she wouldn't be a good wife."}
 {"who":"angela","say":"Yes."}
 {"scene":68}
-{"who":"oscar","say":[{"act":"to Kevin who is bouncing up and down"},"  What are you doing?"]}
+{"who":"oscar","say":[{"act":"to Kevin who is bouncing up and down"}," What are you doing?"]}
 {"who":"kevin","say":"I'm trying to decide if I have time to pee."}
 {"who":"oscar","say":"How long do you take to pee?"}
-{"who":"kevin","say":"The peeing is fast, Oscar.  It's getting my tie back on."}
+{"who":"kevin","say":"The peeing is fast, Oscar. It's getting my tie back on."}
 {"scene":69}
-{"who":"michael","say":[{"act":"to Pam's mom"}," Hey.  Hi.  Do you-would you have a snack in your purse?  You're a mom.  I just figured you might have-"]}
+{"who":"michael","say":[{"act":"to Pam's mom"}," Hey. Hi. Do you-would you have a snack in your purse? You're a mom. I just figured you might have-"]}
 {"who":"helene","say":["Oh, yeah-",{"act":"hands Michael a snack"}]}
-{"who":"michael","say":"Oh!  Eww... apricot.  Do you have any of the Very Berry or Ocean Splash or-"}
+{"who":"michael","say":"Oh! Eww... apricot. Do you have any of the Very Berry or Ocean Splash or-"}
 {"who":"helene","say":"No."}
-{"who":"michael","say":"Oh... okay.  Were you saving it?"}
-{"who":"helene","say":"Oh, no, no, no.  That's okay.  I was just-I've had a very rough weekend."}
-{"who":"michael","say":["I'm sorry. ",{"act":"puts food in his mouth"}," Ugh.  Apricot.  Made of real apes."]}
+{"who":"michael","say":"Oh... okay. Were you saving it?"}
+{"who":"helene","say":"Oh, no, no, no. That's okay. I was just-I've had a very rough weekend."}
+{"who":"michael","say":["I'm sorry. ",{"act":"puts food in his mouth"}," Ugh. Apricot. Made of real apes."]}
 {"scene":70}
 {"who":"erin","say":"Do you think they canceled the wedding?"}
-{"who":"angela","say":"Relax.  You'll get your shot at Jim.  Those two treat the whole office like a 1970's key party."}
+{"who":"angela","say":"Relax. You'll get your shot at Jim. Those two treat the whole office like a 1970's key party."}
 {"scene":71}
 {"who":"michael","say":"my weekend was bad so far."}
 {"who":"helene","say":"Oh-"}
-{"who":"michael","say":"I came here hoping to meet somebody.  You know, as you do at weddings.  End up going to sleep by the vending machine.  It was loud, but it was warm."}
+{"who":"michael","say":"I came here hoping to meet somebody. You know, as you do at weddings. End up going to sleep by the vending machine. It was loud, but it was warm."}
 {"who":"helene","say":"Oh that sounds awful."}
 {"who":"michael","say":"And... and the love of my life is dating somebody else."}
 {"who":"helene","say":"Oh-"}
 {"who":"michael","say":"It is a terrible year for love."}
-{"who":"helene","say":"Yeah.  Guess it is."}
+{"who":"helene","say":"Yeah. Guess it is."}
 {"who":"michael","say":"I'm thinking about having my sperm frozen."}
 {"who":"tom-halpert","say":"Excuse me, are you Michael Scott?"}
 {"who":"michael","say":"Um, yeah."}
-{"who":"tom","say":"Heard you might have a whoopee cushion on you."}
+{"who":"tom-halpert","say":"Heard you might have a whoopee cushion on you."}
 {"who":"pete-halpert","say":"Sisters in the can and we totally want to get her when she comes back."}
-{"who":"michael","say":["Oh, wow.  That sounds hilarious.  I do actually. ",{"act":"pulls whoopee cushion out of pocket and hands it to them"},"  There you go.  Use it in good health."]}
+{"who":"michael","say":["Oh, wow. That sounds hilarious. I do actually. ",{"act":"pulls whoopee cushion out of pocket and hands it to them"}," There you go. Use it in good health."]}
 {"who":["tom-halpert","pete-halpert"],"as":"{tom-halpert} and {pete-halpert}","manner":"laughing","say":"Yes!"}
 {"scene":72}
-{"who":"meredith","say":"Whoa, whoa.  Wait a minute.  What is the etiquette on taking the gifts?  Can you only take your own back or is it a whatever you can carry type of thing?"}
+{"who":"meredith","say":"Whoa, whoa. Wait a minute. What is the etiquette on taking the gifts? Can you only take your own back or is it a whatever you can carry type of thing?"}
 {"who":"stanley","say":"Anyone have anything they want to trade for a toaster?"}
 {"who":"kevin","say":"Oh, oh, does it have slots for hot dogs?"}
 {"who":"stanley","say":"No."}
@@ -601,30 +601,30 @@
 {"who":"toby","say":"What?"}
 {"who":"dwight","say":"I'd like to lodge a formal complaint against Jim for making us wait for over an hour."}
 {"who":"toby","say":[{"act":"sighs"}]}
-{"who":"dwight","say":[{"act":"looks over and sees hole in his present"},"  Crap.  ",{"act":"sees turtle on the ground, goes over and picks it up"},"  Come here you."]}
-{"who":"toby","say":["Well I guess this weddings not going to happen.  I wonder if this is it for them.  ",{"act":"Jim and Pam walk in laughing"}]}
+{"who":"dwight","say":[{"act":"looks over and sees hole in his present"}," Crap. ",{"act":"sees turtle on the ground, goes over and picks it up"}," Come here you."]}
+{"who":"toby","say":["Well I guess this weddings not going to happen. I wonder if this is it for them. ",{"act":"Jim and Pam walk in laughing"}]}
 {"scene":74}
-{"who":"pams-dad","say":"Hey.  What happened?"}
-{"who":"ryan","say":"Where were you guys?  Do you know how long I've been waiting here?"}
+{"who":"pams-dad","say":"Hey. What happened?"}
+{"who":"ryan","say":"Where were you guys? Do you know how long I've been waiting here?"}
 {"who":"jim","say":"Well we are here now, so let's just-"}
-{"who":"michael","say":[{"act":"walks up"}," Yes! Yes!  I have so much joy...  in my heart... right now.  How do I look?"]}
+{"who":"michael","say":[{"act":"walks up"}," Yes! Yes! I have so much joy... in my heart... right now. How do I look?"]}
 {"who":"jim","say":"You look great."}
 {"who":"pam","say":"You look great."}
 {"scene":75}
-{"who":"tom","say":[{"act":"looks at Jim's cut tie"}," Wear a tie much?"]}
+{"who":"tom-halpert","say":[{"act":"looks at Jim's cut tie"}," Wear a tie much?"]}
 {"scene":76}
 {"who":"penny","say":[{"act":"music starts playing and people start dancing down the isle"}," I begged them not to."]}
 {"who":"pam","say":"Mm-hmm."}
 {"who":"penny","say":"I know you specifically put this song on your Do Not Play list."}
 {"who":"pam","say":"Yes I did."}
 {"who":"penny","say":"I'm sorry."}
-{"who":"pam","say":[{"act":"smiles"}," Go ahead.  I think it's your turn."]}
-{"who":"penny","say":"Wait, what happened?  You're okay with this?"}
+{"who":"pam","say":[{"act":"smiles"}," Go ahead. I think it's your turn."]}
+{"who":"penny","say":"Wait, what happened? You're okay with this?"}
 {"who":"pam","say":"Yeah, I'm okay."}
 {"who":"penny","say":["Okay then! ",{"act":"takes flower girl to dance down the isle"}]}
 {"who":"michael","say":"Hey Pam, did you see this? It was on You Tube."}
 {"who":"pam","say":"Saw it."}
 {"scene":77}
-{"who":"jim","say":"I bought those boat tickets the day I saw that You Tube video.  I knew we'd need a back-up plan.  The boat was actually Plan C.  The church was Plan B and Plan A was marrying her a long, long time ago.  Pretty much the day I met her."}
+{"who":"jim","mode":"talking-head","say":"I bought those boat tickets the day I saw that You Tube video. I knew we'd need a back-up plan. The boat was actually Plan C. The church was Plan B and Plan A was marrying her a long, long time ago. Pretty much the day I met her."}
 {"scene":78}
-{"who":"kevin","say":["What an awesome party.  The best wedding I've ever been too.  I got six numbers.  One more would have been a complete telephone number.  This was epic.  My Kleenex shoes were a huge conversation piece, but man my dogs are barking.  ",{"act":"sticks his feet into the hotel ice machine"},"  Whoo.  My feet were so sweaty I can't even feel the cold.  What a lovely hotel."]}
+{"who":"kevin","mode":"talking-head","say":["What an awesome party. The best wedding I've ever been too. I got six numbers. One more would have been a complete telephone number. This was epic. My Kleenex shoes were a huge conversation piece, but man my dogs are barking. ",{"act":"sticks his feet into the hotel ice machine"}," Whoo. My feet were so sweaty I can't even feel the cold. What a lovely hotel."]}

@@ -28,13 +28,14 @@ pnpm generate
 
 ## Data
 
-Everything the site shows comes from three hand-editable sources under `data/`:
+Everything the site shows comes from four hand-editable sources under `data/`:
 
 - `characters.toml` - one table per character slug: name, type, actor, summary, portrait and speaker color.
-- `episodes.toml` - one table per episode, keyed by zero-padded season and number (`"01-05"`): title and description.
+- `speakers.toml` - everyone else who speaks but has no page of their own, by slug: a name, and whether they are a `background` person or a `meta` label such as "Everyone".
+- `episodes.toml` - one table per episode, keyed by zero-padded season and number (`"01-05"`): title, description, air date, directors and writers.
 - `episodes/{season}-{episode}.jsonl` - the dialogue, one record per line.
 
-A dialogue file holds two kinds of record. A scene header starts each scene, and carries `deleted` when the scene was cut:
+A dialogue file holds three kinds of record. A scene header starts each scene. It carries `deleted` when the scene was cut (several scenes can share one number, because the source groups them), or `rerun` when only the rerun included it:
 
 ```json
 { "scene": 53, "deleted": 13 }
@@ -46,14 +47,20 @@ A line names its speaker (`who`, a slug or a list of slugs) and what they say. `
 { "who": "kevin", "as": "{kevin}'s Computer", "say": [{ "act": "monkey noises" }] }
 ```
 
-Two optional fields describe a whole line: `manner` is how it is delivered, and `to` is who it is said to. A direction that covers only part of a line stays inside `say`:
+Three optional fields describe a whole line: `manner` is how it is delivered, `to` is who it is said to, and `mode` is `talking-head` when it is spoken to the documentary crew. A direction that covers only part of a line stays inside `say`:
 
 ```json
 { "who": "michael", "manner": "on the phone", "say": "Yes, hello." }
 { "who": "pam", "to": "jim", "say": ["Look. ", { "act": "points" }, " There."] }
 ```
 
-The schemas live in `server/utils/office/schema.ts`, and every file is validated on load. Counts, appearances and neighbors are computed by the accessor in `server/utils/office/`, never stored.
+A direction that belongs to no speaker is a record of its own. It keeps its place in the scene but does not count as a quote:
+
+```json
+{ "act": "Everyone claps" }
+```
+
+The schemas live in `server/utils/office/schema.ts`, and every file is validated on load. Loading fails on a slug missing from both `characters.toml` and `speakers.toml`, on an empty scene, and on scenes numbered out of order. Counts, appearances and neighbors are computed by the accessor in `server/utils/office/`, never stored.
 
 Original images live in `app/assets/images/`: one still per episode (`episodes/01-05.jpg`) and one portrait per character. Nuxt Image generates the sizes the site serves. A portrait's `focus` in `characters.toml` sets which part survives a square crop.
 

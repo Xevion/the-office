@@ -13,7 +13,7 @@
 {"who":"pam","say":"Lord of the Ring stuff? I don't know, I'm just trying to think of things that were happening at the time."}
 {"who":"erin","say":"Um, everyone was getting their driver's license."}
 {"who":"jim","say":"Why don't we just call the I.T. Guy who set it up? What's the name of the guy in Glasses, again?"}
-{"who":"michael","say":"Okay, moving backwards, our I.T. Guys have been...  Glasses, Turban, Ear Hair, Fatty 3, Shorts, Fatty 2, Lozenge, and Fatso. I think Lozenge was the one who installed it."}
+{"who":"michael","say":"Okay, moving backwards, our I.T. Guys have been... Glasses, Turban, Ear Hair, Fatty 3, Shorts, Fatty 2, Lozenge, and Fatso. I think Lozenge was the one who installed it."}
 {"who":"andy","say":["I got it, try, um-",{"act":"Coughs"}]}
 {"who":"michael","say":"You know what? It made me laugh when I heard it, but Pam got really offended."}
 {"who":"kevin","say":"Big Boobs."}
@@ -53,7 +53,7 @@
 {"who":"erin","say":"But it's not for-"}
 {"who":"pam","say":"Let it go."}
 {"scene":5}
-{"who":"pam","say":"Yes, I invested in WUPHF. It's actually a great idea and I can't believe it didn't exist before. And I know Ryan's kind of a sketchy guy, but hey, I married Jim. I've done my part for the nice guy. Now I want a bedroom set."}
+{"who":"pam","mode":"talking-head","say":"Yes, I invested in WUPHF. It's actually a great idea and I can't believe it didn't exist before. And I know Ryan's kind of a sketchy guy, but hey, I married Jim. I've done my part for the nice guy. Now I want a bedroom set."}
 {"scene":6}
 {"who":"michael","say":"I think an investor's ski trip is the best idea. It will be a bonding experience."}
 {"who":"ryan","say":"I love it."}
@@ -70,8 +70,8 @@
 {"who":"michael","say":"That does sound fun to me."}
 {"who":"ryan","say":"Awesome."}
 {"scene":7}
-{"who":"dwight","say":[{"act":"out in the parking lot with a guy unloading hay bales while Dwight sifts through the hay"}," Ah, this is good hay. Yeah. This is the good stuff, mattress quality."]}
-{"who":"dwight","say":["Every fall, my Uncle Eldred used to build us a maze out of hay bales for us kids to play in. We called it \"Hay Place\". Eldred Called it \"Hay World\". Eventually lawyers were brought in. But that's all behind us. Hay Place lives on! ",{"act":"guy comes and sticks a Bale of Hay right behing Dwight and knocks it into Dwight"}," Watch it, watch it."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"out in the parking lot with a guy unloading hay bales while Dwight sifts through the hay"}," Ah, this is good hay. Yeah. This is the good stuff, mattress quality."]}
+{"who":"dwight","mode":"talking-head","say":["Every fall, my Uncle Eldred used to build us a maze out of hay bales for us kids to play in. We called it \"Hay Place\". Eldred Called it \"Hay World\". Eventually lawyers were brought in. But that's all behind us. Hay Place lives on! ",{"act":"guy comes and sticks a Bale of Hay right behing Dwight and knocks it into Dwight"}," Watch it, watch it."]}
 {"scene":8}
 {"who":"dwight","say":"Hello! Welcome to Hay Place! A place for hay."}
 {"who":"guy","say":"Don't forget to make a broom."}
@@ -85,9 +85,9 @@
 {"who":"angela","say":"Perfect!"}
 {"who":"dwight","say":["So, uh... ",{"act":"notices a kid walking on a bale of hay"}," Excuse me, get off of there! Those are show bales, not play bales."]}
 {"scene":9}
-{"who":"jim","manner":"on phone","say":["All right, Thank you, I will-I will send the contracts over right away. All Right. ",{"act":"hangs up the phone and rubs his eyes"}," Whoo! ",{"act":"Erin jumps in the background"}]}
+{"who":"jim","manner":"on the phone","say":["All right, Thank you, I will-I will send the contracts over right away. All Right. ",{"act":"hangs up the phone and rubs his eyes"}," Whoo! ",{"act":"Erin jumps in the background"}]}
 {"scene":10}
-{"who":"jim","say":["I am on the first hot sale streak of my life. I think it all comes from feeding Cece, because no matter how much she resists, I sell her those carrots. Let's be honest-if I can make mushed carrots seem better than a boob... I can pretty much sell anything. ",{"act":"laughs"}]}
+{"who":"jim","mode":"talking-head","say":["I am on the first hot sale streak of my life. I think it all comes from feeding Cece, because no matter how much she resists, I sell her those carrots. Let's be honest-if I can make mushed carrots seem better than a boob... I can pretty much sell anything. ",{"act":"laughs"}]}
 {"scene":11}
 {"who":"kevin","say":"Commission comes out to... dunh-duh-na-dah! Zero."}
 {"who":"jim","say":"Mm-Kay, Well, it can't be zero, Kev."}
@@ -119,7 +119,7 @@
 {"who":"michael","say":"Whoo!"}
 {"who":"ryan","say":["Good! Now, a lot of you have already staked out your corner of the WUPHF empire. Raise your hand if I'm describing you. ",{"act":"Michael, Pam, Daryl, and Stanley raise their hands"}]}
 {"scene":14}
-{"who":"stanley","say":"Yes, I have a dream. And It's not some M.L.K. Dream for Equality. I want to own a decommissioned Lighthouse. And I want to live at the top. And nobody knows I live there. And there's a button that I can press, and it'll launch that lighthouse into space."}
+{"who":"stanley","mode":"talking-head","say":"Yes, I have a dream. And It's not some M.L.K. Dream for Equality. I want to own a decommissioned Lighthouse. And I want to live at the top. And nobody knows I live there. And there's a button that I can press, and it'll launch that lighthouse into space."}
 {"scene":15}
 {"who":"ryan","say":"For my current investors, things are going great."}
 {"who":"michael","say":"We already have a buyer."}
@@ -143,7 +143,7 @@
 {"who":"oscar","say":"How long do you think a week is?"}
 {"who":"michael","say":"No, not this weekend; next weekend. We were gonna go on the investors ski trip. I bought poles."}
 {"scene":17}
-{"who":"jim","say":"Well, since I have no incentive to sell, I've cleaned my car, organized my desk, and taken a multivitamin. So... what now?"}
+{"who":"jim","mode":"talking-head","say":"Well, since I have no incentive to sell, I've cleaned my car, organized my desk, and taken a multivitamin. So... what now?"}
 {"scene":18}
 {"who":"jim","say":"Pam. Okay, now I've tried everything."}
 {"who":"pam","say":"Did you prank Dwight?"}
@@ -173,7 +173,7 @@
 {"who":"kid","say":"I wanna go on it again."}
 {"who":"dwight","say":["Oh, I bet you do. You know what? When I was a little kid, they couldn't get me off the hayride! But it's gonna cost you three more bucks. ",{"act":"kid gives him three more bucks"}]}
 {"scene":21}
-{"who":"dwight","say":"Wow! This brings back memories. Hay stacking, hay throwing... and at the end of it all, one lucky boy would be crowned Hay King. I always wanted to be Hay King. The world shines on Mose."}
+{"who":"dwight","mode":"talking-head","say":"Wow! This brings back memories. Hay stacking, hay throwing... and at the end of it all, one lucky boy would be crowned Hay King. I always wanted to be Hay King. The world shines on Mose."}
 {"scene":22}
 {"who":"angela","say":[{"act":"waiting for Dwight at their meeting place, slams the door shut"}]}
 {"scene":23}
@@ -301,7 +301,7 @@
 {"scene":32}
 {"who":"dwight","say":["And now, by show of applause, We will crown this year's hay king. All in favor of Purebred. ",{"act":"crowd applauds"}," Put your hands together for... Mixed Bread. ",{"act":"crowd applauds"}," And let's hear it for... Purebred. ",{"act":"crowd applauds"}," Mm. It appears we have a three-way tie. I have no choice but to pick the Hay King myself. I pick... ",{"act":"all three contestants begging for Dwight to pick them"}," Me! I am your Hay King! All Hail your Hay King! ",{"act":"drowd leaves disgusted, as Dwight's worker claps"}]}
 {"scene":33}
-{"who":"dwight","say":"Did I truck 300 bales of hay to a parking lot to rectify some childhood disappointment? Yes."}
+{"who":"dwight","mode":"talking-head","say":"Did I truck 300 bales of hay to a parking lot to rectify some childhood disappointment? Yes."}
 {"scene":34}
 {"who":"man","say":"So, if I were to call Dunder Mifflin and ask for Miss Angela Martin, would I get through to you?"}
 {"who":"angela","say":"You would. And if I were to call your house and ask for your wife, would I get through to you?"}
@@ -332,10 +332,14 @@
 {"scene":36}
 {"who":"dwight","say":["Angela? ",{"act":"slides open the door"}," Angela! ",{"act":"see's a note on the door, reads it, and then crumples it up"}]}
 {"scene":37}
-{"who":"michael","say":["The world sends people your way... Ryan came to me through a temp agency. Andy was transferred here. No idea where Creed came from. The point is you just have to play with the cards that you're dealt. ",{"act":"camera pans to different people in the office"}," Jim, that guy is an ace. Dwight is my King up my sleeve. Phyllis is my old maid. Oscar is my queen. That's easy. Gimme a hard one. That's what Oscar said. Toby is the instruction card you throw away. Pam's a solid seven. And yeah, you know what? Ryan is probably, like, a two. But sometimes twos can be wild. So watch out. And I am obviously the joker. So... ",{"act":"phone rings, computer chimes, etc."}," That's Uh..."]}
+{"who":"michael","mode":"talking-head","say":["The world sends people your way... Ryan came to me through a temp agency. Andy was transferred here. No idea where Creed came from. The point is you just have to play with the cards that you're dealt. ",{"act":"camera pans to different people in the office"}," Jim, that guy is an ace. Dwight is my King up my sleeve. Phyllis is my old maid. Oscar is my queen. That's easy. Gimme a hard one. That's what Oscar said. Toby is the instruction card you throw away. Pam's a solid seven. And yeah, you know what? Ryan is probably, like, a two. But sometimes twos can be wild. So watch out. And I am obviously the joker. So... ",{"act":"phone rings, computer chimes, etc."}," That's Uh..."]}
 {"who":"robotic-voice","say":"WUPHF, from Ryan Howard. Decided to sell company. Thanks, bro. Hell of a ride."}
 {"who":"michael","say":"Thank God."}
 {"scene":38}
 {"who":"jim","say":[{"act":"puts his phone in his coffee mug and calls Gabe"}]}
 {"who":"gabe","say":"Gabe Lewis."}
-{"who":"jo","say":[{"act":"Jim's edited version of her book on tape"},":"]}
+{"who":"jo","say":[{"act":"Jim's edited version of her book on tape"},": Now listen here, Gabe, you're too fat. No one's gonna like you if you're too fat. I made some changes to my book. See if you like them."]}
+{"who":"gabe","say":"Well, Jo-"}
+{"who":"jo","say":["Now, I love reading, and I hate being interrupted. Shut up and listen, you gay bastard. Chapter One. I was born, not into luxary, nor poverty. ",{"act":"Gabe looks through Jo's book"}," But into adversity, and for that, I thank the Lord. My Father was a man. That's all we can know. After I learned to ride a bike, there was no stopping me. I would ride up Magnolia Stree and down Azalea Lane. Which would later become my-"]}
+{"who":"jim","say":[{"act":"opens door to Gabe's office"}," All right, good night, Gabe. Just wanted to say thanks again. ",{"act":"Gabe motions that he's on the phone"}," 'Cause I really think I made good use of my day, oh! Sorry."]}
+{"who":"jo","say":"I've always been a fighter. And Fate has obliged me with plenty of battles, the first being a hard-"}

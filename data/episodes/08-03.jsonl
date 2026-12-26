@@ -45,11 +45,11 @@
 {"who":"dwight","say":"Before taxes."}
 {"who":"phyllis","say":"That's still a lot of money!"}
 {"scene":3}
-{"who":"andy","say":["The warehouse crew won the lottery yesterday. Nine hundred and fifty thousand dollars. And then they quit!...and no one else can focus. ",{"act":"shot shows warehouse crew going wild in the office"}," This is it. This is all on my shoulders. I'm the one who has to tell everyone to get back to work, I'm the one who has to tell Darryl to hire a new warehouse crew. I'm the one who has to say those things."]}
+{"who":"andy","mode":"talking-head","say":["The warehouse crew won the lottery yesterday. Nine hundred and fifty thousand dollars. And then they quit!...and no one else can focus. ",{"act":"shot shows warehouse crew going wild in the office"}," This is it. This is all on my shoulders. I'm the one who has to tell everyone to get back to work, I'm the one who has to tell Darryl to hire a new warehouse crew. I'm the one who has to say those things."]}
 {"scene":4}
-{"who":"darryl","manner":"On phone","say":["Hello?....Justine! ",{"act":"laughs"}," Nice surprise! How you doin' baby?....Nah. No no, I didn't win. When I got promoted I stop-...what?...Yeah. Yeah, Glenn won....Oh, you wanna call him? Yeah, you should call him, congratulate him. That'll be-...What?....Oh, his number's in your old phone. Oh, you know what? I might have it right- ",{"act":"hangs up"}," Whoops."]}
+{"who":"darryl","manner":"on the phone","say":["Hello?....Justine! ",{"act":"laughs"}," Nice surprise! How you doin' baby?....Nah. No no, I didn't win. When I got promoted I stop-...what?...Yeah. Yeah, Glenn won....Oh, you wanna call him? Yeah, you should call him, congratulate him. That'll be-...What?....Oh, his number's in your old phone. Oh, you know what? I might have it right- ",{"act":"hangs up"}," Whoops."]}
 {"scene":5}
-{"who":"darryl","say":"When I worked in the warehouse, I was part of that lotto pool. They won ... playing my birthday."}
+{"who":"darryl","mode":"talking-head","say":"When I worked in the warehouse, I was part of that lotto pool. They won ... playing my birthday."}
 {"scene":6}
 {"who":"oscar","say":"What really interests me is the group dynamic of six people winning the lottery. This will not end well. Right?"}
 {"who":"phyllis","say":"Yeah."}
@@ -70,9 +70,9 @@
 {"who":"jim","say":"Stop. I'm a barista in your fantasy?"}
 {"who":"pam","say":"Well in your fantasy we're Stephen King characters."}
 {"who":"jim","say":"I don't know about Stephen King, I mean..."}
-{"who":"meredith","manner":"under her breath","say":"get a divorce...get a divorce..."}
+{"who":"meredith","manner":"under their breath","say":"get a divorce...get a divorce..."}
 {"scene":7}
-{"who":"kelly","say":"I think I would keep working. And for my salary I guess I would take like a dollar a year....I mean obviously I wouldn't come in till noon and I wouldn't do anything I didn't wanna do. I mean I'm getting paid a dollar a year, OK? You can chill."}
+{"who":"kelly","mode":"talking-head","say":"I think I would keep working. And for my salary I guess I would take like a dollar a year....I mean obviously I wouldn't come in till noon and I wouldn't do anything I didn't wanna do. I mean I'm getting paid a dollar a year, OK? You can chill."}
 {"scene":8}
 {"who":"andy","say":["Are you kidding me?! Guys if I have to ask you to get back to work one more time, I'm gonna change my tone. ",{"act":"lowers voice"}," To down here like Mr. T. and this will get seriously annoying. I feel sympathy for the jerks who have to listen to this all day. ",{"act":"normal voice"}," Darryl, how we doin' on the new warehouse guys?"]}
 {"who":"darryl","say":"I don't know."}
@@ -97,7 +97,7 @@
 {"who":"dwight","say":["Hey...OK no. No. That. You are so not...oh god. ",{"act":"grunts"}," False. Andy, I will volunteer."]}
 {"who":"andy","say":"Great. And Kevin."}
 {"scene":9}
-{"who":"kevin","say":"Good old Kevin. He'll do anything. Well guess what? I will not do a good job."}
+{"who":"kevin","mode":"talking-head","say":"Good old Kevin. He'll do anything. Well guess what? I will not do a good job."}
 {"scene":10}
 {"who":"pam","say":"Oh, thank you."}
 {"who":"angela","say":"Sure."}
@@ -118,7 +118,7 @@
 {"who":"darryl","say":"I did. I did have a fantastic basement. Now it smells like tacos. You can't air out a basement and taco air is heavy. Settles at the lowest point."}
 {"who":"andy","say":["Right. Um, well how 'bout we take a look at some applications? ...This guy wrote his in green ink, that's pretty cool. Check it out. ",{"act":"attempts to give Darryl application who ignores him at first but then takes it"},"Hey! There ya go...there he is."]}
 {"scene":12}
-{"who":"andy","say":"That is not Darryl. I don't know where Darryl is. I suspect probably our Darryl is inside of fat Darryl."}
+{"who":"andy","mode":"talking-head","say":"That is not Darryl. I don't know where Darryl is. I suspect probably our Darryl is inside of fat Darryl."}
 {"scene":13}
 {"who":"jim","say":"OK. Three hundred boxes of twenty pound white. That's seventy-five boxes per person, so that's not so bad."}
 {"who":"dwight","say":["Negative! Three hundred boxes for me, zero for you chumps. Deal with it! ",{"act":"climbs into forklift"}]}
@@ -158,7 +158,7 @@
 {"who":"andy","say":"Are we scaring them straight....?"}
 {"who":"darryl","say":"I hope so. Think about this carefully. There's better lives than this one."}
 {"scene":17}
-{"who":"darryl","say":"I've never been lucky. And I'm not talkin' about the lottery, I'm talkin' 'bout stuff like developing a soy allergy at thirty-five. Who gets a soy allergy at thirty-five? And why is soy in everything?"}
+{"who":"darryl","mode":"talking-head","say":"I've never been lucky. And I'm not talkin' about the lottery, I'm talkin' 'bout stuff like developing a soy allergy at thirty-five. Who gets a soy allergy at thirty-five? And why is soy in everything?"}
 {"scene":18}
 {"who":"ryan","say":["Nice. Right back where I like you. ",{"act":"Pam is sitting at reception covering for Erin"}," Can you make ten copies of this for me?"]}
 {"who":"pam","say":"No."}
@@ -166,7 +166,7 @@
 {"who":"pam","say":["Uh, buying lottery tickets online. ",{"act":"Ryan laughs"}]}
 {"who":"ryan","say":"Ah, everyone wants to be rich, but nobody wants to work for it."}
 {"who":"pam","say":"You came in at 10:30 today, right?"}
-{"who":"ryan","say":"OK, (we'll just dismiss it.)??????"}
+{"who":"ryan","say":"OK, we'll just dismiss it."}
 {"scene":19}
 {"who":"andy","say":"Is everyone licensed?"}
 {"who":"male-applicant","say":"Like a driver's license?"}
@@ -202,7 +202,7 @@
 {"who":"andy","say":".....OK, this is weird. I don't, I don't get the joke."}
 {"who":"darryl","say":"No? OK. I don't wanna be here anymore. Fire me."}
 {"scene":23}
-{"who":"andy","say":"So Darryl says to me \"fire me\". But what he really means is \"I'm gonna say something really weird, try and figure out what it means.\" So I say \"No, you're not fired.\" But what I really mean is \"I have no idea what your talking about, but I'm gonna go ahead and hire some people for the warehouse and hope that you eventually start feeling better.\"........I really hope that's what he and I mean."}
+{"who":"andy","mode":"talking-head","say":"So Darryl says to me \"fire me\". But what he really means is \"I'm gonna say something really weird, try and figure out what it means.\" So I say \"No, you're not fired.\" But what I really mean is \"I have no idea what your talking about, but I'm gonna go ahead and hire some people for the warehouse and hope that you eventually start feeling better.\"........I really hope that's what he and I mean."}
 {"scene":24}
 {"who":"andy","say":"Attention! Does anyone know anyone who could work in the warehouse? We can pay. Come on Oscar, who's the most jacked guy in all of Scranton? Like your wildest fantasy guy."}
 {"who":"oscar","say":"Bulk or definition?"}
@@ -273,7 +273,7 @@
 {"who":"darryl","say":"OK, don't fire me."}
 {"who":"andy","say":"Ah, OK."}
 {"scene":31}
-{"who":"darryl","say":"My future's not gonna be determined by seven little white lotto balls. It's gonna be determined by two big black balls. I control my destiny. I do."}
+{"who":"darryl","mode":"talking-head","say":"My future's not gonna be determined by seven little white lotto balls. It's gonna be determined by two big black balls. I control my destiny. I do."}
 {"scene":32}
 {"who":"darryl","say":"I put some guys on tonight. Best of your bunch and my bunch. Tell you now though, it's gonna be mostly my bunch."}
 {"who":"andy","say":["Yeah. ",{"act":"laughs"}," That makes sense. OK. Good, alright."]}
@@ -307,11 +307,11 @@
 {"who":"dwight","say":"Get the thing, go! Lube it up, Kevin! Start mopping."}
 {"who":["dwight","erin","jim","kevin"],"as":"{dwight}, {erin}, {jim} & {kevin}","say":["Uno! Dos! Tres! ",{"act":"Shot shows Jim & Dwight pulling ropes attached to a plank holding Erin in a helmet and boxes of paper down the greased runway, Dwight grunts"}]}
 {"scene":33}
-{"who":"phyllis","say":"Yeah, I lost my client."}
+{"who":"phyllis","mode":"talking-head","say":"Yeah, I lost my client."}
 {"scene":34}
-{"who":"creed","say":"I already won the lottery. I was born in the US of A, baby. And as backup I have a Swiss passport."}
+{"who":"creed","mode":"talking-head","say":"I already won the lottery. I was born in the US of A, baby. And as backup I have a Swiss passport."}
 {"scene":35}
-{"who":"toby","say":["I would spend a lot of time launching my true crime podcast, The Flenderson Files. Dum bum buh. ",{"act":"whispers"}," Flenderson files."]}
+{"who":"toby","mode":"talking-head","say":["I would spend a lot of time launching my true crime podcast, The Flenderson Files. Dum bum buh. ",{"act":"whispers"}," Flenderson files."]}
 {"scene":36}
 {"who":"pam","say":"We came to an agreement. We're going to live in a stunning pre-war brownstone at the top of a mountain."}
 {"who":"jim","say":"Right. It's city and country combined."}
@@ -322,13 +322,13 @@
 {"who":"pam","say":"Oh.."}
 {"who":"jim","say":"But what are you gonna do about that?"}
 {"who":"pam","say":"What are you gonna do?"}
-{"scene":37}
-{"who":"toby","say":"If I won the lottery, I don't know. I don't think I'd make any changes to my life. Quit my job, move, meet someone...."}
-{"scene":38}
-{"who":"ryan","say":"I'd give 35% to AIDS related charities. 25%. If they can't cure AIDS with 25%, the extra ten's not gonna make a difference. At some point, you're just throwing good money after bad."}
-{"scene":39}
-{"who":"phyllis","say":"The first thing I'd buy is new boobs. For my mom. She has the worst boobs. It- It's embarrassing."}
-{"scene":40}
+{"scene":37,"deleted":1}
+{"who":"toby","mode":"talking-head","say":"If I won the lottery, I don't know. I don't think I'd make any changes to my life. Quit my job, move, meet someone...."}
+{"scene":38,"deleted":1}
+{"who":"ryan","mode":"talking-head","say":"I'd give 35% to AIDS related charities. 25%. If they can't cure AIDS with 25%, the extra ten's not gonna make a difference. At some point, you're just throwing good money after bad."}
+{"scene":39,"deleted":1}
+{"who":"phyllis","mode":"talking-head","say":"The first thing I'd buy is new boobs. For my mom. She has the worst boobs. It- It's embarrassing."}
+{"scene":40,"deleted":2}
 {"who":"jim","say":"Ok, ok. We are so close. All we have to do is figure out that corner and we're basically there."}
 {"who":"dwight","say":"I know. Kevin, we've been friends for a long time, right?"}
 {"who":"kevin","say":"Egons."}
@@ -339,13 +339,13 @@
 {"who":"dwight","say":"Right. Now do you wanna wear a trash bag, er..."}
 {"who":"jim","say":"Dammit Dwight!"}
 {"who":"kevin","say":"However it's normally done."}
-{"scene":41}
+{"scene":41,"deleted":3}
 {"who":"jim","say":"Ok, I have a question. Why is the truck so far away?"}
 {"who":"kevin","say":"Yeah Jim, why's it so far?"}
 {"who":"erin","say":"Why's it so far away?"}
 {"who":"jim","say":"Ok, I just asked that ques-, I don't know. I mean it seems like the door is huge, right? So you should be able to back the truck up to the paper."}
 {"who":"dwight","say":"Yeah, why is it so far away Jim?"}
-{"scene":42}
+{"scene":42,"deleted":3}
 {"who":"jim","say":["So this warehouse has been around for what? Like a thousand years? And they never thought to back the truck up into it? I guess sometimes it just takes a fresh set of eyes. Alright! ",{"act":"knocks on side of truck"}]}
 {"who":"kevin","say":"Back..."}
 {"who":"erin","say":"Yeah."}
@@ -354,6 +354,6 @@
 {"who":"erin","say":"You're doing great! A little farther away from the wall!"}
 {"who":"kevin","say":"No no no!"}
 {"who":"erin","say":"Good..."}
-{"who":"jim","say":"No! Stop! Stop stop stop stop! You're way over! Ok, you gotta cut it! Cut it hard! (bleep!) Stop stop stop stop! Stop, stop! Dammit Dwight. Great."}
+{"who":"jim","say":["No! Stop! Stop stop stop stop! You're way over! Ok, you gotta cut it! Cut it hard! ",{"act":"bleep"}," Stop stop stop stop! Stop, stop! Dammit Dwight. Great."]}
 {"who":"dwight","say":"Come on!"}
 {"who":"jim","say":"Good."}

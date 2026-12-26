@@ -56,16 +56,16 @@
 {"who":"dwight","say":"Why Jim?"}
 {"who":"robert","say":"The rest of you, let's throw a party at the end of the day to welcome the newest member of our little community."}
 {"scene":3}
-{"who":"pam","say":"I'm sorry, we're throwing a party for someone because they're being horrible?"}
+{"who":"pam","mode":"talking-head","say":"I'm sorry, we're throwing a party for someone because they're being horrible?"}
 {"scene":4}
-{"who":"jim","say":"I'm sorry, we're taking work time to move someone's personal belongings into their new apartment."}
+{"who":"jim","mode":"talking-head","say":"I'm sorry, we're taking work time to move someone's personal belongings into their new apartment."}
 {"scene":5}
-{"who":"pam","say":"I'm still not sure why this woman is even here."}
+{"who":"pam","mode":"talking-head","say":"I'm still not sure why this woman is even here."}
 {"scene":6}
-{"who":"jim","say":"Why is she here?"}
+{"who":"jim","mode":"talking-head","say":"Why is she here?"}
 {"scene":7}
-{"who":"andy","manner":"sings","say":"Two crazy kids on the journey of life."}
-{"who":"erin","manner":"sings","say":"Going to Pennsylvania."}
+{"who":"andy","manner":"singing","say":"Two crazy kids on the journey of life."}
+{"who":"erin","manner":"singing","say":"Going to Pennsylvania."}
 {"scene":8}
 {"who":"andy","say":"On the road with my new girlfriend. But first, a small pit stop to break up with my current girlfriend who is at her parents' cabin in southern Pennsylvania."}
 {"who":"erin","say":"Oh. That must be nice."}
@@ -73,7 +73,7 @@
 {"who":"erin","say":"Oh, no, no, I meant that it must be nice to have parents."}
 {"who":"andy","say":"Oh. Hmm."}
 {"scene":9}
-{"who":"andy","manner":"sings","say":"Time to have a little kiss!"}
+{"who":"andy","manner":"singing","say":"Time to have a little kiss!"}
 {"who":"erin","say":"No."}
 {"who":"andy","say":"Mm. Sorry. Right. No kisses till the breakup is official."}
 {"who":"erin","say":"Yes."}
@@ -96,7 +96,7 @@
 {"who":"andy","say":"...and Jessica, just so you know, this is way more about my love for Erin than anything wrong with you."}
 {"who":"erin","say":"Well, Andy, I'm upset, but you did this in the best way possible, and I knew you as a lover and I'll remember you as a gentleman. Okay, that was one minute and ten seconds."}
 {"who":"andy","say":"Consider it nailed."}
-{"who":"erin","say":[{"act":"vocalizing"},"  I think we should try again. This time, worst case scenario."]}
+{"who":"erin","say":[{"act":"vocalizing"}," I think we should try again. This time, worst case scenario."]}
 {"who":"andy","say":"Okay, here we go. Jessica, I'm really sorry. I just need you to know-"}
 {"who":"erin","say":[{"act":"whining"}," What?"]}
 {"who":"andy","say":"I just need you to know-"}
@@ -162,7 +162,7 @@
 {"who":"nellie","say":"God. We owned this flat together. Then one morning, just like that, he was gone. He ran off with the waitress at our favorite restaurant."}
 {"who":"dwight","say":"That's awful. What kind of restaurant."}
 {"who":"jim","say":"Dwight!"}
-{"who":"nellie","say":"I couldn't afford the flat myself. So I sold it at a loss. Ah, but what's ten years of bliss down the drain  compared with the thrill of starting over with nothing and no one?"}
+{"who":"nellie","say":"I couldn't afford the flat myself. So I sold it at a loss. Ah, but what's ten years of bliss down the drain compared with the thrill of starting over with nothing and no one?"}
 {"who":"jim","say":"I'm so sorry. These must be very painful memories."}
 {"who":"dwight","say":"If it would help you to forget, I could hit you in the brain stem with this candlestick."}
 {"who":"nellie","say":"Thank you. No. Look, Jim, Dwight, please, don't tell anyone about this."}
@@ -194,7 +194,7 @@
 {"who":"andy","say":"These are delicious."}
 {"who":"erin","say":"But... they're penises."}
 {"who":"lauren","say":["And we come to Matthew. The guy who was with his old girlfriend basically the whole time we were together. ",{"act":"party guests groan"}]}
-{"who":"andy","say":["Ew! Aww! That seems gross at first blush, right? But relationships are always more complicated than you think. I mean, we don't know Matthew's history with this other woman. Maybe she saved his life. ",{"act":"laughs"}," I don't know.  I just- I don't think we should rush to judgment about Matthew. Maybe we don't pop that one."]}
+{"who":"andy","say":["Ew! Aww! That seems gross at first blush, right? But relationships are always more complicated than you think. I mean, we don't know Matthew's history with this other woman. Maybe she saved his life. ",{"act":"laughs"}," I don't know. I just- I don't think we should rush to judgment about Matthew. Maybe we don't pop that one."]}
 {"who":"party-guests","say":["No, pop it. Pop it! ",{"act":"Lauren pops the balloon, party guests cheer"}]}
 {"who":"jessica","say":"Hey."}
 {"who":"andy","say":"Hey."}
@@ -225,7 +225,7 @@
 {"who":"phyllis","say":"Welcome to your party."}
 {"who":"creed","say":["Everybody get comfy now. This first song's over a half hour long. ",{"act":"plays off-tune notes"}]}
 {"scene":19}
-{"who":"creed","say":"Best gig ever. They asked me to play only originals. I said, \"Have you heard my originals? They're terrible.\" They said, \"Even better.\" I said, \"I get it. It's an ironic party for Nellie.\""}
+{"who":"creed","mode":"talking-head","say":"Best gig ever. They asked me to play only originals. I said, \"Have you heard my originals? They're terrible.\" They said, \"Even better.\" I said, \"I get it. It's an ironic party for Nellie.\""}
 {"scene":20}
 {"who":"erin","say":"Maybe we should just go."}
 {"who":"andy","say":"No. I gotta do this. Hey Jessica, could I talk to you?"}
@@ -239,9 +239,9 @@
 {"who":"andy","say":"Whoa! That? No. Okay. You want honesty? Super-honesty time. I'm gay."}
 {"who":"jessica","say":"What?"}
 {"who":"andy","say":"I am gay, and I prefer men."}
-{"who":"kenny","say":"I knew it!"}
+{"who":"jessicas-friend-kenny","say":"I knew it!"}
 {"who":"andy","say":"You did not, Kenny!"}
-{"who":"kenny","say":"You invited me to go shopping with you."}
+{"who":"jessicas-friend-kenny","say":"You invited me to go shopping with you."}
 {"who":"andy","say":"I like hanging out with you. You're a cool guy. Which proves my point. That I'm gay."}
 {"who":"jessica","say":"Andy, you're not gay. I mean, we were... together. And you seemed pretty excitable."}
 {"who":"andy","say":"Well, I was faking it. I had to fake it every time. I had to imagine that I was in a steam room with John Stamos."}
@@ -290,7 +290,7 @@
 {"who":"jim","say":"Not true. 'Cause that's not a real place."}
 {"who":"magician","say":"But I never could seem to figure out those knots."}
 {"who":"pam","say":"That's not a real knot. When you pull on it, it disappears."}
-{"who":"magician","manner":"yells","say":"What the hell? All right, where's Phyllis? Who's Phyllis? Look. This is really uncool, okay? I put on a clean show here-"}
+{"who":"magician","manner":"yelling","say":"What the hell? All right, where's Phyllis? Who's Phyllis? Look. This is really uncool, okay? I put on a clean show here-"}
 {"who":"dwight","say":"Okay scram, wizard."}
 {"who":"magician","say":"What?"}
 {"who":"dwight","say":"You heard me!"}
@@ -307,15 +307,15 @@
 {"who":"andy","say":"Hi. Super-duper honesty time. I'm not gay. In fact, I'm so not gay, I'm in love with a girl. Her name is Erin Hannon and she's right there. She's sweet, funny and beautiful and total relationship material."}
 {"who":"megan","say":"Why the hell did you come back here?"}
 {"who":"jessica","say":"Go away."}
-{"who":"kenny","say":"Get lost!"}
+{"who":"jessicas-friend-kenny","say":"Get lost!"}
 {"who":"woman","say":"Get out!"}
 {"who":"andy","say":"Okay."}
 {"who":"lauren","say":"You're done!"}
 {"who":"andy","say":"Bye guys."}
 {"who":"lauren","say":["Get out! You ruined my party! Who does that? Are you kidding me? ",{"act":"Andy and Erin run to the car"}," Yeah, run away!"]}
-{"who":"kenny","say":"You're disgusting!"}
+{"who":"jessicas-friend-kenny","say":"You're disgusting!"}
 {"who":"lauren","say":["I can't believe you're not gay! ",{"act":"Andy and Erin kiss"}]}
-{"who":"kenny","say":"Yeah get out of here."}
+{"who":"jessicas-friend-kenny","say":"Yeah get out of here."}
 {"who":"laurens-friends","say":["Don't come back. ",{"act":"someone throws food at the car"}]}
 {"who":"erin","say":["Uh-oh! ",{"act":"laughs, they drive away"}]}
 {"who":"laurens-friends","say":"You don't even know how to drive! Bye Andy! Loser! Nice car!"}

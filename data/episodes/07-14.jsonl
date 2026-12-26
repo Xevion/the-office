@@ -64,7 +64,7 @@
 {"who":"jim","say":"You know what, just think about it, you'll be fine."}
 {"who":"pam","say":"Bye."}
 {"scene":3}
-{"who":"erin","say":"Holly is ruining Michael's life. He thinks she is so special. And she's so not. Her personality is like a 3. Her sense of humor is a 2. Her ears are like a 7and a 4. Add it all up and what do you get? 16. And he treats her like she's a perfect 40. It's nuts."}
+{"who":"erin","mode":"talking-head","say":"Holly is ruining Michael's life. He thinks she is so special. And she's so not. Her personality is like a 3. Her sense of humor is a 2. Her ears are like a 7and a 4. Add it all up and what do you get? 16. And he treats her like she's a perfect 40. It's nuts."}
 {"scene":4}
 {"who":"jim","say":"Cheer up. We made a sale."}
 {"who":"michael","say":"Just drive faster. I want to get back."}
@@ -147,13 +147,24 @@
 {"who":"pam","say":"You guys, if I knew you wanted to do a caption contest, I would have drawn something more challenging."}
 {"who":"darryl","say":"And I will take you all down."}
 {"who":"andy","say":"You?"}
-{"who":"darryl","say":"I've been reading the comics to my daughter since she was three years old. Not once I have used the real captions to Family Circus. That crazy family is hilarious to her for one reason:"}
+{"who":"darryl","say":"I've been reading the comics to my daughter since she was three years old. Not once I have used the real captions to Family Circus. That crazy family is hilarious to her for one reason: me."}
+{"who":"andy","say":"Oh it is on like Genghis Khan wearing Sean Jean in Buton."}
+{"who":"pam","say":"Yes. You guys, I have the perfect idea. Ok, it will just take me ten minutes."}
+{"who":"andy","say":"Woo-hoo."}
+{"who":"kevin","say":"I can't wait."}
 {"scene":11}
-{"who":"dwight","say":"Male. Caucasian. Forties. Black hair. Facial type:"}
+{"who":"dwight","say":"Male. Caucasian. Forties. Black hair. Facial type: marsupial."}
+{"who":"erin","say":"He answers to Michal. Michal G. Scott. Michael J. Fox. Mr. Fox. The Incredible Mr. Fox."}
+{"who":"attendant","say":"Yeah, he just left."}
+{"who":"holly","say":"Which way did he go?"}
+{"who":"dwight","say":"Hey hey hey. Let me answer this. Stupid question. He went back to the office, obviously, which is that way."}
+{"who":"holly","say":"Oh really? You don't think he walked by the bakery just for the smell of it?"}
+{"who":"attendant","say":"She's right. He went that way."}
+{"who":"dwight","say":["Alright. Don't get a swelled head. You're no tracker. ",{"act":"Dwight and Erin low-five"}," Let's ride."]}
 {"scene":12}
 {"who":"michael","say":[{"act":"at puppies"}," Hey you guys. Listen to me. Don't get hung up on just one girl because there are a whole lot of other girls out there. Look over there. See? They look cute. ",{"act":"at parrots"}," Hello! You guys are so beautiful. You're so colorful. I wish I could understand you. That's a metaphor I guess. ",{"act":"at snake"}," You are disgusting. You'll never find love. Yekkk. ",{"act":"holding puppy"}," Do you think she needs more time or is it never going to happen? ",{"act":"licks his nose"}," I'm being serious. Seriously."]}
 {"scene":13}
-{"who":"pam","manner":"on phone","say":"Dunder Mifflin, this is Pam."}
+{"who":"pam","manner":"on the phone","say":"Dunder Mifflin, this is Pam."}
 {"who":"dwight","say":"Has Michael checked in?"}
 {"who":"pam","say":"Oh, hey Dwight."}
 {"who":"dwight","say":"I asked you a question."}
@@ -181,9 +192,14 @@
 {"who":"darryl","say":"Gabe, tell us your stupid rules so we can start the game."}
 {"who":"gabe","say":"Number one, and this should be obvious, no captions that insult the company we work for."}
 {"who":"oscar","say":"Irony is such a critical..."}
-{"who":"gabe","say":"Number two:"}
+{"who":"gabe","say":"Number two: no pop culture references."}
+{"who":"pam","say":"Seriously?"}
+{"who":"oscar","say":"Wow."}
+{"who":"gabe","say":"I think we can all agree that they tend to alienate those who don't get the reference, making them feel like the other."}
+{"who":"darryl","say":"Wrap it up, Gabe."}
+{"who":"gabe","say":"Ok final thing, and this is a fun one: Instead of writing the caption directly under the picture, let's all try using Sticky Quips. All right? New, from Dunder Mifflin Sabre."}
 {"scene":15}
-{"who":"gabe","say":["Sticky Quips are fun. They are safe. They are handy. I like to use Sticky Quips as regular Post-It notes when I am in a fun mood. ",{"act":"laughs"}," Not every day."]}
+{"who":"gabe","mode":"talking-head","say":["Sticky Quips are fun. They are safe. They are handy. I like to use Sticky Quips as regular Post-It notes when I am in a fun mood. ",{"act":"laughs"}," Not every day."]}
 {"scene":16}
 {"who":"gabe","say":"Go get 'em. Start quipin'."}
 {"who":"oscar","say":"Pam, I think I'm going to send you an IM."}
@@ -212,7 +228,7 @@
 {"who":"dwight","say":"Hey!"}
 {"who":"holly","say":"Hey."}
 {"who":"dwight","say":"What are you doing?"}
-{"who":"holly","say":"Oh, just changing my cell phone plan. Okay. Okay. Here you go.  I'll take my free stress ball too now."}
+{"who":"holly","say":"Oh, just changing my cell phone plan. Okay. Okay. Here you go. I'll take my free stress ball too now."}
 {"who":"cell-phone-sales-person","say":"Sure thing. Here you go, Miss... Okay, Fanny Smellmore. Real original."}
 {"who":"holly","say":"What?"}
 {"who":"cell-phone-sales-person","say":"You know what? Say hi to Orville Tootenbacher for me."}
@@ -232,7 +248,7 @@
 {"who":"waiter","say":[{"act":"calling to the back"}," Mr. Chu!"]}
 {"who":"michael","say":"Okay, all right. You know what?"}
 {"who":"waiter","say":"You were trying to steal food from us?"}
-{"who":"michael","say":"I am not. I just have had a bad day.  And I... okay. I'll be back later with the money. I'm just gonna leave right now."}
+{"who":"michael","say":"I am not. I just have had a bad day. And I... okay. I'll be back later with the money. I'm just gonna leave right now."}
 {"who":"waiter","say":"You can't. We'll stop you."}
 {"who":"michael","say":"Well, I think I can get through the door."}
 {"scene":20}
@@ -250,8 +266,8 @@
 {"who":"gabe","say":"Oh, come on. My rules could not possibly have been that oppressive."}
 {"who":"darryl","say":["You crushed our spirits, Gabe. Congrats. You're a big man, huh? Take a lot to destroy the creativity of a whole group of people. ",{"act":"notification tone"}," ",{"act":"laughter"}]}
 {"who":"gabe","say":"Hey..."}
-{"who":"stanley","manner":"whispers","say":"Click the \"x\""}
-{"who":"phyllis","manner":"whispers","say":"I'm clicking!"}
+{"who":"stanley","manner":"whispering","say":"Click the \"x\""}
+{"who":"phyllis","manner":"whispering","say":"I'm clicking!"}
 {"who":"stanley","say":"In the box."}
 {"who":"phyllis","say":"I am clicking."}
 {"who":"stanley","say":"Woman, you've had a computer for years!"}
@@ -271,14 +287,14 @@
 {"who":"oscar","say":"That's tasteless, Gabe."}
 {"who":"gabe","say":"Tasteless?"}
 {"who":"oscar","say":"Tasteless."}
-{"who":"gabe","say":["More tasteless than this...\"is that a palm tree or did Gabe get skinnier? Either way, let's pee on it.\"  ",{"act":"laughter"}]}
+{"who":"gabe","say":["More tasteless than this...\"is that a palm tree or did Gabe get skinnier? Either way, let's pee on it.\" ",{"act":"laughter"}]}
 {"who":"pam","say":"Ladies and gentlemen, I think we have a winner."}
 {"who":"phyllis","say":"Yes."}
 {"who":"kevin","say":"Yes, well done!"}
 {"who":"oscar","say":"Who's is it? Who wrote that?"}
 {"who":"phyllis","say":"Yeah, who wrote it?"}
 {"scene":23}
-{"who":"angela","say":"Please. It was easy once I decided I wanted the dog to piss on Gabe."}
+{"who":"angela","mode":"talking-head","say":"Please. It was easy once I decided I wanted the dog to piss on Gabe."}
 {"scene":24}
 {"who":"erin","say":"Where did he go, Holly?"}
 {"who":"holly","say":"I have no idea."}
@@ -293,7 +309,7 @@
 {"who":"dwight","say":"That is the stupidest idea I've ever heard. No. Tap into your common mind and tell us what he would do next."}
 {"who":"holly","say":"Look, I'm not playing. I'm gonna go look for him."}
 {"who":"erin","say":"Good. We don't need her."}
-{"who":"dwight","say":"Right.  I can do this on my own. I can think like Michael. All right... I'm deep below the ocean's surface in a submarine. A torpedo's coming right at me. No. Damn it, that's just my own imagination.  Maybe he's bowling."}
+{"who":"dwight","say":"Right. I can do this on my own. I can think like Michael. All right... I'm deep below the ocean's surface in a submarine. A torpedo's coming right at me. No. Damn it, that's just my own imagination. Maybe he's bowling."}
 {"scene":25}
 {"who":"holly","say":[{"act":"walks to the roof of a building and spots Michael"}," Michael?"]}
 {"who":"michael","say":["Hi. ",{"act":"laughs"}," How did you know I was up here?"]}

@@ -9,7 +9,7 @@
 {"who":"phyllis","say":"If Dwight's not coming back, does that mean we can open his treasure?"}
 {"who":"oscar","say":["You guys, we've gone over this, there is no treasure. ",{"act":"Erin retrieves the \"treasure box\" and slams it down on Dwight's desk"}]}
 {"scene":2}
-{"who":"oscar","say":["When the team left for Tallahassee, Dwight told everyone not to touch his treasure. ",{"act":"cut to Dwight holding treasure chest and telling the office \"Don't touch my treasure. Ok, you understand?\""}," Obviously he wants us to obsess about it. There's nothing in there. ",{"act":"has realization"}," Which is obviously what he would want us to think, making it the perfect place to hide a treasure. Oh god, I'm Wallace Shawn in The Princess Bride."]}
+{"who":"oscar","mode":"talking-head","say":["When the team left for Tallahassee, Dwight told everyone not to touch his treasure. ",{"act":"cut to Dwight holding treasure chest and telling the office \"Don't touch my treasure. Ok, you understand?\""}," Obviously he wants us to obsess about it. There's nothing in there. ",{"act":"has realization"}," Which is obviously what he would want us to think, making it the perfect place to hide a treasure. Oh god, I'm Wallace Shawn in The Princess Bride."]}
 {"scene":3}
 {"who":"andy","say":["I think that Dwight wanted us to realize that this conversation among friends is the true treasure. ",{"act":"everyone disagrees"}]}
 {"who":"oscar","say":"I am dying to know what's in there."}
@@ -20,7 +20,7 @@
 {"who":"creed","say":[{"act":"opens box, pulls out and displays contents"}," It's a photo of all of us."]}
 {"who":"pam","say":["Aw, that's so sweet! ",{"act":"dart fires out of box and lodges in ceiling"}]}
 {"scene":5}
-{"who":"dwight","say":[{"act":"feigning surprise"}," A dart? Are you kidding me? Who would put a poison dart, well, I mean, I don't know that it's poison. I mean, I just have to imagine. God, I'm glad he's OK though. Kinda sounds like he deserved it, opening another man's treasure and all. Wow!"]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"feigning surprise"}," A dart? Are you kidding me? Who would put a poison dart, well, I mean, I don't know that it's poison. I mean, I just have to imagine. God, I'm glad he's OK though. Kinda sounds like he deserved it, opening another man's treasure and all. Wow!"]}
 {"scene":6}
 {"who":"dwight","say":[{"act":"on a golf course"}," Well, mister ball, it's been a pleasure. Now, give my regards to hell. Da! ",{"act":"hits ball"}]}
 {"who":"nellie","say":"Oh, all right! Well swung my VIP VP."}
@@ -36,7 +36,7 @@
 {"who":"nellie","say":"He doesn't even care."}
 {"who":"dwight","say":"Don't even care!"}
 {"scene":7}
-{"who":"jim","say":"This is the last time I'll ever see Dwight. It's a weird feeling, it's, um, what's the word? It's not, it's not bittersweet. It's uh... sweet. Yeah."}
+{"who":"jim","mode":"talking-head","say":"This is the last time I'll ever see Dwight. It's a weird feeling, it's, um, what's the word? It's not, it's not bittersweet. It's uh... sweet. Yeah."}
 {"scene":8}
 {"who":"darryl","say":[{"act":"entering Andy's office"}," Hey, man. Selling cookies for Jada. Want the same as last year?"]}
 {"who":"andy","say":"Would if I could. And I can so I will. Put me down for one box. Don't care what it is, dealer's choice."}
@@ -51,13 +51,13 @@
 {"who":"toby","say":"That's it? Yeah, well, ok. Thanks Darryl."}
 {"who":"darryl","say":"OK, great."}
 {"scene":9}
-{"who":"darryl","say":[{"act":"exits Andy's office smiling"}," All I need is Kevin. Dude buys more cookies than everyone combined and then some. ",{"act":"Kevin waves at him"}," When I first started selling cookies he was a relatively thin man. Not a thin man, mind you. Relatively thin."]}
+{"who":"darryl","mode":"talking-head","say":[{"act":"exits Andy's office smiling"}," All I need is Kevin. Dude buys more cookies than everyone combined and then some. ",{"act":"Kevin waves at him"}," When I first started selling cookies he was a relatively thin man. Not a thin man, mind you. Relatively thin."]}
 {"scene":10}
 {"who":"erin","say":[{"act":"entering a home carrying groceries"}," Hellosi, I'm home, babaloo."]}
 {"who":"elderly-woman","say":[{"act":"rises from chair"}," Oh, here let me help."]}
 {"who":"erin","say":[{"act":"spilling groceries"}," I got it. It was so busy at the store today. Really good cheese samples. I had, like, a hundred."]}
 {"scene":11}
-{"who":"erin","say":["Irene hired me as her live-in helper. We met at the store launch. I told her I was moving here and I needed a place and it just sort of made sense. I basically do everything for her. ",{"act":"Erin randomly adds an assortment of pills to a weekly pill box"}," I run errands. I do chores around the house. I cook and clean. Honestly, I don't know how she survived without me."]}
+{"who":"erin","mode":"talking-head","say":["Irene hired me as her live-in helper. We met at the store launch. I told her I was moving here and I needed a place and it just sort of made sense. I basically do everything for her. ",{"act":"Erin randomly adds an assortment of pills to a weekly pill box"}," I run errands. I do chores around the house. I cook and clean. Honestly, I don't know how she survived without me."]}
 {"scene":12}
 {"who":"irene","say":"When can I introduce you to my grandson? He's a wonderful swimmer. Shallow end, deep end. He does it all."}
 {"who":"erin","say":["Well, today might be kind of tough, Irene. I have to talk to my old boss, Andy, and tell him I'm staying in Florida. ",{"act":"hands Irene a mug"}]}
@@ -131,7 +131,7 @@
 {"who":"jim","say":"You know, I just think you should know that-"}
 {"who":"dwight","say":[{"act":"interrupts"}," That you look like the world's tallest hobbit. ",{"act":"others laugh"}]}
 {"scene":20}
-{"who":"jim","say":["Well, I tried. ",{"act":"gestures the meeting room"}," You saw it, so, it's on the record. I have a plane to catch."]}
+{"who":"jim","mode":"talking-head","say":["Well, I tried. ",{"act":"gestures the meeting room"}," You saw it, so, it's on the record. I have a plane to catch."]}
 {"scene":21}
 {"who":"erin","say":"Can you help me? I'm trying to make a video chat with Andy."}
 {"who":"irene","say":"Just open the program and type in his user name."}
@@ -163,7 +163,7 @@
 {"who":"darryl","say":["Look, I need this. Ok? Your daughter is a pretty little girl. Let her go door-to-door. You think people gonna buy cookies from my ",{"act":"hesitates"}," chubby daughter?"]}
 {"who":"phyllis","say":["Oh. ",{"act":"looks away"}]}
 {"scene":24}
-{"who":"darryl","say":"Baby, if you're watching this, you're not chubby, you're beautiful. Daddy's just got to sell some cookies. And we're also gonna exercise more. It's gonna be fun."}
+{"who":"darryl","mode":"talking-head","say":"Baby, if you're watching this, you're not chubby, you're beautiful. Daddy's just got to sell some cookies. And we're also gonna exercise more. It's gonna be fun."}
 {"scene":25}
 {"who":"kelly","to":"kevin","say":"Oh, you know what you have to do? To decide? You need to make them do things for you. And, like, buy you things."}
 {"who":"pam","say":"Or have them sing that song! That the frog does in Looney Tunes."}
@@ -254,7 +254,7 @@
 {"scene":33}
 {"who":"kevin","say":[{"act":"holding mobile phone up"}," Go."]}
 {"who":"darryl","manner":"in a feminine voice","say":"Hi. This is Alex."}
-{"who":"toby","manner":"in feminine voice","say":"And this is Sam."}
+{"who":"toby","manner":"in a feminine voice","say":"And this is Sam."}
 {"who":"darryl","manner":"in a feminine voice","say":"Kevin can't come to the phone right now because he's busy with us."}
 {"who":"kevin","say":"Perfect! Now people will think I'm doing hot girls all day."}
 {"who":"darryl","say":"I don't know, man, they might think we're drag queens."}
@@ -278,7 +278,7 @@
 {"who":"dwight","say":"Anything else you need to talk about?"}
 {"who":"jim","say":["Nope. I think that was it. ",{"act":"Dwight gets up and walks away"}]}
 {"scene":37}
-{"who":"dwight","say":[{"act":"looking disheveled in mirror"}," Once again, it's show time."]}
+{"who":"dwight","mode":"talking-head","say":[{"act":"looking disheveled in mirror"}," Once again, it's show time."]}
 {"scene":38}
 {"who":"robert","say":["What baffles me is how you could take a perfectly good idea, ",{"act":"Dwight enters"}," which the great Jo Bennett rightfully signed off on, and then utterly botch it in execution."]}
 {"who":"todd-packer","say":"If I may speak to that, I have only been vice president of this project for the last half hour, so the man you want is Dwight Shrute."}
@@ -301,4 +301,4 @@
 {"who":"jim","say":["I missed you. ",{"act":"they embrace and kiss as Andy watches on sadly"}]}
 {"who":"pam","say":"Aw."}
 {"scene":40}
-{"who":"andy","say":["I'm going to Florida to get Erin. ",{"act":"grabs coat, runs out, then returns"}," Forgot to turn off my email. It's crazy, right? It's just, when she said she was leaving, I felt so- ",{"act":"looks at computer frustrated"}," 'You're about to close four tabs, are you sure you want to continue?' Yes. I am sure. Ah, slow computer!"]}
+{"who":"andy","mode":"talking-head","say":["I'm going to Florida to get Erin. ",{"act":"grabs coat, runs out, then returns"}," Forgot to turn off my email. It's crazy, right? It's just, when she said she was leaving, I felt so- ",{"act":"looks at computer frustrated"}," 'You're about to close four tabs, are you sure you want to continue?' Yes. I am sure. Ah, slow computer!"]}

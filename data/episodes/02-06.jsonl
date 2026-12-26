@@ -1,10 +1,10 @@
 {"scene":1}
 {"who":"dwight","say":"Where is my desk?"}
 {"who":"jim","say":"That is weird."}
-{"who":"dwight","say":"This is not funny.  This is totally unprofessional."}
+{"who":"dwight","say":"This is not funny. This is totally unprofessional."}
 {"who":"jim","say":"Ok, well, you're the one who lost the desk."}
 {"who":"dwight","say":"I didn't lose my desk."}
-{"who":"jim","say":"Okay, calm down.  Where was the last place you saw it?"}
+{"who":"jim","say":"Okay, calm down. Where was the last place you saw it?"}
 {"who":"dwight","say":"Okay, who moved my desk?"}
 {"who":"jim","say":"I think you should retrace your steps."}
 {"who":"dwight","say":"Ok, I am going to tell Michael and this entire office will be punished!"}
@@ -19,7 +19,7 @@
 {"who":"jim","say":"Ok, thank you, gotta get back to work."}
 {"who":"dwight","say":"Wash your hands, Kevin."}
 {"scene":2}
-{"who":"jim","manner":"On the phone","say":"Right, oh let me just check the pricing list.  Hold on one second..."}
+{"who":"jim","manner":"on the phone","say":"Right, oh let me just check the pricing list. Hold on one second..."}
 {"who":"dwight","say":[{"act":"Also on the phone"}," Sensei, hello it's Sempai..."]}
 {"who":"jim","say":"Umm..."}
 {"who":"dwight","say":"Dwight..."}
@@ -33,12 +33,12 @@
 {"who":"dwight","say":"Assistant Sensei."}
 {"who":"jim","say":"Ok."}
 {"scene":3}
-{"who":"dwight","say":"I am a practitioner of Goju Ru Karate, here in Scranton. My Sensei, Ira, recently promoted me to purple belt, and gave me the duties of a Sempai. Not that a lot of people here in America know what a Sempai is, but it is equally as respected as a Sensei."}
+{"who":"dwight","mode":"talking-head","say":"I am a practitioner of Goju Ru Karate, here in Scranton. My Sensei, Ira, recently promoted me to purple belt, and gave me the duties of a Sempai. Not that a lot of people here in America know what a Sempai is, but it is equally as respected as a Sensei."}
 {"scene":4}
 {"who":"stanley","say":"I don't want to stay until seven again this year."}
 {"who":"pam","say":"I don't really have any control over that Stanley."}
 {"scene":5}
-{"who":"pam","say":"Michael tends to procrastinate a bit whenever he has to do work. Umm, time cards, he has to sign these every Friday. Purchase orders have to be approved at the end of every month. And expense reports, all he has to do is initial these at the end of every quarter. But once a year, it all falls on the same Friday and that's today. I call it the Perfect Storm."}
+{"who":"pam","mode":"talking-head","say":"Michael tends to procrastinate a bit whenever he has to do work. Umm, time cards, he has to sign these every Friday. Purchase orders have to be approved at the end of every month. And expense reports, all he has to do is initial these at the end of every quarter. But once a year, it all falls on the same Friday and that's today. I call it the Perfect Storm."}
 {"scene":6}
 {"who":"michael","say":[{"act":"singing and tapping on his coffee mug"}," I don't want to work, I just want to bang on this mug all day."]}
 {"who":"ryan","say":"Did you ask me here for any specific reason?"}
@@ -85,7 +85,14 @@
 {"who":"dwight","say":"Impossible. The way they're programmed... You're mocking me."}
 {"who":"jim","say":"No I'm not."}
 {"who":"dwight","say":"Look, I'm going to offer you a little piece of advice. I'm not afraid to make an example out of you."}
-{"who":"jim","say":"Oh, that's not advice. What advice sounds like is this:"}
+{"who":"jim","say":["Oh, that's not advice. What advice sounds like is this: umm, don't ever bring your purple belt to work because someone might steal it. ",{"act":"reveals Dwight's purple belt"}]}
+{"who":"dwight","say":"Ok, give that back to me."}
+{"who":"jim","say":"Ok, say please."}
+{"who":"dwight","say":"No. That is not a toy."}
+{"who":"jim","say":"Please?"}
+{"who":"dwight","say":"Please?"}
+{"who":"jim","say":"Good, and it absolutely is a toy. Arigatou."}
+{"who":"dwight","say":"Arigatou. This is not a toy. This is a message to the entire office so they can see that I am capable of physically dominating them."}
 {"scene":11}
 {"who":"michael","say":"And this is more a ying-yang thing. The 'Michael' all cursive, the 'Scott' all caps. Left brain, right brain. Or, duality of man."}
 {"who":"pam","say":"Could you practice on the forms?"}
@@ -114,7 +121,7 @@
 {"who":"michael","say":["Yes, in theory, I have. I just need to cross some t's and dot some i's. Alright, I'm going to be in my office if anybody needs me. ",{"act":"Puts Dwight in a headlock"}," Hoo-hah. Oh, wow, sleeper hold. That's my rebuttal. Shhh. Hoo. You are the weakest link."]}
 {"who":"dwight","say":"Argggg!"}
 {"scene":15}
-{"who":"michael","say":"I'm friends with everybody in this office. We're all best friends - I love everybody here. But sometimes your best friends start coming into work late, and start having dentist appointments that aren't dentist appointments. And that's when it is nice to let them know that you can beat them up."}
+{"who":"michael","mode":"talking-head","say":"I'm friends with everybody in this office. We're all best friends - I love everybody here. But sometimes your best friends start coming into work late, and start having dentist appointments that aren't dentist appointments. And that's when it is nice to let them know that you can beat them up."}
 {"scene":16}
 {"who":"michael","say":"Just hit me. You'll see."}
 {"who":"jim","say":"I can't. I just got a manicure."}
@@ -133,12 +140,12 @@
 {"who":"dwight","say":"Kiyah!"}
 {"who":"michael","say":"Fuuuaaaahhhhh... oohhhhh!"}
 {"scene":17}
-{"who":"dwight","say":"Did I want to harm Michael? The one man I've been hired to protect? No, I did not."}
+{"who":"dwight","mode":"talking-head","say":"Did I want to harm Michael? The one man I've been hired to protect? No, I did not."}
 {"scene":18}
 {"who":"jim","say":"Are you ok? Are you sure you are alright?"}
 {"who":"michael","say":["Yeah. ",{"act":"Jim opens office door for Michael"}," Thank you."]}
 {"scene":19}
-{"who":"dwight","say":"I come from a long line of fighters. My maternal grandfather was the toughest guy I ever knew. World War II veteran. Killed 20 men then spent the rest of the war in an Allied Prison Camp. My father battled blood pressure and obesity all his life. Different kind of fight."}
+{"who":"dwight","mode":"talking-head","say":"I come from a long line of fighters. My maternal grandfather was the toughest guy I ever knew. World War II veteran. Killed 20 men then spent the rest of the war in an Allied Prison Camp. My father battled blood pressure and obesity all his life. Different kind of fight."}
 {"scene":20}
 {"who":"jim","say":"Ok, he has to be stopped. Please, please, please, please, just ask Michael."}
 {"who":"pam","say":"I don't know."}
@@ -172,9 +179,22 @@
 {"who":"dwight","say":"In case you remember, I was defending my honor... like a samurai."}
 {"who":"michael","say":"Really? Well, the offer, Dwight, was for one punch which I absorbed. I had no idea that there would be a second punch. So, catch-22."}
 {"who":"dwight","say":"Ok, fine. Tit for tit. Give it your best shot. Two punches. Go!"}
-{"who":"michael","say":"Look, if we were in a bar right now, there would be two punches:"}
+{"who":"michael","say":"Look, if we were in a bar right now, there would be two punches: me punching you and you hitting the floor."}
+{"who":"dwight","say":"No, I would block your first punch rendering it ineffective."}
+{"who":"michael","say":"Really?"}
+{"who":"dwight","say":"Yeah."}
+{"who":"michael","say":"You know what? You're just lucky that we are at work right now."}
+{"who":"jim","say":"Ooh, what about, uh, Dwight's dojo?"}
+{"who":"michael","say":"No, they must have class."}
+{"who":"dwight","say":"No, it's free during the day. It's fine."}
+{"who":"michael","say":"Look..."}
+{"who":"dwight","say":"I've got the key."}
+{"who":"toby","say":"Michael..."}
+{"who":"michael","say":"Hey, Toby."}
+{"who":"toby","say":"Any word on those time cards?"}
+{"who":"michael","say":"I've got an idea: why don't you leave right now. Why don't you walk away from the room, 'kay? Fine. We'll go at lunch. Pam, make an announcement. Figure out carpools."}
 {"scene":21}
-{"who":"jim","say":"Um, well, we are all getting excited to see this fight. The Albany branch is working right through lunch to prevent downsizing, but Michael, he decided to extend our lunch by an hour so we could all go down to the dojo and watch him fight Dwight. Fight... Fight, fight, fight, fight, fight, fight, I'm coming, fight..."}
+{"who":"jim","mode":"talking-head","say":"Um, well, we are all getting excited to see this fight. The Albany branch is working right through lunch to prevent downsizing, but Michael, he decided to extend our lunch by an hour so we could all go down to the dojo and watch him fight Dwight. Fight... Fight, fight, fight, fight, fight, fight, I'm coming, fight..."}
 {"scene":22}
 {"who":"michael","say":"I recognize that. That is Japanese for California Roll."}
 {"who":"ira","say":"Uh, no, it's not."}
@@ -233,7 +253,8 @@
 {"who":"michael","say":[{"act":"knock at the door"}," Yeah... uh, come in. Oh, hey Karate Kid. The Hillary Swank version. Hi. How are ya?"]}
 {"who":"dwight","say":"I need to change my emergency contact information from Michael Scott."}
 {"who":"ryan","say":"Ok, to what?"}
-{"who":"dwight","say":"Just put \"The Hospital.\" Contact number:"}
+{"who":"dwight","say":["Just put \"The Hospital.\" Contact number: just put 9-1-1. ",{"act":"Dwight leaves"}]}
+{"who":"michael","say":"He is such a sore loser. You heard, obviously, that I mopped the floor with him this afternoon. You know what, um, do yourself a favor and just keep me as his contact and I will call the hospital. Cut out the middle man."}
 {"scene":28}
 {"who":"kevin","say":"Later Jim."}
 {"who":"jim","say":["Later, Kev. ",{"act":"Puts French Onion Potato Chips on Pam's desk"}," Have a good weekend."]}
@@ -277,7 +298,7 @@
 {"who":"dwight","say":"Thank you, Sensei."}
 {"who":"michael","say":"And, ditto."}
 {"scene":33}
-{"who":"michael","say":"I told Dwight that there is honor in losing. Which, as we all know, is completely ridiculous, but there is, however, honor in making a loser feel better which is what I just did for Dwight. Would I rather be feared or loved? Um, easy. Both. I want people to be afraid of how much they love me. And I think I proved that today at the dojo."}
+{"who":"michael","mode":"talking-head","say":"I told Dwight that there is honor in losing. Which, as we all know, is completely ridiculous, but there is, however, honor in making a loser feel better which is what I just did for Dwight. Would I rather be feared or loved? Um, easy. Both. I want people to be afraid of how much they love me. And I think I proved that today at the dojo."}
 {"scene":34,"deleted":1}
 {"who":"master","say":[{"act":"Dwight grunts"}," Great. Excellent. ",{"act":"Dwight yells"}," All right. That's okay."]}
 {"scene":35,"deleted":1}
@@ -289,11 +310,11 @@
 {"who":"master","say":"Ten push-ups. Ten push-ups!"}
 {"who":"dwight","say":"I can... Yes, sensei."}
 {"scene":36,"deleted":1}
-{"who":"dwight","say":"Do I feel bad that I haven't bonded with the other students? No, I'm not there to make friends. I'm there to attack people."}
+{"who":"dwight","mode":"talking-head","say":"Do I feel bad that I haven't bonded with the other students? No, I'm not there to make friends. I'm there to attack people."}
 {"scene":37,"deleted":2}
 {"who":"jim","say":"What about Oscar? Could you beat Oscar?"}
 {"who":"dwight","say":"No problem."}
-{"who":"jim","say":"I don't know.  He looks pretty scrappy."}
+{"who":"jim","say":"I don't know. He looks pretty scrappy."}
 {"who":"dwight","say":"Unless he has a shiv, in which case it wouldn't be a fair fight."}
 {"who":"jim","say":"True. Meredith."}
 {"who":"dwight","say":"No women or children. Unless provoked."}
@@ -329,7 +350,7 @@
 {"who":"alyssa","say":"Hi, sensei. Hi, Dwight."}
 {"who":"master","manner":"to camera","say":"That's Alyssa. My senpai. She just qualified for regionals."}
 {"scene":42,"deleted":6}
-{"who":"dwight","say":"Alyssa? I guess she's technically the senpai. But nobody really respects her. The only reason she got into regionals was because her competition was a bunch of 13-year-old girls. Put me in that division. Let's see how she does."}
+{"who":"dwight","mode":"talking-head","say":"Alyssa? I guess she's technically the senpai. But nobody really respects her. The only reason she got into regionals was because her competition was a bunch of 13-year-old girls. Put me in that division. Let's see how she does."}
 {"scene":43,"deleted":6}
 {"who":"michael","say":["God, you look like such an idiot. ",{"act":"both yelling"}," ",{"act":"grunting"}]}
 {"scene":44,"deleted":7}
@@ -345,7 +366,7 @@
 {"who":"stanley","say":"Look, I just want to have a job, Michael. If we don't get these purchase orders..."}
 {"who":"michael","say":["Grow a pair, Stanley. Right? There not gonna downsize because I miss a lot of deadlines. That's not how business works, okay? ",{"act":"sighs"}," Okay."]}
 {"scene":45,"deleted":8}
-{"who":"dwight","say":"For the record, let me just say, Michael Scott has no honor. If he lived in Japan, he would be an outcast. Well, that's not totally true, 'cause Asians worship chest hair. I had a friend, a hairy friend, who lived in Japan. He told me the women would line up to satisfy his every need. So, and he wasn't even that attractive."}
+{"who":"dwight","mode":"talking-head","say":"For the record, let me just say, Michael Scott has no honor. If he lived in Japan, he would be an outcast. Well, that's not totally true, 'cause Asians worship chest hair. I had a friend, a hairy friend, who lived in Japan. He told me the women would line up to satisfy his every need. So, and he wasn't even that attractive."}
 {"scene":46,"deleted":9}
 {"who":"michael","say":[{"act":"door opening"}," All right. Here you go, Princess. Just finished with part one."]}
 {"who":"pam","say":"This is what you had Ryan do."}

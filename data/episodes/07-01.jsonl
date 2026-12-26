@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"none","say":[{"act":"Elevator opens on Andy, who starts lip dub to the Isley Brothers \"Nobody But Me\", joined by the rest of the Office"}]}
+{"act":"Elevator opens on Andy, who starts lip dub to the Isley Brothers \"Nobody But Me\", joined by the rest of the Office"}
 {"who":"stanley","say":[{"act":"to Toby, who's filming"}," You fallin' behind."]}
 {"who":"ryan","say":[{"act":"jumps in front of camera"}," Wuphf.com!"]}
 {"who":"kelly","say":"Ryan, we're doing the dance!"}
@@ -19,7 +19,7 @@
 {"who":"toby","say":"Well, that was better."}
 {"who":"andy","say":["Whoo! We did it! ",{"act":"everyone starts cheering"}]}
 {"scene":2}
-{"who":"michael","say":"I suppose summer had to end sometime. It's sad, though, because I had a great summer. I got West Nile virus, lost a ton of weight. Then I went back to the lake. I stepped on a piece of glass in the parking lot, which hurt. That got infected even though I peed on it. Saw 'Inception.' Or at least I dreamt I did."}
+{"who":"michael","mode":"talking-head","say":"I suppose summer had to end sometime. It's sad, though, because I had a great summer. I got West Nile virus, lost a ton of weight. Then I went back to the lake. I stepped on a piece of glass in the parking lot, which hurt. That got infected even though I peed on it. Saw 'Inception.' Or at least I dreamt I did."}
 {"scene":3}
 {"who":"andy","say":"Brocolli Rob, obviously, will be there."}
 {"who":"erin","say":"Yes, of course."}
@@ -31,22 +31,22 @@
 {"who":"andy","say":"Not at all."}
 {"who":"gabe","say":["I'm gonna head back to Siberia there. Ciao. ",{"act":"he and Erin kiss"}]}
 {"scene":4}
-{"who":"gabe","say":"I started dating Erin this summer. It has been, in a word, exquisite."}
+{"who":"gabe","mode":"talking-head","say":"I started dating Erin this summer. It has been, in a word, exquisite."}
 {"scene":5}
-{"who":"erin","say":"Gabe is awesome. He has accomplished so much career-wise and height-wise. Thank God he's my boss because I would not have said yes to a first date if I didn't have to, but... it's been great."}
+{"who":"erin","mode":"talking-head","say":"Gabe is awesome. He has accomplished so much career-wise and height-wise. Thank God he's my boss because I would not have said yes to a first date if I didn't have to, but... it's been great."}
 {"scene":6}
-{"who":"andy","say":"Am I angry that Gabe stole my girlfriend over the summer? No. I've been through anger-management, OK? So right now, I am sitting on a nice beach at Cape Cod, gazing out across the whitecaps. Oh, look, it's a humpback whale. How pretty. He's eating Gabe."}
+{"who":"andy","mode":"talking-head","say":"Am I angry that Gabe stole my girlfriend over the summer? No. I've been through anger-management, OK? So right now, I am sitting on a nice beach at Cape Cod, gazing out across the whitecaps. Oh, look, it's a humpback whale. How pretty. He's eating Gabe."}
 {"scene":7}
 {"who":"pam","say":[{"act":"goes to change thermostat as Dwight puts a locked cover over it"}," Hey. What are you doing?"]}
 {"who":"dwight","say":"From now on, if you're hot, sit on an ice pack."}
 {"who":"kevin","say":"Well, what if you're cold?"}
 {"who":"dwight","say":"Like you'd ever be cold, Kevin. Stop asking me hypothetical questions, OK? I'm too busy."}
-{"who":"jim","say":"Hey, Dwight, I don't know if you heard, but we're supposed to be drinking out of weird backpacks instead of cups, like regular people.  Oh, you did hear."}
-{"who":"dwight","say":[{"act":"drinking from Camelback"}," Jim, you have one job to do. And you do it forgettably.  Those of us who are busy require hands-free hydration."]}
+{"who":"jim","say":"Hey, Dwight, I don't know if you heard, but we're supposed to be drinking out of weird backpacks instead of cups, like regular people. Oh, you did hear."}
+{"who":"dwight","say":[{"act":"drinking from Camelback"}," Jim, you have one job to do. And you do it forgettably. Those of us who are busy require hands-free hydration."]}
 {"scene":8}
-{"who":"dwight","say":"Dwight Schrute, star salesman, beet farmer, bed-and-breakfast proprietor, aspiring freelance bodyguard. Add to that list owner of this building. Then burn the list."}
+{"who":"dwight","mode":"talking-head","say":"Dwight Schrute, star salesman, beet farmer, bed-and-breakfast proprietor, aspiring freelance bodyguard. Add to that list owner of this building. Then burn the list."}
 {"scene":9}
-{"who":"kelly","say":"This summer, I did the minority executive training program at Yale. You guys, I'm, like, really smart now. You don't even know. You could ask me, \"Kelly, what's the biggest company in the world?\" And I'd be like, \"blah blah blah, blah blah blah blah blah blah,\" giving you the exact right answer."}
+{"who":"kelly","mode":"talking-head","say":"This summer, I did the minority executive training program at Yale. You guys, I'm, like, really smart now. You don't even know. You could ask me, \"Kelly, what's the biggest company in the world?\" And I'd be like, \"blah blah blah, blah blah blah blah blah blah,\" giving you the exact right answer."}
 {"scene":10}
 {"who":"luke","say":"Coffee Monkey's arrived."}
 {"who":"oscar","say":"The coffee's supposed to be here at 9."}
@@ -54,11 +54,11 @@
 {"who":"darryl","say":"It says decaf. You get me decaf?"}
 {"who":"luke","say":"Ooh, yeah. Must've been some sort of mix-up there. You could just drink it, or I could drive all the way back?"}
 {"scene":11}
-{"who":"darryl","say":"My summer, I, um, blew out my knee playing softball. Ended up watching CNN most of the time. I don't know how we're going to get out of Afghanistan. I hate the new assistant. He's only been here for a week, and I hate him."}
+{"who":"darryl","mode":"talking-head","say":"My summer, I, um, blew out my knee playing softball. Ended up watching CNN most of the time. I don't know how we're going to get out of Afghanistan. I hate the new assistant. He's only been here for a week, and I hate him."}
 {"scene":12}
-{"who":"andy","say":"New guy sucks. Calls me the Nard-Man. I'm the Nard-Dog, okay? Nard-man is my father."}
+{"who":"andy","mode":"talking-head","say":"New guy sucks. Calls me the Nard-Man. I'm the Nard-Dog, okay? Nard-man is my father."}
 {"scene":13}
-{"who":"luke","say":"My name is Luke Cooper. I love cinema. My favorite movies are Citizen Kane and The Boondock Saints."}
+{"who":"luke","mode":"talking-head","say":"My name is Luke Cooper. I love cinema. My favorite movies are Citizen Kane and The Boondock Saints."}
 {"scene":14}
 {"who":"andy","say":"That kid is the worst. Needs to be fired, Michael."}
 {"who":"michael","say":["He's not the worst, okay? He's not the worst. You know who's the worst? That intern we had a few years ago. That guy-remember? Eeeh! That face, how ugly he was? He was the worst. Good worker, though. ",{"act":"starts drinking coffee"}," Ah! It's not cappuccino."]}
@@ -76,7 +76,7 @@
 {"who":"dwight","say":"Yes."}
 {"who":"jim","say":"Go get 'em."}
 {"scene":16}
-{"who":"jim","say":"What happened to me this summer? Dwight bought the building, so actually, this has been the busiest summer of my life."}
+{"who":"jim","mode":"talking-head","say":"What happened to me this summer? Dwight bought the building, so actually, this has been the busiest summer of my life."}
 {"scene":17}
 {"who":"dwight","say":[{"act":"Jim quietly takes Dwight's keychain and starts adding keys to it, Pam giggles"}," Hey, what's so funny over here? Ha. Very nice. Give me my keys. ",{"act":"removes keys and throws them at Jim"}," Ha. Ha. Not. Funny. Jim."]}
 {"who":"pam","say":"Sorry."}
@@ -95,21 +95,21 @@
 {"who":"luke","say":"What for?"}
 {"who":"michael","say":"To get some ice cream for everybody. It's national ice cream afternoon. Great."}
 {"scene":19}
-{"who":"michael","say":"And another thing I did this summer, I hired my nephew."}
+{"who":"michael","mode":"talking-head","say":"And another thing I did this summer, I hired my nephew."}
 {"scene":20}
-{"who":"michael","say":"Having Luke here is a pretty big deal for me, because his mother, who also happens to be my half-sister, kind of cut me off from that side of the family 15 years  a-  14. The last time I saw Luke was the opening day of 'Ace Ventura II' and that was '95, so yes, 15 years on the dot. Anyway, I lost him in a forest."}
+{"who":"michael","mode":"talking-head","say":"Having Luke here is a pretty big deal for me, because his mother, who also happens to be my half-sister, kind of cut me off from that side of the family 15 years a- 14. The last time I saw Luke was the opening day of 'Ace Ventura II' and that was '95, so yes, 15 years on the dot. Anyway, I lost him in a forest."}
 {"scene":21}
 {"who":"michael","say":"Don't bother Luke."}
 {"who":"pam","say":"Why is there a circle with a line through it?"}
 {"who":"michael","say":"That means don't. Haven't you seen Ghostbusters, Pam?"}
 {"who":"phyllis","say":"Yeah, but it's like you're saying we should bother Luke."}
-{"who":"michael","say":["No, it... Yes, okay, right. ",{"act":"erases don't"}," All right, yep. My bad. I got it. Here we go. ",{"act":"writes \"Don't\"  in front of symbol"}]}
+{"who":"michael","say":["No, it... Yes, okay, right. ",{"act":"erases don't"}," All right, yep. My bad. I got it. Here we go. ",{"act":"writes \"Don't\" in front of symbol"}]}
 {"who":"darryl","say":"Don't don't bother Luke. Got it."}
 {"who":"michael","say":["Come on. Okay, um... ",{"act":"draws a circle around \"Don't\" with a line through it"}," That's as clear as I can make it."]}
 {"who":"phyllis","say":"Hey, why can't we bother Luke? He deserves it."}
 {"who":"michael","say":"Because I don't want it getting back to Sabre that we're yelling at assistants. I think it would reflect poorly on us."}
 {"who":"dwight","say":"Who's gonna tell on us? Gabe?"}
-{"who":"gabe","say":"That'd be hilarious. Uh, \"Jo, they're creating a hostile work environment. Stop  'em.\""}
+{"who":"gabe","say":"That'd be hilarious. Uh, \"Jo, they're creating a hostile work environment. Stop 'em.\""}
 {"who":"michael","say":"Nope, it won't be Gabe but actually, there is somebody in the office that is very, very close to Luke."}
 {"who":"dwight","say":"How close?"}
 {"who":"michael","say":"Well, Dwight, he wiped his butt. Is that close enough for you?"}
@@ -124,7 +124,7 @@
 {"who":"michael","say":"Do you think they should have had open auditions for the band Hanson? What if no one named Hanson showed up? That wouldn't even make sense. Or what if they just hired the littlest kid and a 50-year-old guy who was a murderer? Really safe."}
 {"who":"jim","say":"Oh, man, so many points being made."}
 {"scene":22}
-{"who":"creed","say":"I couldn't care less about nepotism. But, I'm loving the debate. Great minds battling it out. And I've got a front row seat."}
+{"who":"creed","mode":"talking-head","say":"I couldn't care less about nepotism. But, I'm loving the debate. Great minds battling it out. And I've got a front row seat."}
 {"scene":23}
 {"who":"michael","say":"God, when he needed help on Earth, who did he hire? Jesus Christ, his son."}
 {"who":"erin","say":"That's a really tight argument."}
@@ -132,7 +132,7 @@
 {"who":"jim","say":"But you're comparing you and Luke to God and Jesus."}
 {"who":"michael","say":"No! No. I'm just saying, why does God get to do something that I don't?"}
 {"who":"oscar","say":"This is hypothetical. We're talking about Luke who happens to be terrible."}
-{"who":"michael","say":"Well, then, why aren't you bugging me to fire everybody who's bad? You just want me to fire Luke. That's reverse nepotism.  He should not be punished because he is related to me and bad at what he does!"}
+{"who":"michael","say":"Well, then, why aren't you bugging me to fire everybody who's bad? You just want me to fire Luke. That's reverse nepotism. He should not be punished because he is related to me and bad at what he does!"}
 {"who":"kelly","say":"I would just like to say something off of what Darryl said about the level playing field. That is actually a zoning issue. So, thank you."}
 {"who":"oscar","say":"If there's nothing wrong with this, Michael, why have you been keeping it a secret?"}
 {"who":"michael","say":"Because I wanted you to come to me and say, \"Wow, he is so great.\" And I was gonna say, \"Well, it's in the genes.\" And I was actually gonna be wearing jeans. And I'd point to them, right? No. But you ruined it. So, thank you very much. Here he comes. Guys, look. I don't want you to treat him like anyone else in the office. I just want you to treat him like my nephew. Hey, there he is."}
@@ -148,7 +148,7 @@
 {"who":"jim","say":"You really think you can make it up to me with food?"}
 {"who":"pam","say":"I don't know. That usually works."}
 {"scene":25}
-{"who":"pam","say":"I feel horrible for blowing Jim's prank. I don't know if you can tell, but he's mildly upset. And Dwight hasn't been messed with in a while, so he's become a monster. I need to make this right."}
+{"who":"pam","mode":"talking-head","say":"I feel horrible for blowing Jim's prank. I don't know if you can tell, but he's mildly upset. And Dwight hasn't been messed with in a while, so he's become a monster. I need to make this right."}
 {"scene":26}
 {"who":"angela","say":"I came down here to feed the feral cats like I usually do and I found something unsavory in the back of your nephew's car."}
 {"who":"michael","say":"Ok, you know what? Just -just back off! Back off!"}
@@ -185,7 +185,7 @@
 {"who":"michael","say":"I will cover his ass like moss on a Mississippi tree stump."}
 {"who":"jo","say":"Was how I put it not clear enough? I mean, you had to go and make up your own saying? Deal with it, boys."}
 {"scene":28}
-{"who":"michael","say":"Luke and I have been working side-by-side as master and commander. Me as master, he as commander. Occasionally he will need a little push, and I will do that, and he'll slow down, and I'll push him again. That's the thing with kids, you have to keep pushing. You have to push them until they push you back. And then you push some more. It's all about give and take, but mostly it's about pushing each other."}
+{"who":"michael","mode":"talking-head","say":"Luke and I have been working side-by-side as master and commander. Me as master, he as commander. Occasionally he will need a little push, and I will do that, and he'll slow down, and I'll push him again. That's the thing with kids, you have to keep pushing. You have to push them until they push you back. And then you push some more. It's all about give and take, but mostly it's about pushing each other."}
 {"scene":29}
 {"who":"kevin","say":"Oh, yeah. This'll be easy. So just, like, rearrange the buttons and stuff."}
 {"who":"pam","say":"Yeah, yeah. Like when he presses \"Doors closed\" the doors open. Or he presses \"lobby\" it goes to third floor, stuff like that. Can you do that?"}
@@ -195,7 +195,7 @@
 {"who":"pam","say":"Yeah, I wanted to show you something in the lobby. Come on."}
 {"who":"dwight","say":[{"act":"as elevator doors won't shut"}," Okay, that's weird. Just hitting \"door closed.\" What?"]}
 {"who":"pam","say":"There we go."}
-{"who":"dwight","say":["Is this elevator going up? Hey, the elevator is disobeying us! ",{"act":"elevator stops between floors"},"  Okay, okay. We are stuck. We are stuck. Hank, Hank! Can you hear us? Oh, my God. Okay. Emergency protocol."]}
+{"who":"dwight","say":["Is this elevator going up? Hey, the elevator is disobeying us! ",{"act":"elevator stops between floors"}," Okay, okay. We are stuck. We are stuck. Hank, Hank! Can you hear us? Oh, my God. Okay. Emergency protocol."]}
 {"who":"pam","say":"Let's just calm down."}
 {"who":"dwight","say":"Pam, try and pry open those front doors, immediately."}
 {"who":"pam","say":"I don't-"}
@@ -239,7 +239,7 @@
 {"who":"creed","say":"He's been trashing us relentlessly on Twitter. Yeah, it's funny stuff, but mean."}
 {"who":"jim","say":"You follow him on Twitter?"}
 {"scene":31}
-{"who":"creed","say":"Everywhere I look it's Betty White this and Betty White that. Finally a kid that's not talking about Betty White. Of course I follow him."}
+{"who":"creed","mode":"talking-head","say":"Everywhere I look it's Betty White this and Betty White that. Finally a kid that's not talking about Betty White. Of course I follow him."}
 {"scene":32}
 {"who":"gabe","say":"Michael, you just physically assaulted an employee. Can we talk in private?"}
 {"who":"michael","say":"Yes, of course. What is this in reference to?"}
@@ -263,11 +263,11 @@
 {"scene":34}
 {"who":"andy","say":[{"act":"Phyllis and Andy act out Luke getting spanked"}," No, no, no, no. It's the other hand. Right hand. Yeah."]}
 {"scene":35}
-{"who":"michael","say":"Would have been nice to work with my family. It would have been nice if Luke had been able to stay here. But he couldn't. These things seldom work out. I don't know how Ringling Brothers do it. Night after night, town after town, all across America. You would think they'd be sick of each other by now. But, clearly, they make it work. And my hat's off to them."}
+{"who":"michael","mode":"talking-head","say":"Would have been nice to work with my family. It would have been nice if Luke had been able to stay here. But he couldn't. These things seldom work out. I don't know how Ringling Brothers do it. Night after night, town after town, all across America. You would think they'd be sick of each other by now. But, clearly, they make it work. And my hat's off to them."}
 {"scene":36}
 {"who":"andy","say":[{"act":"Dwight starts aggressively spanking Andy"}," Whoa! Whoa! Hey. Whoa. Dwight! Stop!"]}
 {"scene":37}
-{"who":"gabe","say":"Legal says the best way to protect us from a lawsuit is to call this a stress-induced outburst.  You will have to undergo six sessions of counseling."}
+{"who":"gabe","say":"Legal says the best way to protect us from a lawsuit is to call this a stress-induced outburst. You will have to undergo six sessions of counseling."}
 {"who":"michael","say":"That's it? Really? That's nothing. All right. That's highway robbery."}
 {"who":"gabe","say":"Good. Well, that's the spirit."}
 {"who":"michael","say":"I can do that."}

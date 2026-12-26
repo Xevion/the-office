@@ -18,24 +18,24 @@
 {"who":"andy","say":[{"act":"dressed as a kitten"}," Meow. Sweet 'stume, dude. Who are you supposed to be?"]}
 {"who":"jim","say":"Dave."}
 {"who":"andy","say":"Cool."}
-{"who":"jim","say":["You are?  ",{"act":"Andy hisses"}," A cat?"]}
+{"who":"jim","say":["You are? ",{"act":"Andy hisses"}," A cat?"]}
 {"who":"andy","say":[{"act":"buzzer noise"}," We were looking for \"kitten.\""]}
 {"who":"jim","say":[{"act":"phone"}," Oh, hang on one second. Jim Halpert."]}
 {"who":"pam","say":"Hey."}
 {"who":"jim","say":"Hey New York, Happy Halloween!"}
-{"who":"pam","say":["Thanks.  My costume's getting a lot of attention. ",{"act":"Pam is dressed as Charlie Chaplin"}]}
+{"who":"pam","say":["Thanks. My costume's getting a lot of attention. ",{"act":"Pam is dressed as Charlie Chaplin"}]}
 {"scene":4}
-{"who":"pam","say":"So apparently no one dresses up for Halloween here. I wish I had known that before I used greasepaint for my moustache. And I can't even take off my hat, because then I'm Hitler."}
+{"who":"pam","mode":"talking-head","say":"So apparently no one dresses up for Halloween here. I wish I had known that before I used greasepaint for my moustache. And I can't even take off my hat, because then I'm Hitler."}
 {"scene":5}
 {"who":"dwight","say":[{"act":"dressed as the Joker"}," Hm mm mm mm. Want to see a magic trick? Heh heh heh! I'm gonna make a pencil disapp- oh! ",{"act":"elevator doors close, reopen."}," Disappear."]}
 {"scene":6}
 {"who":"michael","say":"Okay, I think we are set. We have puzzles, string for Cat's Cradles. Burned this last night. A little road trip CD. Puppets."}
 {"who":"holly","say":"Oh, look at all this stuff! It's only seven hours."}
 {"scene":7}
-{"who":"michael","say":"When Corporate found out that we were dating, they decided they were going to transfer Holly back to her old branch, in Nashua, New Hampshire."}
+{"who":"michael","mode":"talking-head","say":"When Corporate found out that we were dating, they decided they were going to transfer Holly back to her old branch, in Nashua, New Hampshire."}
 {"scene":8}
 {"who":"holly","say":"Michael is taking a personal day to move me up."}
-{"who":"michael","say":"Road trip!  Right?"}
+{"who":"michael","say":"Road trip! Right?"}
 {"who":"holly","say":"Breaker one-nine, copy?"}
 {"who":"michael","say":"Oh, copy that breaker. Those Duke boys are at it again."}
 {"who":"darryl","say":"Hey! Do Not Touch My Radio."}
@@ -43,7 +43,7 @@
 {"who":"holly","say":"Kidding."}
 {"who":"michael","say":"We're not doing anything."}
 {"scene":9}
-{"who":"holly","say":"It's been a weird week since we found out I had to transfer. Michael wanted me to quit and get some job here in Scranton, and I said \"Well, why don't you quit and get some job in Nashua?\" And he said \"I asked you first.\"  And I said \"First!\" at the same time he did. And then I said \"Jinx.\" And then we never talked about it again and haven't been back to the conversation. So..."}
+{"who":"holly","mode":"talking-head","say":"It's been a weird week since we found out I had to transfer. Michael wanted me to quit and get some job here in Scranton, and I said \"Well, why don't you quit and get some job in Nashua?\" And he said \"I asked you first.\" And I said \"First!\" at the same time he did. And then I said \"Jinx.\" And then we never talked about it again and haven't been back to the conversation. So..."}
 {"scene":10}
 {"who":"michael","say":"All right everybody. I'm out of here. Jim, you're in charge."}
 {"who":"jim","say":"Oh, I'll walk you out."}
@@ -52,12 +52,12 @@
 {"who":"michael","say":"You can let people go a couple of minutes early if you want."}
 {"who":"jim","say":["All right. We'll see. ",{"act":"to camera"}," No."]}
 {"scene":12}
-{"who":"jim","say":"I am off to New York. My brother Pete from Boston, and my brother Tom from New Jersey are taking Pam and I out for lunch, to celebrate the engagement. Or maybe to beat me up. I can never tell with those two."}
+{"who":"jim","mode":"talking-head","say":"I am off to New York. My brother Pete from Boston, and my brother Tom from New Jersey are taking Pam and I out for lunch, to celebrate the engagement. Or maybe to beat me up. I can never tell with those two."}
 {"scene":13}
 {"who":"dwight","say":"Good morning temp."}
 {"who":"ryan","say":["'Morning. ",{"act":"Dwight reveals Cornell sweatshirt"}," Wow. Good morning Dwight."]}
-{"who":"dwight","say":"Thought I'd go casual today. Morning everyone. Good morning.  Hello.  How are you Phyllis?"}
-{"who":"andy","say":["Ha ha ha. That's funny. ",{"act":"angrily"}," Take that sweatshirt off!  Hey buddy."]}
+{"who":"dwight","say":"Thought I'd go casual today. Morning everyone. Good morning. Hello. How are you Phyllis?"}
+{"who":"andy","say":["Ha ha ha. That's funny. ",{"act":"angrily"}," Take that sweatshirt off! Hey buddy."]}
 {"who":"dwight","say":"Andy."}
 {"who":"andy","say":"Remember when I jokingly yelled at you to take your sweatshirt off? Totally joking. But, you should know, those colors are sacred. Not that I care. But if you're not a Cornell man, you probably shouldn't wear them."}
 {"who":"dwight","say":"No I get it. I totally understand. And uh, I just want to assure you, that I mean no disrespect. You see, I'm applying!"}
@@ -66,7 +66,7 @@
 {"who":"phyllis","say":"I'm sitting right here Dwight."}
 {"who":"dwight","say":"I meant that as a compliment to you Phyllis, as well as a slight to Andy."}
 {"scene":14}
-{"who":"dwight","say":["Cornell is a good school, and I want to better myself through higher education. If it makes Andy angry, so be it. ",{"act":"He sips from his Cornell mug"}]}
+{"who":"dwight","mode":"talking-head","say":["Cornell is a good school, and I want to better myself through higher education. If it makes Andy angry, so be it. ",{"act":"He sips from his Cornell mug"}]}
 {"scene":15}
 {"who":"holly","say":"I have to unpack this weekend but maybe next weekend we go to the outlets!"}
 {"who":"michael","say":"Cool!"}
@@ -82,33 +82,33 @@
 {"who":"dwight","say":"Someday, we'll both get together in Comstock Hall and just laugh about all of this."}
 {"scene":17}
 {"who":"pam","say":"Hey!"}
-{"who":"tom","say":"Hey, future baby sis!"}
+{"who":"tom-halpert","say":"Hey, future baby sis!"}
 {"who":"pam","say":"How are you Tom. Nice to see you."}
-{"who":"tom","say":"I'm good."}
+{"who":"tom-halpert","say":"I'm good."}
 {"scene":18}
-{"who":"pam","say":"I asked Tom and Pete to come early so we could play a prank on Jim at lunch! Pretty awesome, right? I think they're into the idea. They're probably thinking, \"That Pam Beasly, she's the coolest sister-in-law on the planet. She's the best! The absolute best.\""}
+{"who":"pam","mode":"talking-head","say":"I asked Tom and Pete to come early so we could play a prank on Jim at lunch! Pretty awesome, right? I think they're into the idea. They're probably thinking, \"That Pam Beasly, she's the coolest sister-in-law on the planet. She's the best! The absolute best.\""}
 {"scene":19}
 {"who":"pam","say":"Okay, so here's what I'm thinking. I'm gonna say that before ceramics class, I took off my ring, and then when I changed back out of my smock, it wasn't in my pocket anymore, and I lost it."}
-{"who":"pete","say":"That's perfect. You know what would be even more hilarious? Remember that thing we did when Jim was in high school with his girlfriend?"}
-{"who":"tom","say":"Right! That would be hilarious! We should totally dog her, about being an artist, never making any money!"}
-{"who":"pete","say":"That, is awesome!"}
-{"who":"tom","say":"Like she basically has a hobby, for a job."}
-{"who":"pete","say":"Oh yeah."}
+{"who":"pete-halpert","say":"That's perfect. You know what would be even more hilarious? Remember that thing we did when Jim was in high school with his girlfriend?"}
+{"who":"tom-halpert","say":"Right! That would be hilarious! We should totally dog her, about being an artist, never making any money!"}
+{"who":"pete-halpert","say":"That, is awesome!"}
+{"who":"tom-halpert","say":"Like she basically has a hobby, for a job."}
+{"who":"pete-halpert","say":"Oh yeah."}
 {"who":"pam","say":"So, not the ring then? The- the- Not doing the ring?"}
-{"who":"pete","say":"I think this is better."}
-{"who":"tom","say":"The other thing would \"get\" Jim."}
-{"who":"pete","say":"This is nicer, it's fun. It's fun!"}
+{"who":"pete-halpert","say":"I think this is better."}
+{"who":"tom-halpert","say":"The other thing would \"get\" Jim."}
+{"who":"pete-halpert","say":"This is nicer, it's fun. It's fun!"}
 {"who":"pam","say":"Okay, okay."}
-{"who":"tom","say":"Oh, he hates it when we pick on his girlfriends."}
+{"who":"tom-halpert","say":"Oh, he hates it when we pick on his girlfriends."}
 {"who":"pam","say":"Oookay...."}
 {"scene":20}
-{"who":"pam","say":"They came up with that idea really fast."}
+{"who":"pam","mode":"talking-head","say":"They came up with that idea really fast."}
 {"scene":21}
 {"who":"darryl","say":"This trip was longer than I thought."}
 {"who":"holly","say":"Yeah it did look shorter on the map-"}
-{"who":"michael","say":["Ah! Ah! Ahhhh!  ",{"act":"waking up"}," Hey. Whew. Ow. I was having a nightmare."]}
-{"who":"holly","say":"You were sleeping?  You were talking before."}
-{"who":"michael","say":"Was I?  Really? Was I saying anything interesting?"}
+{"who":"michael","say":["Ah! Ah! Ahhhh! ",{"act":"waking up"}," Hey. Whew. Ow. I was having a nightmare."]}
+{"who":"holly","say":"You were sleeping? You were talking before."}
+{"who":"michael","say":"Was I? Really? Was I saying anything interesting?"}
 {"who":"darryl","say":"Not really."}
 {"who":"michael","say":"All right. What's the scoop, how far?"}
 {"who":"darryl","say":"Four hours. Almost halfway there."}
@@ -121,8 +121,8 @@
 {"who":"jim","say":"Hey, how are you?"}
 {"who":"pam","say":["Hi! ",{"act":"smooches"}]}
 {"who":"jim","say":"Good to see you."}
-{"who":"pete","say":"Nice to see you again, Pam."}
-{"who":"tom","say":"Pam, I haven't seen you in so, so long!"}
+{"who":"pete-halpert","say":"Nice to see you again, Pam."}
+{"who":"tom-halpert","say":"Pam, I haven't seen you in so, so long!"}
 {"who":"jim","say":"All right so now we can sit... and get comfortable."}
 {"scene":23}
 {"who":"darryl","say":"There's nothing out here man."}
@@ -152,7 +152,7 @@
 {"who":"holly","say":"Michael. Don't. Don't. Don't make it harder than it has to be."}
 {"who":"michael","say":"That's what she said."}
 {"scene":26}
-{"who":"michael","say":"Holly thinks that this relationship is over. Well, you know what? I am not gonna give up that easy. I'm gonna make this way harder than it needs to be."}
+{"who":"michael","mode":"talking-head","say":"Holly thinks that this relationship is over. Well, you know what? I am not gonna give up that easy. I'm gonna make this way harder than it needs to be."}
 {"scene":27}
 {"who":"andy","say":["Take that down. ",{"act":"Dwight has hung a large red Cornell banner from the ceiling"}]}
 {"who":"dwight","say":"Excuse me?"}
@@ -178,22 +178,22 @@
 {"who":"michael","say":"Years!"}
 {"who":"holly","say":"Years?"}
 {"who":"michael","say":"Yeah."}
-{"who":"holly","say":"Years?  Of just a few hours every weekend?"}
+{"who":"holly","say":"Years? Of just a few hours every weekend?"}
 {"who":"michael","say":"Here's my wish. I want you to meet a great guy, and I want you to be happy."}
 {"who":"holly","say":[{"act":"kisses his temple"}," Thank you."]}
 {"who":"michael","say":"My wish has come true, incidentally, because, you've met me, and you are happy."}
 {"who":"darryl","say":"Clever, Mike."}
 {"scene":29}
-{"who":"tom","say":"So Pam, how much does an artist make after they leave art school?"}
-{"who":"pete","say":"Yeah, not a lot of money in the arts, right?"}
+{"who":"tom-halpert","say":"So Pam, how much does an artist make after they leave art school?"}
+{"who":"pete-halpert","say":"Yeah, not a lot of money in the arts, right?"}
 {"who":"jim","say":"That's not really true. There's a lot of things you can do with an art degree actually."}
-{"who":"tom","say":"Maybe Pam should pay the check by drawing a picture on this napkin."}
+{"who":"tom-halpert","say":"Maybe Pam should pay the check by drawing a picture on this napkin."}
 {"who":"jim","say":"Wow, that's- that's a little rude. What's your deal?"}
-{"who":"pete","say":"Hey, just having fun Jimmy."}
-{"who":"tom","say":"Yeah. Right Pam?"}
+{"who":"pete-halpert","say":"Hey, just having fun Jimmy."}
+{"who":"tom-halpert","say":"Yeah. Right Pam?"}
 {"who":"pam","say":["Yup! ",{"act":"Tom and Pete give Halpertian looks to camera"}]}
 {"scene":30}
-{"who":"michael","say":"You know what? I think we're a great couple. I think we're a classic couple. I think we're like Romeo and Juliet. I think we... go together so well.  We're like peanut butter and jelly, don't you think?"}
+{"who":"michael","say":"You know what? I think we're a great couple. I think we're a classic couple. I think we're like Romeo and Juliet. I think we... go together so well. We're like peanut butter and jelly, don't you think?"}
 {"who":"holly","say":"I do, I think so."}
 {"who":"michael","say":["Then don't do it. Please don't do this. Please don't do this. ",{"act":"they continue arguing"}]}
 {"who":"darryl","say":[{"act":"leaving someone a message on his cell phone, looking very uncomfortable"}," Hey what's up, I just thought I'd try you. I was thinking about that story where you ran into the girl you used to babysit."]}
@@ -221,37 +221,37 @@
 {"scene":32}
 {"who":"andy","say":"Who are your role models?"}
 {"scene":33}
-{"who":"andy","say":"If I had to put Dwight's chances into a percentage, I would say he has none percent chance."}
+{"who":"andy","mode":"talking-head","say":"If I had to put Dwight's chances into a percentage, I would say he has none percent chance."}
 {"scene":34}
 {"who":"andy","say":"So, Dane Cook, Jack Bauer, and Eli Whitney. You're doing great."}
 {"scene":35}
 {"who":"jim","say":"Oh wow. This is my niece Vanessa. She's a trumpeter. And, look at her."}
 {"who":"pam","say":"Cute."}
 {"who":"jim","say":"That must be really fun for you and Marci huh?"}
-{"who":"tom","say":"Yup. She only knows how to play \"When the Saints go Marching In.\""}
+{"who":"tom-halpert","say":"Yup. She only knows how to play \"When the Saints go Marching In.\""}
 {"who":"jim","say":"Love that one."}
-{"who":"pete","say":"Yeah but, she doesn't think she's gonna be like, career musician right?"}
+{"who":"pete-halpert","say":"Yeah but, she doesn't think she's gonna be like, career musician right?"}
 {"who":"jim","say":"Here you go again! What is your deal today?"}
-{"who":"pete","say":"Just saying. How many famous trumpeters can you name besides... Louis Armstrong?"}
+{"who":"pete-halpert","say":"Just saying. How many famous trumpeters can you name besides... Louis Armstrong?"}
 {"who":"pam","say":"Miles Davis."}
 {"who":"jim","say":"One."}
 {"who":"pam","say":"Chet ...something."}
 {"who":"jim","say":"Half."}
-{"who":"pete","say":"The point is Pam, is there are jobs-"}
+{"who":"pete-halpert","say":"The point is Pam, is there are jobs-"}
 {"who":"pam","say":"Dizzy Gillespie."}
 {"who":"jim","say":"Also good."}
-{"who":"pete","say":"And there are hobbies. I love baseball more than anything, but you don't see me try to get on the Mets."}
-{"who":"tom","say":"You don't!"}
+{"who":"pete-halpert","say":"And there are hobbies. I love baseball more than anything, but you don't see me try to get on the Mets."}
+{"who":"tom-halpert","say":"You don't!"}
 {"who":"jim","say":"Pete couldn't make the Mets. She's at Pratt. You played JV baseball. Will you lighten up a little bit?"}
-{"who":"pete","say":"I'm just calling it like I see it."}
+{"who":"pete-halpert","say":"I'm just calling it like I see it."}
 {"who":"pam","say":"I don't know if I'm gonna make any money with art."}
 {"who":"jim","say":"Pam, don't worry about it."}
 {"who":"pam","say":"I mean it's a very competitive field. But I have a professor who says I have a lot of promise, and if I don't try now, I never will. So..."}
-{"who":"jim","say":["Guys, what is going on?!  ",{"act":"Pete and Tom burst out in laughter"}]}
-{"who":"tom","say":"We pranked you!"}
-{"who":"pete","say":"It was Pam's idea. Pam was the mastermind."}
+{"who":"jim","say":["Guys, what is going on?! ",{"act":"Pete and Tom burst out in laughter"}]}
+{"who":"tom-halpert","say":"We pranked you!"}
+{"who":"pete-halpert","say":"It was Pam's idea. Pam was the mastermind."}
 {"who":"pam","say":"... Got you."}
-{"who":"pete","say":"That was killer. I was so close to blowing it."}
+{"who":"pete-halpert","say":"That was killer. I was so close to blowing it."}
 {"scene":36}
 {"who":"andy","say":"Let's see how well you know your Big Red history."}
 {"who":"dwight","say":"Bring it."}
@@ -306,36 +306,36 @@
 {"who":"michael","say":"We didn't break up."}
 {"who":"darryl","say":"Looked like it. Sometimes when I'm down like this, it helps to sing the blues."}
 {"who":"michael","say":"Okay."}
-{"who":"darryl","say":[{"act":"bluesy"}," Da na na na na...  da na na na  na..."]}
+{"who":"darryl","say":[{"act":"bluesy"}," Da na na na na... da na na na na..."]}
 {"who":"michael","say":"That's a really pretty song."}
-{"who":"darryl","say":"Da  na na na na.  No, no, check it out, look. Da  na na na na... want to do that?"}
+{"who":"darryl","say":"Da na na na na. No, no, check it out, look. Da na na na na... want to do that?"}
 {"who":"michael","say":"Okay."}
 {"who":"darryl","say":"That's when you hit me with what's getting you down, okay?"}
 {"who":"michael","say":"Okay."}
-{"who":"darryl","say":"Da  na na na na."}
-{"who":"michael","say":"Da  na na na na."}
-{"who":"darryl","say":"Da  na na na na."}
-{"who":"michael","say":"Da  na na na na."}
-{"who":"darryl","say":"No, wait. You're, you're supposed to... Never mind. Da  na na na na."}
-{"who":"michael","say":"Da  na na na na."}
-{"who":"darryl","say":"Da  na na na na."}
-{"who":"michael","say":"Da  na na na na."}
-{"who":"darryl","say":"Da  na na na na!!"}
-{"who":"michael","say":"Da  na na na na!!"}
-{"who":"darryl","say":"Da  na na na na ."}
-{"who":"michael","say":[{"act":"deeper"}," Da  na na na na."]}
-{"who":"darryl","say":"Yeah!  Da  na na na na."}
-{"who":"michael","say":[{"act":"deeper"}," Da  na na na na."]}
-{"who":"darryl","say":"YEAH! Da  na na na na."}
-{"who":"michael","say":[{"act":"blues singer"}," Da  na na na na..."]}
+{"who":"darryl","say":"Da na na na na."}
+{"who":"michael","say":"Da na na na na."}
+{"who":"darryl","say":"Da na na na na."}
+{"who":"michael","say":"Da na na na na."}
+{"who":"darryl","say":"No, wait. You're, you're supposed to... Never mind. Da na na na na."}
+{"who":"michael","say":"Da na na na na."}
+{"who":"darryl","say":"Da na na na na."}
+{"who":"michael","say":"Da na na na na."}
+{"who":"darryl","say":"Da na na na na!!"}
+{"who":"michael","say":"Da na na na na!!"}
+{"who":"darryl","say":"Da na na na na ."}
+{"who":"michael","say":[{"act":"deeper"}," Da na na na na."]}
+{"who":"darryl","say":"Yeah! Da na na na na."}
+{"who":"michael","say":[{"act":"deeper"}," Da na na na na."]}
+{"who":"darryl","say":"YEAH! Da na na na na."}
+{"who":"michael","say":[{"act":"blues singer"}," Da na na na na..."]}
 {"scene":42}
-{"who":"andy","say":[{"act":"Whistling, enters office in farmer overalls"},"  I thought I'd come in casual today. Man, I'm hungry. Anyone else feel like a beet?"]}
+{"who":"andy","say":[{"act":"Whistling, enters office in farmer overalls"}," I thought I'd come in casual today. Man, I'm hungry. Anyone else feel like a beet?"]}
 {"who":"dwight","say":"Where did you get those?"}
-{"who":"andy","say":"What, these?  Bernard Farms. Best beets in the state."}
+{"who":"andy","say":"What, these? Bernard Farms. Best beets in the state."}
 {"who":"dwight","say":"I see what you are doing. But I do not know where you are going with this."}
 {"who":"andy","say":["Well you will. Soon as you visit, my new beet farm. ",{"act":"attempts to bite into a raw beet, beet is too hard"}," You're supposed to cook these, aren't you?"]}
 {"who":"dwight","say":[{"act":"scoffs"}," Cornell. ",{"act":"easily bites into a beet"}]}
-{"scene":43}
+{"scene":43,"deleted":1}
 {"who":"oscar","say":"We'll miss you."}
 {"who":"holly","say":"Well, I'll be around."}
 {"who":"oscar","manner":"chuckling","say":"Isn't it a seven-hour drive?"}
@@ -358,10 +358,10 @@
 {"who":"phyllis","say":"I almost quit my job so I could be closer to Bob, and we're in the same building."}
 {"who":"holly","say":"Oh, well....look, we could always call, or email, or write. I should get all your email addresses."}
 {"who":"angela","say":"Yes, we'll email you, and then you'll have our addresses."}
-{"who":"holly","say":[{"act":"talking head"}," It's a little sad. Michael and I just started dating. He wants me to stay and get a job around here as a baker. Or a baker's helper."]}
-{"who":"michael","say":[{"act":"talking head"}," This is gonna be awesome. This is gonna be awesome. I've decided that on my drives to Nashua, I am going to learn French, the language of love. And on my drives back, I am going to learn Spanish; what the cleaning crew speaks."]}
-{"who":"darryl","say":[{"act":"talking head"}," I'm driving them up for five times what I would've made at work. I thought I made a good deal. ",{"act":"expression changes from smiling to downcast"}," Then I realized I'm gonna be trapped in a truck with Mike all day."]}
-{"scene":44}
+{"who":"holly","mode":"talking-head","say":"It's a little sad. Michael and I just started dating. He wants me to stay and get a job around here as a baker. Or a baker's helper."}
+{"who":"michael","mode":"talking-head","say":"This is gonna be awesome. This is gonna be awesome. I've decided that on my drives to Nashua, I am going to learn French, the language of love. And on my drives back, I am going to learn Spanish; what the cleaning crew speaks."}
+{"who":"darryl","mode":"talking-head","say":["I'm driving them up for five times what I would've made at work. I thought I made a good deal. ",{"act":"expression changes from smiling to downcast"}," Then I realized I'm gonna be trapped in a truck with Mike all day."]}
+{"scene":44,"deleted":2}
 {"who":"michael","say":[{"act":"playing cat's cradle with Holly"}," Okay, am I grabbing this one?"]}
 {"who":"holly","manner":"chuckling","say":"No, that's not what you're grabbing."}
 {"who":"michael","say":[{"act":"laughs"}]}
@@ -395,10 +395,10 @@
 {"who":"michael","say":[{"act":"gasps"}," I do! Hey, come on!"]}
 {"who":"darryl","say":[{"act":"trying not to laugh"}," Okay."]}
 {"who":"michael","say":"Jackson Five."}
-{"scene":45}
+{"scene":45,"deleted":2}
 {"who":["holly","michael"],"as":"{holly} & {michael}","say":[{"act":"both laugh hysterically at portable DVD player on dashboard while Darryl drives, looking miserable"}]}
 {"who":"darryl","say":[{"act":"makes sudden sharp turn to the left, causing DVD player to fall out open window, then grins to camera"}]}
-{"scene":46}
+{"scene":46,"deleted":2}
 {"who":"michael","say":[{"act":"rubbing noses with Holly"}," You're the one."]}
 {"who":"holly","say":"No, you."}
 {"who":"michael","say":"You are."}
@@ -431,7 +431,7 @@
 {"who":"darryl","say":"There you go."}
 {"who":"michael","say":[{"act":"makes squeaking sounds"}]}
 {"who":"holly","say":"Spooning."}
-{"scene":47}
+{"scene":47,"deleted":2}
 {"who":"michael","say":"Here's what I was thinking. The following weekend, I drive up."}
 {"who":"holly","say":"Mmm hmm."}
 {"who":"michael","say":"We get right in the car, we pop up to Montreal. It's like another seven hours."}
@@ -442,7 +442,7 @@
 {"who":"darryl","say":"Oh, thanks. Thanks. No."}
 {"who":"michael","say":"Come on, it'll be fun."}
 {"who":"darryl","say":"Thank you. Thank you. No."}
-{"scene":48}
+{"scene":48,"deleted":2}
 {"who":"michael","say":[{"act":"emerging from convenience store with two ice cream sundaes"}," Hey, look at that. Fun, right?"]}
 {"who":"holly","say":"Mmm."}
 {"who":"michael","say":"Mmm mmm! Remember the 15-scooper we had last week? Wasn't that good? I was Scooperman, you were Scoopy-Doo. Remember what you said? You were laughing."}
@@ -452,7 +452,7 @@
 {"who":"michael","say":[{"act":"laughs"}," I'll save you! I'm Superman! Scooperman!"]}
 {"who":"holly","say":"Darryl didn't want any?"}
 {"who":"michael","say":"I didn't ask."}
-{"scene":49}
+{"scene":49,"deleted":2}
 {"who":"michael","say":"We want the same things."}
 {"who":"holly","say":"I know, but from seven hours away."}
 {"who":"michael","say":"That is a lucky number. Seven. 7-Up. Seven dwarfs."}
@@ -461,17 +461,17 @@
 {"who":"darryl","say":"Hey, y'all wanna hear some loud music or something?"}
 {"who":"holly","say":"I'm an atheist. Did you know that? I don't know your religion. There are so many conversations that we haven't even had yet."}
 {"who":"darryl","say":"Hey, look, Pennsylvania license plate! That's crazy! All the way out here! Who can name all the states?"}
-{"scene":50}
+{"scene":50,"deleted":2}
 {"who":"michael","say":[{"act":"standing with Holly next to \"Welcome to New Hampshire\" sign"}," Oh, it's really cold here."]}
 {"who":"holly","say":"Oh, it's just later."}
 {"who":"michael","say":"Yeah."}
 {"who":"darryl","say":[{"act":"holding camera"}," Here we go."]}
 {"who":"michael","say":[{"act":"starts to cry"}," Can we have another? I think I blinked."]}
-{"scene":51}
+{"scene":51,"deleted":2}
 {"who":"holly","say":[{"act":"unlocking front door"}," This is me here."]}
 {"who":"michael","say":"Oh, you have your own entrance. That's nice."}
 {"who":"darryl","say":"Stairs. Oh, man...."}
-{"scene":52}
+{"scene":52,"deleted":1}
 {"who":"angela","say":"He's just trying to push your buttons."}
 {"who":"andy","say":"I don't care, so it doesn't matter."}
 {"who":"angela","say":"Great, then it doesn't matter."}
@@ -479,9 +479,9 @@
 {"who":"angela","say":[{"act":"reverently"}," He is fiercely intelligent."]}
 {"who":"andy","say":"I don't care either way, so....shut up."}
 {"who":"angela","say":"He's just...."}
-{"scene":53}
+{"scene":53,"deleted":1}
 {"who":"andy","say":[{"act":"in parking lot on cell phone"}," Don't tell me to calm down, Dad! ",{"act":"grunts"}," Don't do that! Oh, God, of all people, I thought you would understand. You're an alum. This guy, he's....he's poking the bear! ",{"act":"listens briefly"}," Yeah, okay, I'll see you at Thanksgiving. Hi to Mom. Bye."]}
-{"scene":54}
+{"scene":54,"deleted":1}
 {"who":"angela","say":"Why are you doing this to Andy?"}
 {"who":"dwight","say":"You once told me that Andy and I had different strengths. Well, he can't do what I can do. I can get into Cornell, but he doesn't know how to make food and shelter from a golden retriever."}
 {"who":"angela","say":[{"act":"looks at Dwight disgustedly and sighs"}," Even if you do somehow get in, that's not going to make me leave Andy."]}

@@ -3,8 +3,22 @@ import { dirname, join } from 'node:path';
 import { parse as parseToml } from 'smol-toml';
 import { readImageMeta } from './images';
 import type { ImageMetaFile } from './images';
-import { charactersFileSchema, episodesFileSchema, parseJsonlLine } from './schema';
-import type { CharactersFile, EpisodeMetaRecord, EpisodesFile, JsonlRecord } from './schema';
+import {
+  charactersFileSchema,
+  episodesFileSchema,
+  isLine,
+  isSceneHeader,
+  parseJsonlLine,
+  speakersFileSchema,
+} from './schema';
+import type {
+  CharactersFile,
+  EpisodeMetaRecord,
+  EpisodesFile,
+  JsonlRecord,
+  LineRecord,
+  SpeakersFile,
+} from './schema';
 
 /** One episode's metadata plus its jsonl records, in document order. */
 export interface RawEpisode {
@@ -18,6 +32,8 @@ export interface RawOffice {
   images: ImageMetaFile;
   dataDir: string;
   characters: CharactersFile;
+  /** Minor speakers, who have a name but no page. */
+  speakers: SpeakersFile;
   episodes: RawEpisode[];
 }
 
@@ -44,6 +60,20 @@ function readCharactersFile(dataDir: string): CharactersFile {
   }
 }
 
+function readSpeakersFile(dataDir: string, characters: CharactersFile): SpeakersFile {
+  const path = join(dataDir, 'speakers.toml');
+  const parsed = parseToml(readFileSync(path, 'utf8'));
+  let speakers: SpeakersFile;
+  try {
+    speakers = speakersFileSchema.parse(parsed);
+  } catch (error) {
+    throw new Error(`Invalid ${path}: ${(error as Error).message}`, { cause: error });
+  }
+  const duplicate = Object.keys(speakers).find((slug) => Object.hasOwn(characters, slug));
+  if (duplicate) throw new Error(`Invalid ${path}: "${duplicate}" is also in characters.toml`);
+  return speakers;
+}
+
 function readEpisodesFile(dataDir: string): EpisodesFile {
   const path = join(dataDir, 'episodes.toml');
   const parsed = parseToml(readFileSync(path, 'utf8'));
@@ -54,7 +84,35 @@ function readEpisodesFile(dataDir: string): EpisodesFile {
   }
 }
 
-function readEpisodeJsonl(dataDir: string, key: string): JsonlRecord[] {
+/** Why a line's references are wrong, or undefined when they all resolve. */
+function referenceProblem(line: LineRecord, known: Set<string>): string | undefined {
+  const speakers = [line.who].flat();
+  const unknown = [...speakers, ...[line.to ?? []].flat()].find((slug) => !known.has(slug));
+  if (unknown) return `"${unknown}" is in neither characters.toml nor speakers.toml`;
+  const labelled = [...(line.as ?? '').matchAll(/{([^}]+)}/g)].map((match) => match[1]!);
+  const absent = labelled.find((slug) => !speakers.includes(slug));
+  if (absent) return `the label names "${absent}", who is not in \`who\``;
+  return undefined;
+}
+
+/** Throws unless scenes are numbered in order, hold something, and refer to known people. */
+function checkRecords(fileName: string, records: JsonlRecord[], known: Set<string>): void {
+  let scene = 0;
+  records.forEach((record, index) => {
+    const at = `Invalid ${fileName}:${index + 1}`;
+    if (isSceneHeader(record)) {
+      scene += 1;
+      if (record.scene !== scene) throw new Error(`${at}: expected scene ${scene}`);
+      const next = records[index + 1];
+      if (!next || isSceneHeader(next)) throw new Error(`${at}: scene ${scene} is empty`);
+    } else if (isLine(record)) {
+      const problem = referenceProblem(record, known);
+      if (problem) throw new Error(`${at}: ${problem}`);
+    }
+  });
+}
+
+function readEpisodeJsonl(dataDir: string, key: string, known: Set<string>): JsonlRecord[] {
   const fileName = `${key}.jsonl`;
   const filePath = join(dataDir, 'episodes', fileName);
   if (!existsSync(filePath)) return [];
@@ -70,17 +128,20 @@ function readEpisodeJsonl(dataDir: string, key: string): JsonlRecord[] {
       });
     }
   });
+  checkRecords(fileName, records, known);
   return records;
 }
 
 /** Reads, parses, and validates every file under `dataDir` into a raw model. */
 export function loadOfficeData(dataDir: string): RawOffice {
   const characters = readCharactersFile(dataDir);
+  const speakers = readSpeakersFile(dataDir, characters);
   const episodesFile = readEpisodesFile(dataDir);
+  const known = new Set([...Object.keys(characters), ...Object.keys(speakers)]);
 
   const episodes: RawEpisode[] = Object.entries(episodesFile)
-    .map(([key, meta]) => ({ key, meta, records: readEpisodeJsonl(dataDir, key) }))
+    .map(([key, meta]) => ({ key, meta, records: readEpisodeJsonl(dataDir, key, known) }))
     .sort((a, b) => a.meta.season - b.meta.season || a.meta.number - b.meta.number);
 
-  return { dataDir, images: readImageMeta(dirname(dataDir)), characters, episodes };
+  return { dataDir, images: readImageMeta(dirname(dataDir)), characters, speakers, episodes };
 }

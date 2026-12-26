@@ -25,7 +25,7 @@
 {"who":"michael","say":"Who's there?"}
 {"who":"dwight","say":"KGB."}
 {"who":"michael","say":["KGB - ",{"act":"Dwight slaps Michael on the face"}]}
-{"who":"dwight","manner":"in Russian accent","say":"We will ask the questions!"}
+{"who":"dwight","manner":"in a Russian accent","say":"We will ask the questions!"}
 {"who":"michael","say":["What the hell was that? ",{"act":"Michael starts to fight with Dwight"}]}
 {"who":"dwight","say":"What are you doing?"}
 {"who":"michael","say":"What are you doing?"}
@@ -55,7 +55,7 @@
 {"who":"pam","say":"Jelly beans."}
 {"who":"michael","say":"No, no, no. They are not just ordinary jelly beans little girl. These are extraordinary jelly beans!"}
 {"scene":3}
-{"who":"michael","say":"The Willy Wonka Golden Ticket promotional idea is probably the best idea I have ever had. It's probably the best idea anybody has ever had. Three days ago, I slipped five pieces of gold paper into random paper shipments. This entitles the customer to ten percent off of their total order. It will be a day for them that is full of whimsy, and full of excitement and full of fantasy."}
+{"who":"michael","mode":"talking-head","say":"The Willy Wonka Golden Ticket promotional idea is probably the best idea I have ever had. It's probably the best idea anybody has ever had. Three days ago, I slipped five pieces of gold paper into random paper shipments. This entitles the customer to ten percent off of their total order. It will be a day for them that is full of whimsy, and full of excitement and full of fantasy."}
 {"scene":4}
 {"who":"michael","say":["I've written these things because it is my responsibility, as manager of this branch, to profiligate great ideas and I think I have done my part with the golden ticket promotion. Now it is your turn. I want to hear some great ideas from you that are just as good as mine. ",{"act":"Jim raises hand"}," Umm hmm."]}
 {"who":"jim","say":"We own our own delivery trucks. We could lease them out on the weekends --"}
@@ -79,20 +79,20 @@
 {"who":"andy","say":"You're asking him to give up all of his power."}
 {"who":"jim","say":"What power?"}
 {"scene":6}
-{"who":"kevin","say":"Andy, Pam, and Jim are all telling me how to deal with this girl that I like, Lynn. I, I don't like getting advice from more than one person at a time. I'm a textbook over-thinker."}
+{"who":"kevin","mode":"talking-head","say":"Andy, Pam, and Jim are all telling me how to deal with this girl that I like, Lynn. I, I don't like getting advice from more than one person at a time. I'm a textbook over-thinker."}
 {"scene":7}
 {"who":"andy","say":"You can't let a girl feel good about herself. It will backfire on you. Every compliment has to be backhanded. 'Oh I like your dress, but I'd like it more if you had prettier hair.'"}
 {"who":"pam","say":"That's psychotic. Do guys actually do that?"}
 {"who":"jim","say":"Well guys with girlfriends don't."}
 {"who":"andy","say":"That's low, Tuna."}
 {"scene":8}
-{"who":"jim","manner":"on phone","say":["Hey, Tom. What's that? Oh, you found a golden ticket. ",{"act":"puts hand on receiver and speaks to office"}," One of my clients found a golden ticket. ",{"act":"Michael screams in excitement"}," ",{"act":"Jim back on phone"}," Yup. No, congratulations. ",{"act":"Michael dances in background"}]}
+{"who":"jim","manner":"on the phone","say":["Hey, Tom. What's that? Oh, you found a golden ticket. ",{"act":"puts hand on receiver and speaks to office"}," One of my clients found a golden ticket. ",{"act":"Michael screams in excitement"}," ",{"act":"Jim back on phone"}," Yup. No, congratulations. ",{"act":"Michael dances in background"}]}
 {"who":"michael","say":"Woo hoo."}
-{"who":"jim","manner":"on phone","say":"I'll take that down right now."}
+{"who":"jim","manner":"on the phone","say":"I'll take that down right now."}
 {"who":"michael","say":"Tell me; was it a spoiled little girl with big lips..."}
 {"who":"jim","say":"I'm on the phone."}
 {"who":"michael","say":"...or an odd little boy with a cowboy obsession?"}
-{"who":"jim","manner":"on phone","say":"Hold on one second."}
+{"who":"jim","manner":"on the phone","say":"Hold on one second."}
 {"who":"michael","say":"Invite them on the tour."}
 {"who":"jim","to":"michael","say":"It's actually Blue Cross from Pennsylvania."}
 {"who":"michael","say":["Really? That's kind of a big client. ",{"act":"gets up and heads toward Oscar"}," Hey, Oscar. Woo hoo hoo. Um, how much of a hit is ten percent of our Blue Cross account?"]}
@@ -101,7 +101,7 @@
 {"who":"oscar","say":"They're our largest client."}
 {"who":"michael","say":"Yeah."}
 {"who":"oscar","say":"It's gonna hurt."}
-{"who":"jim","manner":"on phone","say":"Hold on one sec. Hold on one sec, Tom, what's that? You found five golden tickets? And does it say limit one per customer? Nope, it doesn't."}
+{"who":"jim","manner":"on the phone","say":"Hold on one sec. Hold on one sec, Tom, what's that? You found five golden tickets? And does it say limit one per customer? Nope, it doesn't."}
 {"scene":9}
 {"who":"jim","say":"How do you not spread out the tickets into different shipments?"}
 {"who":"michael","say":"I thought I did. So..."}
@@ -118,11 +118,11 @@
 {"who":"darryl","say":"I put three pallets on the truck to Blue Cross once a week. They use a lot of paper."}
 {"who":"michael","say":"OK, I'm going to ask you something and I want you to be honest. What is a pallet?"}
 {"scene":11}
-{"who":"michael","say":["My golden ticket idea? OK. Why would anyone think that this is my golden ticket idea? There is a one in 13 chance that this could be anybody's golden ticket idea. ",{"act":"sighs"}," That... ",{"act":"sighs"}]}
+{"who":"michael","mode":"talking-head","say":["My golden ticket idea? OK. Why would anyone think that this is my golden ticket idea? There is a one in 13 chance that this could be anybody's golden ticket idea. ",{"act":"sighs"}," That... ",{"act":"sighs"}]}
 {"scene":12}
 {"who":"pam","say":["Dunder Mifflin, this is Pam. Oh hi ,David. ",{"act":"Michael shakes his head to Pam"}," No, I'm sorry he's not back from the Civil Rights rally. I'll have him call you the minute he gets back from the Lincoln Memorial."]}
 {"scene":13}
-{"who":"pam","say":"When Michael's skirting a phone call, he gave me a list of places to say he is. 'Stopping a fight in the parking lot. ' 'An Obama fashion show. ' Whatever... that is. Or 'trapped in an oil painting.' I'm gonna save that one."}
+{"who":"pam","mode":"talking-head","say":"When Michael's skirting a phone call, he gave me a list of places to say he is. 'Stopping a fight in the parking lot. ' 'An Obama fashion show. ' Whatever... that is. Or 'trapped in an oil painting.' I'm gonna save that one."}
 {"scene":14}
 {"who":"michael","say":"Nobody panic. The good news is... they can't fire all of us, right?"}
 {"who":"oscar","say":"They can."}
@@ -142,10 +142,10 @@
 {"who":"michael","say":["OK, don't get that. Please? ",{"act":"Pam gets up to answer her phone"}]}
 {"who":"stanley","say":"I've got a golden ticket idea. Why don't you skip on up to the roof and jump off?"}
 {"who":"michael","say":"That is not constructive."}
-{"who":"pam","manner":"on phone","say":"Dunder Mifflin, this is Pam. Oh hi, David. He's having a colonoscopy. Alright, I'll find out if he's out yet."}
+{"who":"pam","manner":"on the phone","say":"Dunder Mifflin, this is Pam. Oh hi, David. He's having a colonoscopy. Alright, I'll find out if he's out yet."}
 {"scene":15}
-{"who":"michael","manner":"on phone","say":"Hello David. I just got back from my procedure, so-"}
-{"who":"david-wallace","manner":"on speaker phone","say":"Michael, what the hell is going on here?"}
+{"who":"michael","manner":"on the phone","say":"Hello David. I just got back from my procedure, so-"}
+{"who":"david-wallace","manner":"on speakerphone","say":"Michael, what the hell is going on here?"}
 {"who":"michael","say":"How are you doing?"}
 {"who":"david-wallace","say":"Fine. What is going on?"}
 {"who":"michael","say":[{"act":"reading from computer"}," My colonoscopy was an examination of my large colon and the distal part of my small bowel with a camera."]}
@@ -206,13 +206,13 @@
 {"who":"michael","say":"Oh, OK. Let me just cut to the chase, Dwight. I want you to fall on your sword for me."}
 {"who":"dwight","say":"Oh, not gonna happen."}
 {"scene":20}
-{"who":"dwight","say":"I did fall on my sword once. I was running with it in my belt. Won't happen again."}
+{"who":"dwight","mode":"talking-head","say":"I did fall on my sword once. I was running with it in my belt. Won't happen again."}
 {"scene":21}
 {"who":"michael","say":"Why do you even want to stay at Dunder Mifflin? I mean what's the point? You're cooped up in there all day. You don't get to do your farming. You're not dating Angela anymore. It doesn't matter if you get fired for taking credit for the gold ticket idea. It doesn't matter. Me on the other hand, I would be lost without this place. You, way too manly."}
 {"who":"dwight","say":"What about Shoe La La?"}
 {"who":"michael","say":[{"act":"sighs"}," It's not ready yet."]}
 {"scene":22}
-{"who":"michael","say":"I have an idea for a fancy men's shoe store called Shoe La La. And it's just men's shoes for the special occasions in a man's life, like the day that you get married or the day your wife has a baby, or for just lounging around the house."}
+{"who":"michael","mode":"talking-head","say":"I have an idea for a fancy men's shoe store called Shoe La La. And it's just men's shoes for the special occasions in a man's life, like the day that you get married or the day your wife has a baby, or for just lounging around the house."}
 {"scene":23}
 {"who":"michael","say":"May I have your attention please. I have an announcement. Mr. Dwight Schrute and I just returned from a wonderful stroll together and although I probably will never do it again, I had fun. I really had fun with my best friend, Dwight."}
 {"who":"oscar","say":"These aren't announcements."}
@@ -250,7 +250,7 @@
 {"who":"dwight","say":["That's what she said! ",{"act":"David laughs"}]}
 {"who":"michael","say":"Hey, Dwight, great idea. Dwight, Dwight, great idea. How'd you come up with that idea?"}
 {"who":"dwight","say":"Inspiration."}
-{"who":"michael","say":"Really? How did- how are you inspired?  How did it pop into your head Dwight?"}
+{"who":"michael","say":"Really? How did- how are you inspired? How did it pop into your head Dwight?"}
 {"who":"dwight","say":[{"act":"same time as Michael"}," You never know when it's gonna strike. Just... boom."]}
 {"who":"michael","say":"Give me the details of how that happened."}
 {"who":"jim","say":"You, you are taking about Dwight Schrute. The biggest Wonka fan I know. I mean, you've been talking about that movie for years."}
@@ -284,7 +284,7 @@
 {"who":"dwight","say":"Pam..."}
 {"who":"michael","say":"I can't... vouch for that. But I do know this. He is a liar. He has taken my idea."}
 {"who":"dwight","say":"That is my idea."}
-{"who":"david-wallace","manner":"on phone","say":["We are gonna call you back guys. ",{"act":"to Michael"}," What is going on here?"]}
+{"who":"david-wallace","manner":"on the phone","say":["We are gonna call you back guys. ",{"act":"to Michael"}," What is going on here?"]}
 {"who":"michael","say":"OK, here's what happened, David. It was all my idea. You called me and you were really angry at me and I got scared, so I had Dwight take the fall, but now, it turns out that it's a great idea and Dwight will not confess. Can you believe that?"}
 {"who":"david-wallace","say":"No, no."}
 {"who":"dwight","say":"It is my idea."}
@@ -315,7 +315,7 @@
 {"who":"dwight","say":"No."}
 {"who":"michael","say":["I want to see it. ",{"act":"Michael gets up to try to see Dwight's diary"}]}
 {"who":"dwight","say":"No, Michael."}
-{"who":"michael","say":"Give me...  Give me the diary."}
+{"who":"michael","say":"Give me... Give me the diary."}
 {"who":"dwight","say":["No! ",{"act":"Michael struggles to take Dwight's diary from his hand"}]}
 {"scene":30}
 {"who":"lynn","say":"Hi."}
@@ -331,7 +331,7 @@
 {"who":"jim","say":"Who is it?"}
 {"who":"dwight","say":"KGB."}
 {"who":"jim","say":"Alright. I just got out of the shower, I'll be one second."}
-{"who":"dwight","manner":"in accent","say":"When you are done, open the door. ... Hello in there?"}
+{"who":"dwight","manner":"in an accent","say":"When you are done, open the door. ... Hello in there?"}
 {"who":"jim","say":"Yeah, I'm late for work, so I have to brush my teeth, it's a whole routine."}
 {"who":"dwight","say":"We have more houses to visit."}
 {"who":"jim","say":"If you want to come back then, that'll be fine."}

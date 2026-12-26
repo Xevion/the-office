@@ -3,7 +3,7 @@
 {"who":"phyllis","say":"Dancing babies!"}
 {"who":"michael","say":"Dancing babies! I love it! I love it!"}
 {"scene":2}
-{"who":"michael","say":"We are making a commercial for Dunder Mifflin today. Our first ad ever.  Corporate purchased some air time in local markets to spread the word about Dunder Mifflin Infinity and they are even sending up a professional ad company to help us make it later so... it's uh, not too shabby."}
+{"who":"michael","mode":"talking-head","say":"We are making a commercial for Dunder Mifflin today. Our first ad ever. Corporate purchased some air time in local markets to spread the word about Dunder Mifflin Infinity and they are even sending up a professional ad company to help us make it later so... it's uh, not too shabby."}
 {"scene":3}
 {"who":"andy","say":["Best ad ever. ",{"act":"sings in the tune of the \"Kit Kat theme song\""}," Gimme a break, gimme a break, break me off a piece of that... I am totally blanking. What is the thing?"]}
 {"who":"jim","say":"Nobody tell him!"}
@@ -41,15 +41,15 @@
 {"who":"kevin","say":[{"act":"looking at Oscar"}," Mama Bear!"]}
 {"who":"michael","say":"Who else?"}
 {"scene":6}
-{"who":"jim","say":"I think it's great that the company's making a commercial because not very many people have heard of us. I mean, when I tell people that I work at Dunder Mifflin, they think that we sell mufflers, or muffins, or mittens, or... And frankly all of those sound better than paper, so I let it slide."}
+{"who":"jim","mode":"talking-head","say":"I think it's great that the company's making a commercial because not very many people have heard of us. I mean, when I tell people that I work at Dunder Mifflin, they think that we sell mufflers, or muffins, or mittens, or... And frankly all of those sound better than paper, so I let it slide."}
 {"scene":7}
 {"who":"jim","say":"You playing that game again?"}
 {"who":"dwight","say":"Second Life is not a game. It is a multi-user virtual environment. It doesn't have points or scores, it doesn't have winners or losers."}
 {"who":"jim","say":"Oh it has losers."}
 {"scene":8}
-{"who":"dwight","say":["I signed up for Second Life about a year ago. Back then my life was so great that I literally wanted a second one. In my Second Life I was also a paper salesman and I was also named Dwight. Absolutely everything was the same. Except I could fly. ",{"act":"shot of Dwight's avatar flying around"}]}
+{"who":"dwight","mode":"talking-head","say":["I signed up for Second Life about a year ago. Back then my life was so great that I literally wanted a second one. In my Second Life I was also a paper salesman and I was also named Dwight. Absolutely everything was the same. Except I could fly. ",{"act":"shot of Dwight's avatar flying around"}]}
 {"scene":9}
-{"who":"michael","say":[{"act":"reading off piece of paper"}," Little girl in a field holding a flower, we zoom back to find that she's in the desert and the field is an oasis. Zoom back further the desert is a sandbox in the world's largest resort hotel. Zoom back further the hotel is actually the playground for the world's largest prison.  But we zoom back further--"]}
+{"who":"michael","say":[{"act":"reading off piece of paper"}," Little girl in a field holding a flower, we zoom back to find that she's in the desert and the field is an oasis. Zoom back further the desert is a sandbox in the world's largest resort hotel. Zoom back further the hotel is actually the playground for the world's largest prison. But we zoom back further--"]}
 {"who":"ad-guy","say":"Okay I can tell that your time is valuable--"}
 {"who":"michael","say":"Actually I don't get paid by the hour anymore, but thank you, I get paid by the year, so..."}
 {"who":"ad-guy","say":"That all sounds really, really ambitious."}
@@ -64,7 +64,7 @@
 {"who":"michael","say":"The waving?"}
 {"who":"ad-guy","say":"Well, no, no. You don't have to be waving. That was just what they did. You guys can be clapping. Sitting. Standing outside, inside, whatever. This is where you really get to be creative."}
 {"scene":10}
-{"who":"andy","say":"I need some advice. I've been spending a lot of time making out with Angela lately. But we've been necking, but only necking.  Right? Not actually kissing, our mouths, just the neck on neck. It's just like rubbing slash nuzzling our necks together. It's hot, I'm not going to lie to you , but it's a little weird, but you seem like a guy with answers, so how do I fast track this to get to first base?"}
+{"who":"andy","say":"I need some advice. I've been spending a lot of time making out with Angela lately. But we've been necking, but only necking. Right? Not actually kissing, our mouths, just the neck on neck. It's just like rubbing slash nuzzling our necks together. It's hot, I'm not going to lie to you , but it's a little weird, but you seem like a guy with answers, so how do I fast track this to get to first base?"}
 {"who":"dwight","say":"We cannot talk about this... because, someone might hear us."}
 {"who":"andy","say":"We'll use code names."}
 {"who":"dwight","say":"Angela can stay the same, but we'll change Andy to Dwight."}
@@ -87,7 +87,7 @@
 {"who":"ryan","say":"But I'm good at managing people who do sales ."}
 {"who":"michael","say":"Are you? I don't think you're doing such a good job here, suppressing ideas and creativity."}
 {"scene":12}
-{"who":"michael","say":"All right, let me ask you this, tell me if you think this is creative. When I was five, I imagined that there was such a thing as a unicorn. And this is before I had even heard of one, or seen one. I just drew a picture of a horse that could fly over rainbows, and had a huge spike in its head. And I was five, five years old. Couldn't even talk yet."}
+{"who":"michael","mode":"talking-head","say":"All right, let me ask you this, tell me if you think this is creative. When I was five, I imagined that there was such a thing as a unicorn. And this is before I had even heard of one, or seen one. I just drew a picture of a horse that could fly over rainbows, and had a huge spike in its head. And I was five, five years old. Couldn't even talk yet."}
 {"scene":13}
 {"who":"michael","say":"Hey guys, um, you know what, we cannot shoot this ad today."}
 {"who":"ad-guy","say":"Okay, when should we come back?"}
@@ -96,7 +96,7 @@
 {"who":"ad-guy","say":"Okay I'm not going to argue with this guy. Let's go. Good luck dude."}
 {"who":"michael","say":"Hey thanks. Thank you."}
 {"scene":14}
-{"who":"david-wallace","manner":"on phone","say":"Michael, David Wallace.  What is this about dismissing the ad people?"}
+{"who":"david-wallace","manner":"on the phone","say":"Michael, David Wallace. What is this about dismissing the ad people?"}
 {"who":"michael","say":"Yeah, I'm glad you called. Ryan is being a little bitch again."}
 {"who":"ryan","say":"I'm on Michael."}
 {"who":"michael","say":"What's up my brotha? Listen, David, I would like to do this ad in house. I want to use only the creativity that we have right here in the office. And I will send it to you tomorrow morning, take a look at it, and if you do not think that it's ready to air, send the ad agency back down here, and we'll do it on my dime."}
@@ -110,13 +110,13 @@
 {"who":"michael","say":"Well they're wrong. You are creative. You are damn creative. Each and every one of you. You are so much more creative than all of the other dry, boring morons that you work with."}
 {"who":"jim","say":"Who are you talking to, specifically?"}
 {"scene":16}
-{"who":"kevin","say":["I kind of know what it's like to be in commercials. My nickname in high school used to be Kool-Aid Man. ",{"act":"makes squinty face"}]}
+{"who":"kevin","mode":"talking-head","say":["I kind of know what it's like to be in commercials. My nickname in high school used to be Kool-Aid Man. ",{"act":"makes squinty face"}]}
 {"scene":17}
-{"who":"oscar","say":"When I was younger I always wanted to be an actor in commercials. Then I realized I had a brain."}
+{"who":"oscar","mode":"talking-head","say":"When I was younger I always wanted to be an actor in commercials. Then I realized I had a brain."}
 {"scene":18}
-{"who":"meredith","say":"I'm excited about doing the ad, but I'm not really used to doing videos with so many people around."}
+{"who":"meredith","mode":"talking-head","say":"I'm excited about doing the ad, but I'm not really used to doing videos with so many people around."}
 {"scene":19}
-{"who":"michael","say":"We have three scenes to film, big scenes. We have a song to write. So let's get cracking. Kelly, I want you to do makeup. Oscar, I would like you to do costume design, obviously.  Phyllis, I'd like you look around town and see if we have any celebrities in our local area."}
+{"who":"michael","say":"We have three scenes to film, big scenes. We have a song to write. So let's get cracking. Kelly, I want you to do makeup. Oscar, I would like you to do costume design, obviously. Phyllis, I'd like you look around town and see if we have any celebrities in our local area."}
 {"scene":20}
 {"who":"phyllis","say":[{"act":"gasps"}," Sue Grafton is at the Steamtown Mall. She's doing a book signing right now."]}
 {"who":"michael","say":"Okay, okay, Phyllis this is what I want you to do. I want you to go down to the mall. I want you to get in line. I want you to get her to be in this commercial. This would be a huge coupe people. All right? Do not take no for an answer."}
@@ -126,7 +126,7 @@
 {"who":"andy","say":"Well then maybe we should just use Angela and say she's Sue Grafton. Would anyone notice?"}
 {"who":"angela","say":"That's not happening."}
 {"scene":21}
-{"who":"angela","say":"I find the mystery genre disgusting. I hate being titillated."}
+{"who":"angela","mode":"talking-head","say":"I find the mystery genre disgusting. I hate being titillated."}
 {"scene":22}
 {"who":"phyllis","say":"Bye everyone."}
 {"who":"michael","say":"Line it up Phyllis."}
@@ -143,7 +143,7 @@
 {"who":"michael","say":"Okay, Darryl, wow, you need to learn a lot about your own culture. I'll make you a mix."}
 {"who":"darryl","say":"Great."}
 {"scene":24}
-{"who":"andy","say":"News flash. I got some juicy updates on Operation Fallen Angel. Remind me to tell you later."}
+{"who":"andy","mode":"talking-head","say":"News flash. I got some juicy updates on Operation Fallen Angel. Remind me to tell you later."}
 {"scene":25}
 {"who":"jim","say":"Hey."}
 {"who":"pam","say":"No talk, I'm animating."}
@@ -193,7 +193,7 @@
 {"who":"jim","say":"Okay. Do you want me to stay?"}
 {"who":"pam","say":"No no, you can go home. I'm good."}
 {"scene":29}
-{"who":"jim","say":"Pam is staying late tonight to uh, achieve her dreams. So I'm pretty proud of her, unfortunately she was my ride home."}
+{"who":"jim","mode":"talking-head","say":"Pam is staying late tonight to uh, achieve her dreams. So I'm pretty proud of her, unfortunately she was my ride home."}
 {"who":"meredith","say":"You comin'?"}
 {"who":"jim","say":"I, ah..."}
 {"who":"meredith","say":"Piss or get off the pot!"}
@@ -203,7 +203,7 @@
 {"who":"pam","say":"Thank you."}
 {"who":"jim","say":"You're welcome."}
 {"scene":31}
-{"who":"pam","say":"I worked until about 2:45 AM. And then I had to decide if I wanted to spend the night with Michael editing in his office, and Dwight watching Michael edit in his office, or drive home and probably fall asleep at the wheel and die in a fiery car wreck. I passed out on my keyboard trying to decide."}
+{"who":"pam","mode":"talking-head","say":"I worked until about 2:45 AM. And then I had to decide if I wanted to spend the night with Michael editing in his office, and Dwight watching Michael edit in his office, or drive home and probably fall asleep at the wheel and die in a fiery car wreck. I passed out on my keyboard trying to decide."}
 {"scene":32}
 {"who":"andy","say":"Let me pour you some bubbly because somebody got to a whole new level last night."}
 {"who":"dwight","say":"Andy, I can't hear this right now."}
@@ -212,17 +212,17 @@
 {"who":"andy","say":"Yeah. D for Andy."}
 {"who":"dwight","say":"Oh D."}
 {"who":"andy","say":"Oh D."}
-{"who":"dwight","manner":"whispers","say":"Oh D."}
+{"who":"dwight","manner":"whispering","say":"Oh D."}
 {"who":"andy","say":"Oh D!"}
 {"who":"both","say":["Ohhhhhh D! ",{"act":"laughing"}," Ohhhh D!"]}
 {"scene":33}
 {"who":"michael","say":["I'm about to send the ad to corporate... and it is sent. They'll probably watch it right away. I know I would. Okay. ",{"act":"dials phone"}]}
-{"who":"pam","manner":"on phone","say":"Yes?"}
+{"who":"pam","manner":"on the phone","say":"Yes?"}
 {"who":"michael","say":"Pam, please clear my phone lines."}
 {"who":"pam","say":["Certainly. ",{"act":"makes beeping noises"}," Okay, clear."]}
 {"who":"michael","say":["They could call at any second now. ",{"act":"sighs"}," Oh God...I better call."]}
 {"scene":34}
-{"who":"michael","say":[{"act":"Ten days later"}," Well, it's been tough. The uh, geniuses at corporate rejected my commercial and tonight they are airing the brain dead version. So welcome one and all to the world premiere of Corporate Crapfest!"]}
+{"who":"michael","mode":"talking-head","say":[{"act":"Ten days later"}," Well, it's been tough. The uh, geniuses at corporate rejected my commercial and tonight they are airing the brain dead version. So welcome one and all to the world premiere of Corporate Crapfest!"]}
 {"scene":35}
 {"who":"everyone","say":[{"act":"watching ad"}," Oh! ",{"act":"clapping and cheering"}]}
 {"who":"bartender","say":"Hey it seemed like a big hit."}
@@ -232,7 +232,7 @@
 {"scene":37}
 {"who":"jim","say":"Hey everybody! Just want to welcome you all to the premiere of the real Dunder Mifflin commercial, the Michael Scott director's cut. Hope you like it."}
 {"scene":38}
-{"who":"michaels-ad","as":"{michaels-ad}'s Ad","say":[{"act":"Chariots of Fire theme plays"}," It all starts with an idea. But you can never tell where an idea will end up. ",{"act":"people passing a Corporate Memo around to each other"}," Because ideas spread, they change, grow. They connect us with the world. ",{"act":"Kelly catches paper airplane that says \"I love you\""}," And in a fast moving world, where good news moves at the speed of time ",{"act":"newspaper with Andy saying \"Hometown Boy Wins Race\""},", and bad news isn't always what it seems. ",{"act":"Dwight hands Phyllis paper that says \"You have a son, and it's me\""}," Because when push comes to shove we all deserve a second chance. ",{"act":"Stanley finds paper that says \"Turn your life around. Now hiring at Dunder Mifflin\""}," To score. ",{"act":"Jim throws paper in basket, Michael retrieves it; it says \"World's Most Creative Boss\""}," Dunder Mifflin. Limitless paper in a paperless world."]}
+{"who":"michael","as":"{michael}'s Ad","say":[{"act":"Chariots of Fire theme plays"}," It all starts with an idea. But you can never tell where an idea will end up. ",{"act":"people passing a Corporate Memo around to each other"}," Because ideas spread, they change, grow. They connect us with the world. ",{"act":"Kelly catches paper airplane that says \"I love you\""}," And in a fast moving world, where good news moves at the speed of time ",{"act":"newspaper with Andy saying \"Hometown Boy Wins Race\""},", and bad news isn't always what it seems. ",{"act":"Dwight hands Phyllis paper that says \"You have a son, and it's me\""}," Because when push comes to shove we all deserve a second chance. ",{"act":"Stanley finds paper that says \"Turn your life around. Now hiring at Dunder Mifflin\""}," To score. ",{"act":"Jim throws paper in basket, Michael retrieves it; it says \"World's Most Creative Boss\""}," Dunder Mifflin. Limitless paper in a paperless world."]}
 {"scene":39}
 {"who":"everyone","say":[{"act":"claps and cheer"}]}
 {"who":"jim","say":["Animation? All her by the way. ",{"act":"points at Pam"}]}
@@ -247,11 +247,20 @@
 {"who":"michael","say":"That was fun. Next round of drinks is on me, people!"}
 {"scene":41}
 {"who":"andy","manner":"singing","say":["Claude Van Damme, Hair for Men, poison gas, NutraSweet. ",{"act":"speaking"}," It's gotta rhyme with \"piece.\" Fancy Feast! ",{"act":"sings"}," Break me off a piece of that Fancy Feast! It's the cat food. Nailed it."]}
-{"scene":42}
-{"who":"michael","say":"All right! So, anybody else? No bad ideas. Everybody, let's keep 'em coming... oh, God.  Okay, Toby?"}
-{"who":"toby","say":"Well, you know how everyone fast forwards through ads these days? Well, what about an ad in slow motion. You know, if they fast forward through it, it'll just seem normal and it will catch your eye. Plus, uh, the slogan could be:"}
-{"scene":43}
-{"who":"michael","say":["This is Pam Beesly, representing our girl next door.  Pretty but nothing special.  You know, but she sort of keeps it real. What you might want to do, is if you could zoom in, like really quick zooms on her. Might be good.  ",{"act":"walking away"},"  Who else? ",{"act":"pointing"}," Oh, Creed... is the old guy over there. Don't look at him. You might want to use him to sort of get that Orville Redenbacher dynamic going."]}
+{"scene":42,"deleted":1}
+{"who":"michael","say":"All right! So, anybody else? No bad ideas. Everybody, let's keep 'em coming... oh, God. Okay, Toby?"}
+{"who":"toby","say":["Well, you know how everyone fast forwards through ads these days? Well, what about an ad in slow motion. You know, if they fast forward through it, it'll just seem normal and it will catch your eye. Plus, uh, the slogan could be: Dunder Mifflin, we adapt to the pace of your business. ",{"act":"murmurs of approval by everyone but Michael"}]}
+{"who":"michael","say":"There are no bad ideas but for an idea, that was really, really bad."}
+{"who":"toby","say":"I spent three years in advertising before I came here."}
+{"who":"michael","say":["And that is probably why most ads suck. ",{"act":"points to the ad men waiting outside the conference room"}," Oh, that's them! Those are the ad guys right there. All right, my very fortunate and creative group, go back to your desks and I will let you know when it is time to film. ",{"act":"everyone starts leaving the conference room"}," ",{"act":"loud whisper"}," Pam! Pam, come here for a second. Did you get the memo about dressing your best?"]}
+{"who":"pam","say":"Yeah."}
+{"who":"michael","say":"About dressing your best today?"}
+{"who":"pam","say":"Yeah, I distribute so I get all the memos."}
+{"who":"michael","say":"Cool. Cool, I just wanted to make sure you got it."}
+{"who":"pam","say":["Yeah, I get all the memos. ",{"act":"starts to leave"}]}
+{"who":"michael","say":"Okay, good. Good."}
+{"scene":43,"deleted":2}
+{"who":"michael","say":["This is Pam Beesly, representing our girl next door. Pretty but nothing special. You know, but she sort of keeps it real. What you might want to do, is if you could zoom in, like really quick zooms on her. Might be good. ",{"act":"walking away"}," Who else? ",{"act":"pointing"}," Oh, Creed... is the old guy over there. Don't look at him. You might want to use him to sort of get that Orville Redenbacher dynamic going."]}
 {"who":"ad-guy","say":"Sure."}
 {"who":"ad-guy","say":"Right."}
 {"who":"michael","say":["And if not we can just make him disappear. ",{"act":"walks quickly over to Jim's desk"}," This is Jim! Halpert. Jim has a very expressive face, don't you Jim? He is like our Mr. Bean."]}
@@ -261,17 +270,17 @@
 {"who":"michael","say":"No, that's skeptical. Do sad."}
 {"who":"jim","say":"Mmm..."}
 {"who":"michael","say":["That's, that's a pirate movie. ",{"act":"Jim stares at Michael"}," That's annoyed. Well, he doesn't do very well under pressure."]}
-{"who":"ad-guy","say":[{"act":"shakes head"}," Yeah... no.  ",{"act":"Jim turns to Pam with an exaggerated sad face; Pam laughs. Dwight walks towards Michael and the ad men"}]}
-{"who":"michael","say":["And anybody else, we can just hire an actor to replace.  Follow me!  Let's get this movin'. ",{"act":"Dwight goes back to his seat, embarrassed"}]}
-{"scene":44}
+{"who":"ad-guy","say":[{"act":"shakes head"}," Yeah... no. ",{"act":"Jim turns to Pam with an exaggerated sad face; Pam laughs. Dwight walks towards Michael and the ad men"}]}
+{"who":"michael","say":["And anybody else, we can just hire an actor to replace. Follow me! Let's get this movin'. ",{"act":"Dwight goes back to his seat, embarrassed"}]}
+{"scene":44,"deleted":3}
 {"who":"michael","say":"All right, let's start."}
-{"who":"jim","say":["All right!  ",{"act":"sitting down behind Michael's desk"}," I'm not sure what I'm supposed to be doing, but..."]}
-{"who":"michael","say":"You are my producer, you are a suit.  I am the creative genius.  You take care of all the boring stuff, and let my mind just run free."}
+{"who":"jim","say":["All right! ",{"act":"sitting down behind Michael's desk"}," I'm not sure what I'm supposed to be doing, but..."]}
+{"who":"michael","say":"You are my producer, you are a suit. I am the creative genius. You take care of all the boring stuff, and let my mind just run free."}
 {"who":"jim","say":"Yup."}
 {"who":"michael","say":"Now, we have eighty-five dollars, and a Sam Goody gift certificate..."}
 {"who":"jim","say":"Right."}
 {"who":"michael","say":"...and we need to be done by 9 A.M. tomorrow."}
-{"who":"jim","say":"Mmmhmm.  Why don't you start by telling me what you got."}
+{"who":"jim","say":"Mmmhmm. Why don't you start by telling me what you got."}
 {"who":"michael","say":"We start on a single blank sheet of paper."}
 {"who":"jim","say":"Love it."}
 {"who":"michael","say":"And we widen to reveal ancient Rome."}
@@ -282,25 +291,25 @@
 {"who":"jim","say":"You know what?"}
 {"who":"michael","say":["This is bull",{"act":"censored"},"!"]}
 {"who":"jim","say":"Okay, Scott, why don't you take your head out of the clouds and come back down to planet Earth so we can make a commercial."}
-{"who":"michael","say":["Ahhhh!  ",{"act":"sweeps toys off his desk"}]}
+{"who":"michael","say":["Ahhhh! ",{"act":"sweeps toys off his desk"}]}
 {"who":"jim","say":"I'm just doing my job, man."}
 {"who":"michael","say":"If you don't let me pursue my artistic vision, I am going to walk!"}
-{"who":"jim","say":["Good!  Fine!  I've got one Andy Bernard that will direct this puppy for half your fee... ",{"act":"dialing phone"}]}
-{"who":"michael","say":"No!  No!  Jim, Jim, don't, don't..."}
-{"who":"jim","say":"What?  What?"}
+{"who":"jim","say":["Good! Fine! I've got one Andy Bernard that will direct this puppy for half your fee... ",{"act":"dialing phone"}]}
+{"who":"michael","say":"No! No! Jim, Jim, don't, don't..."}
+{"who":"jim","say":"What? What?"}
 {"who":"michael","say":"No, I can do it."}
 {"who":"jim","say":"What?"}
-{"who":"michael","say":["I can do it good.  I can do it good.  Please, don't.  Please.  ",{"act":"kneels in front of desk"}," Please give me it."]}
+{"who":"michael","say":["I can do it good. I can do it good. Please, don't. Please. ",{"act":"kneels in front of desk"}," Please give me it."]}
 {"who":"jim","say":"Okay, make a commercial."}
 {"who":"michael","say":[{"act":"taps on desk and starts to leave his office"}," Do you want this open or closed?"]}
 {"who":"jim","say":["Closed. ",{"act":"Michael leaves his office, gives Jim two thumbs up, which Jim returns"}]}
-{"scene":45}
-{"who":"michael","say":"Hey, everybody, I just got off the phone with David Wallace, and he has given us the go-ahead to make the first ever Dunder Mifflin television commercial.  Huh?"}
+{"scene":45,"deleted":4}
+{"who":"michael","say":"Hey, everybody, I just got off the phone with David Wallace, and he has given us the go-ahead to make the first ever Dunder Mifflin television commercial. Huh?"}
 {"who":"everyone","say":[{"act":"applause"}]}
-{"who":"michael","say":["I can't hear you! ",{"act":"less applause"},"  Heard you a little bit less that time.  Must be..."]}
+{"who":"michael","say":["I can't hear you! ",{"act":"less applause"}," Heard you a little bit less that time. Must be..."]}
 {"who":"dwight","say":"We had already applauded."}
-{"who":"michael","say":"Okay, okay.  Who could do music?"}
+{"who":"michael","say":"Okay, okay. Who could do music?"}
 {"who":"pam","say":"How about Darryl?"}
 {"who":"michael","say":"Actually, I'm a little concerned about having a black person do the music, because that could create a positive stereotype that could then become a... celestine prophesy, and keep the next Bon Jovi from ever picking up a piano."}
-{"scene":46}
-{"who":"jim","say":"Michael is on a mission to prove that he's creative.  Which I think is odd, because Michael actually might be the most creative person I've ever known.  Every day, Michael says and thinks things that no one has ever said or thought before."}
+{"scene":46,"deleted":4}
+{"who":"jim","mode":"talking-head","say":"Michael is on a mission to prove that he's creative. Which I think is odd, because Michael actually might be the most creative person I've ever known. Every day, Michael says and thinks things that no one has ever said or thought before."}

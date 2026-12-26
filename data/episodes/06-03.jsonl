@@ -2,7 +2,7 @@
 {"who":"dwight","say":[{"act":"in Michael's office"}," Could you please sign my expense report?"]}
 {"who":"michael","say":"No way, no how. Expense reports are a day-to-day item. That is Jim's now. I am exclusively big picture, epic."}
 {"scene":2}
-{"who":"dwight","say":[{"act":"in Jim's office"},"  Sign this."]}
+{"who":"dwight","say":[{"act":"in Jim's office"}," Sign this."]}
 {"who":"jim","say":"Ah, ah, ah. Where's the \"please\"? We're not animals."}
 {"who":"dwight","say":"Sign it."}
 {"who":"jim","say":"No, not without a \"please.\""}
@@ -47,7 +47,7 @@
 {"who":"michael","say":"Mmm, sure, but could I first talk to you in my office?"}
 {"who":"stanley","say":"Can I also be a boss?"}
 {"scene":7}
-{"who":"oscar","say":"Look, it doesn't take a genius to know that any organization thrives when it has two leaders. Go ahead, name a country that doesn't have two presidents. A boat that sets sail without two captains. Where would Catholicism be without the popes?"}
+{"who":"oscar","mode":"talking-head","say":"Look, it doesn't take a genius to know that any organization thrives when it has two leaders. Go ahead, name a country that doesn't have two presidents. A boat that sets sail without two captains. Where would Catholicism be without the popes?"}
 {"scene":8}
 {"who":"jim","say":"I have noticed that we-"}
 {"who":"michael","say":"Welcome."}
@@ -82,7 +82,7 @@
 {"who":"phyllis","say":"Hey, did you guys register for wedding gifts?"}
 {"who":"pam","say":"We did, but mostly because people expect us to. We're also accepting other gifts not on the registry... However much."}
 {"scene":10}
-{"who":"pam","say":"It's awkward asking people for money, but we could really use it. Why doesn't Crate & Barrel let you register for a toaster full of cash?"}
+{"who":"pam","mode":"talking-head","say":"It's awkward asking people for money, but we could really use it. Why doesn't Crate & Barrel let you register for a toaster full of cash?"}
 {"scene":11}
 {"who":"phyllis","say":"Perfect. I hate registries."}
 {"who":"pam","say":"Oh, good."}
@@ -112,7 +112,7 @@
 {"who":"jim","say":"That's exactly what Wallace told us."}
 {"who":"michael","say":"That is not the way I heard it."}
 {"scene":13}
-{"who":"kelly","say":"I love rivalries- Michael or Jim, Paris or Nicole, Heidi or L.C. It's so much fun. But I guess if I'm really thinking about it and answEring your question honestly, I'd have to go with L.C.  Heidi's a bad friend, and her skin is terrible."}
+{"who":"kelly","mode":"talking-head","say":"I love rivalries- Michael or Jim, Paris or Nicole, Heidi or L.C. It's so much fun. But I guess if I'm really thinking about it and answEring your question honestly, I'd have to go with L.C. Heidi's a bad friend, and her skin is terrible."}
 {"scene":14}
 {"who":"michael","say":"It is one thing, me giving you the co-manager title. It is another thing, you bossing me around."}
 {"who":"jim","say":"I'm not bossing you around. I'm trying to do my job, which is sharing your job, so maybe we should just call David Wallace."}
@@ -163,7 +163,7 @@
 {"who":"jim","say":"Pro- no favoritism."}
 {"who":"michael","say":"Con- you unzip your pants, and you find that there's a calculator down there."}
 {"scene":17}
-{"who":"jim","say":["I've been studying Michael for years, and I've condensed what I've learned into this chart- ",{"act":"pulls out a pie chart"}," How Michael spends his time. As you can see, we have procrastinating and distracting others, and this tiny sliver here is critical thinking. I made it bigger, so that you could see it."]}
+{"who":"jim","mode":"talking-head","say":["I've been studying Michael for years, and I've condensed what I've learned into this chart- ",{"act":"pulls out a pie chart"}," How Michael spends his time. As you can see, we have procrastinating and distracting others, and this tiny sliver here is critical thinking. I made it bigger, so that you could see it."]}
 {"scene":18}
 {"who":"kevin","say":"Hey, Pam, I heard that you were registered, but I didn't hear where."}
 {"who":"pam","say":"I don't think we registered anywhere. We just want cash."}
@@ -175,7 +175,7 @@
 {"who":"pam","say":"Okay."}
 {"who":"kevin","say":"Wait til' Monday."}
 {"scene":19}
-{"who":"pam","say":["Is this what I've become? Materialistic? Shallow? I feel horrible. ",{"act":"looks down at the check"}," oh look! \"Mrs. Pam Halpert!\" That's the first time I've seen it in writing!"]}
+{"who":"pam","mode":"talking-head","say":["Is this what I've become? Materialistic? Shallow? I feel horrible. ",{"act":"looks down at the check"}," oh look! \"Mrs. Pam Halpert!\" That's the first time I've seen it in writing!"]}
 {"scene":20}
 {"who":"jim","say":"You know, the more I think about it, the more I think we should give it to the salesmen."}
 {"who":"michael","say":"That will not go over well."}
@@ -200,7 +200,7 @@
 {"who":"jim","say":"But maybe I'm here for a reason, because I might have some good ideas, too. I've been sitting out there, and I've been learning a lot, and maybe I can just bring something different to the table."}
 {"who":"michael","say":["Okay, Skippy, here we go. Why don't you run yourself out there and tell them? ",{"act":"laughs"}," You call it."]}
 {"who":"jim","say":[{"act":"leave the conference room to address everyone"}]}
-{"who":"michael","manner":"to the camera","say":"This had better be terrible."}
+{"who":"michael","manner":"to camera","say":"This had better be terrible."}
 {"who":"jim","say":"Could I have everyone's attention, please? I have some tough news, so I'm just gonna give it to you straight. Truth is, we only have so much money for raises this year, so the simple fact is some people will get raises, and some people won't. Now, what we've decided is, we are gonna give those raises to the sales staff."}
 {"who":"meredith","say":"Wait. Seriously?!"}
 {"who":"jim","say":"Look, you guys are smart, so I'm just leveling with you. I'm just trying to treat you like adults."}
@@ -248,17 +248,17 @@
 {"who":"michael","say":"Are you making a-"}
 {"who":"jim","say":"Nope. I'm numbering the paper."}
 {"scene":22}
-{"who":"oscar","say":[{"act":"everyone talking to the camera"}," Just-"]}
-{"who":"kevin","say":"Yeah, I don't understand how they can even consider giving money to some people and not the rest of us."}
-{"who":"angela","say":"It's not like we're not gonna see the checks. We're in accounting!"}
-{"who":"meredith","say":"I am so pissed at this company!"}
-{"who":"dwight","say":[{"act":"out the side of his mouth"}," And Jim!"]}
-{"who":"meredith","say":"Yeah. Who said that?"}
-{"who":"dwight","say":"I think it was Creed."}
-{"who":"creed","say":"Yep."}
+{"who":"oscar","mode":"talking-head","say":[{"act":"everyone talking to the camera"}," Just-"]}
+{"who":"kevin","mode":"talking-head","say":"Yeah, I don't understand how they can even consider giving money to some people and not the rest of us."}
+{"who":"angela","mode":"talking-head","say":"It's not like we're not gonna see the checks. We're in accounting!"}
+{"who":"meredith","mode":"talking-head","say":"I am so pissed at this company!"}
+{"who":"dwight","mode":"talking-head","say":[{"act":"out the side of his mouth"}," And Jim!"]}
+{"who":"meredith","mode":"talking-head","say":"Yeah. Who said that?"}
+{"who":"dwight","mode":"talking-head","say":"I think it was Creed."}
+{"who":"creed","mode":"talking-head","say":"Yep."}
 {"scene":23}
-{"who":"jim","manner":"to camera","say":"It's going really well, actually."}
-{"who":"jim","say":[{"act":"to camera, holds up a bean"}," Each Boston Baked Bean represents half a percent raise. We each got 24 beans, so the idea is, you place the bean on the picture ",{"act":"walking around the table"}," of who you think deserv- who's that? ",{"act":"picture that Michael drew of toby, looks like a monster"}]}
+{"who":"jim","mode":"talking-head","manner":"to camera","say":"It's going really well, actually."}
+{"who":"jim","mode":"talking-head","say":[{"act":"to camera, holds up a bean"}," Each Boston Baked Bean represents half a percent raise. We each got 24 beans, so the idea is, you place the bean on the picture ",{"act":"walking around the table"}," of who you think deserv- who's that? ",{"act":"picture that Michael drew of toby, looks like a monster"}]}
 {"who":"michael","say":"Toby."}
 {"who":"jim","say":"He's not a part of this. You know that."}
 {"who":"michael","say":"Just wanted to draw a picture of him."}
@@ -270,9 +270,9 @@
 {"who":"michael","say":"I need more time."}
 {"who":"erin","say":["Wallace sent an e-mail about a meeting next week. He wants you both to respond. ",{"act":"Michael and Jim leave, Dwight sneaks in"}]}
 {"scene":24}
-{"who":"dwight","say":"People are starting to notice how terrible Jim is. It's great. Eventually, they'll rise up and revolt. My only hope is that they do it sooner rather than later. If the people here were our founding fathers, the Revolutionary War would have been delayed ten years, because Stanley Washington was napping, and Phyllis Hancock was still signing the declaration, and Kevin Jefferson was distracted by a butterfly."}
+{"who":"dwight","mode":"talking-head","say":"People are starting to notice how terrible Jim is. It's great. Eventually, they'll rise up and revolt. My only hope is that they do it sooner rather than later. If the people here were our founding fathers, the Revolutionary War would have been delayed ten years, because Stanley Washington was napping, and Phyllis Hancock was still signing the declaration, and Kevin Jefferson was distracted by a butterfly."}
 {"scene":25}
-{"who":"dwight","say":["Come on in. ",{"act":"everyone looking around at all the pictures and beans on the table"},"   That's right. Come in, feast your eyes. They determine our worth by putting beans upon our faces."]}
+{"who":"dwight","say":["Come on in. ",{"act":"everyone looking around at all the pictures and beans on the table"}," That's right. Come in, feast your eyes. They determine our worth by putting beans upon our faces."]}
 {"who":"oscar","say":"What the hell?!"}
 {"who":"dwight","say":"Things were not this bad when just Michael was manager."}
 {"who":"michael","say":"Hey, what are you guys doing in here?"}

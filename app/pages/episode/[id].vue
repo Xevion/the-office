@@ -30,6 +30,25 @@ const breadcrumbs = computed(() => {
   ];
 });
 
+const airDate = computed(() => {
+  const date = episode.value?.airDate;
+  if (!date) return null;
+  // A bare date parses as UTC midnight, so it must be formatted in UTC too.
+  return new Date(date).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+});
+
+const listFormat = new Intl.ListFormat('en-US');
+const credits = computed(() => {
+  const current = episode.value;
+  if (!current) return [];
+  return [
+    { label: 'Directed by', names: current.directedBy },
+    { label: 'Written by', names: current.writtenBy },
+  ].flatMap(({ label, names }) =>
+    names.length > 0 ? [{ label, text: listFormat.format(names) }] : [],
+  );
+});
+
 const hasCharacters = computed(() => Object.keys(episode.value?.characters ?? {}).length > 0);
 
 /** Width the speaker column needs for most lines, ignoring outlier multi-speaker annotations. */
@@ -38,7 +57,8 @@ const speakerWidth = computed(() => {
   if (!current) return null;
   const lengths: number[] = [];
   for (const scene of current.scenes) {
-    for (const quote of scene.quotes) {
+    for (const quote of scene.entries) {
+      if ('direction' in quote) continue;
       const name = quote.isAnnotated
         ? quote.speaker.replace(/{([^}]+)}/g, (_, slug: string) => quote.characters[slug] ?? slug)
         : quote.speaker;
@@ -74,9 +94,17 @@ usePageMeta({
         <div class="min-w-0">
           <p class="eyebrow">
             Season {{ episode.seasonNumber }} &middot; Episode {{ episode.episodeNumber }}
+            <template v-if="airDate">&middot; {{ airDate }}</template>
           </p>
           <h1 class="page-title mt-1">{{ episode.title }}</h1>
           <p v-if="episode.description" class="prose-read mt-3">{{ episode.description }}</p>
+          <dl v-if="credits.length" class="text-ink-muted mt-3 text-sm">
+            <div v-for="credit in credits" :key="credit.label">
+              <dt class="text-ink-faint inline">{{ credit.label }}</dt>
+              {{ ' ' }}
+              <dd class="inline">{{ credit.text }}</dd>
+            </div>
+          </dl>
           <CharacterBadges v-if="hasCharacters" :characters="episode.characters" class="mt-4" />
         </div>
       </header>

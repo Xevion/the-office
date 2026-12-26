@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"none","say":[{"act":"Andy, Angela, Phyllis, Ryan, Kelly, and Oscar are gathered around Oscar's computer lauging at a video of Cookie Monster"}]}
+{"act":"Andy, Angela, Phyllis, Ryan, Kelly, and Oscar are gathered around Oscar's computer lauging at a video of Cookie Monster"}
 {"who":"cookie-monster","say":[{"act":"Kevin's voice"}," Oscar, Toby said he left my Girl Scout cookies on my chair. Have you seen them? Wait I'm sitting on them. ",{"act":"all laugh"}]}
 {"who":"andy","say":"This is awesome!"}
 {"who":"oscar","say":"Thank you. It didn't even take that long."}
@@ -22,7 +22,7 @@
 {"who":"kevin","say":"Angela, this is inappropriate."}
 {"who":"angela","say":"This is my favorite day."}
 {"scene":2}
-{"who":"andy","say":["It's Secretary's Day. And it is Erin's and my three-week anniversary. So perfect storm for a romantic gesture. ",{"act":"Andy unfurling a giant \"Happy Secretary's Day\" banner by reception, placing a teddy bear on Erin's chair"},". Want to make sure the whole office remembers it's Secretary's Day. I sent an e-mail blast, a text blast, a good, old-fashioned talk blast. I sent a snail mail blast a week ago.  And a Stern reminder via fax at 7:00 this morning, so people better step up and appreciate the crap out of Erin."]}
+{"who":"andy","mode":"talking-head","say":["It's Secretary's Day. And it is Erin's and my three-week anniversary. So perfect storm for a romantic gesture. ",{"act":"Andy unfurling a giant \"Happy Secretary's Day\" banner by reception, placing a teddy bear on Erin's chair"},". Want to make sure the whole office remembers it's Secretary's Day. I sent an e-mail blast, a text blast, a good, old-fashioned talk blast. I sent a snail mail blast a week ago. And a Stern reminder via fax at 7:00 this morning, so people better step up and appreciate the crap out of Erin."]}
 {"scene":3}
 {"who":"meredith","say":"Here you go."}
 {"who":"erin","say":"Oh, thank you."}
@@ -30,12 +30,12 @@
 {"who":"dwight","say":[{"act":"hands Erin a basket of beets"}]}
 {"who":"erin","say":"Thank you."}
 {"scene":4}
-{"who":"andy","say":"If it wasn't for secretaries, I wouldn't have a stepmom."}
+{"who":"andy","mode":"talking-head","say":"If it wasn't for secretaries, I wouldn't have a stepmom."}
 {"scene":5}
 {"who":"erin","say":[{"act":"as Halperts arrive"}," Welcome back!"]}
 {"who":"pam","say":"Hey, thanks."}
 {"scene":6}
-{"who":"pam","say":"It's my first day back after maternity leave. And I miss Cece, of course. But we need the money. What was maternity leave like? Oh, how do I explain it?... It rocked. It rocked my ass off."}
+{"who":"pam","mode":"talking-head","say":"It's my first day back after maternity leave. And I miss Cece, of course. But we need the money. What was maternity leave like? Oh, how do I explain it?... It rocked. It rocked my ass off."}
 {"scene":7}
 {"who":"pam","say":[{"act":"at her desk, grabs her plant and sees it dried up, looks at Jim"}," Oh. You couldn't have watered it?"]}
 {"who":"jim","say":"I literally did not know that existed until this moment."}
@@ -69,12 +69,12 @@
 {"scene":10}
 {"who":"meredith","say":[{"act":"sitting at kitchen table with Darryl"}," Have a cookie, Kev."]}
 {"who":"kevin","say":"Yeah, haha. Tray of cookies. I'm not falling for that."}
-{"who":"darryl","say":"I brought those in. It's my birthday.  That's some stone-cold narcissism right there."}
+{"who":"darryl","say":"I brought those in. It's my birthday. That's some stone-cold narcissism right there."}
 {"who":"kevin","say":["Man, Darryl, I'm sorry. ",{"act":"pats Darryl's back"}," Happy Birthday."]}
 {"who":"darryl","say":["Thank you. ",{"act":"Kevin grabs cookie and starts eating it"}]}
 {"who":"darryl","say":[{"act":"as Cookie Monster"}," Yum, Yum, Yum, Yum, Yum, Yum."]}
 {"scene":11}
-{"who":"kevin","say":"They're making fun of Cookie Monster. I get that. But in a strange way, it feels like they're making fun of me."}
+{"who":"kevin","mode":"talking-head","say":"They're making fun of Cookie Monster. I get that. But in a strange way, it feels like they're making fun of me."}
 {"scene":12}
 {"who":"kevin","say":[{"act":"again on laptop as Cookie Monster as he shows Gabe the video"}," Oscar, did you eat some of my M&M's? The level..."]}
 {"who":"gabe","say":"This is violent and offensive."}
@@ -84,7 +84,7 @@
 {"who":"gabe","say":"You have some food on your face."}
 {"who":"kevin","say":[{"act":"on computer as Cookie Monster"}," Do my hands feel sweaty to you? ",{"act":"Kevin grabs a tissue and wipes his mouth"}]}
 {"scene":13}
-{"who":"gabe","say":"The beginning here has been a little bit of a fiasco. Either they don't respect me or they respect me too much. And some of them still think that I'm the I.T. guy. This Cookie Monster thing is an opportunity to show people that I'm an authority figure."}
+{"who":"gabe","mode":"talking-head","say":"The beginning here has been a little bit of a fiasco. Either they don't respect me or they respect me too much. And some of them still think that I'm the I.T. guy. This Cookie Monster thing is an opportunity to show people that I'm an authority figure."}
 {"scene":14}
 {"who":"gabe","say":"Hello, everyone. If I might have a moment of your time. It's come to my attention that people have been watching and laughing at a hurtful parody video. It is now forbidden to talk, joke about, or e-mail this around."}
 {"who":"kevin","say":"Yeah."}
@@ -102,7 +102,7 @@
 {"who":"michael","say":"An age or month?"}
 {"who":"erin","say":"Yeah, like a favorite month. Like I like April when I was seven."}
 {"scene":17}
-{"who":"michael","say":"I've been trying. I've been trying to keep it going. Erin is just weird."}
+{"who":"michael","mode":"talking-head","say":"I've been trying. I've been trying to keep it going. Erin is just weird."}
 {"scene":18}
 {"who":"erin","say":"How many pillows do you sleep on at night?"}
 {"who":"michael","say":"So how are things going with Andy?"}
@@ -111,7 +111,7 @@
 {"who":"erin","say":"Yeah I love that."}
 {"who":"michael","say":"Other than the fact that he dated Angela, I don't think he is a snappy dresser."}
 {"who":"erin","say":"What?"}
-{"who":"michael","say":"I don't think he is the best dresser.  Reminds me of Easter."}
+{"who":"michael","say":"I don't think he is the best dresser. Reminds me of Easter."}
 {"who":"erin","say":"Sorry. About Angela? Did you say he dated Angela?"}
 {"who":"michael","say":"Mm-hmm. You didn't know that? Oh."}
 {"who":"hayworths-waiter","say":"Here we go. Hot plate."}
@@ -196,7 +196,7 @@
 {"who":"dwight","say":"Yeah pretty much."}
 {"who":"erin","say":["Who are you?! I don't know you! ",{"act":"pushes someone away to leave"}]}
 {"scene":23}
-{"who":"gabe","say":"I should probably get involved in this, but I think my energy is better spent on the Cookie Monster issue."}
+{"who":"gabe","mode":"talking-head","say":"I should probably get involved in this, but I think my energy is better spent on the Cookie Monster issue."}
 {"scene":24}
 {"who":"kevin","say":"Erin, you know, if I had been engaged to anyone before you, I would've told you."}
 {"who":"erin","say":"Thanks."}
@@ -215,7 +215,7 @@
 {"who":"andy","say":"I was going to tell her, just on my own time."}
 {"who":"michael","say":"You know what, I resent the implication that I would keep that secret. Everyone here knows that I can't and won't keep a secret."}
 {"scene":26}
-{"who":"andy","say":"Who cares? I mean it's not like I killed someone. Big deal right? This can blow over in two seconds. She never asked me. So, if you think about it... I probably should have told her I guess. Everybody does stupid things."}
+{"who":"andy","mode":"talking-head","say":"Who cares? I mean it's not like I killed someone. Big deal right? This can blow over in two seconds. She never asked me. So, if you think about it... I probably should have told her I guess. Everybody does stupid things."}
 {"scene":27}
 {"who":"angela","say":"Psst. Hey. Erin."}
 {"who":"erin","say":"You want to talk to me, come to my desk."}
@@ -234,7 +234,7 @@
 {"who":"erin","say":"I hope you find what you're looking for."}
 {"who":"pam","say":["Thank you. ",{"act":"kisses Jim on the cheek"}]}
 {"scene":29}
-{"who":"gabe","manner":"talking on the phone","say":"So I can reprimand them but I can't suspend them. Oh I can't do either. Uh huh. Fair enough."}
+{"who":"gabe","manner":"on the phone","say":"So I can reprimand them but I can't suspend them. Oh I can't do either. Uh huh. Fair enough."}
 {"scene":30}
 {"who":"pam","say":[{"act":"answers phone"}," Hey Toby."]}
 {"who":"toby","say":"I called Tallahassee. He can ask you not to come in, but he can't dock your pay. That's not legal."}
@@ -285,13 +285,13 @@
 {"who":"erin","say":"Oh, I like his butt."}
 {"who":"michael","say":"You said butt."}
 {"who":"erin","say":"You tricked me!"}
-{"who":"michael","say":"Ahh! You said it! You know who you would love? Oh, this guy in my neighborhood, Tom Dizemore. This is him:"}
+{"who":"michael","say":"Ahh! You said it! You know who you would love? Oh, this guy in my neighborhood, Tom Dizemore. This is him: \"Hey! Hey Scott!\""}
 {"scene":34}
-{"who":"andy","say":"Sometimes telling someone something is hard. Well, at least someone made her happy on Secretary's Day."}
+{"who":"andy","mode":"talking-head","say":"Sometimes telling someone something is hard. Well, at least someone made her happy on Secretary's Day."}
 {"scene":35}
 {"who":"oscar","as":"{oscar}'s voice from the computer","say":"Hey Kevin it's Oscar. I'm looking at the sheet you sent me. And I can't seem to find the column for shipping cost."}
 {"scene":36}
-{"who":"kevin","say":"I made the most brilliant retaliation video. It's awesome."}
+{"who":"kevin","mode":"talking-head","say":"I made the most brilliant retaliation video. It's awesome."}
 {"scene":37}
 {"who":"phyllis","say":"I don't get it."}
 {"who":"jim","say":"Yeah, I mean, the Count has a very distinct voice."}

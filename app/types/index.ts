@@ -40,6 +40,8 @@ export interface SeasonDetail {
 }
 
 interface QuoteDetails {
+  /** Set when the line is spoken to the documentary crew, away from the scene. */
+  mode?: 'talking-head';
   /** How the whole line is delivered, e.g. "whispering" or "on the phone". */
   manner?: string;
   /** Addressee names, present only when the scene leaves them unclear. */
@@ -63,16 +65,27 @@ export interface AnnotatedQuote extends QuoteDetails {
 
 export type Quote = SpokenQuote | AnnotatedQuote;
 
+/** Something that happens in a scene without anyone in particular speaking. */
+export interface Direction {
+  direction: string;
+}
+
 export interface Scene {
   /** 1-based position in the episode. */
   number: number;
   /** deleted_scene index when this scene is a cut/superfan scene, else absent. */
   deleted?: number;
+  /** Cut from the first broadcast and shown only in the rerun. */
+  rerun?: true;
   loc?: string;
-  quotes: Quote[];
+  entries: (Quote | Direction)[];
 }
 
 export type Episode = SeasonEpisode & {
+  /** ISO date of the first broadcast. */
+  airDate: string | null;
+  directedBy: string[];
+  writtenBy: string[];
   characters: CharacterAppearances;
   scenes: Scene[];
 };

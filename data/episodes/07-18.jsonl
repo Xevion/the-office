@@ -3,7 +3,7 @@
 {"who":"oscar","say":"No. Everybody assumes I am. I always get them as gifts."}
 {"who":"pam","say":"Oh."}
 {"scene":2}
-{"who":"pam","say":"Dunder Mifflin is having our first own garage sale. Like many Americans, we realized we had a lot of things that we really didn't need. And 10 cents of every dollar is going into the party fund so we can throw parties for ourselves."}
+{"who":"pam","mode":"talking-head","say":"Dunder Mifflin is having our first own garage sale. Like many Americans, we realized we had a lot of things that we really didn't need. And 10 cents of every dollar is going into the party fund so we can throw parties for ourselves."}
 {"scene":3}
 {"who":"dwight","say":"People! Look alive. It's showtime. Doors open in 3...2...1."}
 {"who":"jim","say":"Oh, yikes."}
@@ -23,7 +23,7 @@
 {"who":"meredith","say":"Sure."}
 {"who":"dwight","say":"Not so fast."}
 {"scene":5}
-{"who":"dwight","say":"Schrute's are farmers by hobby, and traders by trade. Through the art of the swap, I will walk out of this garage sale with the finest item here."}
+{"who":"dwight","mode":"talking-head","say":"Schrute's are farmers by hobby, and traders by trade. Through the art of the swap, I will walk out of this garage sale with the finest item here."}
 {"scene":6}
 {"who":"dwight","say":"I will trade you for the used candle."}
 {"who":"meredith","say":"Forget you."}
@@ -52,7 +52,7 @@
 {"who":"lady","say":"How much for the slip and slide?"}
 {"who":"michael","say":"Get lost."}
 {"scene":8}
-{"who":"michael","manner":"on phone","say":"Yes, hello Mr. Flax this is Michael Scott, your daughter's boss. I am calling because I am going to have to fire your daughter Holly because she is such a terrible employee. I'm just kidding. I'm kidding. I'm actually calling because I'm in love with her. I love your daughter, and I have for some time. And I would like to discuss my intentions with you... which are to ask her to marry me. And I was just hoping you would give me your approval. And this isn't a joke. So call me back, when you get this. And I look forward to speaking. Thank you."}
+{"who":"michael","manner":"on the phone","say":"Yes, hello Mr. Flax this is Michael Scott, your daughter's boss. I am calling because I am going to have to fire your daughter Holly because she is such a terrible employee. I'm just kidding. I'm kidding. I'm actually calling because I'm in love with her. I love your daughter, and I have for some time. And I would like to discuss my intentions with you... which are to ask her to marry me. And I was just hoping you would give me your approval. And this isn't a joke. So call me back, when you get this. And I look forward to speaking. Thank you."}
 {"scene":9}
 {"who":"kelly","say":"Are you serious? A half used candle? Get out of here Dwight. You're blocking my table with your giant body."}
 {"who":"dwight","say":"Oh, cause there's a huge line of people waiting in line who want your spinster chotskies."}
@@ -84,29 +84,29 @@
 {"who":"dwight","say":"Nice try. No. Correction. Terrible try."}
 {"scene":12}
 {"who":"holly","say":"Michael called Dad?"}
-{"who":"holly","as":"{holly}'s Mom","say":"Your friend Michael, yes. What's going on?"}
+{"who":"hollys-mom","say":"Your friend Michael, yes. What's going on?"}
 {"who":"holly","say":"Um, I think I know. But I'll sound stupid if I'm wrong but is Dad there?"}
-{"who":"holly","as":"{holly}'s Dad","say":"Holly?"}
+{"who":"hollys-dad","say":"Holly?"}
 {"who":"holly","say":"Hi Dad."}
-{"who":"holly","as":"{holly}'s Dad","say":"There was a program on TV about India."}
+{"who":"hollys-dad","say":"There was a program on TV about India."}
 {"who":"holly","say":"Um, ok. Did you connect with Michael?"}
-{"who":"holly","as":"{holly}'s Dad","say":"Wanna watch it?"}
+{"who":"hollys-dad","say":"Wanna watch it?"}
 {"who":"holly","say":"I... I'm not there Dad, I'm in Pennsylvania."}
-{"who":"holly","as":"{holly}'s Dad","say":"What are you doing there?"}
+{"who":"hollys-dad","say":"What are you doing there?"}
 {"who":"holly","say":"I live here. Um, can I talk to you about Michael?"}
-{"who":"holly","as":"{holly}'s Dad","say":"I'll, I'll put your mother on."}
+{"who":"hollys-dad","say":"I'll, I'll put your mother on."}
 {"who":"holly","say":"No. No... no Dad."}
-{"who":"holly","as":"{holly}'s Mom","say":"Holly?"}
+{"who":"hollys-mom","say":"Holly?"}
 {"who":"holly","say":"Mom, Dad can't seem to focus on a subject."}
-{"who":"holly","as":"{holly}'s Mom","say":"Don't you worry about him, he's got me."}
+{"who":"hollys-mom","say":"Don't you worry about him, he's got me."}
 {"who":"holly","say":"Well who do you have?"}
-{"who":"holly","as":"{holly}'s Mom","say":"I have your father. He's right here I'll put him on."}
+{"who":"hollys-mom","say":"I have your father. He's right here I'll put him on."}
 {"who":"holly","say":"No. Mom?"}
 {"scene":13}
 {"who":"pam","say":"Oh, which one is decaf?"}
 {"who":"pam","say":[{"act":"looks out window"}," Michael! Michael!"]}
 {"who":"michael","say":"Hi."}
-{"who":"pam","say":"Hi..  I was just coming out to see what you were doing and to maybe stop you."}
+{"who":"pam","say":"Hi.. I was just coming out to see what you were doing and to maybe stop you."}
 {"who":"michael","say":"Oh, you know what, you have a siphon? I think I'm gonna run out of gas."}
 {"who":"pam","say":"Why do you need more gas?"}
 {"who":"michael","say":"Well, I'm writing a message."}
@@ -128,7 +128,7 @@
 {"scene":14}
 {"who":"ryan","say":"Free sample?"}
 {"scene":15}
-{"who":"ryan","say":"My mom makes the best pesto in the world. And I always tell her 'Mom you should sell this, you'd make a fortune' and she always says 'No it's just for family.' Well finally I was like f*** it, I'll sell it so I'm like 'Mom, I need you to make a ton of pesto for a pesto party for all my friends' and she's like 'uh, ok' ... pesto party? Really? Anyway... she makes like a hundred bottles worth. It's so good. And Phyllis... just had that mom look I wanted."}
+{"who":"ryan","mode":"talking-head","say":"My mom makes the best pesto in the world. And I always tell her 'Mom you should sell this, you'd make a fortune' and she always says 'No it's just for family.' Well finally I was like f*** it, I'll sell it so I'm like 'Mom, I need you to make a ton of pesto for a pesto party for all my friends' and she's like 'uh, ok' ... pesto party? Really? Anyway... she makes like a hundred bottles worth. It's so good. And Phyllis... just had that mom look I wanted."}
 {"scene":16}
 {"who":"dwight","say":"You got this kosher certified?"}
 {"who":"ryan","say":"No I meant like uh, it's cool, its kosher, it's all good."}
@@ -136,7 +136,7 @@
 {"who":"ryan","say":"Thank you. Whatcha got there?"}
 {"who":"dwight","say":"Oh, its just Stanley's old photo album. I'm thinking about throwing it in the garbage. I mean, why would I want some random black mans old photo album on my bookshelf. I'm not James Franco."}
 {"scene":17}
-{"who":"dwight","say":"things are going very well. I traded a thumb tack for Meredith's junk for Kelly's crap for Phyllis' garbage for Oscars trash for Stanley's garbage for Ryan's junk for Creed's garbage for a very cute squid that Erin happened to have."}
+{"who":"dwight","mode":"talking-head","say":"things are going very well. I traded a thumb tack for Meredith's junk for Kelly's crap for Phyllis' garbage for Oscars trash for Stanley's garbage for Ryan's junk for Creed's garbage for a very cute squid that Erin happened to have."}
 {"scene":18}
 {"who":"dwight","say":"Jim, put those away."}
 {"who":"jim","say":[{"act":"pulls away beans"}," I'm really sorry. Pam must have put those out."]}
@@ -183,7 +183,7 @@
 {"scene":22}
 {"who":"oscar","say":["What... Ryan, where did you get this picture? ",{"act":"a picture of Oscar on Ryans bottles of salsa"}]}
 {"scene":23}
-{"who":"ryan","say":"My mom also makes the best salsa."}
+{"who":"ryan","mode":"talking-head","say":"My mom also makes the best salsa."}
 {"scene":24}
 {"who":"holly","say":"This is your moms old stuff?"}
 {"who":"phyllis","say":"Yeah mostly."}
@@ -263,7 +263,7 @@
 {"who":"dwight","say":["Probably. ",{"act":"walks away with beans"}]}
 {"who":"jim","say":"Leave the telescope."}
 {"scene":32}
-{"who":"dwight","say":"I started with a thumb tack and traded my way to a telescope. But in a way the most valuable thing here wasn't the telescope at all. No, it was this... packet of beans.  So I traded the telescope for it. And I can just go buy another telescope."}
+{"who":"dwight","mode":"talking-head","say":"I started with a thumb tack and traded my way to a telescope. But in a way the most valuable thing here wasn't the telescope at all. No, it was this... packet of beans. So I traded the telescope for it. And I can just go buy another telescope."}
 {"scene":33}
 {"who":"michael","say":"Hey, how'd we do?"}
 {"who":"holly","say":"13 dollars."}

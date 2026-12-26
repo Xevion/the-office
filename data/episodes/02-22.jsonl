@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"michael","say":"Tonight the Scranton Business Park is having Casino Night and we are converting our warehouse into a full-blown gambling hall. And I know it's illegal in Pennsylvania, but it's for charity. And I consider myself a great philanderer. It's just... It's nice to know at the end of the day, I can look in the mirror and say, \"Michael, because of you, some little kid in the Congo has a belly full of rice this evening.\" Makes you feel good."}
+{"who":"michael","mode":"talking-head","say":"Tonight the Scranton Business Park is having Casino Night and we are converting our warehouse into a full-blown gambling hall. And I know it's illegal in Pennsylvania, but it's for charity. And I consider myself a great philanderer. It's just... It's nice to know at the end of the day, I can look in the mirror and say, \"Michael, because of you, some little kid in the Congo has a belly full of rice this evening.\" Makes you feel good."}
 {"scene":2}
 {"who":"jim","say":"Excuse me. How long is the wait for a table for two?"}
 {"who":"dwight","say":"I would never, ever serve you. Not in a million, billion years."}
@@ -23,7 +23,7 @@
 {"who":"dwight","say":"Oh, my God."}
 {"scene":4}
 {"who":"michael","say":"I try not to think of it as lagging behind. It's more of a David-and-Goliath thing."}
-{"who":"jan","manner":"on phone","say":"Yeah, but... Well, the fact of the matter is that your branch is currently number four of the five branches that I oversee."}
+{"who":"jan","manner":"on the phone","say":"Yeah, but... Well, the fact of the matter is that your branch is currently number four of the five branches that I oversee."}
 {"who":"michael","say":"Top 80 percent!"}
 {"who":"jan","say":"Michael?"}
 {"who":"michael","say":"Yeah?"}
@@ -39,7 +39,7 @@
 {"who":"michael","say":"You know, it'd be fun. I can hear it in your voice. You need a break."}
 {"who":"jan","say":"Goodbye, Michael."}
 {"scene":5}
-{"who":"michael","say":"Jan and I understand each other. The romance thing is sort of on hold for the time being, but we've remained good friends. Good friends with privileges. Not now, some day."}
+{"who":"michael","mode":"talking-head","say":"Jan and I understand each other. The romance thing is sort of on hold for the time being, but we've remained good friends. Good friends with privileges. Not now, some day."}
 {"scene":6}
 {"who":"michael","say":"Okay, everybody. Tonight's event is to benefit the Boy Scouts of America."}
 {"who":"oscar","say":"Again? We do that every year."}
@@ -54,13 +54,13 @@
 {"who":"michael","say":"Well, then, they need our money more than ever."}
 {"who":"angela","say":"You have to pick an approved, non-profit organization."}
 {"scene":7}
-{"who":"creed","say":"There's a great soup kitchen in downtown Scranton. Delicious pea soup on Thursdays. I'll probably give the money to them."}
+{"who":"creed","mode":"talking-head","say":"There's a great soup kitchen in downtown Scranton. Delicious pea soup on Thursdays. I'll probably give the money to them."}
 {"scene":8}
-{"who":"kevin","say":"Something with animals. Or people."}
+{"who":"kevin","mode":"talking-head","say":"Something with animals. Or people."}
 {"scene":9}
-{"who":"kelly","say":"Kobe Bryant has a foundation, and he is so hot. And he gave his wife the biggest diamond ring. I know he didn't do it. ...Maybe he did it."}
+{"who":"kelly","mode":"talking-head","say":"Kobe Bryant has a foundation, and he is so hot. And he gave his wife the biggest diamond ring. I know he didn't do it. ...Maybe he did it."}
 {"scene":10}
-{"who":"angela","say":"We are giving money that has been gambled. Why don't we just deal drugs or prostitute ourselves,  and donate that money to charity?"}
+{"who":"angela","mode":"talking-head","say":"We are giving money that has been gambled. Why don't we just deal drugs or prostitute ourselves, and donate that money to charity?"}
 {"scene":11}
 {"who":"michael","say":"Oh, and another fun thing. We, at the end of the night, are going to give the check to an actual group of Boy Scouts. Right, Toby? We're gonna..."}
 {"who":"toby","say":"Actually, I didn't think it was appropriate to invite children since it's... You know, there's gambling and alcohol, and it's in our dangerous warehouse and it's a school night... And, you know, Hooters is catering. You know, is that enough? Should I keep going?"}
@@ -79,7 +79,7 @@
 {"who":"jim","say":"Guys, the Afghanistananies."}
 {"who":"michael","say":"Okay, you know what? No. No. AIDS is not funny. Believe me, I have tried."}
 {"scene":12}
-{"who":"michael","say":["There are certain topics that are off-limits to comedians, JFK, AIDS, the Holocaust. The Lincoln Assassination just recently became funny. \"I need to see this play like I need a hole in the head.\" ",{"act":"laughs"}," And I hope to someday live in a world where a person could tell a hilarious AIDS joke. It's one of my dreams."]}
+{"who":"michael","mode":"talking-head","say":["There are certain topics that are off-limits to comedians, JFK, AIDS, the Holocaust. The Lincoln Assassination just recently became funny. \"I need to see this play like I need a hole in the head.\" ",{"act":"laughs"}," And I hope to someday live in a world where a person could tell a hilarious AIDS joke. It's one of my dreams."]}
 {"scene":13}
 {"who":"jim","say":"What are you doing?"}
 {"who":"pam","say":"Oh, nothing."}
@@ -91,9 +91,9 @@
 {"who":"pam","say":"There's a KISS cover band in here."}
 {"who":"jim","say":"Let's do it."}
 {"scene":14}
-{"who":"pam","say":"I'm pretty happy these days. I'm getting married soon and I'm getting along with everybody at work."}
+{"who":"pam","mode":"talking-head","say":"I'm pretty happy these days. I'm getting married soon and I'm getting along with everybody at work."}
 {"scene":15}
-{"who":"jim","say":"Why did I talk to Jan about transferring? Well, you know... I have no future here."}
+{"who":"jim","mode":"talking-head","say":"Why did I talk to Jan about transferring? Well, you know... I have no future here."}
 {"scene":16}
 {"who":"michael","say":"I have already put down the deposit. Do you understand how a deposit works?"}
 {"who":"darryl","say":"Mike, I am not having fire-eaters in a paper warehouse."}
@@ -112,11 +112,11 @@
 {"who":"michael","say":"Dinkin' flicka."}
 {"who":"darryl","say":[{"act":"sighs"}," Dinkin' flicka."]}
 {"scene":17}
-{"who":"darryl","say":"I taught Mike some, uh, phrases to help with his interracial conversations. You know, stuff like, \"Fleece it out.\" \"Going mach five.\" \"Dinkin' flicka.\" You know, things us Negroes say."}
+{"who":"darryl","mode":"talking-head","say":"I taught Mike some, uh, phrases to help with his interracial conversations. You know, stuff like, \"Fleece it out.\" \"Going mach five.\" \"Dinkin' flicka.\" You know, things us Negroes say."}
 {"scene":18}
 {"who":"michael","say":["Give me some. ",{"act":"Michael and Darryl perform simultaneous hand gesture"}]}
 {"scene":19}
-{"who":"darryl","say":"Oh, yeah, I taught him a handshake, too."}
+{"who":"darryl","mode":"talking-head","say":"Oh, yeah, I taught him a handshake, too."}
 {"scene":20}
 {"who":"jim","say":[{"act":"Jim ejects a videotape from the VCR and puts in a new one"}," Wow. I don't know how you're gonna decide. They are all extremely good."]}
 {"who":"pam","say":"I think I should hire them all. Do like Lollapalooza."}
@@ -128,9 +128,9 @@
 {"who":"pam","say":"Oh, wait. That's Kevin. On the drums."}
 {"who":"jim","say":"What?"}
 {"who":"pam","say":"On the drums! On the drums!"}
-{"who":"jim","say":"Oh, my God, that's Kevin! Great song, Kev. Oh,  my God, he's the drummer and the singer."}
+{"who":"jim","say":"Oh, my God, that's Kevin! Great song, Kev. Oh, my God, he's the drummer and the singer."}
 {"scene":21}
-{"who":"kevin","say":"We really don't do a lot of weddings. We actually don't play in public very often. We are all really hoping that Pam's wedding works out. This could be a turning point for the band."}
+{"who":"kevin","mode":"talking-head","say":"We really don't do a lot of weddings. We actually don't play in public very often. We are all really hoping that Pam's wedding works out. This could be a turning point for the band."}
 {"scene":22}
 {"who":"jim","say":"Wow. Oh!"}
 {"who":"pam","say":"Oh, my..."}
@@ -140,7 +140,7 @@
 {"who":"pam","say":"No, come back! No, no, no!"}
 {"who":"jim","say":"Kev!"}
 {"scene":23}
-{"who":"pam","say":"Jim is great. Being with him just takes away all the stress of planning my wedding."}
+{"who":"pam","mode":"talking-head","say":"Jim is great. Being with him just takes away all the stress of planning my wedding."}
 {"scene":24}
 {"who":"michael","say":[{"act":"phone rings"}," Yes"]}
 {"who":"pam","say":[{"act":"phone rings"}," Michael, Carol Stills for you."]}
@@ -151,22 +151,22 @@
 {"who":"michael","say":"Oh, yeah, put her through. Hey Carol, how goes the real estate biz? Is it real good?"}
 {"who":"pam","say":"It's still me."}
 {"scene":25}
-{"who":"pam","say":"Sometimes I don't put Michael through until he's already said something. I look at it as a practice run for him. He usually does better on the second attempt."}
+{"who":"pam","mode":"talking-head","say":"Sometimes I don't put Michael through until he's already said something. I look at it as a practice run for him. He usually does better on the second attempt."}
 {"scene":26}
 {"who":"pam","say":"Carol, you're on with Michael."}
-{"who":"carrol","manner":"on phone","say":"Hello, Michael?"}
+{"who":"carol","manner":"on the phone","say":"Hello, Michael?"}
 {"who":"michael","say":"Hi, Carol. How you doing?"}
-{"who":"carrol","say":"I'm great. I just needed one last signature for your mortgage insurance."}
+{"who":"carol","say":"I'm great. I just needed one last signature for your mortgage insurance."}
 {"who":"michael","say":"Oh, hey, no problemo. Incidentally, I love the place."}
-{"who":"carrol","say":"Oh, great."}
+{"who":"carol","say":"Oh, great."}
 {"who":"michael","say":"Great. It has a little bit of a weird smell. It's okay. At Christmas, the tree helped."}
-{"who":"carrol","say":"Oh, good, I'm glad. Can I drop it over later?"}
+{"who":"carol","say":"Oh, good, I'm glad. Can I drop it over later?"}
 {"who":"michael","say":"Actually, I'm sort of hosting this charity thing in our warehouse, Casino Night."}
-{"who":"carrol","say":"Oh, great."}
+{"who":"carol","say":"Oh, great."}
 {"who":"michael","say":"Yeah, it'll be good. You know what? Why don't you come by? Bring the papers, I'll sign them and then you can stay and have a drink."}
-{"who":"carrol","say":"To the casino thing?"}
+{"who":"carol","say":"To the casino thing?"}
 {"who":"michael","say":["Yeah. It'll be fun. What do you...",{"act":"phone rings"}," What do you..."]}
-{"who":"carrol","say":"What?"}
+{"who":"carol","say":"What?"}
 {"who":"michael","say":"Oh, I'm sorry. Could you hold on? Yes?"}
 {"who":"pam","say":"Michael, Jan's on line two."}
 {"who":"michael","say":["Okay, put her through. ",{"act":"Deep voice"}," Jan Levinson, I presume?"]}
@@ -183,58 +183,58 @@
 {"who":"michael","say":"Okay, sounds great."}
 {"who":"jan","say":"Bye-bye."}
 {"who":"michael","say":"Bye Hello, Carol? Hi, sorry about that. I just..."}
-{"who":"carrol","say":"No problemo."}
+{"who":"carol","say":"No problemo."}
 {"who":"michael","say":"Right."}
-{"who":"carrol","say":"To answer your question..."}
+{"who":"carol","say":"To answer your question..."}
 {"who":"michael","say":"Yeah?"}
-{"who":"carrol","say":"Yes."}
+{"who":"carol","say":"Yes."}
 {"who":"michael","say":"What?"}
-{"who":"carrol","say":"I'd love to go."}
+{"who":"carol","say":"I'd love to go."}
 {"who":"michael","say":"Okay."}
-{"who":"carrol","say":"I have to get a sitter, but that shouldn't be a problem."}
+{"who":"carol","say":"I have to get a sitter, but that shouldn't be a problem."}
 {"who":"michael","say":"Problem. Good."}
-{"who":"carrol","say":"And I'll bring the papers, too."}
+{"who":"carol","say":"And I'll bring the papers, too."}
 {"who":"michael","say":"Good, All right. Sounds great."}
-{"who":"carrol","say":"I'll see you tonight."}
+{"who":"carol","say":"I'll see you tonight."}
 {"who":"michael","say":"Bye."}
-{"who":"carrol","say":"Bye."}
+{"who":"carol","say":"Bye."}
 {"who":"michael","say":"Two queens on Casino Night. I am going to drop a deuce on everybody."}
 {"scene":27}
 {"who":"pam","say":[{"act":"People playing casino games as the actual Casino Night begins"}," Oh, my God!"]}
 {"who":"roy","say":"Yeah! That's great."}
 {"who":"michael","say":"Hey, hey."}
-{"who":"carrol","say":"Hi."}
+{"who":"carol","say":"Hi."}
 {"who":"michael","say":"Hey, Carol."}
-{"who":"carrol","say":"Hi."}
+{"who":"carol","say":"Hi."}
 {"who":"michael","say":"You look great."}
-{"who":"carrol","say":"Thanks. Thank you for inviting me. It looks so great in here."}
+{"who":"carol","say":"Thanks. Thank you for inviting me. It looks so great in here."}
 {"who":"michael","say":["Oh, well... Kiss. ",{"act":"Michael kisses her on the cheek, pauses and then kisses her on the other cheek"}," That's how we do it in the paper biz. It's European and... Yes? Ah, Dwight ",{"act":"Kisses cheeks"}]}
 {"who":"dwight","say":"Code name Re/Max is here. No sign of Lan Jevinson."}
 {"scene":28}
-{"who":"dwight","say":"I'm Michael's wingman. I've got his back. Two dates. He's got two dates tonight. My job is to keep Jan away from Carol and vice versa. Michael said, \"We must deceive them, so as not to hurt them, and in that way, we honor them.\""}
+{"who":"dwight","mode":"talking-head","say":"I'm Michael's wingman. I've got his back. Two dates. He's got two dates tonight. My job is to keep Jan away from Carol and vice versa. Michael said, \"We must deceive them, so as not to hurt them, and in that way, we honor them.\""}
 {"scene":29}
 {"who":"michael","say":"Can I get you a drink? The food is from Hooters."}
-{"who":"carrol","say":"Drink would be good."}
+{"who":"carol","say":"Drink would be good."}
 {"who":"michael","say":"Okay."}
 {"scene":30}
-{"who":"creed","say":"Oh, I steal things all the time. It's just something I do. I stopped caring a long time ago. You should see how many supplies I've taken from this place. Honestly, I love stealing things."}
+{"who":"creed","mode":"talking-head","say":"Oh, I steal things all the time. It's just something I do. I stopped caring a long time ago. You should see how many supplies I've taken from this place. Honestly, I love stealing things."}
 {"scene":31}
-{"who":"billy-merchant","as":"{billy-merchant}'s Girlfriend","say":"I'm gonna get a drink. Do you need anything?"}
-{"who":"billy","say":"No, I'm fine. Thank's sweetheart."}
-{"who":"billy-merchant","as":"{billy-merchant}'s Girlfriend","say":"Okay."}
+{"who":"billys-girlfriend","say":"I'm gonna get a drink. Do you need anything?"}
+{"who":"billy-merchant","say":"No, I'm fine. Thank's sweetheart."}
+{"who":"billys-girlfriend","say":"Okay."}
 {"who":"michael","say":"Billy, your nurse is hot."}
-{"who":"billy","say":"That's my girlfriend."}
+{"who":"billy-merchant","say":"That's my girlfriend."}
 {"who":"michael","say":"Your nurse became your girlfriend? Sweet."}
-{"who":"billy","say":"She was never my nurse. I met her at Chili's. She was my waitress."}
+{"who":"billy-merchant","say":"She was never my nurse. I met her at Chili's. She was my waitress."}
 {"who":"michael","say":"Chili's is great."}
 {"scene":32}
 {"who":"michael","say":"Welkommen, Bienvenue, and welcome to Monte Carlo! Dwight. I am no longer your boss. Lady Fortune is your boss."}
-{"who":"stanley","manner":"Under his breath","say":"Will Lady Fortune give me a raise?"}
-{"who":"michael","say":"Shut it, shut it, shut it. Will Lady Fortune be your mistress? Only time will tell, my friends. Leave all your preconceived notions about casinos at the door. Old friends, new lovers, and the disabled!  Welcome all! Great, okay. Shuffle up and deal. Let's get it started! Black-Eyed Crows."}
+{"who":"stanley","manner":"under their breath","say":"Will Lady Fortune give me a raise?"}
+{"who":"michael","say":"Shut it, shut it, shut it. Will Lady Fortune be your mistress? Only time will tell, my friends. Leave all your preconceived notions about casinos at the door. Old friends, new lovers, and the disabled! Welcome all! Great, okay. Shuffle up and deal. Let's get it started! Black-Eyed Crows."}
 {"who":"dealer","say":"Okay, the game is No-Limit Texas Hold'em. Good luck, everybody. That's at least four red chips to you, sir."}
 {"who":"michael","say":["All-in. ",{"act":"Other players fold their hands"}]}
 {"scene":33}
-{"who":"michael","say":"Bluffing is a key part of poker, which is too bad, because I'm not very good at bluffing. Did you believe me?"}
+{"who":"michael","mode":"talking-head","say":"Bluffing is a key part of poker, which is too bad, because I'm not very good at bluffing. Did you believe me?"}
 {"scene":34}
 {"who":"toby","say":"I'll call."}
 {"who":"michael","say":"What are... That's insane."}
@@ -246,27 +246,27 @@
 {"who":"michael","say":["You really screwed that up. ",{"act":"Michael leaves"}]}
 {"who":"meredith","say":"Wow."}
 {"scene":35}
-{"who":"toby","say":"I don't really play cards, but I'm not gonna lie to you. It felt really good to take money from Michael. Gonna chase that feeling."}
+{"who":"toby","mode":"talking-head","say":"I don't really play cards, but I'm not gonna lie to you. It felt really good to take money from Michael. Gonna chase that feeling."}
 {"scene":36}
-{"who":"dwight","say":"I expect to do very well tonight. I have an acute ability to read people. Jim, for instance, has a huge tell. When he gets a good hand, he coughs."}
+{"who":"dwight","mode":"talking-head","say":"I expect to do very well tonight. I have an acute ability to read people. Jim, for instance, has a huge tell. When he gets a good hand, he coughs."}
 {"scene":37}
 {"who":"jim","say":[{"act":"coughs"}," I will raise. ",{"act":"Dwight sighs and folds his cards"}," Thanks."]}
 {"scene":38}
-{"who":"jim","say":"It's the weirdest thing. Every time I cough, he folds."}
+{"who":"jim","mode":"talking-head","say":"It's the weirdest thing. Every time I cough, he folds."}
 {"scene":39}
-{"who":"carrol","say":"Wow, bad luck."}
+{"who":"carol","say":"Wow, bad luck."}
 {"who":"michael","say":["Yeah, whatever. Hey, you know what? If luck weren't involved, I would always be winning. ",{"act":"Sees Jan"}," Oh, my God. Oh, my God."]}
 {"who":"jan","say":"Michael?"}
 {"who":"michael","say":"Jan."}
 {"who":"jan","say":"Hi."}
 {"who":"michael","say":"Look, okay, I think we're all adults here, and it has always been my understanding that we have an open relationship."}
 {"who":"jan","say":"What are you... Just... Wait, what're you talking about?"}
-{"who":"carrol","say":"What does that mean?"}
+{"who":"carol","say":"What does that mean?"}
 {"who":"michael","say":"After you said you weren't coming, I invited Carol to come and I don't think that I did anything wrong."}
 {"who":"jan","say":"No. No, you didn't. Hi, I'm Jan. I'm Michael's boss."}
-{"who":"carrol","say":"Hi, hi."}
+{"who":"carol","say":"Hi, hi."}
 {"who":"jan","say":"Does anyone want a drink?"}
-{"who":"carrol","say":"No, I'm good."}
+{"who":"carol","say":"No, I'm good."}
 {"who":"jan","say":["Okay. ",{"act":"Carol stares at Michael"}]}
 {"who":"michael","say":"Um..."}
 {"who":"dwight","say":"Hey, hey."}
@@ -276,7 +276,7 @@
 {"who":"dwight","say":"Give me the dice."}
 {"who":"kevin","say":"Come on, Dwight."}
 {"who":"dwight","say":"Let's go."}
-{"who":"billy","say":"It's all on you, baby. Let's go."}
+{"who":"billy-merchant","say":"It's all on you, baby. Let's go."}
 {"who":"angela","say":"Good evening, Dwight. What is this?"}
 {"who":"dwight","say":"Evening, Angela. This is craps. I need to roll an eight. If I do, everyone wins."}
 {"who":"kevin","say":"Yes."}
@@ -302,11 +302,11 @@
 {"who":"jim","say":"Thank you very much. It was fun."}
 {"scene":42}
 {"who":"jan","say":"Cosmopolitan, please."}
-{"who":"carrol","say":"Can I get a red wine? So, two hours? That's a long drive."}
+{"who":"carol","say":"Can I get a red wine? So, two hours? That's a long drive."}
 {"who":"jan","say":"Well, it's part of the job, you know? Keep an eye on things. So... Why not? So, how long have you and Michael been..."}
-{"who":"carrol","say":"Oh, well, actually, I guess this would be our first date. I guess."}
+{"who":"carol","say":"Oh, well, actually, I guess this would be our first date. I guess."}
 {"who":"jan","say":"Casino Night in the warehouse. Good sport."}
-{"who":"carrol","say":"Well, I'm having a nice time."}
+{"who":"carol","say":"Well, I'm having a nice time."}
 {"who":"jan","say":"Oh, me too. Me too."}
 {"scene":43}
 {"who":"ryan","say":"One beer and one Seven and Seven with eight maraschino cherries, sugar on the rim, blended if you can."}
@@ -316,7 +316,7 @@
 {"who":"dealer","say":"The point is four. Shooter, roll it. Four!"}
 {"who":"dwight","say":"Come on, shooter!"}
 {"who":"michael","say":["Four! ",{"act":"Holds dice in front of Carol"}," Blow. Blow for luck! Yeah! Also, you. Not playing favorites. ",{"act":"Holds dice in front of Jan"}," All right, here we go!"]}
-{"who":"carrol","say":"All right."}
+{"who":"carol","say":"All right."}
 {"who":"michael","say":"Yeah!"}
 {"who":"dealer","say":"Five."}
 {"who":"michael","say":"So close. So close."}
@@ -328,7 +328,7 @@
 {"who":"jan","say":"I didn't... I don't know..."}
 {"who":"dwight","say":"Holiday Inn? The Hyatt in Wilkes-Barre? You staying with Michael?"}
 {"scene":45}
-{"who":"kevin","say":"I won the 2002 $2,500 No-Limit Deuce-to-Seven-Draw Tournament at the World Series of Poker in Vegas. So, yeah... I'm pretty good at poker."}
+{"who":"kevin","mode":"talking-head","say":"I won the 2002 $2,500 No-Limit Deuce-to-Seven-Draw Tournament at the World Series of Poker in Vegas. So, yeah... I'm pretty good at poker."}
 {"scene":46}
 {"who":"kevin","say":"All-in."}
 {"who":"phyllis","say":"Okay, let's do it."}
@@ -340,7 +340,7 @@
 {"who":"oscar","say":"No, that's a flush."}
 {"who":"dwight","say":"Oh, man!"}
 {"who":"phyllis","say":"Oh, I have a flush!"}
-{"who":"bob","say":"Yes!"}
+{"who":"bob-vance","say":"Yes!"}
 {"who":"phyllis","say":"Look, I won! Look I have all the clovers! You wanna play again?"}
 {"scene":47}
 {"who":"kevin","say":"I suck."}
@@ -370,7 +370,7 @@
 {"who":"jim","say":"No."}
 {"who":"jan","say":"Well, you should."}
 {"scene":50}
-{"who":"bob","say":"Excuse me. Big moment. The evening's chip leader and winner of this beautiful mini-refrigerator courtesy of Vance Refrigeration, Creed Bratton, Dunder Mifflin!"}
+{"who":"bob-vance","say":"Excuse me. Big moment. The evening's chip leader and winner of this beautiful mini-refrigerator courtesy of Vance Refrigeration, Creed Bratton, Dunder Mifflin!"}
 {"who":"creed","say":"Thanks. I never owned a refrigerator."}
 {"scene":51}
 {"who":"roy","say":"Sorry, babe. I am just beat."}
@@ -408,18 +408,18 @@
 {"who":"jan","say":"And thanks for inviting me. You were right, I needed it. So, thanks."}
 {"who":"michael","say":"Okay. Thanks for coming."}
 {"who":"jan","say":"Nice to meet you."}
-{"who":"carrol","say":"You, too."}
+{"who":"carol","say":"You, too."}
 {"who":"jan","say":"And you guys have a good time together."}
 {"who":"michael","say":"Okay. Talk to you Monday."}
 {"who":"jan","say":"Yeah."}
-{"who":"carrol","say":"Goodbye."}
+{"who":"carol","say":"Goodbye."}
 {"who":"michael","say":"Good night. She's a good boss."}
-{"who":"carrol","say":"She seems really nice."}
+{"who":"carol","say":"She seems really nice."}
 {"who":"michael","say":"Oh, she's great."}
 {"scene":53}
-{"who":"michael","say":"Love triangle. Drama. All worked out in the end, though. The hero got the girl. Who saw that coming? I did. And Jan was really happy for me. So actually the hero got two girls. He got the girl that he works with and he got the girl that he buys real estate from. So, I've got my New York girl and my local flavor. Life is good."}
+{"who":"michael","mode":"talking-head","say":"Love triangle. Drama. All worked out in the end, though. The hero got the girl. Who saw that coming? I did. And Jan was really happy for me. So actually the hero got two girls. He got the girl that he works with and he got the girl that he buys real estate from. So, I've got my New York girl and my local flavor. Life is good."}
 {"scene":54}
-{"who":"pam","manner":"On phone","say":["About 10 minutes ago. No, I didn't know what to say.  Yes, I know.  Um, I don't know, mom, he's my best friend.  Yeah, he's great.  Yeah, I think I am. ",{"act":"Jim enters"}," I have to go. I will. Listen, Jim... ",{"act":"They kiss"}]}
+{"who":"pam","manner":"on the phone","say":["About 10 minutes ago. No, I didn't know what to say. Yes, I know. Um, I don't know, mom, he's my best friend. Yeah, he's great. Yeah, I think I am. ",{"act":"Jim enters"}," I have to go. I will. Listen, Jim... ",{"act":"They kiss"}]}
 {"scene":55,"deleted":1}
 {"who":"michael","say":"Everybody, in the conference room now, please. Thank you. Time is money."}
 {"who":"dwight","say":"Do you need anything?"}
@@ -431,9 +431,9 @@
 {"who":"michael","say":"I want somebody to give me the name of one of our biggest competitors."}
 {"who":"dwight","say":"Office Depot!"}
 {"who":"michael","say":["Good. Yes, that will work. All right. Now I need a plural noun. ",{"act":"All groaning"}]}
-{"scene":56}
-{"who":"pam","say":"Apparently Michael has come up with a Dunder Mifflin Mad Lib, and he's making us play it with him. We are so happy. No. I'd like to choose a different adjective."}
-{"scene":57}
+{"scene":56,"deleted":1}
+{"who":"pam","mode":"talking-head","say":"Apparently Michael has come up with a Dunder Mifflin Mad Lib, and he's making us play it with him. We are so happy. No. I'd like to choose a different adjective."}
+{"scene":57,"deleted":1}
 {"who":"michael","say":"How about a location?"}
 {"who":"dwight","say":"The planet Caprica."}
 {"who":"michael","say":"Where the hell is that?"}
@@ -450,11 +450,11 @@
 {"who":"dwight","say":"Yeah, get them, Creed!"}
 {"who":"michael","say":"\"One of them was named Michael Scott, and he was an...\" Oh, damn it. Okay. Okay, okay, we're... Okay, we're starting over."}
 {"scene":58,"deleted":2}
-{"who":"dwight","say":"My charity is the Farm Defense Fund. It's one of the best organizations that fights infestation of the beet armyworm."}
+{"who":"dwight","mode":"talking-head","say":"My charity is the Farm Defense Fund. It's one of the best organizations that fights infestation of the beet armyworm."}
 {"scene":59,"deleted":3}
-{"who":"jim","say":"My charity is the Lackawanna County Volunteer Sheriff's Department, because Dwight's a Volunteer Sheriff. So I thought this was a perfect opportunity to support/mock him."}
+{"who":"jim","mode":"talking-head","say":"My charity is the Lackawanna County Volunteer Sheriff's Department, because Dwight's a Volunteer Sheriff. So I thought this was a perfect opportunity to support/mock him."}
 {"scene":60,"deleted":4}
-{"who":"dwight","say":"I don't believe that Jim moved that coat rack. But if he did, he has an obligation to use his gift wisely. With great power comes great responsibility. They could do a cross-section of his brain to find out more. But I don't think it's true, though."}
+{"who":"dwight","mode":"talking-head","say":"I don't believe that Jim moved that coat rack. But if he did, he has an obligation to use his gift wisely. With great power comes great responsibility. They could do a cross-section of his brain to find out more. But I don't think it's true, though."}
 {"scene":61,"deleted":5}
 {"who":"michael","say":"Look, if anything goes missing, we will reimburse."}
 {"who":"darryl","say":"Yeah. Can Dunder Mifflin afford that?"}
@@ -464,12 +464,12 @@
 {"who":"darryl","say":"Mike, we're not shipping as much as we did last year."}
 {"who":"michael","say":"Hey. Okay. You know what? Don't even think. I command you to just go down and have fun tonight. All right? Don't think about it."}
 {"scene":62,"deleted":5}
-{"who":"michael","say":"Our numbers are down, yes, but we have a heck of a crew here in Scranton. Hardworking, motivated, dynamic. Every single last one of them. They follow my lead. I sort of set the tone. And it doesn't hurt that my ex works for corporate. Jan loves this branch, and I think that's really more than half the battle."}
+{"who":"michael","mode":"talking-head","say":"Our numbers are down, yes, but we have a heck of a crew here in Scranton. Hardworking, motivated, dynamic. Every single last one of them. They follow my lead. I sort of set the tone. And it doesn't hurt that my ex works for corporate. Jan loves this branch, and I think that's really more than half the battle."}
 {"scene":63,"deleted":6}
-{"who":"pam","say":"It is extremely stressful, planning a wedding by yourself. It's like a job. I mean, it's fun, but it kind of becomes like work. I've already planned it all out in my head. But it's just in my head."}
+{"who":"pam","mode":"talking-head","say":"It is extremely stressful, planning a wedding by yourself. It's like a job. I mean, it's fun, but it kind of becomes like work. I've already planned it all out in my head. But it's just in my head."}
 {"scene":64,"deleted":7}
-{"who":"meredith","as":"{meredith}'s Vet","say":"Hey. Meredith, right?"}
+{"who":"merediths-vet","say":"Hey. Meredith, right?"}
 {"who":"meredith","say":"Oh, God. Oh, no. I have this problem all the time. I never remember people I've had sex with."}
-{"who":"meredith","as":"{meredith}'s Vet","say":"I'm your vet."}
+{"who":"merediths-vet","say":"I'm your vet."}
 {"who":"meredith","say":"Oh, right."}
-{"who":"meredith","as":"{meredith}'s Vet","say":"And we had sex in the parking lot."}
+{"who":"merediths-vet","say":"And we had sex in the parking lot."}

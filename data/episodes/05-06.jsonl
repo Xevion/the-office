@@ -4,7 +4,7 @@
 {"who":"michael","say":"Ow! God!"}
 {"who":"dwight","say":"Oh, nothing can hurt you now. You're a man in love!"}
 {"scene":2}
-{"who":"darryl","say":"I was there. That dude is not engaged. I'm not a big believer in therapy, but I'll go into my own pocket to cover his co-pay."}
+{"who":"darryl","mode":"talking-head","say":"I was there. That dude is not engaged. I'm not a big believer in therapy, but I'll go into my own pocket to cover his co-pay."}
 {"scene":3}
 {"who":"andy","say":"Big idea: double wedding. Me, Angela, you, Holly."}
 {"who":"michael","say":"No, we would never do that. And if we did, it would be with Jim and Pam."}
@@ -37,15 +37,15 @@
 {"who":"kelly","say":["Yeah, uh, this is all of them: Jim, Dwight, Phyllis, Stanley, Andy and -- oh. Oh, it's the receipt to my bridesmaid dress. What's that doing there? ",{"act":"hands stack of papers to Michael"}]}
 {"who":"michael","say":["I'll take care of that for you. ",{"act":"crumples receipt and throws it in trash"}," Thanks."]}
 {"scene":5}
-{"who":"michael","say":"Kelly Kapoor is our dusky, exotic customer service rep. And once a year, she will contact our clients and find out how happy they are with our salespeople. Sort of a Kapoor's List. \"Schindler's List\" parody. ... That's not appropriate, no."}
+{"who":"michael","mode":"talking-head","say":"Kelly Kapoor is our dusky, exotic customer service rep. And once a year, she will contact our clients and find out how happy they are with our salespeople. Sort of a Kapoor's List. \"Schindler's List\" parody. ... That's not appropriate, no."}
 {"scene":6}
-{"who":"jim","say":"Those reports affect our bonuses, which is kind of great for me, because you wouldn't know it from looking at her, but Pam's a gold-digger."}
-{"who":"pam","say":[{"act":"on Bluetooth speaker"}," Hey, New York ain't free. Get back to work."]}
-{"who":"jim","say":"Aww."}
+{"who":"jim","mode":"talking-head","say":"Those reports affect our bonuses, which is kind of great for me, because you wouldn't know it from looking at her, but Pam's a gold-digger."}
+{"who":"pam","mode":"talking-head","say":[{"act":"on Bluetooth speaker"}," Hey, New York ain't free. Get back to work."]}
+{"who":"jim","mode":"talking-head","say":"Aww."}
 {"scene":7}
-{"who":"pam","say":"It's the world's tiniest Bluetooth. I found it in a Japanese gadget store in the village. I got one for Jim, too. Jim, say something."}
-{"who":"jim","manner":"on Bluetooth","say":"Testing, testing. Hello, everybody."}
-{"who":"pam","say":"We wanted to stay on the phone all day, but the company has a policy against eight-hour personal calls. So we're not telling anyone."}
+{"who":"pam","mode":"talking-head","say":"It's the world's tiniest Bluetooth. I found it in a Japanese gadget store in the village. I got one for Jim, too. Jim, say something."}
+{"who":"jim","mode":"talking-head","manner":"on Bluetooth","say":"Testing, testing. Hello, everybody."}
+{"who":"pam","mode":"talking-head","say":"We wanted to stay on the phone all day, but the company has a policy against eight-hour personal calls. So we're not telling anyone."}
 {"who":"alex","say":"Uh, Pam. What do you want on your coffee?"}
 {"who":["jim","pam"],"as":"{jim} and {pam}","say":"Sprinkle of cinnamon."}
 {"who":"pam","say":"I should go."}
@@ -111,13 +111,13 @@
 {"who":"dwight","say":"What do you think I am saying to you?!"}
 {"who":"jim","say":"I'm not talking to you."}
 {"scene":11}
-{"who":"dwight","say":"I've caught Jim talking to himself several times today. What a loser. Get a friend, loser."}
+{"who":"dwight","mode":"talking-head","say":"I've caught Jim talking to himself several times today. What a loser. Get a friend, loser."}
 {"scene":12}
-{"who":"andy","manner":"on phone","say":"Yeah, I'm looking at it right now. It's really gorgeous. You guys do great work."}
+{"who":"andy","manner":"on the phone","say":"Yeah, I'm looking at it right now. It's really gorgeous. You guys do great work."}
 {"scene":13}
-{"who":"andy","say":["I found the best tentist on the east coast. He personally tented Giuliani's first and third weddings. And I got him. ",{"act":"shakes fist"}," I got him!"]}
+{"who":"andy","mode":"talking-head","say":["I found the best tentist on the east coast. He personally tented Giuliani's first and third weddings. And I got him. ",{"act":"shakes fist"}," I got him!"]}
 {"scene":14}
-{"who":"andy","manner":"on phone","say":"Would you be able to do the same design, but with walls of gray? And a top that's gray too? Fabulous."}
+{"who":"andy","manner":"on the phone","say":"Would you be able to do the same design, but with walls of gray? And a top that's gray too? Fabulous."}
 {"scene":15}
 {"who":"michael","say":"Oh, come on."}
 {"who":"jim","say":"What?"}
@@ -138,9 +138,9 @@
 {"who":"jim","say":"Michael, I'm just trying to --"}
 {"who":"michael","say":"And there's our smudgeness."}
 {"scene":18}
-{"who":"jim","say":["I need a decent bonus, because I'm actually in the process of buying my parents' house so that they can retire. And if history tells us anything, it's that you can't go wrong buying a house you can't afford. Pam doesn't know about the house, so it's... a fun surprise. ",{"act":"taps Bluetooth earpiece"}," Pam, sorry about that. I lost you for a second. So, as it turns out, I may not have done so hot on my customer reviews this year."]}
-{"who":"pam","say":"Maybe it's because you spent the whole year flirting with the receptionist."}
-{"who":"jim","say":"A little bit. ... Worth it."}
+{"who":"jim","mode":"talking-head","say":["I need a decent bonus, because I'm actually in the process of buying my parents' house so that they can retire. And if history tells us anything, it's that you can't go wrong buying a house you can't afford. Pam doesn't know about the house, so it's... a fun surprise. ",{"act":"taps Bluetooth earpiece"}," Pam, sorry about that. I lost you for a second. So, as it turns out, I may not have done so hot on my customer reviews this year."]}
+{"who":"pam","mode":"talking-head","say":"Maybe it's because you spent the whole year flirting with the receptionist."}
+{"who":"jim","mode":"talking-head","say":"A little bit. ... Worth it."}
 {"scene":19}
 {"who":"michael","say":"Here's what's going to happen. I am going to have to fix you, manage you two on a more personal scale, a more micro form of management. Jim, what is that called?"}
 {"who":"jim","say":"Microgement."}
@@ -151,7 +151,7 @@
 {"who":"jim","say":"Wow, that's great, because I need paper."}
 {"who":"dwight","say":"Excellent, then you are in luck, because we are having a limited-time offer only on everything."}
 {"who":"jim","say":"Wow, this is my lucky day."}
-{"who":"michael","manner":"whispers","say":"Ask him his name."}
+{"who":"michael","manner":"whispering","say":"Ask him his name."}
 {"who":"dwight","say":"What is your name, sir?"}
 {"who":"jim","say":"I am Bill Buttlicker."}
 {"who":"dwight","say":"Really, that's your real name?"}
@@ -246,9 +246,9 @@
 {"scene":24}
 {"who":"andy","say":[{"act":"at computer, spins chair around and makes triumphant gesture"}," Yes!"]}
 {"scene":25}
-{"who":"andy","say":"I found it. I found the perfect place. A local bed-and-breakfast on a 60-acre beet farm. And even better, I have an in with the owner. Oh, yeah. We work together. It's Dwight Schrute. As in Schrute Farms."}
+{"who":"andy","mode":"talking-head","say":"I found it. I found the perfect place. A local bed-and-breakfast on a 60-acre beet farm. And even better, I have an in with the owner. Oh, yeah. We work together. It's Dwight Schrute. As in Schrute Farms."}
 {"scene":26}
-{"who":"customer","manner":"on phone","say":"So I'd like to redouble my order, if  you could put me down for, um --"}
+{"who":"customer","manner":"on the phone","say":"So I'd like to redouble my order, if you could put me down for, um --"}
 {"who":"dwight","say":"Wait, shut up."}
 {"who":"customer","say":"I'm sorry?"}
 {"who":"dwight","say":"Shh. Do you hear that?"}
@@ -267,7 +267,16 @@
 {"who":"dwight","say":"What are you up to, girl? Huh? Phyllis put you up to this? Stanley? Are they paying you?"}
 {"who":"kelly","say":"Are you accusing me of something?"}
 {"who":"dwight","say":"Of course I am. I know you're the mastermind, but you're too stupid to do it by yourself."}
-{"who":"jim","say":[{"act":"behind Dwight"},":"]}
+{"who":"jim","say":[{"act":"behind Dwight"},": OK."]}
+{"who":"dwight","say":[{"act":"surprised"}," Ah!"]}
+{"who":"jim","say":"Easy."}
+{"who":"dwight","say":"OK."}
+{"who":"jim","say":"Let's just - Let's head back to the desk."}
+{"who":"kelly","say":"You just can't come into my nook and call me stupid. And maybe if you were a little bit more nice and polite, then people wouldn't give you such bad customer reviews."}
+{"who":"dwight","say":"The reason that I got bad customer reviews is because I didn't! There is a massive conspiracy going on here, and I know you're involved."}
+{"who":"kelly","say":"Dwight, get out of my nook!"}
+{"who":"pam","say":[{"act":"in New York"}," That's what she said! That's what she said! That's what she said!"]}
+{"who":"jim","say":"Good one."}
 {"scene":28}
 {"who":"jim","say":[{"act":"enters breakroom"}," Hey. Sorry about Dwight, by the way."]}
 {"who":"kelly","say":"Yeah, he's weird."}
@@ -306,7 +315,22 @@
 {"who":"dwight","say":["No. ",{"act":"holds Sheriff's Department mug protectively"}]}
 {"who":"jim","say":"Is that it?"}
 {"who":"dwight","say":["No. Why? No. ",{"act":"puts it in desk drawer and slams it shut"}]}
-{"who":"jim","say":"OK, I'm gonna assume that was it. Here's the thing:"}
+{"who":"jim","say":"OK, I'm gonna assume that was it. Here's the thing: I think you're right. I think it was Kelly. I think she's mad at us for not coming to her party."}
+{"who":"dwight","say":"Oh, man, I knew it. Who are her co-conspirators?"}
+{"who":"jim","say":"Probably just Kelly."}
+{"who":"dwight","say":"Obviously. I knew it."}
+{"who":"jim","say":"That's what I'm saying."}
+{"who":"dwight","say":"Yeah. What?"}
+{"who":"jim","say":"You were right."}
+{"who":"dwight","say":"I was - I was right."}
+{"who":"jim","say":"You were right."}
+{"who":"dwight","say":"I was right."}
+{"who":"jim","say":"You knew it."}
+{"who":"dwight","say":"I knew it."}
+{"who":"jim","say":"You knew it the whole time, buddy."}
+{"who":"dwight","say":["I knew it the whole time, buddy! ",{"act":"shoves Jim"}]}
+{"who":"jim","say":"Wow."}
+{"who":"dwight","say":"Yeah! Woo-hoo!"}
 {"scene":32}
 {"who":"pam","say":[{"act":"in New York"}," Right Dwight is loud."]}
 {"scene":33}
@@ -326,7 +350,7 @@
 {"who":"michael","say":[{"act":"looks momentarily flattered, but thinks better of it"}," Kelly."]}
 {"who":"kelly","say":"I was raped."}
 {"who":"michael","say":"You cannot say \"I was raped\" and expect all of your problems to go away, Kelly. Not again. Don't keep doing that. I'll give you one last chance to come clean. Just tell me what happened."}
-{"who":"kelly","say":"OK,  all right. OK, I did it. All right? I lied, whatever. Just fire me. But you know what? I did it because you guys didn't come to my party, and you said you would try to and then you didn't even show up, and so you're bad friends."}
+{"who":"kelly","say":"OK, all right. OK, I did it. All right? I lied, whatever. Just fire me. But you know what? I did it because you guys didn't come to my party, and you said you would try to and then you didn't even show up, and so you're bad friends."}
 {"who":"dwight","say":["We have our confession. I'm calling security. ",{"act":"reaches for phone"}]}
 {"who":"michael","say":"Don't. Don't. Get away from that, Dwight, please. You know what? She's got a point about you two. You do have a problem dealing with people."}
 {"who":"kelly","say":"See? I wasn't lying."}
@@ -358,7 +382,7 @@
 {"who":"pam","say":"Because they have a great design program, and I wanted to see if I was any good at it. And I wanted to work on my art, too."}
 {"who":"alex","say":"Right. And that's why I think that you should stay here. Because I mean, you -- really you just got here, you know? You can't do New York in three months. You know, it has everything. It has -- all the opportunity is here. All the -- the whole art scene is in New York. You know, it would be nuts to go back to Scranton without getting to fully experience it."}
 {"who":"pam","say":"Jim's in Scranton."}
-{"who":"alex","say":"I know. But all I'm saying is, if there's even a teeny, tiny part of you that really wants to be an artist, then I think you should stay here, because you don't want to wake up in 50 years and look back and wonder what could have been. And that is the end of my speech. I planned it all. Anyway ...  I will see you tomorrow."}
+{"who":"alex","say":"I know. But all I'm saying is, if there's even a teeny, tiny part of you that really wants to be an artist, then I think you should stay here, because you don't want to wake up in 50 years and look back and wonder what could have been. And that is the end of my speech. I planned it all. Anyway ... I will see you tomorrow."}
 {"who":"pam","say":"I'll see you tomorrow."}
 {"who":"alex","say":["OK. ",{"act":"Pam and Jim look worried"}]}
 {"scene":36}
@@ -378,7 +402,7 @@
 {"who":"dwight","say":"You already said deal."}
 {"who":"angela","say":"Pay him whatever he wants."}
 {"who":"andy","say":["Can't argue with that. Dwight ... ",{"act":"takes Angela's hand"}," You are going to make us so happy. ",{"act":"Dwight and Angela grin at each other"}]}
-{"scene":38}
+{"scene":38,"deleted":1}
 {"who":"meredith","say":"Come on, how did you propose? Spill it. Were you wasted?"}
 {"who":"michael","say":"How did I propose, let me see... well, I drove her up to Nashua, and I had the ring, a big 10-carat diamond; it was beautiful. And I got down on my hands and knees, and a shooting star crossed overhead, and it just lit up the diamond like a shooting star. And we were in a restaurant, and I put the diamond into a cheeseburger."}
 {"who":["kevin","andy"],"as":"{kevin} & {andy}","say":"Ooooh."}
@@ -386,7 +410,7 @@
 {"who":"jim","say":"Perfect."}
 {"who":"michael","say":"The ring, 10-carat diamond, pops out of her mouth, hits her shrimp cocktail, right onto her finger. Million-to-one shot. All of the Greek people in the restaurant start screaming \"Opa!\" Which means \"congratulations,\" so..."}
 {"who":"andy","say":"Oh, man!"}
-{"scene":39}
+{"scene":39,"deleted":1}
 {"who":"pam","say":[{"act":"in Jim's ear"}," Ask how he's doing since the breakup."]}
 {"who":"jim","say":"So, how you holdin' up?"}
 {"who":"michael","say":"I'm pretty much devastated."}
@@ -395,27 +419,27 @@
 {"who":"michael","say":"Maybe go to Sandals, Jamaica. Or the other Sandals, Jamaica. I just don't want to go by myself."}
 {"who":"pam","say":"Tell him you'd like to go with him."}
 {"who":"jim","say":"We should take a look at those surveys."}
-{"scene":40}
-{"who":"michael","say":"Why are surveys important? Okay, hypothetical:"}
-{"scene":41}
+{"scene":40,"deleted":1}
+{"who":"michael","mode":"talking-head","say":"Why are surveys important? Okay, hypothetical: A man wants to buy 500 reams of....carrots. And, so he's like \"What do I do? Where do I go? Do I go to the insensitive carrot supplier, the insensitive carrot salesman? Or do I go to the nice carrot salesman, who will maybe charge a few cents more per ream of carrot, but guarantee next-day delivery on your carrots? Most companies need their carrots the next day. Now, substitute paper for carrots, and that is why surveys are important.\""}
+{"scene":41,"deleted":2}
 {"who":"michael","say":["Great marks, Phyllis. ",{"act":"Phyllis walks out of Michael's office smiling"}]}
 {"who":"phyllis","to":"stanley","say":"Hey, I did good too!"}
 {"who":"stanley","say":["I knew it. Haha! ",{"act":"they high five"}]}
 {"who":"andy","say":[{"act":"hand up, seeking a high five"}," Up! Don't leave me hangin'! ",{"act":"they do"}]}
-{"scene":42}
-{"who":"dwight","say":["What do I do with my bonus check? ",{"act":"scoffs"}," Simple. Purchase paper from myself. Boosts my sales, which boosts my bonus. Last year I bought even more paper to make this year's bonus even bigger. Eventually, I'll get a bonus so big I can retire on it. And I'll use the paper to write my memoirs."]}
-{"scene":43}
-{"who":"michael","say":"I taught Jim and Dwight everything I know about sales. But there are certain things that cannot be taught, and it is these things that I now must teach them."}
-{"scene":44}
+{"scene":42,"deleted":2}
+{"who":"dwight","mode":"talking-head","say":["What do I do with my bonus check? ",{"act":"scoffs"}," Simple. Purchase paper from myself. Boosts my sales, which boosts my bonus. Last year I bought even more paper to make this year's bonus even bigger. Eventually, I'll get a bonus so big I can retire on it. And I'll use the paper to write my memoirs."]}
+{"scene":43,"deleted":2}
+{"who":"michael","mode":"talking-head","say":"I taught Jim and Dwight everything I know about sales. But there are certain things that cannot be taught, and it is these things that I now must teach them."}
+{"scene":44,"deleted":2}
 {"who":"michael","say":"Attention, all problem sales persons. Jim Halpert... Dwight Schrute..."}
 {"who":"dwight","say":[{"act":"raises hand"}," Here."]}
 {"who":"michael","say":"Intensive one-on-one retraining will begin after lunch. That is all."}
 {"who":"andy","say":["I am no longer the worst salesman in the office. Yes! ",{"act":"Andy gestures excitedly, knocking over his coffee mug"}," Ow! Dammit!"]}
-{"scene":45}
-{"who":"jim","say":"Dwight and I are both writing letters to our clients. I'm just sending a quick note to say how much I appreciate their business, and he is writing notarized letters to inform them them that lying on customer reviews is a prosecutable form of fraud and defamation. It's just... different styles."}
-{"scene":46}
-{"who":"dwight","say":["My job is to manipulate the customer into buying paper. In return, they give me money. I am the predator and they are the prey. Would a mouse give a positive review to a hawk? Should the hawk even care? ",{"act":"sighs heavily, nearly starts to cry"}," Excuse me, I've got work to do."]}
-{"scene":47}
+{"scene":45,"deleted":2}
+{"who":"jim","mode":"talking-head","say":"Dwight and I are both writing letters to our clients. I'm just sending a quick note to say how much I appreciate their business, and he is writing notarized letters to inform them them that lying on customer reviews is a prosecutable form of fraud and defamation. It's just... different styles."}
+{"scene":46,"deleted":2}
+{"who":"dwight","mode":"talking-head","say":["My job is to manipulate the customer into buying paper. In return, they give me money. I am the predator and they are the prey. Would a mouse give a positive review to a hawk? Should the hawk even care? ",{"act":"sighs heavily, nearly starts to cry"}," Excuse me, I've got work to do."]}
+{"scene":47,"deleted":3}
 {"who":"stanley","say":[{"act":"laughs heartily and passes a newspaper to Phyllis"}]}
 {"who":"phyllis","manner":"laughing","say":"It's good!"}
 {"who":"dwight","say":"Hey, what are you laughing at?"}
@@ -427,18 +451,18 @@
 {"who":"phyllis","say":"Haven't you been following the news? Ther university is using its non-profit status to fund its private real estate investments."}
 {"who":"stanley","say":[{"act":"laughing louder"}," And he really nailed them on it. Somebody's finally holding them accountable!"]}
 {"who":"dwight","say":[{"act":"looking at cartoon"}," There's no way you're laughing at this."]}
-{"scene":48}
-{"who":"jim","say":[{"act":"peering nervously through conference room window"}," Oh, I don't have anything to say. I'm just hiding from Dwight."]}
+{"scene":48,"deleted":3}
+{"who":"jim","mode":"talking-head","say":[{"act":"peering nervously through conference room window"}," Oh, I don't have anything to say. I'm just hiding from Dwight."]}
 {"who":"dwight","say":[{"act":"is seen taking apart his phone receiver to check for listening devices"}]}
-{"scene":49}
-{"who":"dwight","say":["It's good to be paranoid. People need to be more paranoid. Case in point, JFK. If I had been JFK, I would have seen all three gunmen. I would have pulled out my concealed Luger and fired first. Man in book depository, BOOM!  Grassy knoll, BOOM! Fake Jackie, BOOM! ",{"act":"pretends to kiss, then shoot imaginary person to his left"},"  Then I shoot myself, so I don't change history and create a paradox. BOOM! But right at the last minute, ",{"act":"contorts head sideways"}," I twist out of the way of the bullet. Nice try, history. Better luck next year."]}
-{"scene":50}
-{"who":"jim","say":"So, as it turns out, Dwight is right. How bizarre."}
-{"who":"pam","say":[{"act":"in Jim's ear"}," I wonder what else Dwight's been right about...."]}
-{"scene":51}
-{"who":"dwight","say":"Major pharmaceuticals do not want you to know that beet juice has medicinal value both as an aphrodisiac and a laxative."}
-{"who":"dwight","say":"The Scranton Zoning Board has a strong bias against beet farmers. The mayor is in the pocket of Big Lettuce."}
-{"who":"dwight","say":"Battlestar Galactica isn't a documentary exactly."}
-{"who":"dwight","say":"The book All The President's Men is about a conspiracy, just not the one people think."}
-{"who":"dwight","say":"Jesus had a daughter, and she was the Mona Lisa."}
-{"who":"dwight","say":"What we have come to know as fake crab meat is in fact real crab meat, and real crab meat is lobster."}
+{"scene":49,"deleted":3}
+{"who":"dwight","mode":"talking-head","say":["It's good to be paranoid. People need to be more paranoid. Case in point, JFK. If I had been JFK, I would have seen all three gunmen. I would have pulled out my concealed Luger and fired first. Man in book depository, BOOM! Grassy knoll, BOOM! Fake Jackie, BOOM! ",{"act":"pretends to kiss, then shoot imaginary person to his left"}," Then I shoot myself, so I don't change history and create a paradox. BOOM! But right at the last minute, ",{"act":"contorts head sideways"}," I twist out of the way of the bullet. Nice try, history. Better luck next year."]}
+{"scene":50,"deleted":3}
+{"who":"jim","mode":"talking-head","say":"So, as it turns out, Dwight is right. How bizarre."}
+{"who":"pam","mode":"talking-head","say":[{"act":"in Jim's ear"}," I wonder what else Dwight's been right about...."]}
+{"scene":51,"deleted":3}
+{"who":"dwight","mode":"talking-head","say":"Major pharmaceuticals do not want you to know that beet juice has medicinal value both as an aphrodisiac and a laxative."}
+{"who":"dwight","mode":"talking-head","say":"The Scranton Zoning Board has a strong bias against beet farmers. The mayor is in the pocket of Big Lettuce."}
+{"who":"dwight","mode":"talking-head","say":"Battlestar Galactica isn't a documentary exactly."}
+{"who":"dwight","mode":"talking-head","say":"The book All The President's Men is about a conspiracy, just not the one people think."}
+{"who":"dwight","mode":"talking-head","say":"Jesus had a daughter, and she was the Mona Lisa."}
+{"who":"dwight","mode":"talking-head","say":"What we have come to know as fake crab meat is in fact real crab meat, and real crab meat is lobster."}

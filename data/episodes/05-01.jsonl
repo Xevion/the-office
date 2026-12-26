@@ -2,7 +2,7 @@
 {"who":"michael","say":["All right, everybody. This is your last meal, so eat up. ",{"act":"cheering"}]}
 {"who":"dwight","say":"From this point forward, you will not use the bathroom. We need to keep our starting weights high so we can lose more."}
 {"scene":2}
-{"who":"michael","say":"This summer, corporate is sponsoring a little weight loss contest between the branches. Whichever branch loses the most weight gets three extra vacation days."}
+{"who":"michael","mode":"talking-head","say":"This summer, corporate is sponsoring a little weight loss contest between the branches. Whichever branch loses the most weight gets three extra vacation days."}
 {"scene":3}
 {"who":"meredith","say":"What should we do with all these leftovers?"}
 {"who":"stanley","say":"I'm taking the dumplings for my wife."}
@@ -16,13 +16,24 @@
 {"who":"dwight","say":"Hit the scales, everybody. Right on that black platform. This way. Step it up."}
 {"who":"darryl","say":"Don't go breaking my scale."}
 {"scene":5}
-{"who":"andy","say":"I'm excited to lose weight for the wedding, because I really want to have washboard abs the first time Angela sees me naked."}
+{"who":"andy","mode":"talking-head","say":"I'm excited to lose weight for the wedding, because I really want to have washboard abs the first time Angela sees me naked."}
 {"scene":6}
 {"who":"holly","say":"Ex-squeeze me."}
 {"who":"michael","say":"No, I will ex-squeeze you."}
 {"who":"michael","say":"OK everybody. Get used to this because we are going to be standing here briefly every Monday for the next seven Mondays."}
 {"who":"dwight","say":"Wait a minute. One more bite of eclair each. Hold it in your mouth if you can't swallow."}
-{"who":"jim","say":[{"act":"smiles, looks to Michael"}]}
+{"who":"jim","say":[{"act":"smiles, looks to Michael"}," Really, nothing?"]}
+{"who":"darryl","say":"2,336 pounds. Y'all need to learn some portion control."}
+{"who":"dwight","say":"Wait a minute. Pam is on the scale."}
+{"who":"michael","say":"Oh, Pamcake. No, no, no. We would love your extra poundage, but you are going to be leaving us next week, so vamoose. Vamoose, Pam. Dunder Mifflin family only."}
+{"who":"dwight","say":"Family only."}
+{"who":"darryl","say":"All right, got it. 2,210 pounds."}
+{"who":"kevin","say":"Pam, you weigh 226 pounds?"}
+{"who":"holly","say":"Almost, Kevin."}
+{"who":"pam","say":"Not almost, though, Holly. I mean, not - not close to 200..."}
+{"who":"holly","say":"Math is hard."}
+{"who":"kevin","say":"Yeah."}
+{"who":"pam","say":"Just, we'll just keep going."}
 {"scene":7}
 {"who":"andy","say":"I'm totally gonna slaughter at the weigh-in today."}
 {"who":"oscar","say":"All I had this weekend to eat was a chicken breast and a case of Diet Coke."}
@@ -30,7 +41,7 @@
 {"who":"oscar","say":["OK. ",{"act":"holds elevator"}," Stanley, come on."]}
 {"who":"stanley","say":["Oh, I forgot something in my car. I'll see you guys up there. ",{"act":"takes the stairs after the elevator doors close"}]}
 {"scene":8}
-{"who":"stanley","say":["I happen to be losing weight on my own for my own reasons. The truth is, I have lost a little of my speed, a little of my fire. Here's what I used to look like. ",{"act":"holds up old photo"}," Look at those biceps. We were fighting the power and eating whatever we wanted."]}
+{"who":"stanley","mode":"talking-head","say":["I happen to be losing weight on my own for my own reasons. The truth is, I have lost a little of my speed, a little of my fire. Here's what I used to look like. ",{"act":"holds up old photo"}," Look at those biceps. We were fighting the power and eating whatever we wanted."]}
 {"scene":9}
 {"who":"holly","say":["And arch your back. And slowly bring up your head. ",{"act":"Michael and Holly face each other in yoga pose"}]}
 {"scene":10}
@@ -73,7 +84,7 @@
 {"who":"jim","say":"You have a cell phone charger."}
 {"who":"pam","say":"I have everything."}
 {"scene":14}
-{"who":"pam","say":["Tomorrow I start a three-month design program at the Pratt Institute in New York. I will be a little fish in the big apple. ",{"act":"does hand gesture"}," What up, 212?"]}
+{"who":"pam","mode":"talking-head","say":["Tomorrow I start a three-month design program at the Pratt Institute in New York. I will be a little fish in the big apple. ",{"act":"does hand gesture"}," What up, 212?"]}
 {"scene":15}
 {"who":"dwight","say":"Fax this for me."}
 {"who":"jim","say":"Come on, man. She goes to New York in like 10 minutes."}
@@ -83,7 +94,7 @@
 {"who":"angela","say":"What?"}
 {"who":"andy","say":["Hey, check it out. ",{"act":"hands her brochure"}," This is The Breakers, Newport, Rhode Island. Huge, awesome gorgeous mansion overlooking the Atlantic. And my dad went to Cornell with the current groundskeeper."]}
 {"scene":17}
-{"who":"andy","say":"Every little boy fantasizes about his fairy-tale wedding."}
+{"who":"andy","mode":"talking-head","say":"Every little boy fantasizes about his fairy-tale wedding."}
 {"scene":18}
 {"who":"angela","say":"No. No."}
 {"who":"andy","say":"This is where my parents decided not to get divorced."}
@@ -108,7 +119,7 @@
 {"who":"michael","say":["All right, call- ",{"act":"leans in to kiss Pam"}]}
 {"who":"pam","say":"No, Michael."}
 {"scene":21}
-{"who":"jim","say":"Why haven't I proposed yet? Uh, actually Pam and I talked about it. And we just decided that, um -- well, we didn't want to spend first three months of our engagement apart. And Pam's always said she doesn't want a long engagement. Something in her past, I guess. I'm not really sure of the whole story, but something about a guy who used to work here..."}
+{"who":"jim","mode":"talking-head","say":"Why haven't I proposed yet? Uh, actually Pam and I talked about it. And we just decided that, um -- well, we didn't want to spend first three months of our engagement apart. And Pam's always said she doesn't want a long engagement. Something in her past, I guess. I'm not really sure of the whole story, but something about a guy who used to work here..."}
 {"scene":22}
 {"who":"michael","say":"OK, no, no, no, no, no, no. Same places as last week."}
 {"who":"angela","say":"It doesn't matter, Michael."}
@@ -118,14 +129,14 @@
 {"who":"darryl","say":"OK, everybody smile. Ho! You lost 31 pounds."}
 {"who":"michael","say":"All right!"}
 {"scene":23}
-{"who":"jim","say":"I can't believe I'm saying this, but Michael is actually killing it with Holly. And I think I know why. It's because Holly is kind of a major dork."}
+{"who":"jim","mode":"talking-head","say":"I can't believe I'm saying this, but Michael is actually killing it with Holly. And I think I know why. It's because Holly is kind of a major dork."}
 {"scene":24}
 {"who":"michael","manner":"rapping","say":"I'm MC Mike Scott, and I am hot. She's DJ Jazzy Flax, and she is the best. All those sucker branches can suck our fat!"}
 {"who":"holly","say":"Wikka wikka wikka what?"}
 {"scene":25}
 {"who":"ronnie","say":"Dunder Mifflin, this is Ronnie."}
 {"scene":26}
-{"who":"jim","say":"I don't really know Ronnie. But I have a feeling I will get to know her very well over the next few years, and eventually declare my love for her."}
+{"who":"jim","mode":"talking-head","say":"I don't really know Ronnie. But I have a feeling I will get to know her very well over the next few years, and eventually declare my love for her."}
 {"scene":27}
 {"who":"professor","say":["Sorry I'm late. I accidentally switched my alarm clock setting to Zapf Chancery. ",{"act":"laughter"}," Which is my terrible segue into our course, Expressive Typography in New Media."]}
 {"who":"pam","say":"I'm in the wrong class..."}
@@ -136,20 +147,20 @@
 {"who":"holly","say":"You're shaking. Are you all right?"}
 {"who":"kelly","say":"Just leave me alone!"}
 {"scene":29}
-{"who":"kelly","say":[{"act":"sickly"}," I am on the third day of my cleanse diet. All I have to do is drink maple syrup, lemon juice, cayenne pepper and water for all three meals. Um, I just bought some bikinis online, size 2. So ... gonna look amazing."]}
+{"who":"kelly","mode":"talking-head","say":[{"act":"sickly"}," I am on the third day of my cleanse diet. All I have to do is drink maple syrup, lemon juice, cayenne pepper and water for all three meals. Um, I just bought some bikinis online, size 2. So ... gonna look amazing."]}
 {"scene":30}
 {"who":"ronnie","say":"Hi, can I help you?"}
 {"who":"jan","say":"I need you to make me 100 copies of this on canary yellow."}
 {"who":"kevin","say":"Hi Jan."}
 {"who":"jan","say":"Hi."}
 {"who":"kevin","say":"How's the candle game?"}
-{"who":"jan","say":"Oh, great. Yeah, Serenity by Jan is kicking ass and taking names. You remember last week when that girl went missing?  Guess whose candles they used for the vigil?"}
+{"who":"jan","say":"Oh, great. Yeah, Serenity by Jan is kicking ass and taking names. You remember last week when that girl went missing? Guess whose candles they used for the vigil?"}
 {"who":"kevin","say":"Cool. Thank God they found her, too."}
 {"who":"jan","say":"Oh, they found her?"}
 {"scene":31}
 {"who":"michael","say":["Hi, Jan. Hello, baby. How are you? Good to see you. Who's your daddy? You don't know who your daddy is, do you? No, you don't. ",{"act":"to Jan"}," Come on. Let's go in."]}
 {"scene":32}
-{"who":"jim","say":"When Michael told us that Jan was pregnant, he led us to believe that he was the father. By telling us that he was the father."}
+{"who":"jim","mode":"talking-head","say":"When Michael told us that Jan was pregnant, he led us to believe that he was the father. By telling us that he was the father."}
 {"scene":33}
 {"who":"holly","say":"Hey, Oscar. Who's that woman in Michael's office with the feet?"}
 {"who":"jan","say":"That's his ex."}
@@ -170,16 +181,16 @@
 {"who":"angela","say":"Oh, Holly, that is very offensive."}
 {"who":"holly","say":"I'm sorry."}
 {"scene":35}
-{"who":"andy","say":"Hey. So, since my little lady has such particular, impossible to perceive taste, I have made nonrefundable deposits at four totally different wedding locales:  Hot-air balloons over Napa Valley, world-famous Walt Disney's Epcot Center, scuba-diving wedding in the Bahamas and the Wilkes-Barre Marriott Ballroom C."}
+{"who":"andy","say":"Hey. So, since my little lady has such particular, impossible to perceive taste, I have made nonrefundable deposits at four totally different wedding locales: Hot-air balloons over Napa Valley, world-famous Walt Disney's Epcot Center, scuba-diving wedding in the Bahamas and the Wilkes-Barre Marriott Ballroom C."}
 {"who":"angela","say":"Dangerous. Tacky. Sharks. Haunted. No."}
 {"scene":36}
 {"who":"angela","say":[{"act":"walking into storage room"}," Hurry, we have to make this fast."]}
 {"who":"dwight","say":"Let's do this thing."}
 {"who":"angela","say":[{"act":"Dwight slaps her butt"}," Hey!"]}
 {"scene":37}
-{"who":"angela","say":"I have a nice comforter and several cozy pillows. I usually read a chapter of a book, and it's lights out by 8:30. That's how I sleep at night!"}
+{"who":"angela","mode":"talking-head","say":"I have a nice comforter and several cozy pillows. I usually read a chapter of a book, and it's lights out by 8:30. That's how I sleep at night!"}
 {"scene":38}
-{"who":"jim","say":"All right, I am connecting and ... you are not there. Did you install it right? How about this:  Go to applications-"}
+{"who":"jim","say":"All right, I am connecting and ... you are not there. Did you install it right? How about this: Go to applications-"}
 {"who":"pam","say":[{"act":"on computer screen"}," I can see you!"]}
 {"who":"jim","say":"All right!"}
 {"who":"pam","say":"This is so cool."}
@@ -210,11 +221,11 @@
 {"who":"darryl","say":"Still good. You guys lost a pound. You lost one pound."}
 {"who":"kelly","say":"I was on an IV for two days at the hospital."}
 {"scene":42}
-{"who":"stanley","say":"I lost four pounds. I don't know what those other fools were doing, but I lost four pounds."}
+{"who":"stanley","mode":"talking-head","say":"I lost four pounds. I don't know what those other fools were doing, but I lost four pounds."}
 {"scene":43}
 {"who":"phyllis","say":"Angela, you'll go to the supermarket and get the New York cheesecake. Make sure it's the generic one. It's Stanley's favorite."}
 {"scene":44}
-{"who":"phyllis","say":["Yes, I've replaced Angela as head of the party planning committee. ",{"act":"footage of Dwight and Angela making out"}," I guess I was just in the right place at the right time."]}
+{"who":"phyllis","mode":"talking-head","say":["Yes, I've replaced Angela as head of the party planning committee. ",{"act":"footage of Dwight and Angela making out"}," I guess I was just in the right place at the right time."]}
 {"scene":45}
 {"who":"michael","say":"How's it going?"}
 {"who":"phyllis","say":"It's going well."}
@@ -224,7 +235,7 @@
 {"who":"phyllis","say":"We lost weight today. I think it's OK to reward ourselves once in a while."}
 {"who":"michael","say":"Are you kidding me? We only lost one pound, Phyllis."}
 {"scene":46}
-{"who":"michael","say":"What is wrong with these people? They have no willpower. I went -- I once went 28 years without having sex. And then again for seven years."}
+{"who":"michael","mode":"talking-head","say":"What is wrong with these people? They have no willpower. I went -- I once went 28 years without having sex. And then again for seven years."}
 {"scene":47}
 {"who":"michael","say":"Does anyone have any idea what the number one cause of death is in this country?"}
 {"who":"dwight","say":"Shotgun weddings."}
@@ -266,7 +277,7 @@
 {"who":"michael","say":[{"act":"music playing"}," It's a pretty lame party."]}
 {"who":"ronnie","say":"Does anyone want to dance?"}
 {"scene":52}
-{"who":"jim","say":[{"act":"watching baseball game on TV"}," Some girl came into Pam's room crying about her roommate stealing her soy milk. So I'm in here waiting it out."]}
+{"who":"jim","mode":"talking-head","say":[{"act":"watching baseball game on TV"}," Some girl came into Pam's room crying about her roommate stealing her soy milk. So I'm in here waiting it out."]}
 {"scene":53}
 {"who":"phyllis","say":"Stanley, Michael's not here. You can eat a slice of your birthday cake."}
 {"who":"stanley","say":"I don't like cake anymore"}
@@ -291,7 +302,7 @@
 {"who":"holly","say":"Oh, that's sweet. Wish me luck."}
 {"who":"michael","say":"Good luck."}
 {"scene":56}
-{"who":"michael","say":"Oh, Holly doesn't need luck. Everyone that meets her instantly loves her."}
+{"who":"michael","mode":"talking-head","say":"Oh, Holly doesn't need luck. Everyone that meets her instantly loves her."}
 {"scene":57}
 {"who":"dwight","say":"Party's over. You are so busted!"}
 {"who":"michael","say":"OK, everybody. Phyllis, did I or did I not say fruit?"}
@@ -301,34 +312,34 @@
 {"who":"michael","say":"You know, we're gonna have to try a little harder if we are going to win this thing."}
 {"who":"dwight","say":["Happy Birthday, Stanley! ",{"act":"kicks cake onto Michael"}]}
 {"scene":58}
-{"who":"holly","say":"It's kind of a good news, bad news situation.  The bad news is we're not doing very well, so we really had to starve ourselves this whole week. But the good news is that all the other branches are doing just as bad as we are, so corporate upped the prize to five days.  So if we stay fat long enough, we may actually get a whole month off."}
+{"who":"holly","mode":"talking-head","say":"It's kind of a good news, bad news situation. The bad news is we're not doing very well, so we really had to starve ourselves this whole week. But the good news is that all the other branches are doing just as bad as we are, so corporate upped the prize to five days. So if we stay fat long enough, we may actually get a whole month off."}
 {"scene":59}
 {"who":"kevin","say":[{"act":"spreading peanut butter on a bagel"}," What?"]}
 {"who":"creed","say":"Oh nothing."}
 {"who":"kelly","say":"It's just some of us are taking this really seriously."}
 {"scene":60}
-{"who":"kelly","say":"I swallowed a tapeworm last night.  It's going to grow up to three feet inside of me and then it eats all my food so that I don't get fat.  And then after three months I take some medicine and then I pass it.  Creed sold it to me.  It's from Mexico."}
+{"who":"kelly","mode":"talking-head","say":"I swallowed a tapeworm last night. It's going to grow up to three feet inside of me and then it eats all my food so that I don't get fat. And then after three months I take some medicine and then I pass it. Creed sold it to me. It's from Mexico."}
 {"scene":61}
-{"who":"creed","say":"That wasn't a tapeworm."}
+{"who":"creed","mode":"talking-head","say":"That wasn't a tapeworm."}
 {"scene":62}
 {"who":"ryan","say":[{"act":"walks in the office"}," How's my favorite branch doing? ",{"act":"no one talks, everyone stares at Ryan"}," All right ",{"act":"sits at reception"},"."]}
 {"scene":63}
-{"who":"michael","say":"Ronnie was bleh.  Things were at an all time sad here.  But then I got an e-mail from Ryan, that he was coming back to town.  And I called the temp agency and I told them I will pay you any amount, just give me Ryan Howard.  Give him to me.  I want him.  I need him."}
+{"who":"michael","mode":"talking-head","say":"Ronnie was bleh. Things were at an all time sad here. But then I got an e-mail from Ryan, that he was coming back to town. And I called the temp agency and I told them I will pay you any amount, just give me Ryan Howard. Give him to me. I want him. I need him."}
 {"scene":64}
 {"who":"ryan","say":"And you got a goatee!"}
 {"who":"michael","say":"I did!"}
 {"who":"ryan","say":"Did you get that after you helped me move and you saw mine?"}
-{"who":"michael","say":"Yes.  Gooooo-tee!"}
+{"who":"michael","say":"Yes. Gooooo-tee!"}
 {"who":"kevin","say":["Firrrrre-duh guy! ",{"act":"high fives Ryan"}]}
 {"who":"ryan","say":["Hey Kevin... ",{"act":"Kevin gives Ryan a noogie"}," That's really funny."]}
 {"who":"kevin","say":"Yeah."}
 {"who":"ryan","say":"It's great to see you Kev."}
 {"who":"kevin","say":"You too."}
 {"scene":65}
-{"who":"ryan","say":"I'm keeping a list... of everyone who wrongs me.  So when I'm back on top, they'll be sorry.  Kevin just made the list."}
+{"who":"ryan","mode":"talking-head","say":"I'm keeping a list... of everyone who wrongs me. So when I'm back on top, they'll be sorry. Kevin just made the list."}
 {"scene":66}
-{"who":"ryan","say":"Jim.  I wanted to apologize... for how I treated you last year.  I lost sight of myself and now that I've quit the rat race I've realized there's so much more to life than being the youngest VP in the company's history.  I've even started volunteering.  Giving back to the community."}
-{"who":"jim","say":["Well that's great.  ",{"act":"shakes Ryan's hand"}," You're talking about your court ordered community service?"]}
+{"who":"ryan","say":"Jim. I wanted to apologize... for how I treated you last year. I lost sight of myself and now that I've quit the rat race I've realized there's so much more to life than being the youngest VP in the company's history. I've even started volunteering. Giving back to the community."}
+{"who":"jim","say":["Well that's great. ",{"act":"shakes Ryan's hand"}," You're talking about your court ordered community service?"]}
 {"who":"ryan","say":"I don't need a judge to tell me to keep my community clean."}
 {"who":"jim","say":"But he did, right?"}
 {"who":"ryan","say":"All right."}
@@ -336,102 +347,102 @@
 {"scene":67}
 {"who":"ryan","say":[{"act":"glares into the camera and writes Jim's name on his list"}]}
 {"scene":68}
-{"who":"darryl","say":["Well you lost zero pounds. ",{"act":"everyone grumbles"},"  No change.  On the bright side you gained zero pounds."]}
-{"who":"michael","say":["Hey, you know what?  I can't do this by myself people!  Kelly and I are the only ones who have either passed out or almost passed out. ",{"act":"flails his arms"}]}
-{"who":"andy","say":"Damnit, I need these five days for my honeymoon!  Who is slacking?"}
+{"who":"darryl","say":["Well you lost zero pounds. ",{"act":"everyone grumbles"}," No change. On the bright side you gained zero pounds."]}
+{"who":"michael","say":["Hey, you know what? I can't do this by myself people! Kelly and I are the only ones who have either passed out or almost passed out. ",{"act":"flails his arms"}]}
+{"who":"andy","say":"Damnit, I need these five days for my honeymoon! Who is slacking?"}
 {"who":"holly","say":"Ok, let's just all try and work harder, ok?"}
-{"who":"andy","say":"NO!  I want names!"}
+{"who":"andy","say":"NO! I want names!"}
 {"scene":69}
-{"who":"andy","say":"This is the hardest thing I've ever had to do in my entire life.  I haven't had a very hard life."}
+{"who":"andy","mode":"talking-head","say":"This is the hardest thing I've ever had to do in my entire life. I haven't had a very hard life."}
 {"scene":70}
 {"who":"oscar","say":"So how was your date?"}
-{"who":"holly","say":"Eight point five.  I got a red wine stain on my favorite shirt.  But he's cute, right?"}
+{"who":"holly","say":"Eight point five. I got a red wine stain on my favorite shirt. But he's cute, right?"}
 {"who":"michael","say":[{"act":"groans painfully"}]}
 {"who":"holly","say":"What's wrong?"}
-{"who":"michael","say":[{"act":"struggling to speak"}," Mmm-- mmm...  Um..."]}
+{"who":"michael","say":[{"act":"struggling to speak"}," Mmm-- mmm... Um..."]}
 {"scene":71}
-{"who":"michael","say":"Close the door.  This is your fault."}
+{"who":"michael","say":"Close the door. This is your fault."}
 {"who":"jim","say":"Nope."}
 {"who":"michael","say":"Your stupid friend zone."}
 {"who":"jim","say":"Mmm."}
-{"who":"michael","say":"I should have been lovers with her first and then friends.  That was terrible advice.  Terrible advice!  You know my seduction method.  I like to get in there and get my hands dirty! Wh--  You sabotaged me.  You sabotaged me, man!"}
+{"who":"michael","say":"I should have been lovers with her first and then friends. That was terrible advice. Terrible advice! You know my seduction method. I like to get in there and get my hands dirty! Wh-- You sabotaged me. You sabotaged me, man!"}
 {"scene":72}
-{"who":"dwight","say":["Attention!  Attention!  We only have a few weeks left.  ",{"act":"looking at Phyllis"},"  And most of you are just as fat as the day we began."]}
+{"who":"dwight","say":["Attention! Attention! We only have a few weeks left. ",{"act":"looking at Phyllis"}," And most of you are just as fat as the day we began."]}
 {"who":"jim","say":"How much weight have you lost, Dwight?"}
 {"who":"dwight","say":"I am hardly the problem, Jim."}
 {"who":"jim","say":"No, you're definitely the problem."}
-{"who":"dwight","say":"This is what I'm gonna do.  I'm gonna randomly select three names and these three people will get liposuction.  Uhhhhh Stanley, Phyllis, Kevin.  And you will be responsible for your own medical bills."}
+{"who":"dwight","say":"This is what I'm gonna do. I'm gonna randomly select three names and these three people will get liposuction. Uhhhhh Stanley, Phyllis, Kevin. And you will be responsible for your own medical bills."}
 {"scene":73}
 {"who":"ryan","say":"Kelly."}
-{"who":"kelly","say":"Oh, hello Ryan.  You look well."}
-{"who":"ryan","say":"I wanted to say I'm sorry... for treating you bad the past couple years.  I was in my mid twenties and I was goin' through a lot of stuff.  I think I never fully processed 9/11.  Um, I want you to know I've changed."}
+{"who":"kelly","say":"Oh, hello Ryan. You look well."}
+{"who":"ryan","say":"I wanted to say I'm sorry... for treating you bad the past couple years. I was in my mid twenties and I was goin' through a lot of stuff. I think I never fully processed 9/11. Um, I want you to know I've changed."}
 {"who":"kelly","say":"Cool."}
-{"who":"ryan","say":"We should get a drink later. Catch up.  Pick me up around eight?"}
-{"who":"kelly","say":"Oh that is so sweet.  Um, but I'm dating Darryl, still, and we're like crazy in love so..."}
-{"who":"ryan","say":"That-- I, um... cool.  Well maybe I'll see you around."}
+{"who":"ryan","say":"We should get a drink later. Catch up. Pick me up around eight?"}
+{"who":"kelly","say":"Oh that is so sweet. Um, but I'm dating Darryl, still, and we're like crazy in love so..."}
+{"who":"ryan","say":"That-- I, um... cool. Well maybe I'll see you around."}
 {"who":"kelly","say":"It's a small office."}
 {"who":"ryan","say":"Yeah."}
 {"scene":74}
-{"who":"dwight","say":"Hello Phyllis.  Do you have a minute?  Listen.  I'm really sorry... about what I said before.  Ok?  I was way out of line."}
+{"who":"dwight","say":"Hello Phyllis. Do you have a minute? Listen. I'm really sorry... about what I said before. Ok? I was way out of line."}
 {"who":"phyllis","say":"Yes you were."}
-{"who":"dwight","say":"But you know what, I want to make it up to you.  There is a sure fire sale, but it's a two man job.  Interested?"}
+{"who":"dwight","say":"But you know what, I want to make it up to you. There is a sure fire sale, but it's a two man job. Interested?"}
 {"who":"phyllis","say":"Split the commission?"}
-{"who":"dwight","say":[{"act":"sighs"}," Sixty - forty.  Hm? ",{"act":"they shake hands"},"  I'll drive."]}
+{"who":"dwight","say":[{"act":"sighs"}," Sixty - forty. Hm? ",{"act":"they shake hands"}," I'll drive."]}
 {"scene":75}
 {"who":"ryan","say":[{"act":"exhales, camera shows Kelly and Darryl making out on the reception couch, Kelly looking at Ryan"}]}
 {"scene":76}
 {"who":"holly","say":"Dieting's only half of it."}
-{"who":"michael","say":"Mmm-hmm.  Saunas."}
+{"who":"michael","say":"Mmm-hmm. Saunas."}
 {"who":"holly","say":"And exercise. Although I know everybody loves going to the gym."}
 {"who":"michael","say":["Gah, the dreadmill. ",{"act":"both laugh"}]}
 {"scene":77}
-{"who":"jim","say":"Probably the weirdest thing about Pam being gone would be lunch... actually.  But um, it will force me to become acquaintances with people I consider... coworkers."}
+{"who":"jim","mode":"talking-head","say":"Probably the weirdest thing about Pam being gone would be lunch... actually. But um, it will force me to become acquaintances with people I consider... coworkers."}
 {"scene":78}
-{"who":"friend","say":"Oh, my God.  Ok.  Everybody just act normal.  Don't say anything."}
+{"who":"friend","say":"Oh, my God. Ok. Everybody just act normal. Don't say anything."}
 {"who":"pam","say":"What?"}
-{"who":"friend","say":"My ex-girlfriend.  She's right behind you. Just... hide me."}
+{"who":"friend","say":"My ex-girlfriend. She's right behind you. Just... hide me."}
 {"who":"pam","say":"Really, where?"}
-{"who":"friend","say":["No no!  Don't look! ",{"act":"Pam sees an old lady behind him"}]}
+{"who":"friend","say":["No no! Don't look! ",{"act":"Pam sees an old lady behind him"}]}
 {"who":"pam","say":"Wow, was it the age difference?"}
-{"who":"friend","say":["Uh, actually, kind of.  Yes.  I just didn't like eating dinner that early. ",{"act":"they laugh, Pam's phone rings, she answers"}]}
-{"who":"pam","say":"Hey!  Jim! Um, listen, can I call you back in a little bit?  I made friends!"}
+{"who":"friend","say":["Uh, actually, kind of. Yes. I just didn't like eating dinner that early. ",{"act":"they laugh, Pam's phone rings, she answers"}]}
+{"who":"pam","say":"Hey! Jim! Um, listen, can I call you back in a little bit? I made friends!"}
 {"scene":79}
 {"who":"phyllis","say":[{"act":"storms in the office, sweaty and out of breath"}," Are you insane?!"]}
 {"who":"dwight","say":"Hey, hey!"}
 {"who":"oscar","say":"Oh my God, what happened?"}
-{"who":"phyllis","say":"There was no client.  Dwight drove me to an abandoned warehouse five miles away and pushed me out of the car.  I had to walk home with no money and no phone."}
-{"who":"dwight","say":["And you burned over a thousand calories walking home.  And this branch just got a little bit closer to winning the contest.  Phyllis Vance, ladies and gentlemen! ",{"act":"claps"}]}
+{"who":"phyllis","say":"There was no client. Dwight drove me to an abandoned warehouse five miles away and pushed me out of the car. I had to walk home with no money and no phone."}
+{"who":"dwight","say":["And you burned over a thousand calories walking home. And this branch just got a little bit closer to winning the contest. Phyllis Vance, ladies and gentlemen! ",{"act":"claps"}]}
 {"who":"phyllis","say":"You left me in a bad part of town!"}
-{"who":"dwight","say":["Yeah, I took your purse.  What are you worried about?  ",{"act":"Phyllis storms to her desk, picks up phone and dials"},"  You look great.  I can definitely see the difference."]}
-{"who":"phyllis","manner":"into phone","say":"Phyllis Vance for David Wallace."}
+{"who":"dwight","say":["Yeah, I took your purse. What are you worried about? ",{"act":"Phyllis storms to her desk, picks up phone and dials"}," You look great. I can definitely see the difference."]}
+{"who":"phyllis","manner":"on the phone","say":"Phyllis Vance for David Wallace."}
 {"scene":80}
-{"who":"holly","say":"\"...or that Dunder Mifflin does not discriminate.  Nor does it condone unhealthy dieting habits or extreme weight loss strategies.  As was clearly stated in the official starting--\""}
-{"who":"michael","say":[{"act":"in a fat suit, speaking in his Michael Clump voice"}," Ohhhh!  Bang!  Boom!  Say Clump! Why hello everybody!"]}
+{"who":"holly","say":"\"...or that Dunder Mifflin does not discriminate. Nor does it condone unhealthy dieting habits or extreme weight loss strategies. As was clearly stated in the official starting--\""}
+{"who":"michael","say":[{"act":"in a fat suit, speaking in his Michael Clump voice"}," Ohhhh! Bang! Boom! Say Clump! Why hello everybody!"]}
 {"who":"holly","say":"What are you doing?"}
 {"who":"jim","say":"Fair question."}
-{"who":"michael","say":["I say, I say, I say, I say down Holly! I'll take it from here. I am beautiful. ",{"act":"hangs pictures of fat people on the wall, including two fat people on a bike, the Ghostbusters Marshmallow Man, Elvis, Martin Lawrence in Big Mamma's House, Jabba the Hutt, and a fat pig"}," They are beautiful. He is beautiful.  This big fat pig is beautiful."]}
+{"who":"michael","say":["I say, I say, I say, I say down Holly! I'll take it from here. I am beautiful. ",{"act":"hangs pictures of fat people on the wall, including two fat people on a bike, the Ghostbusters Marshmallow Man, Elvis, Martin Lawrence in Big Mamma's House, Jabba the Hutt, and a fat pig"}," They are beautiful. He is beautiful. This big fat pig is beautiful."]}
 {"scene":81}
-{"who":"michael","say":"It's my sumo suit.  I just didn't inflate it all the way.  I am so glad that I bought instead of rented."}
+{"who":"michael","mode":"talking-head","say":"It's my sumo suit. I just didn't inflate it all the way. I am so glad that I bought instead of rented."}
 {"scene":82}
-{"who":"michael","say":"Body image.  We are here because there is something wrong with society."}
+{"who":"michael","say":"Body image. We are here because there is something wrong with society."}
 {"who":"jim","say":"See, you're always saying there's something wrong with society, but... maybe there's something wrong with you."}
-{"who":"michael","say":"If it's me, then society made me that way.  Now, I know a lot of you are probably asking yourself, \"Why are you dressed in a plus sized suit?\""}
+{"who":"michael","say":"If it's me, then society made me that way. Now, I know a lot of you are probably asking yourself, \"Why are you dressed in a plus sized suit?\""}
 {"who":"kevin","say":"Because you're kind of doing Michael Clump."}
 {"who":"michael","say":"How do you know Michael Clump?"}
 {"who":"oscar","say":"Because it's your making-fun-of-fat-people character."}
 {"who":"michael","say":"How dare you! Michael Clump is a celebration of fat people."}
-{"who":"oscar","say":"I think of him as more like... a monster?  What about, \"I say, I say, I say, I'll sit on you!\""}
+{"who":"oscar","say":"I think of him as more like... a monster? What about, \"I say, I say, I say, I'll sit on you!\""}
 {"who":"dwight","say":"No, no, no, it goes, it goes... look, \"I say, I say, I say, I'll sit on you!\""}
-{"who":"michael","say":"No, no, no, NO, no!  You know what?  Fat people are not monsters!  Why don't you guys have a little more sensitivity to the subject.  Bang!  Boom!  Case in point!  Look at the outside of this building.  It is ugly.  But you come inside... and it is beautiful.  Just like this unappealing fat suit.  Inside is a rather handsome, sexy, man."}
+{"who":"michael","say":"No, no, no, NO, no! You know what? Fat people are not monsters! Why don't you guys have a little more sensitivity to the subject. Bang! Boom! Case in point! Look at the outside of this building. It is ugly. But you come inside... and it is beautiful. Just like this unappealing fat suit. Inside is a rather handsome, sexy, man."}
 {"who":"dwight","say":"Vamping."}
-{"who":"michael","say":"Hey!  Why don't you just sit down, please?"}
+{"who":"michael","say":"Hey! Why don't you just sit down, please?"}
 {"who":"dwight","say":"Eh, I've been sitting all day."}
-{"who":"michael","say":["We're doing this because of you.  So why don't you just go stand somewhere else.  ",{"act":"to Ryan"}," Hey.  Hey.  You shaved?"]}
+{"who":"michael","say":["We're doing this because of you. So why don't you just go stand somewhere else. ",{"act":"to Ryan"}," Hey. Hey. You shaved?"]}
 {"who":"ryan","say":"I did."}
 {"who":"michael","say":"Why?"}
 {"who":"ryan","say":[{"act":"at a loss for words"}]}
 {"scene":83}
-{"who":"professor","say":["So, in the year 2000, fungus and even black mold was discovered growing in the cave.  Some blame it on the new air conditioning system they installed.  Some, on the high powered lights. ",{"act":"Pam's friend shows Pam a drawing mocking the professor, they laugh"}," Others feel that fungus is do to an over--"]}
+{"who":"professor","say":["So, in the year 2000, fungus and even black mold was discovered growing in the cave. Some blame it on the new air conditioning system they installed. Some, on the high powered lights. ",{"act":"Pam's friend shows Pam a drawing mocking the professor, they laugh"}," Others feel that fungus is do to an over--"]}
 {"who":"pam","to":"friend","say":"Nice."}
 {"who":"professor","say":"Quiet please."}
 {"who":"pam","say":"Sorry."}
@@ -441,10 +452,10 @@
 {"who":"dwight","say":"She should thank me."}
 {"who":"michael","say":"Ok Phyllis, thank Dwight first."}
 {"who":"phyllis","say":"Why should I have to thank him?"}
-{"who":"michael","say":"You're right, you're right.  Just, Dwight, do it.  Just say it ok."}
+{"who":"michael","say":"You're right, you're right. Just, Dwight, do it. Just say it ok."}
 {"who":"dwight","say":[{"act":"exhales"}," I apologize for creating a ruse which forced you to exercise."]}
-{"who":"michael","say":["Finally.  Right?  Ok, Phyllis you must be exhausted from standing on those gams.  Why don't you have a seat?  ",{"act":"Phyllis sits"}," Let's all clap at Phyllis. ",{"act":"everyone claps"}," Ok!  ",{"act":"in Michael Clump voice"},"  When Michael Clump wants to remind you ",{"act":"normal voice"}," that corporate... their idea, yes, was to urge you to lose weight, but more importantly what this whole thing is about, this contest is really about being healthy.  And in order to be healthy, you have to eat, Kelly.  Kelly.  ",{"act":"kneels down in front of Kelly, Dwight tries to help him down, Michael shouts gibberish at him"},"  Kelly, I want you to stand up on your chair.  Come on, stand up on your chair.  Stand up, stand up, stand up.  Somebody help her.  Here we go. ",{"act":"Kelly stands up on her chair"}," Ok, I want you to look at her.  She's a beautiful Indian woman.  Why?  What makes her beautiful?"]}
-{"who":"ryan","say":[{"act":"stands up"}," Everything.  She's perfect."]}
+{"who":"michael","say":["Finally. Right? Ok, Phyllis you must be exhausted from standing on those gams. Why don't you have a seat? ",{"act":"Phyllis sits"}," Let's all clap at Phyllis. ",{"act":"everyone claps"}," Ok! ",{"act":"in Michael Clump voice"}," When Michael Clump wants to remind you ",{"act":"normal voice"}," that corporate... their idea, yes, was to urge you to lose weight, but more importantly what this whole thing is about, this contest is really about being healthy. And in order to be healthy, you have to eat, Kelly. Kelly. ",{"act":"kneels down in front of Kelly, Dwight tries to help him down, Michael shouts gibberish at him"}," Kelly, I want you to stand up on your chair. Come on, stand up on your chair. Stand up, stand up, stand up. Somebody help her. Here we go. ",{"act":"Kelly stands up on her chair"}," Ok, I want you to look at her. She's a beautiful Indian woman. Why? What makes her beautiful?"]}
+{"who":"ryan","say":[{"act":"stands up"}," Everything. She's perfect."]}
 {"who":"meredith","say":"I like her nails."}
 {"who":"michael","say":"Ok, be more specific."}
 {"who":"meredith","say":"I like her fingernails."}
@@ -453,33 +464,33 @@
 {"who":"creed","say":"Hell of an ass."}
 {"who":"kelly","say":"...what else do people like?"}
 {"scene":85}
-{"who":"phyllis","say":"I wonder what people like about me? ... Probably my jugs."}
+{"who":"phyllis","mode":"talking-head","say":"I wonder what people like about me? ... Probably my jugs."}
 {"scene":86}
 {"who":"michael","say":"Kelly, will you just agree to stop this mess and stop trying to kill yourself?"}
-{"who":"kelly","say":"I hate dieting, I hate it so much.  I hate this worm inside of me!"}
-{"who":"michael","say":["I want you to know.  Kelly, look at me!   I want you to know that you are beautiful.  You are truly, truly beautiful.  Give me a hug.  ",{"act":"Michael hugs Kelly, his head in her chest"}," Mmmmmm."]}
+{"who":"kelly","say":"I hate dieting, I hate it so much. I hate this worm inside of me!"}
+{"who":"michael","say":["I want you to know. Kelly, look at me! I want you to know that you are beautiful. You are truly, truly beautiful. Give me a hug. ",{"act":"Michael hugs Kelly, his head in her chest"}," Mmmmmm."]}
 {"scene":87}
-{"who":"jim","say":"Summers going great.  Just spent two hours listening to Michael Clump.  I have a weird pain in my left side that I'm convinced is an ulcer.  My girlfriend lives in New York and I haven't seen her in 10 days.  How's your summer?"}
+{"who":"jim","mode":"talking-head","say":"Summers going great. Just spent two hours listening to Michael Clump. I have a weird pain in my left side that I'm convinced is an ulcer. My girlfriend lives in New York and I haven't seen her in 10 days. How's your summer?"}
 {"scene":88}
-{"who":"michael","say":"Hey Ryan, look.  Shaved off my goatee.  I am goateeless.  We are the goateeless brothers."}
+{"who":"michael","say":"Hey Ryan, look. Shaved off my goatee. I am goateeless. We are the goateeless brothers."}
 {"who":"ryan","say":"Oh..."}
 {"who":"michael","say":["Ahaha, Yep! ",{"act":"Dwight looks down depressingly and rubs his new goatee"}]}
 {"who":"oscar","say":"How was Friday night?"}
-{"who":"holly","say":"Oh, I had a good time, but it's been three days and no call.  I even have two tickets to see Counting Crows for tonight, so..."}
+{"who":"holly","say":"Oh, I had a good time, but it's been three days and no call. I even have two tickets to see Counting Crows for tonight, so..."}
 {"who":"oscar","say":"He'll call."}
 {"who":"michael","say":"Oscar, enough with the girl talk please."}
 {"who":"darryl","say":"You guys lost four pounds."}
 {"who":"michael","say":"Hey!"}
 {"who":"darryl","say":"I say we have a parade."}
 {"who":"dwight","say":"We better."}
-{"who":"michael","say":"Excellent!  Good job."}
+{"who":"michael","say":"Excellent! Good job."}
 {"scene":89}
 {"who":"jim","say":"So as it turns out, tonight is my nephews T-ball game and I kinda missed the first three, so..."}
-{"who":"pam","say":"You've already disappointed him so much.  He can't be expecting a lot from you."}
-{"who":"jim","say":"I know.  I suck."}
+{"who":"pam","say":"You've already disappointed him so much. He can't be expecting a lot from you."}
+{"who":"jim","say":"I know. I suck."}
 {"who":"dwight","say":"Yes, you do."}
 {"who":"jim","say":"Dwight says \"Hi.\""}
-{"who":"dwight","say":"I do not!  I do not say \"Hi\" Pam!"}
+{"who":"dwight","say":"I do not! I do not say \"Hi\" Pam!"}
 {"who":"jim","say":"Now he is saying \"Hi\" louder."}
 {"who":"pam","say":"I... listen, umm, we're still good for this weekend, right?"}
 {"who":"jim","say":"Umm..."}
@@ -490,40 +501,40 @@
 {"who":"jim","say":"Let's meet for lunch."}
 {"who":"dwight","say":"What are you writing about me?"}
 {"who":"pam","say":"What -- today?"}
-{"who":"jim","say":"Yeah. C'mon we'll meet halfway.  You'll be back for your 4 o'clock class."}
+{"who":"jim","say":"Yeah. C'mon we'll meet halfway. You'll be back for your 4 o'clock class."}
 {"who":"dwight","say":"I'm gonna write you both up for not working."}
 {"who":"jim","say":"I'm gonna write you up for not working."}
-{"who":"dwight","say":"Ok, well played.  Neither of us'll write the other up for not working."}
+{"who":"dwight","say":"Ok, well played. Neither of us'll write the other up for not working."}
 {"who":"pam","say":"Where?"}
-{"who":"jim","say":"The rest stop where that soda exploded on me.  Exit 17, I think.  1 o'clock."}
-{"who":"pam","say":"Alright. See you there. :"}
+{"who":"jim","say":"The rest stop where that soda exploded on me. Exit 17, I think. 1 o'clock."}
+{"who":"pam","say":"Alright. See you there. : ) P.S. I finally finished my summer project."}
 {"scene":90}
 {"who":"jim","say":[{"act":"holds up an ASCII image of Dwight"}]}
 {"scene":91}
-{"who":"michael","say":"Yeah, oh, hey.  Did he call?"}
-{"who":"holly","say":"I just got off... Kendall?  I just got off..."}
-{"who":"michael","say":"No no, did, I heard you talking to Oscar about that guy.  What, what happened?  Did he call?"}
+{"who":"michael","say":"Yeah, oh, hey. Did he call?"}
+{"who":"holly","say":"I just got off... Kendall? I just got off..."}
+{"who":"michael","say":"No no, did, I heard you talking to Oscar about that guy. What, what happened? Did he call?"}
 {"who":"holly","say":"Oh, no."}
 {"who":"michael","say":"Really?"}
 {"who":"holly","say":"No."}
 {"who":"michael","say":"Aach."}
-{"who":"holly","say":"And you know what?  I even got two tickets to see the Counting Crows tonight as a surprise.  Why do guys not call when they say they are gonna call?"}
-{"who":"michael","say":"I dunno.  I always call everybody back right away.  He'll call back though.  Give him until the end of the day, he'll call.  If he doesn't, he is loco."}
-{"who":"holly","say":"Thanks.  That's sweet.  Anyways, umm, seems like we lost to Utica by only eight pounds."}
+{"who":"holly","say":"And you know what? I even got two tickets to see the Counting Crows tonight as a surprise. Why do guys not call when they say they are gonna call?"}
+{"who":"michael","say":"I dunno. I always call everybody back right away. He'll call back though. Give him until the end of the day, he'll call. If he doesn't, he is loco."}
+{"who":"holly","say":"Thanks. That's sweet. Anyways, umm, seems like we lost to Utica by only eight pounds."}
 {"who":"michael","say":"Ugh."}
-{"who":"holly","say":"Well, at least everyone lost weight.  That's all that really matters."}
+{"who":"holly","say":"Well, at least everyone lost weight. That's all that really matters."}
 {"who":"michael","say":"Wait, do we have until the end of the day?"}
 {"scene":92}
-{"who":"holly","say":"So we're only eight pounds behind Utica.  Now, I know it's a stretch but we could weigh ourselves again at the end of the day and maybe win this thing after all."}
-{"who":"andy","say":["Leave it to me, boss.  I can get this whole office to make weight. ",{"act":"turns up thermostat"}," It's gonna be a little toasty in here. Good old fashioned sweat lodge."]}
+{"who":"holly","say":"So we're only eight pounds behind Utica. Now, I know it's a stretch but we could weigh ourselves again at the end of the day and maybe win this thing after all."}
+{"who":"andy","say":["Leave it to me, boss. I can get this whole office to make weight. ",{"act":"turns up thermostat"}," It's gonna be a little toasty in here. Good old fashioned sweat lodge."]}
 {"scene":93}
-{"who":"andy","say":"Andy Bernard does not lose contests.  He wins them... or he quits them because they are unfair."}
+{"who":"andy","mode":"talking-head","say":"Andy Bernard does not lose contests. He wins them... or he quits them because they are unfair."}
 {"scene":94}
 {"who":"michael","say":[{"act":"Kelly eating in the break room"}," Hey, is that healthy food?"]}
 {"who":"kelly","say":"Nope."}
-{"who":"michael","say":"We're trying to win a contest here, Kelly.  Please?"}
-{"who":"jim","say":"Hey, Michael.  I just scheduled lunch with a client so I might be back a little late."}
-{"who":"michael","say":"Ok, that is fine.  Just water, and be back by weigh-in, ok?"}
+{"who":"michael","say":"We're trying to win a contest here, Kelly. Please?"}
+{"who":"jim","say":"Hey, Michael. I just scheduled lunch with a client so I might be back a little late."}
+{"who":"michael","say":"Ok, that is fine. Just water, and be back by weigh-in, ok?"}
 {"who":"jim","say":"Perfect."}
 {"scene":95}
 {"who":"dwight","say":[{"act":"sprays the inside of the vending machine with bug spray"}]}
@@ -533,21 +544,21 @@
 {"who":"angela","say":"Is there any way our first dance can be to my favorite song, The Little Drummer Boy?"}
 {"who":"andy","say":"Of course!"}
 {"who":"angela","say":"Really?"}
-{"who":"andy","say":"Yeah!  I mean it's a great song.  I always thought it was bigger than Christmas anyway.  You know?"}
+{"who":"andy","say":"Yeah! I mean it's a great song. I always thought it was bigger than Christmas anyway. You know?"}
 {"who":"angela","say":"Mmhmm."}
-{"who":"andy","say":"And you know what?  The guys already know it so it's easy breezy."}
+{"who":"andy","say":"And you know what? The guys already know it so it's easy breezy."}
 {"who":"angela","say":"The guys?"}
 {"who":"andy","say":"I didn't tell you."}
 {"who":"angela","say":"Mm-mm"}
 {"who":"andy","say":"Here Comes Treble, class of '96 was available for our big day, so, I booked 'em."}
 {"who":"angela","say":"I don't think that..."}
-{"who":"andy","say":"And, they are collectively my best man.  And they are crashing with us for three weeks, so... it totally works out."}
+{"who":"andy","say":"And, they are collectively my best man. And they are crashing with us for three weeks, so... it totally works out."}
 {"who":"angela","say":"I don't know if I want your old college a capella group to be our wedding band."}
-{"who":"andy","say":"Ok, I hear you, sweetheart, but this is a deal breaker.  But you know what?  You're gonna love these guys.  Carl 1, Carl 2, Broccoli Rob, Spare Rib, Doobie, Lunch Box, Boner Champ, that's me, Pubie Lewis and the News, Hopscotch, Jingle Jangle, Sandwich.  These are the best best-man a guy could ever hope for."}
+{"who":"andy","say":"Ok, I hear you, sweetheart, but this is a deal breaker. But you know what? You're gonna love these guys. Carl 1, Carl 2, Broccoli Rob, Spare Rib, Doobie, Lunch Box, Boner Champ, that's me, Pubie Lewis and the News, Hopscotch, Jingle Jangle, Sandwich. These are the best best-man a guy could ever hope for."}
 {"who":"angela","say":[{"act":"Angela dials the phone"}," Let's talk about this later. ",{"act":"Dwight's pager buzzes"}]}
 {"who":"andy","say":["Mm-wah! ",{"act":"Angela walks away, Dwight follows"}]}
 {"scene":97}
-{"who":"pam","say":"Hey!  This is not half-way!  I did the math.  I had to drive way longer than you.  Montclair would have been closer, so you have to buy lunch."}
+{"who":"pam","say":"Hey! This is not half-way! I did the math. I had to drive way longer than you. Montclair would have been closer, so you have to buy lunch."}
 {"who":"jim","say":[{"act":"Jim gets down on one knee"}]}
 {"who":"pam","say":"What are you doing?"}
 {"who":"jim","say":"I just... couldn't wait."}
@@ -557,30 +568,30 @@
 {"who":"jim","say":"So?"}
 {"who":"pam","say":["Yes! ",{"act":"they embrace and kiss"}]}
 {"scene":98}
-{"who":"dwight","say":"God.  Where is Jim?"}
-{"who":"holly","say":"I'm calling it.  I guess that's curtains for the yoga guy."}
+{"who":"dwight","say":"God. Where is Jim?"}
+{"who":"holly","say":"I'm calling it. I guess that's curtains for the yoga guy."}
 {"who":"michael","say":"Aww, really?"}
 {"who":"holly","say":"Yeah."}
 {"who":"michael","say":"I have to say, I think the problem with that whole thing..."}
 {"who":"holly","say":"Yeah?"}
 {"who":"michael","say":"...was that he was a complete stupid idiot."}
 {"who":"holly","say":"Aww man, I really wanted to see them."}
-{"who":"michael","say":"I know.  I love Counting Crows."}
+{"who":"michael","say":"I know. I love Counting Crows."}
 {"who":"holly","say":"Look at where my seats were."}
 {"who":"michael","say":"Wow, really?"}
 {"who":"holly","say":"Yeah."}
-{"who":"michael","say":"That's a shame.  A shame to waste these.  I want to buy them from you."}
+{"who":"michael","say":"That's a shame. A shame to waste these. I want to buy them from you."}
 {"who":"holly","say":"Michael, you don't have to buy them."}
-{"who":"michael","say":"I do.  No.  I do.  I, I want to.  Trust me.  I really do."}
+{"who":"michael","say":"I do. No. I do. I, I want to. Trust me. I really do."}
 {"who":"holly","say":"Ok."}
 {"who":"michael","say":"Ok?"}
 {"who":"holly","say":"Yeah."}
-{"who":"michael","say":["Alright.  Alright!  ",{"act":"tears up tickets"},"  Just, I want you to just forget about him, ok?  Case closed.  Umm, can I pay you tomorrow?  I have like a 60 dollar limit on my ATM, so..."]}
+{"who":"michael","say":["Alright. Alright! ",{"act":"tears up tickets"}," Just, I want you to just forget about him, ok? Case closed. Umm, can I pay you tomorrow? I have like a 60 dollar limit on my ATM, so..."]}
 {"who":"holly","say":"Yeah."}
 {"who":"michael","say":"Is that good?"}
 {"who":"holly","say":"Yeah."}
 {"who":"jim","say":"Hey, sorry everybody."}
-{"who":"dwight","say":"What are you smiling about there smiley pants?  You're late."}
+{"who":"dwight","say":"What are you smiling about there smiley pants? You're late."}
 {"who":"andy","say":"Wet Tuna!"}
 {"who":"jim","say":"Hey Dwight."}
 {"who":"michael","say":"OK."}
@@ -589,75 +600,75 @@
 {"who":"dwight","say":"Dripping on me."}
 {"who":"michael","say":"Darryl, would you do the honors?"}
 {"who":"darryl","say":["Two thousand one hundred seventy-five. ",{"act":"everyone moans"}," Sorry guys."]}
-{"who":"michael","say":"Nonono, no, no, I don't want to hear moaning.  This is a good day.  You guys accomplished something big.  You lost a ton of weight, literally.  A lot of weight.  And I don't care what any stupid scale says.  You guys are all gigantic losers."}
+{"who":"michael","say":"Nonono, no, no, I don't want to hear moaning. This is a good day. You guys accomplished something big. You lost a ton of weight, literally. A lot of weight. And I don't care what any stupid scale says. You guys are all gigantic losers."}
 {"scene":99}
-{"who":"stanley","say":"I don't know about anyone else.  But it was a good summer for me.  I lost seven pounds.  And you know what?  I'm just gonna take five days off anyway."}
+{"who":"stanley","mode":"talking-head","say":"I don't know about anyone else. But it was a good summer for me. I lost seven pounds. And you know what? I'm just gonna take five days off anyway."}
 {"scene":100}
-{"who":"toby","say":[{"act":"in a hospital bed, watching Entourage in Spanish"}," Oh, I went zip lining my third day in Costa Rica.  I guess the harness wasn't strapped in exactly right.  I broke my neck.  And, I've been in the hospital five weeks now.  I still haven't seen the beach.  It's nice to have visitors."]}
-{"scene":101}
+{"who":"toby","mode":"talking-head","say":[{"act":"in a hospital bed, watching Entourage in Spanish"}," Oh, I went zip lining my third day in Costa Rica. I guess the harness wasn't strapped in exactly right. I broke my neck. And, I've been in the hospital five weeks now. I still haven't seen the beach. It's nice to have visitors."]}
+{"scene":101,"deleted":1}
 {"who":"kelly","to":"holly","say":"I'm doing the blood type diet."}
 {"who":"meredith","say":["Who gives a f",{"act":"bleep"},"?"]}
 {"who":"kelly","say":["What'd you say h",{"act":"bleep"},"?"]}
-{"who":"holly","say":"Okay, great.  I got it."}
-{"scene":102}
-{"who":"dwight","say":["Look what just arrived from the Nashua branch.  ",{"act":"reads from card attached to gift basket"}," \"Here's something to enjoy on your three non-vacation days.  Nashua branch.\" Can I send them a dead deer?"]}
-{"who":"michael","say":"No, you know what we're gonna do?  We're gonna take that and we are going to us it as a reward for the end of our competition."}
+{"who":"holly","say":"Okay, great. I got it."}
+{"scene":102,"deleted":1}
+{"who":"dwight","say":["Look what just arrived from the Nashua branch. ",{"act":"reads from card attached to gift basket"}," \"Here's something to enjoy on your three non-vacation days. Nashua branch.\" Can I send them a dead deer?"]}
+{"who":"michael","say":"No, you know what we're gonna do? We're gonna take that and we are going to us it as a reward for the end of our competition."}
 {"who":"dwight","say":"Classy."}
-{"scene":103}
-{"who":"dwight","say":"My dream vacation?  I sleep in, putter around the farm, go fishing for a few hours, take a long run in the forest, check the traps.  Then the sun comes up and I head into work, which is empty, because everyone else is out of town on vacation."}
-{"scene":104}
-{"who":"oscar","say":[{"act":"seeing Kevin throw out bunch of M&Ms"},"  Nice job, Kevin. ",{"act":"Kevin fills jar back up with another candy"}]}
-{"scene":105}
-{"who":"oscar","say":"I'm pretty fit.  But in the gay community, there's a lot of pressure to be ripped.  I got straight abs.  I want gay abs."}
-{"scene":106}
+{"scene":103,"deleted":1}
+{"who":"dwight","mode":"talking-head","say":"My dream vacation? I sleep in, putter around the farm, go fishing for a few hours, take a long run in the forest, check the traps. Then the sun comes up and I head into work, which is empty, because everyone else is out of town on vacation."}
+{"scene":104,"deleted":1}
+{"who":"oscar","say":[{"act":"seeing Kevin throw out bunch of M&Ms"}," Nice job, Kevin. ",{"act":"Kevin fills jar back up with another candy"}]}
+{"scene":105,"deleted":1}
+{"who":"oscar","mode":"talking-head","say":"I'm pretty fit. But in the gay community, there's a lot of pressure to be ripped. I got straight abs. I want gay abs."}
+{"scene":106,"deleted":1}
 {"who":"oscar","say":"Can you turn the heat down now - it's oppressive."}
-{"who":"andy","say":"Yeah, totally.  I'm sorry, Oscar.  Yeah, I didn't realize it was bothering you."}
+{"who":"andy","say":"Yeah, totally. I'm sorry, Oscar. Yeah, I didn't realize it was bothering you."}
 {"who":"oscar","say":"It's just..."}
 {"who":"andy","say":"'Cause it's kind of bothering all of us, 'cause it's really hot, you know, it's hot, so we can lose weight, so we don't screw up this whole contest for the entire freaking office, but if you want, I'll turn it down."}
-{"scene":107}
-{"who":"michael","say":"Hello, hello.  Hey!  Your face is almost back to normal."}
+{"scene":107,"deleted":2}
+{"who":"michael","say":"Hello, hello. Hey! Your face is almost back to normal."}
 {"who":"meredith","say":"One more kid calls me \"Hellboy,\" I swear to God..."}
-{"who":"dwight","say":"Oh, you wish.  Hellboy's a hero."}
-{"scene":108}
-{"who":"meredith","say":"These guys took me out on their fishing boat.  I don't think I caught anything."}
-{"scene":109}
+{"who":"dwight","say":"Oh, you wish. Hellboy's a hero."}
+{"scene":108,"deleted":2}
+{"who":"meredith","mode":"talking-head","say":"These guys took me out on their fishing boat. I don't think I caught anything."}
+{"scene":109,"deleted":2}
 {"who":"oscar","say":"Have you been to the beach yet?"}
-{"who":"toby","say":[{"act":"on the computer"}," No, but I'm going zip lining tomorrow, through the, through the rainforest, with this cool couple I, I met at my hotel.  Wo-woman's amazing..."]}
-{"who":"michael","say":"Hey, Oscar!  Come on, let's go!"}
+{"who":"toby","say":[{"act":"on the computer"}," No, but I'm going zip lining tomorrow, through the, through the rainforest, with this cool couple I, I met at my hotel. Wo-woman's amazing..."]}
+{"who":"michael","say":"Hey, Oscar! Come on, let's go!"}
 {"who":"oscar","say":"Okay, Toby, I gotta go."}
-{"who":"toby","say":["Hey, is that Michael?  Does he miss me?  ",{"act":"laughs"},"  Uh, Oscar?  Are you there?  Hello? ",{"act":"sighs"}]}
-{"scene":110}
+{"who":"toby","say":["Hey, is that Michael? Does he miss me? ",{"act":"laughs"}," Uh, Oscar? Are you there? Hello? ",{"act":"sighs"}]}
+{"scene":110,"deleted":2}
 {"who":"michael","say":"I am suspending you without pay for the rest of the year."}
 {"who":"jim","say":"No, you're not."}
-{"who":"michael","say":["Okay, no, I am not.  Dwight! ",{"act":"Dwight runs into Michael's office"},"  I want you to take Jim's chair.  No!  No!  His chair at his desk.  He gets it back on Friday."]}
+{"who":"michael","say":["Okay, no, I am not. Dwight! ",{"act":"Dwight runs into Michael's office"}," I want you to take Jim's chair. No! No! His chair at his desk. He gets it back on Friday."]}
 {"who":"dwight","say":"All right!"}
 {"who":"michael","say":"I want you to get your ass out of my face."}
-{"scene":111}
+{"scene":111,"deleted":2}
 {"who":"jim","say":[{"act":"sitting on a stack of paper"}," Yeah, well, if you're only free till three on Sunday and I can't get there till one, then it's gonna be pretty tight."]}
 {"who":"michael","say":[{"act":"from his office"}," That's what she said."]}
 {"who":"jim","say":[{"act":"as Dwight tries to take paper out from under him"}," Hey, can you not?"]}
-{"who":"dwight","say":"Can you not?  No sitting devices, Michael's rules."}
-{"who":"jim","say":"No, no, no, definitely, definitely.  Yes.  Next weekend, then.  All right!  I love you, too."}
+{"who":"dwight","say":"Can you not? No sitting devices, Michael's rules."}
+{"who":"jim","say":"No, no, no, definitely, definitely. Yes. Next weekend, then. All right! I love you, too."}
 {"who":"dwight","say":["Gah! ",{"act":"tries to dislodge paper with his feet"}]}
-{"scene":112}
+{"scene":112,"deleted":2}
 {"who":"darryl","say":"Hey, um, my daughter said you traded her a headband for her Nintendo DS?"}
 {"who":"kelly","say":"Oh yeah, she loves that headband."}
 {"who":"darryl","say":"She's six."}
 {"who":"kelly","say":"She manipulates you."}
 {"who":"darryl","say":"Okay, I'm gonna need you to make this right or else we can't be right."}
 {"who":"kelly","say":"I never know when you're kidding."}
-{"scene":113}
+{"scene":113,"deleted":3}
 {"who":"jan","say":"I can't feel... I can't feel anything that you're doing, Michael."}
 {"who":"michael","say":"Well..."}
 {"who":"jan","say":"It's like nothing's happening."}
-{"who":"michael","say":"You're...you know what?  I read in one of those books that you're not even supposed to give foot massages because it can induce labor."}
+{"who":"michael","say":"You're...you know what? I read in one of those books that you're not even supposed to give foot massages because it can induce labor."}
 {"who":"jan","say":"Oh, just stop making excuses and just dig in there."}
 {"who":"michael","say":"I'm digging."}
-{"scene":114}
-{"who":"jim","say":["When Michael told us that Jan was pregnant, he led us all to believe that he was the father... by telling us he was the father.  But then we got this e-mail from Jan.  ",{"act":"waves paper and reads from it"}," \"Hi, everyone!  Jan here, writing to share some wonderful news and to quash a rumor.  First, the great news - I am expecting.  The beautiful baby inside me will be ready to meet the world this fall just a few months before the launch of the new Serenity by Jan line (shameless plug, I know, don't hate me, LOL).  Anyway, I also wanted to clarify that the father is not anyone that you or I have ever met.  Remember, no matter how excited someone is about my baby, it does not make them the father.  Best, Jan.  P.S. Hope to ship you something soon.\""]}
-{"scene":115}
-{"who":"michael","say":"I can't wait to be a father.  I'm going to smother that baby."}
-{"scene":116}
+{"scene":114,"deleted":3}
+{"who":"jim","mode":"talking-head","say":["When Michael told us that Jan was pregnant, he led us all to believe that he was the father... by telling us he was the father. But then we got this e-mail from Jan. ",{"act":"waves paper and reads from it"}," \"Hi, everyone! Jan here, writing to share some wonderful news and to quash a rumor. First, the great news - I am expecting. The beautiful baby inside me will be ready to meet the world this fall just a few months before the launch of the new Serenity by Jan line (shameless plug, I know, don't hate me, LOL). Anyway, I also wanted to clarify that the father is not anyone that you or I have ever met. Remember, no matter how excited someone is about my baby, it does not make them the father. Best, Jan. P.S. Hope to ship you something soon.\""]}
+{"scene":115,"deleted":3}
+{"who":"michael","mode":"talking-head","say":"I can't wait to be a father. I'm going to smother that baby."}
+{"scene":116,"deleted":3}
 {"who":"jan","say":["Uh, new wicks from Craft Corner, uh, this dress ",{"act":"hands Michael bag"}," returned to Suburban Casuals, and uh, panty liners."]}
 {"who":"michael","say":"I really, I don't want to get panty liners, please..."}
 {"who":"jan","say":"Well, I, you said you wanted to help, so I..."}
@@ -669,6 +680,6 @@
 {"who":"dwight","say":"Okay."}
 {"who":"jan","say":"Would you just call me when you're done with the errands, Michael?"}
 {"who":"michael","say":"Yes."}
-{"who":"dwight","say":[{"act":"as Jan leaves room"}," Careful.  Hmm.  She was a keeper."]}
+{"who":"dwight","say":[{"act":"as Jan leaves room"}," Careful. Hmm. She was a keeper."]}
 {"who":"michael","say":"I want you to get the panty liners."}
 {"who":"dwight","say":"Done."}

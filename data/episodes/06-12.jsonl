@@ -7,7 +7,7 @@
 {"who":"everyone","say":"Merry Christmas."}
 {"who":"dwight","say":"Merry Christmas. Good."}
 {"scene":2}
-{"who":"dwight","say":["My diabolical plot is on hold for Christmas. My heart just melts with the sound of children singing. Hmmph! ",{"act":"laughs"}," Not really! I'm just tired. The days are short. I don't know. Maybe I'm depressed."]}
+{"who":"dwight","mode":"talking-head","say":["My diabolical plot is on hold for Christmas. My heart just melts with the sound of children singing. Hmmph! ",{"act":"laughs"}," Not really! I'm just tired. The days are short. I don't know. Maybe I'm depressed."]}
 {"scene":3}
 {"who":"dwight","say":"It is time to unveil the tree."}
 {"who":"oscar","say":"Hey, Rockefeller Center!"}
@@ -41,7 +41,7 @@
 {"who":"erin","say":["Hello. Sorry guys. ",{"act":"louder, face is scratched up."}," Sorry guys. I'm not sure I've earned the right to make announcements yet. But whoever is giving me the Twelve Days of Christmas? As my Secret Santa? Please stop. I can't take it anymore. My cat killed a turtledove; the French hens have started pulling out my hair to make a nest. Please. Stop."]}
 {"who":"kelly","say":["What psycho would send that as a gift? ",{"act":"Kelly hugs Erin"}]}
 {"scene":5}
-{"who":"andy","say":["I begged Dwight and Jim to give me Erin for Secret Santa. And I decided to give Erin the Twelve days of Christmas. Is it my fault that the first eight days is basically thirty birds? ",{"act":"six geese are inside Erin's car"}]}
+{"who":"andy","mode":"talking-head","say":["I begged Dwight and Jim to give me Erin for Secret Santa. And I decided to give Erin the Twelve days of Christmas. Is it my fault that the first eight days is basically thirty birds? ",{"act":"six geese are inside Erin's car"}]}
 {"scene":6}
 {"who":"phyllis","say":"Ho ho ho! Merry Christmas boys and girls! It's me, Santa Claus!"}
 {"who":"dwight","say":"Hey Santa!"}
@@ -50,7 +50,7 @@
 {"who":"kevin","say":"Congrats Phil!"}
 {"who":"erin","say":"It's so edgy!"}
 {"scene":7}
-{"who":"phyllis","say":["I have been wanting to be Santa for years. I believe I have the right temperament, and the figure to do the job well. I slipped a note to Jim eleven weeks ago, and he said I could do it. ",{"act":"she awkwardly hugs Jim"}," It's been a long journey... but ",{"act":"sniffles"}," I'm Santa Claus!"]}
+{"who":"phyllis","mode":"talking-head","say":["I have been wanting to be Santa for years. I believe I have the right temperament, and the figure to do the job well. I slipped a note to Jim eleven weeks ago, and he said I could do it. ",{"act":"she awkwardly hugs Jim"}," It's been a long journey... but ",{"act":"sniffles"}," I'm Santa Claus!"]}
 {"scene":8}
 {"who":"pam","say":"So Santa, what can we expect from this party?"}
 {"who":"phyllis","say":"It's going to be a very jolly time if you've been good!"}
@@ -60,11 +60,11 @@
 {"who":"jim","say":"Hey, Creed, we covered it. Lump of coal!"}
 {"who":"phyllis","say":"Yeah."}
 {"scene":9}
-{"who":"dwight","say":"For several weeks, my Secret Santa has been giving me pieces of a machine that I've been attempting to assemble. I'm suspicious of this because I had the exact same idea, for catching Osama bin Laden. I would simply send him a different piece each day. He would assemble it, to find himself... in jail!"}
+{"who":"dwight","mode":"talking-head","say":"For several weeks, my Secret Santa has been giving me pieces of a machine that I've been attempting to assemble. I'm suspicious of this because I had the exact same idea, for catching Osama bin Laden. I would simply send him a different piece each day. He would assemble it, to find himself... in jail!"}
 {"scene":10}
 {"who":"pam","say":"You know Oscar every time I make this lasagna people ask me if it's a family recipe, but really, I just get the recipe from the box!"}
 {"who":"oscar","say":"That's funny."}
-{"who":"pam","say":["Is it funny? I thought it was more ...interesting, than funny. ",{"act":"she walks over to see Oscar at the window looking down on man catching a football in parking lot"},"  I think my water just broke!"]}
+{"who":"pam","say":["Is it funny? I thought it was more ...interesting, than funny. ",{"act":"she walks over to see Oscar at the window looking down on man catching a football in parking lot"}," I think my water just broke!"]}
 {"who":"oscar","say":"That's too funny."}
 {"scene":11}
 {"who":"pam","say":"Oscar and the warehouse guy! Go Oscar! Go gay warehouse guy!"}
@@ -85,10 +85,10 @@
 {"who":"jim","say":"I'm not gonna go tell Phyllis that she can't be Santa."}
 {"who":"michael","say":"Fine! Then do it anonymously. Ransom note style. You can- I -you know what, I have a bunch of letters cut out of magazines in my desk. You can use those."}
 {"scene":14}
-{"who":"michael","say":"If this were Russia, yeah sure. Everyone would go to one Santa, and there would be a line around the block and once you sat on her lap and she'd ask you what you wanted, you would say probably \"freedom.\" At which point the KGB would arrest you and send you to Siberia. It's a good thing Russia doesn't exist anymore."}
+{"who":"michael","mode":"talking-head","say":"If this were Russia, yeah sure. Everyone would go to one Santa, and there would be a line around the block and once you sat on her lap and she'd ask you what you wanted, you would say probably \"freedom.\" At which point the KGB would arrest you and send you to Siberia. It's a good thing Russia doesn't exist anymore."}
 {"scene":15}
 {"who":"michael","manner":"santa voice","say":"Ho ho ho! Why pay more to sit next to old Tranny Claus over there, when you can sit on my lap. Phyllis is only ... pretending to be a man, I'm the real thing. Sit down on my lap and there will be no doubt!"}
-{"who":"group","manner":"mutters","say":"Okay..."}
+{"who":"group","manner":"muttering","say":"Okay..."}
 {"who":"michael","say":["No it's not, not like penis-wise. ",{"act":"as Santa"}," Hello little boy, what's your name?"]}
 {"who":"kevin","say":"Michael it's me, Kevin. Phyllis says I'm too big for her lap."}
 {"who":"michael","say":"Oh! I am so sorry that Phyllis hates you. And hates your body. But, Santa remembers a reindeer that was just a tiny bit different as well."}
@@ -161,7 +161,7 @@
 {"who":"jim","say":["Who wants Phyllis as Santa? ",{"act":"most everyone raises their hand"}]}
 {"who":"michael","say":["No no no wait! No! There are other choices, there is information that we -",{"act":"Dwight counts the raised hands"}," Are you kidding me? Kevin? After you almost killed me?"]}
 {"who":"kevin","say":"Michael I had you. I just want to try Phyllis."}
-{"who":"jim","say":["And if you want Michael as Santa, raise your hand. ",{"act":"Michael, then Dwight raises hand"},"  Can I get you some punch?"]}
+{"who":"jim","say":["And if you want Michael as Santa, raise your hand. ",{"act":"Michael, then Dwight raises hand"}," Can I get you some punch?"]}
 {"who":"michael","say":["I'll get some punch. That looks delicious. ",{"act":"shoves Santa hat into punch"}]}
 {"who":"everyone","say":"Aw, Michael!"}
 {"scene":20}
@@ -175,7 +175,7 @@
 {"scene":21}
 {"who":"phyllis","say":["In the North Pole I spend many nights alone tinkering with toys. So today, let's put a twinkle in Ole Kris Kringle's eye! Let the party begin! ",{"act":"Dwight plugs in tree lights, office applauds."}]}
 {"scene":22}
-{"who":"michael","say":"I don't ask for much for Christmas, I really don't. It's not like I'm begging people to buy me diamonds and ...broach pendants. \"Oh buy me something expensive or I'm gonna kill myself.\"  That's not - I don't care about that. All I want to be is Santa. And, you want to take that away from me?  Fine. Go ahead. But when you need my help because I am ruining everything, don't look at me."}
+{"who":"michael","mode":"talking-head","say":"I don't ask for much for Christmas, I really don't. It's not like I'm begging people to buy me diamonds and ...broach pendants. \"Oh buy me something expensive or I'm gonna kill myself.\" That's not - I don't care about that. All I want to be is Santa. And, you want to take that away from me? Fine. Go ahead. But when you need my help because I am ruining everything, don't look at me."}
 {"scene":23}
 {"who":"michael","say":["Behold! ",{"act":"extends his arms"}," Jesus Christ. And I bring to you glad Christmas tidings. I want to remind everyone the true meaning of Christmas. ",{"act":"Angela claps"}," Those of you who wish to join me, that's great. I'm excited by that. And those of you who don't, I forgive you. But I never forget."]}
 {"who":"toby","say":"Wow Michael, like this must be obvious how wrong this is."}
@@ -193,7 +193,7 @@
 {"who":"pam","say":"Have you talked to him?"}
 {"who":"oscar","say":"Who?"}
 {"who":"pam","say":"Matt?"}
-{"who":"oscar","say":["Is it that obvious?  ",{"act":"Pam starts towards Matt"}," No- hey..."]}
+{"who":"oscar","say":["Is it that obvious? ",{"act":"Pam starts towards Matt"}," No- hey..."]}
 {"who":"pam","say":["Mmm! Good pate, right? ",{"act":"Matt nods yes"}," Oscar made it. Have you met Oscar?"]}
 {"who":"matt","say":"I don't think so."}
 {"who":"pam","say":"Hey, Oscar, come here. Oscar, this is Matt, and um, Matt loves your pate."}
@@ -202,7 +202,7 @@
 {"who":"oscar","say":"Okay Pam."}
 {"who":"pam","say":"Okay."}
 {"scene":26}
-{"who":"pam","say":"Yes! They're the only two gay guys I know. But they should be together."}
+{"who":"pam","mode":"talking-head","say":"Yes! They're the only two gay guys I know. But they should be together."}
 {"scene":27}
 {"who":"phyllis","say":"This just arrived from the Dunder Mifflin North Pole branch!"}
 {"who":"dwight","say":["We don't have a North Pole branch. Idiot. ",{"act":"grabs package"}]}
@@ -251,13 +251,13 @@
 {"who":"david-wallace","say":"Goodbye Michael."}
 {"who":"michael","say":"Oh my God."}
 {"scene":29}
-{"who":"michael","say":"Earlier today this office needed a Santa. And then it needed a second Santa. And then it needed a Jesus. And now, it needs a Michael. And that's one suit Phyllis cannot fit into."}
+{"who":"michael","mode":"talking-head","say":"Earlier today this office needed a Santa. And then it needed a second Santa. And then it needed a Jesus. And now, it needs a Michael. And that's one suit Phyllis cannot fit into."}
 {"scene":30}
 {"who":"michael","say":"Hey. How's everybody doing?"}
 {"who":"jim","say":"Not great. You heckled Santa for an hour and a half."}
 {"who":"michael","say":"That was a different guy. That was Jesus. Jesus sort of ruined the party. Hurt petulant Jesus."}
-{"who":"angela","say":"Are you serious?  This is so offensive."}
-{"who":"michael","say":"You know what's even more offensive, is baling on this party because some...  jerk ruined the first part of it. Dwight come here. Here's my debit card, I want you to go pick up a bunch of pizzas and meet me in the conference room."}
+{"who":"angela","say":"Are you serious? This is so offensive."}
+{"who":"michael","say":"You know what's even more offensive, is baling on this party because some... jerk ruined the first part of it. Dwight come here. Here's my debit card, I want you to go pick up a bunch of pizzas and meet me in the conference room."}
 {"who":"dwight","say":"What's your pin number?"}
 {"who":"michael","say":["I don't want to say. But, \"it's fun to stay at the -\" ",{"act":"nods to fill in blank, but Dwight doesn't know"}]}
 {"who":"michael","say":"\"It's fun to stay at the -\""}
@@ -269,9 +269,9 @@
 {"who":"andy","say":"Well it's the thought that counts."}
 {"who":"erin","say":["What were you thinking? ",{"act":"Andy freezes"}]}
 {"scene":32}
-{"who":"andy","say":"I suppose a gentlemen might... throw in the towel, at this point. Guess what? Not gonna happen."}
+{"who":"andy","mode":"talking-head","say":"I suppose a gentlemen might... throw in the towel, at this point. Guess what? Not gonna happen."}
 {"scene":33}
-{"who":"michael","say":"You know what, Christmas isn't about Santa, or Jesus. It's about the workplace. All of you feel like my family. Ryan, you are my son. And Pam, you're my wife. And Jim. And Angela and Phyllis, you are my Grandmas.  And Stanley, you're our mailman. And I can't help but look at all your wonderful beautiful faces and think, \"How could they do this to us?\""}
+{"who":"michael","say":"You know what, Christmas isn't about Santa, or Jesus. It's about the workplace. All of you feel like my family. Ryan, you are my son. And Pam, you're my wife. And Jim. And Angela and Phyllis, you are my Grandmas. And Stanley, you're our mailman. And I can't help but look at all your wonderful beautiful faces and think, \"How could they do this to us?\""}
 {"who":"jim","say":"What?"}
 {"who":"pam","say":["How could we do what? ",{"act":"general murmur"}]}
 {"who":"michael","say":["It's not... Nevermind. Nothing. ",{"act":"arguing voices"}]}
@@ -289,7 +289,7 @@
 {"who":"dwight","say":"Awww!"}
 {"who":"michael","say":["He said, we have been sold. ",{"act":"upset murmurs"}]}
 {"who":"jim","say":"What?"}
-{"who":"dwight","say":["Aaaarrhh!  ",{"act":"kicks over Christmas tree"}]}
+{"who":"dwight","say":["Aaaarrhh! ",{"act":"kicks over Christmas tree"}]}
 {"who":"michael","say":"Dwight! Jesus!"}
 {"who":"angela","say":"Come on!"}
 {"who":"jim","say":"Michael, wait. So they said we are sold?"}
@@ -301,7 +301,7 @@
 {"who":"jim","say":"No, you won't, because he's not picking up his phone."}
 {"who":"michael","say":"Yes, I will. Because I always know how to get through to him."}
 {"scene":34}
-{"who":"michael","say":"He told me where his kids go to school. I call the school, I tell them I'm a pediatrician. They patch me through to his secretary. I use my little girl voice. Badda bing, badda boom."}
+{"who":"michael","mode":"talking-head","say":"He told me where his kids go to school. I call the school, I tell them I'm a pediatrician. They patch me through to his secretary. I use my little girl voice. Badda bing, badda boom."}
 {"scene":35}
 {"who":"david-wallace","say":"Hey Sweetie, what is it?"}
 {"who":"michael","say":"It's not sweetie, it's Michael Scott."}
@@ -320,7 +320,7 @@
 {"who":"david-wallace","say":"I am not supposed to... Okay. Guys. I was really only talking about Alan, myself, a few other execs you don't know."}
 {"who":"jim","say":"Oh my God, David. That's horrible."}
 {"who":"meredith","say":"How 'bout us? It's Meredith. By the way, your wife is a very lucky woman."}
-{"who":"david-wallace","say":"Look. They're buying the company for the distribution. You guys are the only thing about this company that works.  So congratulations."}
+{"who":"david-wallace","say":"Look. They're buying the company for the distribution. You guys are the only thing about this company that works. So congratulations."}
 {"who":"michael","say":"We're not fired?"}
 {"who":"david-wallace","say":"No! No, and congratulations."}
 {"who":"michael","say":["Yeah! ",{"act":"office erupts in cheers and applause and hugs"}," It's a Christmas miracle!"]}
@@ -352,7 +352,7 @@
 {"who":"matt","say":"It's Matt."}
 {"who":"oscar","say":["Right, Matt. ",{"act":"Matt leaves"}," I know what I'm doing, Pam."]}
 {"scene":43}
-{"who":"dwight","say":["Oh man! ",{"act":"Dwight dropped a walnut into the nutcracker"}," I can use this for so many nuts! Macadamias, Brazil nuts, pecans, almonds. Clams, snails..."]}
+{"who":"dwight","mode":"talking-head","say":["Oh man! ",{"act":"Dwight dropped a walnut into the nutcracker"}," I can use this for so many nuts! Macadamias, Brazil nuts, pecans, almonds. Clams, snails..."]}
 {"scene":44}
 {"who":"michael","say":"Hi Santa."}
 {"who":"phyllis","say":["Hi Michael. ",{"act":"Michael sits on her lap"}," Mm. 'kay."]}
@@ -368,7 +368,7 @@
 {"who":"phyllis","say":"I'm really sorry. It was earlier today."}
 {"who":"michael","say":"Okay."}
 {"who":"phyllis","say":"Hi sweetie."}
-{"who":"bob","say":"You okay baby?"}
+{"who":"bob-vance","say":"You okay baby?"}
 {"who":"phyllis","say":["I'm good baby. ",{"act":"they kiss, both dressed as Santa"}]}
 {"who":"michael","say":"Oh God. Get a room Santas!"}
 {"scene":45}

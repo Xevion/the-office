@@ -1,17 +1,19 @@
 {"scene":1}
-{"who":"deangelo","say":"So, coasting time is officially over.  Big changes are comin', and they're comin' fast.  If you don't like 'em, this is called a door.  You can walk right through it.  Alright.  I'm not here to be your friend.  I like my life outside of this place.  I live to leave at 5.  Change number one:"}
+{"who":"deangelo","say":"So, coasting time is officially over. Big changes are comin', and they're comin' fast. If you don't like 'em, this is called a door. You can walk right through it. Alright. I'm not here to be your friend. I like my life outside of this place. I live to leave at 5. Change number one: Darryl. Per your request, the company is sending you to business school at night. Full ride. Deal with it."}
+{"who":"darryl","say":"Seriously?"}
+{"who":"deangelo","say":"Stone cold seriously."}
 {"scene":2}
-{"who":"deangelo","say":"They are trying to figure me out.  And I don't like it.  Once they figure me out, they start to tell me what I want to hear.  And I need to quickly figure out who's a good worker and who is simply a good mind reader.  Because as soon as I'm hearing what I want to hear, I'm not gonna care."}
+{"who":"deangelo","mode":"talking-head","say":"They are trying to figure me out. And I don't like it. Once they figure me out, they start to tell me what I want to hear. And I need to quickly figure out who's a good worker and who is simply a good mind reader. Because as soon as I'm hearing what I want to hear, I'm not gonna care."}
 {"scene":3}
 {"who":"deangelo","say":"Change two, Toby, you're gettin' a new chair."}
 {"who":"toby","say":"Thanks."}
-{"who":"deangelo","say":"Don't thank me!  Hey, don't thank me, guy!  Okay?  And I don't care if you like it."}
+{"who":"deangelo","say":"Don't thank me! Hey, don't thank me, guy! Okay? And I don't care if you like it."}
 {"who":"oscar","say":"These sound like good ideas, why wouldn't we like them?"}
-{"who":"deangelo","say":["I don't care what your favorite flavor is.  Here's a bowl of ice cream.  You either like it or you don't.  ",{"act":"Andy nods"}," That's my attitude right now in this room, that's my attitude on Ice Cream Thursdays.  Alright?  Clear?  Any questions?"]}
-{"who":"kevin","say":["This all sounds great to me.  ",{"act":"hesitates"}," But I could see how some people might think that they're bad.  I don't know what to think."]}
-{"who":"deangelo","say":"That is a s-  astute observation, Kevin."}
+{"who":"deangelo","say":["I don't care what your favorite flavor is. Here's a bowl of ice cream. You either like it or you don't. ",{"act":"Andy nods"}," That's my attitude right now in this room, that's my attitude on Ice Cream Thursdays. Alright? Clear? Any questions?"]}
+{"who":"kevin","say":["This all sounds great to me. ",{"act":"hesitates"}," But I could see how some people might think that they're bad. I don't know what to think."]}
+{"who":"deangelo","say":"That is a s- astute observation, Kevin."}
 {"scene":4}
-{"who":"deangelo","say":["Kev's got me pegged.  ",{"act":"chuckles"}]}
+{"who":"deangelo","say":["Kev's got me pegged. ",{"act":"chuckles"}]}
 {"scene":5}
 {"who":"deangelo","say":"It blows away Vermont in the fall."}
 {"who":"darryl","say":"Snap, for real?"}
@@ -20,10 +22,10 @@
 {"who":"pam","say":"Okay."}
 {"who":"deangelo","say":[{"act":"continuing to talk to Darryl"}," And if you're really serious, you should go in the spring."]}
 {"who":"pam","say":"Because of the flowers."}
-{"who":"deangelo","say":"No.  Because the entire state smells like Earth."}
+{"who":"deangelo","say":"No. Because the entire state smells like Earth."}
 {"who":"pam","say":"Dogwoods, or just the Earth."}
 {"who":"deangelo","say":"Yes, Pam."}
-{"who":"pam","say":["Hey, well, good morning.  I think I have good news for you today.  I found your new executive assistant.  My friend Carla.  ",{"act":"looking at resume"},"  She's got great experience.  We even considered making her Cece's godmother, but she had this boyfriend at the time- but here's her resume."]}
+{"who":"pam","say":["Hey, well, good morning. I think I have good news for you today. I found your new executive assistant. My friend Carla. ",{"act":"looking at resume"}," She's got great experience. We even considered making her Cece's godmother, but she had this boyfriend at the time- but here's her resume."]}
 {"who":"deangelo","say":"Put it with the rest."}
 {"who":"pam","say":"Okay."}
 {"scene":6}
@@ -31,64 +33,64 @@
 {"who":"jim","say":"Hey!"}
 {"who":"andy","say":"Hey!"}
 {"who":"pam","say":"Oh my God, he hates me!"}
-{"who":"jim","say":"No he doesn't.  You just get so nervous and hyper around him."}
+{"who":"jim","say":"No he doesn't. You just get so nervous and hyper around him."}
 {"who":"pam","say":"I know."}
 {"who":"jim","say":["Every time there's a silence, your brain's like \"Heh-heh-huh-huh\" ",{"act":"imitating crying"},"."]}
 {"who":"pam","say":"Is that what he tells you at your little inner circle meetings?"}
-{"who":"jim","say":"Careful.  There is no inner circle."}
+{"who":"jim","say":"Careful. There is no inner circle."}
 {"scene":7}
-{"who":"andy","say":"Oh, there's an inner circle.  Oh yeah."}
+{"who":"andy","mode":"talking-head","say":"Oh, there's an inner circle. Oh yeah."}
 {"scene":8}
-{"who":"jim","say":"There is no inner circle.  Deangelo just prefers to delegate a few things, to a few guys."}
+{"who":"jim","mode":"talking-head","say":"There is no inner circle. Deangelo just prefers to delegate a few things, to a few guys."}
 {"scene":9}
-{"who":"kevin","say":["Jim only says that because he's in the inner circle.  I also say that because I am also in the inner circle.  Did you get that, Ma?  Your boy, Kevin Malone, is IN the inner circle!  ",{"act":"thinks"}," Which doesn't exist."]}
+{"who":"kevin","mode":"talking-head","say":["Jim only says that because he's in the inner circle. I also say that because I am also in the inner circle. Did you get that, Ma? Your boy, Kevin Malone, is IN the inner circle! ",{"act":"thinks"}," Which doesn't exist."]}
 {"scene":10}
-{"who":"deangelo","say":[{"act":"holding two cups of coffee"}," There he is!  Got ya coffee.  ",{"act":"offers cup to Dwight"}]}
-{"who":"dwight","say":["Oh, wow, thank you.  That was so kind of you.  ",{"act":"throws cup in the garbage"}]}
+{"who":"deangelo","say":[{"act":"holding two cups of coffee"}," There he is! Got ya coffee. ",{"act":"offers cup to Dwight"}]}
+{"who":"dwight","say":["Oh, wow, thank you. That was so kind of you. ",{"act":"throws cup in the garbage"}]}
 {"who":"deangelo","say":"Not a coffee guy, I take it."}
-{"who":"dwight","say":"It's just that I own the coffee shop.  So, once you've seen sausage being made, all you want to do is make sausage, because it's so much fun."}
-{"who":"deangelo","say":"Listen.  I've got a sixer.  \"Automatic for the People\" on the jukebox.  Let's hit the park after sundown.  Come on!  Pick up some sausage if you want."}
+{"who":"dwight","say":"It's just that I own the coffee shop. So, once you've seen sausage being made, all you want to do is make sausage, because it's so much fun."}
+{"who":"deangelo","say":"Listen. I've got a sixer. \"Automatic for the People\" on the jukebox. Let's hit the park after sundown. Come on! Pick up some sausage if you want."}
 {"who":"dwight","say":["I think you'll find what you're looking for ",{"act":"points toward Oscar"}," over there."]}
 {"scene":11}
-{"who":"deangelo","say":"No matter how many times I reach out to Dwight, he doesn't seem to want anything to do with me.  It reminds me of my relationship with my son.  Except there, I'm the Dwight."}
+{"who":"deangelo","mode":"talking-head","say":"No matter how many times I reach out to Dwight, he doesn't seem to want anything to do with me. It reminds me of my relationship with my son. Except there, I'm the Dwight."}
 {"scene":12}
-{"who":"deangelo","say":"Who's the biggest client in the state?  I say we go get 'em, whatever it takes.  Huh?  What do you guys say?"}
+{"who":"deangelo","say":"Who's the biggest client in the state? I say we go get 'em, whatever it takes. Huh? What do you guys say?"}
 {"who":"kevin","say":"Yes!"}
-{"who":"deangelo","say":"Right!  Or my other idea, 50,000 tiny clients."}
+{"who":"deangelo","say":"Right! Or my other idea, 50,000 tiny clients."}
 {"who":"kevin","say":"Yeah, I say we just go for it!"}
-{"who":"deangelo","say":[{"act":"shoots mini basketball at hoop on office door, misses badly"}," Is that ball lighter than usual?  Is that a Chinatown knockoff?"]}
+{"who":"deangelo","say":[{"act":"shoots mini basketball at hoop on office door, misses badly"}," Is that ball lighter than usual? Is that a Chinatown knockoff?"]}
 {"who":"jim","say":"That's Toys R Us, I think."}
-{"who":"deangelo","say":["No, that's definitely a knockoff.  You can feel the center of gravity's off.  Feel that.  ",{"act":"throws ball to Gabe"},"  What do you think?"]}
-{"who":"gabe","say":[{"act":"holding ball in open palm"}," Oh, yeah, totally.  Jim, you got ripped off big time."]}
-{"who":"deangelo","say":[{"act":"calling for the ball"}," Deangelo! ",{"act":"shoots and makes it"},"  See what I did there?  That's what you need to do.  ",{"act":"makes shooting gesture"}," It's that little English.  The British are coming."]}
+{"who":"deangelo","say":["No, that's definitely a knockoff. You can feel the center of gravity's off. Feel that. ",{"act":"throws ball to Gabe"}," What do you think?"]}
+{"who":"gabe","say":[{"act":"holding ball in open palm"}," Oh, yeah, totally. Jim, you got ripped off big time."]}
+{"who":"deangelo","say":[{"act":"calling for the ball"}," Deangelo! ",{"act":"shoots and makes it"}," See what I did there? That's what you need to do. ",{"act":"makes shooting gesture"}," It's that little English. The British are coming."]}
 {"who":"kevin","say":"Yes."}
 {"who":"deangelo","say":"Deangelo's open!"}
 {"scene":13}
-{"who":"deangelo","say":["Hey Ry.  Your department's killing it, baby. ",{"act":"puts arm around Ryan"}]}
+{"who":"deangelo","say":["Hey Ry. Your department's killing it, baby. ",{"act":"puts arm around Ryan"}]}
 {"who":"ryan","say":"Hey hey, my pleasure, my treasure."}
 {"who":"deangelo","say":"Keep it up."}
 {"scene":14}
-{"who":"ryan","say":"The problem with having \"It\" or \"the X-factor\" or whatever it is you want to call it, is that it's impossible to put into words what you're bringing to the table.  So to make things simpler for Deangelo, I just, without lying, strongly implied that I'm Kelly's supervisor.  It's not even that much of a stretch.  She pretty much does whatever I say."}
+{"who":"ryan","mode":"talking-head","say":"The problem with having \"It\" or \"the X-factor\" or whatever it is you want to call it, is that it's impossible to put into words what you're bringing to the table. So to make things simpler for Deangelo, I just, without lying, strongly implied that I'm Kelly's supervisor. It's not even that much of a stretch. She pretty much does whatever I say."}
 {"scene":15}
 {"who":"kelly","say":"What?"}
 {"who":"ryan","say":"I'm sorry, I'm sorry, I'm sorry..."}
 {"who":"kelly","say":"Why should I pretend that you are my boss?"}
-{"who":"ryan","say":"Because what would you have done in that situation, Kelly?  I'll tell you what I would have done for you.  I'd lie for you."}
-{"who":"kelly","say":"Yeah, but you lie all the time.  You lie for no reason.  Ryan, you just like to lie."}
+{"who":"ryan","say":"Because what would you have done in that situation, Kelly? I'll tell you what I would have done for you. I'd lie for you."}
+{"who":"kelly","say":"Yeah, but you lie all the time. You lie for no reason. Ryan, you just like to lie."}
 {"who":"ryan","say":"I'd die for you too."}
 {"who":"kelly","say":"You really would?"}
 {"who":"ryan","say":[{"act":"hears Deangelo entering"}," Hey, Kelly Kapoor, if I don't have those call logs on my desk, we're just gonna have to evaluate your future at the company!"]}
 {"who":"kelly","say":"Sure thing, Mr. Howard."}
-{"who":"deangelo","say":"Woo.  Glad he's not my boss."}
-{"who":"ryan","say":[{"act":"whispers to Kelly"},"  You're the best.  Thank you."]}
+{"who":"deangelo","say":"Woo. Glad he's not my boss."}
+{"who":"ryan","say":[{"act":"whispers to Kelly"}," You're the best. Thank you."]}
 {"scene":16}
-{"who":"deangelo","say":"You know I have a cousin who cracked the secret formula for a certain popular cola that I shall not name.  So I've never had to buy it.  True story.  I just drink my cousin's."}
-{"who":"dwight","say":"Congratulations on your one cousin.  I have seventy.  Each one better than the last."}
+{"who":"deangelo","say":"You know I have a cousin who cracked the secret formula for a certain popular cola that I shall not name. So I've never had to buy it. True story. I just drink my cousin's."}
+{"who":"dwight","say":"Congratulations on your one cousin. I have seventy. Each one better than the last."}
 {"who":"deangelo","say":"You know what... straight up, why don't you like me?"}
-{"who":"dwight","say":"I'm just not a suck-up like everyone else around here.  Okay?  I do my job well, so why don't you just leave me alone and let me do it.  Okay?"}
+{"who":"dwight","say":"I'm just not a suck-up like everyone else around here. Okay? I do my job well, so why don't you just leave me alone and let me do it. Okay?"}
 {"who":"deangelo","say":"Ohhhh no."}
 {"who":"dwight","say":"What?"}
-{"who":"deangelo","say":"Okay?  I'm gonna win you over."}
+{"who":"deangelo","say":"Okay? I'm gonna win you over."}
 {"who":"dwight","say":"No you're not."}
 {"who":"deangelo","say":"Yes I am."}
 {"who":"dwight","say":"No."}
@@ -102,86 +104,93 @@
 {"who":"dwight","say":"No."}
 {"who":"deangelo","say":"Yes."}
 {"who":"dwight","say":"No."}
-{"who":"deangelo","say":["Yes.  Yes-yes-yes-yes-yes ",{"act":"starts to run out of the break room"}," yes-yes-yes-yes-yes-yes-yes-yes-yes-yes-yes-yes!"]}
+{"who":"deangelo","say":["Yes. Yes-yes-yes-yes-yes ",{"act":"starts to run out of the break room"}," yes-yes-yes-yes-yes-yes-yes-yes-yes-yes-yes-yes!"]}
 {"scene":17}
 {"who":"jim","say":[{"act":"looking at resume"}," Uh oh, this former administrative assistant misspelled \"administrative\" and \"assistant.\""]}
-{"who":"darryl","say":"The winner:"}
+{"who":"darryl","say":["The winner: under \"Special Skills,\" Mr. Don Feiner put \"Juggling.\" ",{"act":"laughter"}]}
+{"who":"deangelo","say":"What's wrong with juggling, Darryl? I'm a big juggler. I actually perform a motivational juggling routine."}
+{"who":"jim","say":"Seriously?"}
+{"who":"deangelo","say":"Oh yeah. I'd do it for you here, but uh, what would you say this room is, 300 square feet? 320?"}
+{"who":"gabe","say":"320. Just freeballin' it."}
+{"who":"deangelo","say":"It's a little cramped. How many square feet out there? 17, 18 hundo?"}
+{"who":"kevin","say":"Oh, I think it's 18 hundo."}
+{"who":"gabe","say":["Give or take. ",{"act":"Deangelo walks out"}]}
 {"scene":18}
-{"who":"deangelo","say":"Sorry gang.  Thought my juggling stuff was in the trunk of my car.  It's not."}
+{"who":"deangelo","say":"Sorry gang. Thought my juggling stuff was in the trunk of my car. It's not."}
 {"who":"pam","say":"Oh no, do you think it was stolen?"}
-{"who":"andy","say":["I gotcha covered, boss.  Used to play with the parabolas myself. ",{"act":"opens desk drawer and takes out balls"},"  Got some extra balls!  ",{"act":"throws them toward Deangelo, who dodges them"},"  Hey-hey-hey-ho!"]}
-{"who":"deangelo","say":["Sorry, I never touch another juggler's instruments.  You know, we're all here, I've got the music cued, why don't I just do my routine without the juggling balls? ",{"act":"starts to play \"Wake Me Up Inside\" by Evanescence"}," Prepare... to go into the danger zone.  ",{"act":"begins pretend juggling routine"}]}
+{"who":"andy","say":["I gotcha covered, boss. Used to play with the parabolas myself. ",{"act":"opens desk drawer and takes out balls"}," Got some extra balls! ",{"act":"throws them toward Deangelo, who dodges them"}," Hey-hey-hey-ho!"]}
+{"who":"deangelo","say":["Sorry, I never touch another juggler's instruments. You know, we're all here, I've got the music cued, why don't I just do my routine without the juggling balls? ",{"act":"starts to play \"Wake Me Up Inside\" by Evanescence"}," Prepare... to go into the danger zone. ",{"act":"begins pretend juggling routine"}]}
 {"who":"pam","say":"Oh wow, you weren't kidding."}
-{"who":"deangelo","say":["No.  Never.  Can someone please throw me a fifth ball?  If you dare!  ",{"act":"Kevin pretends to throw ball"},"  Incoming!  And we're on!  Remember, nothing's impossible!  Phyllis, where's Phyllis?"]}
+{"who":"deangelo","say":["No. Never. Can someone please throw me a fifth ball? If you dare! ",{"act":"Kevin pretends to throw ball"}," Incoming! And we're on! Remember, nothing's impossible! Phyllis, where's Phyllis?"]}
 {"who":"phyllis","say":[{"act":"raises hand"}," Here."]}
 {"who":"deangelo","say":"Do you believe in me, Phyllis?"}
 {"who":"phyllis","say":"Yeah."}
 {"who":"deangelo","say":"Because I believe in you."}
 {"who":"phyllis","say":"Okay."}
-{"who":"deangelo","say":[{"act":"pretending to bounce balls off Phyllis at close range"},"  Feel that connection?  Don't move your head.  Please.  Thank you.  Oh!  Big hand for Phyllis!  ",{"act":"clapping"},"  That took a lot of guts!  ",{"act":"finishes routine"},"  Ho!  I'm Deangelo Vickers, thank you so much, hope you learned something."]}
+{"who":"deangelo","say":[{"act":"pretending to bounce balls off Phyllis at close range"}," Feel that connection? Don't move your head. Please. Thank you. Oh! Big hand for Phyllis! ",{"act":"clapping"}," That took a lot of guts! ",{"act":"finishes routine"}," Ho! I'm Deangelo Vickers, thank you so much, hope you learned something."]}
 {"who":"kevin","say":"Didn't drop a single ball!"}
 {"scene":19}
-{"who":"pam","say":[{"act":"imitating Deangelo's pretend juggling routine"}," Look.  I'm juggling eggs and bowling balls.  I'm juggling with one hand.  No hands."]}
+{"who":"pam","say":[{"act":"imitating Deangelo's pretend juggling routine"}," Look. I'm juggling eggs and bowling balls. I'm juggling with one hand. No hands."]}
 {"who":"jim","say":"What could he possibly stand to gain from a fake juggling routine?"}
-{"who":"pam","say":"What could he possibly stand to gain from a real juggling routine?  How can you keep defending him?"}
-{"who":"jim","say":"He's good at his job.  And I like working for him."}
-{"who":"angela","say":"Of course you do, Jim.  You're a man.  Deangelo is a huge sexist."}
-{"who":"andy","say":"Whoa, whoa, whoa.  I think if he was sexist, I'd be able to tell.  I took a crapload of women's studies courses at Cornell.  And I wrote my own companion piece to the \"Vagina Monologues\" called the \"Penis Apologies.\"  So I know a thing or two."}
-{"who":"angela","say":"Okay.  Then how about I'm the head of the Accounting Department, but he only ever talks to Kevin?  What about Pam and Kelly?  Also department heads.  But has he ever met with you or even asked you to do anything?"}
-{"who":"andy","say":"How could I not see it?  You're so right."}
+{"who":"pam","say":"What could he possibly stand to gain from a real juggling routine? How can you keep defending him?"}
+{"who":"jim","say":"He's good at his job. And I like working for him."}
+{"who":"angela","say":"Of course you do, Jim. You're a man. Deangelo is a huge sexist."}
+{"who":"andy","say":"Whoa, whoa, whoa. I think if he was sexist, I'd be able to tell. I took a crapload of women's studies courses at Cornell. And I wrote my own companion piece to the \"Vagina Monologues\" called the \"Penis Apologies.\" So I know a thing or two."}
+{"who":"angela","say":"Okay. Then how about I'm the head of the Accounting Department, but he only ever talks to Kevin? What about Pam and Kelly? Also department heads. But has he ever met with you or even asked you to do anything?"}
+{"who":"andy","say":"How could I not see it? You're so right."}
 {"who":"pam","to":"jim","say":"Why don't you talk to him about it?"}
-{"who":"jim","say":"And say what?  \"Hey Deangelo, are you shy or just a sexist?\""}
+{"who":"jim","say":"And say what? \"Hey Deangelo, are you shy or just a sexist?\""}
 {"who":"pam","say":"Why don't you just tell him how his actions are being perceived by the women in this office?"}
 {"who":"jim","say":"Mmm-hmm."}
-{"who":"andy","say":"And if he doesn't listen, then he can kiss his penis goodbye.  Snip snip.  Am I right, girls?"}
+{"who":"andy","say":"And if he doesn't listen, then he can kiss his penis goodbye. Snip snip. Am I right, girls?"}
 {"scene":20}
 {"who":"jim","say":"Hey, you got a second?"}
-{"who":"deangelo","say":"Yeah, I got tons of time.  This job's a joke."}
+{"who":"deangelo","say":"Yeah, I got tons of time. This job's a joke."}
 {"scene":21}
 {"who":"deangelo","say":"So what's up?"}
 {"who":"jim","say":"Umm, really, it's nothing, I was just talking to Angela, and she was --"}
-{"who":"darryl","say":[{"act":"opening door to Deangelo's office"}," Hey, saw Jim come in.  We meeting?"]}
-{"who":"deangelo","say":["Yeah sure.  Let's make it a meeting. ",{"act":"Darryl, Kevin, Gabe enter office"}]}
+{"who":"darryl","say":[{"act":"opening door to Deangelo's office"}," Hey, saw Jim come in. We meeting?"]}
+{"who":"deangelo","say":["Yeah sure. Let's make it a meeting. ",{"act":"Darryl, Kevin, Gabe enter office"}]}
 {"who":"jim","say":"If it's alright, can I just have like one minute alone, just to go over --"}
-{"who":"deangelo","say":"What's the big secret?  Why are you even whispering?  Come on, it's the guys!"}
-{"who":"jim","say":["I know. ",{"act":"Gabe and Darryl stand on either side of Jim with paper and pens in hand"},"  Just the guys.  Well, maybe that's, uh, part of the problem.  I think...so what happened was, I was talking with some of the department heads.  Uh, some of the female department heads."]}
-{"who":"deangelo","say":"Uh-oh.  Right?"}
+{"who":"deangelo","say":"What's the big secret? Why are you even whispering? Come on, it's the guys!"}
+{"who":"jim","say":["I know. ",{"act":"Gabe and Darryl stand on either side of Jim with paper and pens in hand"}," Just the guys. Well, maybe that's, uh, part of the problem. I think...so what happened was, I was talking with some of the department heads. Uh, some of the female department heads."]}
+{"who":"deangelo","say":"Uh-oh. Right?"}
 {"who":"kevin","say":"Hot!"}
 {"who":"jim","say":"Maybe there's a vibe out there, with certain members of the office, that you are...a little sexist, or --"}
 {"who":"darryl","say":"Damn!"}
-{"who":"jim","say":"Whoa.  Whoa.  Wait."}
-{"who":"deangelo","say":"Are you serious?  Who feels this way?"}
-{"who":"jim","say":"Oh.  Like nobody."}
+{"who":"jim","say":"Whoa. Whoa. Wait."}
+{"who":"deangelo","say":"Are you serious? Who feels this way?"}
+{"who":"jim","say":"Oh. Like nobody."}
 {"who":"gabe","say":"Umm, Pam?"}
 {"who":"jim","say":"It was --"}
 {"who":"gabe","say":"Was it Pam?"}
-{"who":"kevin","say":["That sounds like Pam.  You know how she gets.  Deangelo, she can get really bitchy.  ",{"act":"begins bad imitation of Pam"}," Kevin..."]}
-{"who":"deangelo","say":"Guys.  Hold on.  Doesn't matter who, okay?  I'm just happy that Jim brought it to my attention because honestly, I had - I had no idea."}
+{"who":"kevin","say":["That sounds like Pam. You know how she gets. Deangelo, she can get really bitchy. ",{"act":"begins bad imitation of Pam"}," Kevin..."]}
+{"who":"deangelo","say":"Guys. Hold on. Doesn't matter who, okay? I'm just happy that Jim brought it to my attention because honestly, I had - I had no idea."}
 {"who":"jim","say":"That's awesome."}
 {"who":"deangelo","say":"Thank you."}
 {"scene":22}
-{"who":"kelly","manner":"on phone","say":"Mom, Ryan's taking us out to dinner tonight.  No, no, he's not going to stand us up like he did last time.  He won't ever stand us up again."}
+{"who":"kelly","manner":"on the phone","say":"Mom, Ryan's taking us out to dinner tonight. No, no, he's not going to stand us up like he did last time. He won't ever stand us up again."}
 {"scene":23}
-{"who":"ryan","say":[{"act":"joint talking head with Kelly"}," So I am the new customer service supervisor."]}
-{"who":"kelly","say":"When Deangelo's around."}
-{"who":"ryan","say":"And I am also a very dutiful boyfriend when --"}
-{"who":"kelly","say":"All the time."}
-{"who":"ryan","say":"All the time."}
+{"who":"ryan","mode":"talking-head","say":[{"act":"with Kelly"}," So I am the new customer service supervisor."]}
+{"who":"kelly","mode":"talking-head","say":"When Deangelo's around."}
+{"who":"ryan","mode":"talking-head","say":"And I am also a very dutiful boyfriend when --"}
+{"who":"kelly","mode":"talking-head","say":"All the time."}
+{"who":"ryan","mode":"talking-head","say":"All the time."}
 {"scene":24}
 {"who":"deangelo","say":"Erin, do you mind running down to the lobby and bringing up my brand new executive assistant?"}
 {"who":"erin","say":"Absolutely."}
 {"who":"jim","say":"Hey, who'd you end up hiring?"}
-{"who":"deangelo","say":["Oh, I'm glad you asked, Jim.  Because apparently there's a rumor running around here that I am a sexist.  I can't work here effectively if you guys think I'm something that I am not.  I am not a sexist.  Raise your hand if you have a vagina.  ",{"act":"Deangelo raises hand, Kelly and Pam sheepishly raise hands"}," Raise your hand if someone you love has a vagina.  ",{"act":"Deangelo raises other hand, along with rest of office"}," Yeah, yeah.  Okay.  Just about everyone.  What about Deangelo's hand?  Oh wow.  He's got 'em both up.  ",{"act":"Ryan raises both hands"},"  Yeah.  Uh huh.  ",{"act":"others raise both hands"}," Yeah, so it bothers me when I hear that there's gossip around here that I treat women lesser than men.  Okay?  Frankly, we all look a little ridiculous when that happens."]}
+{"who":"deangelo","say":["Oh, I'm glad you asked, Jim. Because apparently there's a rumor running around here that I am a sexist. I can't work here effectively if you guys think I'm something that I am not. I am not a sexist. Raise your hand if you have a vagina. ",{"act":"Deangelo raises hand, Kelly and Pam sheepishly raise hands"}," Raise your hand if someone you love has a vagina. ",{"act":"Deangelo raises other hand, along with rest of office"}," Yeah, yeah. Okay. Just about everyone. What about Deangelo's hand? Oh wow. He's got 'em both up. ",{"act":"Ryan raises both hands"}," Yeah. Uh huh. ",{"act":"others raise both hands"}," Yeah, so it bothers me when I hear that there's gossip around here that I treat women lesser than men. Okay? Frankly, we all look a little ridiculous when that happens."]}
 {"who":"phyllis","say":"I'm not a feminist, but I think that the men in this office are being given chances that the women aren't."}
 {"who":"deangelo","say":"Dwight, what's your take?"}
-{"who":"dwight","say":"What's the argument here?  NBA, WNBA.  One is a sport, one is a joke.  I love sports, I love jokes.  Room for all."}
-{"who":"deangelo","say":["Man, you're smart.  ",{"act":"Erin arrives with new executive assistant"},"  Oh, hey!  Hi!  Hello.  Welcome.  Uh, everyone, I'd like you to please welcome Jordan Garfield.  This is everyone."]}
+{"who":"dwight","say":"What's the argument here? NBA, WNBA. One is a sport, one is a joke. I love sports, I love jokes. Room for all."}
+{"who":"deangelo","say":["Man, you're smart. ",{"act":"Erin arrives with new executive assistant"}," Oh, hey! Hi! Hello. Welcome. Uh, everyone, I'd like you to please welcome Jordan Garfield. This is everyone."]}
 {"who":"jordan","say":"Hello."}
-{"who":"pam","say":"So, Jordan, uh, where did you work before?  Uh, a law office?"}
-{"who":"jordan","say":"No, Anthropology.  We don't have this in that size, pretty lame."}
-{"who":"kelly","say":"Lame?  You worked at Anthropology?"}
+{"who":"pam","say":"So, Jordan, uh, where did you work before? Uh, a law office?"}
+{"who":"jordan","say":"No, Anthropology. We don't have this in that size, pretty lame."}
+{"who":"kelly","say":"Lame? You worked at Anthropology?"}
 {"who":"jordan","say":"Yeah."}
-{"who":"kelly","say":"That's like my dream job.  How did you even get that job?"}
+{"who":"kelly","say":"That's like my dream job. How did you even get that job?"}
 {"who":"jordan","say":"Well, I umm -"}
 {"who":"kelly","say":"You chose this job over that job?"}
 {"who":"ryan","say":"Okay, okay, back to work, Kelly, we have a lot to get done today."}
@@ -189,107 +198,107 @@
 {"who":"jordan","say":"Yeah."}
 {"who":"deangelo","say":"Yup."}
 {"who":"pam","say":"Wow."}
-{"who":"deangelo","say":"No corporate experience whatsoever.  I didn't want anyone with any bad habits."}
+{"who":"deangelo","say":"No corporate experience whatsoever. I didn't want anyone with any bad habits."}
 {"scene":25}
 {"who":"kevin","say":[{"act":"heading into Deangelo's office"}," Jim, you coming?"]}
 {"who":"jim","say":"Oh yeah, did he text us?"}
 {"who":"kevin","say":["Yeah. ",{"act":"Jim looks at cell phone as Dwight's phone vibrates"}]}
 {"who":"dwight","say":[{"act":"holds up phone and looks into Deangelo's office"}," No!"]}
-{"who":"pam","say":"Jim, what are you doing?  Get in there.  This is not the time to take a stand.  At least he likes one of us."}
-{"who":"jim","say":["He didn't text me.  ",{"act":"Andy's phone chimes"}]}
-{"who":"andy","say":"Yes!  I'm in."}
+{"who":"pam","say":"Jim, what are you doing? Get in there. This is not the time to take a stand. At least he likes one of us."}
+{"who":"jim","say":["He didn't text me. ",{"act":"Andy's phone chimes"}]}
+{"who":"andy","say":"Yes! I'm in."}
 {"who":"angela","say":"Andy, what are you doing?"}
-{"who":"andy","say":["I'm going in, into the belly of the beast.  Gonna infiltrate and change from within.  ",{"act":"joins the group in Deangelo's office"},"  What's up, mancave! ",{"act":"makes barking noises"}]}
-{"who":"pam","to":"jim","say":"Just go in.  Just go in, he probably forgot to text you."}
+{"who":"andy","say":["I'm going in, into the belly of the beast. Gonna infiltrate and change from within. ",{"act":"joins the group in Deangelo's office"}," What's up, mancave! ",{"act":"makes barking noises"}]}
+{"who":"pam","to":"jim","say":"Just go in. Just go in, he probably forgot to text you."}
 {"scene":26}
-{"who":"deangelo","say":["Internally, for office use ",{"act":"Jim quietly enters Deangelo's office and sits down"}," where do we get our paper from?  Do we go -"]}
+{"who":"deangelo","say":["Internally, for office use ",{"act":"Jim quietly enters Deangelo's office and sits down"}," where do we get our paper from? Do we go -"]}
 {"who":"jim","to":"jordan","say":"Don't worry, the first day's always the hardest."}
 {"who":"deangelo","say":[{"act":"staring at Jim"}," Hey Jim."]}
 {"who":"jim","say":"Yeah."}
 {"who":"deangelo","say":"Can I help you?"}
-{"who":"jim","say":["Nope.  Just... ",{"act":"Deangelo continues staring at him"}," Okay. ",{"act":"gets up and leaves office"}]}
+{"who":"jim","say":["Nope. Just... ",{"act":"Deangelo continues staring at him"}," Okay. ",{"act":"gets up and leaves office"}]}
 {"scene":27}
 {"who":"dwight","say":"So, he kicked you out of the inner circle, huh?"}
 {"who":"jim","say":"Well, there is no inner...circle."}
 {"scene":28}
-{"who":"jordan","say":"Dwight?  Deangelo wanted me to ask you if there's anything I can help you with."}
-{"who":"dwight","say":"Really?  Anything."}
+{"who":"jordan","say":"Dwight? Deangelo wanted me to ask you if there's anything I can help you with."}
+{"who":"dwight","say":"Really? Anything."}
 {"who":"jordan","say":"Do you need anything?"}
 {"who":"dwight","say":"Deangelo, tell your whore to leave me alone."}
 {"scene":29}
-{"who":"andy","say":"Okay, I do not want to waste your time, so I will keep this br-r-r-r-r-r-ief.  Now, word on the street is, Mercy Hospital, back on the market.  Deangelo would like you to put together a sales pitch for next week.  Deangelo has also recently learned about the Barnacle Project.  Which is a non-profit organization based in Mystic, Connecticut that assists in the scraping of barnacles --"}
+{"who":"andy","say":"Okay, I do not want to waste your time, so I will keep this br-r-r-r-r-r-ief. Now, word on the street is, Mercy Hospital, back on the market. Deangelo would like you to put together a sales pitch for next week. Deangelo has also recently learned about the Barnacle Project. Which is a non-profit organization based in Mystic, Connecticut that assists in the scraping of barnacles --"}
 {"scene":30}
-{"who":"jim","say":["So this is my life.  Until I win the lottery ",{"act":"laughs"},".  Or Pam finally writes that series of young adult books."]}
+{"who":"jim","mode":"talking-head","say":["So this is my life. Until I win the lottery ",{"act":"laughs"},". Or Pam finally writes that series of young adult books."]}
 {"scene":31}
-{"who":"pam","say":"So one afternoon, while walking home from school, quirky 10th grader Becky Walters finds a wounded Pegasus in the woods.  And she becomes...The Horse Flyer."}
+{"who":"pam","mode":"talking-head","say":"So one afternoon, while walking home from school, quirky 10th grader Becky Walters finds a wounded Pegasus in the woods. And she becomes...The Horse Flyer."}
 {"scene":32}
-{"who":"ryan","say":"Hey!  Kelly, that's the last time I'm gonna talk to you about your paycheck!  Okay?  We pay you a fair salary here, and if you're only here for the money, maybe you shouldn't be here at all."}
+{"who":"ryan","say":"Hey! Kelly, that's the last time I'm gonna talk to you about your paycheck! Okay? We pay you a fair salary here, and if you're only here for the money, maybe you shouldn't be here at all."}
 {"who":"deangelo","say":"No one likes a money grubber."}
-{"who":"kelly","say":"I'm sorry, Mr. Howard, I apologize for grubbing for money.  I can't do this.  I can't do this.  I'm sorry.  I just can't do it.  Deangelo, Ryan is not my boss.  Okay?  Frankly, he hasn't had a real job here in years."}
+{"who":"kelly","say":"I'm sorry, Mr. Howard, I apologize for grubbing for money. I can't do this. I can't do this. I'm sorry. I just can't do it. Deangelo, Ryan is not my boss. Okay? Frankly, he hasn't had a real job here in years."}
 {"who":"deangelo","say":"Ohh."}
 {"who":"ryan","say":"Oh, that's hilarious, Kelly."}
-{"who":"kelly","say":"No, he's just a big fraud, Deangelo.  He's like Rango.  He doesn't work here, basically.  Just like the way Rango didn't save those animals.  It was just a big misunderstanding."}
+{"who":"kelly","say":"No, he's just a big fraud, Deangelo. He's like Rango. He doesn't work here, basically. Just like the way Rango didn't save those animals. It was just a big misunderstanding."}
 {"who":"deangelo","say":"Is this true, Ryan?"}
 {"who":"ryan","say":"I did not see Rango."}
 {"who":"deangelo","say":"Okay, I don't have time for this he said-she said."}
 {"who":"kelly","say":"He's not saying anything!"}
-{"who":"deangelo","say":"It's too murky.  I like Ryan.  You seem kind of hysterical to me.  Ryan's your supervisor.  Let's just leave it that way."}
+{"who":"deangelo","say":"It's too murky. I like Ryan. You seem kind of hysterical to me. Ryan's your supervisor. Let's just leave it that way."}
 {"who":"kelly","say":["That's not fair, I mean, I've been working here for such a long ti- ",{"act":"Deangelo walks away"}]}
-{"who":"ryan","say":[{"act":"sighs"}," Oh, close call!  Okay, why don't you just finish this up and leave it on my desk and I will see you at your place around 2 am."]}
+{"who":"ryan","say":[{"act":"sighs"}," Oh, close call! Okay, why don't you just finish this up and leave it on my desk and I will see you at your place around 2 am."]}
 {"scene":33}
-{"who":"pam","say":[{"act":"knocking on door to Deangelo's office as loud yelling comes from inside it"}," Hey!  It sounds like you guys are having a lot of fun, but it's really loud, and some of us are trying to work, so do you think you could do it a little more quietly?"]}
+{"who":"pam","say":[{"act":"knocking on door to Deangelo's office as loud yelling comes from inside it"}," Hey! It sounds like you guys are having a lot of fun, but it's really loud, and some of us are trying to work, so do you think you could do it a little more quietly?"]}
 {"who":"gabe","say":"Well, that's gonna be tough, because we're getting a dunking clinic from Magic Jordan himself."}
 {"who":"deangelo","say":[{"act":"chuckles"}," Oh, you mean Michael Jordan?"]}
 {"who":"gabe","say":[{"act":"laughs"}," Total brain burp."]}
-{"who":"deangelo","say":"I'm no MJ.  I can do his dunk.  From the free throw line."}
+{"who":"deangelo","say":"I'm no MJ. I can do his dunk. From the free throw line."}
 {"who":"kevin","say":"Whoa."}
-{"who":"darryl","say":"Daaamn!  Mad respect for my brotha!"}
+{"who":"darryl","say":"Daaamn! Mad respect for my brotha!"}
 {"scene":34}
-{"who":"darryl","say":"The man is paying me to take Chinese.  I will say what I need to say, and soon, I will say it in Chinese."}
+{"who":"darryl","mode":"talking-head","say":"The man is paying me to take Chinese. I will say what I need to say, and soon, I will say it in Chinese."}
 {"scene":35}
 {"who":"pam","say":"Okay, well it's just really loud."}
-{"who":"deangelo","say":"Okay.  We'll keep that in mind.  Alright, ladies, back to the game."}
+{"who":"deangelo","say":"Okay. We'll keep that in mind. Alright, ladies, back to the game."}
 {"who":"darryl","say":"Do it!"}
-{"who":"deangelo","say":"Jim!  Come on in."}
+{"who":"deangelo","say":"Jim! Come on in."}
 {"who":"pam","say":"You're back in."}
-{"who":"jim","say":"You know what?  Instead of a game, why don't we do an exhibition?  I'd love to see that dunk of yours."}
+{"who":"jim","say":"You know what? Instead of a game, why don't we do an exhibition? I'd love to see that dunk of yours."}
 {"who":"deangelo","say":"Yeah, we'll set that up one day."}
-{"who":"jim","say":"Today.  Now, maybe.  'Cause we have a hoop downstairs and a real ball, so you don't have to mime it."}
+{"who":"jim","say":"Today. Now, maybe. 'Cause we have a hoop downstairs and a real ball, so you don't have to mime it."}
 {"who":"deangelo","say":"Yeah, I don't know."}
 {"who":"jim","say":"Why not?"}
-{"who":"deangelo","say":["Only because no one has called NASA to request a liftoff. ",{"act":"laughter"}," Let's go downstairs!  Okay?  Let's do it."]}
-{"who":"dwight","say":"Pass.  If I wanted to see a pissing contest, I'd lock Mose in the chicken coop."}
-{"who":"deangelo","say":["Damn it, Dwight!  Enough!  Get your ass downstairs or find a new place to sell paper! ",{"act":"Dwight immediately gets up and walks out"}]}
+{"who":"deangelo","say":["Only because no one has called NASA to request a liftoff. ",{"act":"laughter"}," Let's go downstairs! Okay? Let's do it."]}
+{"who":"dwight","say":"Pass. If I wanted to see a pissing contest, I'd lock Mose in the chicken coop."}
+{"who":"deangelo","say":["Damn it, Dwight! Enough! Get your ass downstairs or find a new place to sell paper! ",{"act":"Dwight immediately gets up and walks out"}]}
 {"scene":36}
-{"who":"dwight","say":"Okay, a little about me.  I respond to strong leadership."}
+{"who":"dwight","mode":"talking-head","say":"Okay, a little about me. I respond to strong leadership."}
 {"scene":37}
 {"who":"jim","say":"Alright, there you go."}
 {"who":"deangelo","say":"Seems a little close, you sure that's the real foul line?"}
 {"who":"jim","say":"15 feet from the baseline, so, you need me to move it in?"}
-{"who":"deangelo","say":"Nah, that's 15.  Yeah."}
+{"who":"deangelo","say":"Nah, that's 15. Yeah."}
 {"who":"jim","say":"Okay."}
 {"who":"deangelo","say":"And uh, you know what, to make it interesting, Jordan, why don't you sit underneath the basket?"}
 {"who":"jordan","say":"Seriously?"}
-{"who":"deangelo","say":"Yeah, come on.  I'll dunk over you.  Best seat in the house."}
-{"who":"jordan","say":"I don't, I don't think I can do that.  I'm holding your jewelry."}
-{"who":"deangelo","say":"Right.  Yeah.  Okay, fair enough.  Kevin, you do it."}
-{"who":"kevin","say":["Yes!  Okay. ",{"act":"sits down in front of basket"}]}
-{"who":"deangelo","say":"Someone want to sit in Kevin's lap?  Angela?"}
+{"who":"deangelo","say":"Yeah, come on. I'll dunk over you. Best seat in the house."}
+{"who":"jordan","say":"I don't, I don't think I can do that. I'm holding your jewelry."}
+{"who":"deangelo","say":"Right. Yeah. Okay, fair enough. Kevin, you do it."}
+{"who":"kevin","say":["Yes! Okay. ",{"act":"sits down in front of basket"}]}
+{"who":"deangelo","say":"Someone want to sit in Kevin's lap? Angela?"}
 {"who":"angela","say":"No."}
 {"who":"deangelo","say":"Oscar?"}
 {"who":"oscar","say":"No thank you."}
-{"who":"deangelo","say":"Okay, Jimmy, this is for you.  Show you that anything is possible."}
+{"who":"deangelo","say":"Okay, Jimmy, this is for you. Show you that anything is possible."}
 {"who":"jim","say":"Fantastic."}
 {"who":"deangelo","say":"Alright?"}
 {"who":"jim","say":"Yup."}
-{"who":"deangelo","say":["This is also for the troops.  ",{"act":"backs up, bounces ball, starts running, jumps, lands in front of Kevin, jumps again, pulls himself up by the net, dunks ball, hangs on rim"},"  Doctor is in! ",{"act":"hoop starts to fall"}," Ahhhh! ",{"act":"hoop crashes down on Deangelo"}]}
+{"who":"deangelo","say":["This is also for the troops. ",{"act":"backs up, bounces ball, starts running, jumps, lands in front of Kevin, jumps again, pulls himself up by the net, dunks ball, hangs on rim"}," Doctor is in! ",{"act":"hoop starts to fall"}," Ahhhh! ",{"act":"hoop crashes down on Deangelo"}]}
 {"scene":38}
 {"who":"jim","say":[{"act":"ambulance pulls away in parking lot"}," Now what?"]}
 {"scene":39}
 {"who":"erin","say":[{"act":"Deangelo enters office in hospital gown with bandage on his head"}," Deangelo?"]}
 {"who":"deangelo","say":[{"act":"speaking gibberish"}," Tablab."]}
-{"who":"jim","say":"Oh my God, are you alright?  Erin, will you call 911 please?"}
+{"who":"jim","say":"Oh my God, are you alright? Erin, will you call 911 please?"}
 {"who":"erin","say":"Who should I say is calling?"}
 {"who":"jim","say":"Erin."}
-{"who":"deangelo","say":[{"act":"lots of gibberish"}," says to bartender ",{"act":"lots more gibberish"},"  Droswip.  Droswip."]}
-{"who":"gabe","say":"Droswip, yeah.  I get it.  Okay, we're gonna get you to the restroom."}
+{"who":"deangelo","say":[{"act":"lots of gibberish"}," says to bartender ",{"act":"lots more gibberish"}," Droswip. Droswip."]}
+{"who":"gabe","say":"Droswip, yeah. I get it. Okay, we're gonna get you to the restroom."}

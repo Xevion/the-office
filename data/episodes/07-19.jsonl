@@ -57,13 +57,13 @@
 {"who":"michael","say":"This is it. What do you think?"}
 {"who":"deangelo","say":"Oh, she'll do. She'll do just fine."}
 {"scene":5}
-{"who":"deangelo","say":"I am very much looking forward to tommorow. It feels like the culmanation of a lot of hard work, a lot of good fortune..."}
+{"who":"deangelo","mode":"talking-head","say":"I am very much looking forward to tommorow. It feels like the culmanation of a lot of hard work, a lot of good fortune..."}
 {"who":"michael","say":[{"act":"pops up from below camera, and runs out of room"}]}
 {"who":"deangelo","say":["Did that? Did that just happen?! ",{"act":"runs after Michael"}," We should.. we should write a movie or something! I'm serious!"]}
 {"scene":6}
-{"who":"oscar","say":"Michael is leaving. And apparently they've already hired a new manager. And we're meeting him today. It's a lot to process. Paperwork wise."}
+{"who":"oscar","mode":"talking-head","say":"Michael is leaving. And apparently they've already hired a new manager. And we're meeting him today. It's a lot to process. Paperwork wise."}
 {"scene":7}
-{"who":"kevin","say":[{"act":"wearing wig"}," Nope! It's not Ashton Kutcher. It's Kevin Malone! Equally handsome, equally smart! ",{"act":"winks"}]}
+{"who":"kevin","mode":"talking-head","say":[{"act":"wearing wig"}," Nope! It's not Ashton Kutcher. It's Kevin Malone! Equally handsome, equally smart! ",{"act":"winks"}]}
 {"scene":8}
 {"who":"michael","say":"Ok, everyone, as you know, one of my favorite things is fanfare for it's own sake. So, without further ado, let's start clapping! Presenting Deangelo Vickers!"}
 {"who":"deangelo","say":[{"act":"blinds roll down, Deangelo waving"}]}
@@ -72,7 +72,7 @@
 {"who":"michael","say":"I am well, sir, how are you?"}
 {"who":"deangelo","say":"Can I just say, I am so excited to be working here. Little bit about myself, I love the American Southwest, for starters. You may call them Arizona, New Mexico, Nevada, Utah, I call them heaven. I have a peanut allergy, something I live with, it's a part of me. I've learned to cope with it. What else, I'm just as comfortable at the ball game as I am at the opera. I was a-"}
 {"scene":9}
-{"who":"dwight","say":"Did I want to be made manager? Sure. A great opportunity squandered? Absolutely. A crushing blow? Yes. Will I get over it? No. But life goes on. Not for me."}
+{"who":"dwight","mode":"talking-head","say":"Did I want to be made manager? Sure. A great opportunity squandered? Absolutely. A crushing blow? Yes. Will I get over it? No. But life goes on. Not for me."}
 {"scene":10}
 {"who":"kelly","say":[{"act":"drops papers as Deangelo walks by"}," I'll get that you guys. Don't... it's just... you know..."]}
 {"who":"deangelo","say":[{"act":"picks up paper"}," I'll help you."]}
@@ -83,7 +83,7 @@
 {"who":"kelly","say":"Well, I guess I'll go back to my cave. It was really great meeting you."}
 {"who":"deangelo","say":[{"act":"offers Kelly the papers as she walks away"}]}
 {"scene":11}
-{"who":"kelly","say":"And that is what you call a meet cute."}
+{"who":"kelly","mode":"talking-head","say":"And that is what you call a meet cute."}
 {"scene":12}
 {"who":"michael","say":"And we talk for like 20 minutes, no clue it's Deangelo the whole time!"}
 {"who":"darryl","say":"Kind of embarassing."}
@@ -95,7 +95,7 @@
 {"who":"andy","say":["That exact situation is why I always carry around some of these. ",{"act":"holds up 'Hello, my name is..,'"}," nametags. Just in case. Because sometimes you just need to I.D. yourself."]}
 {"who":"deangelo","say":[{"act":"laughs"}," Office funny guy! Always glad to have an office funny guy around!"]}
 {"scene":13}
-{"who":"andy","say":"I wasn't even trying to make a joke. But I guess I've always been sorta quirky, offbeat, a little twisted."}
+{"who":"andy","mode":"talking-head","say":"I wasn't even trying to make a joke. But I guess I've always been sorta quirky, offbeat, a little twisted."}
 {"scene":14}
 {"who":"michael","say":"This is Jim and Pam, aka Jap. What started as an affair has blossomed into a family before our eyes."}
 {"who":"pam","say":"Well, it wasn't an affair."}
@@ -106,8 +106,8 @@
 {"who":"deangelo","say":"Well, congratulations. I have four kids of my own."}
 {"who":"pam","say":["Really? Oh, my gosh! We just have the one, but she poops for four. ",{"act":"laughs"}]}
 {"scene":15}
-{"who":"pam","say":"Uh oh. Someone started off on the right foot with the new boss!"}
-{"who":"jim","say":"Yeah, they don't ever talk about careers that were made because of unplanned pregnancies."}
+{"who":"pam","mode":"talking-head","say":"Uh oh. Someone started off on the right foot with the new boss!"}
+{"who":"jim","mode":"talking-head","say":"Yeah, they don't ever talk about careers that were made because of unplanned pregnancies."}
 {"scene":16}
 {"who":"dwight","say":"Thanks for meeting me."}
 {"who":"michael","say":"Are you kidding? I'd come anywhere to see a turtle? Where'd you find him."}
@@ -123,7 +123,7 @@
 {"who":"michael","say":"So you decided to have an orgy and not invite me? I call the middle!"}
 {"who":"darryl","say":"It's cool that you like the southwest. It's one of my favorite regions."}
 {"scene":18}
-{"who":"darryl","say":"It's one of my favorite regions? Did I just sound totally lame? No, I sounded good."}
+{"who":"darryl","mode":"talking-head","say":"It's one of my favorite regions? Did I just sound totally lame? No, I sounded good."}
 {"scene":19}
 {"who":"darryl","say":"I love the desert. It's one of my favorite ecosystems."}
 {"who":"deangelo","say":"Here's the great thing about the southwest; there's so much more than desert. Along the north rim of the Grand Canyon is a forest as lush as you've ever seen."}
@@ -190,7 +190,7 @@
 {"who":"deangelo","say":[{"act":"Andy walks into room"}," What's up?"]}
 {"who":"andy","say":"I don't mean to go into a rant here, but..."}
 {"scene":24}
-{"who":"andy","say":"I wrote the perfect joke. Topical, edgy, funny."}
+{"who":"andy","mode":"talking-head","say":"I wrote the perfect joke. Topical, edgy, funny."}
 {"scene":25}
 {"who":"andy","say":"...I saw this thing on the news. Democrats want electric cars. Republicans don't. I'm thinking, 'how crazy is it that we have a car debate going on in a city known for gridlock."}
 {"who":"deangelo","say":"Let's not talk politics in the office, ok? I like you better as a funny guy."}
@@ -210,11 +210,11 @@
 {"who":"deangelo","say":"Yep, ten-gallon hat. Technically, it only holds about three quartz. Little factoid."}
 {"who":"kevin","say":"Interesting."}
 {"scene":27}
-{"who":"michael","say":"Deangelo's great. I love the guy. But I'm not sure he's a great fit for the office. And also, I'm not sure if I love the guy."}
+{"who":"michael","mode":"talking-head","say":"Deangelo's great. I love the guy. But I'm not sure he's a great fit for the office. And also, I'm not sure if I love the guy."}
 {"scene":28}
-{"who":"darryl","as":"{darryl}'s Sister","say":[{"act":"holds out cowboy boots for Darryl"}]}
+{"who":"darryls-sister","say":[{"act":"holds out cowboy boots for Darryl"}]}
 {"who":"darryl","say":"Cool, cool. Alright, see you later."}
-{"who":"darryl","as":"{darryl}'s Sister","say":["Hey, hey, hey! ",{"act":"holds up set of pistols in holsters"}]}
+{"who":"darryls-sister","say":["Hey, hey, hey! ",{"act":"holds up set of pistols in holsters"}]}
 {"who":"darryl","say":"No, I'm good. Keep them."}
 {"scene":29}
 {"who":"deangelo","say":"Hey, funny man! Whatcha got for me? Make me laugh?"}
@@ -223,7 +223,7 @@
 {"who":"andy","say":[{"act":"drinks hand soap"}]}
 {"who":"deangelo","say":[{"act":"laughter and applause"}]}
 {"scene":30}
-{"who":"andy","say":"I guess this is my life now."}
+{"who":"andy","mode":"talking-head","say":"I guess this is my life now."}
 {"scene":31}
 {"who":"dwight","say":"How do I become a manger at Sabre?"}
 {"who":"gabe","say":"First thing's first, thank you for coming here directly. I know you could have called Tallahassee but they would've just looped back to me, so, it's cool you recognized my role here."}
@@ -234,13 +234,46 @@
 {"who":"dwight","say":"From when he recommended me to replace him."}
 {"who":"gabe","say":"...I'm sorry, I never know how to act in these awkward-type situations."}
 {"scene":32}
-{"who":"deangelo","say":"Best whale watching:"}
+{"who":"deangelo","say":["Best whale watching: easily the west coast. If you're going whale watching on the East Coast, you might wanna bring a magazine called \"West Coast Whales'. ",{"act":"laughter"}," Because you're not gonna see them-"]}
+{"who":"michael","say":[{"act":"interrupting Deangelo"}," Snack time! It's the witching hour! It's the sandwitching hour!"]}
+{"who":"kevin","say":"Awesome!"}
+{"who":"phyllis","say":"Mmm, whatcha got?"}
+{"who":"michael","say":["PB and J, my mom's recipe! ",{"act":"throws sandwitch at Phyllis"}]}
+{"who":"angela","say":"Michael! Deangelo has a peanut allergy."}
+{"who":"deangelo","say":"I need a wide berth. I need a wide berth from those nuts."}
+{"who":"stanley","say":"What are you doing? Have you lost your mind?"}
+{"who":"michael","say":["I think Kevin wants one. Kevin, here you go! ",{"act":"throws sandwitch into Kevin's open mouth"}]}
+{"who":"oscar","say":"Michael, this is serious! Do you know what happens if Deangelo touches a peanut?"}
+{"who":"michael","say":"What?"}
+{"who":"deangelo","say":"Michael, the last time I was exposed to a peanut, I was itchy for three days, ok? I had to take baths constantly. I missed the O.J. verdict. I had to read about it in the paper like an idiot."}
+{"who":"jim","say":"Wait, so, you don't go into shock or die or anything?"}
+{"who":"deangelo","say":"No, Jim, not everything is life or death. I want to feel comfortable."}
+{"who":"michael","say":["Oscar, here you go. ",{"act":"throws sandwitch"}]}
+{"who":"deangelo","say":[{"act":"uses book to stop the sandwitch's flight"}," You're getting nut particles all in the air!"]}
+{"who":"michael","say":"No one had a problem with the air here until you came around."}
+{"who":"deangelo","say":[{"act":"steps into conference room"}," Everyone, mandatory meeting. Multi-purpose room, now."]}
+{"who":"michael","say":["No, that's good. You just stay in there, stay in there by yourself, loser. No body go in. ",{"act":"disgusted comments by co-workers"}," No body go in there. Stay where you are."]}
+{"who":"oscar","say":"Michael, This is insane."}
+{"who":"michael","say":"No, it's not insane, Oscar. I'm been here for 19 years, and just because someone else is called the boss, you're gonna throw it all away? No."}
+{"who":"jim","say":"Listen, you're the one who decided to leave. Come on, he's the new boss, you know we have to do this."}
+{"who":"michael","say":"Well, who needs him. Guess it's just you and me, Dwight."}
+{"who":"dwight","say":"Correction. Just you. Alright, meeting. Multi-function room."}
+{"who":"deangelo","say":[{"act":"walks out"}," Hold on, Hey Michael, Michael, wait up, hold on. Um, so for these meetings do you just jump into business or do you start with some chit-chat or...?"]}
+{"who":"michael","say":"I start with some chit-chat and a maybe a couple of jokes. And you might want to develop a couple of characters. You know what, you'll be fine."}
+{"who":"deangelo","say":["Maybe. Maybe not. 50/50. You know what, it is too bad for this place that you're leaving. ",{"act":"extents hands for hug"}," Bring it in, come on. ",{"act":"Michael doesn't accept hug"}," Ok. ",{"act":"walks back"}]}
+{"who":"michael","say":["Ok. ",{"act":"hugs Deangelo from behind"}," Why did you have to be so damn good?"]}
+{"who":"deangelo","say":"I... I'm adequete. I'm half as good as you."}
+{"who":"michael","say":"No, no, no. Come on. You are good, they know it."}
+{"who":"deangelo","say":"Will you do me a favour and enjoy this time, ok? You've worked so hard, get your senioritis on. It's Lake Havasu time!"}
+{"who":"michael","say":"Guess I've been working so hard I forgot what it's like to be hardly working."}
+{"who":"deangelo","say":"Ok. What is the Native American girl's name?"}
+{"who":"michael","say":"You'll figure it out."}
 {"scene":33}
 {"who":"jim","say":"Hey, Deangelo! Wanna meet Cece?"}
 {"who":"deangelo","say":"That's a cute baby. Very cute baby. Adorable. Very cute."}
 {"who":"jim","say":"Thank you very much."}
 {"scene":34}
-{"who":"pam","say":"See, we knew it! If he just met her, he'd understand."}
-{"who":"jim","say":"We're back in! Right?"}
+{"who":"pam","mode":"talking-head","say":"See, we knew it! If he just met her, he'd understand."}
+{"who":"jim","mode":"talking-head","say":"We're back in! Right?"}
 {"scene":35}
-{"who":"deangelo","say":"I swear, that baby could be the star of a show entitled 'Babys I Don't Care About.'"}
+{"who":"deangelo","mode":"talking-head","say":"I swear, that baby could be the star of a show entitled 'Babys I Don't Care About.'"}

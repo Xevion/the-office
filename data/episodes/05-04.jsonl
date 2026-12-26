@@ -2,12 +2,12 @@
 {"who":"receptionist","say":"Pam, line three."}
 {"who":"pam","say":"Okay, thanks."}
 {"scene":2}
-{"who":"pam","say":"New York, as it turns out, is very expensive, and I ran out of money. I thought about selling a kidney, but Michael offered to get me a part-time job at corporate."}
+{"who":"pam","mode":"talking-head","say":"New York, as it turns out, is very expensive, and I ran out of money. I thought about selling a kidney, but Michael offered to get me a part-time job at corporate."}
 {"scene":3}
 {"who":"pam","say":"Hey."}
 {"who":"michael","say":"Paaam-o-laaaaaa..."}
 {"scene":4}
-{"who":"pam","say":"Of course, now Michael knows where to reach me 16 to 18 hours a week."}
+{"who":"pam","mode":"talking-head","say":"Of course, now Michael knows where to reach me 16 to 18 hours a week."}
 {"scene":5}
 {"who":"pam","say":"Hey Michael."}
 {"who":"michael","say":"Paaam-o-laaaaaa... Miss ya kiddo. Miss you... so much."}
@@ -42,7 +42,7 @@
 {"who":"holly","say":"Thank you, you too."}
 {"who":"michael","say":"You're welcome."}
 {"scene":7}
-{"who":"michael","say":"In my opinion, the third date is traditionally the one where... you have sex. Does Holly feel that way? I don't know. I will probably find out tonight. If she starts having sex with me I'll know for sure."}
+{"who":"michael","mode":"talking-head","say":"In my opinion, the third date is traditionally the one where... you have sex. Does Holly feel that way? I don't know. I will probably find out tonight. If she starts having sex with me I'll know for sure."}
 {"scene":8}
 {"who":"andy","say":"That's for you. And, um, oh. I am right in assuming that Dwight is short for D-Money. 'Cause that's what I wrote on your save-the-date."}
 {"who":"dwight","manner":"whispering","say":"You set a date?"}
@@ -112,23 +112,23 @@
 {"who":"holly","say":"Oh..."}
 {"who":"michael","say":"Oh my God!"}
 {"scene":17}
-{"who":"michael","say":"So much for sex without consequences."}
+{"who":"michael","mode":"talking-head","say":"So much for sex without consequences."}
 {"scene":18}
-{"who":"pam","say":[{"act":"Jim holds up phone"}," You are such a dork! Shots!"]}
-{"who":"jim","say":"So apparently Pam went out last night, and accidentally called my work phone at 3:00 in the morning."}
-{"who":"pam","say":"I'm not drunk."}
-{"who":"jim","say":"I'm on minute six of this message."}
-{"who":"pam","say":"Okay, I do not sound like that."}
+{"who":"pam","mode":"talking-head","say":[{"act":"Jim holds up phone"}," You are such a dork! Shots!"]}
+{"who":"jim","mode":"talking-head","say":"So apparently Pam went out last night, and accidentally called my work phone at 3:00 in the morning."}
+{"who":"pam","mode":"talking-head","say":"I'm not drunk."}
+{"who":"jim","mode":"talking-head","say":"I'm on minute six of this message."}
+{"who":"pam","mode":"talking-head","say":"Okay, I do not sound like that."}
 {"who":"man-on-phone","say":"You can take the girl out of Philly..."}
-{"who":"pam","say":"Scranton."}
-{"who":"jim","say":"The future mother of my children."}
+{"who":"pam","mode":"talking-head","say":"Scranton."}
+{"who":"jim","mode":"talking-head","say":"The future mother of my children."}
 {"scene":19}
 {"who":"angela","say":"I never felt safe here."}
 {"who":"andy","say":"You're always safe with me. I'm a very good screamer. And one day, we're going to move to Disney's Celebration Village in Florida and leave all of this behind."}
 {"who":"angela","say":"I would very much like that."}
 {"who":"andy","say":"Yeah?"}
 {"who":"angela","say":"Yeah."}
-{"who":"andy","manner":"cockney accent","say":"Consider yourself... at home!"}
+{"who":"andy","manner":"in a cockney accent","say":"Consider yourself... at home!"}
 {"who":"dwight","say":[{"act":"Dwight groans"}," Ugh."]}
 {"scene":20}
 {"who":"dwight","say":"Get in."}
@@ -142,11 +142,11 @@
 {"who":"holly","say":"How's everyone doing? My door is always open if anyone wants to talk."}
 {"who":"oscar","say":"I don't want to talk. I want my laptop back."}
 {"scene":22}
-{"who":"creed","say":["Nobody steals from Creed Bratton and gets away with it. The last person to do this disappeared. His name? ",{"act":"whispering"}," Creed Bratton."]}
+{"who":"creed","mode":"talking-head","say":["Nobody steals from Creed Bratton and gets away with it. The last person to do this disappeared. His name? ",{"act":"whispering"}," Creed Bratton."]}
 {"scene":23}
 {"who":"michael","say":"We're gonna make everything all right. Alright? Conference room, 15 minutes. Half an hour. Alright?"}
 {"scene":24}
-{"who":"michael","say":"To recoup their losses, I am planning a little charity auction, where people from all over Scranton can come and bid on our goods and services. I'm calling it crime-aid. It's like farm aid, but instead of farms fighting against AIDS, it is us fighting against our own poverty."}
+{"who":"michael","mode":"talking-head","say":"To recoup their losses, I am planning a little charity auction, where people from all over Scranton can come and bid on our goods and services. I'm calling it crime-aid. It's like farm aid, but instead of farms fighting against AIDS, it is us fighting against our own poverty."}
 {"scene":25}
 {"who":"phyllis","say":"I think it's a fun idea."}
 {"who":"michael","say":"Thank you."}
@@ -159,7 +159,7 @@
 {"who":"jim","say":"Do you need us for any of this?"}
 {"who":"michael","say":"Do I?"}
 {"scene":26}
-{"who":"holly","say":"Michael scored the big ticket item.  Springsteen tickets! The boss scored the boss."}
+{"who":"holly","say":"Michael scored the big ticket item. Springsteen tickets! The boss scored the boss."}
 {"who":"michael","say":"Yeah, I think that's pretty boss."}
 {"who":"holly","say":"He knows how to get things. He got me."}
 {"who":"michael","say":"Whoa!"}
@@ -174,9 +174,9 @@
 {"who":"dwight","say":"I said I was only gonna say this once. You have until 6:14 PM. 6:14!"}
 {"who":"angela","say":["I heard you. ",{"act":"quickly walks away"}]}
 {"scene":28}
-{"who":"michael","say":["Pump it up! Yeah! Yeah! Yeah! ",{"act":"Huey Lewis' Heart of Rock and Roll plays"}," Pump up the volume. Thank you very much, everybody. Thank you, Mr. Springsteen. ",{"act":"music stops"}," And welcome to C.R.I.M.E.-A.I.D. ",{"act":"clears throat"}," Crime Reduces Innocence Makes Everyone Angry I Declare. It is not known how many office robberies occur every second because there is no  Wikipedia entry for office robbery statistics. However, tonight, its victims, are standing together and standing strong in the form of song, cooking lessons, and hugs. Really Phyllis? You're auctioning a hug? Okay, so with no further ado, lights, camera, auction! Take it away Bruce! ",{"act":"Huey Lewis' Heart of Rock and Roll plays"}]}
+{"who":"michael","say":["Pump it up! Yeah! Yeah! Yeah! ",{"act":"Huey Lewis' Heart of Rock and Roll plays"}," Pump up the volume. Thank you very much, everybody. Thank you, Mr. Springsteen. ",{"act":"music stops"}," And welcome to C.R.I.M.E.-A.I.D. ",{"act":"clears throat"}," Crime Reduces Innocence Makes Everyone Angry I Declare. It is not known how many office robberies occur every second because there is no Wikipedia entry for office robbery statistics. However, tonight, its victims, are standing together and standing strong in the form of song, cooking lessons, and hugs. Really Phyllis? You're auctioning a hug? Okay, so with no further ado, lights, camera, auction! Take it away Bruce! ",{"act":"Huey Lewis' Heart of Rock and Roll plays"}]}
 {"scene":29}
-{"who":"darryl","say":"Mike gave me a list of his top ten Springsteen songs. Three of them were Huey Lewis and the News. One was Tracy Chapman, Fast Car. And my personal favorite, Short People."}
+{"who":"darryl","mode":"talking-head","say":"Mike gave me a list of his top ten Springsteen songs. Three of them were Huey Lewis and the News. One was Tracy Chapman, Fast Car. And my personal favorite, Short People."}
 {"scene":30}
 {"who":"michael","say":["Okay, this is the moment that you have all been waiting for. Our first item up for bids tonight is something that I consider to be very boss indeed. ",{"act":"cheers and applause"}," It is a Yoga lesson from Holly Flax! Yoga! And I would like to start the bidding off at 300 dollars. ",{"act":"auctioneer voice"}," 300 dollars do I hear 300 dollars? 300 dollars. Hey, batter batter batter, hey batter, swing batter, 300 dollars, 300 dollars, 300 dollars. Anybody, 300 dollars. 400 dollars. Who wants for 400-",{"act":"speaking gibberish"}," Do I see somebody in the back? Is there somebody in the back? Do I see somebody in the back? 400-450 ",{"act":"speaking gibberish"}," Sold! For 300 dollars to me! ",{"act":"bangs gavel, which squeaks"}," What the hell is that?"]}
 {"who":"phyllis","say":"It's the only gavel I could find."}
@@ -221,7 +221,7 @@
 {"who":"david-wallace","say":"Thank you Michael, thanks, thanks everybody. I'd like to auction off a weekend at my place in Martha's Vineyard. Hey, hey!"}
 {"who":"oscar","say":"100 dollars."}
 {"who":"michael","say":"100 dollars, great."}
-{"who":"bob","say":"125."}
+{"who":"bob-vance","say":"125."}
 {"who":"guy-in-audience","say":"140."}
 {"who":"dwight","say":"Hey Phyllis, someone let the air out of your tires. Come quick."}
 {"who":"phyllis","say":"Oh dear."}
@@ -239,7 +239,7 @@
 {"who":"phyllis","say":"Well, I just think we all deserve to be with someone who wants to be with us."}
 {"who":"dwight","say":["Oh. I get it. You're trying to secure your place as head of the party-planning committee. You're just being selfish. ",{"act":"Phyllis slaps Dwight"}," And you slap like a girl."]}
 {"scene":36}
-{"who":"dwight","say":["What did Phyllis do wrong? I'll tell you what Phyllis did wrong. She stuck her nose into my business and tried to help me. ",{"act":"Dwight has an epiphany"}]}
+{"who":"dwight","mode":"talking-head","say":["What did Phyllis do wrong? I'll tell you what Phyllis did wrong. She stuck her nose into my business and tried to help me. ",{"act":"Dwight has an epiphany"}]}
 {"scene":37}
 {"who":"roy","say":"What's going on with Pam?"}
 {"who":"jim","say":"Oh, she's good actually."}
@@ -257,9 +257,9 @@
 {"who":"jim","say":"What?"}
 {"who":"roy","say":"I thought you were a friend."}
 {"scene":38}
-{"who":"jim","say":[{"act":"driving"}," I am going to see Pam. Because I feel like I should. ",{"act":"sighs"}]}
+{"who":"jim","mode":"talking-head","say":[{"act":"driving"}," I am going to see Pam. Because I feel like I should. ",{"act":"sighs"}]}
 {"scene":39}
-{"who":"bob","say":"When are you getting to Bruce?"}
+{"who":"bob-vance","say":"When are you getting to Bruce?"}
 {"who":"michael","say":"Uh, just a few more items."}
 {"who":"all","manner":"chanting","say":"Bruce! Bruce! Bruce!"}
 {"who":"michael","say":["All right, all right, all right, all right, all right! Here we go. All right, big ticket item. ",{"act":"cheering"}," All right, in my pocket, I have... two tickets... to Mr. Bruce Springsteen, front... Oh, where are those? Has anyone seen an envelope with Bruce Springsteen front row tickets and backstage passes? Anybody seen something like-lying around?"]}
@@ -267,45 +267,45 @@
 {"who":"michael","say":"No. I think they were stolen. I think they were stolen and they're gone forever. So... oh, that was the last good item. So, good job, everybody."}
 {"who":"phyllis","say":"I have my hug."}
 {"who":"michael","say":"Yeah, well, Phyllis, nobody... really wants a hug, so."}
-{"who":"bob","say":"I'll bid on a hug."}
+{"who":"bob-vance","say":"I'll bid on a hug."}
 {"who":"michael","say":"She's your wife, you idiot."}
-{"who":"bob","say":"100 dollars."}
+{"who":"bob-vance","say":"100 dollars."}
 {"who":"david-wallace","say":"200."}
 {"who":"michael","say":"Uh, what the hell is happening?"}
 {"who":"andy","say":"250."}
 {"who":"angela","say":"What are you doing?"}
 {"who":"andy","say":"I need a hug, unless you're gonna give me one."}
 {"who":"angela","say":"Not here."}
-{"who":"bob","say":"300."}
+{"who":"bob-vance","say":"300."}
 {"who":"michael","say":"300, we have 300. 300 going once. 300 going twice."}
 {"who":"dwight","say":"300 and one penny."}
 {"who":"michael","say":"300 and one penny, 300 and one penny."}
-{"who":"bob","say":"325."}
+{"who":"bob-vance","say":"325."}
 {"who":"michael","say":"325, 325."}
 {"who":"david-wallace","say":"350."}
 {"who":"michael","say":"350."}
 {"who":"dwight","say":"350 and one penny."}
 {"who":"michael","say":"350 and one penny."}
-{"who":"bob","say":"400."}
+{"who":"bob-vance","say":"400."}
 {"who":"michael","say":"400, 400 hey batter batter."}
 {"who":"dwight","say":"400 and one penny."}
 {"who":"michael","say":"400 and one penny."}
-{"who":"bob","say":"500."}
+{"who":"bob-vance","say":"500."}
 {"who":"michael","say":"500."}
 {"who":"dwight","say":"500 and one penny."}
 {"who":"michael","say":"500 and one penny. One million dollar!"}
-{"who":"bob","say":"700."}
+{"who":"bob-vance","say":"700."}
 {"who":"michael","say":"700."}
 {"who":"dwight","say":"700 and one penny."}
 {"who":"michael","say":"Humuna-humuna-humuna-humuna-humuna-"}
-{"who":"bob","say":"1,000"}
+{"who":"bob-vance","say":"1,000"}
 {"who":"dwight","say":"Eh, it's not worth it."}
 {"who":"michael","say":["1,000 going once, 1,000 going twice. Sold for 1,000 dollar. ",{"act":"applause"}," Nicely done."]}
 {"scene":40}
-{"who":"jim","say":[{"act":"driving, sighs, laughs"}," No. you know what? No. Because... I'm not that guy. And ",{"act":"laughs"}," we are not that couple. ",{"act":"turns around"}]}
+{"who":"jim","mode":"talking-head","say":[{"act":"driving, sighs, laughs"}," No. you know what? No. Because... I'm not that guy. And ",{"act":"laughs"}," we are not that couple. ",{"act":"turns around"}]}
 {"scene":41}
 {"who":"michael","manner":"whispering","say":["Hey, that looks good. Listen, about the tickets. It's sort of a gray-kind of a gray area in terms of...whether or not I had them- ",{"act":"Holly covers Michaels mouth"}]}
 {"scene":42}
-{"who":"holly","say":"The Springsteen tickets seemed too good to be true. But, a lot of Michael seems too good to be true. So far it's all true. But yeah, those tickets, really seemed too good to be true."}
+{"who":"holly","mode":"talking-head","say":"The Springsteen tickets seemed too good to be true. But, a lot of Michael seems too good to be true. So far it's all true. But yeah, those tickets, really seemed too good to be true."}
 {"scene":43}
-{"who":"david-wallace","say":[{"act":"after accidentally seeing Michael and Holly kiss"}," No, I did not know that Michael was dating Holly."]}
+{"who":"david-wallace","mode":"talking-head","say":[{"act":"after accidentally seeing Michael and Holly kiss"}," No, I did not know that Michael was dating Holly."]}

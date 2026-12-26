@@ -7,7 +7,7 @@
 {"who":"michael","say":"She is a beaut!"}
 {"who":"dwight","say":"Can't beat a horse. A horse is a bike that peddles itself."}
 {"who":"oscar","say":"Yes, it is."}
-{"who":"michael","say":["Oh, look at that. ",{"act":"pushing bike"},"  Smooth roll."]}
+{"who":"michael","say":["Oh, look at that. ",{"act":"pushing bike"}," Smooth roll."]}
 {"who":"oscar","say":"Yeah."}
 {"who":"kevin","say":"You got it! Lance Armstrong's Bike!"}
 {"who":"oscar","say":"Yes."}
@@ -19,7 +19,7 @@
 {"who":"michael","say":"Oh, god!"}
 {"who":"oscar","say":"Oh..."}
 {"scene":2}
-{"who":"michael","say":"Yes, I can ride a bike. I take spinning classes three times a month. I think I know how to ride a bike."}
+{"who":"michael","mode":"talking-head","say":"Yes, I can ride a bike. I take spinning classes three times a month. I think I know how to ride a bike."}
 {"scene":3}
 {"who":"jim","say":"Are you sure you once knew how to do this?"}
 {"who":"michael","say":["I did, yes! I had those extra wheels on the back...that support you. ",{"act":"Pam and Jim begin wheeling him"}," Mi-chael! Mi-chael!"]}
@@ -38,16 +38,16 @@
 {"who":"jim","say":"Well, I do the best with what I've got. Let's go."}
 {"who":"dwight","say":"Alright. Wait, wait, wait, wait for me! It's weird if I come in slightly after."}
 {"scene":5}
-{"who":"dwight","say":"We have a big meeting with the chief buyer for Frames Select, Steve Nash."}
-{"who":"jim","say":"He's not the Steve Nash. He's big though. He's kind of like...Scranton's Steve Nash."}
-{"who":"dwight","say":"Will you stop trying to put it in terms you think they'll understand? It's condescending."}
-{"who":"jim","say":"I'm not doing that. I'm just explaining."}
-{"who":"dwight","say":"And who is this \"the\" Steve Nash?"}
-{"who":"jim","say":"Phoenix Sun's point guard?"}
-{"who":"dwight","say":"No."}
-{"who":"jim","say":"No? Nothin'?"}
-{"who":"dwight","say":"No, Mr. Jock Hipster."}
-{"who":"jim","say":"Well, I'm neither of those things, so..."}
+{"who":"dwight","mode":"talking-head","say":"We have a big meeting with the chief buyer for Frames Select, Steve Nash."}
+{"who":"jim","mode":"talking-head","say":"He's not the Steve Nash. He's big though. He's kind of like...Scranton's Steve Nash."}
+{"who":"dwight","mode":"talking-head","say":"Will you stop trying to put it in terms you think they'll understand? It's condescending."}
+{"who":"jim","mode":"talking-head","say":"I'm not doing that. I'm just explaining."}
+{"who":"dwight","mode":"talking-head","say":"And who is this \"the\" Steve Nash?"}
+{"who":"jim","mode":"talking-head","say":"Phoenix Sun's point guard?"}
+{"who":"dwight","mode":"talking-head","say":"No."}
+{"who":"jim","mode":"talking-head","say":"No? Nothin'?"}
+{"who":"dwight","mode":"talking-head","say":"No, Mr. Jock Hipster."}
+{"who":"jim","mode":"talking-head","say":"Well, I'm neither of those things, so..."}
 {"scene":6}
 {"who":"andy","say":[{"act":"reading Cornell magazine"}," Whoa. Libby Dirketts got married. Big Red mazel tov to the Libster. Ooh, says here Dan Becker fell off the side of Kilimanjaro in a climbing accident. It appears Dan's Sherpa survived to tell the tale-Oh, my God!"]}
 {"who":"phyllis","say":"What? Is Dan okay?"}
@@ -58,26 +58,26 @@
 {"who":"andy","say":"Yeah, yeah, it's great..."}
 {"who":"phyllis","say":"You know, I forget about milk. This is a terrific reminder."}
 {"scene":7}
-{"who":"andy","say":"I was the artsy, musical one. In Here Comes Treble I had four solos, Broccoli rob had three. Right? Uhh."}
+{"who":"andy","mode":"talking-head","say":"I was the artsy, musical one. In Here Comes Treble I had four solos, Broccoli rob had three. Right? Uhh."}
 {"scene":8}
 {"who":"dwight","say":"Go tell her we're here. You're good with receptionists."}
 {"who":"jim","say":["Oh, ha ha ha. Dwight...",{"act":"motions to lobby"}]}
 {"who":"dwight","say":"Crap."}
 {"scene":9}
-{"who":"dwight","say":"Danny Cordray is the worst."}
-{"who":"jim","say":"Well, by worst, you mean the best."}
-{"who":"dwight","say":"The best salesman ever. He works for Osprey Paper over in Throop, steals more clients from Dunder-Mifflin than anyone."}
-{"who":"jim","say":"So, the situation is the worst."}
-{"who":"dwight","say":"Also, he slept with Pam."}
-{"who":"jim","say":["No, he didn't. ",{"act":"Dwight mouthing \"yes, he did\""}]}
+{"who":"dwight","mode":"talking-head","say":"Danny Cordray is the worst."}
+{"who":"jim","mode":"talking-head","say":"Well, by worst, you mean the best."}
+{"who":"dwight","mode":"talking-head","say":"The best salesman ever. He works for Osprey Paper over in Throop, steals more clients from Dunder-Mifflin than anyone."}
+{"who":"jim","mode":"talking-head","say":"So, the situation is the worst."}
+{"who":"dwight","mode":"talking-head","say":"Also, he slept with Pam."}
+{"who":"jim","mode":"talking-head","say":["No, he didn't. ",{"act":"Dwight mouthing \"yes, he did\""}]}
 {"scene":10}
-{"who":"jim","say":"Tell 'em."}
-{"who":"pam","say":"Nothing happened. We went on a couple of dates. He never called me again."}
-{"who":"jim","say":"What? He never called you? I thought you said it just fizzled."}
-{"who":"pam","say":"That's fizzling. I mean, someone has to start the fizzle."}
-{"who":"jim","say":"Yeah, I thought you started it."}
-{"who":"pam","say":["No, I liked him. For a couple of days. Four years ago. ",{"act":"Jim nodding repeatedly"}," You know I have a kid with you, right?"]}
-{"who":"jim","say":"Ahhh."}
+{"who":"jim","mode":"talking-head","say":"Tell 'em."}
+{"who":"pam","mode":"talking-head","say":"Nothing happened. We went on a couple of dates. He never called me again."}
+{"who":"jim","mode":"talking-head","say":"What? He never called you? I thought you said it just fizzled."}
+{"who":"pam","mode":"talking-head","say":"That's fizzling. I mean, someone has to start the fizzle."}
+{"who":"jim","mode":"talking-head","say":"Yeah, I thought you started it."}
+{"who":"pam","mode":"talking-head","say":["No, I liked him. For a couple of days. Four years ago. ",{"act":"Jim nodding repeatedly"}," You know I have a kid with you, right?"]}
+{"who":"jim","mode":"talking-head","say":"Ahhh."}
 {"scene":11}
 {"who":"dwight","say":"I'm gonna intimidate him. Okay?"}
 {"who":"jim","say":"Okay, great-"}
@@ -165,7 +165,7 @@
 {"who":"dwight","say":"Yes, you did."}
 {"who":"michael","say":["Stop it. Just stop it. We did what we should have done, we just got bested. ",{"act":"pounds the elevator button"}," Why is there a door close button if it doesn't even close the door?"]}
 {"scene":17}
-{"who":"michael","say":"How do I feel about losing the sale? It's like if Michael Phelps came out of retirement, jumped in the pool, belly-flopped, and drowned."}
+{"who":"michael","mode":"talking-head","say":"How do I feel about losing the sale? It's like if Michael Phelps came out of retirement, jumped in the pool, belly-flopped, and drowned."}
 {"scene":18}
 {"who":"michael","say":"You know who we always lose out to? Staples, the big guys. Osprey? They're a small company. They're smaller than we are. What's our excuse? How do we combat this guy? Stanley, how do we combat him?"}
 {"who":"stanley","say":"We sell better?"}
@@ -195,7 +195,7 @@
 {"who":"erin","say":["Your two o'clock. ",{"act":"Danny enters"}]}
 {"who":"meredith","say":"Thanks, hun."}
 {"scene":21}
-{"who":"jim","say":"Meredith was the perfect choice to play the head of the company. Her lunch break lined up with our appointment with Danny and...that's it. That's really all we were looking for."}
+{"who":"jim","mode":"talking-head","say":"Meredith was the perfect choice to play the head of the company. Her lunch break lined up with our appointment with Danny and...that's it. That's really all we were looking for."}
 {"scene":22}
 {"who":"danny","say":"Danny Cordray. It's great to meet you."}
 {"who":"meredith","say":"Meredith Van Helsing. Pleased to meet you."}
@@ -372,7 +372,7 @@
 {"who":"andy","say":"Reverse snobbery."}
 {"who":"darryl","say":"More universal."}
 {"who":"andy","say":"Sometimes I feel like life has passed me by."}
-{"who":"darryl","say":[{"act":"plays soft chords and sings"},"  Couldn't get outta bed today. Wish the alarm clock would go away."]}
+{"who":"darryl","say":[{"act":"plays soft chords and sings"}," Couldn't get outta bed today. Wish the alarm clock would go away."]}
 {"who":"kevin","say":"Oh, nice!"}
 {"who":"andy","say":"Holy crap. Are you kidding me? You just made that-that's amazing!"}
 {"who":"darryl","say":"Go ahead."}
@@ -409,7 +409,7 @@
 {"who":"dwight","say":"Pleasure."}
 {"who":"danny","say":"Thanks."}
 {"scene":34}
-{"who":"michael","say":"This morning, Danny Cordray stole a sale from me. So what do I do? I go out and I steal Danny Cordray. The sale that mattered, I made. Boom. Funny thing about it, we don't even need him. We already have Packer on the road. Chhguuh! Crap. I forgot about Packer."}
+{"who":"michael","mode":"talking-head","say":"This morning, Danny Cordray stole a sale from me. So what do I do? I go out and I steal Danny Cordray. The sale that mattered, I made. Boom. Funny thing about it, we don't even need him. We already have Packer on the road. Chhguuh! Crap. I forgot about Packer."}
 {"scene":35}
 {"who":"kevin","say":[{"act":"singing and playing drums"}," Sun's in her eyes, tongue full of flies. Would you like to share my paaaaaaad?"]}
 {"who":"all","say":"Croak, croak, croak. Bullfrog in love. Croak, croak, croak. Bullfrog in love and I gave her the croak that meant I love you."}

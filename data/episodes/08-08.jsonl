@@ -8,7 +8,7 @@
 {"who":"pam","say":"Oh! I'm going into labor! Oh my goodness!"}
 {"who":"jim","say":"Oh okay, she's going into labor. Make way, everybody!"}
 {"scene":2}
-{"who":"pam","say":"I know it's wrong to fake going into labor just to get out of things, but sometimes it's necessary."}
+{"who":"pam","mode":"talking-head","say":"I know it's wrong to fake going into labor just to get out of things, but sometimes it's necessary."}
 {"scene":3}
 {"who":"pam","say":[{"act":"after Angela gives her a stack of files"},": I'm going into labor!"]}
 {"scene":4}
@@ -42,7 +42,7 @@
 {"scene":7}
 {"who":"andy","manner":"on the phone","say":"What?! They took another client from us? Okay, bye. Man! Business is war! Customers, clients- it's like a war out there."}
 {"scene":8}
-{"who":"andy","say":"I am a leader. But you can only inspire people so much in a place like this. So today I'm turning the inspire-factor up to ten with a little help from my friend America's bloodiest battle."}
+{"who":"andy","mode":"talking-head","say":"I am a leader. But you can only inspire people so much in a place like this. So today I'm turning the inspire-factor up to ten with a little help from my friend America's bloodiest battle."}
 {"scene":9}
 {"who":"andy","say":"Why even read business books? We should be studying war. Going to places like Gettysburg. Where is that?"}
 {"who":"erin","say":"It's right here in PA."}
@@ -53,7 +53,7 @@
 {"who":"oscar","say":"Actually it is the northernmost."}
 {"who":"dwight","say":"Ha!"}
 {"scene":10}
-{"who":"dwight","say":["The Civil War history industry has conveniently forgotten about the battle of Schrute Farms. ",{"act":"scoffs"}," Whatever. I'm over it. It's just grossly irresponsible."]}
+{"who":"dwight","mode":"talking-head","say":["The Civil War history industry has conveniently forgotten about the battle of Schrute Farms. ",{"act":"scoffs"}," Whatever. I'm over it. It's just grossly irresponsible."]}
 {"scene":11}
 {"who":"andy","say":"Charge!"}
 {"who":"phyllis","say":"Well, this could be fun. I-"}
@@ -170,7 +170,7 @@
 {"who":"chelsea","say":[{"act":"taps Gabe's shoulder"}," Are you Lincoln?"]}
 {"who":"gabe","say":"No, no, I'm-"}
 {"scene":21}
-{"who":"gabe","say":"Apparently, I bear a passing resemblance to Abraham Lincoln. Makes it kind of hard for me to go to places like museums, historical monuments, elementary schools... I don't see it.  Chelsea's Mom: Chelsea, give Mr. Lincoln your hat so I can take a picture."}
+{"who":"gabe","mode":"talking-head","say":"Apparently, I bear a passing resemblance to Abraham Lincoln. Makes it kind of hard for me to go to places like museums, historical monuments, elementary schools... I don't see it. Chelsea's Mom: Chelsea, give Mr. Lincoln your hat so I can take a picture."}
 {"who":"gabe","say":"Okay, Quick."}
 {"who":"man","say":["Hey! Lincoln's starting. ",{"act":"light applause"}]}
 {"who":"gabe","say":["Oh, uh, no. No, no, no, no. I'm, uh, I'm actually with a tour group myself, so- ",{"act":"laughter"}," Hello! I'm Abraham Lincoln! Some people call me the great emancipator, but, uh, you might know me from the penny. ",{"act":"laughter"}]}
@@ -179,7 +179,7 @@
 {"who":"robert","say":"I am not."}
 {"who":"pam","say":"Um, excuse me. I'm gonna go to the bathroom."}
 {"scene":23}
-{"who":"pam","say":"At this point, when you're this pregnant, it's kind of like senior spring. The other day I spit my gum out on the carpet."}
+{"who":"pam","mode":"talking-head","say":"At this point, when you're this pregnant, it's kind of like senior spring. The other day I spit my gum out on the carpet."}
 {"scene":24}
 {"who":"robert","say":"Kevin, you've been quiet. I'm curious to know what your game-changer is."}
 {"who":"kevin","say":"Well, you know how in the vending machine they have the chocolate chip cookies in the A-1 spot? They do that 'cause they think A-1's the best spot for the best cookie. But the real best spot is D-4. Right? That's where the eyes go. So..."}
@@ -187,7 +187,7 @@
 {"who":"kevin","say":"Yeah. But not just the cookies, though. That was just a 'for instance.'"}
 {"who":"robert","say":["Who else agrees with Kevin, that we're wasting facilities, manpower, on our underselling products when we should be pushing our top-performers? ",{"act":"everyone raises their hand, Robert laughs"}," There you go. Consensus."]}
 {"scene":25}
-{"who":"ryan","say":"Okay, we are now on a planet where Kevin is the most creative person around, and I am just some good-looking guy."}
+{"who":"ryan","mode":"talking-head","say":"Okay, we are now on a planet where Kevin is the most creative person around, and I am just some good-looking guy."}
 {"scene":26}
 {"who":"gabe","say":[{"act":"as Lincoln"}," I just don't understand. It's 1865, victory is ours, I've saved the very soul of our nation, and yet... happiness eludes me. Oh, perhaps a trip to the theater will enliven my spirits."]}
 {"who":"audience","say":"No!"}
@@ -212,73 +212,73 @@
 {"who":"andy","say":"Get the flag! Get the flag! Come on, Big Tuna. What you gonna do about it? We got a flag right here. Wee-hoo!"}
 {"scene":29}
 {"who":"andy","say":"Spangler Springs is a mile this way."}
-{"who":"jim","say":"Oh wow.  So that's two miles if you incorporate the walk back."}
+{"who":"jim","say":"Oh wow. So that's two miles if you incorporate the walk back."}
 {"who":"andy","say":"Its... I mean come on."}
-{"who":"phyllis","say":"I don't think I should walk anymore.  You know all I had for breakfast was oatmeal, yogurt, coffee, orange juice and toast.  Two poached eggs.  And then half a sandwich on the bus."}
-{"who":"andy","say":"Alright fine.  You know what - I guess this place just hasn't rubbed off on you the way I hoped it would.  I'm still going.  And I'm not going to ask anymore.  I'm not even going to look back.  I'm just going to assume that you're with me."}
+{"who":"phyllis","say":"I don't think I should walk anymore. You know all I had for breakfast was oatmeal, yogurt, coffee, orange juice and toast. Two poached eggs. And then half a sandwich on the bus."}
+{"who":"andy","say":"Alright fine. You know what - I guess this place just hasn't rubbed off on you the way I hoped it would. I'm still going. And I'm not going to ask anymore. I'm not even going to look back. I'm just going to assume that you're with me."}
 {"who":"dwight","say":[{"act":"Andy looks back to find everyone sitting"}," You said you weren't going to look back."]}
 {"scene":30}
 {"who":"robert","say":"And why is Black Rock suddenly the paragon by which all hedge funds must now be compared?"}
 {"who":"kevin","say":"I don't know."}
-{"who":"robert","say":"Right.  I mean you're an accountant.  Those bogus prospectuses must drive you insane."}
-{"who":"kevin","say":"Yes.  I am an accountant."}
+{"who":"robert","say":"Right. I mean you're an accountant. Those bogus prospectuses must drive you insane."}
+{"who":"kevin","say":"Yes. I am an accountant."}
 {"scene":31}
-{"who":"oscar","say":"Dwight - this is one of the archivists here.  I thought maybe we could consult him."}
+{"who":"oscar","say":"Dwight - this is one of the archivists here. I thought maybe we could consult him."}
 {"who":"dwight","say":"Really?"}
 {"who":"oscar","say":"Yeah."}
-{"who":"dwight","say":"Well.  Anyone employed by the Gettysburg Industrial Complex is certainly going to want to keep quiet about the Battle of Schrute Farms."}
-{"who":"archivist","say":"Schrute Farms did you say?  That is a fascinating little chapter of the Civil War."}
+{"who":"dwight","say":"Well. Anyone employed by the Gettysburg Industrial Complex is certainly going to want to keep quiet about the Battle of Schrute Farms."}
+{"who":"archivist","say":"Schrute Farms did you say? That is a fascinating little chapter of the Civil War."}
 {"who":"oscar","say":"You've heard about it?"}
-{"who":"dwight","say":"YES!  Ha!  Prepare to be refuted!  Go on."}
+{"who":"dwight","say":"YES! Ha! Prepare to be refuted! Go on."}
 {"scene":32}
 {"who":"archivist","say":"There you go."}
 {"who":"narrator","say":"Families and sweethearts back home waited desperately for letters from the front."}
-{"who":"soldier","say":"Dearest mother I'm sorry it has been so long since my last letter.  It is three months since I arrived at Schrute Farms and I fear I may never leave this place alive.  Melvin Fifer Garris."}
+{"who":"soldier","say":"Dearest mother I'm sorry it has been so long since my last letter. It is three months since I arrived at Schrute Farms and I fear I may never leave this place alive. Melvin Fifer Garris."}
 {"who":"dwight","say":"Hallowed ground."}
-{"who":"narrator","say":"But the Battle at Schrute Farms was no battle at all.  It was a code used by pacifists from both North and South who turned the Pennsylvania farmhouse into an artistic community and a refuge from the war."}
-{"who":"amanda","say":[{"act":"on film"}," You have to understand.  Poets, artists, dancers - these kind of men preferred peace to war.  These delicate lovely men found a place of refuge among the Schrutes at Schrute Farms.  Amidst the macho brutality of war this was a place where dandies and dreamers could put on plays and sing tender ballads and dance in the moonlight.  I like to think of Schrute Farms as the Underground Railroad for the sensitive... and well... fabulous."]}
-{"who":"oscar","say":"Wow.  This is so much better than the story you made up."}
+{"who":"narrator","say":"But the Battle at Schrute Farms was no battle at all. It was a code used by pacifists from both North and South who turned the Pennsylvania farmhouse into an artistic community and a refuge from the war."}
+{"who":"amanda","say":[{"act":"on film"}," You have to understand. Poets, artists, dancers - these kind of men preferred peace to war. These delicate lovely men found a place of refuge among the Schrutes at Schrute Farms. Amidst the macho brutality of war this was a place where dandies and dreamers could put on plays and sing tender ballads and dance in the moonlight. I like to think of Schrute Farms as the Underground Railroad for the sensitive... and well... fabulous."]}
+{"who":"oscar","say":"Wow. This is so much better than the story you made up."}
 {"who":"dwight","say":"I've seen enough."}
-{"who":"oscar","say":"You're right.  There should be a monument to this."}
+{"who":"oscar","say":"You're right. There should be a monument to this."}
 {"scene":33}
-{"who":"kevin","say":"Never trust a cookie with a woman's name.  Pecan Sandy.  Lorna Doone.  Madeline.  They'll just break your heart."}
+{"who":"kevin","say":"Never trust a cookie with a woman's name. Pecan Sandy. Lorna Doone. Madeline. They'll just break your heart."}
 {"who":"robert","manner":"laughing","say":"Kevin!"}
-{"who":"ryan","say":"Robert I hate to interrupt.  But I would love to pitch you one last idea.  I call it the Big Mac idea."}
+{"who":"ryan","say":"Robert I hate to interrupt. But I would love to pitch you one last idea. I call it the Big Mac idea."}
 {"who":"kevin","say":"What?!? No!"}
-{"who":"robert","say":"Big Mac idea.  That sounds encouraging."}
-{"who":"ryan","say":"It's really, really good Robert.  Let me explain."}
-{"who":"kevin","say":"No!  This is not fair!  This is my idea.  He's trying to steal it because he's jealous of me."}
+{"who":"robert","say":"Big Mac idea. That sounds encouraging."}
+{"who":"ryan","say":"It's really, really good Robert. Let me explain."}
+{"who":"kevin","say":"No! This is not fair! This is my idea. He's trying to steal it because he's jealous of me."}
 {"who":"robert","say":"Well what is the idea?"}
-{"who":"kevin","say":"Every time you buy a Big Mac you set one ingredient aside.  Then at the end of the week you have a free Big Mac.  And you love it even more because you made it with your own hands."}
-{"who":"ryan","say":["You know what?  Now I remember.  That was your idea. ",{"act":"patting Kevin on the back"}," That is 100 percent your idea."]}
-{"who":"robert","say":"Oh my.  It was just actually cookies the whole time?"}
+{"who":"kevin","say":"Every time you buy a Big Mac you set one ingredient aside. Then at the end of the week you have a free Big Mac. And you love it even more because you made it with your own hands."}
+{"who":"ryan","say":["You know what? Now I remember. That was your idea. ",{"act":"patting Kevin on the back"}," That is 100 percent your idea."]}
+{"who":"robert","say":"Oh my. It was just actually cookies the whole time?"}
 {"scene":34}
 {"who":"andy","say":[{"act":"making pencil imprint"}," Dammit."]}
 {"who":"darryl","say":"Hey."}
-{"who":"andy","say":"You guys came.  Where's everyone else?"}
-{"who":"darryl","say":"Back at the bus.  We were locked out.  Phyllis is sitting on the ground eating a dirty sandwich."}
-{"who":"andy","say":"Yeah I asked the bus driver to lock it because our stuff was in there.  I guess he follows orders."}
-{"who":"jim","say":"Yeah sorry everyone else didn't come.  I think they're just tired.  With holes in their shoes.  And they have dysentery."}
+{"who":"andy","say":"You guys came. Where's everyone else?"}
+{"who":"darryl","say":"Back at the bus. We were locked out. Phyllis is sitting on the ground eating a dirty sandwich."}
+{"who":"andy","say":"Yeah I asked the bus driver to lock it because our stuff was in there. I guess he follows orders."}
+{"who":"jim","say":"Yeah sorry everyone else didn't come. I think they're just tired. With holes in their shoes. And they have dysentery."}
 {"who":"andy","say":"Even without an audience you're still at it."}
 {"who":"jim","say":"What are you talking about?"}
-{"who":"andy","say":"Our office has a disease.  And it goes by many names.  Sarcasm.  Snark.  Wisecracks.  You take things people care about and you make them feel lame about it with your jokes.  That's what you did with this trip."}
-{"who":"jim","say":"Andy - this whole idea of our situation being just like war?  It's just not true.  We just work at a paper company.  And you're our regional manager.  And guess what man?  You don't have to prove anything.  We like you as regional manager.  Andy if you don't believe me take a look at what's on my head.  I'm wearing a very pink hat.  I've been getting weird looks all day because I'm pretty sure \"DM does GB\" means something kinda sexual.  But guess who's wearing them?  All of us.  Just for you man.  That's huge."}
+{"who":"andy","say":"Our office has a disease. And it goes by many names. Sarcasm. Snark. Wisecracks. You take things people care about and you make them feel lame about it with your jokes. That's what you did with this trip."}
+{"who":"jim","say":"Andy - this whole idea of our situation being just like war? It's just not true. We just work at a paper company. And you're our regional manager. And guess what man? You don't have to prove anything. We like you as regional manager. Andy if you don't believe me take a look at what's on my head. I'm wearing a very pink hat. I've been getting weird looks all day because I'm pretty sure \"DM does GB\" means something kinda sexual. But guess who's wearing them? All of us. Just for you man. That's huge."}
 {"who":"andy","say":"You don't like the hats?"}
 {"who":"jim","say":"They're terrible."}
 {"who":"darryl","say":"I hate myself."}
-{"who":"andy","say":"They just didn't turn out how I wanted.  In my head they were cooler, but they do look weird."}
+{"who":"andy","say":"They just didn't turn out how I wanted. In my head they were cooler, but they do look weird."}
 {"scene":35}
-{"who":"andy","say":[{"act":"voiceover the three walking"}," The world will little note, nor long remember the fight Jim and I had here at Gettysburg and that's good because I was basically wrong.  I wanted my team to be, like, this army and I was their general.  But I guess it's really more like they're just people who work in an office and I'm their manager.  Yeah that's really probably a better analogy now that I think about it."]}
+{"who":"andy","mode":"talking-head","say":[{"act":"voiceover the three walking"}," The world will little note, nor long remember the fight Jim and I had here at Gettysburg and that's good because I was basically wrong. I wanted my team to be, like, this army and I was their general. But I guess it's really more like they're just people who work in an office and I'm their manager. Yeah that's really probably a better analogy now that I think about it."]}
 {"scene":36}
-{"who":"gabe","say":["Abe and Mary are seated watching the show. ",{"act":"in Lincoln voice"}," Oh Mary this is wonderful... Ok Mary stop your scolding.  I'll be quiet. ",{"act":"aside to the audience"}," I need her like I need a hole in the head! ",{"act":"scattered chuckles from the crowd"}," ",{"act":"Gabe raises his hand with a finger pointed in the shape of a gun to his head"}," BANG!  Ooh ",{"act":"Gabe falls to the ground and the crowd claps, Gabe picks up the Lincoln hat, bows, runs to the crowd and trades it back for his pink \"DM does GB\" hat and runs off"}]}
-{"scene":37}
+{"who":"gabe","say":["Abe and Mary are seated watching the show. ",{"act":"in Lincoln voice"}," Oh Mary this is wonderful... Ok Mary stop your scolding. I'll be quiet. ",{"act":"aside to the audience"}," I need her like I need a hole in the head! ",{"act":"scattered chuckles from the crowd"}," ",{"act":"Gabe raises his hand with a finger pointed in the shape of a gun to his head"}," BANG! Ooh ",{"act":"Gabe falls to the ground and the crowd claps, Gabe picks up the Lincoln hat, bows, runs to the crowd and trades it back for his pink \"DM does GB\" hat and runs off"}]}
+{"scene":37,"deleted":1}
 {"who":"robert","say":"Haha! There he is. You mind lending a hand? I'm typing up a memo to share your ideas with the board."}
 {"who":"kevin","say":"I can do that."}
 {"who":"robert","say":"Great....ok."}
 {"who":"kevin","say":"Your arm feels good on my back."}
-{"scene":38}
-{"who":"kevin","say":"For some reason, my boss is obsessed with cookies. It's not my specialty. My specialty is pizza. But I'm flexible."}
-{"scene":39}
+{"scene":38,"deleted":1}
+{"who":"kevin","mode":"talking-head","say":"For some reason, my boss is obsessed with cookies. It's not my specialty. My specialty is pizza. But I'm flexible."}
+{"scene":39,"deleted":2}
 {"who":"andy","say":"Charge!"}
 {"who":"kelly","say":"Isn't Gettysburg like three hours away?"}
 {"who":"erin","say":"No. It's like two hours and forty-six minutes."}
@@ -288,11 +288,11 @@
 {"who":"jim","say":"And to drink?"}
 {"who":"andy","say":"Water."}
 {"who":"jim","say":"Oh-ho, I am in."}
-{"scene":40}
-{"who":"jim","say":"I'm excited, I've actually never been to Gettysburg. Uh, my family was gonna go once, but then my brothers convinced me if was full of dead soldier zombies, so I freaked out and we turned the car around. But I'm older now, I can outrun a zombie."}
-{"scene":41}
-{"who":"andy","say":"Getting everyone on the bus, check. Giving everyone hats, check. Sexiest eastern European girls, uh, check."}
-{"scene":42}
+{"scene":40,"deleted":2}
+{"who":"jim","mode":"talking-head","say":"I'm excited, I've actually never been to Gettysburg. Uh, my family was gonna go once, but then my brothers convinced me if was full of dead soldier zombies, so I freaked out and we turned the car around. But I'm older now, I can outrun a zombie."}
+{"scene":41,"deleted":2}
+{"who":"andy","mode":"talking-head","say":"Getting everyone on the bus, check. Giving everyone hats, check. Sexiest eastern European girls, uh, check."}
+{"scene":42,"deleted":2}
 {"who":"darryl","say":"Hey, Devil's Den is that way, we should check it out. That's where the snipers hid."}
 {"who":"andy","say":"Please! Everyone and their mother goes to Devil's Den. It's the Olive Garden of Gettysburg."}
 {"who":"phyllis","say":"Oh, I like Olive Garden."}
@@ -300,9 +300,9 @@
 {"who":"jim","say":"Where do all the cool kids go when they come to this consecrated ground?"}
 {"who":"andy","say":"That is what I'm showing you."}
 {"who":"dwight","say":"I know what you guys are all thinking right now: Hey, let's go pee on the grave of some confederate soldiers, but you know what? Joke's on you. It only makes the flowers grow back more beautifully."}
-{"scene":43}
-{"who":"dwight","say":"Best thing you can do for the deceased is to pee on their graves. Then you dance and work the urine into the root systems. Doesn't hurt to have a smile on your face, either."}
-{"scene":44}
+{"scene":43,"deleted":2}
+{"who":"dwight","mode":"talking-head","say":"Best thing you can do for the deceased is to pee on their graves. Then you dance and work the urine into the root systems. Doesn't hurt to have a smile on your face, either."}
+{"scene":44,"deleted":2}
 {"who":"oscar","say":"Guys! Over here, we found the bus."}
 {"who":"phyllis","say":"Open the door, Jim."}
 {"who":"jim","say":"It's locked."}
@@ -314,7 +314,7 @@
 {"who":"darryl","say":"I'll come with you."}
 {"who":"phyllis","say":"Ow! Ee! I sat on my sandwich."}
 {"who":"oscar","say":"And that's how the printing press was invented."}
-{"scene":45}
+{"scene":45,"deleted":3}
 {"who":"andy","say":[{"act":"enters office doing Michael Jackson impression"}," Everybody beat it. Don't beat it, stay where you are."]}
 {"who":"erin","say":"There you are. Dillinger Graphics said their shipment is late."}
 {"who":"andy","say":"What did you say?"}

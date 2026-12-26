@@ -4,27 +4,27 @@
 {"who":"kevin","say":"No."}
 {"who":"jim","say":["Bynum, obvious monster and the three point shooting, don't even-... ",{"act":"Jim bites his lip"}]}
 {"scene":2}
-{"who":"jim","say":"I bit my lip at lunch today."}
+{"who":"jim","mode":"talking-head","say":"I bit my lip at lunch today."}
 {"scene":3}
 {"who":"darryl","say":"Sucks. Anyway, I just don't see it. The Knicks are tough.The Nets are tough."}
-{"who":"kevin","say":["Oh, the Nets are super tough.  ",{"act":"Jim in pain from his lip"}]}
+{"who":"kevin","say":["Oh, the Nets are super tough. ",{"act":"Jim in pain from his lip"}]}
 {"scene":4}
-{"who":"jim","say":"Now I have this big bump in my lip that hurts. I hate it."}
+{"who":"jim","mode":"talking-head","say":"Now I have this big bump in my lip that hurts. I hate it."}
 {"scene":5}
 {"who":"kevin","say":"The Hawks are terrible. They're always terrible."}
 {"who":"jim","say":["Okay, you need to think about it before you come with the... ",{"act":"Jim bites his lip again and pounds on table"}]}
 {"scene":6}
-{"who":"jim","say":["Whatever. It's not a big deal. You know I always tell my three year old, if this is the worst thing that's gonna happen...",{"act":"Jim bites his lip again"}," You gotta be kidding me! Ok! Pam! That's it, I'm going home!"]}
+{"who":"jim","mode":"talking-head","say":["Whatever. It's not a big deal. You know I always tell my three year old, if this is the worst thing that's gonna happen...",{"act":"Jim bites his lip again"}," You gotta be kidding me! Ok! Pam! That's it, I'm going home!"]}
 {"scene":7}
 {"who":"erin","say":"Good morning, Meredith."}
 {"who":"pam","say":"What?"}
 {"who":"erin","say":"Oh, sorry, Pam. Yikes."}
 {"scene":8}
-{"who":"pam","say":"Jim's been spending a few days a week in Philly and I'm not gonna lie, it's been challenging. Yesterday, things took a turn for the worse. I found out Cece has lice. So I was up all night disinfecting every sheet, towel, toy, item of clothing in the entire house. I'm exhausted. But don't tell Jim. He has a huge meeting today, under a lot of pressure and he's doing it all for the family."}
+{"who":"pam","mode":"talking-head","say":"Jim's been spending a few days a week in Philly and I'm not gonna lie, it's been challenging. Yesterday, things took a turn for the worse. I found out Cece has lice. So I was up all night disinfecting every sheet, towel, toy, item of clothing in the entire house. I'm exhausted. But don't tell Jim. He has a huge meeting today, under a lot of pressure and he's doing it all for the family."}
 {"scene":9}
-{"who":"jim","say":"I am meeting Dr. J today, otherwise known as Julius Irving, famed 76er and my own personal hero. But i have to be careful not to rub it in Pam's face because let's be honest, how would I feel if I was at home stuck with the kids while she was go carting with John Stamos."}
+{"who":"jim","mode":"talking-head","say":"I am meeting Dr. J today, otherwise known as Julius Irving, famed 76er and my own personal hero. But i have to be careful not to rub it in Pam's face because let's be honest, how would I feel if I was at home stuck with the kids while she was go carting with John Stamos."}
 {"scene":10}
-{"who":"jim","manner":"talking on phone","say":"You sound tired. Everything ok?"}
+{"who":"jim","manner":"on the phone","say":"You sound tired. Everything ok?"}
 {"who":"pam","say":"Great. Everything's great. Hey are you nervous about your big meeting?"}
 {"who":"jim","say":"Uhh, a little bit. It's a lot of pressure, you know, but that's what I signed up for right?"}
 {"who":"worker","say":"Jim, limo's here."}
@@ -41,7 +41,7 @@
 {"who":"val","say":"It's how it has to be."}
 {"who":"darryl","say":"I know, I know. It's just hard."}
 {"scene":12}
-{"who":"darryl","say":"Me and Val were going nowhere and if I'm gonna be working in Philly, I'm gonna need my freedom. So, I convinced Val to breakup with me. Here's how you do it. You say, \"What are you gonna do, breakup with me?\" Like it's a joke, and then you gain a lot of weight."}
+{"who":"darryl","mode":"talking-head","say":"Me and Val were going nowhere and if I'm gonna be working in Philly, I'm gonna need my freedom. So, I convinced Val to breakup with me. Here's how you do it. You say, \"What are you gonna do, breakup with me?\" Like it's a joke, and then you gain a lot of weight."}
 {"scene":13}
 {"who":"darryl","say":"I'll never be sorry, not for a moment of it."}
 {"who":"val","say":["Me neither. Come here. ",{"act":"she hugs Darryl, and Darryl smiles behind her back"}]}
@@ -51,17 +51,17 @@
 {"who":"pam","say":["He didn't leave me. He just went part time. ",{"act":"Meredith scratches her head vigorously"}," Can you just fill out the form please?"]}
 {"who":"meredith","say":"Yes."}
 {"scene":15}
-{"who":"pam","say":"I'm sure she's just confused. People scratch their heads when they're confused. Not always like an ape, the way Meredith just did, but it happens."}
+{"who":"pam","mode":"talking-head","say":"I'm sure she's just confused. People scratch their heads when they're confused. Not always like an ape, the way Meredith just did, but it happens."}
 {"scene":16}
 {"who":"meredith","say":"Hurry up already."}
-{"who":"erin","say":[{"act":"checking Meredith's head"},"  Trust me, I know what I'm doing. Between the foster homes and the orphanage, I had lice 22 times."]}
+{"who":"erin","say":[{"act":"checking Meredith's head"}," Trust me, I know what I'm doing. Between the foster homes and the orphanage, I had lice 22 times."]}
 {"who":"erin","say":"Holy wow, that's a big one. Alright, pencils down everyone, we got lice!"}
 {"who":"angela","say":"Oh God, Meredith, lice? Did you not sign a pledge to shower?"}
 {"who":"dwight","say":"What? Lice? Oh my god. Lock the doors, we are on full quarantine."}
 {"who":"pam","say":"Dwight, relax. It's just lice. Maybe, possibly."}
 {"who":"dwight","say":"Just lice Pam?"}
 {"scene":17}
-{"who":"dwight","say":"Of all of the vermin in God's great green kingdom, lice are the ones I detest the most. My first day of school, I had lice, and no one would play with me. For 15 years, they called me freak and four eyes and sci-fi nerd and girl puncher. All because I had lice when I was 7."}
+{"who":"dwight","mode":"talking-head","say":"Of all of the vermin in God's great green kingdom, lice are the ones I detest the most. My first day of school, I had lice, and no one would play with me. For 15 years, they called me freak and four eyes and sci-fi nerd and girl puncher. All because I had lice when I was 7."}
 {"scene":18}
 {"who":"dwight","say":"Make way, nope, inspect me."}
 {"who":"erin","say":"Oh, this is the cleanest scalp I've ever seen. You are all clear."}
@@ -80,7 +80,7 @@
 {"who":"pam","say":"No! How? I'm so clean!"}
 {"who":"erin","say":[{"act":"checking Oscar's head"}," Oh yeah, big time lice."]}
 {"scene":19}
-{"who":"oscar","say":"I wash my hands at least six times a day. Toilet seat covers? Yes, thank you, even when I pee. Apparently, none of that is protection enough. Not when it comes to Meredith."}
+{"who":"oscar","mode":"talking-head","say":"I wash my hands at least six times a day. Toilet seat covers? Yes, thank you, even when I pee. Apparently, none of that is protection enough. Not when it comes to Meredith."}
 {"scene":20}
 {"who":"phyllis","say":"What are you wearing?"}
 {"who":"dwight","say":["It's a Hazmat suit. That stands for hazaderous materials men's suit wearing. If you rent more than four times a year, it just makes sense to buy. Is there anyone else here that is lice free? ",{"act":"Phyllis, Kevin, Darryl. and Nellie raise their hands"}," Excellent. Do you have your own hazmat suits?"]}
@@ -104,7 +104,7 @@
 {"who":"erin","say":"I'm trying to save you from yourself!"}
 {"who":"stanley","say":"Alright, I'll stay! There's a pencil broken in my rolls."}
 {"scene":23}
-{"who":"pam","say":"Maybe it was Meredith. Maybe she brought in lice that are totally different than the lice that i got from Cece. So let's not jump to the simplest conclusion that she got her lice from me. That is how wars get started. Fine, I'll tell her it was me."}
+{"who":"pam","mode":"talking-head","say":"Maybe it was Meredith. Maybe she brought in lice that are totally different than the lice that i got from Cece. So let's not jump to the simplest conclusion that she got her lice from me. That is how wars get started. Fine, I'll tell her it was me."}
 {"scene":24}
 {"who":"jim","say":"Oh man, that's fresh squeezed. And, uh are all the snacks complimentary?"}
 {"who":"limo-driver","say":"Yeah, take some home if you want."}
@@ -120,7 +120,7 @@
 {"who":"meredith","say":"Oh, can you hold that thought? That's my wax. You know, I think these critters migrated from down south. What were you saying?"}
 {"who":"pam","say":"Nothing."}
 {"scene":26}
-{"who":"pam","say":"I am going to tell her, but now is clearly not the time.  I will buy her a wig, we'll have a few laughs. There's a right way to do this."}
+{"who":"pam","mode":"talking-head","say":"I am going to tell her, but now is clearly not the time. I will buy her a wig, we'll have a few laughs. There's a right way to do this."}
 {"scene":27}
 {"who":"dwight","say":"Scalp leeches, skull vampires, follicle gypsies, hair lawyers. One thing is clear, it's kill or be killed!"}
 {"who":"erin","say":"No, no. It's more of a nuisance really. It's not that big a deal. So, I collected your hats and your coats..."}
@@ -220,10 +220,10 @@
 {"who":"val","say":"No."}
 {"who":"kevin","say":"Well, then, what do you say to you and me hitting the town? 'Cause I'm free, literally forever."}
 {"scene":36}
-{"who":"val","say":"Yeah, Kevin asked me out. I was kinda feeling good about reentering the dating pool, but then Kevin asked me out. Thought I might trade up to a new level of man. Then Kevin asked me out."}
+{"who":"val","mode":"talking-head","say":"Yeah, Kevin asked me out. I was kinda feeling good about reentering the dating pool, but then Kevin asked me out. Thought I might trade up to a new level of man. Then Kevin asked me out."}
 {"scene":37}
-{"who":"pam","say":[{"act":"phone rings"},"  Hello?"]}
-{"who":"helene","manner":"on speaker phone","say":"Hi, honey, it's mom. Look, Cece's school just called. She still has lice."}
+{"who":"pam","say":[{"act":"phone rings"}," Hello?"]}
+{"who":"helene","manner":"on speakerphone","say":"Hi, honey, it's mom. Look, Cece's school just called. She still has lice."}
 {"who":"pam","say":"What, no. That can't...I don't..."}
 {"who":"helene","say":["Now, don't worry, don't worry. I'm on my way to pick her up, but you might have lice too. You know, lice can be tricky. Sometimes lice, like...",{"act":"Pam hangs up phone"}]}
 {"who":"angela","say":"Oh my God."}
@@ -239,7 +239,7 @@
 {"who":"pam","say":"I meant to say something earlier. I just..."}
 {"who":"meredith","say":"Just? Just what? Just forgot?"}
 {"scene":39}
-{"who":"meredith","say":"Who's the one who didn't bring lice into the office? Meredith. Sure I gave everybody pink eye once, and my ex keyed a few of their cars, and yeah I BMed in the shredder on New Years. But I didn't bring the lice in. That was all Pam."}
+{"who":"meredith","mode":"talking-head","say":"Who's the one who didn't bring lice into the office? Meredith. Sure I gave everybody pink eye once, and my ex keyed a few of their cars, and yeah I BMed in the shredder on New Years. But I didn't bring the lice in. That was all Pam."}
 {"scene":40}
 {"who":"dwight","say":["Attention, people of the office. You have exactly 60 secondes to evacutate the bull pen. At that time, I will be tossing this powerful insecticidal grenade, which contains piperonyl butoxide, as well as...",{"act":"Dwight drops the grenade and it goes off inside Andy's office"}]}
 {"who":"erin","say":"Dwight, are you okay!?"}
@@ -251,16 +251,16 @@
 {"who":"oscar","say":"You're waterboarding me!"}
 {"who":"angela","say":"Oops."}
 {"scene":42}
-{"who":"kevin","say":[{"act":"shoving large amounts of bubble wrap into the baler, as a warehouse worker passes"},"  No, this is fine. We are allowed to do this. This is okay."]}
+{"who":"kevin","say":[{"act":"shoving large amounts of bubble wrap into the baler, as a warehouse worker passes"}," No, this is fine. We are allowed to do this. This is okay."]}
 {"scene":43}
 {"who":"erin","say":"You're up."}
 {"who":"pete","say":"Yeah, I'm kinda sad to see this baby go."}
 {"who":"erin","say":"You do kinda look like Elvis, but we should probably wash all the dead lice out."}
 {"who":"pete","say":"Okay."}
 {"who":"erin","say":["Okay. Okay. ",{"act":"rinsing Pete's hair out"}," Is that too cold?"]}
-{"who":"pete","say":"No, it actually  feels kinda nice."}
+{"who":"pete","say":"No, it actually feels kinda nice."}
 {"scene":44}
-{"who":"kevin","say":["I wonder what happened over there. I've been sitting here the whole time. ",{"act":"as the baler crushes the bubble wrap, making loud noises"}]}
+{"who":"kevin","mode":"talking-head","say":["I wonder what happened over there. I've been sitting here the whole time. ",{"act":"as the baler crushes the bubble wrap, making loud noises"}]}
 {"scene":45}
 {"who":"val","say":"Okay."}
 {"who":"darryl","say":"Huh?"}
@@ -269,9 +269,9 @@
 {"who":"val","say":"You're not. I believe in us."}
 {"who":"darryl","say":["But... ",{"act":"Val kisses Darryl"}]}
 {"scene":46}
-{"who":"darryl","say":"I'm back together with Val. Yay..."}
+{"who":"darryl","mode":"talking-head","say":"I'm back together with Val. Yay..."}
 {"scene":47}
-{"who":"dwight","say":["I had a pretty good day today. Not everything went exactly according to plan, but lice if you are watching, I am ready for you anytime, anywhere. ",{"act":"Dwight gets into his car and another insecticidal grenade goes off"}]}
+{"who":"dwight","mode":"talking-head","say":["I had a pretty good day today. Not everything went exactly according to plan, but lice if you are watching, I am ready for you anytime, anywhere. ",{"act":"Dwight gets into his car and another insecticidal grenade goes off"}]}
 {"scene":48}
 {"who":"pete","say":"Hey, did Erin already take off?"}
 {"who":"oscar","say":"I guess so."}

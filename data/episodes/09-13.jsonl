@@ -3,7 +3,7 @@
 {"who":"brian","say":"Yeah, hold on a sec."}
 {"who":"pam","say":"I feel awful."}
 {"who":"brian","say":["It's fine. It was my first slip up in nine years of miking you. ",{"act":"phone rings"}]}
-{"who":"erin","manner":"in background","say":"Dunder Mifflin, this is Erin."}
+{"who":"erin","manner":"in the background","say":"Dunder Mifflin, this is Erin."}
 {"who":"pam","say":"Well, thanks for being a good friend."}
 {"who":"brian","say":"Sure, anytime. Uh, how about you and Jim? Everything squared away?"}
 {"who":"pam","say":"Yeah, mostly."}
@@ -23,22 +23,22 @@
 {"who":"clark","say":"Well, uh... see, you raised it."}
 {"who":"dwight","say":"Oh, did I? Oh, yes, I did."}
 {"scene":3}
-{"who":"dwight","say":"Wallace is letting me hire a junior sales associate to sit at Jim's desk while he's away in Philly. Finally I'll have someone at my desk clump who gets me. It's like, \"Really, Jim? You don't understand the difference between a slaughterhouse and a rendering plant? Uh, remind me not to lend you any dead cows or horses.\" Wow."}
+{"who":"dwight","mode":"talking-head","say":"Wallace is letting me hire a junior sales associate to sit at Jim's desk while he's away in Philly. Finally I'll have someone at my desk clump who gets me. It's like, \"Really, Jim? You don't understand the difference between a slaughterhouse and a rendering plant? Uh, remind me not to lend you any dead cows or horses.\" Wow."}
 {"scene":4}
 {"who":"clark","say":"You know what, man? I deserve this job."}
 {"who":"dwight","say":"Mm-hmm."}
 {"who":"clark","say":"I scored Stone and Son Suit Warehouse with you, and God knows, to get the Scranton White Pages with Jan, I went above and beyond... and under."}
 {"who":"dwight","say":"You know what? You're gonna get your interview, okay? I know that you're going head-to-head against some real superstars, but you got a really good chance."}
 {"scene":5}
-{"who":"dwight","say":"Clark has no chance. I mean, he's up against my buddy Rolf, for God's sake. Guy goes fishing with hand grenades. And Trevor - he'll make you laugh so hard, you'll puke your pants."}
+{"who":"dwight","mode":"talking-head","say":"Clark has no chance. I mean, he's up against my buddy Rolf, for God's sake. Guy goes fishing with hand grenades. And Trevor - he'll make you laugh so hard, you'll puke your pants."}
 {"scene":6}
-{"who":"clark","say":"This sucks, you know? You put in 12 grueling weeks at a company, and what do they do? They make you compete for a promotion, like an animal. You know, I thought this was an office, not the Thunderdome."}
+{"who":"clark","mode":"talking-head","say":"This sucks, you know? You put in 12 grueling weeks at a company, and what do they do? They make you compete for a promotion, like an animal. You know, I thought this was an office, not the Thunderdome."}
 {"scene":7}
 {"who":"dwight","say":"Big changes coming to the old desk clump. No longer a Pam-Jim alliance against Dwight. Now it is Dwight and a friend axis against Pam."}
 {"who":"jim","say":"You could've just called that an alliance too, right?"}
 {"who":"dwight","say":"I chose my words very carefully."}
 {"scene":8}
-{"who":"jim","say":"Things are a little delicate with me and Pam right now. And if my working in Philly is gonna end up doubling the Dwight in her life, that's only gonna make things worse."}
+{"who":"jim","mode":"talking-head","say":"Things are a little delicate with me and Pam right now. And if my working in Philly is gonna end up doubling the Dwight in her life, that's only gonna make things worse."}
 {"scene":9}
 {"who":"clark","say":[{"act":"sighs"}," You interviewing for the sales job too?"]}
 {"who":"rolf","say":"No. You're interviewing for it. I'm getting it."}
@@ -47,22 +47,22 @@
 {"who":"clark","say":"Rolf Ahl? Sounds kinda like Roald Dahl."}
 {"who":"rolf","say":"Go to hell."}
 {"who":"clark","say":"There he is."}
-{"who":"dwight","say":["Hey. Come on, buddy. Let's do this. Sorry, Rolf goes first.  You don't compare. When you're with the R-O-L-F, you're literally Rolling on the Laughing Floor. ",{"act":"laughs"}]}
+{"who":"dwight","say":["Hey. Come on, buddy. Let's do this. Sorry, Rolf goes first. You don't compare. When you're with the R-O-L-F, you're literally Rolling on the Laughing Floor. ",{"act":"laughs"}]}
 {"who":"rolf","say":"Nice."}
 {"scene":10}
-{"who":"dwight","say":"Rolf is my best friend, and he is the man. Cool, calm, and collected 24/7. Just try and rattle Rolf. I dare you. Such a sweet guy."}
+{"who":"dwight","mode":"talking-head","say":"Rolf is my best friend, and he is the man. Cool, calm, and collected 24/7. Just try and rattle Rolf. I dare you. Such a sweet guy."}
 {"scene":11}
 {"who":"pam","say":"When are you talking to David Wallace?"}
 {"who":"jim","say":"I'm talking to him this afternoon, but don't get your hopes up."}
 {"who":"pam","say":"Too late. My hopes are up."}
 {"scene":12}
-{"who":"jim","say":"Last week, my company in Philly lost a big investor, so we're scrambling to find new funding. Luckily, my partners have a fix - me asking the boss of the company I'm abandoning to give us a gigantic influx of cash.  So... problem solved. Thanks, guys."}
+{"who":"jim","mode":"talking-head","say":"Last week, my company in Philly lost a big investor, so we're scrambling to find new funding. Luckily, my partners have a fix - me asking the boss of the company I'm abandoning to give us a gigantic influx of cash. So... problem solved. Thanks, guys."}
 {"scene":13}
 {"who":"dwight","say":"And this chair's gonna be yours. And this desk. Ha!"}
 {"who":"jim","say":"I'm on the phone. I'm on the phone."}
 {"who":"dwight","say":"No doy!"}
 {"who":"jim","say":"I'm just gonna call you back. Thanks."}
-{"who":"none","say":[{"act":"Dwight knocking on desk"}]}
+{"act":"Dwight knocking on desk"}
 {"who":"rolf","say":"I hope you like Norwegian black metal, because I don't do earbuds."}
 {"who":"dwight","say":[{"act":"laughs"}," No earbuds! ",{"act":"both laugh"}]}
 {"who":"jim","say":"I'm sure he's just nervous."}
@@ -77,7 +77,7 @@
 {"who":"dwight","say":"Wait, wait, wait, no, I mean, if you need to know more, you can call David Wallace. I'm sure he'd give a reference."}
 {"who":"rolf","say":"Thank you, Dwight. I'll be in touch."}
 {"scene":15}
-{"who":"dwight","say":"Well, they can't all be winners. But Trevor's next and he's a real professional. You say, \"Jump,\" and he says, \"Oh who?\" He loves to jump on people, that Trevor."}
+{"who":"dwight","mode":"talking-head","say":"Well, they can't all be winners. But Trevor's next and he's a real professional. You say, \"Jump,\" and he says, \"Oh who?\" He loves to jump on people, that Trevor."}
 {"scene":16}
 {"who":"dwight","say":"What makes you think you'd be an effective paper salesman?"}
 {"who":"trevor","say":"Ooh, okay. Didn't see that one coming. Can I take a 20 on that? Maybe we can circle back around to it."}
@@ -93,7 +93,7 @@
 {"who":"clark","say":"Hey Jim, do you mind if I look over these price sheets before my interview?"}
 {"who":"jim","say":"Sure, yeah, go ahead."}
 {"who":"clark","say":"Thanks, dude. You--you sure it's okay? 'Cause you're kinda--"}
-{"who":"jim","say":"Yeah, absolutely.  Do people like sitting next to you? You're clean, right?"}
+{"who":"jim","say":"Yeah, absolutely. Do people like sitting next to you? You're clean, right?"}
 {"who":"clark","say":"Oh, Dove Men."}
 {"who":"jim","say":"Nice. Music. Do you listen to it in earbuds? You don't listen to it at all because we're at work, not a Florence and the Machine concert, so--"}
 {"who":"clark","say":"Yeah, could I just have a minute to prepare for this?"}
@@ -109,9 +109,9 @@
 {"who":"clark","say":"Yeah, good nose."}
 {"who":"jim","say":"I looked at you coming around, and I said, \"Wintergreen.\""}
 {"scene":18}
-{"who":"dwight","say":"I can't hire Clark. Yeah, he looks like a Schrute, but he thinks like a Halpert and he acts like a Beesly."}
+{"who":"dwight","mode":"talking-head","say":"I can't hire Clark. Yeah, he looks like a Schrute, but he thinks like a Halpert and he acts like a Beesly."}
 {"scene":19}
-{"who":"dwight","say":"Okay, here's one. A customer who ordered enough paper to qualify for a volume discount now wants to return half the stock.  You can't rebate the sales price or credit for future purchases because you brokered the deal for a third party."}
+{"who":"dwight","say":"Okay, here's one. A customer who ordered enough paper to qualify for a volume discount now wants to return half the stock. You can't rebate the sales price or credit for future purchases because you brokered the deal for a third party."}
 {"who":"clark","say":"That's just a classic no-win situation."}
 {"who":"dwight","say":"Thank you."}
 {"who":"clark","say":"So I'd Kobayashi Maru it."}
@@ -127,7 +127,7 @@
 {"who":"clark","say":"Come on, man. I mean, did Trevor do that? Did Rolf do that?"}
 {"who":"dwight","say":"Oh, you think they're my only friends? I've got way more friends than that, and they're all better than the losers who work here."}
 {"scene":20}
-{"who":"none","say":[{"act":"all murmuring"}]}
+{"act":"all murmuring"}
 {"who":"stanley","say":"This is not natural."}
 {"scene":21}
 {"who":"oscar","say":"Just - I don't wanna make assumptions based on people's physical appearances."}
@@ -137,7 +137,7 @@
 {"who":"kevin","say":"Meredith, I tell you all the time."}
 {"who":"meredith","say":[{"act":"chuckles"}," Walked right into that one."]}
 {"scene":22}
-{"who":"dwight","say":"Next up, my cousin Mose. Mose could make a great paper salesman. He's got a natural fear of paper, which would motivate him to get as much of it out of this office as possible. I've got big expectations, Mose-wise."}
+{"who":"dwight","mode":"talking-head","say":"Next up, my cousin Mose. Mose could make a great paper salesman. He's got a natural fear of paper, which would motivate him to get as much of it out of this office as possible. I've got big expectations, Mose-wise."}
 {"scene":23}
 {"who":"dwight","say":"What quality would make you a good sales associate?"}
 {"who":"mose","say":"People person."}
@@ -161,7 +161,7 @@
 {"who":"melvina","say":["You went to X-Men school too? ",{"act":"exhales"}]}
 {"who":"clark","say":"X-Men school?"}
 {"scene":25}
-{"who":"dwight","say":"When I was young, I spent several years at a private school where I was told I would be taught to harness my mutant abilities. Turned out it was a conman copying Charles Xavier's School for Gifted Youngsters from the X-Men comic books. Took me years to figure out that it was a con. Some people never figured it out."}
+{"who":"dwight","mode":"talking-head","say":"When I was young, I spent several years at a private school where I was told I would be taught to harness my mutant abilities. Turned out it was a conman copying Charles Xavier's School for Gifted Youngsters from the X-Men comic books. Took me years to figure out that it was a con. Some people never figured it out."}
 {"scene":26}
 {"who":"gabor","say":"Oh, I have a few powers. Night hearing. Dogs understand where I point. And our training included picking carrots, scrubbing tubs, sewing imitation Levi's. A lot of telemarketing."}
 {"scene":27}
@@ -172,9 +172,9 @@
 {"who":"nellie","say":"Here's an exercise for you, Jim. Imagine there are consequences to your actions. Imagine the whole world does not revolve around this. There are others."}
 {"who":"jim","say":"But it's Dwight who's bring in all the weirdos."}
 {"who":"oscar","say":"Yeah, but Jim, Dwight's a weirdo. We can't blame a weirdo for bringing in weirdos. We can blame a normal for creating a situation where a weirdo was allowed to bring in weirdos."}
-{"who":"pam","say":["Hey, I'm the one who has to sit next to this weirdo when Jim's away. I'm in a position where I'm rooting for Nate, and that just feels wrong. ",{"act":"sighs"}," Forget it.  I need to work on my mural. I have some pointy trees that I need to round off."]}
+{"who":"pam","say":["Hey, I'm the one who has to sit next to this weirdo when Jim's away. I'm in a position where I'm rooting for Nate, and that just feels wrong. ",{"act":"sighs"}," Forget it. I need to work on my mural. I have some pointy trees that I need to round off."]}
 {"scene":28}
-{"who":"david-wallace","manner":"on phone","say":"Hey Jim, I thought our call was for later."}
+{"who":"david-wallace","manner":"on the phone","say":"Hey Jim, I thought our call was for later."}
 {"who":"jim","say":"Yeah, this is actually about the new sales guy. Uh, Dwight has brought in a bunch of real weirdos. And I was wondering if I could have some input--"}
 {"who":"dwight","say":[{"act":"presses speaker button"}," This is Dwight Schrute. Who am I speaking to? And don't lie. I can tell if you're lying."]}
 {"who":"david-wallace","say":"Hey, Dwight. It's David."}
@@ -197,7 +197,7 @@
 {"who":"jim","say":"There's a very exciting opportunity to be a core investor -"}
 {"who":"david-wallace","say":"Okay. Jim, I'm gonna have to stop you right there."}
 {"who":"jim","say":"Yes, okay. Bye."}
-{"who":"dwight","manner":"whispers","say":"I'd love to invest."}
+{"who":"dwight","manner":"whispering","say":"I'd love to invest."}
 {"who":"jim","say":"No, thanks."}
 {"who":"dwight","say":["I'd like to give you $100 million. ",{"act":"snickers"}," ",{"act":"phone ringing"}]}
 {"scene":29}
@@ -206,7 +206,7 @@
 {"who":"hide","say":"Thank you."}
 {"who":"pam","say":"Yeah."}
 {"scene":30}
-{"who":"none","say":[{"act":"hand dryer whirring"}]}
+{"act":"hand dryer whirring"}
 {"who":"troy","say":"Whoops."}
 {"scene":31}
 {"who":"zeke","say":[{"act":"patting Darryl's hair"}," It's dense. Like bread."]}
@@ -220,7 +220,7 @@
 {"who":"rolf","say":"Man, how cool is it gonna be when I start working here? Paintball fights at lunch."}
 {"who":"dwight","say":"Mandatory paintball. Uh, Rolf, please report to the parking lot for mandatory paintball at lunch."}
 {"scene":34}
-{"who":"dwight","say":"Rolf is hilarious. He has executed me over 100 times at point-blank range. Half of 'em, we were on the same team. Oh my God. How I screamed. Ah, that goof."}
+{"who":"dwight","mode":"talking-head","say":"Rolf is hilarious. He has executed me over 100 times at point-blank range. Half of 'em, we were on the same team. Oh my God. How I screamed. Ah, that goof."}
 {"scene":35}
 {"who":"dwight","say":"Sell me this piece of paper. Watch this."}
 {"who":"rolf","say":"Do you want this paper?"}
@@ -238,7 +238,7 @@
 {"who":"dwight","say":"This isn't gonna work out."}
 {"who":"hide","say":["Thank you. ",{"act":"chuckles"}]}
 {"scene":37}
-{"who":"dwight","say":"Nate is a proven entity, but not without his handicaps; hearing, vision, basic cognition. Trevor is great, but I saw no fire in him today. And this is a guy who loves to start fires. Troy is literally one of a kind. He's a goblin, or a hobbit, or a kobold, which is a type of gremlin. And yet I'm hesitant. Why can't I pull the trigger on any of them?"}
+{"who":"dwight","mode":"talking-head","say":"Nate is a proven entity, but not without his handicaps; hearing, vision, basic cognition. Trevor is great, but I saw no fire in him today. And this is a guy who loves to start fires. Troy is literally one of a kind. He's a goblin, or a hobbit, or a kobold, which is a type of gremlin. And yet I'm hesitant. Why can't I pull the trigger on any of them?"}
 {"scene":38}
 {"who":"dwight","say":[{"act":"groaning"}," No, no, no. I just need to tell them. I just need to tell them. ",{"act":"knock at door"}]}
 {"who":"melvina","say":"Do you need to be changed?"}
@@ -256,7 +256,7 @@
 {"who":"zeke","say":"I could start Monday."}
 {"scene":40}
 {"who":"dwight","say":["Psst. Jim Jim? ",{"act":"whispering"}," Jim, turn around. Jim, turn around. Jim, turn around."]}
-{"who":"jim","say":"Ahh, I love staring off in one direction. If I'm not looking south, I'm not livin'.  That's what I always say."}
+{"who":"jim","say":"Ahh, I love staring off in one direction. If I'm not looking south, I'm not livin'. That's what I always say."}
 {"who":"dwight","say":["Just act natural. ",{"act":"grunts"}]}
 {"scene":41}
 {"who":"dwight","say":"And I was thinking it's only fair that you help make this decision since they'll be sitting at your desk next to your wife."}
@@ -305,7 +305,7 @@
 {"who":"pam","say":"Bye."}
 {"who":"jim","say":"Take care of my wife. I will be back."}
 {"scene":45}
-{"who":"dwight","say":"They say that everyone outgrows their friends at some point in their lives. Well I just outgrew them all in the span of three hours."}
+{"who":"dwight","mode":"talking-head","say":"They say that everyone outgrows their friends at some point in their lives. Well I just outgrew them all in the span of three hours."}
 {"scene":46}
 {"who":"clark","say":"Hey, Pam, I'm going to the kitchen. You want anything?"}
 {"who":"pam","say":"I'm good."}
@@ -326,4 +326,4 @@
 {"who":"pam","say":"No, Dwight!"}
 {"who":"dwight","say":"Aah!"}
 {"scene":47}
-{"who":"jim","say":"No, it does matter who ends up sitting next to Pam when I'm gone. The people around you are basically who you end up spending your life with. I mean, because of where my desk was, I spent all those years looking at Pam, and I fell in love. So, that stuff matters. Definitely does."}
+{"who":"jim","mode":"talking-head","say":"No, it does matter who ends up sitting next to Pam when I'm gone. The people around you are basically who you end up spending your life with. I mean, because of where my desk was, I spent all those years looking at Pam, and I fell in love. So, that stuff matters. Definitely does."}

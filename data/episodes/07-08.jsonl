@@ -9,7 +9,7 @@
 {"who":"gabe","say":"Okay, while this is interesting we should get back to work. These stand-offs can last a long time. What if it's another Waco."}
 {"who":"erin","say":"It's pronounced wacko."}
 {"scene":2}
-{"who":"jim","say":"Some events are so news worthy, so historic, that you have to stop everything to watch. Balloon Boy, Michael Jackson's funeral. Things that if you didn't see them live, you wouldn't really care that you didn't see them at all."}
+{"who":"jim","mode":"talking-head","say":"Some events are so news worthy, so historic, that you have to stop everything to watch. Balloon Boy, Michael Jackson's funeral. Things that if you didn't see them live, you wouldn't really care that you didn't see them at all."}
 {"scene":3}
 {"who":"kelly","say":["Columbia Street in Washington Ave! When is he gonna come out? ",{"act":"phone rings, Kelly answers and hangs up"}]}
 {"who":"andy","say":"I bet he's wishing he had a hybrid, right? Sixty miles to the gallon in the city."}
@@ -38,11 +38,11 @@
 {"who":"erin","say":"Good me too!"}
 {"who":"michael","say":["You know who my favorite character is? The invalid. ",{"act":"Jim makes a face"}," I am coming to your party."]}
 {"scene":7}
-{"who":"erin","say":"I don't know if Michael likes Gabe that much, but there's this thing on Glee called mash-up, where two things that don't go together, make one great song. Take Gabe, take Michael, you make Gay Mike. Best friends."}
+{"who":"erin","mode":"talking-head","say":"I don't know if Michael likes Gabe that much, but there's this thing on Glee called mash-up, where two things that don't go together, make one great song. Take Gabe, take Michael, you make Gay Mike. Best friends."}
 {"scene":8}
-{"who":"kelly","say":[{"act":"reacting to Erin's invitation"}," No really? Is there time to change this?! That show! Now first they say that Mr. Schu doesn't know anything about choreography, then like three episodes later he's this fantastic choreographer?! Pick a lane people!"]}
+{"who":"kelly","mode":"talking-head","say":[{"act":"reacting to Erin's invitation"}," No really? Is there time to change this?! That show! Now first they say that Mr. Schu doesn't know anything about choreography, then like three episodes later he's this fantastic choreographer?! Pick a lane people!"]}
 {"scene":9}
-{"who":"kelly","say":"And what was with Jesse's sudden turn on Rachel, between Dream-On and Funk. Where the heck did that come from?! Honestly that show, it's just. It's irresponsible."}
+{"who":"kelly","mode":"talking-head","say":"And what was with Jesse's sudden turn on Rachel, between Dream-On and Funk. Where the heck did that come from?! Honestly that show, it's just. It's irresponsible."}
 {"scene":10}
 {"who":"angela","say":["Are you going? ",{"act":"to Dwight"}]}
 {"who":"dwight","say":"Not because I want to. With all the feeling to base a show around. Glee? Thirst. Now that's a show I'd watch."}
@@ -78,7 +78,7 @@
 {"who":"gabe","say":"So these are your cheeses, your ham, your sausages, your herbs, and your vegetables. Here's what's been done, so start creating. Some times it helps to think of a part of the world, and..."}
 {"who":"michael","say":[{"act":"interrupting"}," Okay okay okay."]}
 {"scene":15}
-{"who":"michael","say":"Gabe likes to entertain a lot, ad he cooks in an oven, and all that jazz. I just have a different life style. They have these bags of vegetables that steam right inside their own bag. So I'll get a few ingredients, sit down in front of the TV, a bag of vegetables, before you know it I'm ready for bed!"}
+{"who":"michael","mode":"talking-head","say":"Gabe likes to entertain a lot, ad he cooks in an oven, and all that jazz. I just have a different life style. They have these bags of vegetables that steam right inside their own bag. So I'll get a few ingredients, sit down in front of the TV, a bag of vegetables, before you know it I'm ready for bed!"}
 {"scene":16}
 {"who":"michael","say":[{"act":"tossing pizza dough in the air"}]}
 {"who":"gabe","say":"You don't really toss the dough."}
@@ -91,7 +91,7 @@
 {"who":"cece","say":[{"act":"crying"}]}
 {"who":"pam","say":"She's up! Great!"}
 {"scene":18}
-{"who":"pam","say":"Cece, is reverse cycling, which means she sleeps all day and is up all night. Which basically means I'm up all day and I'm up all night. And if it doesn't stop soon, I am going to be up all night."}
+{"who":"pam","mode":"talking-head","say":"Cece, is reverse cycling, which means she sleeps all day and is up all night. Which basically means I'm up all day and I'm up all night. And if it doesn't stop soon, I am going to be up all night."}
 {"scene":19}
 {"who":"erin","say":[{"act":"peeking into various rooms"}," The show's starting. The show's starting! The show's starting! Show's starting! ",{"act":"Glee begins as all get nearby to watch"}]}
 {"who":"phyllis","to":"kelly","say":"Who's that?"}
@@ -108,7 +108,7 @@
 {"who":"gabe","say":"I'll just turn the captions on."}
 {"who":"michael","say":[{"act":"grabs different remote from the table"}," Well I will turn up the volume."]}
 {"who":"gabe","say":"That's for the other box."}
-{"who":"michael","say":"Okay...  Heeeere's what we're gonna do! Right down the hall is a bed room. All the real Glee fans are gonna go down the hall to the real Glee party in the bedroom, follow me! Where we can crank it!"}
+{"who":"michael","say":"Okay... Heeeere's what we're gonna do! Right down the hall is a bed room. All the real Glee fans are gonna go down the hall to the real Glee party in the bedroom, follow me! Where we can crank it!"}
 {"scene":20}
 {"who":"oscar","say":[{"act":"noise on TV, Oscar pauses show"}," That one! She's been in a couple episodes of Friday Night..."]}
 {"who":"kelly","say":"You know what? I'm so confused. Is this a Glee watching party? Or a Glee pausing party? 'Cause we keep stopping it, to get a history lesson from..."}
@@ -166,7 +166,7 @@
 {"who":"phyllis","say":"You know your perfumes!"}
 {"who":"andy","say":"My nanny used to wear that."}
 {"scene":28}
-{"who":"andy","say":["I just ate powdered seahorse! I have to admit I did not think it was gonna work, but it is totally working! ",{"act":"clip of him doing pull ups in Gabe's doorway"}," I feel exactly like a seahorse! ",{"act":"Seahorse impression"}," Blub blub blub blub blub blub blub blub."]}
+{"who":"andy","mode":"talking-head","say":["I just ate powdered seahorse! I have to admit I did not think it was gonna work, but it is totally working! ",{"act":"clip of him doing pull ups in Gabe's doorway"}," I feel exactly like a seahorse! ",{"act":"Seahorse impression"}," Blub blub blub blub blub blub blub blub."]}
 {"scene":29}
 {"who":"erin","say":["Look who I found! ",{"act":"points to Michael"}]}
 {"who":"michael","say":"Yeah, well I wasn't very hard to find."}

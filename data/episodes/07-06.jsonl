@@ -2,7 +2,7 @@
 {"who":"andy","say":"What about this one? It's kinda badass, right? Just seems kinda crazy in a way I might need right now."}
 {"who":"jim","say":["I don't know. ",{"act":"looks at Stanley, who took his mug and is drinking out of it"}," Oh! That's... not... yours."]}
 {"scene":2}
-{"who":"jim","say":"Stanley just drank OJ out of my mug, and didn't seem to realize that it wasn't his hot coffee. So the question has to be asked, is there no limit to what he won't notice?"}
+{"who":"jim","mode":"talking-head","say":"Stanley just drank OJ out of my mug, and didn't seem to realize that it wasn't his hot coffee. So the question has to be asked, is there no limit to what he won't notice?"}
 {"scene":3}
 {"who":"stanley","say":"What's a seven letter word for purse?"}
 {"who":"kevin","say":[{"act":"sitting at Phyllis' desk, dressed like Phyllis; high pitched voice"}," Satchel!"]}
@@ -25,20 +25,20 @@
 {"scene":8}
 {"who":"erin","say":"Dunder Mifflin, this is Erin! Happy Halloween! How can I haunt you today?"}
 {"scene":9}
-{"who":"michael","say":["A lot of people are really getting into Halloween this year! ",{"act":"puts head down over fake bomb made from cardboard, high pitched voice"}," Six seconds, MacGruber! ",{"act":"lifts head"}," Pam's got a lot of fun stuff planned! ",{"act":"puts head down, high pitched voice"}," Uh, two seconds MacGruber! ",{"act":"lifts head"}," Including a... costume contest, and bobbing for apples, and a Ouija board... OHHH! BOOM! OHH EXPLOSION! ",{"act":"throws fake bomb, takes off sunglasses, points to camera"}," MACGRUBERRRR!"]}
+{"who":"michael","mode":"talking-head","say":["A lot of people are really getting into Halloween this year! ",{"act":"puts head down over fake bomb made from cardboard, high pitched voice"}," Six seconds, MacGruber! ",{"act":"lifts head"}," Pam's got a lot of fun stuff planned! ",{"act":"puts head down, high pitched voice"}," Uh, two seconds MacGruber! ",{"act":"lifts head"}," Including a... costume contest, and bobbing for apples, and a Ouija board... OHHH! BOOM! OHH EXPLOSION! ",{"act":"throws fake bomb, takes off sunglasses, points to camera"}," MACGRUBERRRR!"]}
 {"scene":10}
-{"who":"pam","say":"People are really into the costume contest this year. Might have something to do with the prize, maybe you've heard of it. The 2011 Scranton Wilkes-Barre coupon book worth over fifteen thousand dollars in savings!"}
+{"who":"pam","mode":"talking-head","say":"People are really into the costume contest this year. Might have something to do with the prize, maybe you've heard of it. The 2011 Scranton Wilkes-Barre coupon book worth over fifteen thousand dollars in savings!"}
 {"scene":11}
 {"who":"jim","say":"Stop."}
 {"who":"dwight","say":[{"act":"has his hands around Jim's neck"}," Too late! If I was the real Scranton Strangler, you'd be so strangled right now. If you're out there, strangler, you will get caught! By me."]}
 {"who":"jim","say":"Sounds like someone's really trying to convince us that he's not the Scranton Strangler."}
-{"who":"dwight","say":["To my chickens I'm the Scranton Strangler.  ",{"act":"looks at Pam"}," Oh-ho! That's very funny. Looks like someone decided to dress up as old Dwight Schrute's mom."]}
+{"who":"dwight","say":["To my chickens I'm the Scranton Strangler. ",{"act":"looks at Pam"}," Oh-ho! That's very funny. Looks like someone decided to dress up as old Dwight Schrute's mom."]}
 {"who":"pam","say":"What?"}
 {"who":"dwight","say":"You're only one third as beautiful and only half her height."}
 {"who":"pam","say":"I'm supposed to be Olive Oyl. And it makes more sense when I'm standing next to Popeye, but... Jim doesn't want to put his costume on."}
 {"who":"jim","say":[{"act":"places pipe in mouth"}," I am Popeye!"]}
 {"scene":12}
-{"who":"jim","say":["I've never really been a costume guy. Even when I was a kid, it just felt like something I was too old for. And then this morning, when Pam hands me this little number ",{"act":"holds up Popeye costume, shakes head"}," ...no."]}
+{"who":"jim","mode":"talking-head","say":["I've never really been a costume guy. Even when I was a kid, it just felt like something I was too old for. And then this morning, when Pam hands me this little number ",{"act":"holds up Popeye costume, shakes head"}," ...no."]}
 {"scene":13}
 {"who":"gabe","say":[{"act":"dressed as Lady Gaga"}," In case you can't read m-m-my Poker Face... ",{"act":"laughs"}," we will be reviewing our sales policies. ",{"act":"accepts note from Michael, reads it out loud"}," I have ten seconds to read them or this whole place blows up."]}
 {"who":"michael","say":"MACGRUBER!"}
@@ -68,7 +68,7 @@
 {"who":"darryl","say":"What's under your shirt?"}
 {"who":"michael","say":"Oh. It's a ream of paper. Thought you might hit me."}
 {"scene":16}
-{"who":"michael","say":"Darryl Philbin is the greatest guy in the world. And you know what I'd like? I would like to have all the racists brought together and take Darryl Philbin out to lunch. Just to see what they're missing."}
+{"who":"michael","mode":"talking-head","say":"Darryl Philbin is the greatest guy in the world. And you know what I'd like? I would like to have all the racists brought together and take Darryl Philbin out to lunch. Just to see what they're missing."}
 {"scene":17}
 {"who":"toby","say":[{"act":"leans hobo sack against the refrigerator"}," It's a great stick, right?"]}
 {"who":"ryan","say":"It's really good. It's a classic. I think you might win the whole thing with that."}
@@ -111,7 +111,7 @@
 {"who":"kevin","say":"Yeah, and everyone else is gonna be there. Stanley, Phyllis, Angela, Darryl... Creed's a maybe."}
 {"who":"andy","say":[{"act":"removes teeth"}," Creed's going?!"]}
 {"scene":23}
-{"who":"jim","say":"Madge from the warehouse just made her first sale. Madge. We should have been doing this a long time ago."}
+{"who":"jim","mode":"talking-head","say":"Madge from the warehouse just made her first sale. Madge. We should have been doing this a long time ago."}
 {"scene":24}
 {"who":"michael","say":"Erin! Would you please do me a solid and get Darryl Philbin on the speakerphone?"}
 {"who":"darryl","say":[{"act":"answers phone"}," Hello?"]}
@@ -145,7 +145,7 @@
 {"who":"andy","say":"I'm really sorry, but we can't come to your party tonight."}
 {"who":"danny","say":"I was looking forward to throwing some darts with you guys."}
 {"who":"andy","say":"You were?"}
-{"who":"kevin","say":"Okay, well then, uh, I mean,  maybe we could do it like... next Halloween."}
+{"who":"kevin","say":"Okay, well then, uh, I mean, maybe we could do it like... next Halloween."}
 {"who":"danny","say":"For sure."}
 {"who":"andy","say":"We're just like, totally caught in the middle here."}
 {"who":"danny","say":"What are you talking about?"}
@@ -167,7 +167,7 @@
 {"who":"kelly","say":"Um, fifteen thousand bucks, Oscar."}
 {"who":"angela","say":"Yeah, shut it, Oscar. Pam?"}
 {"scene":28}
-{"who":"angela","say":"This is an amazing prize. I mean, I don't even want to give Pam a compliment, because she's so blegh, but she did a good job. I really want that coupon book."}
+{"who":"angela","mode":"talking-head","say":"This is an amazing prize. I mean, I don't even want to give Pam a compliment, because she's so blegh, but she did a good job. I really want that coupon book."}
 {"scene":29}
 {"who":"dwight","say":["Garbage magnet. ",{"act":"throws magnet"}," Garbage magnet, God! Magnets are interesting enough, you don't need to tart them up with some design. ",{"act":"to Michael"}," I can't believe this doesn't make you mad!"]}
 {"who":"michael","say":[{"act":"staring at Gabe and Kevin"}," What the hell are they talking about?"]}
@@ -232,7 +232,7 @@
 {"who":"pam","say":"Michael, this is a bad idea."}
 {"who":"michael","say":"What's a bad idea?"}
 {"who":"pam","say":"Dressing up as somebody-I mean, when has that ever worked for you?"}
-{"who":"michael","say":["NEVER! ",{"act":"tosses wig"}," Okay, you know what? Fine.  I'm not Darryl. And thank God I'm not Darryl."]}
+{"who":"michael","say":["NEVER! ",{"act":"tosses wig"}," Okay, you know what? Fine. I'm not Darryl. And thank God I'm not Darryl."]}
 {"who":"kelly","say":"Could you for once just let us enjoy a party instead of making it about all your issues?"}
 {"scene":35}
 {"who":"stanley","say":[{"act":"walking down the runway"}," Raaah! ",{"act":"waves sword"}]}
@@ -252,7 +252,7 @@
 {"who":"michael","say":"Dwight, you saw Darryl move it, right?"}
 {"who":"dwight","say":"Let's just say I saw exactly what the two of you wanted me to see."}
 {"scene":40}
-{"who":"dwight","say":"I know how to sit on a fence. Hell, I can even sleep on a fence. The trick is to do it face down with the post in your mouth."}
+{"who":"dwight","mode":"talking-head","say":"I know how to sit on a fence. Hell, I can even sleep on a fence. The trick is to do it face down with the post in your mouth."}
 {"scene":41}
 {"who":"michael","say":"If you had one word you would use to describe Darryl what would that word be?"}
 {"who":"erin","say":[{"act":"hands are being forced to the letters"}," A... S... S... H... E... T?"]}
@@ -264,14 +264,14 @@
 {"who":"danny","say":"Hey."}
 {"who":"jim","say":"Hey."}
 {"who":"danny","say":"This is some party, huh?"}
-{"who":"jim","say":"When you work hard, you play hard around here.  Even if you don't work hard. Oh, here's something. Uh, why didn't you ever call Pam back?"}
+{"who":"jim","say":"When you work hard, you play hard around here. Even if you don't work hard. Oh, here's something. Uh, why didn't you ever call Pam back?"}
 {"who":"danny","say":"Are you serious?"}
 {"who":"jim","say":"Yeah. I mean, I'm not saying that everyone has to fall in love, or anything, I'm just saying... but you know, to not even call her back is..."}
 {"who":"danny","say":"You know what it was? I think she gave me her number but then her fours look like eights, and..."}
 {"who":"jim","say":"Could be. But you also called her the second time so you had the number right."}
 {"who":"todd-packer","say":"Halpert, you lookin' for someone to bang your wife?"}
 {"who":"jim","say":"Nope."}
-{"who":"danny","say":"Okay. You wanna know?  I didn't call her back because she spent the whole date talking about you. She was obviously in love with you."}
+{"who":"danny","say":"Okay. You wanna know? I didn't call her back because she spent the whole date talking about you. She was obviously in love with you."}
 {"scene":43}
 {"who":"ryan","say":"Fifty seven. Fifty eight."}
 {"who":"meredith","say":"Wait, wait. She hasn't moved in awhile."}
@@ -317,12 +317,12 @@
 {"scene":47}
 {"who":"andy","say":"What's up, man?"}
 {"who":"darryl","say":"Sometimes it seems like it was better down in the warehouse, you know?"}
-{"who":"andy","say":"When I was a freshman in college, I worked at the student newspaper, the Cornell Daily Sun? This was at Cornell. I had to write an op-ed column every day.  Bernard's Regards."}
+{"who":"andy","say":"When I was a freshman in college, I worked at the student newspaper, the Cornell Daily Sun? This was at Cornell. I had to write an op-ed column every day. Bernard's Regards."}
 {"who":"darryl","say":"This was your freshman year."}
-{"who":"andy","say":"I started to ask myself, \"Do I have big plans here?\" I didn't want to become editor of that paper, so I got up and walked right out of Walter Bernard hall, and that's actually when I heard eight male voices, singing, unencumbered by instruments. I was hooked. So is becoming CEO of this company your a capella group?  Come on, we're going to Danny's bar. Public School."}
+{"who":"andy","say":"I started to ask myself, \"Do I have big plans here?\" I didn't want to become editor of that paper, so I got up and walked right out of Walter Bernard hall, and that's actually when I heard eight male voices, singing, unencumbered by instruments. I was hooked. So is becoming CEO of this company your a capella group? Come on, we're going to Danny's bar. Public School."}
 {"who":"darryl","say":"No. I got some work to do. I do got big plans with this company."}
 {"scene":48}
-{"who":"jim","say":"To be honest, I still can't believe he didn't call her back. Who doesn't call a dork like that back?"}
+{"who":"jim","mode":"talking-head","say":"To be honest, I still can't believe he didn't call her back. Who doesn't call a dork like that back?"}
 {"scene":49}
 {"who":"pam","say":"Oh, wow!"}
 {"who":"jim","say":[{"act":"holding Cece"}," Spinach in a can. Power eat spinach. ",{"act":"Popeye sound"}]}
@@ -330,8 +330,8 @@
 {"scene":50}
 {"who":"pam","say":"Okay, everyone, I've tallied the votes, and the winner... of the costume celebration spectacular... and the Scranton Wilkes-Barre coupon book... Oscar Martinez."}
 {"scene":51}
-{"who":"kelly","say":"If I have to vote for someone, I don't want it to be someone who can beat me."}
+{"who":"kelly","mode":"talking-head","say":"If I have to vote for someone, I don't want it to be someone who can beat me."}
 {"scene":52}
-{"who":"ryan","say":"Shake things up. I'm a Nader guy."}
+{"who":"ryan","mode":"talking-head","say":"Shake things up. I'm a Nader guy."}
 {"scene":53}
-{"who":"creed","say":"Best Edward James Olmos costume I've ever seen. Like, freaky good."}
+{"who":"creed","mode":"talking-head","say":"Best Edward James Olmos costume I've ever seen. Like, freaky good."}

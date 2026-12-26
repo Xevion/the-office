@@ -8,7 +8,7 @@
 {"who":"andy","say":"It is important to be mindful of all belief systems at our holiday party."}
 {"who":"stanley","say":"I've been here eighteen years and have suffered through some weird thematic Christmases. A Honolulu Christmas, A Pulp Fiction Christmas, A Muslim Christmas, Moroccan Christmas. Mo-rocca Christmas. I don't want it. Christmas is Christmas is Christmas is Christmas."}
 {"scene":3}
-{"who":"jim","say":"I got Stanley tickets to see Lewis Black for his birthday. ...Might not have been the best idea."}
+{"who":"jim","mode":"talking-head","say":"I got Stanley tickets to see Lewis Black for his birthday. ...Might not have been the best idea."}
 {"scene":4}
 {"who":"stanley","say":"I don't want no Kwanza wreath, I don't need a dreidel in my face, that's it's own thing. And who's that black Santa for?! I don't care! I know Santa ain't black! I could care less. I want Christmas! Just give me plain baby Jesus, lying in a manger, Christmas!"}
 {"scene":5}
@@ -29,7 +29,7 @@
 {"who":"creed","say":"That's great. When you know you know. Hey, what's Ruth's deal, man?"}
 {"who":"andy","say":"Totally out of your league. So in summation, ho ho ho, please be nice to Jessica and mistletoe is not an excuse for sexual assault, and don't go near Gam-gam."}
 {"scene":6}
-{"who":"erin","say":"I love Jessica, and I haven't even met her yet. It's like we don't even need to meet, you know? I already love you. Stay home."}
+{"who":"erin","mode":"talking-head","say":"I love Jessica, and I haven't even met her yet. It's like we don't even need to meet, you know? I already love you. Stay home."}
 {"scene":7}
 {"who":"kelly","say":"I just want you to know that I will be mean to Jessica if you want me to be."}
 {"who":"erin","say":"Oh no, no. It's fine, Kelly."}
@@ -74,7 +74,7 @@
 {"who":"erin","say":"Sorry, hi, I hope you feel really welcome, we all want you here."}
 {"who":"jessica","say":"Oh."}
 {"scene":10}
-{"who":"andy","say":"My ex is meeting my sex....which is always scary, you know? And not just because you think they might talk about your penis...that's just part of it."}
+{"who":"andy","mode":"talking-head","say":"My ex is meeting my sex....which is always scary, you know? And not just because you think they might talk about your penis...that's just part of it."}
 {"scene":11}
 {"who":"andy","say":["Hey! Jess, Erin, I hope you're not talking about my penis. ",{"act":"laughs and kisses Jessica on the cheek"}," Hi."]}
 {"who":"jessica","say":"Hi."}
@@ -109,7 +109,7 @@
 {"scene":13}
 {"who":"jim","say":["Ah...",{"act":"sees Dwight's wallet and open email"}," I'm gonna s- ",{"act":"see's Dwight watching from break room"}]}
 {"scene":14}
-{"who":"jim","say":"Dwight really wants my bonus. He's trying to entrap me. Oh god, now I can't drink at this thing....I get really pranky when I drink."}
+{"who":"jim","mode":"talking-head","say":"Dwight really wants my bonus. He's trying to entrap me. Oh god, now I can't drink at this thing....I get really pranky when I drink."}
 {"scene":15}
 {"who":"robert","say":"Erin, what can I get for you?"}
 {"who":"erin","say":"Uh, do you have cola? Kirkland if you have it."}
@@ -131,9 +131,9 @@
 {"who":"erin","say":["Yeah! ",{"act":"laughs"}]}
 {"who":"oscar","say":"Wow."}
 {"scene":16}
-{"who":"jim","manner":"on phone","say":"Uh, yeah. I just got my replacement credit card...you want the number? Oh it's uh four seven nine three, zero zero three two, three three one three. The security code is nine two seven. OK great. Thank you very much. Bye."}
+{"who":"jim","manner":"on the phone","say":"Uh, yeah. I just got my replacement credit card...you want the number? Oh it's uh four seven nine three, zero zero three two, three three one three. The security code is nine two seven. OK great. Thank you very much. Bye."}
 {"scene":17}
-{"who":"jim","say":"So Dwight did take the bait. He used my credit card numbers to send a two hundred dollar bouquet of flowers, to my wife...from me."}
+{"who":"jim","mode":"talking-head","say":"So Dwight did take the bait. He used my credit card numbers to send a two hundred dollar bouquet of flowers, to my wife...from me."}
 {"scene":18}
 {"who":"dwight","manner":"laughing","say":"Boom!"}
 {"scene":19}
@@ -182,16 +182,16 @@
 {"who":"jim","say":"OK, you know what? Why don't we just call animal control..."}
 {"who":"dwight","say":"Might wanna run that by Angela cause it's so cute."}
 {"who":"angela","say":"No. Porcupines don't have souls. They're like dogs."}
-{"who":"jim","manner":"on phone","say":"Yes, I'm calling from Dunder Mifflin. We have a very rabid porcupine in our office, someone should come pick it up."}
+{"who":"jim","manner":"on the phone","say":"Yes, I'm calling from Dunder Mifflin. We have a very rabid porcupine in our office, someone should come pick it up."}
 {"who":"dwight","say":"Come down right away!"}
-{"who":"jim","manner":"on phone","say":["Uh, I don't know, let me ask. ",{"act":"to Dwight"}," Uh, were you quilled?"]}
+{"who":"jim","manner":"on the phone","say":["Uh, I don't know, let me ask. ",{"act":"to Dwight"}," Uh, were you quilled?"]}
 {"who":"dwight","say":"Yes, I was quilled."}
 {"who":"jim","say":"And what's it's name?"}
 {"who":"dwight","say":"Henrietta."}
 {"who":"jim","say":["Oops. ",{"act":"hangs up"}]}
 {"who":"andy","say":"What? ...Alright, get her out of here, Dwight."}
 {"scene":25}
-{"who":"none","say":[{"act":"Dynamite by Taio Cruz plays in the background"}]}
+{"act":"Dynamite by Taio Cruz plays in the background"}
 {"who":"erin","say":["Hey, guys. I just wanted to say. Come here! I'm so happy you guys are together. OK? ",{"act":"Andy and Jessica laugh"}," And you both have such beautiful hair."]}
 {"who":"jessica","say":[{"act":"laughs"}," Thank you."]}
 {"who":"erin","say":"I hope you guys get married....and who knows? Maybe at the wedding, I meet someone."}
@@ -253,7 +253,7 @@
 {"who":"oscar","say":"What?"}
 {"who":"jim","say":"I'll figure it out, get to the bottom of it....Merry merry."}
 {"scene":28}
-{"who":"none","say":[{"act":"Christmas Time is Here by Vince Guaraldi Trio is playing in the background"}]}
+{"act":"Christmas Time is Here by Vince Guaraldi Trio is playing in the background"}
 {"who":"dwight","say":["Enough of this garbage. ",{"act":"harshly places boom box on table and hits play"}," This is Christmas. ",{"act":"Christmas Eve by Trans-Siberian Orchestra plays. Dwight plays air violin/guitar and sings along"}," Hi-yah!!!!! ",{"act":"gabe, Creed and Nate join in as shots show various gift giving"}," Yeah!!!! Christmas!!!!"]}
 {"scene":29}
 {"who":"jim","say":"You alright, Santa?"}
@@ -317,7 +317,7 @@
 {"who":"meredith","say":"Thank you Santa."}
 {"who":"andy","say":"You bet."}
 {"scene":38}
-{"who":"andy","say":["Thank god Erin's getting a ride home with Robert because she is trashed. ",{"act":"laughs"}," and who better to drive her home than Robert, I mean, what a stand up guy, you know? I mean he's going through a lot, separating from his wife, showing up to the Christmas party in a track suit and a blazer,"]}
+{"who":"andy","mode":"talking-head","say":["Thank god Erin's getting a ride home with Robert because she is trashed. ",{"act":"laughs"}," and who better to drive her home than Robert, I mean, what a stand up guy, you know? I mean he's going through a lot, separating from his wife, showing up to the Christmas party in a track suit and a blazer,"]}
 {"scene":39}
 {"who":"andy","say":"Let's go, let's go."}
 {"who":"meredith","say":"I know, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming."}
@@ -351,14 +351,14 @@
 {"who":"oscar","say":"Dwight."}
 {"who":"dwight","say":"Took a little nap right next to Jim's desk. I feel so good right now. Mmm, cookies. What's everyone staring at?"}
 {"scene":42}
-{"who":"jim","say":["Oh man, I was supposed to tell Dwight something......C'mon, Jim. ",{"act":"shakes head"}," I got nothin'."]}
-{"scene":43}
+{"who":"jim","mode":"talking-head","say":["Oh man, I was supposed to tell Dwight something......C'mon, Jim. ",{"act":"shakes head"}," I got nothin'."]}
+{"scene":43,"deleted":1}
 {"who":"robert","say":"Where can I get a drink? Oh..."}
 {"who":"andy","say":"Oh, uh. Well, we thought we wouldn't put the alcohol out till 11AM. It's just...common...decency."}
 {"who":"robert","say":"Par for the course. Par for the...freaking course. I'll be in the party room having a cookie until 11. Haha! Yule-log."}
-{"scene":44}
-{"who":"robert","say":["Not destroyed. No..... Not destructive. Quite...off-kilter, sure. But... that's too vague. ",{"act":"long pause"}," Erratic. Darkly erratic. ",{"act":"laughs awkwardly"}," That's my mood."]}
-{"scene":45}
+{"scene":44,"deleted":1}
+{"who":"robert","mode":"talking-head","say":["Not destroyed. No..... Not destructive. Quite...off-kilter, sure. But... that's too vague. ",{"act":"long pause"}," Erratic. Darkly erratic. ",{"act":"laughs awkwardly"}," That's my mood."]}
+{"scene":45,"deleted":1}
 {"who":"meredith","say":"Cake?...You seem a little down."}
 {"who":"robert","say":["I am. ",{"act":"laughs"}," I'm a mess."]}
 {"who":"meredith","say":"How about I fix you some warm milk with some bourbon?"}
@@ -367,37 +367,37 @@
 {"who":"robert","say":"Lovely. Wait, where is this taking place?"}
 {"who":"meredith","say":"The Murphy bed of my basement."}
 {"who":"robert","say":["What...is happening to me? ",{"act":"pause"}," The lines in your haggard face are paths that lead nowhere. Your hair is the fire of hell. ",{"act":"hugs Meredith"}," I sincerely hope you find a sexual partner tonight."]}
-{"scene":46}
+{"scene":46,"deleted":2}
 {"who":"andy","say":"It's come to my attention that someone, who shall remain nameless, wants to switch desk clumps."}
 {"who":"jim","say":"Cathy wants to leave our clump?"}
 {"who":"andy","say":"Don't look. Who it was is not important...but she did say that your constant pranking and one-upsmanship is driving her crazy. She or he."}
-{"scene":47}
+{"scene":47,"deleted":2}
 {"who":"dwight","say":"Hey. Enjoy your new clump."}
-{"who":"kathy","say":"Thanks."}
+{"who":"cathy","say":"Thanks."}
 {"who":"dwight","say":"It's so much closer to the bathroom, right?"}
-{"who":"kathy","say":"Yeah."}
+{"who":"cathy","say":"Yeah."}
 {"who":"dwight","say":"Uh huh."}
 {"who":"jim","say":"Sorry it didn't work out. Hope you find what you're looking for."}
-{"who":"kathy","say":"No, I just have more room."}
+{"who":"cathy","say":"No, I just have more room."}
 {"who":"jim","say":"That's ok."}
 {"who":"dwight","say":"You'll be fine over there."}
-{"scene":48}
+{"scene":48,"deleted":2}
 {"who":"erin","say":[{"act":"talking loudly"}," Sorry guys, Jim! This package came for you, do you want me to put it on your desk?"]}
 {"who":"jim","say":["That'd be great, thank you. ",{"act":"Erin throws package, it hits Kathy. She thinks it was Jim who threw it"}]}
-{"scene":49}
-{"who":"dwight","say":["So, I got this bucket from Jim's garage and I filled it with everything disgusting. Except excrement. I can't wait to see the look on his face when that falls on my face. ",{"act":"laughs, then camera shows bucket being dumped on Kathy"}," Dammit Kathy!"]}
-{"scene":50}
-{"who":"andy","say":"For the past month, I have been collecting wishes from everyone in the office, and I intend to make good on every single one of them."}
-{"scene":51}
+{"scene":49,"deleted":2}
+{"who":"dwight","mode":"talking-head","say":["So, I got this bucket from Jim's garage and I filled it with everything disgusting. Except excrement. I can't wait to see the look on his face when that falls on my face. ",{"act":"laughs, then camera shows bucket being dumped on Kathy"}," Dammit Kathy!"]}
+{"scene":50,"deleted":3}
+{"who":"andy","mode":"talking-head","say":"For the past month, I have been collecting wishes from everyone in the office, and I intend to make good on every single one of them."}
+{"scene":51,"deleted":3}
 {"who":"andy","say":"Oh, I see."}
-{"scene":52}
+{"scene":52,"deleted":3}
 {"who":"andy","say":"Now look, I may not have a great laugh like Santa, or a flying sled. But tell you what I do have. A Prius, a heart of freaking gold...."}
-{"scene":53}
+{"scene":53,"deleted":3}
 {"who":"kevin","say":"This."}
 {"who":"andy","say":"Alright, you got it."}
-{"scene":54}
+{"scene":54,"deleted":3}
 {"who":"andy","say":"...and an American Express green card."}
-{"scene":55}
+{"scene":55,"deleted":3}
 {"who":"andy","say":"Ryan, for your holiday wish, you wanted ten sick days."}
 {"who":"ryan","say":"I'd be satisfied with eight."}
 {"who":"andy","say":"Well I'll do you one better."}

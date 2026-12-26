@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"michael","say":["It is six a.m. ",{"act":"DeAngelo yawns"}," and we are about to go house to house to give everyone their Dundie Nomination Certificates. Just like the Oscars!"]}
+{"who":"michael","mode":"talking-head","say":["It is six a.m. ",{"act":"DeAngelo yawns"}," and we are about to go house to house to give everyone their Dundie Nomination Certificates. Just like the Oscars!"]}
 {"who":"deangelo","say":"Yes, and this happens every...?"}
 {"who":"michael","say":["Every year! This happens, you have a lot to learn my friend. ",{"act":"DeAngelo laughs"}]}
 {"who":"deangelo","say":"Well, you know, why don't we try it, and if it goes good it'll be part of my tradition."}
@@ -35,7 +35,7 @@
 {"who":"meredith","say":"Ahh, Nice! I got a Dundie nomination!"}
 {"who":"michael","say":"Yes you did. That's right! Congratulations Meredith. We should head out."}
 {"who":"meredith","say":["No no no! You guys stay! No no no! I have Vienna Sausages and I have napkins. ",{"act":"walks into her house"}," Let me fix you breakfast!"]}
-{"who":"deangelo","manner":"whispers","say":"I'm not going in there."}
+{"who":"deangelo","manner":"whispering","say":"I'm not going in there."}
 {"who":"michael","say":[{"act":"quietly shuts the door"}," Go."]}
 {"scene":6}
 {"who":"michael","say":[{"act":"walking into the office"}," Good morning Erin."]}
@@ -44,7 +44,7 @@
 {"who":"erin","say":["I don't know, maybe volunteer at the shelter, or go to bed, or... I don't know. Maybe I'm going to the Dundies!! ",{"act":"Flashes her Nomination Certificate"}]}
 {"who":"michael","say":["You are getting so funny! ",{"act":"Erin giggles"}," Very good."]}
 {"scene":7}
-{"who":"michael","say":"The Dundies are my baby, and they need to go on. When Larry King died they didn't just cancel his show. They got Pierce Morgan to come in, and do his show, and, that way, Larry lives on."}
+{"who":"michael","mode":"talking-head","say":"The Dundies are my baby, and they need to go on. When Larry King died they didn't just cancel his show. They got Pierce Morgan to come in, and do his show, and, that way, Larry lives on."}
 {"scene":8}
 {"who":"michael","say":["Anything can happen at the Dundies! ",{"act":"DeAngelo laughs"}," They're like the Golden Globes but less mean. And I just want all of us to have a good time!"]}
 {"who":"dwight","say":"Just a little announcement folks, remember, the Dundies is a black tie affair."}
@@ -62,7 +62,7 @@
 {"who":"ryan","say":"Yeah that's great."}
 {"who":"michael","say":["So as you know, the Dundies are my legacy. So I'm going to need to train a replacement. So this year, I have decided to have a co-host. ",{"act":"Dwight looks suspecting"}," And that person is ",{"act":"he and DeAngelo roll their tongues as a drum roll"}," DeAngelo! ",{"act":"all applaud"}]}
 {"scene":9}
-{"who":"dwight","say":"Always the padawan, never the Jedi."}
+{"who":"dwight","mode":"talking-head","say":"Always the padawan, never the Jedi."}
 {"scene":10}
 {"who":"deangelo","say":"Thank you Michael, uh, but I will have to pass."}
 {"who":"michael","say":"Think of it as part of your training."}
@@ -79,7 +79,7 @@
 {"who":"deangelo","say":"This did not happen."}
 {"who":"michael","say":["Mmmmkay. There needs to be what you call a rat-a-tat. And right now it's all rat and no tat. Ryan come on up here. Tap DeAngelo out. Just watch this. Okay. ",{"act":"Ryan stands next to Michael up front"}," Ryan how are you today?"]}
 {"who":"ryan","say":"Why don't you ask my therapist, my mom certainly pays her enough."}
-{"who":"michael","say":[{"act":"very excited"}," There you go! Lovely! Regis and Kelly! Nice! Use that as an inspiration.  Just be funny."]}
+{"who":"michael","say":[{"act":"very excited"}," There you go! Lovely! Regis and Kelly! Nice! Use that as an inspiration. Just be funny."]}
 {"who":"deangelo","say":["Uhhh, you sir! ",{"act":"points to Jim"}," Are we having fun tonight?"]}
 {"who":"jim","say":"Having a great time."}
 {"who":"deangelo","say":"Oh good!"}
@@ -114,7 +114,7 @@
 {"who":"jim","say":["Get in the car? ",{"act":"Jim and Pam get in the back seat"}]}
 {"who":"erin","say":["Please! Sorry. Get in. ",{"act":"Jim and Pam are confused and worried"}," Sorry sorry sorry."]}
 {"who":"pam","say":"What's wrong?"}
-{"who":"erin","say":"I eat lunch in the car now.  It's my alone time. It's just nice to have some time away from Gabe."}
+{"who":"erin","say":"I eat lunch in the car now. It's my alone time. It's just nice to have some time away from Gabe."}
 {"who":"pam","say":"Why don't you wanna eat lunch with your boyfriend?"}
 {"who":"erin","say":"I, really don't like spending time with him."}
 {"who":"pam","say":"Don't you think it's better to tell him the truth now? You know, rather than waste more of his time?"}
@@ -123,7 +123,7 @@
 {"who":"jim","say":["I think you got this. Kay? ",{"act":"Erin nods"}," Alright. Feel better!"]}
 {"who":"erin","say":"Thank you Jim."}
 {"scene":14}
-{"who":"jim","say":"I'm sorry, that just wasn't interesting to me."}
+{"who":"jim","mode":"talking-head","say":"I'm sorry, that just wasn't interesting to me."}
 {"scene":15}
 {"who":"erin","say":"I can't just dump him Pam, I'm not like you, I can't be mean."}
 {"who":"pam","say":["Wait, when am I...? You just have to be clear and firm. You know, just tell him you don't love him. Just be honest with him. ",{"act":"Erin nods"}]}
@@ -156,7 +156,7 @@
 {"who":"deangelo","say":["Maybe I just need to look into my heart. ",{"act":"in the bathroom in front of the mirror"}," DeAngelo, where is Michael Scott. ",{"act":"his reflection in the mirror turns around to reveal that it is Michael"}]}
 {"who":"michael","say":["I'm here. ",{"act":"DeAngelo gasps and turns around"}," In a good way! I've been here the whole time."]}
 {"scene":17}
-{"who":"oscar","say":"The analytical part of me wants to examine it, but I know it has no content."}
+{"who":"oscar","mode":"talking-head","say":"The analytical part of me wants to examine it, but I know it has no content."}
 {"scene":18}
 {"who":"dwight","say":["Ladies and gentlemen, please stand up for you co-host this evening, Michael Gary Scott. ",{"act":"Michael comes running up to stage as people applaud"}," Please remain standing for your other co-host, and new manager, DeAngelo Jeremitrius Vickers! ",{"act":"DeAngelo presents himself, and changes his mind and runs off"}," Was that part of the...?"]}
 {"scene":19}
@@ -194,7 +194,7 @@
 {"who":"dwight","say":"Big smiles folks! There they are."}
 {"who":"michael","say":["Year after year, I catch a lot of flak on this particular award, because year after year I present this award to a guy instead of a girl. Hottest in the office goes to, ",{"act":"Ryan stands up"}," Danny Cordray! ",{"act":"Ryan quickly sits"}," Danny couldn't be here tonight..."]}
 {"scene":21}
-{"who":"ryan","say":"How do I feel about not winning Hottest in the Office this year? Uhm, I'm very relieved. How do you, how do you judge something like that? What is the criteria even? It's, it's so subjective."}
+{"who":"ryan","mode":"talking-head","say":"How do I feel about not winning Hottest in the Office this year? Uhm, I'm very relieved. How do you, how do you judge something like that? What is the criteria even? It's, it's so subjective."}
 {"scene":22}
 {"who":"michael","say":["Stanley Hudson is a grump, everybody knows that. ",{"act":"Stanley looks angry"}," But did you know, that Stanley Hudson is also the face of a debilitating disease known as diabetes. The Diabetes Award goes to Stanley Hudson! ",{"act":"Stanley slowly walks over, angry"}," Come on up here you sick bastard."]}
 {"scene":23}
@@ -204,7 +204,7 @@
 {"who":"manager","say":[{"act":"the manager of Louie Volpies approaches a giggling Kevin, who is coloring with crayons on the tablecloth"}," Who gave you those crayons?"]}
 {"who":"kevin","say":"I brought them from home! Do you have a red?"}
 {"who":"manager","say":"This is a cloth tablecloth! You can't color on it!"}
-{"who":"kevin","say":"Oh really? [camera shows that Kevin has drawn a house on the tablecloth."}
+{"who":"kevin","say":["Oh really? ",{"act":"camera shows that Kevin has drawn a house on the tablecloth"}]}
 {"who":"michael","say":["You know, herpes affects one in five sexually active adults? ",{"act":"manager looks up, angrily at Michael"}," Pippy Longstocking, Ronald McDonald's wife, Ron Howard, Ron Weasley, what do thay all have in common? Red heads. Erin Hannon, come on up here and receive your Cutest Red Head in the Office Award! ",{"act":"Erin looks thrilled and walks up to the stage"}]}
 {"who":"meredith","say":["That is bull! ",{"act":"throws her Dundie"}]}
 {"who":"erin","say":["Thank you, thank you! This is the first award I've ever won in my entire life. ",{"act":"Gabe and Andy smile at her"}," People are right about the Dundies, they are magical. But, I don't feel it. And I think that's because I'm not with the right person. Gabe, we should break up."]}
@@ -218,13 +218,13 @@
 {"who":"deangelo","say":["Hold on, hold on one second. ",{"act":"puts on the headphones and turns the volume up all the way"}," I WANNA, I WANNA, I FEEL TRULY BLESSED! UHHH, TO BE WORKING WITH ALL OF YOU! BEFORE THIS ALL STARTED, FUNNY STORY, I WAS IN THE BATHROOM, VOMITTING, AND VOMITTING IN THE MEN'S ROOM!"]}
 {"who":"manager","say":["Okay, okay. ",{"act":"trying to stop him from offending other people in his restaurant"}]}
 {"who":"deangelo","say":"THAT'S WHY IT'S BEEN SHUT DOWN FOR MOST OF THE EVENING..."}
-{"who":"michael","say":[{"act":"stopping Manager"}," DeAngelo is expressing himself. [manager pulls the microphone cable, everyone can still here DeAngelo."]}
+{"who":"michael","say":[{"act":"stopping Manager"}," DeAngelo is expressing himself. ",{"act":"manager pulls the microphone cable, everyone can still hear DeAngelo"}]}
 {"who":"deangelo","say":"This is truly special, for me! And uh, anyway. It's so much lighter!"}
 {"who":"michael","say":"Okay, we're done! That's it."}
 {"who":"deangelo","say":"Michael, are we?!"}
 {"who":"michael","say":"We're done. We're done!"}
 {"scene":25}
-{"who":"michael","say":[{"act":"Outside of the restaurant, obviously sad"}," So that is how it ends. My last Dundies ever. I was hoping it'd be more like Godfather Three. That rapped up the whole franchise in an extremely satisfying way. But instead it is like Godfather One! That was, very confusing, had maybe three big laughs. Oh well..."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"Outside of the restaurant, obviously sad"}," So that is how it ends. My last Dundies ever. I was hoping it'd be more like Godfather Three. That rapped up the whole franchise in an extremely satisfying way. But instead it is like Godfather One! That was, very confusing, had maybe three big laughs. Oh well..."]}
 {"who":"pam","say":"Michael, we were thinking maybe we could keep this thing going!"}
 {"who":"michael","say":"What?"}
 {"who":"deangelo","say":"I know I'm the cause of this royal screw up but I would like to see this show go on."}
@@ -288,4 +288,4 @@
 {"who":"jim","say":"You gotta play along man."}
 {"who":"oscar","say":"Come on Toby."}
 {"who":"michael","say":["Here he comes! Alright! You deserve it! ",{"act":"Toby comes up and take the mic"}]}
-{"who":"toby","say":"I really disagree with this. I think it's kind of hateful. Though I am a little happy right now to have a platform to talk about the outcome of a case I was recently a juror on. The Scranton Strangler. That man's being put to death. I was part of the verdict, and I'm not so sure he's guilty any more. [Dwight plays a clip from the song Oh Yeah:"}
+{"who":"toby","say":["I really disagree with this. I think it's kind of hateful. Though I am a little happy right now to have a platform to talk about the outcome of a case I was recently a juror on. The Scranton Strangler. That man's being put to death. I was part of the verdict, and I'm not so sure he's guilty any more. ",{"act":"Dwight plays a clip from the song Oh Yeah: Ohhhh yeah! Chica chicaaa"}]}

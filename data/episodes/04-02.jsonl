@@ -36,11 +36,11 @@
 {"who":"pam","say":["Phone's ringing. ",{"act":"goes back toward desk"}]}
 {"who":"michael","say":["No, no, no Pam let 'em ring. Let the bells of Dunder Mifflin chime out your love. Because this is ",{"act":"starts to well up"}," really good, this is really good. My heart soars with the eagles nest."]}
 {"scene":3}
-{"who":"dwight","say":"I don't see it. I think they both could do better."}
+{"who":"dwight","mode":"talking-head","say":"I don't see it. I think they both could do better."}
 {"scene":4}
-{"who":"angela","say":"It's not a surprise to me. Pam is the office mattress."}
+{"who":"angela","mode":"talking-head","say":"It's not a surprise to me. Pam is the office mattress."}
 {"scene":5}
-{"who":"andy","say":"Jim Halpert's off the market. Guess who just became the best looking single guy in the office?"}
+{"who":"andy","mode":"talking-head","say":"Jim Halpert's off the market. Guess who just became the best looking single guy in the office?"}
 {"scene":6}
 {"who":"michael","say":"Hey. Can you make that straighter? That's what she said."}
 {"who":"phyllis","say":"Did you plan it?"}
@@ -53,7 +53,7 @@
 {"who":"pam","say":"Yeah, he is."}
 {"who":"kelly","say":"Oh."}
 {"scene":7}
-{"who":"michael","say":"Pam and Jim are together. Ryan is visiting. Only thing that could make this day better is ice cream."}
+{"who":"michael","mode":"talking-head","say":"Pam and Jim are together. Ryan is visiting. Only thing that could make this day better is ice cream."}
 {"scene":8}
 {"who":"angela","say":"What do you want?"}
 {"who":"dwight","say":["To give you this ",{"act":"reveals a cat from under a coat"},"."]}
@@ -111,16 +111,16 @@
 {"who":"michael","say":"That's a little kinky. I don't swing that way."}
 {"who":"ryan","say":"OK..."}
 {"who":"michael","say":["Woooo!",{"act":"laughs"}," I think Ryan has a gay crush on me."]}
-{"who":"ryan","say":"Enough! OK? This is inappropriate  and it stops right now. Do you understand?"}
+{"who":"ryan","say":"Enough! OK? This is inappropriate and it stops right now. Do you understand?"}
 {"who":"michael","say":["Yes, everybody, come on. Settle town. Let's get serious here. Um Ryan, has a very special, important presentation to do, which we will be doing in the conference room in ",{"act":"looks at Ryan"}," 10 minutes?"]}
 {"who":"ryan","say":"Perfect."}
 {"who":"michael","say":"Sounds good. OK, alright."}
 {"scene":11}
-{"who":"michael","say":"Yeah, Ryan snapped at me, but there was this twinkle in his eye that I picked up on, which said, \"Dude, we're friends. I'm doing this for appearances. I am the big boss now. And I have to seem like an ogre. But you know me and you trust me. And we like each other. And we'll always be friends. And I would never take you for granted in a million years. And I miss you, man. And I love you.\" His words."}
+{"who":"michael","mode":"talking-head","say":"Yeah, Ryan snapped at me, but there was this twinkle in his eye that I picked up on, which said, \"Dude, we're friends. I'm doing this for appearances. I am the big boss now. And I have to seem like an ogre. But you know me and you trust me. And we like each other. And we'll always be friends. And I would never take you for granted in a million years. And I miss you, man. And I love you.\" His words."}
 {"scene":12}
 {"who":"ryan","say":"Dunder Mifflin Infinity represents a floor to ceiling streamlining of our business model. The center piece of the campaign is a new business-to-business website interface that will allow us to compete directly with big box chains."}
 {"scene":13}
-{"who":"jim","say":["Wait a second. Last time I checked, Dunder Mifflin already has a website. And quite frankly, I'm not really sure what's wrong with it. ",{"act":"Jim at his desk, showing the Dunder Mifflin website reading \"Under Construction. Coming Christmas 2002!\""}]}
+{"who":"jim","mode":"talking-head","say":["Wait a second. Last time I checked, Dunder Mifflin already has a website. And quite frankly, I'm not really sure what's wrong with it. ",{"act":"Jim at his desk, showing the Dunder Mifflin website reading \"Under Construction. Coming Christmas 2002!\""}]}
 {"scene":14}
 {"who":"ryan","say":"This is a massive overhaul. We're getting younger. Sleeker. And more agile so that we adapt to the market place. All essential personnel will be issued Blackberries for company use."}
 {"who":"michael","say":"OOhh. Gimmme, gimme, gimme, gimme, gimme, gimme."}
@@ -159,7 +159,7 @@
 {"who":"phyllis","say":"OK."}
 {"who":"jim","say":"OK."}
 {"scene":17}
-{"who":"jim","say":"And... that is why we waited so long to tell people."}
+{"who":"jim","mode":"talking-head","say":"And... that is why we waited so long to tell people."}
 {"scene":18}
 {"who":"ryan","say":"OK, what's up?"}
 {"who":"michael","say":"Yeah, kay. I was just... After the presentation, just wanted to make sure, that vis-a-vie, that everything in the office is business as usual?"}
@@ -169,7 +169,7 @@
 {"who":"michael","say":"Good, so, we're on the same page?"}
 {"who":"ryan","say":"No. We're not. Michael, I know exactly how much time and man power are wasted in this branch. This company is getting younger, faster, more efficient. You need to prepare yourself."}
 {"scene":19}
-{"who":"michael","say":"We had a foreign exchange student live with us when I was young. And we called him my brother. And that's who I thought he was. Um, then he went home to what is now formerly Yugoslavia, taking all of my blue jeans with him. And I had to spend the entire winter in shorts. That is what Ryan is like. A fake brother who steals your jeans."}
+{"who":"michael","mode":"talking-head","say":"We had a foreign exchange student live with us when I was young. And we called him my brother. And that's who I thought he was. Um, then he went home to what is now formerly Yugoslavia, taking all of my blue jeans with him. And I had to spend the entire winter in shorts. That is what Ryan is like. A fake brother who steals your jeans."}
 {"scene":20}
 {"who":"ryan","say":"So, how are you?"}
 {"who":"kelly","say":"Awesome. I am dating a lot of guys."}
@@ -245,7 +245,7 @@
 {"who":"oscar","say":["Everything OK? ",{"act":"Creed has made his hair jet black"}]}
 {"who":"creed","say":"Everything's cool, dude."}
 {"scene":30}
-{"who":"creed","say":"I'm thirty. Well, in November I'll be thirty."}
+{"who":"creed","mode":"talking-head","say":"I'm thirty. Well, in November I'll be thirty."}
 {"scene":31}
 {"who":"ryan","say":"Is there another meeting scheduled, I was gonna do the Blackberry tutorial in here."}
 {"who":"pam","say":"Michael told us to wait in here. We don't know why."}
@@ -281,7 +281,7 @@
 {"who":"robert-dunder","say":"Well, I, I, I haven't been to a board meeting in years. I, I send a proxy."}
 {"who":"michael","say":"Ah, still sends his own proxy. Good for you."}
 {"scene":34}
-{"who":"dwight","say":"I'm gonna live for a very long time. My grandma Schrute lived to be 101. My grandpa Manheim is 103, and still puttering around in Argentina. I tried to go visit him once, but my travel visa was protested by the Shoah Foundation."}
+{"who":"dwight","mode":"talking-head","say":"I'm gonna live for a very long time. My grandma Schrute lived to be 101. My grandpa Manheim is 103, and still puttering around in Argentina. I tried to go visit him once, but my travel visa was protested by the Shoah Foundation."}
 {"scene":35}
 {"who":"robert-dunder","say":"I started this company in 1949."}
 {"who":"michael","say":"Wow."}
@@ -296,7 +296,7 @@
 {"who":"robert-dunder","say":"Well I, I, I came here in a cab."}
 {"who":"michael","say":["Perfect. ",{"act":"starts closing the door"}]}
 {"who":"robert-dunder","say":["Well, cou, could you get me another... ",{"act":"Michael closes door"}]}
-{"who":"michael","say":["Inspirational. What have we learned?  Well, we have learned that you can't teach an old dog new tricks, because it's illegal, and you will go to jail. ",{"act":"Pam raises hand"}]}
+{"who":"michael","say":["Inspirational. What have we learned? Well, we have learned that you can't teach an old dog new tricks, because it's illegal, and you will go to jail. ",{"act":"Pam raises hand"}]}
 {"who":"pam","say":"I think that I should help him get home."}
 {"who":"michael","say":["No, No. Don't help him. He doesn't need help, Pam. ",{"act":"Jim nods head and Pam gets up and leaves to help Robert Dunder, Michael shows Robert thumbs up"}," What a nice guy."]}
 {"scene":36}
@@ -323,17 +323,17 @@
 {"who":"dwight","say":"No, please don't do this, monkey."}
 {"who":"angela","say":["I will leave your toothbrush on top of your tire tomorrow morning. ",{"act":"gets up and leaves restaurant"}]}
 {"scene":38}
-{"who":"toby","say":"Hey guys.  This is my, uh, girlfriend, Amy."}
+{"who":"toby","say":"Hey guys. This is my, uh, girlfriend, Amy."}
 {"who":"pam","say":"Hi."}
-{"who":"jim","say":"Hey, Amy.  How ya doing?"}
+{"who":"jim","say":"Hey, Amy. How ya doing?"}
 {"who":"pam","say":"Nice to meet you."}
-{"who":"jim","manner":"under his breath","say":"Nice to meet you."}
+{"who":"jim","manner":"under their breath","say":"Nice to meet you."}
 {"who":"toby","say":[{"act":"gesturing to the rest of the office"}," This is everybody else... okay... This is the place... so thanks for the lift."]}
 {"who":"amy","say":"Yeah, sure. I'll, uh, I'll see you tonight, right?"}
 {"who":"toby","say":["Absolutely. ",{"act":"Toby kisses Amy for an extended period of time, Pam and Jim are shocked"}]}
-{"who":"amy","say":"Whoa.  Easy tiger."}
+{"who":"amy","say":"Whoa. Easy tiger."}
 {"who":"toby","say":"I just really like you."}
-{"who":"amy","say":"Okay.  Bye guys.  Nice to meet you."}
+{"who":"amy","say":"Okay. Bye guys. Nice to meet you."}
 {"who":"toby","say":"Have a great day!"}
-{"who":"pam","say":"Whoa, Toby.  Watch out.  You're going to violate your own PDA memo."}
+{"who":"pam","say":"Whoa, Toby. Watch out. You're going to violate your own PDA memo."}
 {"who":"toby","say":"I wouldn't want to do that now would I?"}

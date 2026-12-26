@@ -8,7 +8,7 @@
 {"who":"erin","say":["Who is he? ",{"act":"rest of Sweeney Todd cast enters and continues singing"}]}
 {"who":"angela","say":"What the hell is happening?"}
 {"scene":2}
-{"who":"andy","say":"We're the cast of Sweeney Todd:"}
+{"who":"andy","mode":"talking-head","say":"We're the cast of Sweeney Todd: The Demon Barber of Fleet Street. We open in a couple weeks at the Loose Screw Playhouse here in Scranton and today just doing a wee bit of viral marketing."}
 {"scene":3}
 {"who":"michael","say":[{"act":"cheers loudly after cast finishes singing song"}," That was amazing! That was awesome! I auditioned for this. When did the cast list go up?"]}
 {"who":"andy","say":"Like a month ago."}
@@ -18,7 +18,7 @@
 {"who":"erin","say":"I am so excited. But I just need one. Gabe can't come. Sorry."}
 {"who":"andy","say":"What? That's awful. Everyone's gonna miss that guy."}
 {"scene":5}
-{"who":"andy","say":"Gabe is not coming, which is huge because my plan is to make Erin fall back in love with me tonight. Women cannot resist a man singing show tunes. It's so powerful, even a lot of men can't resist a man singing show tunes."}
+{"who":"andy","mode":"talking-head","say":"Gabe is not coming, which is huge because my plan is to make Erin fall back in love with me tonight. Women cannot resist a man singing show tunes. It's so powerful, even a lot of men can't resist a man singing show tunes."}
 {"scene":6}
 {"who":"erin","say":"Oh, who else is going?"}
 {"who":"andy","say":"Everyone."}
@@ -30,7 +30,7 @@
 {"who":"andy","say":"Hour forty-five."}
 {"who":"michael","say":"Nope, can't make it."}
 {"scene":7}
-{"who":"michael","say":"They say that no one can take your pride, but the people who cast Andy's play, they took mine."}
+{"who":"michael","mode":"talking-head","say":"They say that no one can take your pride, but the people who cast Andy's play, they took mine."}
 {"scene":8}
 {"who":"andy","say":"Jim, Pam, you guys are in, right?"}
 {"who":"pam","say":"Oh, we wanted to, but our sitter just fell through. I'm really sorry."}
@@ -49,16 +49,16 @@
 {"who":"angela","say":"Listen, I would like you to take me to Andy's play tonight."}
 {"who":"dwight","say":"Please, waste of time. You know what? Let's just knock this out right now. Disrobe."}
 {"scene":11}
-{"who":"dwight","say":"Angela? Don't like her anymore. Not attracted to her anymore. Just contractually obligated to make a baby with her."}
+{"who":"dwight","mode":"talking-head","say":"Angela? Don't like her anymore. Not attracted to her anymore. Just contractually obligated to make a baby with her."}
 {"scene":12}
 {"who":"dwight","say":"Give me the punch card."}
 {"who":"angela","say":"No. If you want to punch the punch card, you have to take me to the show."}
 {"who":"dwight","say":"That is not in the contract."}
-{"who":"angela","say":"Well, there's a lot of gray area in that clause.  Do you want to re-mediate?"}
+{"who":"angela","say":"Well, there's a lot of gray area in that clause. Do you want to re-mediate?"}
 {"who":"dwight","say":"Alright, fine. I'll go to your little show, but I'm not wearing a cape."}
 {"who":"angela","say":"Thank you."}
 {"scene":13}
-{"who":"angela","say":["Dwight and I have a contractual agreement to procreate five times, plain and simple. And should he develop feelings for me, well, that would be permissible under item 7C, clause 2, so I would not object. ",{"act":"faint smile"}]}
+{"who":"angela","mode":"talking-head","say":["Dwight and I have a contractual agreement to procreate five times, plain and simple. And should he develop feelings for me, well, that would be permissible under item 7C, clause 2, so I would not object. ",{"act":"faint smile"}]}
 {"scene":14}
 {"who":"andy","say":"Hey, how are those salads?"}
 {"who":"jim","say":"It's my own fault-"}
@@ -86,9 +86,9 @@
 {"who":"jim","say":"You should actually thank Erin, she's the one who agreed to babysit."}
 {"who":"andy","say":"She's babysitting?"}
 {"scene":17}
-{"who":"erin","say":"I really wanted to see Andy's play, because he's so, so talented. But I've been trying to get in the babysitting game forever. The thirteen-year-olds in this town have a complete monopoly. It's almost like a babysitters club."}
+{"who":"erin","mode":"talking-head","say":"I really wanted to see Andy's play, because he's so, so talented. But I've been trying to get in the babysitting game forever. The thirteen-year-olds in this town have a complete monopoly. It's almost like a babysitters club."}
 {"scene":18}
-{"who":"andy","say":"I understand. This is, like, huge opportunity for her."}
+{"who":"andy","mode":"talking-head","say":"I understand. This is, like, huge opportunity for her."}
 {"scene":19}
 {"who":"michael","say":[{"act":"trying to stuff balloons below the seats"}," This is ridiculous. You'd think they'd discourage people from bringing in balloons."]}
 {"who":"darryl","say":"Hey, I think this guy playing Sweeney Todd is my plumber."}
@@ -136,14 +136,14 @@
 {"scene":26}
 {"who":"meredith","say":[{"act":"seeing Michael drink from wine bottle"}," Michael! ",{"act":"bottle gets passed around by Darryl, Meredith and Kevin"}]}
 {"scene":27}
-{"who":"andy","say":"Just checking my e-mails. See if I got any last-minute \"break a legs\" or \"I still love you\" type texts. Doesn't look like I got anything.  Maybe on my Facebook wall."}
+{"who":"andy","mode":"talking-head","say":"Just checking my e-mails. See if I got any last-minute \"break a legs\" or \"I still love you\" type texts. Doesn't look like I got anything. Maybe on my Facebook wall."}
 {"scene":28}
-{"who":"creed","manner":"on cell phone","say":"Unfortunately, in this ham-fisted production of Sweeney Todd, the real terror comes from the vocal performances. New paragraph."}
+{"who":"creed","manner":"on the phone","say":"Unfortunately, in this ham-fisted production of Sweeney Todd, the real terror comes from the vocal performances. New paragraph."}
 {"scene":29}
 {"who":"andy","say":"Mr. Todd! Mr. Todd! I found her!"}
 {"who":"sweeney-todd","say":"You found Johanna."}
 {"who":"andy","say":["That monster of a judge has locked her-",{"act":"cell phone chiming"},". Locked her away. ",{"act":"phone continues ringing"}]}
-{"who":"sweeney-todd","say":["There's a little bird fluttering around.  Do hope it ceases chirping. ",{"act":"audience laughs"}]}
+{"who":"sweeney-todd","say":["There's a little bird fluttering around. Do hope it ceases chirping. ",{"act":"audience laughs"}]}
 {"who":"michael","say":"How is that funny?"}
 {"who":"sweeney-todd","say":"The bird continues to call. Someone please turn off your... bird. Oh, for the love-turn your phone off! There are signs!"}
 {"who":"andy","say":["Oh, it appears the bird was in mine own pocket this whole time. He's gone to sleep now, I've closed his beak. ",{"act":"Michael laughs"}]}
@@ -161,7 +161,7 @@
 {"who":"pam","say":[{"act":"sees Erin holding Cece"}," Oh, my God! Go, go!"]}
 {"who":"jim","say":"Oh, my God."}
 {"scene":30}
-{"who":"andy","say":[{"act":"excited"}," That's really irresponsible of Erin. She's a terrible babysitter."]}
+{"who":"andy","mode":"talking-head","say":[{"act":"excited"}," That's really irresponsible of Erin. She's a terrible babysitter."]}
 {"scene":31}
 {"who":"erin","say":"I just didn't think that you guys were gonna see us. We were just gonna stop by and get some ice cream and then go home."}
 {"who":"jim","say":"Okay, this was pretty simple-"}

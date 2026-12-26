@@ -1,9 +1,9 @@
 {"scene":1}
-{"who":"none","say":[{"act":"previously on The Office..."}]}
+{"act":"previously on The Office..."}
 {"scene":2}
-{"who":"michael","say":"I am on a lecture circuit. I'm goin' around to all the branches, and I'm telling them my secret recipe for success."}
+{"who":"michael","mode":"talking-head","say":"I am on a lecture circuit. I'm goin' around to all the branches, and I'm telling them my secret recipe for success."}
 {"scene":3}
-{"who":"michael","say":"I have now memorized all of your names. Shirty, Mole, Lazy Eye, Mexico, Baldy."}
+{"who":"michael","mode":"talking-head","say":"I have now memorized all of your names. Shirty, Mole, Lazy Eye, Mexico, Baldy."}
 {"scene":4}
 {"who":"michael","say":[{"act":"holding a chainsaw"}," And I turn it on and I say 'Prepare yourself for the Utica Chainsaw Massacre.'"]}
 {"scene":5}
@@ -41,7 +41,7 @@
 {"who":"kevin","say":"Any cat, you mean."}
 {"who":"angela","say":"And person."}
 {"scene":10}
-{"who":"pam","say":["So, detour. We're now adding Nashua to the Lecture Circuit so Michael can confront Holly and get some closure. Nashua actually sounded very excited on the phone. I don't think they get a lot of visitors. Because their office is only accessible by cross-country skis. Hey-oh! ",{"act":"laughs"}," ",{"act":"whispers"}," I've been driving too long."]}
+{"who":"pam","mode":"talking-head","say":["So, detour. We're now adding Nashua to the Lecture Circuit so Michael can confront Holly and get some closure. Nashua actually sounded very excited on the phone. I don't think they get a lot of visitors. Because their office is only accessible by cross-country skis. Hey-oh! ",{"act":"laughs"}," ",{"act":"whispers"}," I've been driving too long."]}
 {"scene":11}
 {"who":"dwight","say":[{"act":"shouts from another room"}," What did you do?"]}
 {"who":"kelly","say":"Stop yelling at me!"}
@@ -70,7 +70,7 @@
 {"who":"kelly","say":"Well, there's no flowers... or toys... or-- I mean, there's nothing on it. Where did you even find a cake like this? I mean, it doesn't have my name on it! Do you guys know what my name is? My name is Kelly!"}
 {"who":"jim","say":"Right."}
 {"scene":12}
-{"who":"jim","say":"I forgot if there was an \"e\" between the \"l\" and the \"y.\" I still don't know."}
+{"who":"jim","mode":"talking-head","say":"I forgot if there was an \"e\" between the \"l\" and the \"y.\" I still don't know."}
 {"scene":13}
 {"who":"kelly","say":"I mean, I don't even know what the theme is. What's the theme?!"}
 {"who":"jim","say":"Birthday."}
@@ -164,7 +164,7 @@
 {"who":"michael","say":"Yeah, yeah... uh, I can't do this Pam. Just read from- just read the cards."}
 {"who":"pam","manner":"whispering","say":"No, no, no, you have to do it-"}
 {"who":"michael","say":["No, no, I'm okay. I'm all right. ",{"act":"sighs heavily"}," Okay... okay."]}
-{"who":"pam","say":["That was weird, huh? It's all part of the presentation. It was confusing, right? Because confusing situations happen to us all the time in our jobs. ",{"act":"pauses"}," I'm just trying to bridge the gap between what just happened and the fact that I'm going to be doing the rest of the presentation.  ",{"act":"reading from the cards, in Forrest Gump voice"}," Sales is like a box a chocolates, you never know which vendor you're gonna get. Forrest Gump."]}
+{"who":"pam","say":["That was weird, huh? It's all part of the presentation. It was confusing, right? Because confusing situations happen to us all the time in our jobs. ",{"act":"pauses"}," I'm just trying to bridge the gap between what just happened and the fact that I'm going to be doing the rest of the presentation. ",{"act":"reading from the cards, in Forrest Gump voice"}," Sales is like a box a chocolates, you never know which vendor you're gonna get. Forrest Gump."]}
 {"scene":21}
 {"who":"pam","say":[{"act":"pointing to staff members"}," Blazer. Freckles. Penguin. K.D. Lang. Holly's boyfriend. These mnemonic devices help to make a connection, and then, also to help you memorize names. I have a chainsaw! ",{"act":"holds up chainsaw, makes a wimpy chain saw noise"}," Cutting down the competition."]}
 {"scene":22}
@@ -183,7 +183,7 @@
 {"who":"kevin","say":"I was looking at pictures of food on my computer."}
 {"who":"angela","say":[{"act":"sigh of relief"}," Well, sorry I'm late. ",{"act":"clears throat, coughs, pulls hairball out of her mouth"}]}
 {"scene":25}
-{"who":"oscar","say":"I want to get that image out of my head. The psychological issues that go behind licking a cat, are not things I want to go into. Also, I'm pretty sure she coughed up a hairball."}
+{"who":"oscar","mode":"talking-head","say":"I want to get that image out of my head. The psychological issues that go behind licking a cat, are not things I want to go into. Also, I'm pretty sure she coughed up a hairball."}
 {"scene":26}
 {"who":"pam","say":[{"act":"loading up car with Michael"}," Don't look up. Don't look up. ",{"act":"sighs as office workers all looking from window"}]}
 {"scene":27}
@@ -284,7 +284,7 @@
 {"who":"michael","say":"Jabba the hut, Pizza the hut, Fat guys like pizza, pepperoni pizza, pepperoni Tony!"}
 {"who":"pam","say":"Oh, Michael."}
 {"who":"michael","say":"Man, was he fat. So, so... fat. You know what, forget it. I know me. When I saw him, I would never be able to apologize to him. Too fat. Big fat fatty."}
-{"scene":34}
-{"who":"angela","say":"As you may know, I am no longer in a relationships. It's been really stressful here. So, I decided to treat myself to one of God's most perfect creations...a beautiful new cat! It's tacky to talk about money. But she cost seven thousand dollars!"}
-{"scene":35}
+{"scene":34,"deleted":1}
+{"who":"angela","mode":"talking-head","say":"As you may know, I am no longer in a relationships. It's been really stressful here. So, I decided to treat myself to one of God's most perfect creations...a beautiful new cat! It's tacky to talk about money. But she cost seven thousand dollars!"}
+{"scene":35,"deleted":1}
 {"who":"kevin","say":[{"act":"holds up cell phone showing video of Angela talking to her cats"}," For a rainy day. ",{"act":"laughs"}]}

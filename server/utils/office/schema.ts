@@ -24,11 +24,18 @@ export const characterProfileSchema = z
   })
   .strict();
 
+/** Someone with lines but no page of their own. */
+export const speakerSchema = z
+  .object({ name: z.string().min(1), type: z.enum(['background', 'meta']) })
+  .strict();
+
+const slugSchema = z.string().regex(/^[a-z0-9-]+$/);
+
 // Top-level file: slug -> profile.
-export const charactersFileSchema = z.record(
-  z.string().regex(/^[a-z0-9-]+$/),
-  characterProfileSchema,
-);
+export const charactersFileSchema = z.record(slugSchema, characterProfileSchema);
+
+// Top-level file: slug -> speaker.
+export const speakersFileSchema = z.record(slugSchema, speakerSchema);
 
 export const episodeMetaSchema = z
   .object({
@@ -36,8 +43,8 @@ export const episodeMetaSchema = z
     season: z.number().int().positive(),
     number: z.number().int().positive(),
     description: z.string(),
-    air_date: z.string().optional(),
-    directed_by: z.string().optional(),
+    air_date: z.iso.date().optional(),
+    directed_by: z.array(z.string()).optional(),
     written_by: z.array(z.string()).optional(),
   })
   .strict();
@@ -52,6 +59,8 @@ export const sceneHeaderSchema = z
   .object({
     scene: z.number().int().positive(),
     deleted: z.number().int().positive().optional(),
+    /** Cut from the first broadcast and shown only in the rerun. */
+    rerun: z.literal(true).optional(),
     loc: z.string().optional(),
   })
   .strict();
@@ -60,7 +69,7 @@ export const lineSchema = z
   .object({
     who: z.union([z.string(), z.array(z.string()).min(1)]),
     as: z.string().optional(),
-    mode: z.string().optional(),
+    mode: z.enum(['talking-head']).optional(),
     manner: z.string().optional(),
     to: z.union([z.string(), z.array(z.string())]).optional(),
     time: z.number().optional(),
@@ -68,19 +77,20 @@ export const lineSchema = z
   })
   .strict();
 
-// A jsonl line is one or the other. Under .strict() the two are disjoint
-// (scene header has `scene`+no `who`; line has `who`+no `scene`), so a plain
-// union is unambiguous; discriminate by presence of `scene` when parsing.
-export const jsonlRecordSchema = z.union([sceneHeaderSchema, lineSchema]);
+// Each kind of record has a key the others lack (`scene`, `who`, `act`), and
+// .strict() rejects a mix. A bare `act` is a direction that belongs to no speaker.
+export const jsonlRecordSchema = z.union([sceneHeaderSchema, lineSchema, actSchema]);
 
 export type CharacterType = z.infer<typeof characterTypeSchema>;
 export type CharacterProfileRecord = z.infer<typeof characterProfileSchema>;
 export type CharactersFile = z.infer<typeof charactersFileSchema>;
+export type SpeakersFile = z.infer<typeof speakersFileSchema>;
 export type EpisodeMetaRecord = z.infer<typeof episodeMetaSchema>;
 export type EpisodesFile = z.infer<typeof episodesFileSchema>;
 export type SayRecord = z.infer<typeof saySchema>;
 export type SceneHeaderRecord = z.infer<typeof sceneHeaderSchema>;
 export type LineRecord = z.infer<typeof lineSchema>;
+export type DirectionRecord = z.infer<typeof actSchema>;
 export type JsonlRecord = z.infer<typeof jsonlRecordSchema>;
 
 export function parseJsonlLine(line: string): JsonlRecord {
@@ -89,4 +99,12 @@ export function parseJsonlLine(line: string): JsonlRecord {
 
 export function isSceneHeader(record: JsonlRecord): record is SceneHeaderRecord {
   return 'scene' in record;
+}
+
+export function isDirection(record: JsonlRecord): record is DirectionRecord {
+  return 'act' in record;
+}
+
+export function isLine(record: JsonlRecord): record is LineRecord {
+  return 'who' in record;
 }

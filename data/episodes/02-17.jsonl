@@ -21,7 +21,7 @@
 {"who":"jim","say":"Cugino's pizza."}
 {"who":"dwight","say":"Oh, great. Tasty, terrific pizza. Hmm. Question: Do their pizzas play DVDs?"}
 {"scene":3}
-{"who":"jim","say":"Dwight was the top salesman of the year at our company. He wins a little prize money and gets honored at some convention. It is literally the highest possible honor that a Northeastern Pennsylvania-Based Mid-size Paper Company Regional Salesman can attain, so..."}
+{"who":"jim","mode":"talking-head","say":"Dwight was the top salesman of the year at our company. He wins a little prize money and gets honored at some convention. It is literally the highest possible honor that a Northeastern Pennsylvania-Based Mid-size Paper Company Regional Salesman can attain, so..."}
 {"scene":4}
 {"who":"jim","say":"What did I do to deserve this?"}
 {"who":"pam","say":"Are you sad that Dwight beat you?"}
@@ -33,7 +33,7 @@
 {"who":"jim","say":"Oh, I should get back. Talk to you guys later."}
 {"who":"pam","say":"Ok, cool."}
 {"scene":5}
-{"who":"pam","say":"I have a ton of stuff to do for the wedding. And I have to do it in the office. And that can be kind of awkward. Um... just because people can get all weird about wedding stuff. Then... I just... I don't want to offend... Angela... or someone."}
+{"who":"pam","mode":"talking-head","say":"I have a ton of stuff to do for the wedding. And I have to do it in the office. And that can be kind of awkward. Um... just because people can get all weird about wedding stuff. Then... I just... I don't want to offend... Angela... or someone."}
 {"scene":6}
 {"who":"michael","say":"That's what she said!"}
 {"who":"dwight","say":"Ha! I don't get it."}
@@ -41,12 +41,12 @@
 {"who":"dwight","say":"Well, it's not really a big speech. You still coming right?"}
 {"who":"michael","say":"Oh! Abso-fruit-ly. Fruit. Grapes. Nailed the joke. Matter of time. Um... And yes, it is a big speech. Biggest of your life."}
 {"scene":7}
-{"who":"michael","say":"Speaker at the Sales Convention. Been there, done that. Went there again, did it again. Two years in a row. Consecutive. I just... I miss the feeling of knowing that you did a good job because someone gives you proof of it. Sir, you're awesome! Here's a plaque. What, a whole year has gone by and you need more proof? Here's a certificate. They stopped making plaques that year."}
+{"who":"michael","mode":"talking-head","say":"Speaker at the Sales Convention. Been there, done that. Went there again, did it again. Two years in a row. Consecutive. I just... I miss the feeling of knowing that you did a good job because someone gives you proof of it. Sir, you're awesome! Here's a plaque. What, a whole year has gone by and you need more proof? Here's a certificate. They stopped making plaques that year."}
 {"scene":8}
 {"who":"dwight","say":"What if I give a really long, extended Thank You. For instance, \"Thank you, Mr. Blank. Thank you very, very, very...\""}
 {"who":"michael","say":"That would look terrible. These are mostly salesmen and salesmen expect to be entertained and you are the main act."}
 {"scene":9}
-{"who":"dwight","say":"When I was in the sixth grade, I was a finalist in our school Spelling Bee. It was me against Raj Patel. And I misspelled, in front of the entire school, the word 'failure'."}
+{"who":"dwight","mode":"talking-head","say":"When I was in the sixth grade, I was a finalist in our school Spelling Bee. It was me against Raj Patel. And I misspelled, in front of the entire school, the word 'failure'."}
 {"scene":10}
 {"who":"dwight","say":"I can't do this."}
 {"who":"michael","say":"That's because you're incapable of doing it because you don't know how. Because you have no skills. Dwight, there's no way I can possibly teach you what you need to know about public speaking by speech time."}
@@ -62,11 +62,11 @@
 {"who":"pam","say":"Mom, I'm sorry. I know you and Dad are chipping in for the wedding but I do not want orange invitations. Yes! Well, if you really want my..."}
 {"who":"jim","say":"Hi, yeah, can I talk to one of your travel agents?"}
 {"scene":12}
-{"who":"jim","say":"I'm going to take a trip. I'm going to get out of town for a while... and go someplace... not here."}
+{"who":"jim","mode":"talking-head","say":"I'm going to take a trip. I'm going to get out of town for a while... and go someplace... not here."}
 {"scene":13}
-{"who":"jim","say":"Where do I want to go? Um... that is an excellent question. And one I should have probably thought about before I called you. Um..."}
+{"who":"jim","mode":"talking-head","say":"Where do I want to go? Um... that is an excellent question. And one I should have probably thought about before I called you. Um..."}
 {"scene":14}
-{"who":"oscar","say":"I get here early every morning so I can set the thermostat. I like it a little cooler, around 66 degrees. I'm more productive. Maybe some people don't like it as cold as I do, but I don't care."}
+{"who":"oscar","mode":"talking-head","say":"I get here early every morning so I can set the thermostat. I like it a little cooler, around 66 degrees. I'm more productive. Maybe some people don't like it as cold as I do, but I don't care."}
 {"scene":15}
 {"who":"michael","say":[{"act":"stand up comic voice"}," But seriously, what's the difference between a salesman and a saleswoman?"]}
 {"who":"dwight","say":"Saleswoman has a vagina."}
@@ -129,7 +129,7 @@
 {"who":"jim","say":"Where do I want to go?"}
 {"who":"creed","say":"I'd send you to Hong Kong."}
 {"scene":20}
-{"who":"creed","say":["Like to say 'Hi' to my friends in China. ",{"act":"speaks in Chinese"}]}
+{"who":"creed","mode":"talking-head","say":["Like to say 'Hi' to my friends in China. ",{"act":"speaks in Chinese"}]}
 {"scene":21}
 {"who":"michael","say":"Okay, Dwight. Show us what you have learned today."}
 {"who":"dwight","say":["Good morning, Vietnam! ",{"act":"general groaning"}," Okay. You know what? This isn't working. Because um I'm not nervous in front of them. They're my subordinates."]}
@@ -139,7 +139,7 @@
 {"who":"dwight","say":"Michael, can you explain?"}
 {"who":"michael","say":"Well, it's mostly made up. So..."}
 {"scene":22}
-{"who":"michael","say":"Dwight is not going to do a job. It's sad. And they're expecting excellence because I did do such a good job. Two years in a row. I killed. It was amazing."}
+{"who":"michael","mode":"talking-head","say":"Dwight is not going to do a job. It's sad. And they're expecting excellence because I did do such a good job. Two years in a row. I killed. It was amazing."}
 {"scene":23}
 {"who":"michael","say":"Confidence, Dwight."}
 {"scene":24}
@@ -155,7 +155,7 @@
 {"who":"dwight","say":"Which is?"}
 {"who":"jim","say":"You've got to wave your arms and you've got to pound your fists. Many times. It's supposed to emphasize your point."}
 {"scene":25}
-{"who":"jim","say":["Ok, I didn't actually major in Public Speaking. But, I did download speeches from some of history's famous dictators. Like this one ",{"act":"holds up paper"},". Originally given by Benito Mussolini."]}
+{"who":"jim","mode":"talking-head","say":["Ok, I didn't actually major in Public Speaking. But, I did download speeches from some of history's famous dictators. Like this one ",{"act":"holds up paper"},". Originally given by Benito Mussolini."]}
 {"scene":26}
 {"who":"jim","say":"Ok, look. I know you are giving this speech on your own but I wrote up a few talking points for you to take a look at. I hope you don't mind."}
 {"who":"dwight","say":"I'll glance at it."}
@@ -169,7 +169,7 @@
 {"who":"ryan","say":"You're inviting Jim?"}
 {"who":"pam","say":"Of course. He's one of my closest friends."}
 {"scene":29}
-{"who":"michael","say":"All right. You ready? Here we go! Wow. It's a little bit bigger than I remember. Come on. We're down here. Right."}
+{"who":"michael","mode":"talking-head","say":"All right. You ready? Here we go! Wow. It's a little bit bigger than I remember. Come on. We're down here. Right."}
 {"scene":30}
 {"who":"overhead","say":[{"act":"song"}," You all ready for this?"]}
 {"scene":31}
@@ -189,7 +189,7 @@
 {"who":"kevin","say":["I always set it at 69. ",{"act":"snickers"}]}
 {"scene":34}
 {"who":"pam","say":"Maybe we'll use a DJ. That's the one thing Roy's in charge of for this wedding but all he's managed to do is set a date."}
-{"who":"kelly","say":"But he did a great job. June 10th is perfect. I want a June wedding.  I've always wanted one. Ryan, do you know when you would want to get married?"}
+{"who":"kelly","say":"But he did a great job. June 10th is perfect. I want a June wedding. I've always wanted one. Ryan, do you know when you would want to get married?"}
 {"who":"ryan","say":"Actually, I don't see myself ever getting married."}
 {"who":"kelly","say":"Oh."}
 {"who":"pam","say":"Ryan, you should be more sensitive. It's obvious she likes you and comments like that, they just..."}
@@ -197,7 +197,7 @@
 {"scene":35}
 {"who":"michael","say":["I'm very sorry. I did not know you were wearing a hearing aid and I just thought you were speaking abnormally. ...And now the black guy from the 'Police Academy' movies. A robot. ",{"act":"makes robot sounds"}," Michael Winslow, anyone?"]}
 {"scene":36}
-{"who":"michael","say":["Car starting. ",{"act":"makes car sounds"},"  All right, Dwight Schrute everyone."]}
+{"who":"michael","say":["Car starting. ",{"act":"makes car sounds"}," All right, Dwight Schrute everyone."]}
 {"who":"crowd","say":[{"act":"clapping"}]}
 {"who":"michael","say":"Good luck. That is a tough crowd."}
 {"who":"dwight","say":[{"act":"bangs fists"}," Blood alone moves the wheels of history! Have you ever asked yourselves in an hour of meditation, which everyone finds during the day. ",{"act":"waves arm"}," how long we have been striving for greatness? ",{"act":"bangs fist"}," Not only the years we've been at war, the war of work, but from the moment as a child when we realized that the world could be conquered. It has been a lifetime's struggle ",{"act":"waves arms"},". A never-ending fight. I say to you ",{"act":"hits podium"}," and you'll understand that it is a privilege to fight!"]}
@@ -214,12 +214,12 @@
 {"who":"jim","say":"Yeah. I'm definitely going."}
 {"who":"ryan","say":"Nice. Send me a postcard."}
 {"scene":38}
-{"who":"ryan","say":"Jim has worked at the same place for five years. Jim eats the same ham and cheese sandwich everyday for lunch. I don't know. If I were a betting man, I'd say he will have a fun weekend in Philadelphia."}
+{"who":"ryan","mode":"talking-head","say":"Jim has worked at the same place for five years. Jim eats the same ham and cheese sandwich everyday for lunch. I don't know. If I were a betting man, I'd say he will have a fun weekend in Philadelphia."}
 {"scene":39}
 {"who":"dwight","say":["No revolution is worth anything unless it can defend itself. ",{"act":"bangs fists"}]}
 {"who":"crowd","say":[{"act":"claps"}]}
-{"who":"dwight","say":"Some people will tell you salesman is a bad word. They'll conjure up images of used car dealers and door to door charlatans. This is our duty - to change their perception. I say salesmen... and women of the world unite! We must never acquiesce for it is together, TOGETHER, THAT WE PREVAIL!  We must never cede control of the motherland! For it is..."}
-{"who":"crowd","manner":"shouts","say":["Together that we prevail! ",{"act":"cheering and clapping"}]}
+{"who":"dwight","say":"Some people will tell you salesman is a bad word. They'll conjure up images of used car dealers and door to door charlatans. This is our duty - to change their perception. I say salesmen... and women of the world unite! We must never acquiesce for it is together, TOGETHER, THAT WE PREVAIL! We must never cede control of the motherland! For it is..."}
+{"who":"crowd","manner":"shouting","say":["Together that we prevail! ",{"act":"cheering and clapping"}]}
 {"scene":40}
 {"who":"pam","say":"Australia? I have always wanted to go there?"}
 {"who":"jim","say":"I'm going. I'm a little nervous to run into Dwight on his connecting flight to Mordor. But, other than that... um, yeah, I bought the ticket, non-refundable."}
@@ -245,7 +245,7 @@
 {"who":"dwight","say":"Con artist."}
 {"who":"michael","say":"She might have been. So she says 'Fine. I will go to my room. I will get my purse. I will come back. I'll show you my ID.' She hasn't come back yet. She's probably in her room drinking from the mini-bar! Right?"}
 {"scene":42}
-{"who":"michael","say":"Dwight gave a great speech. That's the word on the street anyway. And I entertained Dwight to no end with my bar stories. So, I captivated the guy who captivated a thousand guys. Can you believe that? A thousand guys?"}
+{"who":"michael","mode":"talking-head","say":"Dwight gave a great speech. That's the word on the street anyway. And I entertained Dwight to no end with my bar stories. So, I captivated the guy who captivated a thousand guys. Can you believe that? A thousand guys?"}
 {"scene":43,"deleted":1}
 {"who":"dwight","say":"My future is so bright, Jim. Jim, do you know how bright my future is? It's so bright that... What? Do you know? Is there something I got to wear? Huh?"}
 {"who":"jim","say":"Goggles?"}
@@ -290,7 +290,7 @@
 {"who":"stanley","say":"Way to go, Ryan!"}
 {"who":"michael","say":"Stop! Stop! Stop! That's, you know what? The toast is really not supposed to be about anything. It's certainly not supposed to be about going anywhere or doing anything else, so..."}
 {"scene":48,"deleted":4}
-{"who":"michael","say":"Ryan is a temp, and that means that he could go at any time. Am I worried about that? Try scared to death."}
+{"who":"michael","mode":"talking-head","say":"Ryan is a temp, and that means that he could go at any time. Am I worried about that? Try scared to death."}
 {"scene":49,"deleted":5}
 {"who":"ryan","say":"I got the stamps."}
 {"who":"pam","say":"The ones that say \"love\" on them?"}

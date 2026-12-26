@@ -1,7 +1,7 @@
 {"scene":1}
-{"who":"jan","say":"So, I'm happy to be here.  It's very nice to see all of you. You're all looking well."}
+{"who":"jan","say":"So, I'm happy to be here. It's very nice to see all of you. You're all looking well."}
 {"scene":2}
-{"who":"pam","say":"Today's a 'women in the workplace' thing. Jan's coming in from Corporate to talk to all the women about... um... I don't really know what. But Michael's not allowed in. She said that about five times."}
+{"who":"pam","mode":"talking-head","say":"Today's a 'women in the workplace' thing. Jan's coming in from Corporate to talk to all the women about... um... I don't really know what. But Michael's not allowed in. She said that about five times."}
 {"scene":3}
 {"who":"jan","say":"Women today, though we have the same options as men, we often face a very different set of obstacles in getting there. So..."}
 {"who":"michael","say":[{"act":"knocks"}," Hey, what's going on?"]}
@@ -10,7 +10,7 @@
 {"who":"jan","say":"What are you doing?"}
 {"who":"michael","say":"Hold... Just hear me out. What is more important than Quality? E-Quality. Now studies show that today's woman, the Ally McBeal woman, as I call her, is at a crossroads..."}
 {"who":"jan","say":"Michael."}
-{"who":"michael","say":"No, just uh... you have come a long way, baby.  But I just... just want to keep it within reason."}
+{"who":"michael","say":"No, just uh... you have come a long way, baby. But I just... just want to keep it within reason."}
 {"who":"jan","say":"Michael."}
 {"who":"michael","say":"They did this up in Albany..."}
 {"who":"jan","say":"You are not allowed in this session."}
@@ -21,7 +21,7 @@
 {"who":"michael","say":[{"act":"stands up"}," Anybody want any coffee or..."]}
 {"who":"jan","say":"We're fine, Michael. We just need you to leave, please."}
 {"scene":4}
-{"who":"michael","say":"Women in the workplace... yeah, translation \"I have been banned from my own conference room so that Jan can talk in secret to all the girls.\" Oh! Sorry. 'Women of the workplace.' About what? I don't know. Clothes. Me. Eeegkh!"}
+{"who":"michael","mode":"talking-head","say":"Women in the workplace... yeah, translation \"I have been banned from my own conference room so that Jan can talk in secret to all the girls.\" Oh! Sorry. 'Women of the workplace.' About what? I don't know. Clothes. Me. Eeegkh!"}
 {"scene":5}
 {"who":"jan","say":"Ladies, I am so, so sorry. Can we start again? We were on such a roll. I... I... really apologize."}
 {"who":"pam","say":"Jan."}
@@ -52,7 +52,7 @@
 {"who":"jan","say":"Dwight, excellent idea. Go to the warehouse."}
 {"who":"michael","say":"OK, OK, Fine. Yeah, actually, perfect. Perfect. You know what? There's another side to this place, gentleman. And I know we all love our cushy jobs and our fun, exciting office. But do you realize that underneath us, there's another world. The warehouse world. A world that is teeming with sweat and dirt and life. Life. The bowels of the office. These guys are down there, they are real men doing real man's work. We are going to learn how a warehouse works."}
 {"scene":11}
-{"who":"michael","say":"Oh, I think it's going to work out great. Because managing the warehouse is a very important part of my job. And I haven't been there in months."}
+{"who":"michael","mode":"talking-head","say":"Oh, I think it's going to work out great. Because managing the warehouse is a very important part of my job. And I haven't been there in months."}
 {"scene":12}
 {"who":"dwight","say":"Remember on Lost when they met the Others?"}
 {"scene":13}
@@ -83,7 +83,7 @@
 {"who":"angela","say":"I've seen some of your spreadsheets."}
 {"who":"phyllis","say":"Really? I thought they were pretty..."}
 {"scene":17}
-{"who":"pam","say":"I don't know how I fit in with these women. Here. Or with Jan. Um... I mean we get along great. Fine. Um... I guess the person I have the most in common with is..."}
+{"who":"pam","mode":"talking-head","say":"I don't know how I fit in with these women. Here. Or with Jan. Um... I mean we get along great. Fine. Um... I guess the person I have the most in common with is..."}
 {"scene":18}
 {"who":"roy","say":"Jim... Halpert. Hey uh, I, uh, you know heard there's a rumor going around about you used to have a crush on Pam."}
 {"who":"jim","say":"Oh, no, no. No."}
@@ -115,7 +115,7 @@
 {"who":"kelly","say":"I want an SUV... with three rows of seats."}
 {"who":"women","say":[{"act":"general murmuring of agreement"}]}
 {"scene":23}
-{"who":"jan","say":"Well, I'll be honest. One of the goals of these women seminars is to feel out if there's any standouts. Women who could be a valuable addition to our Corporate life."}
+{"who":"jan","mode":"talking-head","say":"Well, I'll be honest. One of the goals of these women seminars is to feel out if there's any standouts. Women who could be a valuable addition to our Corporate life."}
 {"scene":24}
 {"who":"dwight","say":"Michael wants us to bond so we need topics for conversation."}
 {"who":"jim","say":"Ponies."}
@@ -131,7 +131,7 @@
 {"who":"darryl","say":"Mike. Get off of the lift. Please. Come on now."}
 {"who":"michael","say":"I'm fine, I'm fine. I'm fine."}
 {"who":"darryl","say":"Look, would ya... look."}
-{"who":"michael","say":"Oh, oh, oh!  We'll get somebody to clean that up."}
+{"who":"michael","say":"Oh, oh, oh! We'll get somebody to clean that up."}
 {"who":"darryl","say":"We're the ones that got to clean that up!"}
 {"who":"lonny","say":"Dammit, Michael!"}
 {"who":"michael","say":"We ought to have this thing serviced."}
@@ -171,11 +171,11 @@
 {"scene":29}
 {"who":"jan","say":"All right. Let's talk about clothing."}
 {"scene":30}
-{"who":"phyllis","say":["I'm excited about today. ",{"act":"whispers"}," I love girl talk."]}
+{"who":"phyllis","mode":"talking-head","say":["I'm excited about today. ",{"act":"whispers"}," I love girl talk."]}
 {"scene":31}
 {"who":"jan","say":"Dress for the job you want, not the job you have. All right. You can use your clothing to send a message about your ambitions by wearing clothes that reflect what you aspire to be."}
 {"scene":32}
-{"who":"angela","say":"I'm not gaining anything from this seminar. I'm a professional woman. The head of accounting. I'm in the healthiest relationship of my life. I just think it's insulting that Jan thinks we need this. And, apparently, judging from her outfit, Jan aspires to be a whore."}
+{"who":"angela","mode":"talking-head","say":"I'm not gaining anything from this seminar. I'm a professional woman. The head of accounting. I'm in the healthiest relationship of my life. I just think it's insulting that Jan thinks we need this. And, apparently, judging from her outfit, Jan aspires to be a whore."}
 {"scene":33}
 {"who":"roy","say":"I hate it when girls insist on taking them out to new restaurants every weekend night and then they're like \"When are we going to go on a date-date?\""}
 {"who":"guy","say":["I hate that too! ",{"act":"general clapping and agreement"}]}
@@ -225,7 +225,7 @@
 {"who":"michael","say":"Don't get hysterical."}
 {"who":"jan","say":"I'm not..."}
 {"scene":35}
-{"who":"michael","say":"Part of my job is knowing how to talk to women."}
+{"who":"michael","mode":"talking-head","say":"Part of my job is knowing how to talk to women."}
 {"scene":36}
 {"who":"michael","say":"Let's... be... rational... here. What are the pros? What are the cons?"}
 {"who":"jan","say":"The cons are that everyone will lose their job. Michael. Everyone. Office, Warehouse. What do you think... the... pros... are... here?"}
@@ -296,7 +296,7 @@
 {"who":"michael","say":"I have essentially. Yes. I've taken some..."}
 {"who":"jan","say":["Excuse me. I've been told there's been some interest in forming a Union and that Michael supported it. Obviously he's not a friend of yours because he didn't tell you the facts. So let me. If there is even a whiff of unionizing in this branch, I can guarantee you the branch will be shut down like that ",{"act":"snaps her fingers"},". They unionized in Pittsfield and we all know what happened in Pittsfield. It will cost each of you a fortune in legal fees and union dues and that will be nothing compared to the cost of losing your jobs. So I would think long and hard before sacrificing your savings and your futures just to send a message. If you have any further questions you can direct them to... to Michael."]}
 {"scene":43}
-{"who":"pam","say":"Dreams are just that. They're dreams. They help get you through the day. Like the thing about the terrace. It's nice but... um... I don't know. It was just something I read in this book when I was twelve. The girl in the book has a terrace outside of her bedroom and she planted flowers on it and I just loved that. Just always kind of stuck with me."}
+{"who":"pam","mode":"talking-head","say":"Dreams are just that. They're dreams. They help get you through the day. Like the thing about the terrace. It's nice but... um... I don't know. It was just something I read in this book when I was twelve. The girl in the book has a terrace outside of her bedroom and she planted flowers on it and I just loved that. Just always kind of stuck with me."}
 {"scene":44}
 {"who":"jim","say":"So you're not doing it."}
 {"who":"pam","say":"How did you know?"}
@@ -311,13 +311,13 @@
 {"who":"jim","say":"You are?"}
 {"who":"pam","say":"Yeah."}
 {"scene":45}
-{"who":"pam","say":"It's impractical. I'm not going to try to get a house like that. Um... they don't even make houses like that in Scranton. So, I'm never going to... ."}
+{"who":"pam","mode":"talking-head","say":"It's impractical. I'm not going to try to get a house like that. Um... they don't even make houses like that in Scranton. So, I'm never going to... ."}
 {"scene":46}
 {"who":"michael","say":"I'm just going to put this over there."}
 {"who":"darryl","say":"This is not a good idea right here."}
 {"who":"michael","say":"You did uh... okay."}
 {"scene":47}
-{"who":"michael","say":"Pizza. Great equalizer. Rich people love pizza.  Poor people love pizza.  White people love pizza.  Black people love pizza.  Do black people like pizza?"}
+{"who":"michael","mode":"talking-head","say":"Pizza. Great equalizer. Rich people love pizza. Poor people love pizza. White people love pizza. Black people love pizza. Do black people like pizza?"}
 {"scene":48}
 {"who":"michael","say":"Hey. Um... look guys, I'm sorry. Sometimes Jan can be such a bitch."}
 {"who":"all-the-men","say":"Generalized mumbling agreement. Yeah."}
@@ -328,8 +328,8 @@
 {"scene":50}
 {"who":"michael","say":"Ahhh! Excellent."}
 {"scene":51}
-{"who":"michael","say":"Is it good to be back. Yeah. I mean I love the guy stuff but to run an office you need men and women. You know why? Because you need to have that crazy sexual tension to keep things interesting."}
-{"scene":52}
+{"who":"michael","mode":"talking-head","say":"Is it good to be back. Yeah. I mean I love the guy stuff but to run an office you need men and women. You know why? Because you need to have that crazy sexual tension to keep things interesting."}
+{"scene":52,"deleted":1}
 {"who":"pam","say":"Dunder Mifflin. This is Pam. Uh... hold, please."}
 {"scene":53,"deleted":1}
 {"who":"michael","say":"Oh! I don't know, Pam. I paid $400 for this phone because I liked the ring."}
@@ -363,4 +363,4 @@
 {"who":"dwight","say":["Guys! Check it out! Spudgun! Woohoo! Bon appetit! ",{"act":"Darryl's office window shatters"}," Sorry."]}
 {"who":"darryl","say":"That's my office."}
 {"scene":56,"deleted":3}
-{"who":"dwight","say":["There was this film that I saw when I was little. It was about a kid who goes on the most incredible adventure. And even though it was really great, and she had a great time, she ends up back home in Kansas and says, \"There's no place like home.\" And that's how I feel right now. There is no place like home. What the hell was that movie called? ",{"act":"sighs"}," It's gonna drive me crazy."]}
+{"who":"dwight","mode":"talking-head","say":["There was this film that I saw when I was little. It was about a kid who goes on the most incredible adventure. And even though it was really great, and she had a great time, she ends up back home in Kansas and says, \"There's no place like home.\" And that's how I feel right now. There is no place like home. What the hell was that movie called? ",{"act":"sighs"}," It's gonna drive me crazy."]}

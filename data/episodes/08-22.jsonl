@@ -38,7 +38,7 @@
 {"who":"robert","say":"Ugh, I hate ties! I feel like I'm being strangled like I'm at some erotic asphyxiation sex club over on I-84. The red room say? Or Dominick's?"}
 {"who":"angela","say":"Robert! The senator was going to wear dark brown tonight... I'm sure it will be fine."}
 {"scene":3}
-{"who":"angela","say":"My husband is sponsoring a fundraiser tonight for local dog shelters! Robert California bought two tables for everyone here! These people were lucky to get seats because it is going to be a who's who of the northern 22nd district!"}
+{"who":"angela","mode":"talking-head","say":"My husband is sponsoring a fundraiser tonight for local dog shelters! Robert California bought two tables for everyone here! These people were lucky to get seats because it is going to be a who's who of the northern 22nd district!"}
 {"scene":4}
 {"who":"dwight","say":"I don't want to alarm people, but there is a distinct chance that we are all about to be killed"}
 {"who":"jim","say":"Well, as long as you don't want to alarm people..."}
@@ -74,7 +74,7 @@
 {"who":"darryl","say":"Who knew, right?"}
 {"who":"nellie","say":[{"act":"speechless."}," I..."]}
 {"scene":7}
-{"who":"nellie","say":"Tonight could be the night that Darryl and I go from casual work friends to actual good friends. The only thing standing in our way is the contempt he seems to feel for me."}
+{"who":"nellie","mode":"talking-head","say":"Tonight could be the night that Darryl and I go from casual work friends to actual good friends. The only thing standing in our way is the contempt he seems to feel for me."}
 {"scene":8}
 {"who":"angela","say":"Robert, the senator and I wanted to stop by and say hello."}
 {"who":"andy","say":"Hello! Did anyone order a blast from the past, with a side order of sexy?"}
@@ -82,7 +82,7 @@
 {"who":"robert","say":["Andrew. ",{"act":"Robert extends his hand."}]}
 {"who":"andy","say":["Oh, Wanna shake my hand, huh? Cause I want to shake your body! ",{"act":"hugs Robert and laughs."}," I had you, I had you!"]}
 {"scene":9}
-{"who":"andy","say":[{"act":"points back and forth at the multiple cameras"}," Where do I look? It's been so long since I did one of these things? Okay, alright! What's the question? How am I doing? Umm... Great!"]}
+{"who":"andy","mode":"talking-head","say":[{"act":"points back and forth at the multiple cameras"}," Where do I look? It's been so long since I did one of these things? Okay, alright! What's the question? How am I doing? Umm... Great!"]}
 {"scene":10}
 {"who":"kevin","say":"Creed, I just bid twenty dollars on six Jiu-Jitsu lessons. No one's raping this guy!"}
 {"who":"creed","say":["Well, I don't want to get raped ",{"act":"picks up clipboard"}," Twenty-Two!"]}
@@ -91,7 +91,7 @@
 {"who":"kevin","say":"Whoa, Dwight, I don't think you understand."}
 {"who":"dwight","say":"You guess the price, you win the prize. Have you never been to a Quaker fair before? God!"}
 {"scene":11}
-{"who":"kevin","say":"So Dwight doesn't understand silent auctions. I guess he's the stupid guy in the office, huh? Up till now, we didn't have one!"}
+{"who":"kevin","mode":"talking-head","say":"So Dwight doesn't understand silent auctions. I guess he's the stupid guy in the office, huh? Up till now, we didn't have one!"}
 {"scene":12}
 {"who":"andy","say":"What haven't I been doing? Gosh, just today I was working on this rock opera that I'm writing, though it feels more like I'm receiving it than writing it."}
 {"who":"jim","say":"Wow, that's exciting! But until you firm up the idea, you might want to keep it between us."}
@@ -105,7 +105,7 @@
 {"who":"oscar","say":"my dog Gerald is my life."}
 {"who":"senator-lipton","say":["really? Well, if you want to get involved, call me. This is my cell. I'm more likely to pick up night, say after 9... Excuse me. ",{"act":"Walks away."}]}
 {"scene":15}
-{"who":"oscar","say":"This confirms three things: I'm right about the senator, I still got it, and poor Angela."}
+{"who":"oscar","mode":"talking-head","say":"This confirms three things: I'm right about the senator, I still got it, and poor Angela."}
 {"scene":16}
 {"who":"robert","say":[{"act":"telling story to Nellie."}," I stepped in right away and start-"]}
 {"who":"andy","say":"Bobby! Bobbo! You're a rock opera guy, right? You like rock operas?"}
@@ -169,7 +169,7 @@
 {"who":"darryl","say":"$30."}
 {"who":"nellie","say":"$30, yes!"}
 {"scene":23}
-{"who":"nellie","say":"I've never eaten a taco. I'm not entirely sure what they are. As long as they're not slimy, and please god don't let them have eyes!"}
+{"who":"nellie","mode":"talking-head","say":"I've never eaten a taco. I'm not entirely sure what they are. As long as they're not slimy, and please god don't let them have eyes!"}
 {"scene":24}
 {"who":"oscar","say":[{"act":"Jim shakes Senators hand, returns to table."}," So?"]}
 {"who":"jim","say":["Boom! ",{"act":"hands Oscar a business card."}]}
@@ -207,14 +207,14 @@
 {"who":"pam","say":"Well, looks like he really did just want to talk about the issues. i'm Sorry Oscar."}
 {"who":"oscar","say":"sorry about what? There's nothing to be sorry about here."}
 {"scene":29}
-{"who":"oscar","say":"No. I'm certainly not disappointed that Angelas husband was not hitting on me. I'd have to be a monster to root for that. A lonely, aging monster."}
+{"who":"oscar","mode":"talking-head","say":"No. I'm certainly not disappointed that Angelas husband was not hitting on me. I'd have to be a monster to root for that. A lonely, aging monster."}
 {"scene":30}
 {"who":"darryl","say":"Tacos were on sale, eight for $3!"}
 {"who":"nellie","say":"Oh, great! Okay, oh... Oh, these tacos!"}
 {"who":"darryl","say":"Hmhmm."}
 {"who":"nellie","say":["Mmm! Uhh ",{"act":"Eats Taco incorrectly."}," Mmmm... Oh! Hmmph!"]}
 {"scene":31}
-{"who":"darryl","say":"She's trying."}
+{"who":"darryl","mode":"talking-head","say":"She's trying."}
 {"scene":32}
 {"who":"speaker","say":"The winner of the three day trip to the sky top lodge is Dwight Schrute!"}
 {"who":"dwight","say":[{"act":"applause"}," Yes! Thank you!"]}
@@ -234,7 +234,7 @@
 {"who":"oscar","say":"okay"}
 {"who":"senator-lipton","say":"thanks so much for coming"}
 {"scene":34}
-{"who":"oscar","say":"why does this always happen to me? Ahh! I just feel so bad for Angela"}
+{"who":"oscar","mode":"talking-head","say":"why does this always happen to me? Ahh! I just feel so bad for Angela"}
 {"scene":35}
 {"who":"andy","say":[{"act":"applying diaper to dog."}," so it just goes on under here like this?"]}
 {"who":"vet","say":"that's right!"}
@@ -262,10 +262,10 @@
 {"who":"andy","say":"Yes, I am! Thank you, Kev!"}
 {"who":"kevin","say":"You're welcome!"}
 {"scene":36}
-{"who":"kevin","say":"Sometimes I feel like every one I work with is an idiot. and by sometimes I mean all times. All the times. Every of the times!"}
+{"who":"kevin","mode":"talking-head","say":"Sometimes I feel like every one I work with is an idiot. and by sometimes I mean all times. All the times. Every of the times!"}
 {"scene":37}
-{"who":"erin","say":"So some of us ended up adopting those elderly dogs. It's been great!"}
-{"who":"darryl","say":"Pepper's been getting me out of the house, going on runs."}
+{"who":"erin","mode":"talking-head","say":"So some of us ended up adopting those elderly dogs. It's been great!"}
+{"who":"darryl","mode":"talking-head","say":"Pepper's been getting me out of the house, going on runs."}
 {"who":"kevin","say":"My dog Ruby doesn't do anything, she just lays there all day! She's so chill."}
 {"who":"pam","say":"What do you feed her?"}
 {"who":"kevin","say":"Well I put out Pro Bow-Wow, but she barely touches it. She's so dainty!"}

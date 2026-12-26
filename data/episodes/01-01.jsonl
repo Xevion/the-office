@@ -8,7 +8,7 @@
 {"who":"michael","say":["All right. Done deal. Thank you very much, sir. You're a gentleman and a scholar. Oh, I'm sorry. OK. I'm sorry. My mistake. ",{"act":"hangs up"}]}
 {"who":"michael","say":["That was a woman I was talking to, so... She had a very low voice. Probably a smoker, so... ",{"act":"Clears throat"}," So that's the way it's done."]}
 {"scene":2}
-{"who":"michael","say":"I've, uh, I've been at Dunder Mifflin for 12 years, the last four as Regional Manager. If you want to come through here... See we have the entire floor. So this is my kingdom, as far as the eye can see. This is our receptionist, Pam. Pam! Pam-Pam! Pam Beesly. Pam has been with us for...  forever. Right, Pam?"}
+{"who":"michael","say":"I've, uh, I've been at Dunder Mifflin for 12 years, the last four as Regional Manager. If you want to come through here... See we have the entire floor. So this is my kingdom, as far as the eye can see. This is our receptionist, Pam. Pam! Pam-Pam! Pam Beesly. Pam has been with us for... forever. Right, Pam?"}
 {"who":"pam","say":"Well. I don't know."}
 {"who":"michael","say":["If you think she's cute now, you should have seen her a couple of years ago. ",{"act":"growls"}]}
 {"who":"pam","say":"What?"}
@@ -18,11 +18,11 @@
 {"who":"pam","say":"You haven't told me."}
 {"who":"michael","say":"It's called the wastepaper basket! Look at that! Look at that face."}
 {"scene":3}
-{"who":"michael","say":["People say I am the best boss. They go, \"God we've never worked in a place like this before. You're hilarious.\" \"And you get the best out of us.\" ",{"act":"shows the camera his WORLD'S BEST BOSS mug"}," I think that pretty much sums it up. I found it at Spencer Gifts."]}
+{"who":"michael","mode":"talking-head","say":["People say I am the best boss. They go, \"God we've never worked in a place like this before. You're hilarious.\" \"And you get the best out of us.\" ",{"act":"shows the camera his WORLD'S BEST BOSS mug"}," I think that pretty much sums it up. I found it at Spencer Gifts."]}
 {"scene":4}
 {"who":"dwight","manner":"singing","say":["Shall I play for you? Pa rum pump um pum ",{"act":"Imitates heavy drumming"}," I have no gifts for you. Pa rum pump um pum ",{"act":"Imitates heavy drumming"}]}
 {"scene":5}
-{"who":"jim","say":"My job is to speak to clients on the phone about... uh, quantities and type of copier paper. You know, whether we can supply it to them. Whether they can pay for it. And... I'm boring myself just talking about this."}
+{"who":"jim","mode":"talking-head","say":"My job is to speak to clients on the phone about... uh, quantities and type of copier paper. You know, whether we can supply it to them. Whether they can pay for it. And... I'm boring myself just talking about this."}
 {"scene":6}
 {"who":"michael","say":"Whassup!"}
 {"who":"jim","say":"Whassup! I still love that after seven years."}
@@ -36,9 +36,9 @@
 {"who":"jim","say":"All right. Take care."}
 {"who":"michael","say":"Back to work."}
 {"scene":7}
-{"who":"jan","manner":"on her cell phone","say":"Just before lunch. That would be great."}
+{"who":"jan","manner":"on the phone","say":"Just before lunch. That would be great."}
 {"scene":8}
-{"who":"michael","say":["Corporate really doesn't really interfere with me at all. Jan Levinson Gould. ",{"act":"walking out of his office"}," Jan, hello.  I call her Hillary Rodham Clinton. Right? Not to her face, because... well, not because I'm scared of her. Because I'm not. But, um... Yeah."]}
+{"who":"michael","mode":"talking-head","say":["Corporate really doesn't really interfere with me at all. Jan Levinson Gould. ",{"act":"walking out of his office"}," Jan, hello. I call her Hillary Rodham Clinton. Right? Not to her face, because... well, not because I'm scared of her. Because I'm not. But, um... Yeah."]}
 {"scene":9}
 {"who":"jan","say":"Alright, was there anything you wanted to add to the agenda?"}
 {"who":"michael","say":"Um... Me no get an agenda."}
@@ -88,7 +88,7 @@
 {"who":"pam","say":"Are you going to Angela's cat party on Sunday?"}
 {"who":"jim","say":"Yeah, stop. That is ridiculous."}
 {"scene":15}
-{"who":"michael","say":"Am I going to tell them? No, I am not going to tell them. I don't see the point of that. As a doctor, you would not tell a patient if they had cancer."}
+{"who":"michael","mode":"talking-head","say":"Am I going to tell them? No, I am not going to tell them. I don't see the point of that. As a doctor, you would not tell a patient if they had cancer."}
 {"scene":16}
 {"who":"michael","say":"Hey."}
 {"who":"ryan","say":"Hey."}
@@ -99,7 +99,7 @@
 {"who":"ryan","say":"Yup."}
 {"who":"michael","say":["Watch this. This is Moe. Nyuck-nyuck-nyuck-nyuck-nyuck. Mee! ",{"act":"hold hand up for a high five"}," Ah, right here. Three Stooges. Oh, Pam. It's a guy thing, Pam. I'm sort of a student of comedy. Watch this. Here we go. ",{"act":"Yelling in cod German"}," I'm Hitler. Adolf Hitler. ",{"act":"Continues with cod German"}]}
 {"scene":17}
-{"who":"pam","say":"I don't think it would be the worst thing if they let me go because then I might... I don't think it's many little girls' dream to be a receptionist. I like to do illustrations. Um... Mostly watercolor. A few oil pencil. Um, Jim thinks they're good."}
+{"who":"pam","mode":"talking-head","say":"I don't think it would be the worst thing if they let me go because then I might... I don't think it's many little girls' dream to be a receptionist. I like to do illustrations. Um... Mostly watercolor. A few oil pencil. Um, Jim thinks they're good."}
 {"who":"pam","say":"Dunder Mifflin. This is Pam."}
 {"scene":18}
 {"who":"jim","say":"Sure. Mr. Davis, let me call you right back. Yeah, something just came up. Two minutes. Thank you very much. Dwight, what are you doing?"}
@@ -114,7 +114,7 @@
 {"who":"jim","say":[{"act":"crosses fingers"}," We'll see. ",{"act":"Dwight begins smashing pencils with his phone"}," This is why the whole downsizing thing just doesn't bother me."]}
 {"who":"dwight","say":"Downsizing?"}
 {"scene":19}
-{"who":"dwight","say":"Downsizing? I have no problem with that. I have been recommending downsizing since I first got here. I even brought it up in my interview. I say, bring it on."}
+{"who":"dwight","mode":"talking-head","say":"Downsizing? I have no problem with that. I have been recommending downsizing since I first got here. I even brought it up in my interview. I say, bring it on."}
 {"scene":20}
 {"who":"pam","say":"You just still have these messages from yesterday."}
 {"who":"michael","say":["Relax. Everything's under control. Uh, yeah. Yeah. That's important. Right. Oh this is so important, I should run to answer it. ",{"act":"Imitating Six-Million Dollar Man sound effect"}]}
@@ -125,9 +125,9 @@
 {"who":"pam","say":"Nothing."}
 {"who":"michael","say":["If you're unhappy with your compensation, maybe you should take it up with HR. OK. Not today, OK? Pam, just be professional. ",{"act":"Sighs"}]}
 {"scene":21}
-{"who":"michael","say":["I think I'm a role model here. I think I garner people's respect. ",{"act":"Imitating a PA"}," Attention all Dunder Mifflin employees, please. We have a meeting in the conference room, ASAP."]}
+{"who":"michael","mode":"talking-head","say":["I think I'm a role model here. I think I garner people's respect. ",{"act":"Imitating a PA"}," Attention all Dunder Mifflin employees, please. We have a meeting in the conference room, ASAP."]}
 {"scene":22}
-{"who":"michael","say":"People I respect, heroes of mine, would be Bob Hope... Abraham Lincoln, definitely. Bono. And probably God would be the fourth one. And I just think all those people really helped the world in so many ways that it's really beyond words. It's really incalculable."}
+{"who":"michael","mode":"talking-head","say":"People I respect, heroes of mine, would be Bob Hope... Abraham Lincoln, definitely. Bono. And probably God would be the fourth one. And I just think all those people really helped the world in so many ways that it's really beyond words. It's really incalculable."}
 {"scene":23}
 {"who":"michael","say":"Now I know there's some rumors out there and I just kind of want to set the record straight."}
 {"who":"dwight","say":"I'm Assistant Regional Manager. I should know first."}
@@ -142,7 +142,7 @@
 {"who":"dwight","say":"Go ahead."}
 {"who":"michael","say":"Corporate has deemed it appropriate to enforce an ultimatum upon me. And Jan is thinking about downsizing either the Stamford branch or this branch."}
 {"scene":24}
-{"who":"ryan","say":"I heard they might be closing this branch down. That's just the rumor going around. This is my first day. I don't really know."}
+{"who":"ryan","mode":"talking-head","say":"I heard they might be closing this branch down. That's just the rumor going around. This is my first day. I don't really know."}
 {"scene":25}
 {"who":"oscar","say":"Yeah but Michael, what if they downsize here?"}
 {"who":"michael","say":"Not gonna happen."}
@@ -162,9 +162,9 @@
 {"who":"stanley","say":"You can't say for sure whether it'll be us or them, can you?"}
 {"who":"michael","say":"No, Stanley. No, you did not see me in there with her. I said if Corporate wants to come in here and interfere, then they're gonna have to go through me. Right? You can go mess with Josh's people, but I'm the head of this family, and you ain't gonna be messing with my chillin."}
 {"scene":26}
-{"who":"jim","say":"If I left, what would I do with all this useless information in my head? You know? Tonnage price of manila folders? Um, Pam's favorite flavor of yogurt, which is mixed berry."}
+{"who":"jim","mode":"talking-head","say":"If I left, what would I do with all this useless information in my head? You know? Tonnage price of manila folders? Um, Pam's favorite flavor of yogurt, which is mixed berry."}
 {"scene":27}
-{"who":"pam","say":["Jim said mixed berries? Well, yeah, he's on to me. Um... ",{"act":"Laughs"}]}
+{"who":"pam","mode":"talking-head","say":["Jim said mixed berries? Well, yeah, he's on to me. Um... ",{"act":"Laughs"}]}
 {"scene":28}
 {"who":"michael","say":"Watch out for this guy. Dwight Schrute in the building. This is Ryan, the new temp."}
 {"who":"ryan","say":"What's up? Nice to meet you."}
@@ -181,7 +181,7 @@
 {"who":"pam","say":[{"act":"Laughing"}]}
 {"who":"dwight","say":"That's real professional thanks. That's the third time and it wasn't funny the first two times either Jim."}
 {"scene":30}
-{"who":"dwight","say":"It's OK here, but people sometimes take advantage because it's so relaxed. I'm a volunteer Sheriff's Deputy on the weekends. And you cannot screw around there. That's sort of one of the rules."}
+{"who":"dwight","mode":"talking-head","say":"It's OK here, but people sometimes take advantage because it's so relaxed. I'm a volunteer Sheriff's Deputy on the weekends. And you cannot screw around there. That's sort of one of the rules."}
 {"scene":31}
 {"who":"michael","say":"What is that?"}
 {"who":"dwight","say":"That is my stapler."}
@@ -193,7 +193,7 @@
 {"who":"dwight","say":"Yeah."}
 {"who":"michael","say":"And yeah, Jim this is the time to stop putting Dwight's personal effects into Jell-O."}
 {"who":"jim","say":"OK. Dwight, I'm sorry, because I have always been your biggest flan."}
-{"who":"michael","manner":"Laughing","say":"Nice. That's the way it is around here. It just kind of goes round and round."}
+{"who":"michael","manner":"laughing","say":"Nice. That's the way it is around here. It just kind of goes round and round."}
 {"who":"ryan","say":"You should've put him in custardy."}
 {"who":"michael","say":"Hey! Yes! New guy! He scores."}
 {"who":"dwight","say":"OK, that's great. I guess what I'm most concerned with is damage to company property. That's all."}
@@ -210,7 +210,7 @@
 {"who":"roy","say":"Hey, baby."}
 {"who":"pam","say":"Hey."}
 {"scene":33}
-{"who":"pam","say":"Roy's my fiance. We've been engaged about three years. We were supposed to get married in September but I think we're gonna get married in the spring."}
+{"who":"pam","mode":"talking-head","say":"Roy's my fiance. We've been engaged about three years. We were supposed to get married in September but I think we're gonna get married in the spring."}
 {"scene":34}
 {"who":"pam","say":"Do you mind if I go out for a drink with these guys?"}
 {"who":"roy","say":"No, no. Come on. Let's get out of here and go home."}
@@ -222,7 +222,7 @@
 {"who":"roy","say":"Just tell her I'll talk to her later."}
 {"who":"jim","say":"No, definitely. All right, dude. Awesome. Will do."}
 {"scene":35}
-{"who":"jim","say":["Do I think I'll be invited to the wedding? ",{"act":"scratches head"}]}
+{"who":"jim","mode":"talking-head","say":["Do I think I'll be invited to the wedding? ",{"act":"scratches head"}]}
 {"scene":36}
 {"who":"michael","say":["So have you felt the vibe yet? We work hard, we play hard. Sometimes we play hard when we should be working hard. Right? I guess the atmosphere that I've created here is that I'm a friend first, and a boss second... and probably an entertainer third. ",{"act":"Knock at door"}," Just a second. Right? Oh, hey do you like The Jamie Kennedy Experiment? Punk'd and all that kind of stuff?"]}
 {"who":"ryan","say":"Yeah."}
@@ -236,7 +236,7 @@
 {"who":"pam","say":"Stealing? What am I supposed to have stolen?"}
 {"who":"michael","say":"Post-it Notes."}
 {"who":"pam","say":"Post-it Notes? What are those worth, 50 cents?"}
-{"who":"michael","say":"50 cents, yeah. If you steal a thousand Post-It Notes at 50 cents apiece, and you know,  you've made a profit... margin. You're gonna run us out of business, Pam."}
+{"who":"michael","say":"50 cents, yeah. If you steal a thousand Post-It Notes at 50 cents apiece, and you know, you've made a profit... margin. You're gonna run us out of business, Pam."}
 {"who":"pam","say":"Are you serious?"}
 {"who":"michael","say":"Yeah. I am."}
 {"who":"pam","say":"I can't believe this. I mean I have never even stolen as much as a paperclip and you're firing me."}
@@ -245,7 +245,7 @@
 {"who":"pam","say":"You're a jerk."}
 {"who":"michael","say":"I don't know about that."}
 {"scene":37}
-{"who":"michael","say":"What is the most important thing for a company? Is it the cash flow? Is it the inventory? Nuh-uh. It's the people. The people. My proudest moment here was not when I increased profits by 17% or when I cut expenses without losing a single employee. No, no, no, no, no. It was a young Guatemalan guy. First job in the country, barely spoke English. He came to me, and said, \"Mr. Scott, would you be the godfather of my child?\" Wow. Wow. Didn't work out in the end. We had to let him go. He sucked."}
+{"who":"michael","mode":"talking-head","say":"What is the most important thing for a company? Is it the cash flow? Is it the inventory? Nuh-uh. It's the people. The people. My proudest moment here was not when I increased profits by 17% or when I cut expenses without losing a single employee. No, no, no, no, no. It was a young Guatemalan guy. First job in the country, barely spoke English. He came to me, and said, \"Mr. Scott, would you be the godfather of my child?\" Wow. Wow. Didn't work out in the end. We had to let him go. He sucked."}
 {"scene":38}
 {"who":"pam","say":"Hey."}
 {"who":"jim","say":"Hey."}
@@ -268,9 +268,9 @@
 {"who":"pam","say":"Yeah. Listen, have a nice weekend."}
 {"who":"jim","say":["Yeah, definitely. You too. Enjoy it. ",{"act":"looks at camera"}," You know what, just come here."]}
 {"scene":39,"deleted":1}
-{"who":"dwight","say":"Dwight Schrute. My father's name, also Dwight Schrute. My grandfather's name, Dweide Schrude, Amish. That's my family. I don't know where they came, the Amish, came from originally. Uh, Amland."}
-{"who":"michael","say":[{"act":"holding up a Dundie and pretending it is talking"}," Hello. I'm Michael Scott. I'm the best boss in the world."]}
-{"who":"jim","say":"My name is Jim Halpert and I am a sales rep, which is a very important job. Um, without me dozens literally dozens of small businesses would go paperless. They would have to write on their hands, or bed sheets, or who knows you know. Total chaos, total chaos. I mean or they could get their paper somewhere else. Staples maybe. I don't know."}
+{"who":"dwight","mode":"talking-head","say":"Dwight Schrute. My father's name, also Dwight Schrute. My grandfather's name, Dweide Schrude, Amish. That's my family. I don't know where they came, the Amish, came from originally. Uh, Amland."}
+{"who":"michael","mode":"talking-head","say":[{"act":"holding up a Dundie and pretending it is talking"}," Hello. I'm Michael Scott. I'm the best boss in the world."]}
+{"who":"jim","mode":"talking-head","say":"My name is Jim Halpert and I am a sales rep, which is a very important job. Um, without me dozens literally dozens of small businesses would go paperless. They would have to write on their hands, or bed sheets, or who knows you know. Total chaos, total chaos. I mean or they could get their paper somewhere else. Staples maybe. I don't know."}
 {"scene":40,"deleted":2}
 {"who":"michael","say":"Pam! Pam-Pam! Pam has been with us for... forever. Right, Pam?"}
 {"who":"pam","say":"I guess."}
@@ -278,7 +278,7 @@
 {"who":"pam","say":"What?"}
 {"who":"michael","say":"Messages?"}
 {"scene":41,"deleted":3}
-{"who":"dwight","say":"People respond to the human touch and that's what I give them. I can look at a client and I can say, \"Hello, how are you? How's business been going?\" And we can go back and forth for sometime and uh, then I'll say, How much, how many reams do you want?\" And they'll order it and then I'll take care of all the sales. I'll make sure that they get that paper. And they appreciate that."}
+{"who":"dwight","mode":"talking-head","say":"People respond to the human touch and that's what I give them. I can look at a client and I can say, \"Hello, how are you? How's business been going?\" And we can go back and forth for sometime and uh, then I'll say, How much, how many reams do you want?\" And they'll order it and then I'll take care of all the sales. I'll make sure that they get that paper. And they appreciate that."}
 {"scene":42,"deleted":4}
 {"who":"michael","say":["Ah, right here. Three Stooges. High five. ",{"act":"Michael and Ryan high five"}," Oh, Pam. It's a guy thing, Pam. ",{"act":"camera cuts to Pam then back to Michael"}," Now, who was the one before Curly?"]}
 {"who":"ryan","say":"Uh, Shemp."}
@@ -286,20 +286,20 @@
 {"who":"ryan","say":"Just Curly. Joe DeRita was different."}
 {"who":"michael","say":["Well, comedy's kinda my thing. Watch this, here's Curly Joe. Mmm. Me, me, me, me, me, me. Me, me, me, me, me, me. Oh, I forgot. Here we go. ",{"act":"Yelling in cod German"}," I'm Hitler. Right. ",{"act":"Continues with cod German"}," Me, me, me, me, me, me. Curly Joe Hitler. ",{"act":"laughs"}]}
 {"scene":43,"deleted":5}
-{"who":"michael","say":["All these people are walking around and they're happy and their lives are just going along, ignorance is bliss. But if they knew what was lurking on the other side of that fence that furry monster. ",{"act":"imitating monster"}," \"I'm gonna get you, downsizing.\" No. They wouldn't... They'd freak. And I'm not going to play God. They look to me for support. And they look to me for guidance and leadership. And I think if I could lie to them and it serves them, then that's what I'm going to do."]}
+{"who":"michael","mode":"talking-head","say":["All these people are walking around and they're happy and their lives are just going along, ignorance is bliss. But if they knew what was lurking on the other side of that fence that furry monster. ",{"act":"imitating monster"}," \"I'm gonna get you, downsizing.\" No. They wouldn't... They'd freak. And I'm not going to play God. They look to me for support. And they look to me for guidance and leadership. And I think if I could lie to them and it serves them, then that's what I'm going to do."]}
 {"scene":44,"deleted":6}
-{"who":"michael","say":["So this is our sales staff. They are the ones who are making calls and making us lots of money. ",{"act":"comes to a screeching halt and laughs"}," This is accounting. The numbers dudes. Do not let the job description fool you, they are all completely crazy. Especially that guy, he is a mental patient. ",{"act":"camera zooms in on Kevin"}," Not literally of course, that wouldn't work. The last place you'd want somebody like that is accounting. ",{"act":"hides behind office plant"}," \"Very interesting, but stupid.\" Artie Johnson. It's a crazy place."]}
+{"who":"michael","mode":"talking-head","say":["So this is our sales staff. They are the ones who are making calls and making us lots of money. ",{"act":"comes to a screeching halt and laughs"}," This is accounting. The numbers dudes. Do not let the job description fool you, they are all completely crazy. Especially that guy, he is a mental patient. ",{"act":"camera zooms in on Kevin"}," Not literally of course, that wouldn't work. The last place you'd want somebody like that is accounting. ",{"act":"hides behind office plant"}," \"Very interesting, but stupid.\" Artie Johnson. It's a crazy place."]}
 {"scene":45,"deleted":7}
-{"who":"angela","say":"My name is Angela and um, I'm in charge of the accounting department. There are three of us, Kevin and Oscar."}
-{"who":"oscar","say":"It's my job to keep the books in order. And, um, I... I'm, uh, immediately below my supervisor."}
-{"who":"angela","say":"Oscar, how do I describe him. He's like a stapler. Do I need a stapler? Yes. But, I'm still the one that has to push it down."}
-{"who":"oscar","say":"There's a lot of anxiety. I don't want to get laid off. This place is like five minutes from my house."}
-{"who":"kevin","say":"I don't wanna be laid off. This is a good job for me. 'Cause I need my nights free. I'm in a band."}
-{"who":"angela","say":"Not very worried about downsizing right now. Because, uh, I think you've met Kevin and um..."}
-{"who":"oscar","say":"Can I just say one thing? Um, my friend is Jewish, Art Geller. And a couple of years ago he, um, showed me how you can plant a tree in Israel, so I planted a tree. So... You know 'cause... Yeah we work in paper. Well, you know, I try to give back."}
-{"who":"angela","say":"I have a lot of cat figurines on my desk. I think cats, really, are old souls. And, uh, Phyllis thinks so too."}
+{"who":"angela","mode":"talking-head","say":"My name is Angela and um, I'm in charge of the accounting department. There are three of us, Kevin and Oscar."}
+{"who":"oscar","mode":"talking-head","say":"It's my job to keep the books in order. And, um, I... I'm, uh, immediately below my supervisor."}
+{"who":"angela","mode":"talking-head","say":"Oscar, how do I describe him. He's like a stapler. Do I need a stapler? Yes. But, I'm still the one that has to push it down."}
+{"who":"oscar","mode":"talking-head","say":"There's a lot of anxiety. I don't want to get laid off. This place is like five minutes from my house."}
+{"who":"kevin","mode":"talking-head","say":"I don't wanna be laid off. This is a good job for me. 'Cause I need my nights free. I'm in a band."}
+{"who":"angela","mode":"talking-head","say":"Not very worried about downsizing right now. Because, uh, I think you've met Kevin and um..."}
+{"who":"oscar","mode":"talking-head","say":"Can I just say one thing? Um, my friend is Jewish, Art Geller. And a couple of years ago he, um, showed me how you can plant a tree in Israel, so I planted a tree. So... You know 'cause... Yeah we work in paper. Well, you know, I try to give back."}
+{"who":"angela","mode":"talking-head","say":"I have a lot of cat figurines on my desk. I think cats, really, are old souls. And, uh, Phyllis thinks so too."}
 {"scene":46,"deleted":8}
-{"who":"michael","say":"What you don't know... Well, it can hurt you, but if you don't know it won't hurt you. Then, you can just be happy for a little while at least."}
+{"who":"michael","mode":"talking-head","say":"What you don't know... Well, it can hurt you, but if you don't know it won't hurt you. Then, you can just be happy for a little while at least."}
 {"scene":47,"deleted":9}
 {"who":"michael","say":"What's that?"}
 {"who":"pam","say":"Wired."}
@@ -320,4 +320,4 @@
 {"who":"documentary-crew-member","say":[{"act":"talking over Dwight"}," It's..."]}
 {"who":"dwight","say":"I'm doing my job."}
 {"scene":50,"deleted":12}
-{"who":"michael","say":"I think better to be a happy idiot then a, um... Then someone who knows the truth."}
+{"who":"michael","mode":"talking-head","say":"I think better to be a happy idiot then a, um... Then someone who knows the truth."}

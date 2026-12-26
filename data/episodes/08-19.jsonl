@@ -2,7 +2,7 @@
 {"who":"pam","say":[{"act":"telephone ringing"}," This is Pam. Oh my God, are you sure? Uh, okay. Okay, um, we'll be right there. Everybody, the balloon is falling."]}
 {"who":"kevin","say":"Nice."}
 {"scene":2}
-{"who":"pam","say":"There's this balloon that has been floating in the rafters of the warehouse for, like, ever. And, okay, it's not -- it doesn't sound cool. You just have to see it."}
+{"who":"pam","mode":"talking-head","say":"There's this balloon that has been floating in the rafters of the warehouse for, like, ever. And, okay, it's not -- it doesn't sound cool. You just have to see it."}
 {"scene":3}
 {"who":"pam","say":"Well, I guess it doesn't look that cool either. But, it's been up there a long time, so it's become a pretty big deal."}
 {"scene":4}
@@ -32,7 +32,7 @@
 {"who":"nellie","say":"Certainly not the Harry Houdini Museum. What a nobody. Oh look, some Hungarian just found their way out of a sack. Let's build a shrine. No, I've come to work here."}
 {"who":"dwight","say":"What?"}
 {"scene":7}
-{"who":"dwight","say":"How could Robert transfer Nellie here after the Sabre store debacle? She stinks of failure. The fact that she could show her face around here is an embarrassment. I should know. I'm in an identical situation."}
+{"who":"dwight","mode":"talking-head","say":"How could Robert transfer Nellie here after the Sabre store debacle? She stinks of failure. The fact that she could show her face around here is an embarrassment. I should know. I'm in an identical situation."}
 {"scene":8}
 {"who":"toby","say":"Robert did say you'd be joining us. Welcome. I'm Tony."}
 {"who":"nellie","say":"Mm."}
@@ -44,14 +44,14 @@
 {"who":"jim","say":"No, that's Andy's office."}
 {"who":"nellie","say":"Oh, is it?"}
 {"scene":9}
-{"who":"nellie","say":"I have one simple philosophy in business: if the seat is open, the job is open. It's how I came to briefly race a formula one car. The three slowest laps ever recorded."}
+{"who":"nellie","mode":"talking-head","say":"I have one simple philosophy in business: if the seat is open, the job is open. It's how I came to briefly race a formula one car. The three slowest laps ever recorded."}
 {"scene":10}
 {"who":"erin","say":"Another beautiful day in Tallahassee. Ooh. Good morning, Alonzo."}
 {"who":"alonzo","say":["Good morning Erin. ",{"act":"driving by delivering newspapers"}]}
 {"who":"erin","say":"How are you? How's your family doing?"}
 {"who":"erin","say":"Bye."}
 {"scene":11}
-{"who":"erin","say":["Look at this place! Five rooms, and I get to clean them all. That's right. I'm a maid for an old lady. Her grandson's staying with us too because he ran out of money. ",{"act":"chuckles"}," Listen to me, bragging away."]}
+{"who":"erin","mode":"talking-head","say":["Look at this place! Five rooms, and I get to clean them all. That's right. I'm a maid for an old lady. Her grandson's staying with us too because he ran out of money. ",{"act":"chuckles"}," Listen to me, bragging away."]}
 {"scene":12}
 {"who":"robert","say":"Nellie."}
 {"who":"nellie","say":"Robert."}
@@ -68,7 +68,7 @@
 {"scene":13}
 {"who":"robert","say":"Excuse me, has anyone seen Andy this morning?"}
 {"who":"kevin","say":"Huh. Yeah, that's weird. He's usually here by now. Right guys?"}
-{"who":"andy","manner":"on phone","say":"Hello."}
+{"who":"andy","manner":"on the phone","say":"Hello."}
 {"who":"robert","say":"Andy, it's Robert. Why aren't you at work?"}
 {"who":"andy","say":"Hey, Robert. Ah, I really wish I could come in to work today, but I'm super sick."}
 {"who":"robert","say":"I don't care, I don't care. Please come to work immediately."}
@@ -76,16 +76,16 @@
 {"scene":14}
 {"who":"andy","say":[{"act":"standing in ocean"}," ...Florida Flu."]}
 {"scene":15}
-{"who":"robert","say":"He just hung up on me mid-sentence."}
+{"who":"robert","mode":"talking-head","say":"He just hung up on me mid-sentence."}
 {"scene":16}
-{"who":"andy","say":["I'm in Florida to get Erin. As soon as I heard she wasn't coming back to Scranton, I jumped straight in my car and drove straight down till I hit the ocean. My heart is my map. Turns out, Tallahassee is about 200 miles inland, so I overshot a good amount. But still, not bad for a heart map right? ",{"act":"picking up dead fish"}," Oh, no. Thanks a lot, BP."]}
+{"who":"andy","mode":"talking-head","say":["I'm in Florida to get Erin. As soon as I heard she wasn't coming back to Scranton, I jumped straight in my car and drove straight down till I hit the ocean. My heart is my map. Turns out, Tallahassee is about 200 miles inland, so I overshot a good amount. But still, not bad for a heart map right? ",{"act":"picking up dead fish"}," Oh, no. Thanks a lot, BP."]}
 {"scene":17}
 {"who":"robert","say":"Not much we can do about this until he gets here."}
 {"who":"jim","say":"Can't you do something about this?"}
 {"who":"robert","say":"Sometimes the flowers arrange themselves, Jim."}
 {"who":"jim","say":"-Right."}
 {"scene":18}
-{"who":"jim","say":"What is going on? And where's Andy? And what is going on?"}
+{"who":"jim","mode":"talking-head","say":"What is going on? And where's Andy? And what is going on?"}
 {"scene":19}
 {"who":"irene","say":"Erin, you got a package."}
 {"who":"erin","say":"I'm in the bathroom."}
@@ -106,7 +106,7 @@
 {"who":"irene","manner":"whispering","say":"I don't know. Maybe it's 'cause he's not that handsome."}
 {"who":"erin","say":"Hey... don't listen."}
 {"scene":21}
-{"who":"nellie","say":["So what is going on? That does seem to be the question, doesn't it? ",{"act":"in American accent"}," Hey, this is messed up, bro. Who is this weird lady? ",{"act":"normal voice"}," I know. It's a lot. So, who knows what's going on? Anyone? You, yes. Wait, I am very good at intuiting names. Is it... chumbo?"]}
+{"who":"nellie","mode":"talking-head","say":["So what is going on? That does seem to be the question, doesn't it? ",{"act":"in American accent"}," Hey, this is messed up, bro. Who is this weird lady? ",{"act":"normal voice"}," I know. It's a lot. So, who knows what's going on? Anyone? You, yes. Wait, I am very good at intuiting names. Is it... chumbo?"]}
 {"scene":22}
 {"who":"jim","say":"I think it's a cross between Dumbo and Jumbo, with a hint of chubby. It's not a name."}
 {"scene":23}
@@ -114,7 +114,7 @@
 {"who":"pam","say":"Robert, is Nellie our new manager?"}
 {"who":"robert","say":[{"act":"laughs"}," This is an odd situation. But it's very interesting how it's playing out."]}
 {"scene":24}
-{"who":"robert","say":"We live in this world of routines and rhythms. Kevin ate someone's lunch. Phyllis has a new necklace. Who is this woman?"}
+{"who":"robert","mode":"talking-head","say":"We live in this world of routines and rhythms. Kevin ate someone's lunch. Phyllis has a new necklace. Who is this woman?"}
 {"scene":25}
 {"who":"nellie","say":"I came in here simply trying to get to know you, learn your names, maybe have someone teach me the company song. And what I got in return was nothing but disrespect. You leave me no choice but to get to know you in a more intimate way."}
 {"who":"kevin","say":"Hot tub party?"}
@@ -144,7 +144,7 @@
 {"who":"andy","say":"I don't think it does that."}
 {"who":"irene","say":"Just go to preferences, then click -"}
 {"who":"glenn","say":[{"act":"answering Andy's phone"}," Proctology."]}
-{"who":"jim","manner":"on phone","say":"Andy?"}
+{"who":"jim","manner":"on the phone","say":"Andy?"}
 {"who":"andy","say":"Jim?"}
 {"who":"jim","say":"Andy, where are you?"}
 {"who":"andy","say":"I- I'm home in bed. I've been in bed all day. I got the- I got the serious poops, man."}
@@ -280,7 +280,7 @@
 {"who":"all","say":"We believe! We believe!"}
 {"who":"robert","say":["Look at this wonderful recognition of Nellie's leadership. I believe. ",{"act":"applause continues"}]}
 {"scene":40}
-{"who":"andy","say":["That did not go how I wanted it to. Ugh. I have a whole ton of Erin's favorite food for the drive back, eggplant parm. ",{"act":"tosses it out car window"}," It's biodegradable. Animals will eat it."]}
+{"who":"andy","mode":"talking-head","say":["That did not go how I wanted it to. Ugh. I have a whole ton of Erin's favorite food for the drive back, eggplant parm. ",{"act":"tosses it out car window"}," It's biodegradable. Animals will eat it."]}
 {"who":"erin","say":["Andy wait! ",{"act":"running down street"}," Andy! Andy wait! Don't go! Andy I love you! Stop! Oh, this is the wrong Prius. I don't love you. I'm sorry."]}
 {"who":"andy","say":"Erin!"}
 {"who":"erin","say":["Andy. ",{"act":"horns honking as they kiss in the street"}]}
@@ -299,4 +299,4 @@
 {"who":"erin","say":"I always find one. Have you ever heard of buying a toothbrush?"}
 {"who":"andy","say":"Of course. I own my toothbrush."}
 {"scene":41}
-{"who":"nellie","say":"I grew up poor. I had little formal education. No real skills. I don't work especially hard, and most of my ideas are either unoriginal or total crap. And yet, I walked right into a job for which I was ill-prepared, ill-suited, and somebody else already had, and I got it. If you ask me, that's the American dream right there. Anything can happen to anyone. It's just random."}
+{"who":"nellie","mode":"talking-head","say":"I grew up poor. I had little formal education. No real skills. I don't work especially hard, and most of my ideas are either unoriginal or total crap. And yet, I walked right into a job for which I was ill-prepared, ill-suited, and somebody else already had, and I got it. If you ask me, that's the American dream right there. Anything can happen to anyone. It's just random."}

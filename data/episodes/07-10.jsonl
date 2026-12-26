@@ -20,7 +20,7 @@
 {"who":"hank","say":"Eight dollars."}
 {"who":"andy","say":"Eight dollars?"}
 {"scene":3}
-{"who":"dwight","say":"Owning a building is a war between the landlord and the tenant. Not a literal war, unfortunately, but I am using the same tactics. I've surrounded the enemy, and I'm slowly starving them. To save on electricity I've installed a timer and motion sensors on the lights. It's part of my green initiative. And by green, I mean money."}
+{"who":"dwight","mode":"talking-head","say":"Owning a building is a war between the landlord and the tenant. Not a literal war, unfortunately, but I am using the same tactics. I've surrounded the enemy, and I'm slowly starving them. To save on electricity I've installed a timer and motion sensors on the lights. It's part of my green initiative. And by green, I mean money."}
 {"scene":4}
 {"who":"michael","say":[{"act":"examines items on the reception desk"}," Mmhmm, China. China."]}
 {"who":"erin","say":"How was the dentist?"}
@@ -34,7 +34,7 @@
 {"who":"dwight","say":"China is on the move?"}
 {"who":"michael","say":"I found that in the waiting room at the dentist's office. This kid had the magazine I wanted to read, that's the only one I could reach and I read it and then I read it again."}
 {"scene":5}
-{"who":"michael","say":"My whole life I believed that America was number one, that was the saying. Not America is number two. England is number two. China should be like eight."}
+{"who":"michael","mode":"talking-head","say":"My whole life I believed that America was number one, that was the saying. Not America is number two. England is number two. China should be like eight."}
 {"scene":6}
 {"who":"darryl","say":"Hey Andy."}
 {"who":"andy","say":"Hey Darryl."}
@@ -44,7 +44,7 @@
 {"who":"andy","say":"Got it. Then I will call you."}
 {"who":"darryl","say":"No."}
 {"scene":7}
-{"who":"darryl","say":"There was a time when the only people who texted you were people you wanted to text you. Girls. And they'd all say the same thing. \"I'm coming over baby.\" And I would text back \"BTB\", bring that booty."}
+{"who":"darryl","mode":"talking-head","say":"There was a time when the only people who texted you were people you wanted to text you. Girls. And they'd all say the same thing. \"I'm coming over baby.\" And I would text back \"BTB\", bring that booty."}
 {"scene":8}
 {"who":"stanley","say":"Dwight, why is the toilet paper only half a ply?"}
 {"who":"dwight","say":"I'm sorry, isn't that good enough for your anus? Don't get me started on how coddled the modern anus is."}
@@ -93,7 +93,7 @@
 {"who":"michael","say":"Alright."}
 {"who":"erin","say":"What if we all get together and help each other and hire a new guy, and then we all kill him, but first we take out like a hundred thousand dollar life insurance policy. I bet you guys like that idea don't you?"}
 {"scene":11}
-{"who":"erin","say":"I think that's what they're doing to me. I can't prove it, but I wanted to see their faces when I said it. I learned nothing."}
+{"who":"erin","mode":"talking-head","say":"I think that's what they're doing to me. I can't prove it, but I wanted to see their faces when I said it. I learned nothing."}
 {"scene":12}
 {"who":"michael","say":["I don't know what the ",{"act":"expletive"}," that was."]}
 {"who":"dwight","say":"I say we bomb 'em. By 2020, they're gonna be the world's largest economy and they're getting a taste for protein. We'll all starve."}
@@ -121,7 +121,7 @@
 {"who":"jim","say":"Well on the plus side all this worrying about China has made you smarter than Oscar, Michael."}
 {"who":"oscar","say":"Great. I was wrong. I'm wrong. Is everyone happy?"}
 {"scene":13}
-{"who":"michael","say":["So I happen to know more than the smartest guy in the office. So what? ",{"act":"laughs"}," I don't care."]}
+{"who":"michael","mode":"talking-head","say":["So I happen to know more than the smartest guy in the office. So what? ",{"act":"laughs"}," I don't care."]}
 {"scene":14}
 {"who":"michael","say":"Okay, now where were we before I bested Oscar?"}
 {"scene":15}
@@ -179,7 +179,7 @@
 {"who":"kelly","say":"Yeah, but it was a really smart thing to be right about, actually."}
 {"who":"ryan","say":"Actually, it was."}
 {"scene":19}
-{"who":"jim","say":"Around here, Oscar is known as 'actually' because he will insert himself into just about any conversation to add facts, or correct grammar. He really does fit that old stereotype of the smug gay Mexican."}
+{"who":"jim","mode":"talking-head","say":"Around here, Oscar is known as 'actually' because he will insert himself into just about any conversation to add facts, or correct grammar. He really does fit that old stereotype of the smug gay Mexican."}
 {"scene":20}
 {"who":"darryl","say":[{"act":"reading text"}," Megan Fox. Question mark. What's that mean?"]}
 {"who":"andy","say":"Megan Fox! Come on!"}
@@ -223,7 +223,7 @@
 {"who":"pam","say":"You've been watering down the soap?"}
 {"who":"dwight","say":"Why do you even need soap? Are you that bad at going to the bathroom?"}
 {"who":"pam","say":"We need everything back the way it was."}
-{"who":"dwight","say":"You don't wanna move. Moving is one of the most stressful things you can do in life. You'll probably just take it out on your kid. Jim will turn to the drink. The family will fall apart, and twenty five years from now, Cece will become world famous...  for stripping."}
+{"who":"dwight","say":"You don't wanna move. Moving is one of the most stressful things you can do in life. You'll probably just take it out on your kid. Jim will turn to the drink. The family will fall apart, and twenty five years from now, Cece will become world famous... for stripping."}
 {"who":"pam","say":["That's a sad story. I have another one. We move, the other tenants follow, the bank takes the building, takes your farm, takes your car and beats the crap out of you. Penniless, you die, and my daughter Cece dances on your grave... fully clothed. ",{"act":"lights turn off, Pam and Dwight begin to wave their arms to alert the sensor"}]}
 {"scene":24}
 {"who":"ryan","say":"Where is Tibet?"}
@@ -335,7 +335,7 @@
 {"who":"michael","say":"Raise your cups on high. Case closed."}
 {"who":"oscar","say":"That wasn't what we were discu... That wasn't the whole..."}
 {"scene":33}
-{"who":"dwight","say":"They say the best vampires don't bleed their victims dry, but give them the strength so that they can bounce back only to be fed on again. I spared Pam, and I may feast off of her profits for years to come. I let Pam win. Haha, oh. I was not motivated by compassion. I have no compassion. Make sure you got that. Not motivated by compassion."}
+{"who":"dwight","mode":"talking-head","say":"They say the best vampires don't bleed their victims dry, but give them the strength so that they can bounce back only to be fed on again. I spared Pam, and I may feast off of her profits for years to come. I let Pam win. Haha, oh. I was not motivated by compassion. I have no compassion. Make sure you got that. Not motivated by compassion."}
 {"scene":34}
 {"who":"darryl","say":[{"act":"reads text"}," Come to parking lot. Crazy pigeon action?"]}
 {"scene":35}

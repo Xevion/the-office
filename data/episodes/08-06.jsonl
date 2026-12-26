@@ -3,21 +3,21 @@
 {"who":"erin","say":[{"act":"Laughs and shrieks"}]}
 {"who":"andy","say":"Closing time."}
 {"scene":2}
-{"who":"andy","say":"Every office needs an end of the day tradition. Something to tell you the day is over.  Otherwise, you go home and the night just feels like more day.  It's weird."}
+{"who":"andy","mode":"talking-head","say":"Every office needs an end of the day tradition. Something to tell you the day is over. Otherwise, you go home and the night just feels like more day. It's weird."}
 {"scene":3}
 {"who":"andy","say":"Closing time"}
-{"who":"jim","manner":"On phone","say":"...W R K."}
+{"who":"jim","manner":"on the phone","say":"...W R K."}
 {"who":"andy","say":"One last call for alcohol so finish your whiskey and beer."}
-{"who":"jim","say":"Uh no it's W R K, as in kitten.  Oh my boss is singing Closing Time, maybe that's what you are hearing."}
+{"who":"jim","say":"Uh no it's W R K, as in kitten. Oh my boss is singing Closing Time, maybe that's what you are hearing."}
 {"who":"andy","say":"Come on pam!"}
 {"who":["andy","pam"],"as":"{andy}/{pam}","say":[{"act":"Singing, Pam mumbling lyrics"}," Closing time, time for you to go home to the places you will be from."]}
 {"scene":4}
-{"who":"pam","say":["Let's see. Andy has been manager for a hundred and five days. Which means I've heard 'Closing Time' a hundred and five times. ",{"act":"nods and shakes head"}," Still don't know the words. Tah wa Ta way hm hm home and home and home."]}
+{"who":"pam","mode":"talking-head","say":["Let's see. Andy has been manager for a hundred and five days. Which means I've heard 'Closing Time' a hundred and five times. ",{"act":"nods and shakes head"}," Still don't know the words. Tah wa Ta way hm hm home and home and home."]}
 {"scene":5}
 {"who":"andy","say":["I know who I want to take me home. I know who I want to take me home. ",{"act":"Pulls towel through legs"}," I know who I want to take me home. ",{"act":"Spins Meredith in chair"}," Take me hooo...hooome! You know what fine! I try to start fun traditions for you guys, but if you don't want to sing... no traditions!"]}
 {"who":"stanley","manner":"singing","say":"Closing time every new beginning..."}
 {"scene":6}
-{"who":"stanley","say":"I've never heard that song before. And once I heard it, I did not care for it, but that song means it's time to go home. Now...it's my favorite song."}
+{"who":"stanley","mode":"talking-head","say":"I've never heard that song before. And once I heard it, I did not care for it, but that song means it's time to go home. Now...it's my favorite song."}
 {"scene":7}
 {"who":["andy","stanley"],"as":"{andy}/{stanley}","manner":"singing","say":"Every new beginning comes from some other beginnings end."}
 {"who":"stanley","say":"Goodnight."}
@@ -31,7 +31,7 @@
 {"who":"robert","to":"dwight","say":"Did you need something from us?"}
 {"who":"dwight","say":["Wha...Yes. Your attention. Uh because... No that is all. ",{"act":"walks out"}]}
 {"scene":9}
-{"who":"dwight","say":"Last night I dreamed that the number two was the most valued number in the world. The vice president had all the power. Athletes fought for silver medals. Women were considered the best gender. And stadiums of fans shouted \"We're number two!'. As with all my dreams, I'm guessing it was about my fear of immigrants."}
+{"who":"dwight","mode":"talking-head","say":"Last night I dreamed that the number two was the most valued number in the world. The vice president had all the power. Athletes fought for silver medals. Women were considered the best gender. And stadiums of fans shouted \"We're number two!'. As with all my dreams, I'm guessing it was about my fear of immigrants."}
 {"scene":10}
 {"who":"robert","say":"Last week an accounting mistake resulted in a client getting their order for free."}
 {"who":"andy","say":"Umpf...that's not good. Chalk that one up to Tweedle Dee and Tweedle Dumb out there."}
@@ -106,7 +106,7 @@
 {"who":"ryan","say":"We can't do this Dwight."}
 {"who":"dwight","say":[{"act":"Everyone angrily disagreeing"},"Smile...nod. Smile and nod."]}
 {"scene":16}
-{"who":"dwight","say":"They are making me out to be a Bond villian. I like to think of myself as a brilliant scientist who will stop at nothing to remake the world. Like...not Doctor Moreau someone good. Doctor Frankenstein, Doctor Jekyll, not them. Doctor..."}
+{"who":"dwight","mode":"talking-head","say":"They are making me out to be a Bond villian. I like to think of myself as a brilliant scientist who will stop at nothing to remake the world. Like...not Doctor Moreau someone good. Doctor Frankenstein, Doctor Jekyll, not them. Doctor..."}
 {"scene":17}
 {"who":"andy","say":"Are you sure this is a good idea? I mean the thing about this office is, we make a lot of mistakes."}
 {"who":"dwight","say":"But the device will change that. Without a safety net, people will improve."}
@@ -129,7 +129,7 @@
 {"who":"darryl","say":"All right so the support belt. Now this one is mine. Doesn't get much use nowadays."}
 {"who":"gabe","say":"Look at this, this is enormous."}
 {"scene":20}
-{"who":"gabe","say":["I get the sense that Val enjoys a good putdown. Considering that's the only thing I know about her. I will be milking that hard. ",{"act":"Gestures milking a cow"}]}
+{"who":"gabe","mode":"talking-head","say":["I get the sense that Val enjoys a good putdown. Considering that's the only thing I know about her. I will be milking that hard. ",{"act":"Gestures milking a cow"}]}
 {"scene":21}
 {"who":"gabe","say":"It's like a hula hoop. Right. Mele Kalikimaka is the wise way."}
 {"who":"darryl","say":"You done?"}
@@ -140,11 +140,11 @@
 {"who":"angela","say":"Kevin, maybe I should handle that. We really need you to focus on your project."}
 {"who":"kevin","say":"Good thinking."}
 {"scene":23}
-{"who":"kevin","say":"Apparently a big client for this company, needs to know the story of how paper gets made."}
+{"who":"kevin","mode":"talking-head","say":"Apparently a big client for this company, needs to know the story of how paper gets made."}
 {"scene":24}
 {"who":"angela","say":["Oscar, use a calculator. ",{"act":"Oscar shakes head"}]}
 {"scene":25}
-{"who":"oscar","say":["When the stakes are this high, there is only one computer that I trust. And it's powered by thai food and spanish reds. ",{"act":"points to his head"}]}
+{"who":"oscar","mode":"talking-head","say":["When the stakes are this high, there is only one computer that I trust. And it's powered by thai food and spanish reds. ",{"act":"points to his head"}]}
 {"scene":26}
 {"who":"andy","say":"Alright everybody, you are doing great!"}
 {"who":"dwight","say":["Well, I wouldn't say that. Three mistakes already is pretty terrible, but I do see improvement. Meredith kept someone on hold for thirty minutes and now look she's hard at work. ",{"act":"Meredith gives dwight the finger"}]}
@@ -323,7 +323,7 @@
 {"who":"oscar","say":[{"act":"his phone vibrates"}," He stopped it!"]}
 {"who":"ryan","say":["Oh! ",{"act":"everyone yelling out, celebrating"}," We still have our jobs."]}
 {"scene":43}
-{"who":"dwight","say":["They're not my favorite people in the world. I wouldn't even call them friends. They come over here, eat my pie, dig the crappiest horse grave you've ever seen. ",{"act":"pulls cap he previously discarded, out of the dirt"}," God, I'm gonna have to work with them forever, aren't I?"]}
+{"who":"dwight","mode":"talking-head","say":["They're not my favorite people in the world. I wouldn't even call them friends. They come over here, eat my pie, dig the crappiest horse grave you've ever seen. ",{"act":"pulls cap he previously discarded, out of the dirt"}," God, I'm gonna have to work with them forever, aren't I?"]}
 {"scene":44}
 {"who":"robert","say":"Take it easy. Nice and easy."}
 {"who":"jim","say":[{"act":"hits ball, ricochets to groin"}," Ah! Classic, right? ",{"act":"Jim continues to rally poorly and falls down"}]}
@@ -336,12 +336,12 @@
 {"who":"robert","say":"Oo, a little ice on that maybe."}
 {"who":"jim","say":"Yeah. That does not feel good."}
 {"who":"robert","say":"Okay. My serve."}
-{"scene":45}
+{"scene":45,"deleted":1}
 {"who":"andy","say":"Let's not make any mistakes today. Or at least no more than four."}
 {"who":"stanley","say":"This doomsday device sounds like a scare tactic to me. Y2K all over again."}
-{"scene":46}
-{"who":"stanley","say":"Oh, I was all about the Y2K bug. Paid some guy to update my PC, threw out my microwave, canceled my plane ticket, sold all my stocks, spent New Year's Eve with a gas mask on my face. I was even wearing a diaper! Someone said Y2K would get the toilets."}
-{"scene":47}
+{"scene":46,"deleted":1}
+{"who":"stanley","mode":"talking-head","say":"Oh, I was all about the Y2K bug. Paid some guy to update my PC, threw out my microwave, canceled my plane ticket, sold all my stocks, spent New Year's Eve with a gas mask on my face. I was even wearing a diaper! Someone said Y2K would get the toilets."}
+{"scene":47,"deleted":1}
 {"who":"pam","say":"This could be real. Dwight's pretty handy with computers. He fixed my laptop once."}
 {"who":"jim","say":"Ok, he didn't fix it. The brightness level was all the way down."}
 {"who":"pam","say":"You couldn't fix it."}
@@ -350,21 +350,21 @@
 {"who":"jim","say":"No- Ok. Well, we'll talk about it later. Straussburg! I had a meeting in Straussburg and I dropped you off beforehand. I was wearing a tan shirt with stripes?"}
 {"who":"pam","say":"I don't think so, babe."}
 {"who":"jim","say":"Ok, this is crazy."}
-{"scene":48}
-{"who":"jim","say":"I have never played squash. But I have seen it in countless 80's movies and it seems like the most common mistake is that you serve too hard and hit yourself right in the squash balls. So, as long as I don't do that, I think I'll be alright."}
-{"scene":49}
+{"scene":48,"deleted":2}
+{"who":"jim","mode":"talking-head","say":"I have never played squash. But I have seen it in countless 80's movies and it seems like the most common mistake is that you serve too hard and hit yourself right in the squash balls. So, as long as I don't do that, I think I'll be alright."}
+{"scene":49,"deleted":2}
 {"who":"robert","say":"Eleven love. I win again."}
 {"who":"jim","say":[{"act":"grunts"}," Good game. You are a worthy opponent. You wanna play one more?"]}
 {"who":"robert","say":"I don't think so."}
 {"who":"jim","say":"No? Come on."}
 {"who":"robert","say":"Why? Not only are you terrible at squash, but you don't even seem to enjoy it. Jim, this is not enough of a challenge for me."}
 {"who":"jim","say":"Well, that is... because you didn't realize that... I was left-handed."}
-{"scene":50}
+{"scene":50,"deleted":3}
 {"who":"darryl","say":"What are you doing here, Gabe?"}
 {"who":"gabe","say":"Well Darryl, considering that I basically own the place, I'm just chillin' at mi casa. This is me, in repose..I suppose."}
-{"scene":51}
-{"who":"gabe","say":"You know, there's this expression: Bro's before Ho's. And what that's short for is brothers before whores. Uh, I don't buy that. I would throw any brother under the bus for any whore. Woman."}
-{"scene":52}
+{"scene":51,"deleted":3}
+{"who":"gabe","mode":"talking-head","say":"You know, there's this expression: Bro's before Ho's. And what that's short for is brothers before whores. Uh, I don't buy that. I would throw any brother under the bus for any whore. Woman."}
+{"scene":52,"deleted":4}
 {"who":"andy","say":"Robert, do you wanna smoke pipes during our meeting?"}
 {"who":"robert","say":"Let's wait, until we have something to smoke about."}
 {"who":"andy","say":["Yes. Of course. ",{"act":"whispers"}," Erin..",{"act":"throws pipes at Erin"}]}

@@ -2,96 +2,96 @@
 {"who":"michael","say":"Hey Ryan, can I get you a pencil from the warehouse?"}
 {"who":"ryan","say":"Uh, no thanks, I'm good."}
 {"who":"michael","say":"Oh, it's okay, I'm going down."}
-{"who":"ryan","say":"Um...  Yeah, absolutely."}
+{"who":"ryan","say":"Um... Yeah, absolutely."}
 {"who":"michael","say":["All right, I'll be right back. ",{"act":"goes down pretend stairs"}]}
 {"who":"dwight","say":[{"act":"laughs uproariously and applauds"}," Whoo!"]}
-{"who":"michael","say":[{"act":"hands Ryan pencil"},"  There you go."]}
+{"who":"michael","say":[{"act":"hands Ryan pencil"}," There you go."]}
 {"who":"dwight","say":"Awesome!"}
 {"who":"ryan","say":"Thank you."}
 {"who":"michael","say":"You're welcome."}
 {"who":"dwight","say":"Michael, can you get me a pen from down in the warehouse?"}
-{"who":"michael","say":["Don't mind if I do.  See you in a minute.  ",{"act":"goes back down pretend stairs and grabs pen from Stanley's desk"}]}
+{"who":"michael","say":["Don't mind if I do. See you in a minute. ",{"act":"goes back down pretend stairs and grabs pen from Stanley's desk"}]}
 {"who":"dwight","say":["Okay. ",{"act":"continues to laugh"}," Whoo!"]}
 {"who":"michael","say":"There you go, fresh from the warehouse."}
 {"who":"pam","say":"Hey Michael, would you get me some coffee from the warehouse?"}
 {"who":"michael","say":"There's coffee in the kitchen, Pam."}
 {"who":"pam","say":"But the warehouse coffee tastes SO much better."}
-{"who":"ryan","as":"{ryan} and others","say":"Yeah.  Yes, it's better.  It's great."}
-{"who":"michael","say":[{"act":"breathless"}," All right.  Okay. ",{"act":"goes back down pretend stairs, crawls on belly to the kitchen for the coffee"}]}
+{"who":"ryan","as":"{ryan} and others","say":"Yeah. Yes, it's better. It's great."}
+{"who":"michael","say":[{"act":"breathless"}," All right. Okay. ",{"act":"goes back down pretend stairs, crawls on belly to the kitchen for the coffee"}]}
 {"scene":2}
-{"who":"michael","say":"I am like Bette Midler in For the Boys.  Gotta keep the troops entertained."}
+{"who":"michael","mode":"talking-head","say":"I am like Bette Midler in For the Boys. Gotta keep the troops entertained."}
 {"scene":3}
 {"who":"pam","say":[{"act":"after Michael returns with coffee"}," With cream and sugar?"]}
 {"who":"michael","say":[{"act":"sighs"}," All right."]}
 {"scene":4}
 {"who":"jan","manner":"on speakerphone","say":"So, I wanted to let you know that we lost Ed Truck."}
-{"who":"michael","say":"Oookay.  Let me see if I have his cell.  Is this the only reason you are calling, Jan?  Or does somebody miss me?"}
+{"who":"michael","say":"Oookay. Let me see if I have his cell. Is this the only reason you are calling, Jan? Or does somebody miss me?"}
 {"who":"jan","say":"Michael, Ed died over the weekend."}
 {"who":"michael","say":"Oh, wow."}
 {"scene":5}
-{"who":"michael","say":"Attention, everybody.  I just received a call from corporate with some news they felt that I should know first.  My old boss Ed Truck has died."}
-{"who":"kelly","say":"Oh, Michael, that's such terrible news!  You must feel so sad."}
-{"who":"michael","say":"Yes, I am.  It's very sad.  Because he was my boss."}
-{"who":"phyllis","say":"That's a shame.  Ed was a good guy."}
-{"who":"michael","say":"That's right, you worked with him.  So did Creed.  Well, I'll be in my office in case anybody wants to drop by.  Cheer me up."}
+{"who":"michael","say":"Attention, everybody. I just received a call from corporate with some news they felt that I should know first. My old boss Ed Truck has died."}
+{"who":"kelly","say":"Oh, Michael, that's such terrible news! You must feel so sad."}
+{"who":"michael","say":"Yes, I am. It's very sad. Because he was my boss."}
+{"who":"phyllis","say":"That's a shame. Ed was a good guy."}
+{"who":"michael","say":"That's right, you worked with him. So did Creed. Well, I'll be in my office in case anybody wants to drop by. Cheer me up."}
 {"scene":6}
 {"who":"michael","say":"So did you hear the news?"}
-{"who":"pam","say":"The news that you just announced?  That Ed died?"}
+{"who":"pam","say":"The news that you just announced? That Ed died?"}
 {"who":"michael","say":"Yeah."}
 {"who":"pam","say":"Is there anything I can do?"}
-{"who":"michael","say":"Oh, gosh, what can anybody do, really?  It's... pssssh... .  He was almost 70.  Circle of life."}
+{"who":"michael","say":"Oh, gosh, what can anybody do, really? It's... pssssh... . He was almost 70. Circle of life."}
 {"who":"pam","say":"Yeah."}
 {"who":"michael","say":[{"act":"holds out arms to Pam"}]}
-{"who":"pam","say":"Oh.  Okay."}
-{"who":"michael","say":"Yeah.  Mmmmmm."}
+{"who":"pam","say":"Oh. Okay."}
+{"who":"michael","say":"Yeah. Mmmmmm."}
 {"who":"pam","say":[{"act":"extricating herself"}," Okay."]}
 {"scene":7}
-{"who":"josh","say":"What's going on with Fairfield County schools?  Karen, did you generate that price list?"}
-{"who":"karen","say":"Um, shoot.  Uh, I will.  Sorry."}
-{"who":"josh","say":"Okay, just get it done.  Jim, will you make sure?"}
+{"who":"josh","say":"What's going on with Fairfield County schools? Karen, did you generate that price list?"}
+{"who":"karen","say":"Um, shoot. Uh, I will. Sorry."}
+{"who":"josh","say":"Okay, just get it done. Jim, will you make sure?"}
 {"who":"jim","say":"Oh yeah, definitely."}
-{"who":"andy","say":[{"act":"coughing out his words"}," Suck up!  Josh, did you hear what I said?"]}
+{"who":"andy","say":[{"act":"coughing out his words"}," Suck up! Josh, did you hear what I said?"]}
 {"who":"josh","say":"Thank you, everyone."}
 {"scene":8}
 {"who":"karen","say":[{"act":"at vending machine"}," Dammit."]}
 {"who":"jim","say":"What's up?"}
-{"who":"karen","say":"Uh, nothing.  They're just out of Herr's chips."}
+{"who":"karen","say":"Uh, nothing. They're just out of Herr's chips."}
 {"who":"jim","say":"Oh."}
-{"who":"karen","say":"But don't worry about it.  My snack food doesn't fall under the umbrella of your authority."}
-{"who":"jim","say":"Mmm, that's where you're wrong.  I'm your project supervisor today, and I have just decided that we're not doing anything until you get the chips that you require.  So, I think we should go get some.  Now, please."}
+{"who":"karen","say":"But don't worry about it. My snack food doesn't fall under the umbrella of your authority."}
+{"who":"jim","say":"Mmm, that's where you're wrong. I'm your project supervisor today, and I have just decided that we're not doing anything until you get the chips that you require. So, I think we should go get some. Now, please."}
 {"scene":9}
 {"who":"creed","say":"It's a real shame about Ed, huh?"}
-{"who":"michael","say":"Yeah.  Must really have you thinkin'."}
+{"who":"michael","say":"Yeah. Must really have you thinkin'."}
 {"who":"creed","say":"About what?"}
-{"who":"michael","say":"The older you get, the bigger the chance is you're gonna die.  You knew that."}
+{"who":"michael","say":"The older you get, the bigger the chance is you're gonna die. You knew that."}
 {"who":"creed","say":"Ed was decapitated."}
 {"who":"michael","say":"What?"}
 {"who":"dwight","say":"Really?"}
-{"who":"creed","say":"He was drunk as a skunk, he was flying down Route 6.  He slides under an 18 wheeler.  Pop.  It snaps right off."}
+{"who":"creed","say":"He was drunk as a skunk, he was flying down Route 6. He slides under an 18 wheeler. Pop. It snaps right off."}
 {"who":"michael","say":"Oh my God."}
-{"who":"dwight","say":"That is the way to go.  Instant death.  Very smart."}
+{"who":"dwight","say":"That is the way to go. Instant death. Very smart."}
 {"who":"creed","say":"You know a human can go on living for several hours after being decapitated."}
 {"who":"dwight","say":"You're thinking of a chicken."}
 {"who":"creed","say":"What did I say?"}
 {"scene":10}
-{"who":"michael","say":"That is just not the way a Dunder Mifflin manager should go, I'm sorry.  Alone, out of the blue, and not even have his own head to comfort him."}
+{"who":"michael","mode":"talking-head","say":"That is just not the way a Dunder Mifflin manager should go, I'm sorry. Alone, out of the blue, and not even have his own head to comfort him."}
 {"scene":11}
 {"who":"michael","say":[{"act":"clears throat"}," So, I'm not exactly sure how to say this..."]}
 {"who":"dwight","say":"Ed was decapitated."}
 {"who":"michael","say":"What are you doing?"}
 {"who":"dwight","say":"You said you didn't know how to say it."}
-{"who":"michael","say":"I didn't... he was driving on the road and he went under a truck.  And that's when his head was separated from the rest of him.  And I will let you know more as soon as I find out."}
+{"who":"michael","say":"I didn't... he was driving on the road and he went under a truck. And that's when his head was separated from the rest of him. And I will let you know more as soon as I find out."}
 {"scene":12}
 {"who":"dwight","say":"Hey."}
 {"who":"angela","say":"Hi."}
 {"who":"dwight","say":"If my head ever comes off, I would like you to put it on ice."}
 {"who":"angela","say":"I do not wanna talk about this."}
 {"scene":13}
-{"who":"dwight","say":"When I die, I wanna be frozen. And if they have to freeze me in pieces, so be it.  I will wake up stronger than ever because I will have used that time to figure out exactly why I died and what moves I could have used to defend myself better now that I know what hold he had me in."}
+{"who":"dwight","mode":"talking-head","say":"When I die, I wanna be frozen. And if they have to freeze me in pieces, so be it. I will wake up stronger than ever because I will have used that time to figure out exactly why I died and what moves I could have used to defend myself better now that I know what hold he had me in."}
 {"scene":14}
 {"who":"michael","say":"I don't understand. We have a day honoring Martin Luther King, but he didn't even work here."}
-{"who":"jan","manner":"on speakerphone","say":"I understand how you feel, Michael.  I really do.  So, would it be helpful to give everyone the day off?"}
-{"who":"michael","say":"You really don't get it, do you?  You don't understand these people.  That is the last thing that they would want is a day off."}
+{"who":"jan","manner":"on speakerphone","say":"I understand how you feel, Michael. I really do. So, would it be helpful to give everyone the day off?"}
+{"who":"michael","say":"You really don't get it, do you? You don't understand these people. That is the last thing that they would want is a day off."}
 {"who":"jan","say":"Well, what would you suggest?"}
 {"who":"michael","say":[{"act":"thoughtfully"}," A statue."]}
 {"who":"jan","say":"Of Ed?"}
@@ -104,13 +104,13 @@
 {"who":"michael","say":"I think that is a great way to honor Ed."}
 {"who":"dwight","say":"And how big do you want this robot?"}
 {"who":"michael","say":"Life-size."}
-{"who":"dwight","say":"Mm, no.  Better make it two-thirds.  Easier to stop if it turns on us."}
+{"who":"dwight","say":"Mm, no. Better make it two-thirds. Easier to stop if it turns on us."}
 {"who":"jan","say":"What the hell are you two talking about?"}
 {"who":"michael","say":"Well, we are talking about how to properly honor a man who gave his life as regional manager of this company, Jan."}
-{"who":"jan","say":"You know what, Michael?  I've really tried with you today..."}
+{"who":"jan","say":"You know what, Michael? I've really tried with you today..."}
 {"who":"michael","say":"Mm hm."}
 {"who":"jan","say":"...and I have to get back to work."}
-{"who":"michael","say":"Oh do you?  You know who wished they could get back to work is Ed Truck."}
+{"who":"michael","say":"Oh do you? You know who wished they could get back to work is Ed Truck."}
 {"who":"jan","say":"So call me when you feel like having a real conversation."}
 {"who":"michael","say":"But Ed truck can't because he is--"}
 {"who":"jan","say":["Goodbye. ",{"act":"hangs up"}]}
@@ -119,85 +119,85 @@
 {"who":"michael","say":"That's perfect."}
 {"scene":15}
 {"who":"jim","say":"Okay, that is a \"no\" on the on the West Side Market."}
-{"who":"karen","say":"Okay, great.  I think that's enough.  Can I get back to work now?"}
-{"who":"jim","say":"Wow.  Never pegged you for a quitter."}
-{"who":"karen","say":"I am NOT a quitter.  I will do this all day if you want."}
+{"who":"karen","say":"Okay, great. I think that's enough. Can I get back to work now?"}
+{"who":"jim","say":"Wow. Never pegged you for a quitter."}
+{"who":"karen","say":"I am NOT a quitter. I will do this all day if you want."}
 {"who":"jim","say":"Really?"}
 {"who":"karen","say":"Yeah, all day."}
-{"who":"andy","say":"Hey.  What are we doing?   What's the game?  I want in."}
-{"who":"jim","say":"Oh, there's no game.  We're just trying to get these chips for Karen."}
+{"who":"andy","say":"Hey. What are we doing? What's the game? I want in."}
+{"who":"jim","say":"Oh, there's no game. We're just trying to get these chips for Karen."}
 {"who":"andy","say":"Did you check the vending machine?"}
-{"who":"karen","say":"Oh, the vending machines!  How did we miss that?"}
-{"who":"jim","say":"I have no idea.  We went right for the copier."}
+{"who":"karen","say":"Oh, the vending machines! How did we miss that?"}
+{"who":"jim","say":"I have no idea. We went right for the copier."}
 {"who":"karen","say":"Mm."}
 {"who":"jim","say":"And then we checked the fax machine."}
 {"who":"karen","say":"Yeah, nothing there."}
 {"who":"andy","say":"Did you check your... butt?"}
 {"scene":16}
-{"who":"michael","say":"Oohh... can you imagine how much blood there was?  If it happened right here, it would reach all the way to reception.  Probably get on Pam."}
+{"who":"michael","say":"Oohh... can you imagine how much blood there was? If it happened right here, it would reach all the way to reception. Probably get on Pam."}
 {"who":"phyllis","say":"Okay that's enough."}
 {"who":"michael","say":"What?"}
 {"who":"stanley","say":"We do not wanna hear about this."}
-{"who":"michael","say":"Well, you know what?  I didn't wanna hear about it either, Stanley, but I did and now I can't stop picturing it.  He leaves work, he's on his way home... wham!  His cappa is detated from his head!"}
+{"who":"michael","say":"Well, you know what? I didn't wanna hear about it either, Stanley, but I did and now I can't stop picturing it. He leaves work, he's on his way home... wham! His cappa is detated from his head!"}
 {"who":"stanley","say":"You have just spit on my face."}
-{"who":"michael","say":"Well, you know what?  There's something wrong with you.  There is something wrong with everybody in here.  Because we have lost a member of our family and you don't wanna talk about it, you don't wanna think about it, you just wanna get back to work!"}
+{"who":"michael","say":"Well, you know what? There's something wrong with you. There is something wrong with everybody in here. Because we have lost a member of our family and you don't wanna talk about it, you don't wanna think about it, you just wanna get back to work!"}
 {"scene":17}
-{"who":"michael","say":["There are five stages to grief, which are ",{"act":"glancing at computer screen"}," denial, anger, bargaining, depression, and acceptance.  And right now, out there, they're all denying the fact that they're sad.  And that's   hard.  And it's making them all angry.  And it is my job to try to get them all the way through to acceptance.  And if not acceptance, then just depression.  If I can get them depressed, then I'll have done my job."]}
+{"who":"michael","mode":"talking-head","say":["There are five stages to grief, which are ",{"act":"glancing at computer screen"}," denial, anger, bargaining, depression, and acceptance. And right now, out there, they're all denying the fact that they're sad. And that's hard. And it's making them all angry. And it is my job to try to get them all the way through to acceptance. And if not acceptance, then just depression. If I can get them depressed, then I'll have done my job."]}
 {"scene":18}
-{"who":"michael","say":"I am going to throw you this ball.  When you catch the ball, I want you to say the name of a person very important to you, somebody really special who died, and then I want you to say how they died, and you may cry if you like, that is encouraged.  Let me just start.  Let me show you how this works.   I catch the ball.  I lost Ed Truck.  And... it feels like somebody took my heart and dropped it into a bucket of boiling tears... and at the same time, somebody else is hitting my soul in the crotch with a frozen sledgehammer... and then a third guy walks in and starts punching me in the grief bone... and I'm crying, and nobody can hear me, because I am terribly, terribly... terribly alone."}
-{"who":"roy","say":"Excuse me, I'm sorry to interrupt, uh, I need to see Pam.  There seems to be, like, something wrong with the radiator in her car."}
-{"who":"michael","say":"Okay, fine.  Hurry back."}
-{"who":"roy","say":[{"act":"as they leave"}," There's nothing wrong with your car.  I just thought you might like a break from the \"grief counseling\" session."]}
-{"who":"pam","say":"Oh.  I would like a break."}
+{"who":"michael","say":"I am going to throw you this ball. When you catch the ball, I want you to say the name of a person very important to you, somebody really special who died, and then I want you to say how they died, and you may cry if you like, that is encouraged. Let me just start. Let me show you how this works. I catch the ball. I lost Ed Truck. And... it feels like somebody took my heart and dropped it into a bucket of boiling tears... and at the same time, somebody else is hitting my soul in the crotch with a frozen sledgehammer... and then a third guy walks in and starts punching me in the grief bone... and I'm crying, and nobody can hear me, because I am terribly, terribly... terribly alone."}
+{"who":"roy","say":"Excuse me, I'm sorry to interrupt, uh, I need to see Pam. There seems to be, like, something wrong with the radiator in her car."}
+{"who":"michael","say":"Okay, fine. Hurry back."}
+{"who":"roy","say":[{"act":"as they leave"}," There's nothing wrong with your car. I just thought you might like a break from the \"grief counseling\" session."]}
+{"who":"pam","say":"Oh. I would like a break."}
 {"scene":19}
 {"who":"roy","say":"How are you likin' the new car?"}
 {"who":"pam","say":"Great."}
-{"who":"roy","say":"Yeah?  Sure is small.  Got airbags?"}
-{"who":"pam","say":"I think so.  I don't know, I was mainly focused on the cup holders."}
-{"who":"roy","say":[{"act":"laughs"},"  Well, you're not still driving so fast, are you?   Yeah."]}
+{"who":"roy","say":"Yeah? Sure is small. Got airbags?"}
+{"who":"pam","say":"I think so. I don't know, I was mainly focused on the cup holders."}
+{"who":"roy","say":[{"act":"laughs"}," Well, you're not still driving so fast, are you? Yeah."]}
 {"scene":20}
-{"who":"jim","manner":"on phone","say":["Hi, yeah.  This is Mike from the West Side Market.  Well, we get a shipment of Herr's salt and vinegar chips, and we ordered that about three weeks ago and haven't ... . yeah.  You have 'em in the warehouse.  Great.  What is my store number... six.  Wait, no.  I'll call you back. ",{"act":"quickly hangs up"}," Shut up ",{"act":"to Karen"},"."]}
+{"who":"jim","manner":"on the phone","say":["Hi, yeah. This is Mike from the West Side Market. Well, we get a shipment of Herr's salt and vinegar chips, and we ordered that about three weeks ago and haven't ... . yeah. You have 'em in the warehouse. Great. What is my store number... six. Wait, no. I'll call you back. ",{"act":"quickly hangs up"}," Shut up ",{"act":"to Karen"},"."]}
 {"who":"karen","manner":"laughing","say":"Six?"}
 {"scene":21}
-{"who":"michael","say":[{"act":"as Pam returns to conference room"}," Okay, we can start.  Um..."]}
+{"who":"michael","say":[{"act":"as Pam returns to conference room"}," Okay, we can start. Um..."]}
 {"who":"pam","say":"You waited for me?"}
-{"who":"michael","say":"Yeah.  Pam, you're a member of this family.  So we will wait for our family members. Phyllis, you wanna give it a shot?"}
-{"who":"dwight","say":[{"act":"grabbing ball"}," I got it.  When my mother was pregnant with me, they did an ultrasound and found she was having twins.  When they did another ultrasound a few weeks later, they discovered, that I had resorbed the other fetus.  Do I regret this?  No.  I believe his tissue has made me stronger.  I now have the strength of a grown man and a little baby."]}
+{"who":"michael","say":"Yeah. Pam, you're a member of this family. So we will wait for our family members. Phyllis, you wanna give it a shot?"}
+{"who":"dwight","say":[{"act":"grabbing ball"}," I got it. When my mother was pregnant with me, they did an ultrasound and found she was having twins. When they did another ultrasound a few weeks later, they discovered, that I had resorbed the other fetus. Do I regret this? No. I believe his tissue has made me stronger. I now have the strength of a grown man and a little baby."]}
 {"who":"michael","say":"Okay, why don't you throw the ball to somebody else."}
 {"who":"stanley","say":[{"act":"throwing ball back"}," Nope."]}
-{"who":"michael","say":[{"act":"returning ball to Stanley"}," Oh, yes Stanley.  Come on.  Your turn, you have to go."]}
+{"who":"michael","say":[{"act":"returning ball to Stanley"}," Oh, yes Stanley. Come on. Your turn, you have to go."]}
 {"who":"stanley","say":["I will NOT. ",{"act":"throws ball back"}]}
 {"who":"michael","say":"Okay... I'm going to toss the ball to Pam."}
-{"who":"pam","say":"Let's see.  I had an aunt that I was really close to.  She was this amazing female boxer.  Um, anyway, she was injured in a fight, and she was paralyzed.  So, you can imagine how upset I was when I found out that she asked her manager to remove her breathing tube so she could die."}
-{"who":"michael","say":"Wow.  If you wanna cry, that's okay."}
-{"who":"ryan","say":[{"act":"catching ball"},"  Thanks.  Um, a few years ago, my family was on a safari in Africa and, um, my cousin, Mufasa was um, he was trampled to death by a pack of wildebeests and, um, we all... took it really hard.  All of us kind of in the audience of what happened."]}
+{"who":"pam","say":"Let's see. I had an aunt that I was really close to. She was this amazing female boxer. Um, anyway, she was injured in a fight, and she was paralyzed. So, you can imagine how upset I was when I found out that she asked her manager to remove her breathing tube so she could die."}
+{"who":"michael","say":"Wow. If you wanna cry, that's okay."}
+{"who":"ryan","say":[{"act":"catching ball"}," Thanks. Um, a few years ago, my family was on a safari in Africa and, um, my cousin, Mufasa was um, he was trampled to death by a pack of wildebeests and, um, we all... took it really hard. All of us kind of in the audience of what happened."]}
 {"who":"michael","say":"Do you want to talk about it anymore?"}
 {"who":"ryan","say":"Oh, it would probably take me like an hour and a half to tell that whole story."}
-{"who":"kevin","say":["Me, me, me, me, me me. ",{"act":"catches ball"},"  Yes.  Okay, um.  I was trying to throw this party once.  And everyone was over for the weekend.  And then my uncle Bernie died, and so me and my best friend, we had  to pretend like he was alive, so..."]}
-{"who":"michael","say":["Wait a second.  That's Weekend at Bernie's. ",{"act":"upset"}," Do you think that this is a game?"]}
+{"who":"kevin","say":["Me, me, me, me, me me. ",{"act":"catches ball"}," Yes. Okay, um. I was trying to throw this party once. And everyone was over for the weekend. And then my uncle Bernie died, and so me and my best friend, we had to pretend like he was alive, so..."]}
+{"who":"michael","say":["Wait a second. That's Weekend at Bernie's. ",{"act":"upset"}," Do you think that this is a game?"]}
 {"who":"phyllis","say":"Well, there is a ball."}
 {"who":"michael","say":"All right, we're starting over."}
 {"who":"stanley","say":"No, I'm done."}
-{"who":"michael","say":"You are not leaving.  No!  We are not done."}
+{"who":"michael","say":"You are not leaving. No! We are not done."}
 {"who":"angela","say":"We really have a lot of work to do right now."}
-{"who":"michael","say":["Yeah.  Well, you know what?  The guy who had my job has died.  And nobody cares!  And he sat at my desk. ",{"act":"breaking down"}]}
-{"who":"toby","say":"Michael, look.  I know this is hard for you, but death's just a part of life.  I mean, just this morning I saw a little bird fly into the glass doors downstairs and die.  And I had to keep going."}
+{"who":"michael","say":["Yeah. Well, you know what? The guy who had my job has died. And nobody cares! And he sat at my desk. ",{"act":"breaking down"}]}
+{"who":"toby","say":"Michael, look. I know this is hard for you, but death's just a part of life. I mean, just this morning I saw a little bird fly into the glass doors downstairs and die. And I had to keep going."}
 {"who":"michael","say":"How do you know?"}
 {"who":"toby","say":"What?"}
-{"who":"michael","say":"That that bird was dead?  Did you check its breathing?"}
+{"who":"michael","say":"That that bird was dead? Did you check its breathing?"}
 {"who":"toby","say":"It was obvious..."}
-{"who":"michael","say":["Was its heart beating, Toby?  Did you check it?  No, of course you didn't.  You're not a veterinarian.  You don't know ANYTHING! ",{"act":"runs out of conference room crying"}]}
-{"who":"dwight","say":["Michael! ",{"act":"following Michael downstairs"}," Michael.   Michael ..."]}
+{"who":"michael","say":["Was its heart beating, Toby? Did you check it? No, of course you didn't. You're not a veterinarian. You don't know ANYTHING! ",{"act":"runs out of conference room crying"}]}
+{"who":"dwight","say":["Michael! ",{"act":"following Michael downstairs"}," Michael. Michael ..."]}
 {"who":"michael","say":[{"act":"seeing bird"}," Oh, God!"]}
 {"who":"dwight","say":[{"act":"in disgust"}," Oh..."]}
-{"who":"michael","say":"Oh my God!  Oh my God, come on ..."}
+{"who":"michael","say":"Oh my God! Oh my God, come on ..."}
 {"who":"dwight","say":"Poor little fella."}
 {"who":"michael","say":"Oh shhhh-oot!"}
 {"who":"dwight","say":"He is a goner."}
 {"who":"michael","say":"No, he's not."}
 {"who":"dwight","say":"Yeah."}
 {"who":"michael","say":["No, he's not. ",{"act":"cradling bird next to face"}]}
-{"who":"dwight","say":"Michael, get him away from your head!  He is covered in germs and bacteria!"}
+{"who":"dwight","say":"Michael, get him away from your head! He is covered in germs and bacteria!"}
 {"who":"michael","say":"Well, you can't get diseases from a bird!"}
 {"scene":22}
 {"who":"angela","say":"A dead bird should not be in the kitchen!"}
@@ -205,30 +205,30 @@
 {"who":"kelly","say":"Ugh, no that thing is dead."}
 {"who":"dwight","say":"You want me to flush him?"}
 {"scene":23}
-{"who":"michael","say":"Attention everybody.  This will only take a second of your time.  Today at 4 p.m. we will be meeting in the parking lot to have a funeral service for this bird."}
+{"who":"michael","say":"Attention everybody. This will only take a second of your time. Today at 4 p.m. we will be meeting in the parking lot to have a funeral service for this bird."}
 {"who":"meredith","say":"I have a lot of work to do."}
-{"who":"michael","say":"Well, I'm sorry to inconvenience you, Meredith.  But that is what you do when things die.  You honor them.  Toby killed this bird.  And now we are going to honor it."}
+{"who":"michael","say":"Well, I'm sorry to inconvenience you, Meredith. But that is what you do when things die. You honor them. Toby killed this bird. And now we are going to honor it."}
 {"who":"angela","say":"But..."}
-{"who":"michael","say":["No, no, no!  That's enough!  You know what?  This bird is dead.  He died alone.  The least you can do is be there for him now. ",{"act":"to Dwight"}," Find a box for him."]}
+{"who":"michael","say":["No, no, no! That's enough! You know what? This bird is dead. He died alone. The least you can do is be there for him now. ",{"act":"to Dwight"}," Find a box for him."]}
 {"scene":24}
 {"who":"karen","say":"I'm calling a supermarket in Montreal."}
 {"who":"jim","say":"Nice!"}
-{"who":"karen","manner":"on phone","say":"Bonjour.  Je cherche des tchips de la marque Herr's.  Non?  Ah... merci quand meme.  Au revoir."}
+{"who":"karen","manner":"on the phone","say":"Bonjour. Je cherche des tchips de la marque Herr's. Non? Ah... merci quand meme. Au revoir."}
 {"who":"jim","say":"Sounded good."}
 {"who":"karen","say":"Thanks."}
 {"scene":25}
 {"who":"kelly","say":[{"act":"crying"}]}
-{"who":"michael","say":["It's okay.  It's okay. ",{"act":"pats Kelly on shoulder"}," Shh... yes, I know, I know. It's been a tough day, but it's good to let it show."]}
+{"who":"michael","say":["It's okay. It's okay. ",{"act":"pats Kelly on shoulder"}," Shh... yes, I know, I know. It's been a tough day, but it's good to let it show."]}
 {"who":"kelly","say":["I mean, how many times to I have to confirm with Ryan ",{"act":"Michael walks away disgusted"}," for him to know that we have a date tonight?"]}
 {"scene":26}
 {"who":"dwight","say":[{"act":"trying to shove bird into a can"}," Argh... gah!"]}
 {"who":"michael","say":"What are... What are you doing?"}
-{"who":"dwight","say":"What?  No, this is about the right size."}
-{"who":"michael","say":"No, God, no it's not!  What is the matter with you?  Is that the beak!?"}
+{"who":"dwight","say":"What? No, this is about the right size."}
+{"who":"michael","say":"No, God, no it's not! What is the matter with you? Is that the beak!?"}
 {"scene":27}
-{"who":"dwight","say":["I'm sorry, I grew up on a farm.  We slaughtered a pig whenever we wanted bacon.  My grandfather was reburied in an old oil drum. ",{"act":"pause"}," It would have fit if he had given me another minute."]}
+{"who":"dwight","mode":"talking-head","say":["I'm sorry, I grew up on a farm. We slaughtered a pig whenever we wanted bacon. My grandfather was reburied in an old oil drum. ",{"act":"pause"}," It would have fit if he had given me another minute."]}
 {"scene":28}
-{"who":"dwight","say":"I need a box.  I need a box.  A small box... not too confining."}
+{"who":"dwight","say":"I need a box. I need a box. A small box... not too confining."}
 {"who":"pam","say":"Is it for the bird?"}
 {"who":"dwight","say":"Yeah."}
 {"who":"pam","say":["I have it covered. ",{"act":"hands Dwight a decorated box"}]}
@@ -240,34 +240,34 @@
 {"who":"pam","say":"Do you have it with you?"}
 {"who":"dwight","say":["Always. ",{"act":"runs off"}]}
 {"scene":29}
-{"who":"pam","say":"Did I wake up this morning thinking I'd be throwing together a bird funeral?  You never can tell what your day here is  gonna turn into."}
+{"who":"pam","mode":"talking-head","say":"Did I wake up this morning thinking I'd be throwing together a bird funeral? You never can tell what your day here is gonna turn into."}
 {"scene":30}
 {"who":"karen","say":[{"act":"spotting Herr's chips on her desk"}," Where'd you find them?"]}
 {"who":"jim","say":"Where'd I find what?"}
 {"scene":31}
-{"who":"jim","say":"I called the manufacturer, who referred me to distributor, who referred me to the vending machine company, who told me that they sell them in the machines in the building next door."}
+{"who":"jim","mode":"talking-head","say":"I called the manufacturer, who referred me to distributor, who referred me to the vending machine company, who told me that they sell them in the machines in the building next door."}
 {"scene":32}
 {"who":"michael","say":"Glad you could all make it."}
 {"who":"kelly","say":"You told us we had to."}
 {"who":"michael","say":"Dwight, do you have the box?"}
 {"who":"pam","say":"Actually, I have it."}
-{"who":"michael","say":["You made this?  Wow. ",{"act":"impressed"}," That's... that's very nice."]}
+{"who":"michael","say":["You made this? Wow. ",{"act":"impressed"}," That's... that's very nice."]}
 {"scene":33}
-{"who":"ryan","say":"When I was five my mom told me that my fish went to the hospital in the toilet and it never came back so we had a funeral for it.  And I remember thinking \"I'm a little too old for this.\"  And I was five."}
+{"who":"ryan","mode":"talking-head","say":"When I was five my mom told me that my fish went to the hospital in the toilet and it never came back so we had a funeral for it. And I remember thinking \"I'm a little too old for this.\" And I was five."}
 {"scene":34}
 {"who":"pam","say":"I'd also like to say a few words if that's okay."}
 {"who":"michael","say":"Yes."}
-{"who":"pam","say":"What do we know about this bird?  You might think, \"Not much.  It's just a bird.\"  But we do know some things.  We know it was a local bird.  Maybe it's that same bird that surprised Oscar that one morning with a special present from above."}
-{"who":"kevin","say":"Oh, I remember that.  That was SO funny."}
-{"who":"pam","say":"And we know how he died.  Flying into the glass doors.  But you know what?  I don't think he was being stupid.  I think he just really, really wanted to come inside our building to spread his cheer and lift our spirits with a song."}
+{"who":"pam","say":"What do we know about this bird? You might think, \"Not much. It's just a bird.\" But we do know some things. We know it was a local bird. Maybe it's that same bird that surprised Oscar that one morning with a special present from above."}
+{"who":"kevin","say":"Oh, I remember that. That was SO funny."}
+{"who":"pam","say":"And we know how he died. Flying into the glass doors. But you know what? I don't think he was being stupid. I think he just really, really wanted to come inside our building to spread his cheer and lift our spirits with a song."}
 {"who":"dwight","say":"He's not a songbird."}
 {"who":"michael","say":"Shhh."}
-{"who":"pam","say":"An impression, then.  Lastly, we can't help but notice that he was by himself when he died, but of course, we all know that doesn't mean he was alone.  Because I'm sure that there were lots of other birds out there who cared for him very much.  He will not be forgotten."}
+{"who":"pam","say":"An impression, then. Lastly, we can't help but notice that he was by himself when he died, but of course, we all know that doesn't mean he was alone. Because I'm sure that there were lots of other birds out there who cared for him very much. He will not be forgotten."}
 {"who":"angela","manner":"quickly","say":"Amen."}
 {"who":"dwight","say":[{"act":"begins playing recorder"}]}
-{"who":"pam","manner":"singing","say":"Just smile for me and let the day begin.  You are the sunshine that lights my heart within... on the wings of love ..."}
+{"who":"pam","manner":"singing","say":"Just smile for me and let the day begin. You are the sunshine that lights my heart within... on the wings of love ..."}
 {"scene":35}
-{"who":"michael","say":"Society teaches us that  having feelings and crying is bad and wrong. Well, that's baloney, because grief isn't wrong. There is such a thing as good grief. Just ask Charlie Brown."}
+{"who":"michael","mode":"talking-head","say":"Society teaches us that having feelings and crying is bad and wrong. Well, that's baloney, because grief isn't wrong. There is such a thing as good grief. Just ask Charlie Brown."}
 {"scene":36}
 {"who":"dwight","say":"Let's get back to work."}
 {"scene":37,"deleted":1}
@@ -275,7 +275,10 @@
 {"who":"jim","say":"Umm... sure."}
 {"who":"hannah","say":[{"act":"shows picture"}," Here he is."]}
 {"who":"jim","say":[{"act":"chuckles"}," He's so cute."]}
-{"who":"hannah","say":"And here's his first bath. Warning:"}
+{"who":"hannah","say":"And here's his first bath. Warning: contains nudity."}
+{"who":"jim","say":["That's okay. ",{"act":"Hannah shows pic of husband naked with baby"}," Oh, no, it's not. I'm sorry, is that your husband in the tub with him?"]}
+{"who":"hannah","say":["You think we should have left our baby in the tub alone? ",{"act":"Jim shakes head"}," Talk to me when you have kids."]}
+{"who":"jim","say":"Sounds good."}
 {"scene":38,"deleted":2}
 {"who":"jan","manner":"on the phone","say":"Ed Truck died over the weekend."}
 {"who":"michael","say":"Oh, wow. He..."}
@@ -288,11 +291,11 @@
 {"who":"jan","say":"Good."}
 {"who":"michael","say":["...'Cause I'm the first to to find out. Nobody else knows and it is my responsibility to tell them. Well, good. How are you holding up? Want me to come over? ",{"act":"Jan hangs up"}]}
 {"scene":39,"deleted":2}
-{"who":"michael","say":"Ed Truck died. And it blows. They say that with grief, time makes it worse, which is bad for me because I found out before anybody so I've had more time to be sad."}
+{"who":"michael","mode":"talking-head","say":"Ed Truck died. And it blows. They say that with grief, time makes it worse, which is bad for me because I found out before anybody so I've had more time to be sad."}
 {"scene":40,"deleted":3}
 {"who":"dwight","say":"Attention, everyone. As you know, Ed Truck is dead. If you have any contact information on Rolodex files or in Microsoft Outlook, remove it now. Also, if you have any photographs, Pam will make her shredder available during lunch. That is all."}
 {"scene":41,"deleted":3}
-{"who":"dwight","say":"Remembering the dead doesn't help anybody. The way to best honor them is to figure out what killed them and prevent that thing from killing anyone ever again. In this case, some sort of steel exoskeleton to protect the neck, or else a device that allows the head to live separately from the body. I'm working on both."}
+{"who":"dwight","mode":"talking-head","say":"Remembering the dead doesn't help anybody. The way to best honor them is to figure out what killed them and prevent that thing from killing anyone ever again. In this case, some sort of steel exoskeleton to protect the neck, or else a device that allows the head to live separately from the body. I'm working on both."}
 {"scene":42,"deleted":4}
 {"who":"michael","say":"I would like you all to clear your schedules this afternoon, because I am telling corporate to send in a grief counselor. We need to find out what is blocking you. And that way, we'll be able to honor Ed the way he deserves to be honored. May he rest in peace."}
 {"who":"kevin","say":["...ces. ",{"act":"chuckles"}]}
@@ -320,7 +323,7 @@
 {"who":"kevin","say":"Not really."}
 {"who":"michael","say":"You're ruining it, already. They should not be given the choice."}
 {"scene":45,"deleted":6}
-{"who":"ryan","say":"I did not know Ed Truck. So I will probably spend the day zoning out and planning my weekend. I think Ed would have wanted it that way."}
+{"who":"ryan","mode":"talking-head","say":"I did not know Ed Truck. So I will probably spend the day zoning out and planning my weekend. I think Ed would have wanted it that way."}
 {"scene":46,"deleted":7}
 {"who":"toby","say":"Is anyone having any trouble eating?"}
 {"who":"kevin","say":"No."}
@@ -331,16 +334,16 @@
 {"who":"toby","say":"Michael, I'm sorry..."}
 {"who":"michael","say":"No. No. Shh. Enough. It is going to take me hours to undo all the damage that your have done here. Dwight, Ryan, I want you to take the table out. We're gonna go on a five minute break, and when you come back, we're going to start with a clean slate, and, in the interim, I would like you to forget everything that Toby has said, okay?"}
 {"scene":47,"deleted":7}
-{"who":"michael","say":"I don't think I'm overstating it when I say that Toby is a plague on this company. And he is worthless. You give people a chance to shine and they blow it, just like you knew they would. Grief counseling is not about, \"Are you hungry? Would you like a sandwich?\" These people are so far gone, you have to stick a food tube down their throats."}
+{"who":"michael","mode":"talking-head","say":"I don't think I'm overstating it when I say that Toby is a plague on this company. And he is worthless. You give people a chance to shine and they blow it, just like you knew they would. Grief counseling is not about, \"Are you hungry? Would you like a sandwich?\" These people are so far gone, you have to stick a food tube down their throats."}
 {"scene":48,"deleted":8}
 {"who":"michael","say":"Okay, part of the problem was that Toby talked at you. Now, I am going to talk with you. First off, I want you to be comfortable, because you really can't grieve if you're all tight and buttoned up. So, guys, loosen your ties, just take your jackets off if you want. Ladies, let your hair down. You know what? Even take your shoes off. I wanna get personal and I want you all to really open up. And I want you to know that anything and everything can be said."}
 {"who":"angela","say":"Okay. I don't think Kevin should take his shoes off."}
 {"scene":49,"deleted":8}
-{"who":"kevin","say":"My feet do not smell. Angela knows that hyperhidrosis is a medically diagnosed condition."}
+{"who":"kevin","mode":"talking-head","say":"My feet do not smell. Angela knows that hyperhidrosis is a medically diagnosed condition."}
 {"scene":50,"deleted":8}
 {"who":"michael","say":"I found an exercise in Toby's binder that he managed to miss, that involves screening the part of you that says, \"I don't wanna do that. I don't wanna talk about that. That is too private.\" Here's how it works. I'm going to throw you this ball."}
 {"scene":51,"deleted":8}
-{"who":"toby","say":"Yeah, the ball-throwing exercise is in the binder. It's in the section marked, \"Fun Ways To Make Brainstorming Sessions Explode With Excitement and Creativity.\""}
+{"who":"toby","mode":"talking-head","say":"Yeah, the ball-throwing exercise is in the binder. It's in the section marked, \"Fun Ways To Make Brainstorming Sessions Explode With Excitement and Creativity.\""}
 {"scene":52,"deleted":9}
 {"who":"roy","say":"Hey, my cousin Billy, they just had the twins."}
 {"who":"pam","say":"Really?"}
@@ -356,7 +359,7 @@
 {"scene":53,"deleted":9}
 {"who":"michael","say":[{"act":"in his office playing with a Dunder Mifflin Truck when it drops and the \"head\" of the Truck comes off"}]}
 {"scene":54,"deleted":10}
-{"who":"pam","say":"Michael once told me that Home Alone is the saddest movie ever. When I asked him why, he said, \"Because the whole family forgets the kid at home. There is nothing funny about that.\""}
+{"who":"pam","mode":"talking-head","say":"Michael once told me that Home Alone is the saddest movie ever. When I asked him why, he said, \"Because the whole family forgets the kid at home. There is nothing funny about that.\""}
 {"scene":55,"deleted":11}
 {"who":"michael","say":["That's... Hold it, hold it, hold it. Start, like, right in there. ",{"act":"Dwight digs hole in ground"}," Just dig."]}
 {"who":"dwight","say":"Ow! God!"}

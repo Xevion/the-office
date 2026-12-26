@@ -1,11 +1,11 @@
 {"scene":1}
-{"who":"jim","say":"I'm taking some time off from work--well, my other work--because we needed it."}
-{"who":"pam","say":"It's great."}
-{"who":"jim","say":"It's great."}
-{"who":"pam","say":"The phone has been ringing off the hook. The guys in Philly are kind of going nuts."}
-{"who":"jim","say":"But that doesn't matter. This does. It's the only thing that matters. We've had some really nice days together."}
-{"who":"pam","say":"Nice morning, too."}
-{"who":"jim","say":"Beesly! Oh, my god."}
+{"who":"jim","mode":"talking-head","say":"I'm taking some time off from work--well, my other work--because we needed it."}
+{"who":"pam","mode":"talking-head","say":"It's great."}
+{"who":"jim","mode":"talking-head","say":"It's great."}
+{"who":"pam","mode":"talking-head","say":"The phone has been ringing off the hook. The guys in Philly are kind of going nuts."}
+{"who":"jim","mode":"talking-head","say":"But that doesn't matter. This does. It's the only thing that matters. We've had some really nice days together."}
+{"who":"pam","mode":"talking-head","say":"Nice morning, too."}
+{"who":"jim","mode":"talking-head","say":"Beesly! Oh, my god."}
 {"scene":2}
 {"who":"andy","say":"Hey. Which tie makes me look like a guy who likes sofas? My agent's putting me up for a furniture commercial."}
 {"who":"jim","say":"Ah, definitely blue."}
@@ -31,7 +31,7 @@
 {"who":"jim","say":"Smasher!"}
 {"who":"dwight","say":"Smasher? No, where'd you get that? Fireball. This morning after hours of combat with some of the city's best teenagers I earned my black belt in Goju Ryu martial arts."}
 {"scene":5}
-{"who":"dwight","say":"I had to find a new dojo after sensei Ira and I parted ways. My new sensei, sensei Billy, thought I had more than enough training to take the test. Turns out, sensei Ira was a bit of a shyster. Sensei Billy says most students don't spend $150,000 over 20 years to get their black belt."}
+{"who":"dwight","mode":"talking-head","say":"I had to find a new dojo after sensei Ira and I parted ways. My new sensei, sensei Billy, thought I had more than enough training to take the test. Turns out, sensei Ira was a bit of a shyster. Sensei Billy says most students don't spend $150,000 over 20 years to get their black belt."}
 {"scene":6}
 {"who":"dwight","say":"I would like to invite you all to my black belt ceremony, right here in the office at lunch, lunch not provided."}
 {"who":"jim","say":"Fireball!"}
@@ -41,14 +41,14 @@
 {"who":"david-wallace","say":"Hey, Erin. Is Andy in?"}
 {"who":"erin","say":"Oh, is Andy in? Sorry, I thought you said \"is Indian\" and was like, \"Is Indian what?\" Is Indian food good? Is Indian jewelry pretty? Is Indian hair an expensive kind of wig? Yes, to all three, by the way."}
 {"scene":8}
-{"who":"erin","say":"Lately, I've been having a lot of trouble keeping track of Andy's calendar. His student film audition schedule is crazy hectic."}
+{"who":"erin","mode":"talking-head","say":"Lately, I've been having a lot of trouble keeping track of Andy's calendar. His student film audition schedule is crazy hectic."}
 {"scene":9}
 {"who":"erin","say":"Yes, there's Andy! Andy is in. I'm a good receptionist, I know he's in."}
 {"who":"andy","say":"David Walrus, in his native habitat."}
 {"who":"david-wallace","say":"Hey, Andy. Can we go in your office and talk?"}
 {"who":"andy","say":"Yeah."}
 {"scene":10}
-{"who":"david-wallace","say":"This isn't going to be an easy conversation. I told Andy that he was on very thin ice when he snuck away from three months to the Caribbean. Then last week he used company money to buy a top-of-the-line photo printer. In his words, \"The kind that's good for head shots.\" And yesterday, he asked me to pay for cheek implants. Claimed it's gonna boost office morale. Now, he's a good guy. But honestly, at some point, the ice gets too thin and you fall through. And that is when you get fired."}
+{"who":"david-wallace","mode":"talking-head","say":"This isn't going to be an easy conversation. I told Andy that he was on very thin ice when he snuck away from three months to the Caribbean. Then last week he used company money to buy a top-of-the-line photo printer. In his words, \"The kind that's good for head shots.\" And yesterday, he asked me to pay for cheek implants. Claimed it's gonna boost office morale. Now, he's a good guy. But honestly, at some point, the ice gets too thin and you fall through. And that is when you get fired."}
 {"scene":11}
 {"who":"david-wallace","say":"Andy--"}
 {"who":"andy","say":"I'm gonna stop you right there. David, this documentary is going to air in two weeks. I feel like it's a once-in-a-lifetime opportunity to pursue my dream."}
@@ -66,9 +66,9 @@
 {"who":"andy","say":"Thank you. Not gonna need it."}
 {"who":"david-wallace","say":"Okay."}
 {"scene":12}
-{"who":"david-wallace","say":"Well that kind of worked out."}
+{"who":"david-wallace","mode":"talking-head","say":"Well that kind of worked out."}
 {"scene":13}
-{"who":"creed","say":"I think just anybody could be a star. My postman, the night janitor here, but Andy? No, definitely not. Charisma black hole."}
+{"who":"creed","mode":"talking-head","say":"I think just anybody could be a star. My postman, the night janitor here, but Andy? No, definitely not. Charisma black hole."}
 {"scene":14}
 {"who":"jim","say":"Oh, Clark. I'm actually here today. Surprise! So I was wondering if I could maybe have my desk back."}
 {"who":"clark","say":"Right. Yeah. But, you know, I've actually been working pretty hard here on a daily basis. So, I kind of feel like I've earned this. I mean, you know?"}
@@ -88,7 +88,7 @@
 {"who":"pam","say":"Oh, Andy."}
 {"who":"andy","say":"Yeah, so, I'll see you on the red carpet. See, that's how it works."}
 {"scene":15}
-{"who":"phyllis","say":"Andy sings beautifully. And he's really good at dancing. He's a good speaker. But there's just something there you don't want to look at."}
+{"who":"phyllis","mode":"talking-head","say":"Andy sings beautifully. And he's really good at dancing. He's a good speaker. But there's just something there you don't want to look at."}
 {"scene":16}
 {"who":"jim","say":"Hey, how am I doing as your desk mate, by the way? You probably miss Clark."}
 {"who":"pete","say":"Yeah, a little bit."}
@@ -103,13 +103,13 @@
 {"who":"darryl","say":"Show business is cold. Let's say you get a job, which you probably won't. They're not gonna cut you any slack. You're meant for a job with lots and lots of slack."}
 {"who":"andy","say":"All right. I get it."}
 {"scene":18}
-{"who":"andy","say":"The male is a funny species. We don't just tell each other how we feel, that's chick stuff. So instead of saying, \"Hey, Andy, I love you, man. I don't want you to leave.\" You say something like, \"Hey, Andy, you're making the worst mistake of your life. You're not talented.\" Well... right back at you, Darryl."}
+{"who":"andy","mode":"talking-head","say":"The male is a funny species. We don't just tell each other how we feel, that's chick stuff. So instead of saying, \"Hey, Andy, I love you, man. I don't want you to leave.\" You say something like, \"Hey, Andy, you're making the worst mistake of your life. You're not talented.\" Well... right back at you, Darryl."}
 {"scene":19}
 {"who":"andy","say":[{"act":"hugs Darryl"}," I'm gonna miss you too. Mmm!"]}
 {"scene":20}
-{"who":"stanley","say":"Andy's from the generation that thinks they should all be famous. What happened to the generation that knew you shut up, did your work, and died quietly from a heart attack?"}
+{"who":"stanley","mode":"talking-head","say":"Andy's from the generation that thinks they should all be famous. What happened to the generation that knew you shut up, did your work, and died quietly from a heart attack?"}
 {"scene":21}
-{"who":"kevin","say":"Could Andy make it as an entertainer? I don't know. You know who's really funny? This bird, in the park, that can't fly right. I'd pay to see him. But I don't have to cause the park is free!"}
+{"who":"kevin","mode":"talking-head","say":"Could Andy make it as an entertainer? I don't know. You know who's really funny? This bird, in the park, that can't fly right. I'd pay to see him. But I don't have to cause the park is free!"}
 {"scene":22}
 {"who":"sensei-billy","say":"I will now perform the ceremonial changing of the belts."}
 {"who":"dwight","say":"He will now perform the ceremonial changing of the belts!"}
@@ -120,7 +120,7 @@
 {"who":"sensei-billy","say":["Hold it--Take a step back. Take a step back. ",{"act":"they bow, then Dwight thrusts again"}," Okay, okay. I can't--I can't do this if you're gonna be thrusting like that, okay? I think we're gonna have to cut this off."]}
 {"who":"dwight","say":"He will now perform the ceremonial cutting-off-of-the-belt."}
 {"scene":23}
-{"who":"angela","say":"Dwight has been practicing karate for years. When we were dating, I would help him with his strength training. He would strap me to his chest in a baby Bjorn made for fat children and do lunges across the farm. It felt like I was flying."}
+{"who":"angela","mode":"talking-head","say":"Dwight has been practicing karate for years. When we were dating, I would help him with his strength training. He would strap me to his chest in a baby Bjorn made for fat children and do lunges across the farm. It felt like I was flying."}
 {"scene":24}
 {"who":"dwight","say":["There it is. ",{"act":"everyone applauds"}]}
 {"who":"sensei-billy","say":"Congratulations."}
@@ -167,7 +167,7 @@
 {"who":"kevin","say":"Well, Andy, your plan sucks, okay? Nobody is going to hire you ever. You're too character-y to be a lead and you're not fat enough to be a great character actor."}
 {"who":"andy","say":"What?"}
 {"scene":29}
-{"who":"oscar","say":"No, I don't think that he can make it as an actor. But, he also can't make it as an employee in an office, so why not go nuts with it?"}
+{"who":"oscar","mode":"talking-head","say":"No, I don't think that he can make it as an actor. But, he also can't make it as an employee in an office, so why not go nuts with it?"}
 {"scene":30}
 {"who":"jim","say":"Hey, are you still in charge of office supplies?"}
 {"who":"pam","say":"Yes. Yeah."}
@@ -202,10 +202,10 @@
 {"who":"dwight","say":"Oh, I doubt you'll make it. Very few do who've tried to be a star. But, listen, you've saved up enough money to take a couple of years off to pursue your dream and have some fun, right?"}
 {"who":"andy","say":"No, I just applied for more overdraft protection."}
 {"who":"dwight","say":"Andy, I have nothing to gain from getting you to stay, and everything to gain from you leaving. But please, I have known you for years, I have seen you perform. Dear god, don't quit your day job."}
-{"who":"andy","manner":"cockney accent","say":["Nothing is impossible to him who will try. ",{"act":"normal"}," Alexander the Great, if he were cockney."]}
+{"who":"andy","manner":"in a cockney accent","say":["Nothing is impossible to him who will try. ",{"act":"normal"}," Alexander the Great, if he were cockney."]}
 {"who":"dwight","say":"You're bad."}
 {"scene":32}
-{"who":"andy","say":"I'm gonna make it. Every person that has been on Conan has a crazy story about how they made it. Every person."}
+{"who":"andy","mode":"talking-head","say":"I'm gonna make it. Every person that has been on Conan has a crazy story about how they made it. Every person."}
 {"scene":33}
 {"who":"andy","say":"Erin. Honest Erin, cannot tell a lie. We lay together. That's something you can't take back."}
 {"who":"erin","say":"So true. Is there a question, or are--what?"}
@@ -284,7 +284,7 @@
 {"who":"dwight","say":"Just wait and send it to voicemail."}
 {"who":"david-wallace","say":"Yeah."}
 {"who":"dwight","say":"Come on. Come on."}
-{"who":"david-wallace","manner":"on phone","say":"Then we'll get him a new set of drums."}
+{"who":"david-wallace","manner":"on the phone","say":"Then we'll get him a new set of drums."}
 {"who":"dwight","say":[{"act":"climbs up on desk"}," Dwight Schrute is manager! ",{"act":"everyone cheers and applauds"}]}
 {"who":"andy","say":"Brava, brava."}
 {"who":"creed","say":[{"act":"from atop his desk"}," Creed Bratton is the new manager! ",{"act":"nobody responds"}]}
@@ -309,7 +309,7 @@
 {"who":"jim","say":"I'll tell you what I could accept is assistant to the regional manager. That is a real job and one I'd be proud to take."}
 {"who":"dwight","say":"Shake on it? Done. Way to negotiate, idiot."}
 {"scene":39}
-{"who":"jim","say":"Don't get me wrong, I am definitely here for Pam. But this is an awesome added bonus."}
+{"who":"jim","mode":"talking-head","say":"Don't get me wrong, I am definitely here for Pam. But this is an awesome added bonus."}
 {"scene":40}
 {"who":"dwight","say":"So, all the numbers adding up?"}
 {"who":"oscar","say":"Hey, I didn't get a chance to say it, but... congratulations, Dwight."}
@@ -319,7 +319,7 @@
 {"who":"angela","say":"This is a big day for you."}
 {"who":"dwight","say":"Yes, it is. Carry on."}
 {"scene":41}
-{"who":"andy","say":"How did I just abandon my dreams so quickly? It's cause I had a fallback. That's the problem. When you have fallbacks, it's just easy to give up. When Cortez landed in Mexico, only way he got his men to defeat the Aztecs was by burning all of his own boats. So they could never return home. Huge dick move but very effective. I need to be that same kind of dick to myself."}
+{"who":"andy","mode":"talking-head","say":"How did I just abandon my dreams so quickly? It's cause I had a fallback. That's the problem. When you have fallbacks, it's just easy to give up. When Cortez landed in Mexico, only way he got his men to defeat the Aztecs was by burning all of his own boats. So they could never return home. Huge dick move but very effective. I need to be that same kind of dick to myself."}
 {"scene":42}
 {"who":"andy","say":"Everyone! Changed my mind again."}
 {"who":"phyllis","say":"What's it now, dream or no dream?"}
@@ -353,7 +353,7 @@
 {"who":"andy","say":"Just stop forgiving me, David, please? This is my last chance to honor what is best inside myself. What if I took a dump on your new car?"}
 {"who":"david-wallace","say":"Oh my god."}
 {"scene":46}
-{"who":"andy","say":["Eleanor Roosevelt once said 'the future belongs to those who believe in the beauty of their dreams.' ",{"act":"clip of him flipping off David Wallace"}," I think she's right. ",{"act":"clip of David Wallace yelling at Andy to get out"}," I feel calm now. ",{"act":"clip of Andy taking a dump on a car"}," I feel, like, for the first time in a long time, I'm doing the right thing."]}
+{"who":"andy","mode":"talking-head","say":["Eleanor Roosevelt once said 'the future belongs to those who believe in the beauty of their dreams.' ",{"act":"clip of him flipping off David Wallace"}," I think she's right. ",{"act":"clip of David Wallace yelling at Andy to get out"}," I feel calm now. ",{"act":"clip of Andy taking a dump on a car"}," I feel, like, for the first time in a long time, I'm doing the right thing."]}
 {"scene":47}
 {"who":"angela","say":"Andy."}
 {"who":"andy","say":"Yeah."}
@@ -405,7 +405,7 @@
 {"who":"angela","say":"Are you allowed to have pets?"}
 {"who":"oscar","say":"Oh, Angela."}
 {"scene":51}
-{"who":"dwight","say":"Yesterday I was just your average, ordinary paper salesman with a farm and a bunch of pipe dreams about beet fuel. Today, I leave here a regional manager with a black belt. It really is amazing how your life can change in one day."}
+{"who":"dwight","mode":"talking-head","say":"Yesterday I was just your average, ordinary paper salesman with a farm and a bunch of pipe dreams about beet fuel. Today, I leave here a regional manager with a black belt. It really is amazing how your life can change in one day."}
 {"scene":52}
 {"who":"darryl","say":"You talk to Wade and Colin?"}
 {"who":"jim","say":"No, I just saw I missed their call. Why? What's up?"}

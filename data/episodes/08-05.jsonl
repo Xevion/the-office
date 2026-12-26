@@ -4,7 +4,7 @@
 {"who":"andy","say":[{"act":"claps"}," Chef from South Park, it's genius!"]}
 {"who":"stanley","say":"Just some chef."}
 {"scene":3}
-{"who":"andy","say":"I've decided to pre-screen all the Halloween costumes this year. I have three simple rules - don't be offensive, don't be cliche, and don't take the first two rules too seriously."}
+{"who":"andy","mode":"talking-head","say":"I've decided to pre-screen all the Halloween costumes this year. I have three simple rules - don't be offensive, don't be cliche, and don't take the first two rules too seriously."}
 {"scene":4}
 {"who":"kevin","say":"The gorilla from Rise of the Planet of the Apes? Huh? The one who sacrifices his life."}
 {"who":"andy","say":"Whoa! Aw, spoiler alert."}
@@ -22,13 +22,13 @@
 {"who":"andy","say":"I thought you were at your sister's funeral."}
 {"who":"meredith","say":"What I said was, \"My sister's funeral is this weekend.\" Didn't say I'd be there."}
 {"scene":7}
-{"who":"meredith","say":"Why is it such a shock that I follow the royal story? Warms my heart, thinking about them two kids, doing it."}
+{"who":"meredith","mode":"talking-head","say":"Why is it such a shock that I follow the royal story? Warms my heart, thinking about them two kids, doing it."}
 {"scene":8}
 {"who":"andy","say":"Um, can I, maybe, squeeze through?"}
 {"who":"erin","say":"Here you go."}
 {"who":"andy","say":"There you go. Thank you."}
 {"scene":9}
-{"who":"erin","say":"When they talk about all the nice things about dating a coworker, they don't mention one of the best parts. After you're done dating, you still get to work together, every single day."}
+{"who":"erin","mode":"talking-head","say":"When they talk about all the nice things about dating a coworker, they don't mention one of the best parts. After you're done dating, you still get to work together, every single day."}
 {"scene":10}
 {"who":"kevin","say":"Jim, put it on."}
 {"who":"darryl","say":"Put it on, man."}
@@ -37,7 +37,7 @@
 {"who":"darryl","say":"Three Kings."}
 {"who":"jim","say":"Alright."}
 {"scene":11}
-{"who":"jim","say":"I know, I know, I know. But Darryl and Kevin needed a third. They bought me this jersey. I said no. Kevin started crying. So, I am Chris Bosh."}
+{"who":"jim","mode":"talking-head","say":"I know, I know, I know. But Darryl and Kevin needed a third. They bought me this jersey. I said no. Kevin started crying. So, I am Chris Bosh."}
 {"scene":12}
 {"who":"ryan","to":"kelly","say":"If you get into season 1, you can really..."}
 {"who":"kelly","say":[{"act":"Dwight walks in"}," Oh my god, what the hell is wrong with you?"]}
@@ -47,11 +47,11 @@
 {"who":"ryan","say":"Whoopi Goldberg."}
 {"who":"dwight","say":"Has no one here heard of Kerrigan, from Starcraft? Queen of blades? It's all Toby's fault."}
 {"scene":13}
-{"who":"toby","say":"Every Halloween I tell him the same thing - You can't bring weapons into the office, and every year he says the same thing - As soon as I get my weapons back I'm gonna kill you. But there I am at Thanksgiving, alive, you know. I'm a lucky turkey."}
+{"who":"toby","mode":"talking-head","say":"Every Halloween I tell him the same thing - You can't bring weapons into the office, and every year he says the same thing - As soon as I get my weapons back I'm gonna kill you. But there I am at Thanksgiving, alive, you know. I'm a lucky turkey."}
 {"scene":14}
 {"who":"andy","say":"Everybody looking good, this is, this is the best we can do? I'm not judging, I, I think you guys look great, I just... wanna make sure this is the best we can do?"}
 {"scene":15}
-{"who":"andy","say":"I just got a text from Broccoli Rob - \"Boo!\" Scared me. And then I got this text from Robert California - \"Looking forward to Halloween party. Expectations are high.\" Scared the s**t out of me."}
+{"who":"andy","mode":"talking-head","say":"I just got a text from Broccoli Rob - \"Boo!\" Scared me. And then I got this text from Robert California - \"Looking forward to Halloween party. Expectations are high.\" Scared the s**t out of me."}
 {"scene":16}
 {"who":"andy","say":"G'day, Pameroo. Could you shoot this off for me?"}
 {"who":"pam","say":"Yeah."}
@@ -78,7 +78,7 @@
 {"who":"phyllis","say":"Wait, they have food there?"}
 {"who":"pam","say":"...and he said, That's what everyone sees, that's the Man In Black."}
 {"scene":19}
-{"who":"jim","say":"No! My wife does not believe in ghosts."}
+{"who":"jim","mode":"talking-head","say":"No! My wife does not believe in ghosts."}
 {"scene":20}
 {"who":"jim","say":"Hey."}
 {"who":"pam","say":"Hey!"}
@@ -95,10 +95,10 @@
 {"who":"robert","say":"Yes, Andrew. And you, on this day of fantasy, are a laborer."}
 {"who":"andy","say":"Yes."}
 {"who":"robert","say":"Everyone, this Bert, my son. Bert, this is... a paper company."}
-{"who":"none","say":[{"act":"everyone greets Bert"}]}
+{"act":"everyone greets Bert"}
 {"who":"bert","say":"Hello. Can I use a computer? I need to check a hurricane."}
 {"who":"robert","say":["Here, use this one. ",{"act":"walking to Jim's desk"}]}
-{"who":"none","say":[{"act":"Jim shakes his head \"no\", Andy motions to him to \"shh\""}]}
+{"act":"Jim shakes his head \"no\", Andy motions to him to \"shh\""}
 {"who":"robert","say":"Oh, look, Pin The Wart On The Wench. How did you know I was bringing my son?"}
 {"who":"erin","say":"Oh, I didn't. It was for us, but he can play. Bertie-boy, would you like to play this game?"}
 {"who":"bert","say":"That stuff's for babies."}
@@ -127,7 +127,7 @@
 {"who":"robert","say":"Yes. Dying alone, that is very scary. And how are you, Toby?"}
 {"who":"toby","say":"So great."}
 {"scene":23}
-{"who":"none","say":[{"act":"Angela takes the pumpking decoration off of the window"}]}
+{"act":"Angela takes the pumpking decoration off of the window"}
 {"who":"erin","say":"Oh, I put those up."}
 {"who":"angela","say":"I know. I'm taking them down."}
 {"who":"phyllis","say":"I almost wonder if putting nothing on this wall is more Halloween-y."}
@@ -160,99 +160,99 @@
 {"scene":26}
 {"who":"erin","say":"Gabe?"}
 {"who":"gabe","say":"Sweetheart."}
-{"who":"erin","say":"I'm throwing the Halloween Party and I just want to amp it up a little.  I think it could use some extra pizazz."}
+{"who":"erin","say":"I'm throwing the Halloween Party and I just want to amp it up a little. I think it could use some extra pizazz."}
 {"who":"gabe","say":"Ok where does Gabe factor in?"}
-{"who":"erin","say":"Remember that Halloween party you took me to once?  The one where I started crying as soon as I walked in and I didn't stop crying?"}
-{"who":"gabe","say":"Yes.  Lars and Decocco's"}
-{"who":"erin","say":"Ok.  Let's say that I wanted this party to be a tiny, tiny bit like that one.  Just... more adult... more...  scary and sexy"}
+{"who":"erin","say":"Remember that Halloween party you took me to once? The one where I started crying as soon as I walked in and I didn't stop crying?"}
+{"who":"gabe","say":"Yes. Lars and Decocco's"}
+{"who":"erin","say":"Ok. Let's say that I wanted this party to be a tiny, tiny bit like that one. Just... more adult... more... scary and sexy"}
 {"who":"gabe","say":"I will make this sexier than you could ever imagine."}
-{"who":"erin","say":"No - just scary.  If we wanted ideas for scary stuff."}
+{"who":"erin","say":"No - just scary. If we wanted ideas for scary stuff."}
 {"who":"gabe","say":[{"act":"laughs, eventually Erin joins him laughing"}," Oh that would be scary!"]}
 {"who":"erin","say":"What are you thinking?"}
 {"who":"gabe","say":"Ok let me go get it."}
 {"scene":27}
 {"who":"pam","say":[{"act":"answers phone"}," Pam Halpert."]}
-{"who":"jim","say":"Hey it's Jim Halpert.  I was wondering if you wanted to see a movie tonight.  Because I've read a lot about this really great documentary."}
+{"who":"jim","say":"Hey it's Jim Halpert. I was wondering if you wanted to see a movie tonight. Because I've read a lot about this really great documentary."}
 {"who":"pam","say":"Is it called Ghostbusters?"}
 {"who":"jim","say":[{"act":"laughs"}," It's called Ghostbusters."]}
 {"who":"pam","say":"It didn't look like that."}
-{"who":"jim","say":"It didn't have a buster sign around him?  Why don't you draw him?  Why don't we see this whole thing."}
+{"who":"jim","say":"It didn't have a buster sign around him? Why don't you draw him? Why don't we see this whole thing."}
 {"who":"pam","say":["Ok fine I'll draw him. ",{"act":"hangs up phone and draws"}]}
 {"who":"jim","say":["I ain't fraid of no ghost. ",{"act":"Pam holds up drawing of a hand with the middle finger raised"}," Whoa!"]}
-{"who":"pam","say":"Mmhmm.  Dwight are you eating a stick?"}
+{"who":"pam","say":"Mmhmm. Dwight are you eating a stick?"}
 {"who":"dwight","say":"It's a root you idiot."}
 {"who":"bert","say":"Everyone hates you."}
-{"who":"dwight","say":"That's really rude.  I don't tell you hurricanes suck even though it's true."}
-{"who":"bert","say":"What do you like?  Tornadoes?"}
+{"who":"dwight","say":"That's really rude. I don't tell you hurricanes suck even though it's true."}
+{"who":"bert","say":"What do you like? Tornadoes?"}
 {"who":"dwight","say":"Try influenza."}
-{"who":"bert","say":"Oh yeah?  What's the vaccine you can take to avoid a hurricane?"}
-{"who":"dwight","say":"Open up a newspaper.  Oh look a hurricane's coming.  I suppose you're going to tell me the scariest animal is a shark?"}
+{"who":"bert","say":"Oh yeah? What's the vaccine you can take to avoid a hurricane?"}
+{"who":"dwight","say":"Open up a newspaper. Oh look a hurricane's coming. I suppose you're going to tell me the scariest animal is a shark?"}
 {"who":"bert","say":"Try a box jelly fish."}
 {"scene":28}
 {"who":"jim","say":"You know that's..."}
 {"who":"robert","say":"What are we talking about?"}
 {"who":"jim","say":"I was talking about my wife and how she believes in ghosts. And then we had a little debate and Meredith said she believes in them too."}
-{"who":"robert","to":"kevin","say":"You seem unimpressed.  Ghosts don't scare you?"}
-{"who":"kevin","say":"I'm only scared of real things like serial killers and kidnappers.  Not things that don't exist like ghosts or mummies."}
-{"who":"oscar","say":"Mummies are real.  There are mummies at museums."}
+{"who":"robert","to":"kevin","say":"You seem unimpressed. Ghosts don't scare you?"}
+{"who":"kevin","say":"I'm only scared of real things like serial killers and kidnappers. Not things that don't exist like ghosts or mummies."}
+{"who":"oscar","say":"Mummies are real. There are mummies at museums."}
 {"who":"kevin","say":["Yeah ",{"act":"nervously"},"...prank"]}
-{"who":"robert","say":"It's true.  They've been preserved for thousands of years.  They're all over."}
+{"who":"robert","say":"It's true. They've been preserved for thousands of years. They're all over."}
 {"scene":29}
 {"who":"kevin","manner":"screaming","say":"Why on Earth would a museum put a mummy in it?!?"}
 {"scene":30}
 {"who":"erin","say":"Witch's brew?"}
 {"scene":31}
-{"who":"erin","say":"I grew this party up real fast.  Get out of here little kid party.  Nobody loves you.  And clean up your room!  Grownups are going to use it later!  Oooh!"}
+{"who":"erin","mode":"talking-head","say":"I grew this party up real fast. Get out of here little kid party. Nobody loves you. And clean up your room! Grownups are going to use it later! Oooh!"}
 {"scene":32}
-{"who":"jim","say":"Party looks fun doesn't it?  Everybody seems to be in there having a great time.  So maybe now would be a great time for me to pop back on the computer."}
-{"who":"bert","say":["I'm using it.  I'm about to play Starcraft with him ",{"act":"points to Dwight"},"."]}
+{"who":"jim","say":"Party looks fun doesn't it? Everybody seems to be in there having a great time. So maybe now would be a great time for me to pop back on the computer."}
+{"who":"bert","say":["I'm using it. I'm about to play Starcraft with him ",{"act":"points to Dwight"},"."]}
 {"who":"jim","to":"dwight","say":"Are you serious?"}
 {"who":"dwight","say":"Yeah I'm serious."}
-{"who":"jim","say":"That's funny.  Ok."}
+{"who":"jim","say":"That's funny. Ok."}
 {"who":"dwight","say":"Loser."}
 {"who":"bert","say":"Yeah."}
 {"scene":33}
-{"who":"angela","say":"Pam do you think anyone's going to notice I've worn this costume before?  When I wasn't pregnant.  You know I bet nobody would believe it still fits."}
+{"who":"angela","say":"Pam do you think anyone's going to notice I've worn this costume before? When I wasn't pregnant. You know I bet nobody would believe it still fits."}
 {"scene":34}
-{"who":"oscar","say":["Hey guys.  I'm an Oscar ",{"act":"gestures to face"}," liar ",{"act":"gestures to nametag saying \"Representative Weiner"}," weiner."]}
+{"who":"oscar","say":["Hey guys. I'm an Oscar ",{"act":"gestures to face"}," liar ",{"act":"gestures to nametag saying \"Representative Weiner"}," weiner."]}
 {"who":"ryan","say":"Oh my god!"}
 {"scene":35}
-{"who":"darryl","say":"This party's tight.  The fog is cool."}
-{"who":"erin","say":"Thanks.  It's on medium."}
+{"who":"darryl","say":"This party's tight. The fog is cool."}
+{"who":"erin","say":"Thanks. It's on medium."}
 {"who":"darryl","say":"Perfect."}
-{"who":"andy","say":"It really looks great.  You did a great job."}
+{"who":"andy","say":"It really looks great. You did a great job."}
 {"who":"erin","say":"Oh, so we don't have to have that talk."}
-{"who":"andy","say":["We should still have that talk.  Maybe you can come by my office at like 4:45? ",{"act":"Erin nods"}," Cool."]}
+{"who":"andy","say":["We should still have that talk. Maybe you can come by my office at like 4:45? ",{"act":"Erin nods"}," Cool."]}
 {"scene":36}
-{"who":"erin","manner":"in ghostly voice","say":["Oookayyy everybody.  Be prepared to be scared.  Ok. ",{"act":"hits play on DVD player, \"Do yes disturb meditations of horror\" appears on screen, Gabe winks at Erin, on screen food deflates, a mouse crawls across a photograph of a woman, a person brushes very dirty teeth"}]}
+{"who":"erin","manner":"in ghostly voice","say":["Oookayyy everybody. Be prepared to be scared. Ok. ",{"act":"hits play on DVD player, \"Do yes disturb meditations of horror\" appears on screen, Gabe winks at Erin, on screen food deflates, a mouse crawls across a photograph of a woman, a person brushes very dirty teeth"}]}
 {"scene":37}
-{"who":"gabe","say":"The cinema of the unsettling is a growing film movement.  The most well known film in the genre is an hour long shot of a squirrel with diarrhea."}
+{"who":"gabe","say":"The cinema of the unsettling is a growing film movement. The most well known film in the genre is an hour long shot of a squirrel with diarrhea."}
 {"scene":38}
 {"who":"oscar","say":[{"act":"cuts back to a Happy Birthday cake gushing blood when cut into, a doll melts, a woman eats food and puckers her face"}," Is that my grandmother?"]}
 {"who":"andy","say":"What's the story?"}
 {"who":"oscar","say":"There is no story."}
-{"who":"gabe","say":["Yeah it seems like there isn't a narrative. ",{"act":"on screen a man gets into a car"},"  Maybe the filmmaker realized that even narrative is comforting."]}
+{"who":"gabe","say":["Yeah it seems like there isn't a narrative. ",{"act":"on screen a man gets into a car"}," Maybe the filmmaker realized that even narrative is comforting."]}
 {"who":"stanley","say":"What the hell is going on here?"}
-{"who":"andy","say":["I think we've seen enough.  You can turn it off now.  ",{"act":"everyone murmurs agreement"}," Yeah turn it off now."]}
+{"who":"andy","say":["I think we've seen enough. You can turn it off now. ",{"act":"everyone murmurs agreement"}," Yeah turn it off now."]}
 {"who":"stanley","say":"How did you get in my car?"}
-{"who":"oscar","say":"Where is this from?  That is so upsetting!"}
-{"who":"andy","say":"That was awful.  Robert I apologize."}
-{"who":"erin","say":["I'm sorry.  I got confused.  I heard you wanted to make the party more adult.  But I think I know what to do now ",{"act":"grabs box"},".  This game is called \"pecker Poker\".  ",{"act":"fighting tears"}," It's the game of cards that gets you hard."]}
+{"who":"oscar","say":"Where is this from? That is so upsetting!"}
+{"who":"andy","say":"That was awful. Robert I apologize."}
+{"who":"erin","say":["I'm sorry. I got confused. I heard you wanted to make the party more adult. But I think I know what to do now ",{"act":"grabs box"},". This game is called \"pecker Poker\". ",{"act":"fighting tears"}," It's the game of cards that gets you hard."]}
 {"scene":39}
 {"who":"andy","say":"What we have here is a classic misunderstanding."}
-{"who":"robert","say":["Why didn't you simply ask Andy to clarify?  Asking is a very easy thing to do.  You're obviously very close. ",{"act":"Andy and Erin look awkwardly at each other and Robert"},".  Oh I see.  This no longer seems like my business ",{"act":"Robert sits"},"."]}
+{"who":"robert","say":["Why didn't you simply ask Andy to clarify? Asking is a very easy thing to do. You're obviously very close. ",{"act":"Andy and Erin look awkwardly at each other and Robert"},". Oh I see. This no longer seems like my business ",{"act":"Robert sits"},"."]}
 {"who":"erin","say":"All I know is you wanted to have a talk with me and I got nervous so..."}
 {"who":"robert","say":"You were going to talk at the end of the... I'm not here."}
-{"who":"andy","say":["Did you think I was going to fire you?  No I wasn't.  ",{"act":"to Robert"}," I'm sorry this must be really uncomfortable for you."]}
+{"who":"andy","say":["Did you think I was going to fire you? No I wasn't. ",{"act":"to Robert"}," I'm sorry this must be really uncomfortable for you."]}
 {"who":"robert","say":"I'm never uncomfortable."}
-{"who":"andy","say":"Ok.  Erin I think you know I've been dating someone."}
+{"who":"andy","say":"Ok. Erin I think you know I've been dating someone."}
 {"who":"erin","say":"Sure."}
-{"who":"andy","say":"And it's getting a little more serious.  She's never come by."}
-{"who":"erin","say":"And she's never called here.  Unless it's your mom."}
-{"who":"andy","say":"No I didn't want her to call because I thought it would be weird.  But now it's weird that she's not calling."}
+{"who":"andy","say":"And it's getting a little more serious. She's never come by."}
+{"who":"erin","say":"And she's never called here. Unless it's your mom."}
+{"who":"andy","say":"No I didn't want her to call because I thought it would be weird. But now it's weird that she's not calling."}
 {"who":"erin","say":"Two dates? Three dates?"}
 {"who":"andy","say":"Thirty-one."}
-{"who":"erin","say":"Wow.  I'm so happy for you guys.  Um let me know when you get to forty.  I'll see you guys."}
+{"who":"erin","say":"Wow. I'm so happy for you guys. Um let me know when you get to forty. I'll see you guys."}
 {"who":"robert","say":"I should go."}
 {"scene":40}
 {"who":"darryl","say":"I just don't get it, Pam. I mean, you're a rational person."}
@@ -285,11 +285,11 @@
 {"who":"robert","say":"Are you scared of snakes?"}
 {"who":"creed","say":"You don't live as long as I have without a healthy fear of snakes, Bobby."}
 {"scene":44}
-{"who":"darryl","say":"[in the bathroom with Robert[ Yeah, I guess sometimes I have nightmares about being buried alive."}
+{"who":"darryl","say":[{"act":"in the bathroom with Robert"}," Yeah, I guess sometimes I have nightmares about being buried alive."]}
 {"scene":45}
 {"who":"meredith","say":[{"act":"talking to Robert"}," Honestly, Jim gives me the creeps."]}
 {"scene":46}
-{"who":"robert","manner":"to camera","say":"What am I up to?"}
+{"who":"robert","mode":"talking-head","manner":"to camera","say":"What am I up to?"}
 {"scene":47}
 {"who":"jim","say":"Like, a few years down the road, Cece says, \"Mom, there's a ghost in my closet.\" Now, you say one of two things - one, \"You're just having a bad dream,\" or two, \"Let's go see what it was.\""}
 {"who":"pam","say":"I'm not gonna freak her out, Jim."}
@@ -305,7 +305,7 @@
 {"who":"robert","say":"Almost instinctively, she turned to her husband. \"Oh, wait,\" she thought, \"I don't have a husband.\" For Lydia and her husband had had an argument, one they couldn't get past. Each night, they slept one inch farther apart, until one night, Lydia left. It was about this time she lost herself in imaginary worlds. She had quit the book club, the choir, citing something about their high expectations. Her lips slowly grew together from disuse. Everytime she wanted to act and didn't, another part of her face hardened, until it was stone. And that fevered night, she rushed to the nursery, threw open the door, \"Baby, are you okay?\" Baby sat up slowly, turned to mother and said, \"I'm fine, b!tch, I'm fine.\""}
 {"who":"bert","say":[{"act":"laughs"}]}
 {"scene":48}
-{"who":"robert","say":"Fear plays an interesting role in our lives. How dare we let it motivate us. How dare we let it into our decision making, into our livelihoods, into our relationships. It's funny, isn't it, we take a day a year to dress up in costume and celebrate fear."}
+{"who":"robert","mode":"talking-head","say":"Fear plays an interesting role in our lives. How dare we let it motivate us. How dare we let it into our decision making, into our livelihoods, into our relationships. It's funny, isn't it, we take a day a year to dress up in costume and celebrate fear."}
 {"scene":49}
 {"who":"bert","say":"Toby?"}
 {"who":"toby","say":"Oh, hey, Bert. Wanna see the dance? Dem bones, dem bones, dem dry..."}
@@ -314,7 +314,7 @@
 {"who":"bert","say":"You heard me. Pack your things."}
 {"who":"toby","say":"What... you can't... Gabe? Are you..."}
 {"who":"bert","say":"I'm the CEO's son. Pack your things. You're done."}
-{"scene":50}
+{"scene":50,"deleted":1}
 {"who":"angela","say":"Oh, no."}
 {"who":"jim","say":"Pink is the red-"}
 {"who":"robert","say":"What are we talking about?"}
@@ -328,14 +328,14 @@
 {"who":"meredith","say":"I wake up the next morning, all my stuff's gone. Whole house turned over. No trace. You tell me what happened."}
 {"who":"robert","say":"Have you considered the possibility that you slept with a drifter?"}
 {"who":"meredith","say":"He didn't smell like a drifter."}
-{"scene":51}
+{"scene":51,"deleted":2}
 {"who":"bert","say":"What are you anyway?"}
 {"who":"dwight","say":"I'm a Jamaican zombie woman. Leave me alone, ghoul."}
 {"who":"bert","say":"I'm a zombie from Walking Dead. It's a show."}
 {"who":"dwight","say":"Uh, I know what it is. Ok? I have like a thousand people over every week to watch it. Ok? We all kinda hate it though."}
 {"who":"bert","say":"Who's your favorite character?"}
 {"who":"dwight","say":"The city of Atlanta."}
-{"scene":52}
+{"scene":52,"deleted":3}
 {"who":"stanley","say":"If ghosts are real, how come everyone knows what they look like? It's not like a bunch of people got together and agreed on a lie."}
 {"who":"pam","say":"Thank you."}
 {"who":"oscar","say":"Interesting. Every culture holds this true. Clearly, there's some sort of real phenomenon out there..."}

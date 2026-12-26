@@ -11,13 +11,13 @@
 {"who":"jim","say":"Oh, I-"}
 {"who":"michael","say":"You said you didn't have plans. That's what you said."}
 {"scene":2}
-{"who":"jim","say":"Michael has asked Pam and me to dinner at least 9 times. And every time we've been able to get out of it. But I've got to give him credit, he got me. Because I'm starting to suspect that there was no assignment from corporate."}
+{"who":"jim","mode":"talking-head","say":"Michael has asked Pam and me to dinner at least 9 times. And every time we've been able to get out of it. But I've got to give him credit, he got me. Because I'm starting to suspect that there was no assignment from corporate."}
 {"scene":3}
 {"who":"dwight","say":"Michael, what time should I be arriving?"}
 {"who":"michael","say":"Dwight, it's couples only. And besides, I only have six wine glasses, so it will be me and Jan, and Pam and Jim, and Angela and Andy."}
 {"who":"andy","say":"Hey-o!"}
 {"scene":4}
-{"who":"dwight","say":["Does it bother me that I wasn't invited to Michael's dinner party? ",{"act":"breaks down crying"}]}
+{"who":"dwight","mode":"talking-head","say":["Does it bother me that I wasn't invited to Michael's dinner party? ",{"act":"breaks down crying"}]}
 {"scene":5}
 {"who":"jan","say":"Hi."}
 {"who":"michael","say":"Hello."}
@@ -119,12 +119,12 @@
 {"who":"jan","say":"So music, should we turn some music?"}
 {"who":"michael","say":"Yeah that sounds good."}
 {"who":"jan","say":"Do you guys remember my old assistant Hunter? He is an excellent songwriter."}
-{"who":"hunters-cd","as":"{hunters-cd}'s CD","say":"You took me by the hand, Made me a man, That one night, You made everything all right, So raw, so right, All night, all right, Oh yeah, Oh yeah, So raw, so right, All night, all right, Oh yeah."}
+{"who":"hunter","as":"{hunter}'s CD","say":"You took me by the hand, Made me a man, That one night, You made everything all right, So raw, so right, All night, all right, Oh yeah, Oh yeah, So raw, so right, All night, all right, Oh yeah."}
 {"who":"michael","say":"You know what, Hunter was a terrible assistant, that is why Ryan fired him."}
 {"who":"jan","say":"Well I think he's probably just about as reliable as Pam being that it usually takes you an afternoon to get back to me."}
 {"who":"angela","say":"Sometimes I think she holds on to faxes."}
 {"scene":9}
-{"who":"pam","manner":"To camera","say":"I don't care what they say, I just want to eat. Which I realize is a lot to ask for... at a dinner party."}
+{"who":"pam","mode":"talking-head","manner":"to camera","say":"I don't care what they say, I just want to eat. Which I realize is a lot to ask for... at a dinner party."}
 {"scene":10}
 {"who":"andy","say":[{"act":"playing charades"}," No it's a... hump. There's a hump."]}
 {"who":"jan","say":"Joe Camel!"}
@@ -144,7 +144,7 @@
 {"who":"jan","say":"No smiling."}
 {"who":"michael","say":"Look at him, he's laughing."}
 {"scene":11}
-{"who":"jim","say":["Michael and Jan seem to be playing their own separate game and it's called 'Let's see how uncomfortable we can make our guests' and they're both winning. So I'm going to make a run for it. ",{"act":"holds cellphone"}]}
+{"who":"jim","mode":"talking-head","say":["Michael and Jan seem to be playing their own separate game and it's called 'Let's see how uncomfortable we can make our guests' and they're both winning. So I'm going to make a run for it. ",{"act":"holds cellphone"}]}
 {"scene":12}
 {"who":"jim","say":"You'll never guess, I just got a message from my landlord apparently, my apartment flooded, something with a sprinkler. Pam, we should probably get going and see the damage."}
 {"who":"pam","say":"Oh okay."}
@@ -156,7 +156,7 @@
 {"who":"michael","say":"That's true, that's a great point. Come on down here. Sit down on that couch and be amongst friends and we are not going to think about all your stuff being destroyed, all right."}
 {"who":"andy","say":"Michael, you're up."}
 {"who":"michael","say":"All right here we go, this is going to be fun, ready. All right first name is Tom-"}
-{"who":"jan","say":"No no no, no names, no names,  no rhyming, no soundalikes."}
+{"who":"jan","say":"No no no, no names, no names, no rhyming, no soundalikes."}
 {"who":"michael","say":"All right, Okay, okay, you're getting inside my head. First name is blank and he goes on a cruise, he goes on a Caribbean CRUISE."}
 {"who":"angela","say":"I don't know."}
 {"who":"jim","say":"Katie Holmes."}
@@ -175,7 +175,7 @@
 {"scene":13}
 {"who":"pam","say":[{"act":"Michael offers his coat to Pam, who is shivering"}," Oh, thank you."]}
 {"who":"michael","say":"You're welcome."}
-{"who":"jan","say":[{"act":"eyes Pam"}," I'm so, so sorry for the temperature in here.  The um, sliding glass door shattered. It's actually a really cute story. Do you wanna tell it babe or should I tell it?"]}
+{"who":"jan","say":[{"act":"eyes Pam"}," I'm so, so sorry for the temperature in here. The um, sliding glass door shattered. It's actually a really cute story. Do you wanna tell it babe or should I tell it?"]}
 {"who":"michael","say":"I don't like that story babe."}
 {"who":"jan","say":"Come on, it's a cute story, Michael ran through the sliding glass doors because he thought he heard the ice cream truck!"}
 {"who":"michael","say":"Stop, stop it! I mean, I like ice cream. Okay? Sue me. Oh, no, don't. I shouldn't say that jokingly because she will sue me. She loves to sue, loves lawsuits. You know honey, that door was extremely clean and it looked invisible."}
@@ -217,7 +217,7 @@
 {"who":"michael","say":"Whatever I want? It's never whatever I want. When I wanted to see Stomp, and you wanted to see Wicked, what did we see?"}
 {"who":"jan","say":"We saw Wicked."}
 {"who":"michael","say":"When I said that I wanted to have kids, and you said, you wanted me to have a vasectomy, what did I do? And then when you said that you might want to have kids and I wasn't so sure, Who had the vasectomy reversed? And then when you said you defintely didn't want to have kids, who had it reversed back? Snip snap! Snip snap! Snip snap! I did. You have no idea the physical toll, that three vasectomies have on a person. And I bought this condo to fill with children."}
-{"who":"jan","say":["I am so sorry that I don't want to bring kids into this screwed-up world, okay?  But look if you want to have kids, then fine you win. Let's have a ",{"act":"bleep"},"ing kid."]}
+{"who":"jan","say":["I am so sorry that I don't want to bring kids into this screwed-up world, okay? But look if you want to have kids, then fine you win. Let's have a ",{"act":"bleep"},"ing kid."]}
 {"who":"michael","say":["Do you mean it? You want to have a kid? ",{"act":"Jan walks away"}]}
 {"who":"jan","say":"I hate my life."}
 {"who":"dwight","say":"So can we come in?"}
@@ -230,11 +230,11 @@
 {"who":"dwight","say":["Hey hey hey hey. ",{"act":"to Angela"}," I know you love beet salad. I've seen you eat it many times."]}
 {"who":"angela","say":"The thought of popping one of your beets into my mouth makes me want to vomit."}
 {"who":"michael","say":[{"act":"leans across to Pam whispering"}," Pam... I hope she didn't do anything to the food."]}
-{"who":"pam","manner":"whispers","say":"Like... like what?"}
+{"who":"pam","manner":"whispering","say":"Like... like what?"}
 {"who":"michael","say":["I can't prove it but I think she might be trying to poison me. ",{"act":"Jan serves the food"}," Hey, looks great babe."]}
 {"who":"andy","say":"Yeah it does."}
 {"scene":18}
-{"who":"pam","say":"I know Jan didn't poison the food. I know that. But if she was going to poison the food of someone at that table wouldn't it be me? Michael's former lover?"}
+{"who":"pam","mode":"talking-head","say":"I know Jan didn't poison the food. I know that. But if she was going to poison the food of someone at that table wouldn't it be me? Michael's former lover?"}
 {"scene":19}
 {"who":"jan","say":[{"act":"Michael dips his steak into his wine"}," Can you not do that? It's disgusting."]}
 {"who":"michael","say":"You know I have soft teeth, how can you say that?"}
@@ -265,7 +265,7 @@
 {"who":"jan","say":"YOU BURN IT. YOU BUY IT!"}
 {"who":"michael","say":"OH GOOD. I'LL BE YOUR FIRST CUSTOMER!"}
 {"who":"jan","say":"AND YOU'RE HARDLY MY FIRST!"}
-{"who":"michael","manner":"yells","say":["THAT'S WHAT SHE SAID! ",{"act":"Jan gets an evil look on her face and picks up Michael's dundie and throws it into his plasma screen tv"}," THAT IS A 200 DOLLAR PLASMA SCREEN TV YOU JUST KILLED! Good luck paying me back on your zero dollars a year salary plus benefits, babe! ",{"act":"Jan goes upstairs crying."}]}
+{"who":"michael","manner":"yelling","say":["THAT'S WHAT SHE SAID! ",{"act":"Jan gets an evil look on her face and picks up Michael's dundie and throws it into his plasma screen tv"}," THAT IS A 200 DOLLAR PLASMA SCREEN TV YOU JUST KILLED! Good luck paying me back on your zero dollars a year salary plus benefits, babe! ",{"act":"Jan goes upstairs crying."}]}
 {"who":"woman","say":"I'm gonna get going."}
 {"who":"dwight","say":"Fine. Get outta here."}
 {"who":"jim","say":"It's getting late."}
@@ -279,7 +279,7 @@
 {"who":"michael","say":"Oh... yes. There was some screaming but... um... my girlfriend... threw a dundie at my TV. Plasma."}
 {"who":"officer","say":"You wanna press charges?"}
 {"who":"michael","say":"Would she get into trouble?"}
-{"who":"officer","say":"Yes.  She'd be charged."}
+{"who":"officer","say":"Yes. She'd be charged."}
 {"who":"michael","say":"I will take the fall. I did it."}
 {"who":"officer","say":"You know you don't have to press charges, you could just try to be more quiet."}
 {"who":"jan","say":[{"act":"running out the door)"}," Michael! ",{"act":"pleading"}," Michael. What are you doing to him?"]}
@@ -287,7 +287,7 @@
 {"who":"dwight","say":[{"act":"puts his hand on the Officer's shoulder"}," Michael can come home with me."]}
 {"who":"michael","say":"Jim? Pam?"}
 {"who":"jim","say":"Oh... my apartment's on fire"}
-{"who":"pam","manner":"whispers","say":"Flooded."}
+{"who":"pam","manner":"whispering","say":"Flooded."}
 {"who":"jim","say":"Flooded."}
 {"who":"dwight","say":["You people. ",{"act":"to Michael"}," Come on. You're sleeping with me."]}
 {"who":"michael","say":"No."}
@@ -303,68 +303,68 @@
 {"scene":22}
 {"who":"pam","say":[{"act":"Hunter's voice starts singing, Pam joins in"}," One night..."]}
 {"scene":23}
-{"who":"none","say":[{"act":"Cut to Michael holding his head out of Dwight's car"}]}
+{"act":"Cut to Michael holding his head out of Dwight's car"}
 {"scene":24}
-{"who":"none","say":[{"act":"Cut to Andy and Angela in Andy's car eating Ice cream. Andy tries to steal a bite of Angela's. She rolls down the window and smashes it against his car"}]}
+{"act":"Cut to Andy and Angela in Andy's car eating Ice cream. Andy tries to steal a bite of Angela's. She rolls down the window and smashes it against his car"}
 {"scene":25}
-{"who":"none","say":[{"act":"Jan is watching Michael's cracked plasma screen TV and tries to fix his Dundie."}]}
+{"act":"Jan is watching Michael's cracked plasma screen TV and tries to fix his Dundie."}
 {"scene":26}
-{"who":"none","say":[{"act":"Michael and Dwight slow at a red light and see the woman at the bus stop, she waves to Dwight, who passes her by."}]}
-{"scene":27}
-{"who":"michael","say":"My ideals at a party? Easy. Jim. Pam. Ryan. The Mayor. Barack Obama. Shiloh Jolie-Pitt. Because at the end of the night, Brad or Angelina would have to come and pick him up and I would get to meet them. Shia La Beef because of Disturbia. Umm, all of the children of the world. Val Kilmer. But he probably wouldn't come, too famous. Obviously George Clooney. Umm... And Jan definitely, if there was room."}
-{"scene":28}
-{"who":"dwight","say":["I'll tell you about my ideal dinner party. John Wilkes Booth. Lee Harvey Oswald. Osama Bin Laden. John Wayne Gacy. Jeffrey Lionel Dahmer. \"Oh hey guys, welcome to my home. Oh, here comes the waiter with the soup, hope you guys are hungry.\" Meanwhile, the waiter suddenly nods at me. ",{"act":"Dwight nods"}," But I don't acknowledge him. But I know he's an assassin because I trained him. Boom. Two minutes later, five dead psychopaths at my dining room table. All that's left to do is dispose of the bodies and collect the reward. Ugh, it's almost too easy."]}
-{"scene":29}
+{"act":"Michael and Dwight slow at a red light and see the woman at the bus stop, she waves to Dwight, who passes her by."}
+{"scene":27,"deleted":1}
+{"who":"michael","mode":"talking-head","say":"My ideals at a party? Easy. Jim. Pam. Ryan. The Mayor. Barack Obama. Shiloh Jolie-Pitt. Because at the end of the night, Brad or Angelina would have to come and pick him up and I would get to meet them. Shia La Beef because of Disturbia. Umm, all of the children of the world. Val Kilmer. But he probably wouldn't come, too famous. Obviously George Clooney. Umm... And Jan definitely, if there was room."}
+{"scene":28,"deleted":1}
+{"who":"dwight","mode":"talking-head","say":["I'll tell you about my ideal dinner party. John Wilkes Booth. Lee Harvey Oswald. Osama Bin Laden. John Wayne Gacy. Jeffrey Lionel Dahmer. \"Oh hey guys, welcome to my home. Oh, here comes the waiter with the soup, hope you guys are hungry.\" Meanwhile, the waiter suddenly nods at me. ",{"act":"Dwight nods"}," But I don't acknowledge him. But I know he's an assassin because I trained him. Boom. Two minutes later, five dead psychopaths at my dining room table. All that's left to do is dispose of the bodies and collect the reward. Ugh, it's almost too easy."]}
+{"scene":29,"deleted":2}
 {"who":"jan","say":"A little amuse-bouche, anyone?"}
 {"who":"pam","say":[{"act":"to Jim, quietly"}," Food!"]}
-{"who":"jan","say":"Okay, trivia!  Does anyone know what that means?"}
+{"who":"jan","say":"Okay, trivia! Does anyone know what that means?"}
 {"who":"andy","say":"I believe it means mouth pleaser."}
 {"who":"jan","say":"Oh!"}
-{"who":"andy","say":"It's French.  I studied some French during my semester at sea.  Or, shall I say a semester at la mer, which is French for 'sea.'"}
+{"who":"andy","say":"It's French. I studied some French during my semester at sea. Or, shall I say a semester at la mer, which is French for 'sea.'"}
 {"who":"angela","say":"Andy, was that coordinated by the Cornell Study Abroad Office?"}
 {"who":"andy","say":"Mm-hmm, mm-hmm."}
 {"who":"angela","say":"The reason I ask is that Andy went to Cornell."}
 {"who":"jan","say":[{"act":"Michael comes out of the powder room to rejoin the group"}," Ahh, did you wash your hands, babe?"]}
-{"who":"michael","say":["Yes, I did, for you, princess.  Even though I only went number one. ",{"act":"quietly to Jim"}," I didn't really wash my hands.  Ohhh, what have we here?  This looks delicious. ",{"act":"picks up amuse-bouche tray"}]}
+{"who":"michael","say":["Yes, I did, for you, princess. Even though I only went number one. ",{"act":"quietly to Jim"}," I didn't really wash my hands. Ohhh, what have we here? This looks delicious. ",{"act":"picks up amuse-bouche tray"}]}
 {"who":"pam","manner":"quietly","say":"Not with your hands."}
 {"who":"michael","say":[{"act":"touching and moving each amuse-bouche"}," They need to be presented... royally... anyone?"]}
 {"who":"andy","say":["Mmm. ",{"act":"takes one and eats it"}]}
-{"who":"michael","say":"Good stuff.  All right.   Let's get down to some wine drinking."}
-{"scene":30}
-{"who":"pam","say":["Oh, my God, ",{"act":"eating a bar in the hallway"}," I thought I was gonna pass out.  ",{"act":"Jim takes it from her and takes a bite"}]}
+{"who":"michael","say":"Good stuff. All right. Let's get down to some wine drinking."}
+{"scene":30,"deleted":2}
+{"who":"pam","say":["Oh, my God, ",{"act":"eating a bar in the hallway"}," I thought I was gonna pass out. ",{"act":"Jim takes it from her and takes a bite"}]}
 {"who":"jim","say":"We should probably get back."}
-{"who":"pam","say":"Mmm-mm.  I'm probably just gonna stay here for a while, say I got lost."}
-{"who":"jan","say":[{"act":"coming up suddenly"},"  Are you eating?"]}
+{"who":"pam","say":"Mmm-mm. I'm probably just gonna stay here for a while, say I got lost."}
+{"who":"jan","say":[{"act":"coming up suddenly"}," Are you eating?"]}
 {"who":"pam","say":"It was just a little..."}
 {"who":"jim","say":"I didn't have anything, Jan."}
-{"who":"jan","say":["Really, Pam.  This is a dinner party. ",{"act":"walks away. Pam looks at Jim accusingly"}]}
-{"who":"jim","say":["I'm sorry.  She scares me. ",{"act":"walks away, Pam keeps eating"}]}
-{"scene":31}
-{"who":"dwight","say":["Michael's dinner party is for couples only, which is why I wasn't initially invited.  But that was then.  I very recently entered into a serious, monogamous relationship.  ",{"act":"looking around"}," If that idiot ever gets here."]}
-{"scene":32}
-{"who":"jan","say":["So, this girl that I basically grew up with becomes Miss West Virginia, and then suddenly, all the boys start paying attention to me.  And it was funny because, you know, I never even considered myself beautiful until people started pointing it out to me.  You know, \"Jan, wow, you are so much more beautiful than Miss West Virginia.\"  ",{"act":"laughs"},"  Ah, so that is why I uh... wait, Pam, what was your, what was your question?\""]}
+{"who":"jan","say":["Really, Pam. This is a dinner party. ",{"act":"walks away. Pam looks at Jim accusingly"}]}
+{"who":"jim","say":["I'm sorry. She scares me. ",{"act":"walks away, Pam keeps eating"}]}
+{"scene":31,"deleted":3}
+{"who":"dwight","mode":"talking-head","say":["Michael's dinner party is for couples only, which is why I wasn't initially invited. But that was then. I very recently entered into a serious, monogamous relationship. ",{"act":"looking around"}," If that idiot ever gets here."]}
+{"scene":32,"deleted":3}
+{"who":"jan","say":["So, this girl that I basically grew up with becomes Miss West Virginia, and then suddenly, all the boys start paying attention to me. And it was funny because, you know, I never even considered myself beautiful until people started pointing it out to me. You know, \"Jan, wow, you are so much more beautiful than Miss West Virginia.\" ",{"act":"laughs"}," Ah, so that is why I uh... wait, Pam, what was your, what was your question?\""]}
 {"who":"pam","say":"Where did you grow up?"}
-{"scene":33}
+{"scene":33,"deleted":4}
 {"who":"michael","say":"It's been a rough couple of weeks."}
 {"who":"jan","say":"Well, I just got into a little trouble with the neighbors."}
-{"who":"michael","say":"Little trouble.  Yes.  Well, Jan fell asleep during her neighborhood watch shift."}
+{"who":"michael","say":"Little trouble. Yes. Well, Jan fell asleep during her neighborhood watch shift."}
 {"who":"pam","say":"Wow, you did neighborhood watch?"}
 {"who":"michael","say":"Yes."}
 {"who":"jan","say":"I did, and I had a very late shift and I had a little bit of wine and I fell asleep."}
 {"who":"michael","say":"So she's passed out, and some kids spray-paint a swear word on the neighbors' dog..."}
 {"who":"jan","say":"Yeah."}
 {"who":"michael","say":"And the neighbors blamed Jan."}
-{"who":"jan","say":"Yeah.  But, you know, it was my fault."}
-{"who":"michael","say":"It's like, you know, the dog shouldn't have been outside in the first place.  Anyway, it's a tragedy, really, because the paint is not gonna come off the dog until it sheds..."}
+{"who":"jan","say":"Yeah. But, you know, it was my fault."}
+{"who":"michael","say":"It's like, you know, the dog shouldn't have been outside in the first place. Anyway, it's a tragedy, really, because the paint is not gonna come off the dog until it sheds..."}
 {"who":"jan","say":"Mm-hmm."}
 {"who":"michael","say":"So..."}
 {"who":"jan","say":"Yeah."}
 {"who":"michael","say":"Well."}
-{"scene":34}
+{"scene":34,"deleted":4}
 {"who":"jan","say":"It was me!"}
 {"who":"jim","say":"What's that?"}
-{"who":"jan","say":["I spray-painted that dog.  It was sleek, and shiny, and perfect little haircut, it was parading around like it was God's gift to this God-forsaken town ",{"act":"laughs"}," and I just couldn't take it anymore, so I went over there and I held down my knee and I just spray-painted it until I was good and done. ",{"act":"claps"},"  It bit me on the arm, ",{"act":"reaches out and taps Jim"}," I didn't even feel it."]}
-{"scene":35}
-{"who":"jan","say":["What are you doing to him?  What... ",{"act":"sees neighbors' dog"}," is this about that stupid, ugly mutt?"]}
+{"who":"jan","say":["I spray-painted that dog. It was sleek, and shiny, and perfect little haircut, it was parading around like it was God's gift to this God-forsaken town ",{"act":"laughs"}," and I just couldn't take it anymore, so I went over there and I held down my knee and I just spray-painted it until I was good and done. ",{"act":"claps"}," It bit me on the arm, ",{"act":"reaches out and taps Jim"}," I didn't even feel it."]}
+{"scene":35,"deleted":4}
+{"who":"jan","say":["What are you doing to him? What... ",{"act":"sees neighbors' dog"}," is this about that stupid, ugly mutt?"]}
 {"who":"neighbor","say":"She's a Weimaraner, you bitch!"}
 {"who":"jan","say":"Please, please. Don't hurt him, okay?"}

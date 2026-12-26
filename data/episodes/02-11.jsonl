@@ -23,11 +23,11 @@
 {"who":"phyllis","say":"Where are we going this afternoon?"}
 {"who":"michael","say":"Ah! Ha ha ha!"}
 {"scene":3}
-{"who":"pam","say":"Last week, Michael sent out this mysterious memo."}
-{"who":"jim","say":"\"It's time for our first quarter camaraderie event, so pack a swimsuit, a toothbrush, rubber-soled shoes, and a ski mask.\""}
-{"who":"pam","say":"A ski mask and a swimsuit."}
-{"who":"jim","say":"So that he can have us rob a bank, and then escape through the sewers."}
-{"who":"pam","say":"And brush our teeth."}
+{"who":"pam","mode":"talking-head","say":"Last week, Michael sent out this mysterious memo."}
+{"who":"jim","mode":"talking-head","say":"\"It's time for our first quarter camaraderie event, so pack a swimsuit, a toothbrush, rubber-soled shoes, and a ski mask.\""}
+{"who":"pam","mode":"talking-head","say":"A ski mask and a swimsuit."}
+{"who":"jim","mode":"talking-head","say":"So that he can have us rob a bank, and then escape through the sewers."}
+{"who":"pam","mode":"talking-head","say":"And brush our teeth."}
 {"scene":4}
 {"who":"michael","say":"Yeah?"}
 {"who":"stanley","say":"Michael."}
@@ -47,7 +47,7 @@
 {"who":"stanley","say":"In January?"}
 {"who":"michael","say":"It's cheaper."}
 {"scene":5}
-{"who":"michael","say":"This is not just another party. This is a leadership training exercise. Right? I'm going to combine elements of fun and motivation and education into a single mind-blowing experience."}
+{"who":"michael","mode":"talking-head","say":"This is not just another party. This is a leadership training exercise. Right? I'm going to combine elements of fun and motivation and education into a single mind-blowing experience."}
 {"scene":6}
 {"who":"michael","say":"It is now time to unveil the destination of this year's retreat. We are going on a harbor cruise of Lake Wallenpaupack. It's a booze cruise!"}
 {"who":"meredith","say":"All right!"}
@@ -64,11 +64,11 @@
 {"who":"kelly","say":"I took the tags off already."}
 {"who":"michael","say":"Well, that's not my fault, okay? Just.. we're not going to pay for a bathing suit. Okay, I know what you're all thinking, \"Who is this smart little cookie?\" Her name is Brenda... something, and she is from corporate. And she is here, like you, to learn from what I have to say."}
 {"scene":7}
-{"who":"michael","say":"I am a great motivational speaker. I attended a Tony Robbins event by the airport last year, and... it wasn't the actual course. You have to pay for the actual course. But it talked about the actual course. And I've incorporated a lot of his ideas into my own course."}
+{"who":"michael","mode":"talking-head","say":"I am a great motivational speaker. I attended a Tony Robbins event by the airport last year, and... it wasn't the actual course. You have to pay for the actual course. But it talked about the actual course. And I've incorporated a lot of his ideas into my own course."}
 {"scene":8}
-{"who":"michael","say":"Leader... ship. The word \"ship\" is hidden inside the word \"leadership,\" as its derivation. So if this office is, in fact, a ship, as its leader, I am the captain. But we're all in the same boat. Teamwork!"}
+{"who":"michael","mode":"talking-head","say":"Leader... ship. The word \"ship\" is hidden inside the word \"leadership,\" as its derivation. So if this office is, in fact, a ship, as its leader, I am the captain. But we're all in the same boat. Teamwork!"}
 {"scene":9}
-{"who":"oscar","say":"Last year, Michael's theme was \"Bowl over the Competition!\" So guess where we went."}
+{"who":"oscar","mode":"talking-head","say":"Last year, Michael's theme was \"Bowl over the Competition!\" So guess where we went."}
 {"scene":10}
 {"who":"michael","say":"Now, on this ship that is the office, what is a sales department? Anyone?"}
 {"who":"darryl","say":"How about the sales department is the sails?"}
@@ -83,7 +83,7 @@
 {"who":"pam","say":"I think you're thinking of The Hunt for Red October."}
 {"who":"michael","say":"No, I'm Leo DiCaprio! Come on!"}
 {"scene":11}
-{"who":"jim","say":"Michael stands in the front of the boat and says that he's king of the world within the first hour, or I give you my next paycheck."}
+{"who":"jim","mode":"talking-head","say":"Michael stands in the front of the boat and says that he's king of the world within the first hour, or I give you my next paycheck."}
 {"scene":12}
 {"who":"phyllis","say":"Michael, everyone in the engine room drowned."}
 {"who":"michael","say":"No! Thank you, spoiler alert. You saw the movie, those of you who did. They're happy down there in the furnace room. And they're dirty and grimy and sweaty, and they're singing their ethnic songs, and... actually, that might be warehouse."}
@@ -100,7 +100,7 @@
 {"who":"captain-jack","say":["I am Captain Jack, I am captain of the ship. I'm also captain of anyone who sets foot on the ship. ",{"act":"to boarding passengers"}," Hi, welcome aboard."]}
 {"who":"michael","say":"Okay."}
 {"scene":15}
-{"who":"michael","say":"In an office, when you are ranking people, manager is higher than captain. On a boat, who knows? It's nebulose."}
+{"who":"michael","mode":"talking-head","say":"In an office, when you are ranking people, manager is higher than captain. On a boat, who knows? It's nebulose."}
 {"scene":16}
 {"who":"michael","say":"Hey, look! I'm king of the world!"}
 {"scene":17}
@@ -156,14 +156,14 @@
 {"scene":20}
 {"who":"captain-jack","say":"Keep us on a steady course. Keep a sharp eye out. I'm counting on you!"}
 {"scene":21}
-{"who":"dwight","say":"I was the youngest pilot in Pan Am history. When I was four, the pilot let me ride in the cockpit and fly the plane with him. And I was four. And I was great. And I would have landed it, but my dad wanted us to go back to our seats."}
+{"who":"dwight","mode":"talking-head","say":"I was the youngest pilot in Pan Am history. When I was four, the pilot let me ride in the cockpit and fly the plane with him. And I was four. And I was great. And I would have landed it, but my dad wanted us to go back to our seats."}
 {"scene":22}
 {"who":"captain-jack","say":"All right, all right, that was great! Now it's time for the dance contest!"}
 {"who":"michael","say":"But before that, I have to do my presentation."}
 {"who":"captain-jack","say":"Nope! Dance contest!"}
 {"who":"michael","say":"All right, we'll have a motivational dance contest! Hit it! Yeah, okay, dancing! It is a primal art form used in ancient times to express yourself with the body and communicate!"}
 {"scene":23}
-{"who":"michael","say":"Sometimes you have to take a break from being the kind of boss that's always trying to teach people things. Sometimes you have to just be the boss of dancing."}
+{"who":"michael","mode":"talking-head","say":"Sometimes you have to take a break from being the kind of boss that's always trying to teach people things. Sometimes you have to just be the boss of dancing."}
 {"scene":24}
 {"who":"dwight","manner":"singing","say":"What do you do with a drunken sailor? What do you do with a drunken sailor? What do you do with a drunken sailor early in the morning?"}
 {"who":"angela","say":"Hey, come inside and talk to me."}
@@ -200,19 +200,19 @@
 {"who":"pam","say":"Uh, I've been engaged for three years, and there's no end in sight. So... you don't wanna ask my advice."}
 {"scene":29}
 {"who":"captain-jack","say":"Suppose your office building's on fire. Jim, who would you save?"}
-{"who":"jim","say":"Um... let's see, uh...  The customer. Because the customer is king."}
+{"who":"jim","say":"Um... let's see, uh... The customer. Because the customer is king."}
 {"who":"michael","say":"Not what I was looking for, but a good thought."}
 {"who":"captain-jack","say":"He's just sucking up!"}
 {"who":"roy","say":"When you were in the Navy, did you ever almost die?"}
 {"who":"captain-jack","say":"Oh yeah, oh yeah. And I wasn't thinking about some customer. I was thinking about my first wife. The day I got back on shore, I married her."}
 {"scene":30}
-{"who":"jim","say":"You know what? I would save the receptionist. I just wanted to clear that up."}
+{"who":"jim","mode":"talking-head","say":"You know what? I would save the receptionist. I just wanted to clear that up."}
 {"scene":31}
 {"who":"roy","say":"Hello, everybody, could I have your attention for just a second? Could you listen to me for a second? We were up at the front, and we were talking about what's really important, and... Pam, I think enough is enough. I think we should set a date for our wedding. How about June 10th? Come on, let's do it! Come on, Pam!"}
 {"scene":32}
 {"who":"michael","say":"I don't want to take credit for this, but Roy and I were just having a conversation about making commitments and making choices. Right? Did I motivate you?"}
 {"who":"roy","say":"No, it was Captain Jack."}
-{"who":"michael","say":"Well... could have been either one of us, because we were pretty much saying the same thing.  Congratulations. That is great!"}
+{"who":"michael","say":"Well... could have been either one of us, because we were pretty much saying the same thing. Congratulations. That is great!"}
 {"who":"captain-jack","say":"We gotta celebrate! Hey, I got an idea, I got an idea. I can marry you right now, as captain of the ship!"}
 {"who":"michael","say":"Yes! I can marry you as regional manager of Dunder-Mifflin!"}
 {"who":"pam","say":"No, no, I want my mom and dad to be there."}
@@ -235,7 +235,7 @@
 {"who":"captain-jack","say":"Hey! Hey! What the hell is going on here?"}
 {"who":"michael","say":"It's a predicament, and it's something that each and every one of us has to think about."}
 {"scene":36}
-{"who":"michael","say":"I'm in the brig. See? The boat's not as corporate-friendly as advertised. What was the deal with the guy jumping overboard? What was... if he had just waited and heard what I had to say, he would be motivated right now and not all wet."}
+{"who":"michael","mode":"talking-head","say":"I'm in the brig. See? The boat's not as corporate-friendly as advertised. What was the deal with the guy jumping overboard? What was... if he had just waited and heard what I had to say, he would be motivated right now and not all wet."}
 {"scene":37}
 {"who":"michael","say":"Is somebody there?"}
 {"who":"jim","say":"What happened to you?"}
@@ -326,7 +326,7 @@
 {"who":"michael","say":"No, no, no. That's his punishment for not being here on time. Too bad, anchor!"}
 {"who":"toby","say":"I guess I shouldn't have stopped for dinner."}
 {"scene":43,"deleted":5}
-{"who":"dwight","say":"On the high seas, Captain Jack is the leader. On the land it's Michael. On the ramp up to the boat, I was a bit conflicted. But now that I'm here, I'll follow Captain Jack to hell and back."}
+{"who":"dwight","mode":"talking-head","say":"On the high seas, Captain Jack is the leader. On the land it's Michael. On the ramp up to the boat, I was a bit conflicted. But now that I'm here, I'll follow Captain Jack to hell and back."}
 {"scene":44,"deleted":5}
 {"who":"dwight","say":"Hey, Captain Jack, what kind of fish they got in this lake?"}
 {"who":"captain-jack","say":"Perch, bass."}
@@ -355,10 +355,10 @@
 {"who":"michael","say":"Good luck."}
 {"who":"creed","say":["Guys, E, blues. Follow me, okay? ",{"act":"playing well"}]}
 {"who":"roy","say":"Yeah!"}
-{"scene":47}
-{"who":"creed","say":"Back in the '60s, I was with the Grass Roots. We toured with Janis Joplin, The Doors, Cream. We had a lot of fun, And now I do quality assurance for a paper company. As you can imagine, drugs played a part. They still do. My work calls last about 90 seconds, and that's about as long as I can concentrate."}
-{"scene":48}
-{"who":"michael","say":"Those slide moves are just bush league. I hope I die before I'm old."}
+{"scene":47,"deleted":7}
+{"who":"creed","mode":"talking-head","say":"Back in the '60s, I was with the Grass Roots. We toured with Janis Joplin, The Doors, Cream. We had a lot of fun, And now I do quality assurance for a paper company. As you can imagine, drugs played a part. They still do. My work calls last about 90 seconds, and that's about as long as I can concentrate."}
+{"scene":48,"deleted":7}
+{"who":"michael","mode":"talking-head","say":"Those slide moves are just bush league. I hope I die before I'm old."}
 {"scene":49,"deleted":8}
 {"who":"ryan","say":[{"act":"throwing up"}]}
 {"scene":50,"deleted":9}

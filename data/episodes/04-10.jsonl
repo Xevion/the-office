@@ -1,23 +1,23 @@
 {"scene":1}
-{"who":"pam","say":"W.B. Jones is renovating their offices and their construction crews are taking up some of the parking spaces we used to get."}
-{"who":"jim","say":"So we had to park at a satellite parking lot over there."}
-{"who":"pam","say":"Which just means we get to see more of our lovely street. Tell them what we saw today Jim."}
-{"who":"jim","say":"Oh today, we saw a junk yard dog attacking the bones of a rotisserie chicken."}
-{"who":"pam","say":"Nature."}
+{"who":"pam","mode":"talking-head","say":"W.B. Jones is renovating their offices and their construction crews are taking up some of the parking spaces we used to get."}
+{"who":"jim","mode":"talking-head","say":"So we had to park at a satellite parking lot over there."}
+{"who":"pam","mode":"talking-head","say":"Which just means we get to see more of our lovely street. Tell them what we saw today Jim."}
+{"who":"jim","mode":"talking-head","say":"Oh today, we saw a junk yard dog attacking the bones of a rotisserie chicken."}
+{"who":"pam","mode":"talking-head","say":"Nature."}
 {"scene":2}
 {"who":"oscar","say":"Been here nine years. Now all of a sudden I'm supposed to park half a mile away."}
 {"who":"andy","say":"I lost a penny out of my loafers, Oscar."}
 {"scene":3}
-{"who":"kevin","say":[{"act":"sitting down, rubbing his feet"}," I will quit. As God as my witness, I will quit if this is not fixed."]}
+{"who":"kevin","mode":"talking-head","say":[{"act":"sitting down, rubbing his feet"}," I will quit. As God as my witness, I will quit if this is not fixed."]}
 {"scene":4}
-{"who":"pam","say":"Some of us like the walk more than others."}
-{"who":"kevin","manner":"off screen","say":"Hurts like hell."}
+{"who":"pam","mode":"talking-head","say":"Some of us like the walk more than others."}
+{"who":"kevin","manner":"off camera","say":"Hurts like hell."}
 {"scene":5}
 {"who":"pam","say":[{"act":"to Michael who is looking at a chair catalog"}," Did you pick a new chair? It's been awhile."]}
 {"who":"michael","say":"Pam, when I first opened this catalog, I thought I was just going to be picking out a chair."}
 {"who":"pam","say":"But instead, you found something to distract you from ever picking out a chair."}
 {"scene":6}
-{"who":"pam","say":["Michael started the process of selecting a new chair about three weeks ago. And normally I wouldn't care, but he promised me his old one. It's way better. It's one of these. ",{"act":"makes a shrrhhh sound of a chair moving downward as Pam slumps down"}," I really want it."]}
+{"who":"pam","mode":"talking-head","say":["Michael started the process of selecting a new chair about three weeks ago. And normally I wouldn't care, but he promised me his old one. It's way better. It's one of these. ",{"act":"makes a shrrhhh sound of a chair moving downward as Pam slumps down"}," I really want it."]}
 {"scene":7}
 {"who":"michael","say":[{"act":"holding up the catalog"}," Have you ever seen this woman?"]}
 {"who":"pam","say":"Her?"}
@@ -30,14 +30,14 @@
 {"who":"michael","say":["I think what I meant was that I was completely swearing off one woman. ",{"act":"whispers"}," Jan. I think that fate put this catalog in my hands."]}
 {"who":"pam","say":"Actually, I put the catalog in your hands 'cause you have to pick out a new chair."}
 {"scene":8}
-{"who":"michael","say":"What is it like being single? I like it. I like starting each day with a sense of possibility. And I'm optimistic because every day I get a little more desperate and desperate situations yield the quickest results."}
+{"who":"michael","mode":"talking-head","say":"What is it like being single? I like it. I like starting each day with a sense of possibility. And I'm optimistic because every day I get a little more desperate and desperate situations yield the quickest results."}
 {"scene":9}
 {"who":"michael","say":["Ladies and gentleman, would you please open your supply catalogs and kindly turn to page 85. ",{"act":"phone rings"}]}
-{"who":"creed","manner":"on phone","say":"Yo, is this his new chair?"}
-{"who":"pam","manner":"on phone","say":"No, he hasn't picked one yet."}
-{"who":"creed","manner":"on phone","say":"Daat!"}
+{"who":"creed","manner":"on the phone","say":"Yo, is this his new chair?"}
+{"who":"pam","manner":"on the phone","say":"No, he hasn't picked one yet."}
+{"who":"creed","manner":"on the phone","say":"Daat!"}
 {"scene":10}
-{"who":"creed","say":"When Pam gets Michael's old chair, I get Pam's old chair. Then I'll have two chairs. Only one to go."}
+{"who":"creed","mode":"talking-head","say":"When Pam gets Michael's old chair, I get Pam's old chair. Then I'll have two chairs. Only one to go."}
 {"scene":11}
 {"who":"michael","say":"I am ready to start dating again. Getting back on the market. So, FYI, for those of you who are thinking about fixing me up with any of your friends, use the woman on page 85 as a template. That will be all."}
 {"scene":12}
@@ -70,7 +70,7 @@
 {"who":"phyllis","say":"No, alright no, she can't fit in a row boat."}
 {"who":"michael","say":"Damn it, I knew it! I knew it Phyllis! OK!"}
 {"scene":15}
-{"who":"michael","say":"What is wrong with these people? I would do anything for them and they're just hanging me out to dry."}
+{"who":"michael","mode":"talking-head","say":"What is wrong with these people? I would do anything for them and they're just hanging me out to dry."}
 {"scene":16}
 {"who":"michael","say":"Dating shouldn't be hard for somebody like me, but it is and you know why? Because nobody here is willing to help me. Nothing would ever get done in this office without a formal request, would it? Well, fine. Here goes."}
 {"who":"angela","say":"I don't think that this is--"}
@@ -108,7 +108,7 @@
 {"who":"wendys-phone-operator","say":"This isn't Wendy."}
 {"who":"michael","say":"Oh, I'm sorry, could you put her on please?"}
 {"who":"wendys-phone-operator","say":"Dude, this is a Wendy's restaurant."}
-{"who":"michael","manner":"under breath","say":"Damn it Kevin. OK, umm, could I just have a frosty and a baked potato please?"}
+{"who":"michael","manner":"under their breath","say":"Damn it Kevin. OK, umm, could I just have a frosty and a baked potato please?"}
 {"who":"wendys-phone-operator","say":"You have to come to the restaurant to order food."}
 {"who":"michael","say":"Well, I'll send somebody to come pick it up. Just have it ready."}
 {"who":"wendys-phone-operator","say":"It's ready now."}
@@ -118,9 +118,9 @@
 {"who":"dwight","say":"I wrote that. Michael, you shouldn't have to settle. This is my pledge to you. I will find her and I will bring her to you and as God as my witness, she shall bear your fruit."}
 {"who":"michael","say":["That sounds good. ",{"act":"both smile"}," Go get her. Wa-Wait, wait, wait, wait. First, go to Wendy's, get my food. Come back and then go."]}
 {"scene":20}
-{"who":"dwight","manner":"on phone","say":"That is fantastic. Thank you, thank you very much. This is just what I needed."}
+{"who":"dwight","manner":"on the phone","say":"That is fantastic. Thank you, thank you very much. This is just what I needed."}
 {"scene":21}
-{"who":"dwight","say":["The furniture company gave me the name of the advertising agency. They gave me the name of the photographer. The photographer, a Spaniard, used a Wilkes-Barre modeling agency. The agency gave me the following information. ",{"act":"reads from notepad"}," Deborah Shoshlefski. 142 South Windsor Lane. Dead. Car accident. Case closed."]}
+{"who":"dwight","mode":"talking-head","say":["The furniture company gave me the name of the advertising agency. They gave me the name of the photographer. The photographer, a Spaniard, used a Wilkes-Barre modeling agency. The agency gave me the following information. ",{"act":"reads from notepad"}," Deborah Shoshlefski. 142 South Windsor Lane. Dead. Car accident. Case closed."]}
 {"scene":22}
 {"who":"michael","say":["She's dead? ",{"act":"Dwight makes knife slitting noise"}," She's so young."]}
 {"who":"dwight","say":"She was so young and now she is dead. As dead as every dead animal who has ever died."}
@@ -135,15 +135,15 @@
 {"who":"pam","say":["No, I mean it. ",{"act":"walks towards Michael"}," She's really nice and sweet and you guys might actually get along. ",{"act":"hands over card to Michael"}]}
 {"who":"michael","say":"I don't, I don't think I'm ready. Is she hot?"}
 {"scene":23}
-{"who":"pam","say":"I'm setting Michael up with my land lady. She's really sweet and... whatever, I just can't take Michael like this."}
+{"who":"pam","mode":"talking-head","say":"I'm setting Michael up with my land lady. She's really sweet and... whatever, I just can't take Michael like this."}
 {"scene":24}
-{"who":"michael","say":"No question about it, I am ready to get hurt again."}
+{"who":"michael","mode":"talking-head","say":"No question about it, I am ready to get hurt again."}
 {"scene":25}
 {"who":"kevin","say":"We need to assemble the five families."}
 {"who":"michael","say":[{"act":"while brushing teeth with an electric toothbrush"}," No, not the five families."]}
 {"who":"kevin","say":"We have to."}
 {"scene":26}
-{"who":"kevin","say":"The five families are the five companies of Scranton Business Park. The bosses rarely meet. There's Michael Scott, Regional Manager, Dunder Mifflin. Bob Vance, Vance Refrigeration. Paul Faust of Disaster Kits Limited. They call him \"Cool Guy Paul.\" W.B. Jones of W.B. Jones Heating and Air. Grade A Bad Ass. And Bill Cress of Cress Tool and Dye. Bill Cress is super old and really mean."}
+{"who":"kevin","mode":"talking-head","say":"The five families are the five companies of Scranton Business Park. The bosses rarely meet. There's Michael Scott, Regional Manager, Dunder Mifflin. Bob Vance, Vance Refrigeration. Paul Faust of Disaster Kits Limited. They call him \"Cool Guy Paul.\" W.B. Jones of W.B. Jones Heating and Air. Grade A Bad Ass. And Bill Cress of Cress Tool and Dye. Bill Cress is super old and really mean."}
 {"scene":27}
 {"who":"michael","say":[{"act":"still brushing teeth"}," Sorry, I don't have time for this right now. I'm trying to get a date with Pam's hot friend. And she needs to meet me right now."]}
 {"who":"kevin","to":"andy","say":"I'm calling the meeting anyway."}
@@ -166,7 +166,7 @@
 {"who":"michael","say":["You wanna see what I walked out on? This is gonna blow your mind. ",{"act":"holds up cell phone with a picture of Jan"}," Look at that."]}
 {"who":"margaret","say":"She's beautiful."}
 {"who":"michael","say":"Yeah. Yeah, and you can't see her whole body. Down here, she's got a boob job. Just... she was just crazy smart and really manipulative and I don't know."}
-{"who":"jan","manner":"on phone","say":["Michael? Hello? Michael? ",{"act":"Michael hangs up phone"}]}
+{"who":"jan","manner":"on the phone","say":["Michael? Hello? Michael? ",{"act":"Michael hangs up phone"}]}
 {"who":"margaret","say":"I'm gonna head out."}
 {"who":"michael","say":"Oh, OK. Well, umm... I enjoyed this conversation. It was very nice. It was like talking to the sweet old lady on the bus."}
 {"who":"margaret","say":"That's incredibly rude."}
@@ -188,7 +188,7 @@
 {"who":"wb-jones","say":"OK."}
 {"who":"paul","say":"We good? OK. Could have done this over e-mail."}
 {"scene":32}
-{"who":"kevin","say":["After Stacy left, things did not go well for awhile. And, and it was hard to see... ",{"act":"starts breaking up"}," It's just nice to win one."]}
+{"who":"kevin","mode":"talking-head","say":["After Stacy left, things did not go well for awhile. And, and it was hard to see... ",{"act":"starts breaking up"}," It's just nice to win one."]}
 {"scene":33}
 {"who":"michael","say":"Margaret the land lady? Really Pam, is that what you think of me?"}
 {"who":"pam","say":"She's sweet and cute. I thought you'd get along."}
@@ -214,7 +214,7 @@
 {"who":"jim","say":"And when it happens, it's going to kick your ass, Beesly. So... stay sharp."}
 {"who":"pam","say":"I've been warned."}
 {"scene":34}
-{"who":"jim","say":["I am not kidding. ",{"act":"shows camera an engagement ring"}," Got it a week after we started dating."]}
+{"who":"jim","mode":"talking-head","say":["I am not kidding. ",{"act":"shows camera an engagement ring"}," Got it a week after we started dating."]}
 {"scene":35}
 {"who":"michael","say":["I don't know man. I was with Jan for so long. I was excited about meeting somebody new. Put my heart out there. It's just... ",{"act":"sighs"}]}
 {"who":"dwight","say":"You know what you need? Closure."}
@@ -231,7 +231,7 @@
 {"who":"jim","say":["Nice. ",{"act":"fist bumps Kevin"}]}
 {"who":"andy","say":"Yeah, there it is. You're welcome."}
 {"scene":37}
-{"who":"andy","say":"Did I do this for me? No, I did this for the little guy. For Joe Sixpack. The guy who wakes up every morning in his four hundred dollar a month apartment, wonders how's he gonna pay his mortgage that month. Wonders how he's gonna fill his car up with oil. Wonders how I'm gonna pay my kid's orphanage bills. That guy shouldn't have to wonder where he's gonna park."}
+{"who":"andy","mode":"talking-head","say":"Did I do this for me? No, I did this for the little guy. For Joe Sixpack. The guy who wakes up every morning in his four hundred dollar a month apartment, wonders how's he gonna pay his mortgage that month. Wonders how he's gonna fill his car up with oil. Wonders how I'm gonna pay my kid's orphanage bills. That guy shouldn't have to wonder where he's gonna park."}
 {"scene":38}
 {"who":"michael","say":[{"act":"looking at the chair model's headstone"}," How did she die?"]}
 {"who":"dwight","say":"I guess you could say she died of blunt force trauma and blood loss. She got in a car accident and plowed into the side of an airplane hanger."}
@@ -259,67 +259,67 @@
 {"who":"michael","say":"Return."}
 {"who":"dwight","say":"Rhythm and blues..."}
 {"who":"michael","say":["This'll be ",{"act":"with Dwight"}," the day that I died."]}
-{"scene":42}
-{"who":"michael","say":["It is moving day.  I have spent the last month here at Dwight's lovely farm, taking a little bit of a vacation, clearing my head after Jan and I, um ",{"act":"Dwight puts his fingers to his head and makes a shooting noise"}," ssp... No, I did not kill her.  We were just at different places in our lives.  No, I thought I'd be the bigger man and allow her to stay at the condo.  She has since moved on; she is staying with her sister in Scottsdale.  Fresh outlook, and it's all good."]}
+{"scene":42,"deleted":1}
+{"who":"michael","mode":"talking-head","say":["It is moving day. I have spent the last month here at Dwight's lovely farm, taking a little bit of a vacation, clearing my head after Jan and I, um ",{"act":"Dwight puts his fingers to his head and makes a shooting noise"}," ssp... No, I did not kill her. We were just at different places in our lives. No, I thought I'd be the bigger man and allow her to stay at the condo. She has since moved on; she is staying with her sister in Scottsdale. Fresh outlook, and it's all good."]}
 {"who":"dwight","say":"Okay, so look that over, make sure it's accurate."}
-{"who":"michael","say":"Oh.  What is this?"}
+{"who":"michael","say":"Oh. What is this?"}
 {"who":"dwight","say":"Your bill, minus the ten percent Dunder Mifflin corporate discount."}
-{"who":"michael","say":"You were charging me?  I'm your friend."}
-{"who":"dwight","say":"You occupied the America room for six weeks.  That's our most popular room."}
+{"who":"michael","say":"You were charging me? I'm your friend."}
+{"who":"dwight","say":"You occupied the America room for six weeks. That's our most popular room."}
 {"who":"michael","say":"There was no other guest the entire time I was here."}
-{"who":"dwight","say":"Right.  Because you were in the America room.  In an election year."}
-{"who":"michael","say":["Okay.  All right, Dwight.  Take my money.  Go ahead.  Keep in mind that this whole thing was just a business transaction.  The late nights, the talks, the slumber parties, the crying jags, that was all business, that had nothing to do with friendship, and being friends.  Just ring me up.  Go ahead ",{"act":"Dwight tears up bill"},"."]}
+{"who":"dwight","say":"Right. Because you were in the America room. In an election year."}
+{"who":"michael","say":["Okay. All right, Dwight. Take my money. Go ahead. Keep in mind that this whole thing was just a business transaction. The late nights, the talks, the slumber parties, the crying jags, that was all business, that had nothing to do with friendship, and being friends. Just ring me up. Go ahead ",{"act":"Dwight tears up bill"},"."]}
 {"who":"michael","say":"Thank you, Dwight."}
 {"who":"dwight","say":"We don't take debit cards, anyway."}
 {"who":"michael","say":"Dwight, little help with the bags, please."}
-{"scene":43}
-{"who":"michael","say":"So, what about you, Angela?  Do you have any single friends?"}
+{"scene":43,"deleted":2}
+{"who":"michael","say":"So, what about you, Angela? Do you have any single friends?"}
 {"who":"angela","say":"I don't."}
 {"who":"michael","say":"A cute little religious type, someone who wears a uniform, or..."}
 {"who":"angela","say":"A Catholic schoolgirl?"}
 {"who":"michael","say":"No, no, obviously older."}
 {"who":"angela","say":"A nun?"}
-{"scene":44}
-{"who":"michael","say":"Love.  Marriage.  Baby carriage.  Those have been my goals ever since I heard that song.  Jan and I had love.  We did not have marriage.  We did have a baby carriage, which I got her for bringing groceries home, after she got a DUI."}
-{"scene":45}
+{"scene":44,"deleted":2}
+{"who":"michael","mode":"talking-head","say":"Love. Marriage. Baby carriage. Those have been my goals ever since I heard that song. Jan and I had love. We did not have marriage. We did have a baby carriage, which I got her for bringing groceries home, after she got a DUI."}
+{"scene":45,"deleted":2}
 {"who":"kelly","say":"Hi, Michael."}
 {"who":"michael","say":[{"act":"sitting at her desk"}," Hey, Kelly."]}
 {"who":"kelly","say":"Yeah, what are you doing here?"}
-{"who":"michael","say":"Nothing.  Just hangin'.  Chillin'.  No agenda.  Would you consider hookin' me up with one of your friends?"}
-{"who":"kelly","say":"Oh, all my friends are crazy.  My one friend, Brianna..."}
+{"who":"michael","say":"Nothing. Just hangin'. Chillin'. No agenda. Would you consider hookin' me up with one of your friends?"}
+{"who":"kelly","say":"Oh, all my friends are crazy. My one friend, Brianna..."}
 {"who":"michael","say":"Yeah?"}
 {"who":"kelly","say":"Oh, my God..."}
-{"who":"michael","say":"That's hilarious.  What's her number?"}
+{"who":"michael","say":"That's hilarious. What's her number?"}
 {"who":"kelly","say":"She's 23."}
 {"who":"michael","say":"Mmm... nah, that's too young."}
 {"who":"kelly","say":"Actually, I know a ton of people that I can set you up with!"}
 {"who":"michael","say":"Oh."}
-{"who":"kelly","say":["Some of my friends' parents, they're getting divorced now.  ",{"act":"Michael gets up and starts walking away"}," So I think some of those, like, older ladies, they're really looking for a guy to go on a date with."]}
-{"scene":46}
-{"who":"michael","say":[{"act":"'Rita Klondike 507' is written on an index card"}," All right, time's up!  Pencils down.  Please pass your future Mrs. Michael Scotts forward."]}
-{"scene":47}
-{"who":"toby","say":"Forcing your employees to set you up is not a, uh, uh, technical violation of any Dunder Mifflin rule.  You know, but neither is forcing them to help you with a shot-by-shot remake of Indiana Jones.  Huh-how do you make a rule book like that?"}
-{"scene":48}
+{"who":"kelly","say":["Some of my friends' parents, they're getting divorced now. ",{"act":"Michael gets up and starts walking away"}," So I think some of those, like, older ladies, they're really looking for a guy to go on a date with."]}
+{"scene":46,"deleted":3}
+{"who":"michael","say":[{"act":"'Rita Klondike 507' is written on an index card"}," All right, time's up! Pencils down. Please pass your future Mrs. Michael Scotts forward."]}
+{"scene":47,"deleted":3}
+{"who":"toby","mode":"talking-head","say":"Forcing your employees to set you up is not a, uh, uh, technical violation of any Dunder Mifflin rule. You know, but neither is forcing them to help you with a shot-by-shot remake of Indiana Jones. Huh-how do you make a rule book like that?"}
+{"scene":48,"deleted":3}
 {"who":"michael","say":"Pammy?"}
 {"who":"pam","say":"I don't have anybody."}
 {"who":"michael","say":"You don't have one single girlfriend?"}
 {"who":"pam","say":"No..."}
-{"who":"michael","say":"I'm not looking for a perfect 10 here, just somebody to hang out with.  Just fun, healthy young woman."}
+{"who":"michael","say":"I'm not looking for a perfect 10 here, just somebody to hang out with. Just fun, healthy young woman."}
 {"who":"pam","say":"Sorry."}
 {"who":"michael","say":"A kindergarten teacher, who is great with kids, maybe an ex-model, and now she wants to do something with her brain?"}
 {"who":"pam","say":"No, I don't, I..."}
 {"who":"michael","say":"How 'bout a professional volleyball player who models on the side?"}
 {"who":"pam","say":"I just..."}
-{"who":"michael","say":["You know, just a fun, guh, look, there, here, it doesn't have to be a model.  I'm not, don't rule out model, but just in terms of models, there are like twenty different categories.  There's face models, hand models, body models ",{"act":"Jim raises hand"}," - yes."]}
+{"who":"michael","say":["You know, just a fun, guh, look, there, here, it doesn't have to be a model. I'm not, don't rule out model, but just in terms of models, there are like twenty different categories. There's face models, hand models, body models ",{"act":"Jim raises hand"}," - yes."]}
 {"who":"jim","say":"I actually know a sex model."}
 {"who":"michael","say":"Really?"}
-{"who":"jim","say":"Yep.  Yeah.  She's blind, is that a problem?"}
+{"who":"jim","say":"Yep. Yeah. She's blind, is that a problem?"}
 {"who":"michael","say":"No, I am, it's all about the personality, Jim."}
 {"who":"jim","say":"Okay."}
 {"who":"pam","say":"Are you talking about Beverley?"}
 {"who":"jim","say":"Yes."}
-{"who":"pam","say":"Because she's not a sex model.  She's a tollbooth operator."}
+{"who":"pam","say":"Because she's not a sex model. She's a tollbooth operator."}
 {"who":"jim","say":"Oh, yeah."}
 {"who":"michael","say":"Send me a picture."}
-{"scene":49}
-{"who":"michael","say":"So far, these are my leads.  A blind tollbooth operator and a twelve hundred pound catcher.  It's a start."}
+{"scene":49,"deleted":3}
+{"who":"michael","mode":"talking-head","say":"So far, these are my leads. A blind tollbooth operator and a twelve hundred pound catcher. It's a start."}

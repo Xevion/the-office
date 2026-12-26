@@ -1,10 +1,10 @@
 {"scene":1}
-{"who":"michael","say":["Tonight is the Dundies, the annual employee awards night here at Dunder Mifflin. ",{"act":"holds up a trophy of a business man"}," And this is everybody's favorite day. Everybody looks forward to it, because, you know, a lot of the people here don't get trophies, very often. Like Meredith or Kevin, I mean, who's gonna give Kevin an award? Dunkin' Donuts? Plus, bonus, it's really, really funny. So I, you know, an employee will go home, and he'll tell his neighbor, \"Hey, did you get an award?\" And the neighbor will say, \"No man. I mean, I slave all day and nobody notices me.\" Next thing you know, employee smells something terrible coming from neighbor's house. Neighbor's hanged himself due to lack of recognition. So..."]}
+{"who":"michael","mode":"talking-head","say":["Tonight is the Dundies, the annual employee awards night here at Dunder Mifflin. ",{"act":"holds up a trophy of a business man"}," And this is everybody's favorite day. Everybody looks forward to it, because, you know, a lot of the people here don't get trophies, very often. Like Meredith or Kevin, I mean, who's gonna give Kevin an award? Dunkin' Donuts? Plus, bonus, it's really, really funny. So I, you know, an employee will go home, and he'll tell his neighbor, \"Hey, did you get an award?\" And the neighbor will say, \"No man. I mean, I slave all day and nobody notices me.\" Next thing you know, employee smells something terrible coming from neighbor's house. Neighbor's hanged himself due to lack of recognition. So..."]}
 {"scene":2}
 {"who":"jim","say":"So, you ready for the... the Dundies?"}
 {"who":"pam","say":"Ugh..."}
 {"scene":3}
-{"who":"pam","say":"You know what they say about a car wreck, where it's so awful you can't look away? The Dundies are like a car wreck that you want to look away, but you have to stare at it because your boss is making you."}
+{"who":"pam","mode":"talking-head","say":"You know what they say about a car wreck, where it's so awful you can't look away? The Dundies are like a car wreck that you want to look away, but you have to stare at it because your boss is making you."}
 {"scene":4}
 {"who":"michael","say":[{"act":"in a Fat Albert voice"}," Hey hey hey! It's Fat Halpert."]}
 {"who":"jim","say":"What?"}
@@ -16,25 +16,25 @@
 {"who":"dwight","say":"Mine are at home in a display case above my bed."}
 {"who":"michael","say":"Gyaaah. T.M.I. T.M.I my friends."}
 {"scene":6}
-{"who":"michael","say":"T.M.I.? Too much information. Ah, it's just easier to say T.M.I. I used to say \"Don't go there\" but that's... lame."}
+{"who":"michael","mode":"talking-head","say":"T.M.I.? Too much information. Ah, it's just easier to say T.M.I. I used to say \"Don't go there\" but that's... lame."}
 {"scene":7}
 {"who":"michael","say":"And here we have Stanley the Manly. Now Stanley is a Dundie all-star, aren't you Stan? Why don't you, ah, show them some of your bling."}
 {"who":"stanley","say":"I don't know where they are, I think I threw them out."}
 {"who":"michael","say":"Oh, no you di-int."}
 {"who":"stanley","say":"I think I did."}
 {"who":"michael","say":"W-why did you..."}
-{"who":"stanley","say":"Say, we got to order some more apa-teezers this time.  We ran out last year, remember?"}
-{"who":"michael","say":["Yes we should. I... you know what?  I wanted one of those skillets of cheese, but when I got off stage, ",{"act":"turns to Kevin"}," someone had eaten all of them."]}
+{"who":"stanley","say":"Say, we got to order some more apa-teezers this time. We ran out last year, remember?"}
+{"who":"michael","say":["Yes we should. I... you know what? I wanted one of those skillets of cheese, but when I got off stage, ",{"act":"turns to Kevin"}," someone had eaten all of them."]}
 {"scene":8}
 {"who":"michael","say":[{"act":"in video"}," To Oscar Martinez it's the \"Show Me the Money\" award! Yeah!"]}
 {"scene":9}
-{"who":"pam","say":"Michael has taped every Dundies awards and now, he's making me look through hours of footage to find highlights."}
+{"who":"pam","mode":"talking-head","say":"Michael has taped every Dundies awards and now, he's making me look through hours of footage to find highlights."}
 {"scene":10}
 {"who":"oscar","say":[{"act":"in video"}," That's supposed to be confidential."]}
 {"who":"michael","say":[{"act":"in video"}," He has the award-ah! ...it's a type of song that we are going to play for the ladies. Hit it, Dwight!"]}
-{"who":"none","say":[{"act":"Dwight starts playing the tune of \"Mambo No. 5\" by Lou Bega on his recorder"}]}
+{"act":"Dwight starts playing the tune of \"Mambo No. 5\" by Lou Bega on his recorder"}
 {"who":"michael","say":[{"act":"singing along to tune on video"}," A little bit of Paaam, all night long, a little bit of Angela on the thing..."]}
-{"who":"none","say":[{"act":"Somebody sits in front of the camera on the video, so even though nothing can be seen, Michael can still be heard"}]}
+{"act":"Somebody sits in front of the camera on the video, so even though nothing can be seen, Michael can still be heard"}
 {"who":"michael","say":[{"act":"in video"},"...a little bit of Phyllis everywhere..."]}
 {"who":"pam","say":"Oh, yeah, this is the part where Kevin sat in front of the camcorder all night. It's great."}
 {"who":"michael","manner":"on video","say":"...a little bit of Roooy eating chicken crispers... ...a little bit of Jim with some ribs, a little bit of..."}
@@ -57,22 +57,22 @@
 {"who":"pam","say":"Okay, now I'm laughing at you."}
 {"scene":13}
 {"who":"michael","say":[{"act":"talking to the speakerphone"}," Will her highness, Jan Levinson-Gould, be descending from her corporate throne this evening to visit us lowly serfs here at Dunder Mifflin Scranton?"]}
-{"who":"jan","manner":"on speaker phone","say":"It's a, it's, it's a two and a half hour drive from New York, Michael."}
-{"who":"michael","say":"Well, you could take the bus.  You could work on the way here. Sleep on the way home."}
+{"who":"jan","manner":"on speakerphone","say":"It's a, it's, it's a two and a half hour drive from New York, Michael."}
+{"who":"michael","say":"Well, you could take the bus. You could work on the way here. Sleep on the way home."}
 {"who":"jan","say":"No."}
 {"who":"michael","say":"Wuh... Come on, Jan. This is important. I mean, this is, this is, validation to my employees here that you and corporate approve of this. So..."}
 {"who":"jan","say":"No, we don't approve of this Michael. I mean, y-you only had the budget for one office party a year, so... we're not paying for this."}
 {"who":"michael","say":"Um..."}
-{"who":"none","say":[{"act":"Michael looks at the camera and motions for the camera to leave the office"}]}
+{"act":"Michael looks at the camera and motions for the camera to leave the office"}
 {"who":"michael","manner":"to camera","say":"Could you...?"}
 {"who":"jan","say":"Are you there Michael?"}
 {"who":"michael","say":"Yeah, I'm here, I just wanted to, uh, talk to you for a second about that."}
-{"who":"none","say":[{"act":"Michael closes the blinds"}]}
-{"who":"none","say":[{"act":"The camera tries to find a crack in the blinds"}]}
+{"act":"Michael closes the blinds"}
+{"act":"The camera tries to find a crack in the blinds"}
 {"who":"michael","say":"Um, what, ah, what is, I mean..."}
-{"who":"none","say":[{"act":"The camera pans around to reception, Pam is listening"}]}
+{"act":"The camera pans around to reception, Pam is listening"}
 {"who":"michael","say":"...come on, Jan!"}
-{"who":"none","say":[{"act":"The camera goes to a side of Michael's office where the blinds are still partially open"}]}
+{"act":"The camera goes to a side of Michael's office where the blinds are still partially open"}
 {"who":"michael","say":"You're dropping an A-Bomb on me here."}
 {"who":"jan","say":"Really? I'm dropping an atomic bomb on you?"}
 {"who":"michael","say":"Well, yeah, I mean, what is..."}
@@ -85,11 +85,11 @@
 {"who":"jan","say":"Okay, well, I don't understand why anyone would have a tsunami FUN raiser, Michael. I mean, that doesn't even make sense."}
 {"who":"michael","say":"Well, I think a lot of people were very affected by the footage."}
 {"scene":14}
-{"who":"michael","say":["This is a little character I like to do ",{"act":"places a green turban with a yellow feather on his head"},", it is, uh, loosely based on Karnack, one of Carson's classic characters. ",{"act":"puts an envelope to his head"}," Here we go. The PLO, the IRA, and the hot dog stand behind the warehouse. ",{"act":"tears open envelope and pulls out card"}," \"Name three businesses that have a better health care plans than Dunder Mifflin.\"  Here's the problem. There's no open bar because of Jan and it's the reason why comedy clubs have a two drink minimum. It'll be fine, I just...wish people were going to be drunk."]}
+{"who":"michael","mode":"talking-head","say":["This is a little character I like to do ",{"act":"places a green turban with a yellow feather on his head"},", it is, uh, loosely based on Karnack, one of Carson's classic characters. ",{"act":"puts an envelope to his head"}," Here we go. The PLO, the IRA, and the hot dog stand behind the warehouse. ",{"act":"tears open envelope and pulls out card"}," \"Name three businesses that have a better health care plans than Dunder Mifflin.\" Here's the problem. There's no open bar because of Jan and it's the reason why comedy clubs have a two drink minimum. It'll be fine, I just...wish people were going to be drunk."]}
 {"scene":15}
-{"who":"none","say":[{"act":"Phyllis catches Dwight trying to sneak into the girls bathroom"}]}
+{"act":"Phyllis catches Dwight trying to sneak into the girls bathroom"}
 {"who":"phyllis","say":"Dwight, get out of here!!"}
-{"who":"none","say":[{"act":"The door swings open and Dwight is being pushed out by Phyllis"}]}
+{"act":"The door swings open and Dwight is being pushed out by Phyllis"}
 {"who":"dwight","say":"No, no, no, no..."}
 {"who":"phyllis","say":"What were you doing in the ladies room?!"}
 {"who":"dwight","say":"...no, no, no, no, it's not what you think."}
@@ -102,8 +102,8 @@
 {"scene":16}
 {"who":"michael","say":[{"act":"in video"}," The Dundie award for \"Longest Engagement\" goes to Pam Beesley."]}
 {"who":"michael","say":["Pam, everybody! ",{"act":"starts clapping"}]}
-{"who":"none","say":[{"act":"Pam just sits there stirring her drink, rolls her eyes and glances over at Jim"}]}
-{"who":"none","say":[{"act":"Jim, at the adjacent table, crosses his arms and glances over at Pam, both look annoyed"}]}
+{"act":"Pam just sits there stirring her drink, rolls her eyes and glances over at Jim"}
+{"act":"Jim, at the adjacent table, crosses his arms and glances over at Pam, both look annoyed"}
 {"who":"michael","say":"Whoooo! When is that girl gonna get married? That's what I have to say. Ah, Roy's accepting."}
 {"who":"roy","manner":"on video","say":"Yes."}
 {"who":"michael","manner":"on video","say":"Thank you Roy. Are there any words you'd like to say, on Pam's behalf?"}
@@ -139,15 +139,15 @@
 {"who":"dwight","say":[{"act":"clapping"}," Best Dundies ever."]}
 {"scene":21}
 {"who":"dwight","say":"Welcome to the eighth annual Dundies awards."}
-{"who":"none","say":[{"act":"Quick cut to everybody talking and ignoring Dwight"}]}
+{"act":"Quick cut to everybody talking and ignoring Dwight"}
 {"who":"dwight","say":["Before we get started, a few announcements. Keep your acceptance speeches short, I have wrap it up music, and I'm not afraid to use it. ",{"act":"points"}," Devon!"]}
 {"scene":22}
-{"who":"michael","say":["\"The Dundies, how can I explain it? Awards you like to hate it. I'm psyched you all made it. You never had to work so hard and feel that no one notices you.  You're just a name and number and no one even says hello.\" ",{"act":"to Ryan"}," Card!"]}
+{"who":"michael","say":["\"The Dundies, how can I explain it? Awards you like to hate it. I'm psyched you all made it. You never had to work so hard and feel that no one notices you. You're just a name and number and no one even says hello.\" ",{"act":"to Ryan"}," Card!"]}
 {"scene":23}
-{"who":"oscar","say":"The Dundies are kind of like a kid's birthday party, and you go, and there's really nothing for you to do there. But the kid's having a really good time, so you're, kind of there. That's-that's kind of what it's like."}
+{"who":"oscar","mode":"talking-head","say":"The Dundies are kind of like a kid's birthday party, and you go, and there's really nothing for you to do there. But the kid's having a really good time, so you're, kind of there. That's-that's kind of what it's like."}
 {"scene":24}
 {"who":"michael","say":"\"You down with The Dundies? You down with the Dundie-\""}
-{"who":"none","say":[{"act":"The music stops, Michael looks back at Dwight"}]}
+{"act":"The music stops, Michael looks back at Dwight"}
 {"who":"dwight","say":"The waitress tripped on the cord."}
 {"who":"michael","say":["Alright, alright, joke landed. So we are here, thank you all for coming to the 2005 Dundie awards. ",{"act":"takes off sweater to reveal tuxedo"}," I am your host, Michael Scott. And I just want to tell you please, please, do not drink and drive. Because you may hit a bump and spill the drink!"]}
 {"scene":25}
@@ -158,7 +158,7 @@
 {"who":"stanley","say":"I did, my wife's name is Terri."}
 {"who":"michael","say":"Well, I'm looking forward to meeting Terri."}
 {"who":"stanley","say":"It's this person who's hand I'm holding Michael."}
-{"who":"none","say":[{"act":"Michael is dumbfounded, Dwight pushes a button on his keyboard that says, \"OHHH, YEAHHHH.\""}]}
+{"act":"Michael is dumbfounded, Dwight pushes a button on his keyboard that says, \"OHHH, YEAHHHH.\""}
 {"scene":26}
 {"who":"michael","say":[{"act":"to Dwight, in a low voice"}," Shut it. ",{"act":"normal voice"}," Um, good. Speaking of relationships, of all, all way shapes and forms. Um, I was out on a very, very hot date with a girl from HR, Dwight."]}
 {"who":"dwight","say":"Really? We don't have any girls from HR."}
@@ -184,14 +184,14 @@
 {"scene":31}
 {"who":"michael","say":"And now... to someone who quietly goes about their job, but always seems to land the biggest accounts..."}
 {"who":"michael","say":"...the \"Busiest Beaver\" award goes to Phyllis Lapin."}
-{"who":"none","say":[{"act":"Everybody starts clapping, Phyllis gets out of her booth and makes her way to Michael, she gives Jim a high five along the way"}]}
+{"act":"Everybody starts clapping, Phyllis gets out of her booth and makes her way to Michael, she gives Jim a high five along the way"}
 {"who":"michael","say":"Yeah, way to go Phyllis. Nice work, per usual."}
 {"who":"phyllis","say":"This says \"Bushiest Beaver\"."}
 {"who":"michael","say":"What? I told them busiest...idiots."}
 {"who":"phyllis","say":"It's, it's fine."}
 {"who":"michael","say":"Well, we'll fix it up. You don't have to display that."}
 {"scene":32}
-{"who":"none","say":[{"act":"Pam and Roy are at the truck, arguing."}]}
+{"act":"Pam and Roy are at the truck, arguing."}
 {"who":"pam","say":"...because that's what happens every time!"}
 {"who":"roy","say":"...talking about? He's a jackass every year."}
 {"who":"pam","say":"No."}
@@ -200,7 +200,7 @@
 {"who":"roy","say":"Pam. Go."}
 {"who":"pam","say":"If you would have asked me that, then you would know."}
 {"scene":33}
-{"who":"none","say":[{"act":"Michael has false teeth in and glasses with squinted eyes on them"}]}
+{"act":"Michael has false teeth in and glasses with squinted eyes on them"}
 {"who":"michael","say":[{"act":"in a stereotypical oriental accent"}," Herro everybodeeee. I'm gonna cwall Jan Revinson-Gould."]}
 {"scene":34}
 {"who":"jim","say":"Hey! How are ya? I thought you left?"}
@@ -212,26 +212,26 @@
 {"who":"pam","say":"Oh good, I'm just in time for Ping."}
 {"who":"jim","say":"Yeah."}
 {"who":"michael","say":[{"act":"doing impression"}," Oh, dat wir be fwar. Ah, me so horny."]}
-{"who":"none","say":[{"act":"The camera zooms to an Asian customer behind Michael, she is looking at Michael in disbelief"}]}
+{"act":"The camera zooms to an Asian customer behind Michael, she is looking at Michael in disbelief"}
 {"who":"michael","say":"Right? You know wat I'm talking 'bout."}
 {"scene":36}
 {"who":"pam","say":[{"act":"to an off camera waiter and still clutching Jim's beer"}," Can I get a drink?"]}
 {"scene":37}
 {"who":"michael","say":"This next award goes to somebody, who really, lights up the office."}
-{"who":"none","say":[{"act":"Cut to Pam still drinking the beer"}]}
+{"act":"Cut to Pam still drinking the beer"}
 {"who":"michael","say":"Somebody, who I think a lot of us, cannot keep, from checking out. The \"Hottest in the Office\" award goes to... ...Ryan the temp!"}
 {"who":"michael","say":["Yeah. ",{"act":"singing to music"}," \"Hidy ho, you sexy thang. You sexy thang you.\" Here you go."]}
 {"scene":38}
-{"who":"ryan","say":"What am I going to do with the award? Nothing. I-I don't know what I'm going to do. That's the least of my...concerns right now."}
+{"who":"ryan","mode":"talking-head","say":"What am I going to do with the award? Nothing. I-I don't know what I'm going to do. That's the least of my...concerns right now."}
 {"scene":39}
-{"who":"michael","say":"And the \"Tight Ass\" award goes to Angela.  Not only because she is everybody's favorite stickler, but because she has, a great caboose.  So...come on down."}
+{"who":"michael","say":"And the \"Tight Ass\" award goes to Angela. Not only because she is everybody's favorite stickler, but because she has, a great caboose. So...come on down."}
 {"who":"angela","say":"No."}
 {"scene":40}
 {"who":"jim","say":[{"act":"Pam starts sipping an empty glass"}," I think those might be empty."]}
 {"who":"pam","say":["No, no. 'Cause the ice melts and then it's like second drink! ",{"act":"laughs"}]}
 {"who":"jim","say":"Second drink?"}
 {"scene":41}
-{"who":"michael","say":"The \"Spicy Curry\" award goes to our very own Kelly Kapoor!  Get on up here. Here you go."}
+{"who":"michael","say":"The \"Spicy Curry\" award goes to our very own Kelly Kapoor! Get on up here. Here you go."}
 {"who":"kelly","say":"\"Spicy Curry\", what's that mean?"}
 {"who":"michael","say":"Um, not everything means something, it's just a joke."}
 {"who":"kelly","say":"Yeah, but why'd you give it to me?"}
@@ -241,7 +241,7 @@
 {"who":"kelly","say":"Yeah, but everyone else-"}
 {"who":"michael","say":"Just sit down Kelly."}
 {"scene":42}
-{"who":"michael","say":[{"act":"sweaty and chugging water from a bottle"}," It's so freakin' hot in there. Now I know what Bob Hope was going through when he performed in Saudi Arabia. Man! I got Dwight sucking the funny out of the room, but you do what you can do. ",{"act":"Music starts playing in the background"}," Here we go, he's early with the cue. Here we go."]}
+{"who":"michael","mode":"talking-head","say":[{"act":"sweaty and chugging water from a bottle"}," It's so freakin' hot in there. Now I know what Bob Hope was going through when he performed in Saudi Arabia. Man! I got Dwight sucking the funny out of the room, but you do what you can do. ",{"act":"Music starts playing in the background"}," Here we go, he's early with the cue. Here we go."]}
 {"scene":43}
 {"who":"michael","say":[{"act":"Michael is singing to the tune of \"Tiny Dancer\" by Elton John"}," \"You have won a tiny Dundie.\""]}
 {"who":"guy-at-bar","say":"Sing it Elton."}
@@ -252,7 +252,7 @@
 {"who":"guy-at-bar","say":"Sing 'em a song dude."}
 {"who":"michael","say":"Uh, you know what guys, we're just having a little office party, so if you want, uh..."}
 {"who":"michael","say":[{"act":"Something flies by Michael"}," Hey, you know, cool it guys, really-"]}
-{"who":"none","say":[{"act":"The guy at the bar throws another object, looks like a wad of wet napkins, this time it hits Michael on the shoulder"}]}
+{"act":"The guy at the bar throws another object, looks like a wad of wet napkins, this time it hits Michael on the shoulder"}
 {"who":"guy-at-bar","say":"You suck man!"}
 {"who":"michael","say":["Let's cut it. ",{"act":"Dwight turns the music off"}]}
 {"who":"michael","say":[{"act":"clears throat"}," ",{"act":"with a lot less enthusiasm"}," I had a few more Dundies to, uh, give out tonight, but, I'm just going to cut it short. And wrap it up so everybody can enjoy their food. Um...thanks for listening, those who listened. ",{"act":"clears throat"}," This last Dundie is for Kevin, this is the \"Don't Go in There After Me\" award. It's for the time that I went into the bathroom after him, and it was really, really smelly. So..."]}
@@ -260,7 +260,7 @@
 {"scene":45}
 {"who":"pam","say":"Yay Kevin. Whoo hoo for Kevin! For stinking up the bathroom."}
 {"who":"jim","say":[{"act":"starts clapping"}," Yeah, alright Kev."]}
-{"who":"none","say":[{"act":"More people start clapping"}]}
+{"act":"More people start clapping"}
 {"who":"pam","say":"Woo! Hey, I haven't gotten one yet!"}
 {"who":"jim","say":"Yes, I have not gotten one either. So, keep going."}
 {"who":"pam","say":"More Dundies!"}
@@ -272,35 +272,35 @@
 {"scene":46}
 {"who":"pam","say":["Here here! Speech, speech, speech, speech ",{"act":"other people start joining in"}]}
 {"who":"stanley","say":"Well, well, last year, I got great work, so I don't..."}
-{"who":"none","say":[{"act":"Pam starts laughing her cute drunk laugh"}]}
+{"act":"Pam starts laughing her cute drunk laugh"}
 {"who":"stanley","say":["So, I don't know what to think about this award. But at least I didn't get smelliest bowel movement like Kevin. ",{"act":"starts chuckling"}]}
 {"scene":47}
 {"who":"michael","say":"And this next award is going out to our own little Pam Beesley..."}
-{"who":"none","say":[{"act":"Cut to Pam, her face goes from drunken elation to sober realization"}]}
+{"act":"Cut to Pam, her face goes from drunken elation to sober realization"}
 {"who":"michael","say":"...I think we all know what award Pam is going to be getting this year."}
-{"who":"none","say":[{"act":"Cut to Jim's reaction of scared expectation"}]}
+{"act":"Cut to Jim's reaction of scared expectation"}
 {"who":"michael","say":"It is the \"Whitest Sneakers\" award! Because she always has the whitest tennis shoes on!"}
 {"scene":48}
 {"who":"michael","say":["Get on down here! Pam Beesley ladies and gentlemen! ",{"act":"Pam grabs the microphone from him"}," Oh, here we go."]}
 {"who":"pam","say":"I have so many people to thank for this award."}
-{"who":"none","say":[{"act":"Quick cut to Jim laughing and staring at Pam with amused wonder"}]}
+{"act":"Quick cut to Jim laughing and staring at Pam with amused wonder"}
 {"who":"pam","say":["Okay, first off, my Keds. Because I couldn't have done it without them. ",{"act":"people clap"}," Thank you. Let's give Michael a round of applause for MC-ing tonight because ",{"act":"people start clapping again"}," this is a lot harder than it looks. And also because of Dwight too."]}
-{"who":"none","say":[{"act":"Dwight stands up, but nobody claps"}]}
+{"act":"Dwight stands up, but nobody claps"}
 {"who":"pam","say":"Um, so, finally, I want to thank God. Because God gave me this Dundie."}
-{"who":"none","say":[{"act":"Quick cut to Jim, he's doesn't know whether to laugh or take her seriously, so he gives her an amused/appreciative grin"}]}
+{"act":"Quick cut to Jim, he's doesn't know whether to laugh or take her seriously, so he gives her an amused/appreciative grin"}
 {"who":"pam","say":"And, I feel God in this Chili's tonight. WHOOOOOOOO!!!!"}
 {"who":"michael","say":["Pam Beesley ladies and gentleman. ",{"act":"Pam hugs Michael and gives him a quick peck on the cheek"}," Oh! Thank you."]}
 {"scene":49}
-{"who":"jim","say":"What a great year for the Dundies."}
+{"who":"jim","mode":"talking-head","say":"What a great year for the Dundies."}
 {"scene":50}
-{"who":"jim","say":["We got to see Ping.  ",{"act":"Pam nods"}," And we learned of Michael's true feelings for Ryan. ",{"act":"Pam nods"}," Which was touching. And, we heard Michael change the lyrics to a number of classic songs. ",{"act":"Pam nods"}," Which for me, has ruined them for life. ",{"act":"looks at Pam, who is staring at him, nodding"}]}
-{"who":"none","say":[{"act":"Jim looks at the camera, then back at Pam, who is still nodding"}]}
+{"who":"jim","mode":"talking-head","say":["We got to see Ping. ",{"act":"Pam nods"}," And we learned of Michael's true feelings for Ryan. ",{"act":"Pam nods"}," Which was touching. And, we heard Michael change the lyrics to a number of classic songs. ",{"act":"Pam nods"}," Which for me, has ruined them for life. ",{"act":"looks at Pam, who is staring at him, nodding"}]}
+{"act":"Jim looks at the camera, then back at Pam, who is still nodding"}
 {"who":"jim","say":"What?"}
 {"who":"pam","say":"Nothing."}
 {"who":"jim","say":"Okay."}
 {"who":"pam","say":"What?"}
 {"who":"jim","say":"I don't know, what?"}
-{"who":"none","say":[{"act":"Pam starts laughing, then suddenly falls off the bar stool"}]}
+{"act":"Pam starts laughing, then suddenly falls off the bar stool"}
 {"who":"jim","say":"Oh my God! You are so drunk!"}
 {"scene":51}
 {"who":"jim","say":"Did you get that? Please tell me you got that. This is all going to be on."}
@@ -309,13 +309,13 @@
 {"who":"dwight","say":"Don't get into that now. We need something to cushion her head. Throw pillow? A cush-"}
 {"who":"jim","say":"Dwight come on, come-"}
 {"who":"dwight","say":"It's okay, I'm going to use my shirt."}
-{"who":"none","say":[{"act":"Dwight starts taking off his shirt, but gets stuck"}]}
+{"act":"Dwight starts taking off his shirt, but gets stuck"}
 {"who":"pam","say":"Dwight, get off me!"}
-{"who":"none","say":[{"act":"A Chili's employee comes over, Jim helps Pam up, Dwight is stuck in his shirt"}]}
+{"act":"A Chili's employee comes over, Jim helps Pam up, Dwight is stuck in his shirt"}
 {"who":"employee","say":"I'm sorry, you're gonna have to put your clothes back on, people are trying to eat."}
 {"who":"dwight","say":[{"act":"struggling"}," Ahh! I can't-"]}
 {"scene":52}
-{"who":"michael","say":"Was this year's Dundies a success? Well, let's see, I made Pam laugh so hard, that she fell out of her chair, and she almost broke her neck. So I killed, almost."}
+{"who":"michael","mode":"talking-head","say":"Was this year's Dundies a success? Well, let's see, I made Pam laugh so hard, that she fell out of her chair, and she almost broke her neck. So I killed, almost."}
 {"scene":53}
 {"who":"pam","say":"Oh my God!"}
 {"who":"jim","say":"Whoa."}
@@ -323,7 +323,7 @@
 {"who":"jim","say":"Whoa."}
 {"who":"jim","say":"Whoa, careful, careful."}
 {"scene":54}
-{"who":"none","say":"[We have a strict policy here not to over serve.  Apparently, this young woman was sneaking drinks off other people's tables. I Xeroxed her driver's license and she is not welcome to this restaurant chain ever again."}
+{"who":"manager","say":"We have a strict policy here not to over serve. Apparently, this young woman was sneaking drinks off other people's tables. I Xeroxed her driver's license and she is not welcome to this restaurant chain ever again."}
 {"scene":55}
 {"who":"michael","say":"Great work tonight."}
 {"who":"dwight","say":"Watch your step."}
@@ -337,21 +337,21 @@
 {"who":"jim","say":"Oh, here she is. Careful, careful, whoa. Alright, easy. Almost there."}
 {"who":"pam","say":"Hey, um, can I ask you a question?"}
 {"who":"jim","say":"Shoot."}
-{"who":"none","say":[{"act":"Pam stares at Jim for a little while, then glances at the camera, realizes she's on camera"}]}
+{"act":"Pam stares at Jim for a little while, then glances at the camera, realizes she's on camera"}
 {"who":"pam","say":"Um, I just wanted to say thanks."}
 {"who":"jim","say":["Not really a question. ",{"act":"starts to laugh"}," Okay, let's get you home, you're drunk."]}
-{"who":"none","say":[{"act":"Jim opens the door for her"}]}
+{"act":"Jim opens the door for her"}
 {"who":"jim","say":"Alright."}
 {"who":"pam","say":"Bye."}
 {"who":"jim","say":"Goodnight, have a good night. Thank you Angela."}
 {"scene":58,"deleted":1}
-{"who":"michael","say":"TMI. Too much information. I used to say, \"Don't go there,\" but that is so lame now. Or, \"You go, girl.\" Or... Um, when did \"Where's the beef?\" That was, like, a long, long time ago. It's funny how the shelf life of these things, like how long they last, like, \"Too much information\" probably came on the scene... I mean, I didn't hear it till, like, this month, so it's pretty recently. Um, but you know, they're generally good for, like, no more than five or six years."}
+{"who":"michael","mode":"talking-head","say":"TMI. Too much information. I used to say, \"Don't go there,\" but that is so lame now. Or, \"You go, girl.\" Or... Um, when did \"Where's the beef?\" That was, like, a long, long time ago. It's funny how the shelf life of these things, like how long they last, like, \"Too much information\" probably came on the scene... I mean, I didn't hear it till, like, this month, so it's pretty recently. Um, but you know, they're generally good for, like, no more than five or six years."}
 {"scene":59,"deleted":2}
-{"who":"toby","say":"Yes, that's true. I have never won a Dundie. I am more than okay  with that."}
+{"who":"toby","mode":"talking-head","say":"Yes, that's true. I have never won a Dundie. I am more than okay with that."}
 {"scene":60,"deleted":3}
-{"who":"kelly","say":"I think I'm gonna share some Cadillac Fajitas with Toby. Toby is so cute, except he has that stupid kid."}
+{"who":"kelly","mode":"talking-head","say":"I think I'm gonna share some Cadillac Fajitas with Toby. Toby is so cute, except he has that stupid kid."}
 {"scene":61,"deleted":4}
-{"who":"angela","say":["Yes, I'm the designated driver, which is very important. We need everyone to get home safely. ",{"act":"sighs"}," But no one ever gives me gas money, and people live all over. It's expensive."]}
+{"who":"angela","mode":"talking-head","say":["Yes, I'm the designated driver, which is very important. We need everyone to get home safely. ",{"act":"sighs"}," But no one ever gives me gas money, and people live all over. It's expensive."]}
 {"scene":62,"deleted":5}
 {"who":"dwight","say":[{"act":"scoffs"}," Like a gaggle of geese... ",{"act":"jibbering mockingly"}]}
 {"scene":63,"deleted":6}
@@ -362,7 +362,7 @@
 {"who":"michael","say":[{"act":"talking over Jim"}," He's fat. The fat accountant award."]}
 {"who":"jim","say":"Well, you seem to have this under control."}
 {"scene":64,"deleted":6}
-{"who":"jim","say":"The weird part about this whole deal this that Michael truly believes that these awards are inspiring and motivational. I mean, he puts more effort and time and commitment into the Dundies than anything else he does all year. Which is probably why this branch will be downsized."}
+{"who":"jim","mode":"talking-head","say":"The weird part about this whole deal this that Michael truly believes that these awards are inspiring and motivational. I mean, he puts more effort and time and commitment into the Dundies than anything else he does all year. Which is probably why this branch will be downsized."}
 {"scene":65,"deleted":7}
 {"who":"michael","say":"I am the fat accountant."}
 {"who":"dwight","say":"Michael, I need to talk to you."}
@@ -388,7 +388,7 @@
 {"who":"jim","say":"Okay."}
 {"who":"michael","say":"Kevin."}
 {"scene":66,"deleted":8}
-{"who":"dwight","say":"It hasn't always been easy being a whistleblower. When I was in school, the kids would call me a tattle-tale or a snitch or a worm. So I really identify with those women from Enron. I wrote them letters to tell them how much they inspired me, but they never wrote back. I guess they're all married."}
+{"who":"dwight","mode":"talking-head","say":"It hasn't always been easy being a whistleblower. When I was in school, the kids would call me a tattle-tale or a snitch or a worm. So I really identify with those women from Enron. I wrote them letters to tell them how much they inspired me, but they never wrote back. I guess they're all married."}
 {"scene":67,"deleted":8}
 {"who":"dwight","say":"Angela, it's simple. Just tell me what the bathroom wall says."}
 {"who":"angela","say":"I don't talk about what goes on in the restroom."}
@@ -396,7 +396,7 @@
 {"who":"angela","say":"I don't says those kinds of things out loud. It's inappropriate."}
 {"who":"dwight","say":"Okay, I'll talk. You nod if I get it right. Does it have to do with his butt or his wiener?"}
 {"scene":68,"deleted":9}
-{"who":"kevin","say":"I think his characters are pretty funny. Especially Ping."}
+{"who":"kevin","mode":"talking-head","say":"I think his characters are pretty funny. Especially Ping."}
 {"scene":69,"deleted":9}
 {"who":"michael","say":"Well, what should I do, guys? Seriously, do you want me to just cancel the Dundies?"}
 {"who":"kelly","say":"No, we were just hoping you wouldn't do those characters, like last time."}
@@ -449,7 +449,7 @@
 {"who":"dwight","say":"Yeah, you know me."}
 {"who":"michael","manner":"singing","say":"Yeah, all the homies"}
 {"scene":74,"deleted":12}
-{"who":"michael","say":["I have listened to that song so many times and I still don't know what OPP stands for. Other people's... Something. I... ",{"act":"shakes head"}]}
+{"who":"michael","mode":"talking-head","say":["I have listened to that song so many times and I still don't know what OPP stands for. Other people's... Something. I... ",{"act":"shakes head"}]}
 {"scene":75,"deleted":13}
 {"who":"kevin","say":"So, Pam, I wonder who's gonna get \"longest engagement\" this year."}
 {"who":"roy","say":"Well. You're not goona get longest engagement, man, 'cause we got that locked up."}

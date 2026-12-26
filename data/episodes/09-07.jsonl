@@ -1,22 +1,22 @@
 {"scene":1}
-{"who":"andy","say":[{"act":"on computer screen"}," Ah, what else? I've seen Dirty Dancing like, ten times.  Breaks my heart every time, you know?"]}
+{"who":"andy","say":[{"act":"on computer screen"}," Ah, what else? I've seen Dirty Dancing like, ten times. Breaks my heart every time, you know?"]}
 {"who":"everyone","say":"Whoa!"}
 {"who":"pam","say":"Andy."}
 {"who":"andy","say":"That Swayze sure can dance dirty."}
 {"who":"phyllis","say":"Don't you have any sunblock?"}
-{"who":"andy","say":"No, Walter J has been hoarding it. You want to worry about a part of my body, worry about my eyes.  They're like two flaming meatballs in my skull."}
+{"who":"andy","say":"No, Walter J has been hoarding it. You want to worry about a part of my body, worry about my eyes. They're like two flaming meatballs in my skull."}
 {"scene":2}
-{"who":"erin","say":"Last week Andy set sail for the Bahamas to sell his family's boat, and he took his brother, but not me. I was kind of sad at first, but then I remembered that Bob Marley song -- No, woman. No cry."}
+{"who":"erin","mode":"talking-head","say":"Last week Andy set sail for the Bahamas to sell his family's boat, and he took his brother, but not me. I was kind of sad at first, but then I remembered that Bob Marley song -- No, woman. No cry."}
 {"scene":3}
 {"who":"andy","manner":"on computer","say":"Check this out. Keeps my hair out of my stare, also helps me combat the glare bear. That's what I call the sun now."}
 {"who":"darryl","say":"Andy, it's Darryl. Take your drawers off your head."}
 {"who":"andy","say":"What else can I show you? Oh, damn it!"}
 {"who":"erin","say":"Oh, Andy, was.. was that your drinking water?"}
-{"who":"andy","say":"Yeah, it was. That's okay though. I got this cool desalinator device. It sucks up sea water through this hose and pumps out fresh water. See, check it out.  Ow!"}
+{"who":"andy","say":"Yeah, it was. That's okay though. I got this cool desalinator device. It sucks up sea water through this hose and pumps out fresh water. See, check it out. Ow!"}
 {"who":"everyone","say":"Oh!"}
 {"who":"andy","say":["Ah! That's not good. I better sign off. I hate to get going. I mean these skype sessions are, like, the only thing that keep me sane out here, you know? ",{"act":"laughs crazily"}]}
 {"scene":4}
-{"who":"darryl","say":"He's been sailing for two days."}
+{"who":"darryl","mode":"talking-head","say":"He's been sailing for two days."}
 {"scene":5}
 {"who":"andy","manner":"on computer","say":"I will leave you with this. The image of a man and his boat. Burn this into your brains."}
 {"who":"erin","manner":"laughing","say":"Yeah."}
@@ -34,7 +34,7 @@
 {"who":"david-wallace","say":"Guys, listen, this is big news. The Scranton White Pages just got in contact with my office the day before yesterday. They've apparently just dropped the supplier they've been with for the last ten years. ."}
 {"who":"dwight","say":"The White Pages."}
 {"scene":7}
-{"who":"dwight","say":"The White Pages: Do you want it? No. Do you use it? No. Does it inexplicably show up on your doorstep three times a year? Yes, yes, and yes. There's a reason that we in the paper industry call this thing \"the White Whale\". Look at all that sweet blubber."}
+{"who":"dwight","mode":"talking-head","say":"The White Pages: Do you want it? No. Do you use it? No. Does it inexplicably show up on your doorstep three times a year? Yes, yes, and yes. There's a reason that we in the paper industry call this thing \"the White Whale\". Look at all that sweet blubber."}
 {"scene":8}
 {"who":"david-wallace","say":"Look, we need our top salesman running point on this and Dwight, that is you."}
 {"who":"dwight","say":["I'm gonna need to put you on hold for a second. ",{"act":"presses hold button"}," Hah! Yah! Woooo! Eat it Jim! Eat it Phyllis! Eat... where's Stanley?"]}
@@ -62,23 +62,23 @@
 {"who":"pam","say":"Can you go instead?"}
 {"who":"jim","say":"I can't. I have the thing."}
 {"scene":9}
-{"who":"jim","say":"I have this conference call today with this company in Philly that I'm helping start. Ah, first board meeting. Also, the first time I've ever been excited about work. So, that feels... wrong."}
+{"who":"jim","mode":"talking-head","say":"I have this conference call today with this company in Philly that I'm helping start. Ah, first board meeting. Also, the first time I've ever been excited about work. So, that feels... wrong."}
 {"scene":10}
 {"who":"pete","say":"Okay, call down. It's just me, not Tom Selleck."}
 {"who":"guys-in-breakroom","say":[{"act":"laughter"}]}
 {"who":"kevin","say":"Nice!"}
 {"scene":11}
-{"who":"pete","say":"Toby got us all to participate in Movember. It's a charity for prostate cancer. You pledge money and then you grow a mustache for the month of November."}
-{"who":"clark","say":"So, this is how we look now. I hope you like being turned on all the time."}
+{"who":"pete","mode":"talking-head","say":"Toby got us all to participate in Movember. It's a charity for prostate cancer. You pledge money and then you grow a mustache for the month of November."}
+{"who":"clark","mode":"talking-head","say":"So, this is how we look now. I hope you like being turned on all the time."}
 {"scene":12}
 {"who":"darryl","say":"Daaaaamn! It just keeps on coming, huh?"}
 {"who":"toby","say":"I have very fertile hair glands."}
 {"scene":13}
-{"who":"toby","say":"I am so glad I got all of the dudes to do Movember. We have the dopest time back in the annex."}
+{"who":"toby","mode":"talking-head","say":"I am so glad I got all of the dudes to do Movember. We have the dopest time back in the annex."}
 {"scene":14}
 {"who":"clark","say":"God!"}
 {"scene":15}
-{"who":"toby","say":"We even go to lunch, pick up babes."}
+{"who":"toby","mode":"talking-head","say":"We even go to lunch, pick up babes."}
 {"scene":16}
 {"who":"toby","say":[{"act":"to passing female pedestrian"}," Smile if you love men's prostates."]}
 {"scene":17}
@@ -90,7 +90,7 @@
 {"who":"oscar","say":[{"act":"dropping desk drawer"}," This doesn't... I'm sorry. Wha... what?"]}
 {"who":"angela","say":"I think the senator is having an affair."}
 {"scene":18}
-{"who":"oscar","say":"I literally have nightmares in which what just happened happens. I wake up in a sweat. And then I make Angela's husband spoon me back to bed."}
+{"who":"oscar","mode":"talking-head","say":"I literally have nightmares in which what just happened happens. I wake up in a sweat. And then I make Angela's husband spoon me back to bed."}
 {"scene":19}
 {"who":"angela","say":"When he comes home in the morning, he has this secret little smile."}
 {"who":"oscar","say":"Oh, I'm sure ...that's nothing."}
@@ -113,20 +113,20 @@
 {"who":"erin","say":"Hello."}
 {"who":"dwight","say":"May I please speak to your boss?"}
 {"who":"phyllis","say":"No, she is the boss."}
-{"who":"erin","say":["I am? Hmm..  ",{"act":"deep voice"}," Hi, I'm Mr. Hannon.  How can I help you?"]}
+{"who":"erin","say":["I am? Hmm.. ",{"act":"deep voice"}," Hi, I'm Mr. Hannon. How can I help you?"]}
 {"who":"dwight","say":"Okay, this isn't working for me, 'cause no one would ever believe that she would be a boss."}
 {"who":"erin","say":"He's absolutely right. I'm really struggling."}
 {"who":"pam","say":"Oh, I'll be the buyer."}
 {"who":"dwight","say":[{"act":"sighing"}]}
 {"who":"pam","say":"Hello, Mr. Schrute, nice to see you. Please have a seat."}
-{"who":"dwight","say":"I never sit down during sales  meetings. I want to appear aggressive and imposing. I am going to sell to you in twelve minutes"}
+{"who":"dwight","say":"I never sit down during sales meetings. I want to appear aggressive and imposing. I am going to sell to you in twelve minutes"}
 {"who":"phyllis","say":"No actually, she likes to take her time discussing her needs."}
 {"who":"dwight","say":"I will tell her what her needs are and then fill them. So this is going to work out best for you if you just relax and do nothing. And once I'm finished, it's over."}
 {"who":"pam","say":"Okay, let's stop here. Anyone have any thoughts?"}
 {"who":"dwight","say":"I thought it went great."}
 {"who":"nellie","say":"I have uh, written down a few questions. One, have you ever killed a woman? Two, how many women have you killed? Please, sir, will you not kill me?"}
 {"scene":21}
-{"who":"business-partner","manner":"on phone","say":"Okay lets get started."}
+{"who":"business-partner","manner":"on the phone","say":"Okay lets get started."}
 {"who":"jim","say":"Yeah, I'm here. Are we all on?"}
 {"who":"business-partner","say":"Uh,, well you're the only one 'on' - we're all here."}
 {"who":"jim","say":[{"act":"nervous laughter"}," Right. Okay, uh, over the next three months..."]}
@@ -137,7 +137,7 @@
 {"who":"business-partner","manner":"laughing","say":"Uh, yeah, that sounded kinda spooky-sexy, over here Halpert."}
 {"who":"jim","say":["Oh, ",{"act":"clearing throat, deeper voice"}," Sorry, I uh... was just saying that we should uh..."]}
 {"who":"business-partner","say":["Whoa. ",{"act":"laughing"}," I think there's been a bit of a mistake. We're trying to reach Jim Halpert, not Batman."]}
-{"who":"jim","manner":"laughing","say":"Um, you know what?  I.. should have just had... I should have just had you call me on my cell."}
+{"who":"jim","manner":"laughing","say":"Um, you know what? I.. should have just had... I should have just had you call me on my cell."}
 {"who":"business-partner","say":"Uh, yeah..."}
 {"who":"jim","say":"I'm gonna try a different spot. Okay?"}
 {"who":"business-partner","say":"Okay, yeah."}
@@ -152,12 +152,12 @@
 {"who":"dwight","say":"What are you doing?"}
 {"who":"pam","say":"A little smile and a nod shows that I hear you. Got it?"}
 {"who":"dwight","say":"Kind of."}
-{"who":"pam","say":"Nellie, why don't you  tell Dwight what we were doing earlier today. And Dwight, you show us that you're listening."}
-{"who":"nellie","say":"Well, we were in the warehouse, where we were discussing a mural that I've commissioned Pam to paint there. We were talking  color schemes and the major themes we want to hit.  Children of the world, coming together, cutting down trees to make paper.  But not in a child labor-y way."}
+{"who":"pam","say":"Nellie, why don't you tell Dwight what we were doing earlier today. And Dwight, you show us that you're listening."}
+{"who":"nellie","say":"Well, we were in the warehouse, where we were discussing a mural that I've commissioned Pam to paint there. We were talking color schemes and the major themes we want to hit. Children of the world, coming together, cutting down trees to make paper. But not in a child labor-y way."}
 {"who":"erin","say":"It's just up and down, just a regular nod, like a person."}
 {"who":"dwight","say":"I am a person."}
 {"who":"erin","say":"Yes."}
-{"who":"nellie","say":"And then we thought we'd ... I can't. I just can't  carry on with that face. Look at it. I'm gonna get nightmares with that face. I mean he looks like he's laboring over a stool having just eaten human flesh."}
+{"who":"nellie","say":"And then we thought we'd ... I can't. I just can't carry on with that face. Look at it. I'm gonna get nightmares with that face. I mean he looks like he's laboring over a stool having just eaten human flesh."}
 {"who":"dwight","say":"That's a bit extreme."}
 {"who":"nellie","say":"No, I'm sorry but that is true."}
 {"who":"meredith","say":"He's screwed. They're meeting in less than an hour."}
@@ -171,7 +171,7 @@
 {"who":"nellie","say":"No."}
 {"who":"phyllis","say":"Okay, yeah. This is a lost cause. It's hopeless."}
 {"scene":23}
-{"who":"pam","say":"Ten years ago, I didn't care if Dwight  got married or died a beet-farming bachelor.  But having kids makes you so soft. I used to watch Pulp Fiction and laugh, and now I'm like, that poor gimp is somebody's child."}
+{"who":"pam","mode":"talking-head","say":"Ten years ago, I didn't care if Dwight got married or died a beet-farming bachelor. But having kids makes you so soft. I used to watch Pulp Fiction and laugh, and now I'm like, that poor gimp is somebody's child."}
 {"scene":24}
 {"who":"pam","say":"You know, I think there could be a lot of benefits if you could learn to get along with women."}
 {"who":"dwight","say":"Look, I have no problem with women. It's businesswomen and their, their power suits and their shoulder pads. Don't lie about your shoulders!"}
@@ -188,7 +188,7 @@
 {"who":"oscar","say":["Angela! ",{"act":"whispering"}," Angela. There."]}
 {"who":"angela","say":"Where?"}
 {"who":"oscar","manner":"whispering","say":"On the stairs. Stay calm. Stay down. Oh, so wait. Blake is a her."}
-{"who":"angela","say":"Oh my God! She's so stunningly tiny!  She's like a petite double zero, for sure. For sure! Holy cow! Look at what they're doing."}
+{"who":"angela","say":"Oh my God! She's so stunningly tiny! She's like a petite double zero, for sure. For sure! Holy cow! Look at what they're doing."}
 {"who":"oscar","say":"She's repositioning his hips for downward facing dog."}
 {"who":"angela","say":[{"act":"gasps"}," I've heard of this - dog style. Oh wait. Oh look Oscar, Thumbelina has a boyfriend! And he has a ponytail - ew. I'd like to see that run for office. Oscar, you were right. I had nothing to be worried about. Thank you. Let's go."]}
 {"who":"oscar","say":"Whoa, whoa, whoa, whoa, whoa..."}
@@ -199,15 +199,15 @@
 {"who":"toby","say":"This is fun. You know? I mean, this is fun."}
 {"scene":27}
 {"who":"jim","say":"What I was saying is the genius of Air Jordan was not in the market saturation, it was in --"}
-{"who":"business-partner","manner":"on phone","say":"It was in what? Jim, we're having a lot of trouble hearing you."}
+{"who":"business-partner","manner":"on the phone","say":"It was in what? Jim, we're having a lot of trouble hearing you."}
 {"who":"jim","say":["The... the... the... what I was saying is the real genius was...",{"act":"car alarm blaring"}," was in the..."]}
 {"who":"hank","say":"Hey! Are those skateboarders back?"}
-{"who":"business-partner","manner":"on phone","say":"Jim? Jim, are you there?"}
+{"who":"business-partner","manner":"on the phone","say":"Jim? Jim, are you there?"}
 {"who":"hank","say":"Where are they?"}
 {"who":"jim","say":"It was, uh in the authentic design, right? So I mean, you really felt like Michael Jordan was wearing these shoes, so ..."}
 {"who":"meredith","say":"Who was messing with my van?"}
 {"who":"jim","say":"Nobody!"}
-{"who":"business-partner","manner":"on phone","say":"Jordan wore them for nobody? We're not following you, Halpert."}
+{"who":"business-partner","manner":"on the phone","say":"Jordan wore them for nobody? We're not following you, Halpert."}
 {"who":"jim","say":"No, no, no."}
 {"who":"hank","say":"This ends now!"}
 {"scene":28}
@@ -219,24 +219,24 @@
 {"who":"pam","say":"Oh my God. It's Jan."}
 {"who":"dwight","say":"Oh, dear God in heaven."}
 {"scene":29}
-{"who":"pam","say":"Jan used to be one of my superiors, and she is one of the most erratic and terrifying people I have ever met."}
+{"who":"pam","mode":"talking-head","say":"Jan used to be one of my superiors, and she is one of the most erratic and terrifying people I have ever met."}
 {"scene":30}
-{"who":"none","say":[{"act":"scene from Dinner Party, Season 4 and The Job Season 3"}]}
+{"act":"scene from Dinner Party, Season 4 and The Job Season 3"}
 {"who":"jan","say":"You son of a bitch. You're firing me? Where the hell do you get off?"}
 {"scene":31}
-{"who":"pam","say":"Jim and I are pretty sure she had an affair with her ex-assistant Hunter. He was 17. But she looks great. If she asks, will you tell her I said that?"}
+{"who":"pam","mode":"talking-head","say":"Jim and I are pretty sure she had an affair with her ex-assistant Hunter. He was 17. But she looks great. If she asks, will you tell her I said that?"}
 {"scene":32}
-{"who":"pam","say":"Forget everything we taught you.  Hey, Jan! It's so great to see you."}
+{"who":"pam","say":"Forget everything we taught you. Hey, Jan! It's so great to see you."}
 {"who":"jan","say":"Where's Wallace?"}
 {"who":"pam","say":"What?"}
 {"who":"jan","say":"I was under the impression that David Wallace would be coming. He bought back Dunder Mifflin, correct?"}
 {"who":"dwight","say":["Hey. Your daughter could be a bubble bath model. I could just bite her head off. ",{"act":"laughs"}]}
 {"who":"pam","say":"Sorry. Um, David is in Vermont. Did you speak with him? He sent Dwight instead."}
 {"who":"jan","say":"Molly! David Wallace is in Vermont."}
-{"who":"molly","say":"Oh, my God. Um, I talked to his assistant.  And I guess it did get a little confusing  'cause you said not to tell anyone your name.  And then also, those bluetooths are very hard to hear with. I know you love the way they look, but Tom never had us use them..."}
+{"who":"molly","say":"Oh, my God. Um, I talked to his assistant. And I guess it did get a little confusing 'cause you said not to tell anyone your name. And then also, those bluetooths are very hard to hear with. I know you love the way they look, but Tom never had us use them..."}
 {"who":"jan","say":"Molly. I am not Tom. I am Jan."}
 {"who":"molly","say":"I'm so sorry Jan."}
-{"who":"jan","say":"I thought it would be fun to have a little chat with uh, David Wallace  after all these years.  Oh, well. What are you doing?"}
+{"who":"jan","say":"I thought it would be fun to have a little chat with uh, David Wallace after all these years. Oh, well. What are you doing?"}
 {"who":"dwight","say":"Listening."}
 {"who":"jan","say":"Stop."}
 {"who":"dwight","say":"Sorry."}
@@ -247,7 +247,7 @@
 {"who":"pam","say":"But not to us."}
 {"who":"jan","say":"Insightful, Pam."}
 {"who":"pam","say":"You did good, Dwight. It's okay. I mean, seriously, Jan's not normal. Let's just go. She's not going to sell to us."}
-{"who":"dwight","say":"Yes, she is. Now,  I may not have any instincts with women, but I have  an instinct for sales. You keep her occupied. I'll be right back."}
+{"who":"dwight","say":"Yes, she is. Now, I may not have any instincts with women, but I have an instinct for sales. You keep her occupied. I'll be right back."}
 {"who":"pam","say":"What?"}
 {"who":"jan","say":"Pam?"}
 {"who":"pam","say":"Yeah."}
@@ -285,7 +285,7 @@
 {"scene":35}
 {"who":"angela","manner":"whispering","say":"Okay, we should go now. Let's go."}
 {"who":"oscar","say":[{"act":"stammering wildly"}," Just wait. Just a minute. Just watch. ",{"act":"scoffs"}]}
-{"who":"angela","say":"Wait. Why are you... Oh. are you getting your jollies right now? Can't get enough of the show?  Your jollies are all on fire --"}
+{"who":"angela","say":"Wait. Why are you... Oh. are you getting your jollies right now? Can't get enough of the show? Your jollies are all on fire --"}
 {"who":"oscar","manner":"whispering","say":"Please. It's Robert who's enjoying it."}
 {"who":"angela","say":"What?"}
 {"who":"oscar","say":["This could be the affair that you're scared of. Politicians are wonderful liars. You never know who they really are. ",{"act":"pause"}," But uh, he's probably not gay. He's straight. He's straight, so..."]}
@@ -307,7 +307,7 @@
 {"who":"jan","to":"clark","say":"Do you have a valid passport?"}
 {"scene":37}
 {"who":"jim","say":"Jim Halpert."}
-{"who":"colin","manner":"on phone","say":"Hey, it's Colin."}
+{"who":"colin","manner":"on the phone","say":"Hey, it's Colin."}
 {"who":"jim","say":"Hey man. I am so sorry about that."}
 {"who":"colin","say":"I know. Don't worry about it."}
 {"who":"jim","say":[{"act":"laughs"}]}

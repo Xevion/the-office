@@ -1,24 +1,39 @@
 {"scene":1}
-{"who":"dwight","say":"I have the best survival stock shelter in north eastern Pennsylvania. But everything has a shelf-life. So I must eat and replace everything that's about to expire. It's nice not to have to plan my meals."}
+{"who":"dwight","mode":"talking-head","say":"I have the best survival stock shelter in north eastern Pennsylvania. But everything has a shelf-life. So I must eat and replace everything that's about to expire. It's nice not to have to plan my meals."}
 {"scene":2}
 {"who":"kevin","say":"You're eating eight year old tomatoes?"}
 {"who":"dwight","say":"They're still good for another week."}
 {"who":"meredith","say":["You know, I think I have some type of cheese in the back of my fridge you might like. ",{"act":"Jim smiles"}]}
 {"who":"kevin","say":["I've got some cheese you might like too. In between my toes. ",{"act":"all laugh"}]}
-{"who":"dwight","say":"Hardy har har. Okay picture this:"}
+{"who":"dwight","say":"Hardy har har. Okay picture this: Snowy ash drizzles from the sky. A ravenous pack of dogs surrounds you as the flame at the end of your stick dies out. There's only one hope left for you. The door to my shelter. You pound, you beg, Dwight! Please let me in! But I ignore your cries and do not let you in. You wanna know why?"}
+{"who":"jim","say":"Because of the sign, that says no pounding no begging."}
+{"who":"dwight","say":"No. Because you laughed at me. Kevin will be eaten! Pam will be taken slave! Jim will be made a warlord's gesture. Meredith will do ok. Be assured this day will come. It's just a matter of time. Could be one month, could be two months."}
+{"who":"jim","say":"Three months."}
+{"who":"dwight","say":"Could be."}
+{"who":"jim","say":"Four months."}
+{"who":"dwight","say":"I can see that happening, yes."}
+{"who":"jim","say":"Eight months?"}
+{"who":"dwight","say":"That's a realistic time line."}
+{"who":"jim","say":[{"act":"Pam kisses Jim on the cheek"}," Eleven months."]}
+{"who":"dwight","say":"Perhaps."}
+{"who":"jim","say":"Okay now really think hard about this one: One year."}
+{"who":"dwight","say":"I can see that as a very real possibility."}
+{"who":"jim","say":[{"act":"time has obviously passed, as everyone is gone except Jim and Dwight"}," Four hundred and ninety-four months?"]}
+{"who":"dwight","say":"I can see that happening."}
+{"who":"jim","say":"Four hundred and ninety-FIVE months. That's just..."}
 {"scene":3}
-{"who":"todd","say":"I really though I was becoming too much of a womanizer. I realized I had shirts in five different women's houses."}
+{"who":"todd-packer","say":"I really though I was becoming too much of a womanizer. I realized I had shirts in five different women's houses."}
 {"who":"michael","say":"Still not seeing the problem here."}
-{"who":"todd","say":"All right, truth is I gotta couple love bumps on my ding-dong so, game-over!"}
+{"who":"todd-packer","say":"All right, truth is I gotta couple love bumps on my ding-dong so, game-over!"}
 {"scene":4}
-{"who":"michael","say":"It was the best of times, it was the awesomest of times. And now Packer wants to come home. And ohh, look who's here to sign off on it! My boo, Holly."}
+{"who":"michael","mode":"talking-head","say":"It was the best of times, it was the awesomest of times. And now Packer wants to come home. And ohh, look who's here to sign off on it! My boo, Holly."}
 {"scene":5}
 {"who":"holly","say":[{"act":"walks into conference room with Michael and Todd"}," Hi!"]}
 {"who":"michael","say":["Hi. ",{"act":"Holly and Michael kiss"}]}
 {"who":"holly","say":"You must be Todd."}
-{"who":"todd","say":[{"act":"shaking Holly's hand"}," Whoa! I'm sorry, Michael. I thought we were meeting Holly today, not Jennifer Aniston!"]}
+{"who":"todd-packer","say":[{"act":"shaking Holly's hand"}," Whoa! I'm sorry, Michael. I thought we were meeting Holly today, not Jennifer Aniston!"]}
 {"who":"holly","say":[{"act":"laughs oddly"}," Very funny. Okay let's get started."]}
-{"who":"todd","say":"After you!"}
+{"who":"todd-packer","say":"After you!"}
 {"who":"michael","say":"Oh, Michael! This'll be just us."}
 {"who":"michael","say":"Oh, yes yes yes yes. Just so you know, he's at his funniest when you've given him five shots."}
 {"who":"holly","say":"All right."}
@@ -30,11 +45,11 @@
 {"who":"dwight","say":"Why's he talking to Holly?"}
 {"who":"michael","say":[{"act":"peering into conference room"}," Don't know, don't care."]}
 {"who":"holly","say":[{"act":"to Todd"}," Michael loves you, and your sales speak for themselves."]}
-{"who":"todd","manner":"excitedly","say":"Oh!"}
+{"who":"todd-packer","manner":"excitedly","say":"Oh!"}
 {"who":"michael","say":[{"act":"sees Holly and Todd shaking hands in the conference room"}," Yes! The Pack is back! Ladies and gentlemen, I would like to introduce you to a man who needs no introduction, probably because most of you have done it with him. Just kidding he wouldn't be interested in any of you. In all seriousness, Todd Packer, is a permanent salesman at this branch. And I would like to invite you to welcome him with open arms."]}
 {"who":"kevin","say":"Yes!"}
 {"who":"jim","say":"What!?"}
-{"who":"todd","say":"It's great to be among friends, but until then, you suckers will do!"}
+{"who":"todd-packer","say":"It's great to be among friends, but until then, you suckers will do!"}
 {"who":"kevin","say":"Nice! We got burned!"}
 {"who":"michael","say":"You did! You got burned, because Packer's back! Packer is turning in his car for a desk. He is turning in his condoms, for a condominium! Although he's probably going to have to use condoms from here on out."}
 {"who":"dwight","say":[{"act":"seething"}," Holly, you approved this?"]}
@@ -43,13 +58,13 @@
 {"who":"holly","say":"Yeah."}
 {"who":"kevin","say":"What don't you understand about the word approved? It seems some of you don't know what the word approved means."}
 {"scene":6}
-{"who":"kevin","say":"I have very little patience for stupidity."}
+{"who":"kevin","mode":"talking-head","say":"I have very little patience for stupidity."}
 {"scene":7}
 {"who":"erin","say":[{"act":"walking in with Gabe behind her"}," Sorry we're late. Gabe fell in the shower."]}
 {"who":"gabe","say":"I'm such a klutz!"}
 {"who":"erin","say":["Yeah, it took the fire department forever to get there. ",{"act":"realizing there's a new computer at her desk. Gets very excited"}," Oh my God, where did this come from?! Who did this?!"]}
 {"scene":8}
-{"who":"pam","say":["I got Erin a new computer, because the one at reception sucked. I should know. And I don't wanna say the other one was old, but its I.P. number is one! ",{"act":"laughs sheepishly"}," Right?"]}
+{"who":"pam","mode":"talking-head","say":["I got Erin a new computer, because the one at reception sucked. I should know. And I don't wanna say the other one was old, but its I.P. number is one! ",{"act":"laughs sheepishly"}," Right?"]}
 {"scene":9}
 {"who":"erin","say":"Thank you Pam."}
 {"who":"pam","say":["Awwh, you're welcome. ",{"act":"they hug"}," My pleasure."]}
@@ -63,18 +78,18 @@
 {"who":"michael","say":"And I don't have anything for you. But I do wanna talk to you about something. We have been thinking about where Packer should sit... And we can't just sit around and wait for Creed to die."}
 {"who":"dwight","say":"Well there's a lot of seats in the annex."}
 {"who":"michael","say":["So you wouldn't mind permanently relocating, so that Packer can take this desk here. ",{"act":"Jim looks appalled"}]}
-{"who":"todd","say":"Thanks man, it'd mean a lot."}
+{"who":"todd-packer","say":"Thanks man, it'd mean a lot."}
 {"who":"dwight","say":"I have been sitting here for ten years, Michael."}
-{"who":"todd","say":"well I was there for twelve years. Plus my name's carved under the desk."}
+{"who":"todd-packer","say":"well I was there for twelve years. Plus my name's carved under the desk."}
 {"who":"dwight","say":"No it is not."}
-{"who":"todd","say":"Is too!"}
+{"who":"todd-packer","say":"Is too!"}
 {"who":"michael","say":[{"act":"Grunting as he crawls under Dwight's desk. Dwight follows"}," Let's look at this."]}
-{"who":"todd","say":"Check it out!"}
+{"who":"todd-packer","say":"Check it out!"}
 {"who":"dwight","say":"I don't wanna move desks!"}
-{"who":"michael","say":"Don't be a baby! Okay! There it is. Packer was here and so was your mom! [Todd starts humping Dwight and Michael who are still under the desk."}
+{"who":"michael","say":["Don't be a baby! Okay! There it is. Packer was here and so was your mom! ",{"act":"Todd starts humping Dwight and Michael who are still under the desk"}]}
 {"who":"jim","say":"Do I have any say in this?!"}
 {"who":"michael","say":"No!"}
-{"who":"todd","say":[{"act":"grunting while humping Michael and Dwight"}," Don't even watch, Halpert!"]}
+{"who":"todd-packer","say":[{"act":"grunting while humping Michael and Dwight"}," Don't even watch, Halpert!"]}
 {"scene":11}
 {"who":"dwight","say":[{"act":"in the annex, moving into his new desk. Holds up a red tray with rocks on it"}," Hey, who's dirt box is this?"]}
 {"who":"holly","say":"Oh, that's our Zen garden."}
@@ -115,15 +130,15 @@
 {"who":"andy","say":"What are you gonna play mange on faster?"}
 {"who":"pam","say":"Sorry Andy."}
 {"scene":13}
-{"who":"todd","say":["Hey what's going on you guys? ",{"act":"walking into the kitchen with Holly, Dwight, and Kevin, with whom he fist bumps"}," Yeahh! Three muska-queers!"]}
+{"who":"todd-packer","say":["Hey what's going on you guys? ",{"act":"walking into the kitchen with Holly, Dwight, and Kevin, with whom he fist bumps"}," Yeahh! Three muska-queers!"]}
 {"who":"kevin","manner":"giggling","say":"Mean but good!"}
 {"who":"holly","say":"So, Todd, this must be nice for you getting off the road. You get to spend some time with your daughter."}
-{"who":"todd","say":["I don't know, I love her and all, but she turned into a bitch. Mostly she's great, but some days she acts like her mom. ",{"act":"Holly is un-amused"}]}
+{"who":"todd-packer","say":["I don't know, I love her and all, but she turned into a bitch. Mostly she's great, but some days she acts like her mom. ",{"act":"Holly is un-amused"}]}
 {"who":"holly","say":"Well, some girls go through a phase."}
 {"who":"kevin","say":"Hey, your life is so insane! You should write a book!"}
-{"who":"todd","say":"Since when did you learn how to read?"}
+{"who":"todd-packer","say":"Since when did you learn how to read?"}
 {"who":"kevin","say":"I do know how to read though!"}
-{"who":"todd","say":"Yeah. You know how to read... a menu!"}
+{"who":"todd-packer","say":"Yeah. You know how to read... a menu!"}
 {"who":"kevin","say":[{"act":"Todd leaves. Kevin laughs uncertainly"}," He's right. I mean, I could lose some weight."]}
 {"who":"dwight","say":"Kevin, in sumo culture, you'd be considered a promising up and comer."}
 {"scene":14}
@@ -134,18 +149,51 @@
 {"who":"pam","say":"Erin, it's not up to you. This computer was for reception! Okay? It's not yours to give away."}
 {"who":"andy","say":"Pam, when I'm freaking out, I just sorta step back and-"}
 {"who":"pam","say":"I'm not freaking out, Andy."}
-{"who":"andy","say":"-take a few breaths, and then I ask myself:"}
+{"who":"andy","say":"-take a few breaths, and then I ask myself: Is this worth freaking out about?"}
+{"who":"pam","say":"Andy, why should she have your crappy computer?"}
+{"who":"andy","say":"That's interesting. So you also think my computer is crappy."}
+{"who":"pam","say":"Switch the computers back Andy."}
+{"who":"andy","say":"Seriously?"}
+{"who":"pam","say":"Seriously."}
+{"who":"andy","say":"Pam! Come on!"}
+{"who":"pam","say":"Now please."}
+{"who":"andy","say":["Fine! ",{"act":"the office goes back to their work"}," Please make sure no one is humping me!"]}
+{"who":"erin","say":[{"act":"to Holly who is walking by"}," Oh! If you're going back to the annex, could you take these to Dwight? I think the ants are waking up. They need to start farming soon. ",{"act":"picks up an ant farm and tube of ants from her desk, Holly takes them"}," Thanks."]}
+{"who":"michael","say":"Best day ever. Best day ever!"}
+{"who":"holly","say":["So much happening. ",{"act":"not as excited as Michael"}]}
+{"who":"michael","say":"Question, should I get stripes shaved on the side of my head?"}
+{"who":"holly","say":"No! No."}
+{"who":"michael","say":"Please."}
+{"who":"holly","say":"Did Todd tell you to do that?"}
+{"who":"michael","say":["Yeah, You love him right? ",{"act":"Holly seems unsure"}," You love him. I can tell."]}
+{"who":"holly","say":"I love you."}
+{"who":"michael","say":"No. Not me, him."}
+{"who":"holly","say":"That's certainly opinionated."}
+{"who":"erin","say":[{"act":"looking anxious"}," If you're not gonna take the ants over I should probably just do it myself."]}
+{"who":"holly","say":"Oh I'm going."}
+{"who":"michael","say":"Whoa! Look, are you jealous of him? Because you think he's funnier than you? Oh honey..."}
+{"who":"holly","say":"I don't think he's funnier than me."}
+{"who":"michael","say":"He's funnier than me."}
+{"who":"holly","say":"No, he's not funny at all."}
+{"who":"michael","say":"So I'm less funny than not funny at all?"}
+{"who":"erin","say":[{"act":"very anxious at this point"}," Gee! Uh oh! I think the ants are starting to eat each other!"]}
+{"who":"holly","say":"No, what I'm saying is, he's not funny, but you're funnier than he is."}
+{"who":"michael","say":[{"act":"seems taken aback"}," Uhm..."]}
+{"who":"holly","say":["Ok: Bill Cosby ",{"act":"puts the ant tube high up. Each time she mentions a name it gets lower"},", Steve Martin, Charlie Bit My Finger, Michael Scott, then all the way down here ",{"act":"tube takes a jump to the bottom"}," Todd Packer."]}
+{"who":"michael","say":"That's insane!"}
+{"who":"holly","say":"Honey, he's a jerk."}
+{"who":"erin","say":[{"act":"getting up and walking towards them, worriedly"}," For Pete's sake it just needs to be done! ",{"act":"takes the ant farm and tube from Holly and heads towards the annex"}]}
 {"scene":15}
-{"who":"todd","to":"jim","say":"So you two are married to each other now, right?"}
+{"who":"todd-packer","to":"jim","say":"So you two are married to each other now, right?"}
 {"who":"jim","say":"Yeah."}
-{"who":"todd","say":"That's sweet. How's the sex?"}
+{"who":"todd-packer","say":"That's sweet. How's the sex?"}
 {"who":"jim","say":[{"act":"continues working"}]}
 {"who":"dwight","say":[{"act":"walks towards Todd"}," Hey Packer, I made you some hot chocolate."]}
-{"who":"todd","say":"Why?"}
+{"who":"todd-packer","say":"Why?"}
 {"who":"dwight","say":"'Cause I wanna let bygones be bygones. Show you I'm cool. You're the new guy. It's cold out. I made too much. I got this awesome hot chocolate recipe from my wife."}
 {"who":"jim","say":["That's a lot of reasons! ",{"act":"suspicious"}]}
 {"who":"dwight","say":"Drink it!"}
-{"who":"todd","say":["I think I'll pass. The only hot chocolate I'm into is Viva A Fox. ",{"act":"winks"}]}
+{"who":"todd-packer","say":["I think I'll pass. The only hot chocolate I'm into is Viva A Fox. ",{"act":"winks"}]}
 {"who":"jim","say":[{"act":"interrupts Dwight trying to force feed Todd"}," Can I talk to you a second?"]}
 {"scene":16}
 {"who":"jim","say":"So, this hot chocolate thing."}
@@ -184,25 +232,27 @@
 {"scene":18}
 {"who":"dwight","say":[{"act":"to Jim, the two are alone in the annex"}," There are over four hundred of these! ",{"act":"indicating a packet of paper"}]}
 {"who":"jim","say":"Yeah I couldn't cut it down."}
-{"who":"dwight","say":"They're all good. So good! Number three:"}
+{"who":"dwight","say":"They're all good. So good! Number three: eat a frog. That sounds promising. Number four: eat a dog. I don't know, um, from practical stand point-"}
+{"who":"jim","say":"One thirty-five. Did you like one thirty-five?"}
+{"who":"dwight","say":["Eat a brog. Maybe it's because I didn't understand it. I just had a couple of notes, let me grab a pen. ",{"act":"Dwight tries to open up a drawer on his desk but it only goes out two inches"}," Damn it. Gah! Just when we were getting going."]}
 {"scene":19}
 {"who":"andy","say":[{"act":"Andy is seen clicking random things and warning boxes pop up. He pours coffee on his keyboard, puts bologna with mustard in his CD drive, and many other computer harming things"}," Allow all cookies? Why certainly! Pop-ups? Yes please! Bit torrent streaming from a Somalian music website? Yeah! Why not? ",{"act":"mock baby voice"}," Oh I hope you don't get sick Mr. Computer. ",{"act":"computer voice"}," Why are you doing this to me Andy? ",{"act":"normal voice again"}," Because I hate your programs!"]}
 {"scene":20}
-{"who":"todd","say":[{"act":"at Hank's with Michael, talking to Hank"}," And a '76 that's good to boot, I like that. ",{"act":"Hank smiles"}]}
+{"who":"todd-packer","say":[{"act":"at Hank's with Michael, talking to Hank"}," And a '76 that's good to boot, I like that. ",{"act":"Hank smiles"}]}
 {"who":"michael","say":["And you made Hank smile, that doesn't happen often. You're very charming. That is something you should take upstairs, and use on people that really matter. ",{"act":"Hank looks irritated again"}]}
-{"who":"todd","say":"Why?"}
+{"who":"todd-packer","say":"Why?"}
 {"who":"michael","say":"I don't know, Holly mentioned that there were some complaints. And that you had said some things about Kevin."}
-{"who":"todd","say":"Holly said that?"}
+{"who":"todd-packer","say":"Holly said that?"}
 {"who":"michael","say":"Yeah."}
 {"who":"holly","say":"She was laughing hysterically that whole time!"}
 {"who":"michael","say":"I guess you said something weird about your daughter?"}
-{"who":"todd","say":"She asked me, Michael! It would've been rude not to answer."}
+{"who":"todd-packer","say":"She asked me, Michael! It would've been rude not to answer."}
 {"who":"michael","say":"You've been on the road a long time. And you've been an outdoor cat. And now you have to be an indoor cat, so you can't be peeing all over the walls."}
-{"who":"todd","say":"Michael, can I open the kamomo with you. I've been on the road too long. But, I wanna connect with my daughter. And it's not right to call her a bitch in front of strangers."}
+{"who":"todd-packer","say":"Michael, can I open the kamomo with you. I've been on the road too long. But, I wanna connect with my daughter. And it's not right to call her a bitch in front of strangers."}
 {"who":"michael","say":"No it isn't."}
-{"who":"todd","say":"You're right. I gotta watch my behavior."}
+{"who":"todd-packer","say":"You're right. I gotta watch my behavior."}
 {"who":"michael","say":"Yeah, a little bit."}
-{"who":"todd","say":"Don't give up on me."}
+{"who":"todd-packer","say":"Don't give up on me."}
 {"who":"michael","say":"I won't."}
 {"scene":21}
 {"who":"michael","say":[{"act":"Michael and Todd are walking into the office"}," Okay, every body. I need you to see this. Because maybe there is somebody here that you all underestimated, who will surprise you. Todd Packer, is going to apologize. Kevin! Front and center, come here."]}
@@ -210,7 +260,7 @@
 {"who":"michael","say":"Kevin, we know that you are just trying to save face, we know that you are hurt and embarrassed."}
 {"who":"kevin","say":"That's silly. If anything, I should be apologizing to Packer. Because we all know I can dish it, as good as I can take it."}
 {"who":"michael","say":"Okay, sweetie, no. You shouldn't be apologizing to Packer. That doesn't make any sense. You ready for this? You ready for this? Gentlemen, start your engines."}
-{"who":"todd","say":"I'm sorry if you were offended by my comments earlier."}
+{"who":"todd-packer","say":"I'm sorry if you were offended by my comments earlier."}
 {"who":"kevin","say":"Well, like I said, I wasn't offended, but I'll stand here for the big show."}
 {"who":"michael","say":"Kevin, do you accept the apology?"}
 {"who":"kelly","say":"Don't do it Kevin, that's the fake kind of apology."}
@@ -218,7 +268,7 @@
 {"who":"kelly","say":"This is textbook. It's so uncool. Ryan does this to me all the time. Like it's some offense to have feelings. Don't do it Kevin."}
 {"who":"ryan","manner":"muttering","say":"Sometimes you over react."}
 {"who":"oscar","say":"Michael how's this supposed to work? Packer's gonna keep saying terrible things, and then he's just gonna make half-assed apologies. And we're back to square one."}
-{"who":"todd","say":"Okay. You want an apology? Here it goes. Kevin, I am so sorry. You are skinny, and you are a genius."}
+{"who":"todd-packer","say":"Okay. You want an apology? Here it goes. Kevin, I am so sorry. You are skinny, and you are a genius."}
 {"who":"michael","say":["That-That was maybe too much. Packer is a survivor of divorce Stanley. Packer doesn't speak with his child, Meredith. Packer never lived up to his parent's expectations, Andy. ",{"act":"Andy looks confused and shrugs"}," Angela loves pussy cats, and Packer loves-"]}
 {"who":"angela","say":[{"act":"cutting in"}," No! Don't!"]}
 {"who":"michael","say":"I was going to say dogs! Okay, you know what, this is over! Apology has been issued! And we're through with it. Packer will be here until the day he dies, just like the rest of us!"}
@@ -230,15 +280,15 @@
 {"who":"pam","say":"We should break this hinge maybe."}
 {"who":"andy","say":"Let's not go crazy."}
 {"scene":23}
-{"who":"todd","say":"Well thanks, will do."}
+{"who":"todd-packer","say":"Well thanks, will do."}
 {"who":"jim","say":[{"act":"using fake Southern accent, on the phone with Todd Packer, Dwight is also with Jim"}," Absolutely, now when you get down there, Jo's a little bit, uh, forgetful. So she may have locked the gate, but what you're gonna do is go ahead, hop it, and just head back to the pool. ",{"act":"Michael walks in on Jim and Dwight"}]}
-{"who":"todd","say":"That sounds weird."}
+{"who":"todd-packer","say":"That sounds weird."}
 {"who":"jim","say":"It is weird! Look at you, perceptive. Now I know why Jo's kept her eye on you!"}
 {"who":"dwight","say":[{"act":"also In southern accent"}," And you make sure to get down there and check out that Harry Potter World."]}
 {"who":"jim","say":[{"act":"trying to stop him"}," Whatever you wanna do in your spare time is up to you!"]}
 {"who":"dwight","say":"Harry Potter World is supposed to be faaantastic!"}
 {"scene":24}
-{"who":"todd","say":"Apparently, as soon as corporate found out I wanted to come in off the road, Jo offered me a cushy new job in Tallahassee. And here's the best part. I'm a huge alligator nerd. I can name you every genus, every sub species. Also I'm a huge boob nerd."}
+{"who":"todd-packer","mode":"talking-head","say":"Apparently, as soon as corporate found out I wanted to come in off the road, Jo offered me a cushy new job in Tallahassee. And here's the best part. I'm a huge alligator nerd. I can name you every genus, every sub species. Also I'm a huge boob nerd."}
 {"scene":25}
 {"who":"dwight","say":"Check it out and have a free butterbeer on us. Keep the receipt and we'll get ya' back!"}
 {"who":"michael","say":"What are you doing?"}
@@ -259,22 +309,22 @@
 {"who":"pam","say":["Yes, I found it in a shelf in the corner of the warehouse. ",{"act":"Darryl gives the camera an odd look"}]}
 {"who":"andy","say":["All right, well thank you for my garbage computer. ",{"act":"Andy turns it on and looks amazed, clearly happy with it"}]}
 {"scene":27}
-{"who":"todd","say":[{"act":"walking into Michael's office"}," You're looking at the new face of corporate. Gonna put the \"ass\", in Tallahassee!"]}
+{"who":"todd-packer","say":[{"act":"walking into Michael's office"}," You're looking at the new face of corporate. Gonna put the \"ass\", in Tallahassee!"]}
 {"who":"michael","say":"Yes, about that."}
-{"who":"todd","say":"Well we gotta go out and celebrate, tonight!"}
+{"who":"todd-packer","say":"Well we gotta go out and celebrate, tonight!"}
 {"who":"michael","say":"Well... I don't know if that's a good idea."}
-{"who":"todd","say":"Do you have a ball and chain?"}
+{"who":"todd-packer","say":"Do you have a ball and chain?"}
 {"who":"michael","say":"No, nothing like that at all."}
-{"who":"todd","say":"Listen, I'm gonna tell you something that none of these people have the stones to tell you. It's your girlfriend, man. She's uptight."}
+{"who":"todd-packer","say":"Listen, I'm gonna tell you something that none of these people have the stones to tell you. It's your girlfriend, man. She's uptight."}
 {"who":"michael","say":"Sorry?"}
-{"who":"todd","say":["I know this stuff can hurt, but I wish someone had said something to me about my ex-wife. All I'm saying is about a month or so, meet me down in Florida, I'll introduce you to all the local ",{"act":"spanks the air"}," talent."]}
+{"who":"todd-packer","say":["I know this stuff can hurt, but I wish someone had said something to me about my ex-wife. All I'm saying is about a month or so, meet me down in Florida, I'll introduce you to all the local ",{"act":"spanks the air"}," talent."]}
 {"who":"michael","say":[{"act":"thinks a moment"}," Sounds great."]}
-{"who":"todd","say":"It's gonna be so good."}
+{"who":"todd-packer","say":"It's gonna be so good."}
 {"who":"michael","say":["That is. ",{"act":"Jim sees them and looks happy"}," It's gonna be awesome. I think you're really going to enjoy it down there."]}
 {"scene":28}
 {"who":"holly","say":"I'm sorry about your friend."}
 {"who":"michael","say":"Nah, he's an ass."}
-{"who":"holly","manner":"Brooklyn accent","say":"You ahh."}
+{"who":"holly","manner":"in a Brooklyn accent","say":"You ahh."}
 {"who":"michael","say":[{"act":"imitating"}," You ahh."]}
 {"who":"holly","say":"What ah you wicked smaht?"}
 {"who":"michael","say":"No you ahh."}
@@ -290,4 +340,4 @@
 {"who":"darryl","say":"Really? 'Cause I think maybe I saw five."}
 {"who":"pam","say":["Three. ",{"act":"Daryl nods"}]}
 {"scene":30}
-{"who":"pam","say":"I'm full on corrupt!"}
+{"who":"pam","mode":"talking-head","say":"I'm full on corrupt!"}

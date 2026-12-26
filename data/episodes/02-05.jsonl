@@ -3,8 +3,8 @@
 {"who":"pam","say":"Hey... Happy Halloween. Jan called."}
 {"who":"michael","say":"Ohh... OK."}
 {"scene":2}
-{"who":"michael","say":["I know why she's calling. It's the end of the month, and I was supposed to let somebody go by the end of the month.  And somehow I'm supposed to put on a costume and smile. ",{"act":"dials a number on his speaker phone"}," Okay."]}
-{"who":"sherri","manner":"on phone","say":"Jan Levinson's office."}
+{"who":"michael","say":["I know why she's calling. It's the end of the month, and I was supposed to let somebody go by the end of the month. And somehow I'm supposed to put on a costume and smile. ",{"act":"dials a number on his speaker phone"}," Okay."]}
+{"who":"sherri","manner":"on the phone","say":"Jan Levinson's office."}
 {"who":"michael","say":"Hey, Sherri. Michael Scott returning."}
 {"who":"sherri","say":"Oh, she's in a meeting. Uh, she just wanted the name of the employee you let go."}
 {"who":"michael","say":"Well, I'm gonna wait till the end of the day. Because the book said it's best to wait till the end of the day."}
@@ -26,7 +26,7 @@
 {"who":"michael","say":"Bye."}
 {"who":"sherri","say":"Hanging up now."}
 {"scene":3}
-{"who":"michael","say":"I mean you hear about layoffs in the news, but when you actually have to do it yourself, it is heavy stuff. It's... these are people's lives you're talking about."}
+{"who":"michael","mode":"talking-head","say":"I mean you hear about layoffs in the news, but when you actually have to do it yourself, it is heavy stuff. It's... these are people's lives you're talking about."}
 {"who":"pam","say":[{"act":"entering"}," You wanted me?"]}
 {"who":"michael","say":"Yes."}
 {"who":"pam","say":[{"act":"notices Michael's costume"}," Papier-mache?"]}
@@ -70,7 +70,7 @@
 {"who":"angela","say":"You know, I don't know. We put them all up last night."}
 {"who":"michael","say":"Well, you know what? Go buy some more. I'll approve the overages. Sound good?"}
 {"who":"angela","say":"Yeah."}
-{"who":"michael","say":"Good.  Oh, yeah, also about budget stuff. Um, I'm  going to need you to find, like a, a full employee salary, plus benefits, like fifty grand. I'm going to need you to find 50 grand in the numbers."}
+{"who":"michael","say":"Good. Oh, yeah, also about budget stuff. Um, I'm going to need you to find, like a, a full employee salary, plus benefits, like fifty grand. I'm going to need you to find 50 grand in the numbers."}
 {"who":"angela","say":"But we don't keep two sets of books."}
 {"who":"michael","say":"Well, that's not what I'm saying. Just, you know, find it. Pretend that your jobs depend on it."}
 {"scene":6}
@@ -91,7 +91,7 @@
 {"who":"pam","say":"But that doesn't sound good."}
 {"who":"jim","say":["Okay, okay. Um, how 'bout, the ultimate team player? ",{"act":"Pam laughs and types"}]}
 {"scene":9}
-{"who":"jim","say":"Dwight is... special. But, I don't believe that his talents are being used in this office. So Pam and I have put his resume on Monster.com, Google, Craig's List. We're really interested most in jobs that take Dwight out of state. Um, preferably Alaska... or India."}
+{"who":"jim","mode":"talking-head","say":"Dwight is... special. But, I don't believe that his talents are being used in this office. So Pam and I have put his resume on Monster.com, Google, Craig's List. We're really interested most in jobs that take Dwight out of state. Um, preferably Alaska... or India."}
 {"scene":10}
 {"who":"pam","say":"He's a gun nut."}
 {"who":"jim","say":"Um. He sticks to his guns."}
@@ -111,7 +111,7 @@
 {"who":"michael","say":"Eh."}
 {"who":"dwight","say":"Stanley. Pam. Oscar. Meredith. Kevin. Angela."}
 {"scene":13}
-{"who":"michael","say":"It's not a popularity contest. Although it does make sense to fire the least popular because it has the least effect on morale."}
+{"who":"michael","mode":"talking-head","say":"It's not a popularity contest. Although it does make sense to fire the least popular because it has the least effect on morale."}
 {"scene":14}
 {"who":"dwight","say":"One of the warehouse guys."}
 {"who":"michael","say":[{"act":"turns to the fake head, listening"}," What? There was someone left off that list? Who?"]}
@@ -141,17 +141,17 @@
 {"who":"pam","say":"I made brownies."}
 {"who":"angela","say":"And I made cookies. Same category."}
 {"scene":16}
-{"who":"pam","say":"I'm guessing Angela's the one in the neighborhood who gives the trick-or-treaters some toothbrushes. Pennies. Walnuts."}
+{"who":"pam","mode":"talking-head","say":"I'm guessing Angela's the one in the neighborhood who gives the trick-or-treaters some toothbrushes. Pennies. Walnuts."}
 {"scene":17}
-{"who":"pam","manner":"on phone","say":["Dunder-Mifflin. This is Pam. ",{"act":"listens"}," Uh, yeah. ",{"act":"snaps her fingers in the air, getting Jim's attention"}," Just one second. I will, uh, transfer you to our manager, Michael Scott."]}
+{"who":"pam","manner":"on the phone","say":["Dunder-Mifflin. This is Pam. ",{"act":"listens"}," Uh, yeah. ",{"act":"snaps her fingers in the air, getting Jim's attention"}," Just one second. I will, uh, transfer you to our manager, Michael Scott."]}
 {"scene":18}
-{"who":"jim","say":["Um... Whoa. ",{"act":"picks up ringing phone"},{"act":"in managerial voice"}," Michael Scott here. Yes, I am regional manager of this orifice. Mmm hmm. Dwight Schrute is amazing. Yeah. No, he is actually the single greatest employee of his generation. Mm  hmm. You know what? I'm gonna tell you what. You hire Dwight K. Schrute, and if he does not meet, nay, exceed every one of your wildest expectations, well then, you can hold me, Michael Gary Scott, personally and financially responsible. Okay. Okay. Okay-kay-kay-kay-kay. Okay."]}
+{"who":"jim","say":["Um... Whoa. ",{"act":"picks up ringing phone"},{"act":"in managerial voice"}," Michael Scott here. Yes, I am regional manager of this orifice. Mmm hmm. Dwight Schrute is amazing. Yeah. No, he is actually the single greatest employee of his generation. Mm hmm. You know what? I'm gonna tell you what. You hire Dwight K. Schrute, and if he does not meet, nay, exceed every one of your wildest expectations, well then, you can hold me, Michael Gary Scott, personally and financially responsible. Okay. Okay. Okay-kay-kay-kay-kay. Okay."]}
 {"scene":19}
 {"who":"dwight","say":"Stanley, could you come with me, please."}
 {"who":"stanley","say":"No."}
 {"who":"dwight","say":"As Assistant Regional Manager..."}
 {"who":"stanley","say":"To the."}
-{"who":"dwight","say":["Look! I've got some bad news. You're fired. You need to pack up your things and go. ",{"act":"Stanley laughs."}," I'm serious, Stanley. It's over.  I'm sorry."]}
+{"who":"dwight","say":["Look! I've got some bad news. You're fired. You need to pack up your things and go. ",{"act":"Stanley laughs."}," I'm serious, Stanley. It's over. I'm sorry."]}
 {"who":"stanley","say":[{"act":"laughs, and imitates Donald Trump"}," You're fired. Get your fingers off my phone."]}
 {"scene":20}
 {"who":"michael","say":"So. How did it go with Stanley? How... how'd he take it?"}
@@ -162,7 +162,7 @@
 {"scene":21}
 {"who":"dwight","say":[{"act":"whispering on the phone"}," Cumberland Mills?! And how did you get my resume? Oh no, no. I'm very flattered. Don't get me wrong. I'm just not sure that it's my official resume or if it's something that maybe a satisfied customer posted online. What does it say under martial arts training? Oh. Okay, I'm gonna have to supplement that. Could I have your fax number?"]}
 {"scene":22}
-{"who":"dwight","say":"Would I ever leave this company? Look, I'm all about loyalty. In fact, I feel like part of what I'm getting paid for here is my loyalty. But, if there were somewhere else that valued that loyalty more highly, I'm going wherever they value loyalty the most."}
+{"who":"dwight","mode":"talking-head","say":"Would I ever leave this company? Look, I'm all about loyalty. In fact, I feel like part of what I'm getting paid for here is my loyalty. But, if there were somewhere else that valued that loyalty more highly, I'm going wherever they value loyalty the most."}
 {"scene":23}
 {"who":"oscar","say":"Oh... hey."}
 {"who":"ryan","say":"Oh, your dress is stuck in the back. Kind of just..."}
@@ -170,12 +170,12 @@
 {"scene":24}
 {"who":"dwight","manner":"on the phone","say":["So you got the fax? So why didn't you add it to the res... ? What do you mean? Of course martial arts training is relevant. Oh, excuse me! I know about a billion Asians that would beg to differ. Uh, yeah, I get a little frustrated when I'm dealing with incompetence. Well, you know what? You can go to hell, too. And I will see you there... burning. Fine! Okay... oh wait! So you'll let me know when you've made a decis... ",{"act":"stops and hangs up phone."}]}
 {"scene":25}
-{"who":"pam","say":"Jim is really talented. And he should be the one who's getting a better job offer. Like, for real."}
+{"who":"pam","mode":"talking-head","say":"Jim is really talented. And he should be the one who's getting a better job offer. Like, for real."}
 {"scene":26}
 {"who":"pam","say":"Don't take this the wrong way, but... you should go for that job."}
 {"who":"jim","say":"Um... it's in Maryland."}
 {"who":"pam","say":"Yeah, but I mean, look at the salary. And it's definitely a step up. And a challenge."}
-{"who":"jim","say":["Yeah.  Yeah. You know what? Maybe... maybe I will. ",{"act":"starts walking away"}]}
+{"who":"jim","say":["Yeah. Yeah. You know what? Maybe... maybe I will. ",{"act":"starts walking away"}]}
 {"who":"pam","say":"Jim..."}
 {"scene":27}
 {"who":"dwight","say":["This is called leveraging an offer. ",{"act":"walks into Michael's office"}," Michael, can I talk to you for a moment?"]}
@@ -195,7 +195,7 @@
 {"who":"dwight","say":"I can't. I... I suppose I coul... no. They never really made me an offer anyway."}
 {"who":"michael","say":"Wohahah! Why are you torturing me?! God."}
 {"scene":28}
-{"who":"jim","say":"Honestly, I don't think Michael has the slightest clue of who he's gonna  fire. I think he keeps hoping that someone's going to volunteer. Uh, or be run over by a bus before the deadline. But in the end, really, what's going to happen is it's gonna be the first person to give him a dirty look in the hall. And therein lies the true essence of his charisma."}
+{"who":"jim","mode":"talking-head","say":"Honestly, I don't think Michael has the slightest clue of who he's gonna fire. I think he keeps hoping that someone's going to volunteer. Uh, or be run over by a bus before the deadline. But in the end, really, what's going to happen is it's gonna be the first person to give him a dirty look in the hall. And therein lies the true essence of his charisma."}
 {"who":"michael","say":[{"act":"clearing his throat and interrupting Jim's talking head"}," Can I speak to you a minute?"]}
 {"who":"jim","say":"Um... yes."}
 {"scene":29}
@@ -247,7 +247,7 @@
 {"who":"creed","say":"Um, I think there's a misunderstanding, Michael."}
 {"who":"michael","say":"I think you're right."}
 {"who":"creed","say":"Can I go?"}
-{"who":"michael","say":"No, of course  you can't go. We haven't even started this horrible process of... okay, Creed. I need to let somebody go today. They told me I need to let somebody go. And as much as I think you're a great guy, and I like you, you're... you're, goodbye."}
+{"who":"michael","say":"No, of course you can't go. We haven't even started this horrible process of... okay, Creed. I need to let somebody go today. They told me I need to let somebody go. And as much as I think you're a great guy, and I like you, you're... you're, goodbye."}
 {"who":"creed","say":"Let's fight it."}
 {"who":"michael","say":"Hmm?"}
 {"who":"creed","say":"Let's call Jan and fight this thing together like the old days."}
@@ -263,7 +263,7 @@
 {"who":"creed","say":"Michael, undo it!"}
 {"who":"michael","say":"Don't..."}
 {"scene":33}
-{"who":"michael","say":"Yeah, I went hunting once. Shot the deer in the leg, had to kill it with a shovel. Took about an hour. Why do you ask?"}
+{"who":"michael","mode":"talking-head","say":"Yeah, I went hunting once. Shot the deer in the leg, had to kill it with a shovel. Took about an hour. Why do you ask?"}
 {"scene":34}
 {"who":"michael","say":"I have to fire someone today, okay?"}
 {"who":"creed","say":"Fine. Fire someone else. Fire Devon. He's terrible. I am so much better at my job than Devon."}
@@ -296,9 +296,9 @@
 {"who":"pam","say":"Oh, hey, Jim. Wait, stop. Um, I'm sorry... for pushing you towards Cumberland. Seriously, if you left here, I would blow my brains out."}
 {"who":"jim","say":[{"act":"motions for her to follow him"}," Come on."]}
 {"scene":39}
-{"who":"jim","say":"That's just a figure of speech, you know? Blow your brains out? Come on. All it really means is that we're friends. Who else is she gonna talk to if I'm gone, right? I mean, if she left, I wouldn't blow my brains out. Of course, I would take that job in Maryland. Because it's double the pay, and soft shell crab just happens to be my favorite food."}
+{"who":"jim","mode":"talking-head","say":"That's just a figure of speech, you know? Blow your brains out? Come on. All it really means is that we're friends. Who else is she gonna talk to if I'm gone, right? I mean, if she left, I wouldn't blow my brains out. Of course, I would take that job in Maryland. Because it's double the pay, and soft shell crab just happens to be my favorite food."}
 {"scene":40}
-{"who":"michael","say":"I  love Halloween. You know, it's just, it's just fun. Every year, it's just fun. Last Halloween I came as Janet Jackson's boob. It was topical. People got a... a big kick out of it. The year before that, I came as Monica Lewinsky, and I wore a stained dress. The year before that, I also came as Monica Lewinsky. And before that, I was O.J. It was pretty funny. Oh, I wish you were here last year."}
+{"who":"michael","mode":"talking-head","say":"I love Halloween. You know, it's just, it's just fun. Every year, it's just fun. Last Halloween I came as Janet Jackson's boob. It was topical. People got a... a big kick out of it. The year before that, I came as Monica Lewinsky, and I wore a stained dress. The year before that, I also came as Monica Lewinsky. And before that, I was O.J. It was pretty funny. Oh, I wish you were here last year."}
 {"scene":41}
 {"who":"children","say":[{"act":"ringing the doorbell of Michael's Condo"}," Trick or treat!"]}
 {"who":"michael","say":"He... Hey, hey, hey, hey! How you doing? Wow! You guys looks great."}
@@ -344,7 +344,7 @@
 {"who":"michael","say":"Oh, shoot. Okay, well, just have your pepper spray ready."}
 {"who":"hank","say":"You're on your own."}
 {"scene":46,"deleted":3}
-{"who":"michael","say":["All right. All right, this is it. By the time I get back to our floor, I will have decided. ",{"act":"elevator bell dings"}," Wow, that's  a fast elevator."]}
+{"who":"michael","say":["All right. All right, this is it. By the time I get back to our floor, I will have decided. ",{"act":"elevator bell dings"}," Wow, that's a fast elevator."]}
 {"scene":47,"deleted":4}
 {"who":"michael","say":"I have a proposal, everybody. Listen up. Now, Corporate has been really breathing down my neck to make some pay cuts, but I refuse to fire anyone. So, I was thinking that maybe all of you would take a 10% pay cut and that would save the money. Yeah?"}
 {"who":"stanley","say":"Yeah, We're not doing that. I have kids in college. Make a decision."}
@@ -374,7 +374,7 @@
 {"who":"creed","say":"I do not."}
 {"who":"michael","say":"Oh, here we go. This... um, here's the deal."}
 {"scene":49,"deleted":6}
-{"who":"michael","say":"Yes. Actually, I have. I have been on a hunting trip. I shot a deer in the leg. I had to... I had to hit him, I had to hit him with a shovel for about an hour, so he... That's good eating, though. Venison's very gamey. It's hard to watch, though. It's hard to... It's hard to hit another living thing in the face with a shovel for about an hour. That... I haven't been hunting since then. I, I... 'Cause that's, you know, where's the joy in that? Where's the... There's no sport, really. Especially when you're the one with the shovel. And they're the one just lying there. Um... I would have rather hit it with my car or something and just... I was just smacking the hell out of that thing. That was a mess. And we just left him there. I didn't eat it. I didn't want to eat that. That guy. Why do you ask?"}
+{"who":"michael","mode":"talking-head","say":"Yes. Actually, I have. I have been on a hunting trip. I shot a deer in the leg. I had to... I had to hit him, I had to hit him with a shovel for about an hour, so he... That's good eating, though. Venison's very gamey. It's hard to watch, though. It's hard to... It's hard to hit another living thing in the face with a shovel for about an hour. That... I haven't been hunting since then. I, I... 'Cause that's, you know, where's the joy in that? Where's the... There's no sport, really. Especially when you're the one with the shovel. And they're the one just lying there. Um... I would have rather hit it with my car or something and just... I was just smacking the hell out of that thing. That was a mess. And we just left him there. I didn't eat it. I didn't want to eat that. That guy. Why do you ask?"}
 {"scene":50,"deleted":7}
 {"who":"jan","manner":"on the phone","say":"This is Jan."}
 {"who":"michael","say":"His name was Devon."}
@@ -404,4 +404,4 @@
 {"who":"dwight","say":"Pussy. Here, pussy. Pussy. Pussy. Here, pussy, pussy. Meow."}
 {"who":"michael","say":"You people are revolting. By far, the least popular people here. I should have fired you. Who knew Devon was so popular and had so many friends. So well-loved."}
 {"scene":52,"deleted":9}
-{"who":"dwight","say":"I feel like I made the right choice. Things happen for a reason. I wasn't destined to go to Cumberland Mills. Just like Anakin Skywalker was destined to become Darth Vader, I am destined to sell paper here at Dunder Mifflin. That's what I was put on this earth to do."}
+{"who":"dwight","mode":"talking-head","say":"I feel like I made the right choice. Things happen for a reason. I wasn't destined to go to Cumberland Mills. Just like Anakin Skywalker was destined to become Darth Vader, I am destined to sell paper here at Dunder Mifflin. That's what I was put on this earth to do."}

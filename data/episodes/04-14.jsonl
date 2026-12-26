@@ -9,7 +9,7 @@
 {"who":"jim","say":"Absolutely. We can get that out to you immediately."}
 {"who":"dwight","say":[{"act":"into Jim's headset"}," This man is an imposter! Do not do business with him! This is not Dwight Schrute!"]}
 {"scene":2}
-{"who":"jim","say":"Dwight left his cell phone on his desk. So, naturally, I paired it to my headset."}
+{"who":"jim","mode":"talking-head","say":"Dwight left his cell phone on his desk. So, naturally, I paired it to my headset."}
 {"scene":3}
 {"who":"dwight","say":[{"act":"cell phone rings"}," K, fine. I'll just let it go to voicemail."]}
 {"who":"jim","say":[{"act":"presses button on headset"}," Hello, this is Dwight."]}
@@ -28,11 +28,12 @@
 {"who":"dwight","say":["Ugh! Okay, you know what? Fine. I will reprogram my phone to go to my office phone. ",{"act":"presses buttons on his cell phone"}," Done."]}
 {"who":"jim","say":[{"act":"office phone rings at Jim's desk"}," This is Dwight."]}
 {"scene":4}
-{"who":"jim","say":"Oh, and I forwarded his desk phone to mine."}
+{"who":"jim","mode":"talking-head","say":"Oh, and I forwarded his desk phone to mine."}
 {"scene":5}
-{"who":"jim","say":"Oh, hello Mater. Good news:"}
+{"who":"jim","say":["Oh, hello Mater. Good news: I've married. Tell Fater. ",{"act":"hangs up"}," Such a nice woman."]}
+{"who":"dwight","say":[{"act":"slams cell phone on desk"}," Argh! Ahh!!"]}
 {"scene":6}
-{"who":"michael","say":"Today is Toby Flenderson's last day. I couldn't sleep last night. I came extra-early. So much energy... There are certain days you know you know you will remember for the rest of your life, and I just have a feeling that today is one of those days."}
+{"who":"michael","mode":"talking-head","say":"Today is Toby Flenderson's last day. I couldn't sleep last night. I came extra-early. So much energy... There are certain days you know you know you will remember for the rest of your life, and I just have a feeling that today is one of those days."}
 {"scene":7}
 {"who":"toby","say":"Morning."}
 {"who":"michael","say":["Mornin'. ",{"act":"to camera"}," So here we go, just a matter of hours now, until his horribleness has left the building. I'm going to set my watch alarm... And... ",{"act":"watch beeps"}]}
@@ -56,18 +57,18 @@
 {"who":"angela","say":"You always do this! We have a nice, modest party planned, and then you come in and demand the world. Let me be clear. There is simply no money for anything other than a cake and to develop a few more slides... although Toby won't be in them."}
 {"who":"michael","say":["I thought that you might say that. ",{"act":"takes off his shoe; hums; takes out cash from shoe"}]}
 {"scene":10}
-{"who":"michael","say":"Every year, my sweet, sweet grandmother sends me a check on my birthday for fifty dollars. And lately, she has been sending me, like nine or ten checks a year... uh, as Nana starts to... but, I knew I should be saving it for something, I just didn't know what I should be saving it for. And then I had an awakening. \"Michael, buy a motorcycle.\" So I put the money in my shoe, and then I forgot about it until now."}
+{"who":"michael","mode":"talking-head","say":"Every year, my sweet, sweet grandmother sends me a check on my birthday for fifty dollars. And lately, she has been sending me, like nine or ten checks a year... uh, as Nana starts to... but, I knew I should be saving it for something, I just didn't know what I should be saving it for. And then I had an awakening. \"Michael, buy a motorcycle.\" So I put the money in my shoe, and then I forgot about it until now."}
 {"scene":11}
 {"who":"michael","say":"I want a party that makes me feel like I am flying through the air without this... ugly weight holding me down, you know?... I want an antigravity machine. I saw it in a movie. You drink a potion, and then you just start floating all around."}
 {"who":"pam","say":"So how much antigravity potion do you want?"}
 {"who":"angela","say":"No! No! You know what? This is not a party-planning committee anymore! And I don't want your foot money, and I feel uncomfortable participating."}
 {"who":"michael","say":"Phyllis, can you do this?"}
-{"who":"phyllis","manner":"whispers","say":"Yes."}
+{"who":"phyllis","manner":"whispering","say":"Yes."}
 {"scene":12}
 {"who":"pam","say":"Hi, can I help you?"}
 {"who":"holly","say":"Hi. Yes, uh, I'm Holly Flax. I was told to ask for a Mr. Flenderson?"}
 {"scene":13}
-{"who":"toby","say":"As part of my last day I'm training the new Human Resources rep in the ways of the company. Again, the company has allotted for this training-one day."}
+{"who":"toby","mode":"talking-head","say":"As part of my last day I'm training the new Human Resources rep in the ways of the company. Again, the company has allotted for this training-one day."}
 {"scene":14}
 {"who":"toby","say":"So this is H.R. This is your desk."}
 {"who":"holly","say":"I love the view."}
@@ -87,7 +88,7 @@
 {"who":"jim","say":"See how easy that is?"}
 {"who":"pam","say":["Ohh... ",{"act":"they hug; she laughs"}]}
 {"scene":16}
-{"who":"pam","say":"I wouldn't go if things weren't so solid with Jim. And down the road, if we have a family, I couldn't go then either. So, the timing's perfect... And that is the first time I've ever used the word \"perfect\" in here!"}
+{"who":"pam","mode":"talking-head","say":"I wouldn't go if things weren't so solid with Jim. And down the road, if we have a family, I couldn't go then either. So, the timing's perfect... And that is the first time I've ever used the word \"perfect\" in here!"}
 {"scene":17}
 {"who":"toby","say":"Hey, Stanley..."}
 {"who":"stanley","say":"Hmm?"}
@@ -123,9 +124,16 @@
 {"who":"michael","say":"No. I think I will pass."}
 {"who":"toby","say":"Michael Scott, this is Holly."}
 {"who":"holly","say":"Hi."}
-{"who":"michael","say":"Hi. Yeah. Right. Okay, well, they hired a female Toby. Good for the world. Thank you, God, for creating two of you. Here's how things work here:"}
+{"who":"michael","say":"Hi. Yeah. Right. Okay, well, they hired a female Toby. Good for the world. Thank you, God, for creating two of you. Here's how things work here: my job is to make the office fun. Your job is to make the office lame. And we have an eternal struggle, you and I. And only one of us can be the winner. Spoiler alert: I'm gonna win."}
+{"who":"holly","say":"Man, someone doesn't like H.R."}
+{"who":"michael","say":"Yeah."}
+{"who":"holly","say":[{"act":"to Toby"}," What did you do to him?"]}
+{"who":"toby","say":"Nothing."}
+{"who":"michael","say":"T-No. He tortured me... with his awfulness."}
+{"who":"holly","say":"Yeah, I know what you mean. I nearly fell asleep when he gave me a tour of the files. Um, well look, I'll let you get back to work, but I-I really look forward to working with you, Mr. Scott."}
+{"who":"michael","say":"Y-You can-Michael."}
 {"scene":20}
-{"who":"michael","say":"Thanks to Toby, I have a very strong prejudice against Human Resources. I believe that the department is a breeding ground for monsters. What I failed to consider though, is that not all monsters are bad. Like E.T. Is Holly our extraterrestrial? Maybe. Or maybe she's just an awesome woman from this planet."}
+{"who":"michael","mode":"talking-head","say":"Thanks to Toby, I have a very strong prejudice against Human Resources. I believe that the department is a breeding ground for monsters. What I failed to consider though, is that not all monsters are bad. Like E.T. Is Holly our extraterrestrial? Maybe. Or maybe she's just an awesome woman from this planet."}
 {"scene":21}
 {"who":"creed","say":[{"act":"shaking Holly's hand"}," The pleasure's all mine."]}
 {"who":"holly","say":"Oh, thanks. I'm really looking forward to sitting down with you and finding out more about what you do here."}
@@ -133,7 +141,7 @@
 {"who":"holly","say":"What do you do here?"}
 {"who":"creed","say":"...Excuse me."}
 {"scene":22}
-{"who":"creed","say":"What is wrong with this woman? She's asking about stuff that's nobody's business. \"What do I do?\"... Really, what do I do here? I should've written it down. \"Qua\" something, uh... qua... quar... quibo, qual...quir-quabity. Quabity assuance! No. No, no, no, no, but I'm getting close."}
+{"who":"creed","mode":"talking-head","say":"What is wrong with this woman? She's asking about stuff that's nobody's business. \"What do I do?\"... Really, what do I do here? I should've written it down. \"Qua\" something, uh... qua... quar... quibo, qual...quir-quabity. Quabity assuance! No. No, no, no, no, but I'm getting close."}
 {"scene":23}
 {"who":"dwight","manner":"whispering","say":"Have you been introduced to Kevin?"}
 {"who":"holly","say":["No. Which one's Kevin? ",{"act":"they glance over at Kevin subtly, who is stifling a giggle"}]}
@@ -141,7 +149,7 @@
 {"who":"holly","say":"Oh. Good for you guys."}
 {"who":"dwight","say":"Yeah."}
 {"scene":24}
-{"who":"dwight","say":"Hazing is a fun way to show a new employee that she is not welcome or liked."}
+{"who":"dwight","mode":"talking-head","say":"Hazing is a fun way to show a new employee that she is not welcome or liked."}
 {"scene":25}
 {"who":"dwight","say":["Accounting department, listen up. Holly, Human Resources. Angela, Oscar, and Kevin. ",{"act":"accountants mumble hellos"}]}
 {"who":"holly","say":["Hello. Hello. ",{"act":"to Kevin"}," Hi."]}
@@ -233,7 +241,7 @@
 {"who":"phyllis","say":"Really?"}
 {"who":"jim","say":"Well we all want a good party, right?"}
 {"scene":30}
-{"who":"jim","say":"I'm going to propose tonight. Holy crap!"}
+{"who":"jim","mode":"talking-head","say":"I'm going to propose tonight. Holy crap!"}
 {"scene":31}
 {"who":"holly","say":"Hey Kevin."}
 {"who":"kevin","say":"Hi."}
@@ -244,7 +252,7 @@
 {"who":"holly","say":["Hmm. Well how much money do you have there? ",{"act":"looks at the change in his hand"}," Okay, let's see... fifty... Oh, this is a button. Okay. Fifty-five, sixty-five, okay, you have seventy-five cents. So, that means you could get anything up in the top row."]}
 {"who":"kevin","say":"Hmm..."}
 {"scene":32}
-{"who":"kevin","say":"I'm totally gonna bang Holly! She is cute, and helpful, and she really seems into me."}
+{"who":"kevin","mode":"talking-head","say":"I'm totally gonna bang Holly! She is cute, and helpful, and she really seems into me."}
 {"scene":33}
 {"who":"jim","say":[{"act":"on phone, leaving a message"}," Hey, Ryan, it's Jim. Look man, I don't know what's gotten into you lately, but you know what? I really don't care, because you're trying to get rid of me. And I bet you don't think I care enough about this job to actually fight back, but you're wrong, because I do, and I will. So you can keep trying to push me out of this place, but guess what? I'm not going anywhere. ",{"act":"hangs up and exhales sharply"}]}
 {"scene":34}
@@ -286,7 +294,7 @@
 {"who":"toby","say":"Well, we still have to do the exit interview."}
 {"who":"michael","say":"Yes we do."}
 {"scene":38}
-{"who":"michael","say":"I'll let you in on a little secret:"}
+{"who":"michael","mode":"talking-head","say":"I'll let you in on a little secret: I've been very much looking forward to this moment. Very, very much. I-I have been steeped in anticipation. Toby has been cruisin' for a bruisin' for twelve years, and I am now his cruise director, and my name is Captain Bruisin'."}
 {"scene":39}
 {"who":"toby","say":[{"act":"Michael hands him a present"}," Wow, thanks, Michael, I..."]}
 {"who":"michael","say":"Can I just say that, of all the idiots, in all the idiot villages, in all the idiot worlds, you stand alone, my friend."}
@@ -317,7 +325,7 @@
 {"who":"michael","say":[{"act":"hides his face from Holly; whispers to Toby"}," I'll kill you."]}
 {"who":"toby","say":"I guess everything's okay."}
 {"scene":40}
-{"who":"toby","say":"I made it this far, right? What's the point?"}
+{"who":"toby","mode":"talking-head","say":"I made it this far, right? What's the point?"}
 {"scene":41}
 {"who":"pam","say":"Toby, why don't you open your present?"}
 {"who":"michael","say":"Oh, no no no, no, no. No, this-hey, hey, hey, hey, this might not be what I think... that I don't even know is in there, because there are a lot of presents in my car, and I don't know which is which..."}
@@ -348,11 +356,11 @@
 {"who":"dwight","say":"Yes."}
 {"who":"creed","say":"Mm-hmm."}
 {"scene":42}
-{"who":"oscar","say":"Well this is what happened: uh, Ryan's big project was the website... which wasn't doing so well. So Ryan, to give the impression of sales, recorded them twice:"}
+{"who":"oscar","mode":"talking-head","say":"Well this is what happened: uh, Ryan's big project was the website... which wasn't doing so well. So Ryan, to give the impression of sales, recorded them twice: once as office sales, once as website sales. Which is what we refer to in the business as \"misleading the shareholders.\" Another good term is \"fraud.\" The real crime, I think, was the beard."}
 {"scene":43}
 {"who":"michael","say":[{"act":"still watching video of Ryan"}," Oh my God. Ryan... Oh my God."]}
 {"scene":44}
-{"who":"kelly","say":"I cannot wait to visit Ryan in prison. I'm gonna wear my hottest track suit, and get my hair done, and then be like, \"Hi Ryan.\" And then all the other prisoners are gonna be like, \"Damn! Ryan, you got a hot ex-girlfriend. Ooh, I would never have treated her so bad when I was outside of prison.\""}
+{"who":"kelly","mode":"talking-head","say":"I cannot wait to visit Ryan in prison. I'm gonna wear my hottest track suit, and get my hair done, and then be like, \"Hi Ryan.\" And then all the other prisoners are gonna be like, \"Damn! Ryan, you got a hot ex-girlfriend. Ooh, I would never have treated her so bad when I was outside of prison.\""}
 {"scene":45}
 {"who":"jim","say":"Would you do me a favor and connect me to Ryan?"}
 {"who":"pam","say":["Absolutely. ",{"act":"dials and hands Jim receiver"}]}
@@ -368,7 +376,7 @@
 {"who":"michael","say":"I'm cool."}
 {"who":"holly","say":"Stop. You can let yourself be upset. He's your friend. You know what I usually find?..."}
 {"scene":47}
-{"who":"michael","say":"Holly is sweet and simple, like a lady baker. I would not be surprised to find out that she had worked in a bakery before coming here. She has that kind of warmth. I'm pretty sure she's baked on a professional level."}
+{"who":"michael","mode":"talking-head","say":"Holly is sweet and simple, like a lady baker. I would not be surprised to find out that she had worked in a bakery before coming here. She has that kind of warmth. I'm pretty sure she's baked on a professional level."}
 {"scene":48}
 {"who":"kevin","say":[{"act":"everyone exits the building to find a carnival-themed party in the parking lot"}," Woah! Cool! A bouncy house!"]}
 {"who":"phyllis","say":"Kevin, take your shoes off first!"}
@@ -379,7 +387,7 @@
 {"who":"pam","say":"Wow. Look at our parking lot."}
 {"who":"jim","say":["Yeah, who'd have thought? ",{"act":"Pam sees fireworks being set up; smiles"}]}
 {"scene":50}
-{"who":"pam","say":"Is Jim gonna propose tonight? He is, isn't he? No, he's not... Is he?"}
+{"who":"pam","mode":"talking-head","say":"Is Jim gonna propose tonight? He is, isn't he? No, he's not... Is he?"}
 {"scene":51}
 {"who":"holly","say":"Oh, it was a pretty good company, but I just couldn't see a future there. They kept hiring from the outside. It was easy to get in but impossible to rise up."}
 {"who":"michael","say":"That's what she... a lot of places are like that."}
@@ -410,7 +418,7 @@
 {"who":"michael","say":"Yeah..."}
 {"who":"holly","say":"I just... Um, excuse me."}
 {"scene":54}
-{"who":"michael","say":["Did you see that! Did you see it? Did you see what... wow-wee! Uh, well, Jan didn't believe in showing affection, so... sometimes I don't know how to react when a girl touches me. Oh... I like it! ",{"act":"giggles"}]}
+{"who":"michael","mode":"talking-head","say":["Did you see that! Did you see it? Did you see what... wow-wee! Uh, well, Jan didn't believe in showing affection, so... sometimes I don't know how to react when a girl touches me. Oh... I like it! ",{"act":"giggles"}]}
 {"scene":55}
 {"who":"vance-refrigeration-guy","say":"Hey Mrs. Vance, we're all out!"}
 {"who":"phyllis","say":["Hey, Kev, I need you to do me a solid and go buy some more barbeque sauce. ",{"act":"Kevin nods"}," Okay."]}
@@ -434,13 +442,13 @@
 {"who":"pam","say":"I like that one."}
 {"who":"michael","say":["I love to sing them, but I am not going to be doing that today. I am going to be doing something I wrote specifically for Toby. ",{"act":"to band"}," Do you know, um, \"Goodbye Stranger\"? Supertramp?"]}
 {"who":"darryl","say":["Yeah. ",{"act":"music starts"}]}
-{"who":"michael","manner":"sings","say":"It was early morning yesterday... I was up before the dawn... and I really have enjoyed my stay... Toby must be movin' on."}
+{"who":"michael","manner":"singing","say":"It was early morning yesterday... I was up before the dawn... and I really have enjoyed my stay... Toby must be movin' on."}
 {"scene":58}
-{"who":"pam","say":"I'm gonna to miss Toby. He has a nice, calming presence in the office."}
+{"who":"pam","mode":"talking-head","say":"I'm gonna to miss Toby. He has a nice, calming presence in the office."}
 {"scene":59}
 {"who":"michael","manner":"singing","say":"Goodbye Toby, it's been nice. Hope you find your paradise..."}
 {"scene":60}
-{"who":"pam","say":"Don't tell him I said this, but I always thought he was kinda cute."}
+{"who":"pam","mode":"talking-head","say":"Don't tell him I said this, but I always thought he was kinda cute."}
 {"scene":61}
 {"who":"michael","say":[{"act":"singing, screaming into the mic"}," Come tomorrow, feel no pain! Feel no pain! Toby! Toby! Tobee-yy! Toby's goin' away! See ya! He's outta here! See ya! He's outta here! Ohh! Goodbye Toby! Goodbye Toby! Goodbye Toby! Goodbye Tooo-by!"]}
 {"scene":62}
@@ -488,7 +496,7 @@
 {"who":"michael","say":"Um..."}
 {"who":"jan","say":"... we were together. That's true. And-but, you... are not... uh, you're not the dad."}
 {"who":"michael","say":"You cheated on me... when I specifically asked you not to?"}
-{"who":"jan","say":"...Not to. No, I did not. I did not cheat on you.  I did not."}
+{"who":"jan","say":"...Not to. No, I did not. I did not cheat on you. I did not."}
 {"who":"michael","say":"Well, okay..."}
 {"who":"jan","say":"Yeah."}
 {"who":"michael","say":"So it's mine, and it's not somebody else's, so... I know... the whole toilet seat thing is a myth, so..."}
@@ -504,7 +512,7 @@
 {"who":"michael","say":"IHop."}
 {"who":"jan","say":"IHop."}
 {"scene":65}
-{"who":"jan","say":"If I was 22, and I had lots of time to have lots of children, then sure, let's let Michael have a shot at one of 'em. But, honestly, I need to make this one count."}
+{"who":"jan","mode":"talking-head","say":"If I was 22, and I had lots of time to have lots of children, then sure, let's let Michael have a shot at one of 'em. But, honestly, I need to make this one count."}
 {"scene":66}
 {"who":"jan","say":"Oh, that's really good. I feel so much better. I just needed to get all that out onto the table."}
 {"who":"michael","say":"I'm glad you told me."}
@@ -512,7 +520,7 @@
 {"who":"michael","say":"Um, I'll... I have to think about it."}
 {"who":"jan","say":"Okay."}
 {"scene":67}
-{"who":"michael","say":"My whole life, I have known two things:"}
+{"who":"michael","mode":"talking-head","say":"My whole life, I have known two things: I love sex, and I want to have kids. And I always thought that those two things would go hand in hand, but now, I think it might be one or the other."}
 {"scene":68}
 {"who":"pam","say":["Oh look, they're starting. ",{"act":"all watch fireworks display; scattered applause and cheers; Darryl's band plays soft music"}]}
 {"scene":69}
@@ -527,12 +535,12 @@
 {"who":"angela","say":"I said, okay."}
 {"who":"andy","say":["She said yes! ",{"act":"light applause"}," And the crowd goes wild! Woo! ",{"act":"music starts playing; Jim puts his ring back in his pocket and exhales sharply"}]}
 {"scene":71}
-{"who":"andy","say":"I've been carrying that ring around in my wallet for six years. Because you don't know when you're gonna meet the right girl and the moment's gonna be right. And tonight, with the fireworks, and the music, and everything... it was right."}
+{"who":"andy","mode":"talking-head","say":"I've been carrying that ring around in my wallet for six years. Because you don't know when you're gonna meet the right girl and the moment's gonna be right. And tonight, with the fireworks, and the music, and everything... it was right."}
 {"scene":72}
 {"who":"kelly","say":"Can I be your bridesmaid?"}
 {"who":"angela","say":"No."}
 {"scene":73}
-{"who":"dwight","say":"Well... it's my own fault."}
+{"who":"dwight","mode":"talking-head","say":"Well... it's my own fault."}
 {"scene":74}
 {"who":"andy","say":["Tuna! ",{"act":"hugs Jim; makes small explosion sound"}," I'm engaged!"]}
 {"who":"jim","say":"I know. That's awesome, man. That's great."}
@@ -547,7 +555,7 @@
 {"who":"toby","say":"It's digital, so just take as many as you want."}
 {"who":"meredith","say":["One, two three- ",{"act":"takes picture"}," One, two, three- ",{"act":"takes picture"}]}
 {"scene":76}
-{"who":"pam","say":"I don't know, I just, I really thought Jim was gonna propose tonight..."}
+{"who":"pam","mode":"talking-head","say":"I don't know, I just, I really thought Jim was gonna propose tonight..."}
 {"scene":77}
 {"who":"holly","say":"Hey there."}
 {"who":"michael","say":"Hey."}
@@ -570,7 +578,7 @@
 {"who":"holly","say":"Okay. Good night."}
 {"who":"michael","say":"Bye."}
 {"scene":78}
-{"who":"holly","say":["Yeah, it was a good day. I mean, first days are always the hardest, right? Well, I should go. ",{"act":"Kevin is waiting in the car"}," I gotta buckle him in."]}
+{"who":"holly","mode":"talking-head","say":["Yeah, it was a good day. I mean, first days are always the hardest, right? Well, I should go. ",{"act":"Kevin is waiting in the car"}," I gotta buckle him in."]}
 {"scene":79}
 {"who":"michael","say":"Well this is it. I am here to see you off."}
 {"who":"toby","say":["Thanks... ",{"act":"Hank is standing next to Michael"}," Really, Michael?"]}
@@ -588,43 +596,43 @@
 {"who":"phyllis","say":["Party planning's a real high. Like a runner's high. ",{"act":"gets out of elevator; hears moans and heavy breathing coming from office; opens door and sees Dwight and Angela making out"}]}
 {"who":"angela","say":[{"act":"sees Phyllis; gasps"}," Oh my God!"]}
 {"who":"dwight","say":["What? ",{"act":"turns and sees Phyllis; Phyllis gasps and drops the box in her hands"}]}
-{"scene":83}
+{"scene":83,"deleted":1}
 {"who":"toby","say":"This is Jim Halpert..."}
 {"who":"jim","say":"Hi."}
 {"who":"toby","say":"And Pam Beesly."}
-{"who":"holly","say":"Oh, Pam!  Toby says such nice things about you."}
+{"who":"holly","say":"Oh, Pam! Toby says such nice things about you."}
 {"who":"pam","to":"toby","say":"Thank you!"}
 {"who":"jim","say":"He didn't mention me, did he?"}
 {"who":"holly","say":"Oh, no, he said you were a really good salesman."}
 {"who":"jim","say":"Thanks, Toby."}
 {"who":"toby","say":"You're welcome."}
-{"scene":84}
-{"who":"jim","say":"I've always gotten along well with Toby.  Uh, we're friends.  But I don't think we'll stay in touch necessarily.  I think I'll probably get updates on him from Pam."}
-{"scene":85}
+{"scene":84,"deleted":1}
+{"who":"jim","mode":"talking-head","say":"I've always gotten along well with Toby. Uh, we're friends. But I don't think we'll stay in touch necessarily. I think I'll probably get updates on him from Pam."}
+{"scene":85,"deleted":1}
 {"who":"holly","say":"Oh, I think that makes us neighbors."}
 {"who":"meredith","say":"It's a couple streets over."}
 {"who":"holly","say":"Oh, maybe you can show me some of the fun hangouts, and where to get my nails done."}
-{"who":"meredith","say":"Sure!  That sounds fun!"}
+{"who":"meredith","say":"Sure! That sounds fun!"}
 {"who":"holly","say":"Great."}
-{"scene":86}
-{"who":"meredith","say":["I hate that bitch.  I wanna cut her face. ",{"act":"Dwight walks by and hears"}]}
-{"scene":87}
-{"who":"dwight","say":"Stop!  Don't look at me.  On the counter you will find bread, peanut butter, and jelly.  Pretend to make yourself a sandwich."}
-{"who":"meredith","say":"Pretend?  Or really make one?"}
+{"scene":86,"deleted":1}
+{"who":"meredith","mode":"talking-head","say":["I hate that bitch. I wanna cut her face. ",{"act":"Dwight walks by and hears"}]}
+{"scene":87,"deleted":1}
+{"who":"dwight","say":"Stop! Don't look at me. On the counter you will find bread, peanut butter, and jelly. Pretend to make yourself a sandwich."}
+{"who":"meredith","say":"Pretend? Or really make one?"}
 {"who":"dwight","say":"Really make one."}
 {"who":"meredith","say":["Make your own ",{"act":"bleep"},"in' sandwich."]}
-{"who":"dwight","say":"Will you please?  Make a sandwich.  Now, according to my sources, you have an issue with the new H.R. woman.  Well, so do I.  And so does our secret benefactor.  That's too much peanut butter.  What I propose is a good old-fashioned hazing, and I need your help.  If you choose to accept this mission...Wipe the knife off before you stick it in the jelly.  Have you ever made a sandwich before?  Dammit, Meredith!"}
-{"scene":88}
-{"who":"phyllis","manner":"on phone","say":["Well, who can do a party of this size?  But you're in the business, you must surely know of some other businesses.  Okay, well, I JUST WANT A DAMN DANCE FLOOR!  Sorry. So sorry, I shouldn't have sworn, I'm so sorry.  Um, thanks for your time. ",{"act":"knock on door"},"  What?  Sorry, I shouldn't have said 'what' like that, it was really rude."]}
-{"who":"jim","say":"Scared me.  How's the party planning going?"}
+{"who":"dwight","say":"Will you please? Make a sandwich. Now, according to my sources, you have an issue with the new H.R. woman. Well, so do I. And so does our secret benefactor. That's too much peanut butter. What I propose is a good old-fashioned hazing, and I need your help. If you choose to accept this mission...Wipe the knife off before you stick it in the jelly. Have you ever made a sandwich before? Dammit, Meredith!"}
+{"scene":88,"deleted":2}
+{"who":"phyllis","manner":"on the phone","say":["Well, who can do a party of this size? But you're in the business, you must surely know of some other businesses. Okay, well, I JUST WANT A DAMN DANCE FLOOR! Sorry. So sorry, I shouldn't have sworn, I'm so sorry. Um, thanks for your time. ",{"act":"knock on door"}," What? Sorry, I shouldn't have said 'what' like that, it was really rude."]}
+{"who":"jim","say":"Scared me. How's the party planning going?"}
 {"who":"phyllis","say":["Jim, I am so f",{"act":"bleep"},"ed."]}
 {"who":"jim","say":"So it's going great, sounds like."}
 {"who":"phyllis","say":"I don't know, I'm not used to the stress."}
-{"scene":89}
-{"who":"phyllis","say":"When I was growing up, my mom said, \"the sky's the limit.\"  I could do anything.  Be a teacher's aide, nurse's assistant, some kind of volunteer.  But now, I, I'm not so sure."}
-{"scene":90}
-{"who":"toby","say":"This is a picture I've been carrying around in my wallet for about six years.  It's this unspoiled beach in Costa Rica, Playa Grande.  Um, I take it out when I get stressed or depressed, and it really calms me down.  Never thought I'd get to live here, you know.  But it turns out they built these great new condos there, so, this could be me, right around, uh, where the trees used to be."}
-{"scene":91}
+{"scene":89,"deleted":2}
+{"who":"phyllis","mode":"talking-head","say":"When I was growing up, my mom said, \"the sky's the limit.\" I could do anything. Be a teacher's aide, nurse's assistant, some kind of volunteer. But now, I, I'm not so sure."}
+{"scene":90,"deleted":3}
+{"who":"toby","mode":"talking-head","say":"This is a picture I've been carrying around in my wallet for about six years. It's this unspoiled beach in Costa Rica, Playa Grande. Um, I take it out when I get stressed or depressed, and it really calms me down. Never thought I'd get to live here, you know. But it turns out they built these great new condos there, so, this could be me, right around, uh, where the trees used to be."}
+{"scene":91,"deleted":3}
 {"who":"toby","say":"Hey."}
 {"who":"jim","say":"Hey."}
 {"who":"pam","say":"Hey."}
@@ -634,65 +642,65 @@
 {"who":"jim","say":"That's cool."}
 {"who":"toby","say":"Yeah. Um, you mind if I get a picture?"}
 {"who":"jim","say":"Sure!"}
-{"who":"toby","say":["Think you could...",{"act":"wants to hand the camera to Jim, but Jim is starting to snuggle up with Pam, posing.  Toby aims the camera, the flash pops up"}," Okay. ",{"act":"takes picture"}," Okay."]}
+{"who":"toby","say":["Think you could...",{"act":"wants to hand the camera to Jim, but Jim is starting to snuggle up with Pam, posing. Toby aims the camera, the flash pops up"}," Okay. ",{"act":"takes picture"}," Okay."]}
 {"who":"jim","say":["Good one? ",{"act":"Toby puts on the lens cover and scurries away awkwardly"}," That's a cool camera."]}
-{"scene":92}
-{"who":"jim","say":"Okay, this is the second time in two days that the website isn't working.  Do you guys know anything about it?"}
+{"scene":92,"deleted":4}
+{"who":"jim","say":"Okay, this is the second time in two days that the website isn't working. Do you guys know anything about it?"}
 {"who":"dwight","say":"The website is hiding, forming alliances with other sites, preparing an attack for which we will have no defense."}
 {"who":"jim","say":"Do you honestly believe that?"}
 {"who":"dwight","say":"Yes, I do."}
 {"who":"jim","say":"I'm gonna get a second opinion."}
-{"who":"andy","say":"It was down for a couple hours yesterday, then back up, and now I've heard from a very reliable source that it is once again out of commission.  And that reliable source is you."}
+{"who":"andy","say":"It was down for a couple hours yesterday, then back up, and now I've heard from a very reliable source that it is once again out of commission. And that reliable source is you."}
 {"who":"jim","say":"Okay, you could just say you don't know what's going on."}
 {"who":"andy","say":"Um, I do, 'cause I just told you."}
-{"scene":93}
-{"who":"jim","say":"Is Ryan gonna fire me?  I don't know.  I know that I've done everything I can, and I just brought in a huge sale, and... am I insane, or was this kid a temp two years ago?  Because in the three years that he's been here, I think all he's ever done is start a fire and grow a beard.  And it's not even a good beard."}
-{"scene":94}
+{"scene":93,"deleted":4}
+{"who":"jim","mode":"talking-head","say":"Is Ryan gonna fire me? I don't know. I know that I've done everything I can, and I just brought in a huge sale, and... am I insane, or was this kid a temp two years ago? Because in the three years that he's been here, I think all he's ever done is start a fire and grow a beard. And it's not even a good beard."}
+{"scene":94,"deleted":4}
 {"who":"troy","say":"Troy Undercook, for Michael."}
-{"who":"pam","say":"Ahh!  I'm sorry, I didn't, I didn't see you come in."}
-{"who":"dwight","say":"Troy!  What are you doing here?"}
+{"who":"pam","say":"Ahh! I'm sorry, I didn't, I didn't see you come in."}
+{"who":"dwight","say":"Troy! What are you doing here?"}
 {"who":"troy","say":"Just filling in for Ryan, as a favor."}
 {"who":"dwight","say":"Where is Ryan?"}
 {"who":"troy","say":"He had an urgent matter in New York."}
 {"who":"dwight","say":"Welcome to our land."}
 {"who":"pam","say":["Dwight. ",{"act":"to Troy"}," Michael will be out in a second."]}
 {"who":"dwight","say":"Can I get you a tankard of mead?"}
-{"who":"jim","say":"Hey, Troy, can you do me a huge favor?  Next time you see Ryan, can you tell him to check his messages?  That'd be great."}
+{"who":"jim","say":"Hey, Troy, can you do me a huge favor? Next time you see Ryan, can you tell him to check his messages? That'd be great."}
 {"who":"troy","say":"If I see him, I'll tell him."}
-{"who":"jim","say":"Why wouldn't you see him?  You work for him."}
+{"who":"jim","say":"Why wouldn't you see him? You work for him."}
 {"who":"troy","say":"I report to Wallace now."}
-{"scene":95}
+{"scene":95,"deleted":4}
 {"who":"jim","say":"Okay, what's going on?"}
-{"scene":96}
+{"scene":96,"deleted":4}
 {"who":"dwight","say":"Looks serious."}
 {"who":"someone","say":"What's a..."}
 {"who":"michael","say":"Oh, my God."}
 {"who":"dwight","say":"Troy, do you know anything about this?"}
 {"who":"troy","say":"Maybe I do."}
-{"who":"dwight","say":"Maybe I do.  Enough of your magical riddles!"}
-{"scene":97}
-{"who":"phyllis","say":"And if the food stations are here and here... no!  Here and here.  Drinks here, then people can mingle.  But then where would the band go?"}
-{"who":"bob-vance","say":"Mmm.  Well, what about there?"}
+{"who":"dwight","say":"Maybe I do. Enough of your magical riddles!"}
+{"scene":97,"deleted":5}
+{"who":"phyllis","say":"And if the food stations are here and here... no! Here and here. Drinks here, then people can mingle. But then where would the band go?"}
+{"who":"bob-vance","say":"Mmm. Well, what about there?"}
 {"who":"phyllis","say":"Mmm, no Bob, I don't know."}
-{"scene":98}
-{"who":"phyllis","say":["It's times like these, I wish my mother were with me right now.  She'd show me what to do.  That's stupid; she's not here.  ",{"act":"looks at watch"}," She's at water aerobics for the next forty-five minutes."]}
-{"scene":99}
-{"who":"stanley","say":"Why don't we eat more corn dogs?  They're delicious."}
+{"scene":98,"deleted":5}
+{"who":"phyllis","mode":"talking-head","say":["It's times like these, I wish my mother were with me right now. She'd show me what to do. That's stupid; she's not here. ",{"act":"looks at watch"}," She's at water aerobics for the next forty-five minutes."]}
+{"scene":99,"deleted":5}
+{"who":"stanley","say":"Why don't we eat more corn dogs? They're delicious."}
 {"who":"oscar","say":"Totally, they're the best."}
-{"who":"stanley","say":"Corn dogs should be the standard.  Corn dogs should be called hot dogs, and hot dogs should be called bad dogs."}
+{"who":"stanley","say":"Corn dogs should be the standard. Corn dogs should be called hot dogs, and hot dogs should be called bad dogs."}
 {"who":"oscar","say":"Why don't we make corn burgers?"}
 {"who":"stanley","manner":"chuckling","say":"What a messed up world."}
-{"who":"oscar","say":"Seriously, do you like my idea?  Corn burgers."}
-{"scene":100}
+{"who":"oscar","say":"Seriously, do you like my idea? Corn burgers."}
+{"scene":100,"deleted":5}
 {"who":"angela","say":"I need you to make an announcement that this party is a disaster."}
-{"who":"andy","say":"But I don't think it's a disaster.  I think it's fun, and I like the food."}
-{"who":"angela","say":"Deep fried Twinkies?  It's gross!"}
+{"who":"andy","say":"But I don't think it's a disaster. I think it's fun, and I like the food."}
+{"who":"angela","say":"Deep fried Twinkies? It's gross!"}
 {"who":"andy","say":"Is that what that is?"}
 {"who":"angela","say":"Yes."}
-{"who":"andy","say":["You know what, I didn't try those. ",{"act":"reaches for one"}," I could try this.  Augh!  Fried Twinkies, you kidding me?  Starting to wonder about the food in this place ",{"act":"takes a bite"},".  Oh, God!  That is so good."]}
-{"scene":101}
-{"who":"stanley","say":"When I had my colitis, Toby was very helpful.  He gave me seven weeks off.  When I had my acid reflux, Toby was not as helpful.  So I'm mixed on Toby."}
-{"scene":102}
+{"who":"andy","say":["You know what, I didn't try those. ",{"act":"reaches for one"}," I could try this. Augh! Fried Twinkies, you kidding me? Starting to wonder about the food in this place ",{"act":"takes a bite"},". Oh, God! That is so good."]}
+{"scene":101,"deleted":6}
+{"who":"stanley","mode":"talking-head","say":"When I had my colitis, Toby was very helpful. He gave me seven weeks off. When I had my acid reflux, Toby was not as helpful. So I'm mixed on Toby."}
+{"scene":102,"deleted":6}
 {"who":"michael","say":"Toby Flenderson, come on up here."}
 {"who":"toby","say":"Uh, no, that's okay."}
 {"who":"michael","say":"Come on, no, no, no."}
@@ -700,13 +708,13 @@
 {"who":"michael","say":"Toby!"}
 {"who":"coworkers","say":"Toby! Toby! Toby!"}
 {"who":"toby","say":"Okay, okay, I'm going."}
-{"who":"michael","say":["Toby has written a fantastic speech for you, he spent a year on it.  It's very funny and charming and heartwarming.  And it rhymes, and if it's not any good, he has instructed us all to storm the stage and beat him to a bloody pulp.  ",{"act":"laughs"}," No!  So, take it away, Toby!  Whoo!"]}
-{"who":"toby","say":["Well, uh, okay. Um.  It's really great to be here tonight, with the Ferris wheel, the band, and the low sunlight.  I'm gonna miss you all when I go to Costa Rica, and if I keep drinking beer like this, I'm gonna have to take a leak-a. ",{"act":"laughter from audience, Michael looks at camera unhappily"},"  Look, on a more personal note, I just want to say thanks, you know, no matter what was going on in my life, you know, my divorce, or the custody battle, or that thing with my sister, it was just nice knowing I had a, a supportive place to come to where..."]}
+{"who":"michael","say":["Toby has written a fantastic speech for you, he spent a year on it. It's very funny and charming and heartwarming. And it rhymes, and if it's not any good, he has instructed us all to storm the stage and beat him to a bloody pulp. ",{"act":"laughs"}," No! So, take it away, Toby! Whoo!"]}
+{"who":"toby","say":["Well, uh, okay. Um. It's really great to be here tonight, with the Ferris wheel, the band, and the low sunlight. I'm gonna miss you all when I go to Costa Rica, and if I keep drinking beer like this, I'm gonna have to take a leak-a. ",{"act":"laughter from audience, Michael looks at camera unhappily"}," Look, on a more personal note, I just want to say thanks, you know, no matter what was going on in my life, you know, my divorce, or the custody battle, or that thing with my sister, it was just nice knowing I had a, a supportive place to come to where..."]}
 {"who":"michael","say":["Ach, ",{"act":"to Darryl quietly"}," okay, okay, play the cutoff music."]}
 {"who":"darryl","say":"No."}
-{"who":"toby","say":["I'm gonna really miss going to beers with you guys every Tuesday night ",{"act":"Pam holds up soda in salute, Meredith yells 'yeah!', Michael looks at camera"}," and lastly, I'd love to urge you to keep up with my fight to have the building checked for radon gas.  You know, it's a, it's a real serious matter, and every time I try to have the, uh..."]}
+{"who":"toby","say":["I'm gonna really miss going to beers with you guys every Tuesday night ",{"act":"Pam holds up soda in salute, Meredith yells 'yeah!', Michael looks at camera"}," and lastly, I'd love to urge you to keep up with my fight to have the building checked for radon gas. You know, it's a, it's a real serious matter, and every time I try to have the, uh..."]}
 {"who":"michael","say":"Blah, blah, blah, blah..."}
 {"who":"toby","say":"...building looked into..."}
-{"who":"michael","say":"...blah, blah, overstaying your welcome!  Let's keep it moving!  Let's keep it moving!  Toby, everybody!"}
-{"scene":103}
-{"who":"creed","say":"I gave Toby my buddy Jorge's number in Costa.  He'll hook Toby up with everything: cable TV, women, oh, and this amazing coffee to snort."}
+{"who":"michael","say":"...blah, blah, overstaying your welcome! Let's keep it moving! Let's keep it moving! Toby, everybody!"}
+{"scene":103,"deleted":6}
+{"who":"creed","mode":"talking-head","say":"I gave Toby my buddy Jorge's number in Costa. He'll hook Toby up with everything: cable TV, women, oh, and this amazing coffee to snort."}

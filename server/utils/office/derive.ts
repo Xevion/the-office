@@ -7,6 +7,7 @@ import type {
   CharacterListEntry,
   CharacterProfile,
   Companion,
+  Direction,
   EpisodeDetail,
   EpisodeListItem,
   EpisodeNeighbor,
@@ -15,10 +16,11 @@ import type {
   Scene,
   SeasonEpisode,
 } from '../../../app/types';
-import { isSceneHeader } from './schema';
+import { isDirection, isLine, isSceneHeader } from './schema';
 import type {
   CharacterProfileRecord,
   CharactersFile,
+  DirectionRecord,
   JsonlRecord,
   LineRecord,
   SayRecord,
@@ -60,15 +62,11 @@ export function whoSlugs(line: LineRecord): string[] {
   return typeof line.who === 'string' ? [line.who] : line.who;
 }
 
-function titleCaseSlug(slug: string): string {
-  return slug
-    .split('-')
-    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
-    .join(' ');
-}
+/** Everyone who can speak, characters and minor speakers alike. */
+export type People = Record<string, { name: string }>;
 
-function rosterName(characters: CharactersFile, slug: string): string {
-  return characters[slug]?.name ?? titleCaseSlug(slug);
+function nameOf(people: People, slug: string): string {
+  return people[slug]?.name ?? slug;
 }
 
 /** Speakers around a line, used to decide whether naming its addressee adds anything. */
@@ -79,7 +77,7 @@ interface LineContext {
 
 /** Addressee names, or undefined when a reader can already tell who the line is aimed at. */
 function visibleAddressees(
-  characters: CharactersFile,
+  people: People,
   line: LineRecord,
   { sceneSpeakers, previous }: LineContext,
 ): string[] | undefined {
@@ -89,17 +87,21 @@ function visibleAddressees(
     const answersPrevious = previous !== undefined && whoSlugs(previous).includes(targets[0]!);
     if (sceneSpeakers.size <= 2 || answersPrevious) return undefined;
   }
-  return targets.map((slug) => rosterName(characters, slug));
+  return targets.map((slug) => nameOf(people, slug));
 }
 
-function lineToQuote(characters: CharactersFile, line: LineRecord, context: LineContext): Quote {
+function lineToQuote(people: People, line: LineRecord, context: LineContext): Quote {
   const text = flattenSay(line.say);
-  const to = visibleAddressees(characters, line, context);
-  const extras = { ...(line.manner && { manner: line.manner }), ...(to && { to }) };
+  const to = visibleAddressees(people, line, context);
+  const extras = {
+    ...(line.mode && { mode: line.mode }),
+    ...(line.manner && { manner: line.manner }),
+    ...(to && { to }),
+  };
   if (typeof line.who === 'string' && line.as === undefined) {
     return {
       isAnnotated: false,
-      speaker: rosterName(characters, line.who),
+      speaker: nameOf(people, line.who),
       text,
       character: line.who,
       ...extras,
@@ -108,34 +110,40 @@ function lineToQuote(characters: CharactersFile, line: LineRecord, context: Line
   const slugs = whoSlugs(line);
   return {
     isAnnotated: true,
-    speaker: line.as ?? slugs.map((slug) => rosterName(characters, slug)).join(' and '),
+    speaker: line.as ?? slugs.map((slug) => nameOf(people, slug)).join(' and '),
     text,
-    characters: Object.fromEntries(slugs.map((slug) => [slug, rosterName(characters, slug)])),
+    characters: Object.fromEntries(slugs.map((slug) => [slug, nameOf(people, slug)])),
     ...extras,
   };
 }
 
 /** Groups a jsonl record stream into `Scene[]`, carrying the header fields; deleted scenes are included. */
-export function buildScenes(characters: CharactersFile, records: JsonlRecord[]): Scene[] {
-  const groups: { header: SceneHeaderRecord; lines: LineRecord[] }[] = [];
+export function buildScenes(people: People, records: JsonlRecord[]): Scene[] {
+  const groups: { header: SceneHeaderRecord; body: (LineRecord | DirectionRecord)[] }[] = [];
   for (const record of records) {
     if (isSceneHeader(record)) {
-      groups.push({ header: record, lines: [] });
+      groups.push({ header: record, body: [] });
       continue;
     }
-    if (groups.length === 0) groups.push({ header: { scene: 1 }, lines: [] });
-    groups[groups.length - 1]!.lines.push(record);
+    if (groups.length === 0) groups.push({ header: { scene: 1 }, body: [] });
+    groups[groups.length - 1]!.body.push(record);
   }
 
-  return groups.map(({ header, lines }) => {
-    const sceneSpeakers = new Set(lines.flatMap(whoSlugs));
+  return groups.map(({ header, body }) => {
+    const sceneSpeakers = new Set(body.filter(isLine).flatMap(whoSlugs));
+    let previous: LineRecord | undefined;
+    const toEntry = (record: LineRecord | DirectionRecord): Quote | Direction => {
+      if (isDirection(record)) return { direction: record.act };
+      const quote = lineToQuote(people, record, { sceneSpeakers, previous });
+      previous = record;
+      return quote;
+    };
     return {
       number: header.scene,
       ...(header.deleted !== undefined && { deleted: header.deleted }),
+      ...(header.rerun && { rerun: true as const }),
       ...(header.loc !== undefined && { loc: header.loc }),
-      quotes: lines.map((line, index) =>
-        lineToQuote(characters, line, { sceneSpeakers, previous: lines[index - 1] }),
-      ),
+      entries: body.map(toEntry),
     };
   });
 }
@@ -145,7 +153,7 @@ function sceneLines(records: JsonlRecord[]): LineRecord[][] {
   const scenes: LineRecord[][] = [[]];
   for (const record of records) {
     if (isSceneHeader(record)) scenes.push([]);
-    else scenes[scenes.length - 1]!.push(record);
+    else if (isLine(record)) scenes[scenes.length - 1]!.push(record);
   }
   return scenes;
 }
@@ -157,7 +165,7 @@ export function buildColorIndex(
 ): Record<string, string> {
   const index: Record<string, string> = {};
   for (const record of episode.records) {
-    if (isSceneHeader(record)) continue;
+    if (!isLine(record)) continue;
     for (const slug of whoSlugs(record)) {
       const color = characters[slug]?.color;
       if (color) index[slug] = color;
@@ -167,17 +175,13 @@ export function buildColorIndex(
 }
 
 export function episodeQuoteCount(episode: RawEpisode): number {
-  let count = 0;
-  for (const record of episode.records) {
-    if (!isSceneHeader(record)) count += 1;
-  }
-  return count;
+  return episode.records.filter(isLine).length;
 }
 
 function countCharacterLinesInEpisode(episode: RawEpisode, slug: string): number {
   let count = 0;
   for (const record of episode.records) {
-    if (isSceneHeader(record)) continue;
+    if (!isLine(record)) continue;
     if (whoSlugs(record).includes(slug)) count += 1;
   }
   return count;
@@ -197,7 +201,7 @@ export function episodeAppearances(
 ): CharacterAppearances {
   const counts = new Map<string, number>();
   for (const record of episode.records) {
-    if (isSceneHeader(record)) continue;
+    if (!isLine(record)) continue;
     for (const slug of whoSlugs(record)) {
       counts.set(slug, (counts.get(slug) ?? 0) + 1);
     }
@@ -217,7 +221,7 @@ export function buildSpeakerIndex(
 ): Record<string, string> {
   const index: Record<string, string> = {};
   for (const record of episode.records) {
-    if (isSceneHeader(record)) continue;
+    if (!isLine(record)) continue;
     for (const slug of whoSlugs(record)) {
       const profile = characters[slug];
       if (profile) index[slug] = profile.name;
@@ -325,12 +329,17 @@ export function findCompanions(raw: RawOffice, slug: string): Companion[] {
     });
 }
 
+function isQuote(entry: Quote | Direction): entry is Quote {
+  return 'speaker' in entry;
+}
+
 /** Long enough to be a conversation, short enough to read at a glance. */
-function isShortExchange(scene: Scene): boolean {
-  if (scene.deleted !== undefined) return false;
-  if (scene.quotes.length < 3 || scene.quotes.length > 6) return false;
-  if (new Set(scene.quotes.map((quote) => quote.speaker)).size < 2) return false;
-  const lengths = scene.quotes.map((quote) => quote.text.length);
+function isShortExchange(scene: Scene, quotes: Quote[]): boolean {
+  if (scene.deleted !== undefined || scene.rerun) return false;
+  if (quotes.length !== scene.entries.length) return false;
+  if (quotes.length < 3 || quotes.length > 6) return false;
+  if (new Set(quotes.map((quote) => quote.speaker)).size < 2) return false;
+  const lengths = quotes.map((quote) => quote.text.length);
   const total = lengths.reduce((sum, length) => sum + length, 0);
   return total >= 140 && total <= 420 && Math.max(...lengths) <= 180;
 }
@@ -340,11 +349,10 @@ export function pickExchanges(episodes: EpisodeView[], count: number): Exchange[
   const all = episodes.flatMap((view) => {
     const { slug, title, seasonNumber, episodeNumber } = view.meta();
     const episode = { slug, title, seasonNumber, episodeNumber };
-    return view
-      .scenes()
-      .flatMap((scene, sceneIndex) =>
-        isShortExchange(scene) ? [{ episode, sceneIndex, quotes: scene.quotes }] : [],
-      );
+    return view.scenes().flatMap((scene, sceneIndex) => {
+      const quotes = scene.entries.filter(isQuote);
+      return isShortExchange(scene, quotes) ? [{ episode, sceneIndex, quotes }] : [];
+    });
   });
   if (all.length <= count) return all;
   return Array.from({ length: count }, (_, i) => all[Math.floor((i * all.length) / count)]!);
@@ -432,13 +440,20 @@ export function createEpisodeView(
 ): EpisodeView {
   const meta = memo(() => toSeasonEpisode(raw.images, episode));
   const quoteCount = memo(() => episodeQuoteCount(episode));
-  const scenes = memo(() => buildScenes(raw.characters, episode.records));
+  const scenes = memo(() => buildScenes({ ...raw.speakers, ...raw.characters }, episode.records));
   const appearances = memo(() => episodeAppearances(raw.characters, episode));
   const speakerIndex = memo(() => buildSpeakerIndex(raw.characters, episode));
   const colors = memo(() => buildColorIndex(raw.characters, episode));
 
   const detail = memo((): EpisodeDetail => ({
-    episode: { ...meta(), characters: appearances(), scenes: scenes() },
+    episode: {
+      ...meta(),
+      airDate: episode.meta.air_date ?? null,
+      directedBy: episode.meta.directed_by ?? [],
+      writtenBy: episode.meta.written_by ?? [],
+      characters: appearances(),
+      scenes: scenes(),
+    },
     previous: toNeighbor(neighbors.previous),
     next: toNeighbor(neighbors.next),
     speakerIndex: speakerIndex(),

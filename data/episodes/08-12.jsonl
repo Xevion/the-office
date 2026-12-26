@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"dwight","say":["Oh, ugh. ",{"act":"stands and looks at meatball in chair"}," What is this, a meatball? Really? ",{"act":"Stanley laughs"}]}
 {"scene":2}
-{"who":"jim","say":"It's always more fun to mess with Dwight with an audience. That was usually Pam so now that she's out I had to find someone else. Turns out that Stanley is quite the comedy fan. But not everything makes him laugh. He has very specific tastes. Through a painstaking process of trial and error, I've found out what he likes. And it's really weird."}
+{"who":"jim","mode":"talking-head","say":"It's always more fun to mess with Dwight with an audience. That was usually Pam so now that she's out I had to find someone else. Turns out that Stanley is quite the comedy fan. But not everything makes him laugh. He has very specific tastes. Through a painstaking process of trial and error, I've found out what he likes. And it's really weird."}
 {"scene":3}
 {"who":"dwight","say":["Jim, come on! That's so juvenile! What the- ",{"act":"opens drawer full of meatballs"}]}
 {"who":"stanley","say":["You've been meatballed! ",{"act":"laughs"}]}
@@ -21,12 +21,12 @@
 {"scene":6}
 {"who":"erin","say":[{"act":"phone rings"}," Dunder Mifflin. Jessica, hi! How are you? Oh yay, that's so great to hear."]}
 {"scene":7}
-{"who":"erin","say":"I'm not going to be one of those exes who can't move on. They have their life and I have mine. I'm taking an Italian class. So far I've learned tortellini, spagettini, linguini... Well it's not so much a class as a restaurant, but I do Monday, Wednesday, Friday from seven to nine."}
+{"who":"erin","mode":"talking-head","say":"I'm not going to be one of those exes who can't move on. They have their life and I have mine. I'm taking an Italian class. So far I've learned tortellini, spagettini, linguini... Well it's not so much a class as a restaurant, but I do Monday, Wednesday, Friday from seven to nine."}
 {"scene":8}
 {"who":"erin","say":"I will patch you through right now. You sound really pretty today. Okay."}
 {"who":"andy","say":"Jessica! I love you! That's a message from my mom."}
 {"scene":9}
-{"who":"andy","say":"My parents met Jessica and they completely flipped for her so they gave me this old family ring to use on her. I know, whoa! Pump the breaks, Bernard, too early! I get it. I just, you know, I'm just carrying it around, seeing how it feels. I haven't proposed to anyone in years... Mom took the main diamond out, she thought that had more of a my little brother kind of vibe to it, but..."}
+{"who":"andy","mode":"talking-head","say":"My parents met Jessica and they completely flipped for her so they gave me this old family ring to use on her. I know, whoa! Pump the breaks, Bernard, too early! I get it. I just, you know, I'm just carrying it around, seeing how it feels. I haven't proposed to anyone in years... Mom took the main diamond out, she thought that had more of a my little brother kind of vibe to it, but..."}
 {"scene":10}
 {"who":"jim","say":[{"act":"Robert is looking at pictures of a house online"}," Whoa, looks pretty nice. Got a little bit of a Shining vibe, though."]}
 {"who":"oscar","say":"Oh, who needs a house that size?"}
@@ -45,7 +45,7 @@
 {"who":"oscar","say":"Kevin, no."}
 {"who":"robert","say":"What, as some sort of last hoorah?"}
 {"who":"kevin","say":"Yeah. All of us in the pool, saying hoorah. Maybe the last one that says hoorah is it."}
-{"who":"robert","say":"You know I suppose someone should enjoy the place before I hand it over to the staging experts at Remax tomorrow.  Let's try this: everyone, tonight, my house, wear a swimsuit. Let's just call it a get-together. And let's say no food."}
+{"who":"robert","say":"You know I suppose someone should enjoy the place before I hand it over to the staging experts at Remax tomorrow. Let's try this: everyone, tonight, my house, wear a swimsuit. Let's just call it a get-together. And let's say no food."}
 {"who":"kevin","say":"Hey Oscar, was that you who just created a party out of thin air or was it me?"}
 {"who":"oscar","say":"That was you, Kevin."}
 {"who":"kevin","say":"It was me."}
@@ -59,7 +59,7 @@
 {"who":"meredith","say":"He wanted to make sure California didn't put it in you."}
 {"who":"erin","say":"Oh. Come on."}
 {"scene":12}
-{"who":"erin","say":["Wow. Andy's such a weird stalker. Following me home like that when he has a girlfriend? I should get a restraining order. ",{"act":"squeaks"}]}
+{"who":"erin","mode":"talking-head","say":["Wow. Andy's such a weird stalker. Following me home like that when he has a girlfriend? I should get a restraining order. ",{"act":"squeaks"}]}
 {"scene":13}
 {"who":"angela","say":[{"act":"sticks a hand in the pool"}," Oh, it is warm."]}
 {"who":"cathy","say":"It's almost too warm."}
@@ -71,7 +71,7 @@
 {"who":"andy","say":"Oh."}
 {"who":"jim","say":"DJ Pam Halpert is spinning some serious Radio Disney tonight."}
 {"scene":14}
-{"who":"jim","say":"You're looking at the master of leaving parties early. They key is, you have to make a strong impression, so you want to have a picture taken, you want to say some peculiar non sequitur that people remember, you want to note something unique, a talking point, for later. I don't mean to brag, but New Year's Eve, I was home by nine."}
+{"who":"jim","mode":"talking-head","say":"You're looking at the master of leaving parties early. They key is, you have to make a strong impression, so you want to have a picture taken, you want to say some peculiar non sequitur that people remember, you want to note something unique, a talking point, for later. I don't mean to brag, but New Year's Eve, I was home by nine."}
 {"scene":15}
 {"who":"jim","say":"Robert, just wanted to grab you one second. This place is amazing, by the way."}
 {"who":"robert","say":"You should see the whole thing."}
@@ -98,7 +98,7 @@
 {"who":"jessica","say":"Hey."}
 {"who":"erin","say":"Hi."}
 {"scene":17}
-{"who":"erin","say":"I guess Andy isn't totally over his current girlfriend. But, if he was jealous once before then maybe I can make him jealous again. Just not with Robert. He told me he was a ride I wouldn't survive, and I believe him."}
+{"who":"erin","mode":"talking-head","say":"I guess Andy isn't totally over his current girlfriend. But, if he was jealous once before then maybe I can make him jealous again. Just not with Robert. He told me he was a ride I wouldn't survive, and I believe him."}
 {"scene":18}
 {"who":"darryl","say":"Val. You made it."}
 {"who":"val","say":"Yup, yup."}
@@ -173,14 +173,14 @@
 {"who":"oscar","say":"Okay, you have to join my wine-tasting club."}
 {"who":"toby","say":"I would love that."}
 {"scene":23}
-{"who":"toby","say":"Toby, you are playing a dangerous game. Guess I'm through the gateway now, though, right?"}
+{"who":"toby","mode":"talking-head","say":"Toby, you are playing a dangerous game. Guess I'm through the gateway now, though, right?"}
 {"scene":24}
 {"who":"darryl","to":"val","say":"You know, I don't think I've ever been in this exact angle before. I was scared at first, but I like it."}
 {"who":"meredith","say":"You guys got to try this pool. No top scum, no band-aids. This thing is choice."}
 {"who":"val","say":"You in?"}
 {"who":"darryl","say":"Yeah, sure, sure. I'll be right in."}
 {"scene":25}
-{"who":"darryl","say":"I've been working out. But, the problem is, I've been building muscle underneath. And that top layer hasn't burned off yet. Awkward stage."}
+{"who":"darryl","mode":"talking-head","say":"I've been working out. But, the problem is, I've been building muscle underneath. And that top layer hasn't burned off yet. Awkward stage."}
 {"scene":26}
 {"who":"dwight","say":[{"act":"he and Erin feed each other chips"}," Ah, mmm. So good. Now take a chip, crush it into my face, really rub the grease around. Do it. Now rub it in. Oh, yeah, that's so good. Ah..."]}
 {"who":"erin","say":"Andy's not even looking. I think sexy eating is a dead end."}
@@ -288,7 +288,7 @@
 {"who":"erin","say":"Oh, you weren't going to do that?"}
 {"who":"andy","say":"Honestly Erin, I don't know what I'm doing. I... I just... I don't know. Thank you."}
 {"scene":36}
-{"who":"erin","say":"Andy's confused. That's not what I was hoping for, but it's not so bad either. I can live with confused. I get confused. I totally get confused."}
+{"who":"erin","mode":"talking-head","say":"Andy's confused. That's not what I was hoping for, but it's not so bad either. I can live with confused. I get confused. I totally get confused."}
 {"scene":37}
 {"who":"robert","say":"And of course, the pool. The ultimate lubricant for any wild evening. It was here that my parties would have crescendoed into true madness."}
 {"who":"jim","say":"To madness."}
@@ -309,14 +309,14 @@
 {"who":"robert","say":"Yes, that's it. Push yourselves, boys. It's not a party if you don't do something that scares you. I need a breather. Oh. Oh. You two keep going."}
 {"who":"ryan","say":"Hey, he's asleep. We can just leave."}
 {"who":"gabe","say":"So leave."}
-{"scene":39}
+{"scene":39,"deleted":1}
 {"who":"ryan","say":"Two pools. A divider. A bridge. Good choice. It says everything about everything, right Robert?"}
-{"who":"kathy","say":"What's the water like?"}
+{"who":"cathy","say":"What's the water like?"}
 {"who":"darryl","say":"Nice."}
 {"who":"angela","say":"Oh, it is warm."}
-{"scene":40}
-{"who":"phyllis","say":"Robert's house is, well....I don't mean to sound offensive, but it's like where a basketball player would live."}
-{"scene":41}
+{"scene":40,"deleted":1}
+{"who":"phyllis","mode":"talking-head","say":"Robert's house is, well....I don't mean to sound offensive, but it's like where a basketball player would live."}
+{"scene":41,"deleted":1}
 {"who":"erin","say":"Oh, Dwight."}
 {"who":"dwight","say":"Uh huh."}
 {"who":"erin","say":"That feels so good!"}
@@ -331,9 +331,9 @@
 {"who":"erin","say":"You mean more like dangerous curves..."}
 {"who":"dwight","say":["You'd be like 8 feet tall if this thing was straightened out...",{"act":"pushes Erin back to floor"}]}
 {"who":"erin","say":"Ow!"}
-{"scene":42}
-{"who":"erin","say":"You date a guy, you find out he was engaged to your coworker so you throw cake at him. It's over. You start liking him again so you ask him out with a puppet show. He says no. Then he follows you home to make sure that you don't kiss somebody. Then he ignores you at a pool party? Am I right ladies?"}
-{"scene":43}
+{"scene":42,"deleted":1}
+{"who":"erin","mode":"talking-head","say":"You date a guy, you find out he was engaged to your coworker so you throw cake at him. It's over. You start liking him again so you ask him out with a puppet show. He says no. Then he follows you home to make sure that you don't kiss somebody. Then he ignores you at a pool party? Am I right ladies?"}
+{"scene":43,"deleted":1}
 {"who":"dwight","say":[{"act":"Erin helps Dwight stretch his inner thighs"}," Yeah. Oh, yeah. Oooooh, yeah."]}
 {"who":"jessica","say":"You guys ready?"}
 {"who":"andy","say":"Bring it on guys."}
@@ -349,9 +349,9 @@
 {"who":"dwight","say":["Get her! Ruin her! ",{"act":"Andy and Jessica beat Dwight and Erin"}]}
 {"who":"andy","say":"Hey! High-five!"}
 {"who":"jessica","say":"Yeah!"}
-{"scene":44}
-{"who":"jessica","say":"My brother and I were the chicken fight champions of our swim club growing up. I mean, we beat the Strauss twins. Ok, I guess somebody didn't grow up in west Hartford, Connecticut."}
-{"scene":45}
+{"scene":44,"deleted":1}
+{"who":"jessica","mode":"talking-head","say":"My brother and I were the chicken fight champions of our swim club growing up. I mean, we beat the Strauss twins. Ok, I guess somebody didn't grow up in west Hartford, Connecticut."}
+{"scene":45,"deleted":1}
 {"who":"robert","say":["This room I liked for the view. I dreamed that I would watch my guests walk to their cars at dawn, their faces flushed with the shame and regret for the choices they made the night before. ",{"act":"laughs"}]}
 {"who":"ryan","say":"I get that."}
 {"who":"gabe","say":"Beautiful sentiment."}

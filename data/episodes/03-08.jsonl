@@ -1,7 +1,7 @@
 {"scene":1}
-{"who":"jim","say":"The Stamford branch is closing and everybody's just packing up their stuff. Andy Bernard made these tasteful hats."}
+{"who":"jim","mode":"talking-head","say":"The Stamford branch is closing and everybody's just packing up their stuff. Andy Bernard made these tasteful hats."}
 {"scene":2}
-{"who":"andy","say":[{"act":"to office worker"}," That's the other thing you got to watch out...  ",{"act":"to Jim"}," Yo! Tuna! I wanna talk to you about this new boss, Michael Scott."]}
+{"who":"andy","say":[{"act":"to office worker"}," That's the other thing you got to watch out... ",{"act":"to Jim"}," Yo! Tuna! I wanna talk to you about this new boss, Michael Scott."]}
 {"who":"jim","say":"Yeah."}
 {"who":"andy","say":"So what's he like? Likes? Dislikes? Favorite sports? Favorite movies? Favorite men's magazines?"}
 {"who":"jim","say":"You know what? I think you just need to meet him."}
@@ -28,7 +28,7 @@
 {"who":"dwight","say":"Let's just put it this way. Last weekend I outran a black pepper snake."}
 {"who":"pam","say":"Really?"}
 {"scene":4}
-{"who":"dwight","say":"I am fast. To give you a reference point. I'm somewhere between a snake and a mongoose. And a panther."}
+{"who":"dwight","mode":"talking-head","say":"I am fast. To give you a reference point. I'm somewhere between a snake and a mongoose. And a panther."}
 {"scene":5}
 {"who":"dwight","say":"Man, what is taking Toby so long?"}
 {"who":"pam","say":"Oh, I'll just time him later."}
@@ -39,7 +39,7 @@
 {"who":"dwight","say":"...is really tight."}
 {"who":"pam","say":"Go!"}
 {"who":"dwight","say":["I can't... ",{"act":"starts running"}]}
-{"who":"pam","say":["Am I being mean to Dwight? I don't know. I did just make him run around the building and I have no intention of timing him. This isn't even a stopwatch. It's a digital thermometer. He does make my life harder, sometimes. And on purpose. Like he tried to put meters on the bathroom stalls as a way of bringing in more money for the company. ",{"act":"yells to Dwight"}," Hey, three more laps to go. Gotta pick it up if you're going to beat Toby."]}
+{"who":"pam","mode":"talking-head","say":["Am I being mean to Dwight? I don't know. I did just make him run around the building and I have no intention of timing him. This isn't even a stopwatch. It's a digital thermometer. He does make my life harder, sometimes. And on purpose. Like he tried to put meters on the bathroom stalls as a way of bringing in more money for the company. ",{"act":"yells to Dwight"}," Hey, three more laps to go. Gotta pick it up if you're going to beat Toby."]}
 {"who":"dwight","say":"Aaaaah!"}
 {"who":"pam","say":"I should probably get back to work."}
 {"scene":6}
@@ -51,7 +51,7 @@
 {"who":"dwight","say":"Probably Italian. Possibly Filipino."}
 {"who":"michael","say":"Okay."}
 {"scene":7}
-{"who":"michael","say":["My branch is absorbing the Stamford branch. Or, as I like to put it, my family is doubling in size. That's all I'm going to say about it because I have a gigantic performance ahead of me. And I have to get into my head and focus. ",{"act":"exhales"}]}
+{"who":"michael","mode":"talking-head","say":["My branch is absorbing the Stamford branch. Or, as I like to put it, my family is doubling in size. That's all I'm going to say about it because I have a gigantic performance ahead of me. And I have to get into my head and focus. ",{"act":"exhales"}]}
 {"scene":8}
 {"who":"michael","say":"Who's next?"}
 {"who":"dwight","say":"That's Andy Bernard."}
@@ -66,20 +66,20 @@
 {"who":"michael","say":"I'm not firing somebody on the first day."}
 {"who":"dwight","say":"No, no, no! Not somebody. Gardner."}
 {"scene":9}
-{"who":"dwight","say":"The Japanese camp guards of World War II always chose one man to kill whenever a batch of new prisoners arrived. I always wondered how they chose the man who was to die. I think I would have been good at choosing the person."}
+{"who":"dwight","mode":"talking-head","say":"The Japanese camp guards of World War II always chose one man to kill whenever a batch of new prisoners arrived. I always wondered how they chose the man who was to die. I think I would have been good at choosing the person."}
 {"scene":10}
 {"who":"pam","say":"Good morning!"}
 {"who":"michael","say":"Got the food? Good! Looky-looky-looky. What I want you to do... set it up in the conference room, please. Make it look nice. As if you are trying to impress a much older man who's way out of your league."}
 {"who":"pam","say":"Okay."}
 {"scene":11}
-{"who":"pam","say":"Yes! I'm in a good mood today! I'm excited to meet all the new people and to see my old friend again, definitely. That's always a thing that makes people happy... to have an old friend back."}
+{"who":"pam","mode":"talking-head","say":"Yes! I'm in a good mood today! I'm excited to meet all the new people and to see my old friend again, definitely. That's always a thing that makes people happy... to have an old friend back."}
 {"scene":12}
 {"who":"hannah","say":"Hello?"}
 {"who":"michael","say":"Ah! Ding-ding-ding-ding-ding. Our first arrival. Welcome to Scranton. This is Hannah Smoterich-Barr."}
 {"who":"dwight","say":"Hannah Smoterich-Barr."}
 {"who":"michael","say":"Welcome to our humble abode. Follow me to your desk. Your ball and chain is right over here."}
 {"scene":13}
-{"who":"michael","say":["You know for a lot of these people this is the only family they have. So...  As far as I'm concerned, ",{"act":"holds up WORLD'S BEST BOSS mug"}," this says 'World's Best Dad'."]}
+{"who":"michael","mode":"talking-head","say":["You know for a lot of these people this is the only family they have. So... As far as I'm concerned, ",{"act":"holds up WORLD'S BEST BOSS mug"}," this says 'World's Best Dad'."]}
 {"scene":14}
 {"who":"michael","say":"Ah! There he is Tony... what's your last name?"}
 {"who":"tony","say":"Gardner."}
@@ -103,7 +103,7 @@
 {"who":"karen","say":"Uh wait, are you a robot or a Martian?"}
 {"who":"michael","say":"Mmm... dah. I am actually your boss, Michael Scott. Welcome. Wow! You are very exotic looking. Was your dad a G.I. or uh?"}
 {"scene":15}
-{"who":"andy","say":"I'll be the Number Two guy here in Scranton in six weeks. How? Name repetition, personality mirroring, and never breaking off a handshake. I'm always thinking one step ahead. Like a carpenter that makes stairs."}
+{"who":"andy","mode":"talking-head","say":"I'll be the Number Two guy here in Scranton in six weeks. How? Name repetition, personality mirroring, and never breaking off a handshake. I'm always thinking one step ahead. Like a carpenter that makes stairs."}
 {"scene":16}
 {"who":"andy","say":"Hello."}
 {"who":"michael","say":"Ah! You must be Andy Bernard. Aloha and welcome!"}
@@ -114,7 +114,7 @@
 {"who":"andy","say":"Nifty!"}
 {"who":"michael","say":"They are nifty! They're nifty gifties."}
 {"scene":17}
-{"who":"michael","say":"You know who I really like? Is this guy Andy Bernard. He has got this very likable way about him."}
+{"who":"michael","mode":"talking-head","say":"You know who I really like? Is this guy Andy Bernard. He has got this very likable way about him."}
 {"scene":18}
 {"who":"martin","say":"...which is why they need a passing game."}
 {"who":"jim","say":"Right."}
@@ -131,7 +131,7 @@
 {"who":"pam","say":"It's really good to see you."}
 {"who":"jim","say":"You, too."}
 {"scene":19}
-{"who":"jim","say":"Where do I stand with Pam? Um... no idea. I mean, we're friends. Always have been friends. Um... .that is where we stand."}
+{"who":"jim","mode":"talking-head","say":"Where do I stand with Pam? Um... no idea. I mean, we're friends. Always have been friends. Um... .that is where we stand."}
 {"scene":20}
 {"who":"dwight","say":"Well, well, well. Look what the cat dragged in from Stamford."}
 {"who":"jim","say":"Hey, Dwight."}
@@ -156,16 +156,16 @@
 {"who":"ryan","say":"Um... unless you really, really want it back."}
 {"who":"jim","say":"You know, man, it's really you're call."}
 {"who":"ryan","say":"Cool, thank you."}
-{"who":"jim","manner":"whispers","say":"Let me get that for you."}
+{"who":"jim","manner":"whispering","say":"Let me get that for you."}
 {"who":"ryan","say":"Yuh."}
 {"who":"jim","say":"This one taken? No. Good."}
 {"scene":21}
-{"who":"ryan","say":"Yeah. Jim is a nice guy. That's why I got the desk."}
+{"who":"ryan","mode":"talking-head","say":"Yeah. Jim is a nice guy. That's why I got the desk."}
 {"scene":22}
 {"who":"toby","say":["Hey, this came with the Stamford book. ",{"act":"Sets down box that says: Personnel Files Stamford CT Office Confidential"}," Can you take care of it?"]}
 {"who":"kevin","say":"Oh, yes I can."}
 {"scene":23}
-{"who":"kevin","say":"In general, they do not give me much responsibility. But they do let me shred the company documents. And that is really all I need."}
+{"who":"kevin","mode":"talking-head","say":"In general, they do not give me much responsibility. But they do let me shred the company documents. And that is really all I need."}
 {"scene":24}
 {"who":"andy","say":"Michael Scott. Thank you. I appreciate it, Mike."}
 {"who":"michael","say":"Right."}
@@ -257,7 +257,7 @@
 {"who":"michael","say":"The Electric City. Call poison control if you're bit by a spider."}
 {"who":"dwight","say":"But check that it's covered by your health care provider!"}
 {"scene":32}
-{"who":"jim","say":"It reminds me of the orientation video showed on my first day. 'The Scranton Witch Project'."}
+{"who":"jim","mode":"talking-head","say":"It reminds me of the orientation video showed on my first day. 'The Scranton Witch Project'."}
 {"scene":33}
 {"who":"michael","say":[{"act":"in video"}," I am so scared... when people don't label their personal food."]}
 {"scene":34}
@@ -267,7 +267,7 @@
 {"who":["michael","dwight"],"as":"{michael} and {dwight}","say":"Spot, spot, spot, spot ..."}
 {"scene":35}
 {"who":"michael","say":[{"act":"on video in background"}," Spot. Scranton. What? The Electric City. Scranton.What? The Electric City. Scranton. What?"]}
-{"who":"michael","say":"Well, so far, I think it is killin'. I thought it would either be an 'A' or an 'A+' but I completely forgot that there's an 'A++'."}
+{"who":"michael","mode":"talking-head","say":"Well, so far, I think it is killin'. I thought it would either be an 'A' or an 'A+' but I completely forgot that there's an 'A++'."}
 {"scene":36}
 {"who":"karen","say":[{"act":"recording phone message"}," This is Karen Filippelli. Please leave a message."]}
 {"who":"jim","say":"Terrible. Totally unconvincing."}
@@ -283,7 +283,7 @@
 {"who":"dwight","say":"Do you mean to me? From you? Cause that's how it works."}
 {"who":"andy","say":"Sure thing, buddy."}
 {"scene":38}
-{"who":"andy","say":"Am I trying to get under his skin? Yes. Because the angrier he gets, the more marginalized he becomes. Meanwhile, Andy Bernard is out there layin' on the charm."}
+{"who":"andy","mode":"talking-head","say":"Am I trying to get under his skin? Yes. Because the angrier he gets, the more marginalized he becomes. Meanwhile, Andy Bernard is out there layin' on the charm."}
 {"scene":39}
 {"who":"andy","say":"Hey, Angela. Check this out. It's my new screen saver."}
 {"who":"angela","say":"Oh."}
@@ -312,7 +312,7 @@
 {"who":"pam","say":"Yeah. I know, me too."}
 {"who":"jim","say":"All right!"}
 {"scene":41}
-{"who":"pam","say":"The day's going fine. It's been a little chaotic but it's fine. It's great! A lot of distractions. But, it's good."}
+{"who":"pam","mode":"talking-head","say":"The day's going fine. It's been a little chaotic but it's fine. It's great! A lot of distractions. But, it's good."}
 {"scene":42}
 {"who":"hannah","say":[{"act":"using breast pump"}," Take a picture. It'll last longer."]}
 {"who":"ryan","say":"I'm sorry. It's just, it's a little distracting."}
@@ -337,16 +337,16 @@
 {"who":"karen","say":"Who's Bob Vance?"}
 {"who":"phyllis","say":"You have a lot to learn about this town, sweetie."}
 {"scene":45}
-{"who":"stanley","say":"I don't know who these new people think they are. I've sat downwind of Phyllis' stinky perfumes for years. Never said a word."}
+{"who":"stanley","mode":"talking-head","say":"I don't know who these new people think they are. I've sat downwind of Phyllis' stinky perfumes for years. Never said a word."}
 {"scene":46}
-{"who":"michael","say":"People hate people that are different from them. That's natural. But you know what makes people forget their differences?  A great show. That is why I created the 'Integration Celebration'. This is the moment when Scranton and Stamford come together as one. United in applause."}
+{"who":"michael","mode":"talking-head","say":"People hate people that are different from them. That's natural. But you know what makes people forget their differences? A great show. That is why I created the 'Integration Celebration'. This is the moment when Scranton and Stamford come together as one. United in applause."}
 {"scene":47}
 {"who":"michael","say":"I know what a lot of you must be thinking. 'Wow! What a day! Feels more like a night at a party than a day at work.' Well, in my opinion, business should feel like a night out. A night... at... the Roxbury. Okay. There's supposed to be music and it's... I got it, I got it! I got it. Dwight! Just."}
 {"who":"dwight","say":"Do you have batteries?"}
 {"who":"michael","say":"Ssshh stupid! Um..."}
 {"who":"andy","say":[{"act":"sings drum beat intro to 'What is Love?'"}]}
 {"who":"michael","say":"That's it!"}
-{"who":"andy","manner":"sings","say":"What is love?"}
+{"who":"andy","manner":"singing","say":"What is love?"}
 {"who":"michael","say":"Yes, yes! Okay!"}
 {"who":"andy","say":"Baby, don't hurt me."}
 {"who":"michael","say":"Okay, here we go."}
@@ -421,7 +421,7 @@
 {"who":"michael","say":"Probably the best advice you ever gave me, Dwight."}
 {"who":"dwight","say":["And what advice has Andy given to you today that you have acted on? Would 'none' be an accurate estimate? None advice? ",{"act":"whispers"}," Fire Andy. Fire. Andy."]}
 {"scene":50}
-{"who":"andy","say":"Dwight may have won the battle. But I will win... the next battle."}
+{"who":"andy","mode":"talking-head","say":"Dwight may have won the battle. But I will win... the next battle."}
 {"scene":51}
 {"who":"hannah","say":"Tony was right. This environment is dysfunctional."}
 {"who":"angela","say":"Maybe that's because some people treat it like their own private Hooters strip club."}
@@ -429,7 +429,7 @@
 {"who":"stanley","say":"Back to work. We don't have to get along. We just have to work together."}
 {"who":"michael","say":"No. We do have to get along. Can't we all just get along? Or have we forgotten the words of the Reverend King."}
 {"scene":52}
-{"who":"michael","say":"The word merger comes from the word marriage. And that was what today was supposed to be. The loving union between people. Instead, it has become like when my Mom moved in with Jeff. And once again, it becomes my job to fix it."}
+{"who":"michael","mode":"talking-head","say":"The word merger comes from the word marriage. And that was what today was supposed to be. The loving union between people. Instead, it has become like when my Mom moved in with Jeff. And once again, it becomes my job to fix it."}
 {"scene":53}
 {"who":"michael","say":"Hey! Hey, everybody! Something happened! Those guys from Vance Refrigeration, they let the air out of our tires."}
 {"who":"dwight","say":"What!"}
@@ -445,7 +445,7 @@
 {"who":"martin","say":"Hey! Why doesn't your car have a flat tire?"}
 {"who":"michael","say":["Why? I will tell you why. Because they saved the worst for me. They put a hate note under my windshield wiper. Check this out. It's so hateful. ",{"act":"reads note"}," \"You guys SUCK! You can never pull together as one and revenge us. That is why you SUCK!\""]}
 {"who":"hannah","say":"For crying out loud."}
-{"who":"michael","say":"No. No, no, no. No.  You are falling for it. You're playing right into their hands. This is just what they want you to do. Don't, oh..."}
+{"who":"michael","say":"No. No, no, no. No. You are falling for it. You're playing right into their hands. This is just what they want you to do. Don't, oh..."}
 {"who":"martin","to":"stanley","say":"What's up with this guy?"}
 {"who":"stanley","say":"Got an hour? I'll try to explain."}
 {"who":"michael","say":"THIS IS EGREGIOUS! This is egregious!"}
@@ -459,7 +459,7 @@
 {"who":"phyllis","say":"Bob Vance has an air pump. He said he'd fill all our tires up."}
 {"who":"karen","say":"Bob Vance of Vance Refrigeration."}
 {"scene":56}
-{"who":"michael","say":["See that? Mission accomplished. Like a bunch of fourth graders. Sometimes, what brings the kids together is hating the lunch lady. Although that'll change. Because, by the end of the fourth grade, the lunch lady was actually the person I hung out with the most. ",{"act":"answers phone"}," Jell-o!"]}
+{"who":"michael","mode":"talking-head","say":["See that? Mission accomplished. Like a bunch of fourth graders. Sometimes, what brings the kids together is hating the lunch lady. Although that'll change. Because, by the end of the fourth grade, the lunch lady was actually the person I hung out with the most. ",{"act":"answers phone"}," Jell-o!"]}
 {"who":"jan","say":"Michael!"}
 {"who":"michael","say":"Hi, Jan!"}
 {"who":"jan","say":"Did you fire Tony Gardner when he was trying to quit?"}
@@ -470,7 +470,7 @@
 {"who":"michael","say":"But do you realize that that was actually Dwight's idea? Bad advice from my Number Two."}
 {"who":"jan","say":"What? No. No. No, Jim is your Number Two."}
 {"who":"michael","say":"What?"}
-{"who":"jan","say":"He's the only one  who has worked with both groups. I sent you a memo about this."}
+{"who":"jan","say":"He's the only one who has worked with both groups. I sent you a memo about this."}
 {"who":"michael","say":"Yes, I know that. For, I do read the memos."}
 {"scene":57}
 {"who":"michael","say":"So after a great deal of thought and introspective-shun, I have decided to make Jim my new Number Two."}
@@ -485,7 +485,7 @@
 {"who":"dwight","say":"has brought..."}
 {"who":"michael","say":["Shut it! That's... ",{"act":"whispers to camera"}," suck up!"]}
 {"scene":58}
-{"who":"jim","manner":"talking on cellphone","say":"Hey! Where you at, Filippelli?"}
+{"who":"jim","manner":"on the phone","say":"Hey! Where you at, Filippelli?"}
 {"who":"karen","manner":"off camera","say":"I'm at the grocery store buying a corkscrew to give myself a lobotomy."}
 {"who":"jim","say":[{"act":"laughs"}," What's wrong? You didn't have a good first day?"]}
 {"who":"karen","say":"Oh my god! Hey! You want to meet at Cooper's in an hour? I need a drink."}
@@ -623,9 +623,9 @@
 {"who":"kevin","say":"Well, thanks. I appreciate that."}
 {"who":"andy","say":"You're welcome."}
 {"scene":71,"deleted":10}
-{"who":"kevin","say":"You know who I really like? That guy, Andy."}
+{"who":"kevin","mode":"talking-head","say":"You know who I really like? That guy, Andy."}
 {"scene":72,"deleted":11}
-{"who":"michael","say":"Can't we all get along?  No, we can't. But here's the thing:"}
+{"who":"michael","mode":"talking-head","say":"Can't we all get along? No, we can't. But here's the thing: yes, we can. Well, why not? Because of differeneces. Well, can we overcome these differences? No. Can we find each other and connect with each other in spite of these differences? No, we can't. But, we have to try and that is why I created the Integration Celebration."}
 {"scene":73,"deleted":12}
 {"who":"michael","say":["I need somebody to pick a card. ",{"act":"Dwight raises hand"}," One of the new people, please? Tony? ",{"act":"Tony walks away"}]}
 {"who":"andy","say":[{"act":"gets up"}," I'll do it."]}
@@ -644,7 +644,7 @@
 {"who":"martin","say":"Thank you."}
 {"who":"michael","say":[{"act":"clapping"}," Beautiful. Very good, nice."]}
 {"scene":75,"deleted":14}
-{"who":"dwight","say":["It just goes to show you, you play with fire and you are gonna singe your eyebrows. And they do not grow back the same way. ",{"act":"takes of glasses and points to right eyebrow"}]}
+{"who":"dwight","mode":"talking-head","say":["It just goes to show you, you play with fire and you are gonna singe your eyebrows. And they do not grow back the same way. ",{"act":"takes of glasses and points to right eyebrow"}]}
 {"scene":76,"deleted":15}
 {"who":"andy","say":"It is inspiring to me to watch you navigate these murky waters."}
 {"who":"michael","say":"Okay."}
