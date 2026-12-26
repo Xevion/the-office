@@ -25,7 +25,7 @@ const isActive = computed(() => route.path === `/episode/${props.episode.slug}`)
     :class="
       cn(
         'group/item focus-visible:ring-ring focus-visible:bg-accent/50 ml-2 flex py-2 pr-3 pl-4 leading-6 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2',
-        isActive ? 'bg-blue-50 text-blue-700' : 'hover:bg-gray-100',
+        isActive ? 'bg-link-soft text-link' : 'hover:bg-hover',
         props.class,
       )
     "
@@ -33,7 +33,7 @@ const isActive = computed(() => route.path === `/episode/${props.episode.slug}`)
     <span class="text-foreground/50 pr-2 tabular-nums select-none" :aria-hidden="true">
       {{ pad2(episode.episodeNumber) }}
     </span>
-    <span :class="isActive ? 'text-blue-700' : 'text-foreground/80 group-hover/item:text-black'">
+    <span :class="isActive ? 'text-link' : 'text-foreground/80 group-hover/item:text-ink'">
       {{ episode.title }}
     </span>
   </NuxtLink>

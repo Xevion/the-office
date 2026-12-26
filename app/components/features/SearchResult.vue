@@ -36,28 +36,32 @@ const segments = computed<TextSegment[]>(() => {
 <template>
   <NuxtLink
     :to="result.href"
-    class="block rounded-lg border border-gray-200 bg-white p-4 transition-colors hover:border-blue-300 hover:shadow-sm"
+    class="border-rule bg-surface hover:border-link block rounded-lg border p-4 transition-colors hover:shadow-sm"
   >
     <p v-if="result.before.length > 0" class="space-y-0.5">
-      <span v-for="(line, index) in result.before" :key="index" class="block text-sm text-gray-400">
+      <span
+        v-for="(line, index) in result.before"
+        :key="index"
+        class="text-ink-faint block text-sm"
+      >
         {{ line.speaker }}: {{ line.text }}
       </span>
     </p>
-    <p class="text-gray-800" :class="{ 'mt-1': result.before.length > 0 }">
-      <span class="font-medium text-gray-700">{{ result.speaker }}: </span>
+    <p class="text-ink" :class="{ 'mt-1': result.before.length > 0 }">
+      <span class="text-ink font-medium">{{ result.speaker }}: </span>
       <template v-for="(segment, index) in segments" :key="index">
-        <mark v-if="segment.matched" class="rounded-sm bg-amber-200 px-0.5 text-inherit">{{
+        <mark v-if="segment.matched" class="bg-mark rounded-sm px-0.5 text-inherit">{{
           segment.text
         }}</mark>
         <template v-else>{{ segment.text }}</template>
       </template>
     </p>
     <p v-if="result.after.length > 0" class="mt-1 space-y-0.5">
-      <span v-for="(line, index) in result.after" :key="index" class="block text-sm text-gray-400">
+      <span v-for="(line, index) in result.after" :key="index" class="text-ink-faint block text-sm">
         {{ line.speaker }}: {{ line.text }}
       </span>
     </p>
-    <div class="mt-2 flex items-center justify-between gap-3 text-xs text-gray-400">
+    <div class="text-ink-faint mt-2 flex items-center justify-between gap-3 text-xs">
       <span class="min-w-0 truncate">
         S{{ result.seasonNumber }}E{{ result.episodeNumber }} {{ result.episodeTitle }}
       </span>

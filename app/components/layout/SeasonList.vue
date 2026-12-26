@@ -51,7 +51,7 @@ watch(
           :class="
             cn(
               'px-4 text-lg hover:no-underline',
-              currentSeasonPage === season.seasonNumber ? 'text-blue-700' : 'text-gray-900',
+              currentSeasonPage === season.seasonNumber ? 'text-link' : 'text-ink',
             )
           "
         >

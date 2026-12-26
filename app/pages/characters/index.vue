@@ -27,14 +27,14 @@ useSeoMeta({
   <div>
     <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: 'Characters' }]" />
     <div class="mx-auto max-w-6xl px-4 py-6">
-      <h1 class="font-display text-3xl text-gray-900">Characters</h1>
+      <h1 class="font-display text-ink text-3xl">Characters</h1>
       <input
         v-model="query"
         type="text"
         placeholder="Filter by name..."
-        class="mt-4 w-full max-w-sm rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-blue-600 focus:ring-1 focus:ring-blue-600 focus:outline-none"
+        class="border-rule focus:border-link focus:ring-link mt-4 w-full max-w-sm rounded-md border px-3 py-2 text-sm focus:ring-1 focus:outline-none"
       />
-      <p class="mt-2 text-sm text-gray-500">
+      <p class="text-ink-muted mt-2 text-sm">
         {{ characters.length }} {{ characters.length === 1 ? 'character' : 'characters' }}
       </p>
 
@@ -43,9 +43,9 @@ useSeoMeta({
           v-for="character in characters"
           :key="character.slug"
           :to="`/characters/${character.slug}`"
-          class="flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white transition-shadow hover:shadow-md"
+          class="border-rule bg-surface flex flex-col overflow-hidden rounded-lg border transition-shadow hover:shadow-md"
         >
-          <div class="aspect-square w-full bg-gray-100">
+          <div class="bg-sunken aspect-square w-full">
             <img
               v-if="character.hasPortrait"
               :src="characterPortrait(character.slug)"
@@ -55,9 +55,9 @@ useSeoMeta({
             />
           </div>
           <div class="flex flex-1 flex-col gap-0.5 p-3">
-            <span class="font-semibold text-gray-900">{{ character.name }}</span>
-            <span v-if="character.actor" class="text-sm text-gray-500">{{ character.actor }}</span>
-            <span class="mt-auto text-xs text-gray-400 tabular-nums">
+            <span class="text-ink font-semibold">{{ character.name }}</span>
+            <span v-if="character.actor" class="text-ink-muted text-sm">{{ character.actor }}</span>
+            <span class="text-ink-faint mt-auto text-xs tabular-nums">
               {{ formatCount(character.appearances) }}
               {{ character.appearances === 1 ? 'line' : 'lines' }}
             </span>
@@ -65,7 +65,7 @@ useSeoMeta({
         </NuxtLink>
       </div>
 
-      <p v-if="characters.length === 0" class="mt-8 text-center text-sm text-gray-500">
+      <p v-if="characters.length === 0" class="text-ink-muted mt-8 text-center text-sm">
         No characters match "{{ query }}".
       </p>
     </div>

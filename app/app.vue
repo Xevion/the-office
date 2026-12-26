@@ -28,14 +28,14 @@ const headings = [
 </script>
 
 <template>
-  <div class="min-h-screen bg-gray-50">
+  <div class="bg-page min-h-screen">
     <header
-      class="fixed top-0 right-0 left-0 z-40 flex h-24 items-center border-b border-gray-200 bg-white px-4 py-3"
+      class="border-rule bg-surface fixed top-0 right-0 left-0 z-40 flex h-24 items-center border-b px-4 py-3"
     >
       <div class="flex w-full items-center justify-between">
         <div class="flex items-center space-x-4">
           <button
-            class="rounded-md p-2 text-gray-600 hover:bg-gray-100 hover:text-gray-900 focus:ring-2 focus:ring-blue-500 focus:outline-none focus:ring-inset lg:hidden"
+            class="text-ink-muted hover:bg-hover hover:text-ink focus:ring-link rounded-md p-2 focus:ring-2 focus:outline-none focus:ring-inset lg:hidden"
             @click="toggleSidebar"
           >
             <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -49,18 +49,22 @@ const headings = [
           </button>
 
           <div class="flex">
-            <img :src="logoSrc" alt="The Office Logo" class="mr-6 h-full max-w-[225px] py-4" />
+            <img
+              :src="logoSrc"
+              alt="The Office Logo"
+              class="mr-6 h-full max-w-[225px] py-4 dark:invert"
+            />
           </div>
         </div>
 
         <nav
-          class="font-display hidden items-center space-x-2 text-2xl tracking-widest text-gray-800 lowercase md:flex"
+          class="font-display text-ink hidden items-center space-x-2 text-2xl tracking-widest lowercase md:flex"
         >
           <NuxtLink
             v-for="heading in headings"
             :key="heading.name"
             :to="heading.href"
-            class="px-3 py-2 transition-[color] hover:text-blue-600"
+            class="hover:text-link px-3 py-2 transition-[color]"
           >
             {{ heading.name }}
           </NuxtLink>
@@ -74,7 +78,7 @@ const headings = [
 
     <div class="mt-24 flex">
       <div
-        class="fixed top-24 bottom-0 left-0 z-30 w-[300px] transform overflow-y-auto bg-gray-50 pl-8 transition-transform duration-200 ease-in-out lg:static lg:top-0 lg:z-auto lg:w-auto lg:translate-x-0 lg:overflow-visible lg:bg-transparent"
+        class="bg-page fixed top-24 bottom-0 left-0 z-30 w-[300px] transform overflow-y-auto pl-8 transition-transform duration-200 ease-in-out lg:static lg:top-0 lg:z-auto lg:w-auto lg:translate-x-0 lg:overflow-visible lg:bg-transparent"
         :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'"
       >
         <SeasonList />
@@ -82,7 +86,7 @@ const headings = [
 
       <div
         v-if="sidebarOpen"
-        class="bg-opacity-50 fixed inset-0 z-20 bg-black lg:hidden"
+        class="fixed inset-0 z-20 bg-black/50 lg:hidden"
         @click="closeSidebar"
       />
 

@@ -161,20 +161,20 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
       :aria-activedescendant="activeOptionId"
       autocomplete="off"
       placeholder="Quotes, characters, episodes..."
-      class="w-72 rounded-lg border border-gray-200 bg-white py-2 pr-4 pl-10 text-sm text-gray-800 shadow-sm transition-colors outline-none placeholder:text-gray-400 focus:border-blue-400 focus:ring-1 focus:ring-blue-400"
+      class="border-rule bg-surface text-ink placeholder:text-ink-faint focus:border-link focus:ring-link w-72 rounded-lg border py-2 pr-4 pl-10 text-sm shadow-sm transition-colors outline-none focus:ring-1"
       @input="handleInput"
       @focus="handleFocus"
       @keydown="handleKeydown"
     />
     <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-      <SearchIcon class="size-5 text-gray-500" />
+      <SearchIcon class="text-ink-muted size-5" />
     </div>
 
     <ul
       v-if="showDropdown"
       id="search-listbox"
       role="listbox"
-      class="absolute z-50 mt-2 w-full overflow-hidden rounded-lg border border-gray-200 bg-white shadow-lg"
+      class="border-rule bg-surface absolute z-50 mt-2 w-full overflow-hidden rounded-lg border shadow-lg"
     >
       <SearchDropdown
         id-prefix="search-option"
@@ -198,11 +198,11 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
       class="fixed top-0 right-0 z-40 flex h-24 items-center pr-4 md:hidden"
       @click="openMobile"
     >
-      <SearchIcon class="size-5 text-gray-600" />
+      <SearchIcon class="text-ink-muted size-5" />
     </button>
 
-    <div v-if="mobileOpen" class="fixed inset-0 z-50 flex flex-col bg-white md:hidden">
-      <div class="flex items-center gap-2 border-b border-gray-200 px-4 py-3">
+    <div v-if="mobileOpen" class="bg-surface fixed inset-0 z-50 flex flex-col md:hidden">
+      <div class="border-rule flex items-center gap-2 border-b px-4 py-3">
         <div class="relative flex-1">
           <input
             id="search-input-mobile"
@@ -218,18 +218,18 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
             :aria-activedescendant="activeOptionIdMobile"
             autocomplete="off"
             placeholder="Quotes, characters, episodes..."
-            class="w-full rounded-lg border border-gray-200 bg-white py-2 pr-4 pl-10 text-sm text-gray-800 shadow-sm transition-colors outline-none placeholder:text-gray-400 focus:border-blue-400 focus:ring-1 focus:ring-blue-400"
+            class="border-rule bg-surface text-ink placeholder:text-ink-faint focus:border-link focus:ring-link w-full rounded-lg border py-2 pr-4 pl-10 text-sm shadow-sm transition-colors outline-none focus:ring-1"
             @input="handleInput"
             @keydown="handleKeydown"
           />
           <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-            <SearchIcon class="size-5 text-gray-500" />
+            <SearchIcon class="text-ink-muted size-5" />
           </div>
         </div>
         <button
           type="button"
           aria-label="Close search"
-          class="shrink-0 rounded-md p-2 text-gray-600 hover:bg-gray-100"
+          class="text-ink-muted hover:bg-hover shrink-0 rounded-md p-2"
           @click="closeMobile"
         >
           <XIcon class="size-6" />
@@ -239,7 +239,7 @@ const showDropdown = computed(() => open.value && query.value.trim() !== '');
       <ul
         id="search-listbox-mobile"
         role="listbox"
-        class="flex-1 divide-y divide-gray-100 overflow-y-auto"
+        class="divide-rule flex-1 divide-y overflow-y-auto"
       >
         <SearchDropdown
           id-prefix="search-option-mobile"

@@ -20,16 +20,16 @@ useSeoMeta({
   <div>
     <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: 'Seasons' }]" />
     <div class="mx-auto max-w-6xl px-4 py-6">
-      <h1 class="font-display text-3xl text-gray-900">Seasons</h1>
+      <h1 class="font-display text-ink text-3xl">Seasons</h1>
 
       <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <NuxtLink
           v-for="season in seasons"
           :key="season.seasonNumber"
           :to="`/season/${season.seasonNumber}`"
-          class="flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white transition-shadow hover:shadow-md"
+          class="border-rule bg-surface flex flex-col overflow-hidden rounded-lg border transition-shadow hover:shadow-md"
         >
-          <div class="aspect-video w-full bg-gray-100">
+          <div class="bg-sunken aspect-video w-full">
             <img
               v-if="season.firstEpisode"
               :src="
@@ -41,8 +41,8 @@ useSeoMeta({
             />
           </div>
           <div class="flex flex-col gap-1 p-4">
-            <span class="font-display text-xl text-gray-900">Season {{ season.seasonNumber }}</span>
-            <span class="text-sm text-gray-500">
+            <span class="font-display text-ink text-xl">Season {{ season.seasonNumber }}</span>
+            <span class="text-ink-muted text-sm">
               {{ season.episodeCount }} {{ season.episodeCount === 1 ? 'episode' : 'episodes' }}
             </span>
           </div>

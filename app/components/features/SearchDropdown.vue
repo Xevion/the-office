@@ -45,7 +45,7 @@ const quoteRows = computed(() =>
 );
 
 function rowClass(index: number): string {
-  return index === props.activeIndex ? 'bg-blue-50' : 'hover:bg-gray-50';
+  return index === props.activeIndex ? 'bg-link-soft' : 'hover:bg-hover';
 }
 
 function onSelect(event: MouseEvent, href: string) {
@@ -55,7 +55,7 @@ function onSelect(event: MouseEvent, href: string) {
 </script>
 
 <template>
-  <li v-if="pending" class="flex items-center gap-2 px-4 py-3 text-sm text-gray-500">
+  <li v-if="pending" class="text-ink-muted flex items-center gap-2 px-4 py-3 text-sm">
     <Loader2Icon class="size-4 animate-spin" />
     Searching...
   </li>
@@ -65,7 +65,7 @@ function onSelect(event: MouseEvent, href: string) {
       <li
         v-if="characters.length > 0"
         role="presentation"
-        class="px-4 pt-2 pb-1 text-xs font-medium tracking-wide text-gray-400 uppercase"
+        class="text-ink-faint px-4 pt-2 pb-1 text-xs font-medium tracking-wide uppercase"
       >
         Characters
       </li>
@@ -80,15 +80,15 @@ function onSelect(event: MouseEvent, href: string) {
         @mousedown="onSelect($event, entity.href)"
         @mouseenter="emit('set-active', index)"
       >
-        <UserIcon class="size-4 shrink-0 text-gray-400" />
-        <span class="truncate text-sm text-gray-800">{{ entity.title }}</span>
-        <span class="ml-auto shrink-0 text-xs text-gray-400 tabular-nums">{{ entity.meta }}</span>
+        <UserIcon class="text-ink-faint size-4 shrink-0" />
+        <span class="text-ink truncate text-sm">{{ entity.title }}</span>
+        <span class="text-ink-faint ml-auto shrink-0 text-xs tabular-nums">{{ entity.meta }}</span>
       </li>
 
       <li
         v-if="episodes.length > 0"
         role="presentation"
-        class="px-4 pt-2 pb-1 text-xs font-medium tracking-wide text-gray-400 uppercase"
+        class="text-ink-faint px-4 pt-2 pb-1 text-xs font-medium tracking-wide uppercase"
       >
         Episodes
       </li>
@@ -103,16 +103,16 @@ function onSelect(event: MouseEvent, href: string) {
         @mousedown="onSelect($event, entity.href)"
         @mouseenter="emit('set-active', index)"
       >
-        <FilmIcon class="size-4 shrink-0 text-gray-400" />
-        <span class="truncate text-sm text-gray-800">{{ entity.title }}</span>
-        <span class="ml-auto shrink-0 text-xs text-gray-400 tabular-nums">{{ entity.meta }}</span>
+        <FilmIcon class="text-ink-faint size-4 shrink-0" />
+        <span class="text-ink truncate text-sm">{{ entity.title }}</span>
+        <span class="text-ink-faint ml-auto shrink-0 text-xs tabular-nums">{{ entity.meta }}</span>
       </li>
     </template>
 
     <li
       v-if="showQuoteHeader"
       role="presentation"
-      class="flex items-center gap-1.5 px-4 pt-2 pb-1 text-xs font-medium tracking-wide text-gray-400 uppercase"
+      class="text-ink-faint flex items-center gap-1.5 px-4 pt-2 pb-1 text-xs font-medium tracking-wide uppercase"
     >
       <MessageSquareIcon class="size-3" />
       Quotes
@@ -128,17 +128,17 @@ function onSelect(event: MouseEvent, href: string) {
       @mousedown="onSelect($event, row.quote.href)"
       @mouseenter="emit('set-active', row.index)"
     >
-      <p class="line-clamp-2 text-sm text-gray-800">
+      <p class="text-ink line-clamp-2 text-sm">
         <span v-if="row.snippet.leadingEllipsis">…</span>
         <template v-for="(segment, index) in row.snippet.segments" :key="index">
-          <mark v-if="segment.matched" class="rounded-sm bg-amber-200 text-inherit">{{
+          <mark v-if="segment.matched" class="bg-mark rounded-sm text-inherit">{{
             segment.text
           }}</mark>
           <template v-else>{{ segment.text }}</template>
         </template>
         <span v-if="row.snippet.trailingEllipsis">…</span>
       </p>
-      <div class="flex items-center justify-between gap-2 text-xs text-gray-500">
+      <div class="text-ink-muted flex items-center justify-between gap-2 text-xs">
         <span class="min-w-0 truncate">
           {{ row.quote.speaker }} · S{{ row.quote.seasonNumber }}E{{ row.quote.episodeNumber }}
           {{ row.quote.episodeTitle }}
@@ -148,7 +148,7 @@ function onSelect(event: MouseEvent, href: string) {
     </li>
   </template>
 
-  <li v-else-if="query.trim() !== ''" class="px-4 py-3 text-sm text-gray-500">
+  <li v-else-if="query.trim() !== ''" class="text-ink-muted px-4 py-3 text-sm">
     No results for "{{ query }}".
   </li>
 </template>

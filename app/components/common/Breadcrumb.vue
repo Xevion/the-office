@@ -19,12 +19,12 @@ const props = defineProps<
 </script>
 
 <template>
-  <Breadcrumb :class="cn('w-full bg-gray-100 px-4 py-3', props.class)">
+  <Breadcrumb :class="cn('bg-sunken w-full px-4 py-3', props.class)">
     <BreadcrumbList>
       <template v-for="(item, index) in items" :key="item.text">
         <BreadcrumbSeparator v-if="index !== 0" />
         <BreadcrumbItem>
-          <BreadcrumbLink class="text-gray-600" as-child>
+          <BreadcrumbLink class="text-ink-muted" as-child>
             <NuxtLink v-if="index !== lastIndex" :to="item.to">
               {{ item.text }}
             </NuxtLink>

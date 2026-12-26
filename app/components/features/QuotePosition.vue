@@ -9,7 +9,7 @@ const label = computed(() => (props.minutes < 1 ? 'near the start' : `~${props.m
 
 <template>
   <span
-    class="inline-flex items-center gap-1 text-gray-400"
+    class="text-ink-faint inline-flex items-center gap-1"
     title="Estimated from where this line falls in the episode"
   >
     <ClockIcon class="size-3 shrink-0" />

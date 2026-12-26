@@ -6,6 +6,21 @@
 @theme inline {
   --font-display: 'American Typewriter', sans-serif;
   --font-roboto-slab: 'Roboto Slab', sans-serif;
+  --font-read: var(--sc-read);
+
+  --color-page: var(--sc-page);
+  --color-surface: var(--sc-surface);
+  --color-sunken: var(--sc-sunken);
+  --color-hover: var(--sc-hover);
+  --color-rule: var(--sc-rule);
+  --color-ink: var(--sc-ink);
+  --color-ink-muted: var(--sc-muted);
+  --color-ink-faint: var(--sc-faint);
+  --color-link: var(--sc-link);
+  --color-link-soft: var(--sc-link-soft);
+  --color-gold: var(--sc-gold);
+  --color-rose: var(--sc-rose);
+  --color-mark: var(--sc-mark);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -55,12 +70,12 @@
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
+  --muted-foreground: var(--sc-muted);
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
+  --border: var(--sc-rule);
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
   --chart-1: oklch(0.646 0.222 41.116);
@@ -77,13 +92,39 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: var(--sc-page);
+  --foreground: var(--sc-ink);
+
+  /* Apparatus (sluglines, speaker names, labels) vs. prose and dialogue. */
+  --sc-type: 'American Typewriter', ui-monospace, 'Courier New', monospace;
+  --sc-read: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+
+  /* Site palette, light. */
+  --sc-page: #f9fafb;
+  --sc-surface: #ffffff;
+  --sc-sunken: #f1f3f5;
+  --sc-hover: #eceff2;
+  --sc-ink: #1b1e24;
+  --sc-muted: #5c6675;
+  --sc-faint: #6a7381;
+  --sc-rule: #e0e4ea;
+  --sc-link: #2a5d9c;
+  --sc-link-soft: #e8f0fa;
+  --sc-gold: #7a6600;
+  --sc-rose: #a23a4e;
+  --sc-speaker: #4a5360;
+  --sc-highlight: #fbe6bf;
+  --sc-mark: #fbdf9d;
+
+  /* Lightness applied to a speaker hue; `l` is the hue's own lightness. */
+  --sc-speaker-l: min(l, 0.54);
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
+  color-scheme: dark;
+
+  --background: var(--sc-page);
+  --foreground: var(--sc-ink);
   --card: oklch(0.145 0 0);
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.145 0 0);
@@ -93,12 +134,12 @@
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
+  --muted-foreground: var(--sc-muted);
   --accent: oklch(0.269 0 0);
   --accent-foreground: oklch(0.985 0 0);
   --destructive: oklch(0.396 0.141 25.723);
   --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
+  --border: var(--sc-rule);
   --input: oklch(0.269 0 0);
   --ring: oklch(0.439 0 0);
   --chart-1: oklch(0.488 0.243 264.376);
@@ -114,6 +155,24 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(0.269 0 0);
   --sidebar-ring: oklch(0.439 0 0);
+
+  /* Site palette, dark. */
+  --sc-page: #0f1217;
+  --sc-surface: #161a21;
+  --sc-sunken: #1b2029;
+  --sc-hover: #222834;
+  --sc-ink: #e3e7ed;
+  --sc-muted: #a3acba;
+  --sc-faint: #848e9d;
+  --sc-rule: #2a313c;
+  --sc-link: #86b4ea;
+  --sc-link-soft: #1a2738;
+  --sc-gold: #d8c24a;
+  --sc-rose: #e08a9a;
+  --sc-speaker: #b6becc;
+  --sc-highlight: #3a3320;
+  --sc-mark: #5c4a17;
+  --sc-speaker-l: clamp(0.72, calc(l + 0.2), 0.84);
 }
 
 @layer base {
@@ -128,6 +187,14 @@
     font-kerning: normal;
     letter-spacing: 0.02em;
   }
+}
+
+/* Set --speaker to a character's hue; theme lightness keeps it readable. */
+.speaker-ink {
+  color: oklch(from var(--speaker, var(--sc-speaker)) var(--sc-speaker-l) c h);
+}
+.speaker-bar {
+  background: oklch(from var(--speaker, var(--sc-speaker)) var(--sc-speaker-l) c h);
 }
 
 @font-face {

@@ -13,10 +13,10 @@ defineProps<{
       :key="slug"
       :to="`/characters/${slug}`"
       :title="`${character.appearances} ${character.appearances === 1 ? 'line' : 'lines'}`"
-      class="inline-flex items-center gap-1.5 rounded-md bg-gray-100 px-2.5 py-1 text-sm text-gray-800 transition-colors hover:bg-gray-200"
+      class="bg-sunken text-ink hover:bg-hover inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-sm transition-colors"
     >
       {{ character.name }}
-      <span class="rounded bg-gray-300/70 px-1.5 py-0.5 text-xs tabular-nums">
+      <span class="bg-rule rounded px-1.5 py-0.5 text-xs tabular-nums">
         {{ character.appearances }}
       </span>
     </NuxtLink>

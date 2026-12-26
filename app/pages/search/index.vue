@@ -90,28 +90,28 @@ useSeoMeta({
   <div>
     <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: 'Search' }]" />
     <div class="mx-auto max-w-3xl px-4 py-6">
-      <h1 class="font-display text-3xl text-gray-900">Search</h1>
+      <h1 class="font-display text-ink text-3xl">Search</h1>
 
       <input
         v-model="query"
         type="search"
         placeholder="Search quotes..."
-        class="mt-4 w-full rounded-lg border border-gray-300 px-4 py-3 text-base focus:border-blue-600 focus:ring-1 focus:ring-blue-600 focus:outline-none"
+        class="border-rule focus:border-link focus:ring-link mt-4 w-full rounded-lg border px-4 py-3 text-base focus:ring-1 focus:outline-none"
         @keydown.enter="onEnter"
       />
 
-      <div v-if="showEmptyPrompt" class="mt-12 text-center text-gray-500">
+      <div v-if="showEmptyPrompt" class="text-ink-muted mt-12 text-center">
         <p v-if="ready">Search across {{ formatCount(totalQuotes) }} quotes from every episode.</p>
         <p v-else>Search quotes from every episode of The Office.</p>
       </div>
 
-      <div v-else-if="pending" class="mt-8 text-center text-sm text-gray-500">Searching...</div>
+      <div v-else-if="pending" class="text-ink-muted mt-8 text-center text-sm">Searching...</div>
 
-      <div v-else-if="error" class="mt-8 text-center text-sm text-red-600">
+      <div v-else-if="error" class="text-rose mt-8 text-center text-sm">
         {{ error }}
       </div>
 
-      <div v-else-if="showNoResults" class="mt-8 text-center text-sm text-gray-500">
+      <div v-else-if="showNoResults" class="text-ink-muted mt-8 text-center text-sm">
         No quotes match "{{ query }}".
       </div>
 
@@ -121,17 +121,17 @@ useSeoMeta({
             v-for="entity in entities"
             :key="entity.href"
             :to="entity.href"
-            class="flex items-center gap-3 rounded-lg border border-gray-200 bg-white px-4 py-3 transition-colors hover:border-blue-300 hover:shadow-sm"
+            class="border-rule bg-surface hover:border-link flex items-center gap-3 rounded-lg border px-4 py-3 transition-colors hover:shadow-sm"
           >
-            <UserIcon v-if="entity.kind === 'character'" class="size-5 shrink-0 text-gray-400" />
-            <FilmIcon v-else class="size-5 shrink-0 text-gray-400" />
-            <span class="min-w-0 flex-1 truncate text-gray-800">{{ entity.title }}</span>
-            <span class="shrink-0 text-xs text-gray-400 tabular-nums">{{ entity.meta }}</span>
+            <UserIcon v-if="entity.kind === 'character'" class="text-ink-faint size-5 shrink-0" />
+            <FilmIcon v-else class="text-ink-faint size-5 shrink-0" />
+            <span class="text-ink min-w-0 flex-1 truncate">{{ entity.title }}</span>
+            <span class="text-ink-faint shrink-0 text-xs tabular-nums">{{ entity.meta }}</span>
           </NuxtLink>
         </div>
 
         <div v-if="results.length > 0">
-          <p class="mb-3 text-sm text-gray-500">
+          <p class="text-ink-muted mb-3 text-sm">
             {{ formatCount(results.length) }} {{ results.length === 1 ? 'quote' : 'quotes' }}
           </p>
           <div class="space-y-3">

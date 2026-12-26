@@ -41,7 +41,7 @@ useSeoMeta({
     <div class="mx-auto max-w-4xl px-4 py-6">
       <div class="flex flex-col gap-6 sm:flex-row">
         <div
-          class="h-40 w-40 shrink-0 self-center overflow-hidden rounded-lg bg-gray-100 sm:self-start"
+          class="bg-sunken h-40 w-40 shrink-0 self-center overflow-hidden rounded-lg sm:self-start"
         >
           <img
             v-if="character.hasPortrait"
@@ -51,10 +51,10 @@ useSeoMeta({
           />
         </div>
         <div class="flex flex-col gap-2">
-          <h1 class="font-display text-3xl text-gray-900">{{ character.name }}</h1>
-          <p v-if="character.actor" class="text-gray-500">{{ character.actor }}</p>
-          <p v-if="character.summary" class="text-gray-700">{{ character.summary }}</p>
-          <p class="text-sm text-gray-400 tabular-nums">
+          <h1 class="font-display text-ink text-3xl">{{ character.name }}</h1>
+          <p v-if="character.actor" class="text-ink-muted">{{ character.actor }}</p>
+          <p v-if="character.summary" class="text-ink">{{ character.summary }}</p>
+          <p class="text-ink-faint text-sm tabular-nums">
             {{ formatCount(character.appearances) }}
             {{ character.appearances === 1 ? 'line' : 'lines' }} total
           </p>
@@ -64,20 +64,20 @@ useSeoMeta({
       <div class="mt-10 flex flex-col gap-8">
         <div v-for="[seasonNumber, episodes] in episodesBySeason" :key="seasonNumber">
           <div class="flex items-baseline justify-between gap-4">
-            <h2 class="font-display text-xl text-gray-800">Season {{ seasonNumber }}</h2>
-            <span class="text-sm text-gray-400 tabular-nums">
+            <h2 class="font-display text-ink text-xl">Season {{ seasonNumber }}</h2>
+            <span class="text-ink-faint text-sm tabular-nums">
               Appears in {{ episodes.length }} of
               {{ data!.seasonEpisodeCounts[seasonNumber] }} episodes
             </span>
           </div>
-          <ul class="mt-3 divide-y divide-gray-200 rounded-lg border border-gray-200 bg-white">
+          <ul class="divide-rule border-rule bg-surface mt-3 divide-y rounded-lg border">
             <li v-for="episode in episodes" :key="episode.slug">
               <NuxtLink
                 :to="`/episode/${episode.slug}`"
-                class="flex items-center justify-between px-4 py-3 transition-colors hover:bg-gray-50"
+                class="hover:bg-hover flex items-center justify-between px-4 py-3 transition-colors"
               >
-                <span class="text-gray-900">{{ episode.title }}</span>
-                <span class="text-sm text-gray-400 tabular-nums">
+                <span class="text-ink">{{ episode.title }}</span>
+                <span class="text-ink-faint text-sm tabular-nums">
                   {{ formatCount(episode.appearances) }}
                   {{ episode.appearances === 1 ? 'line' : 'lines' }}
                 </span>
