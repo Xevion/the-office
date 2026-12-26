@@ -9,8 +9,8 @@
 {"scene":2}
 {"who":"jim","say":"Puerto Rico was awesome."}
 {"who":"pam","say":"Oh my gosh. The honeymoon was great. We met this other couple at the resort, Frank and Benny. We hung out with them a lot."}
-{"who":"jim","say":[{"act":"goofy voice"}," Frank and Beans. ",{"act":"laughs"}," Always makes her laugh."]}
-{"who":"pam","say":[{"act":"goofy voice"}," Frank and beans!"]}
+{"who":"jim","manner":"goofy voice","say":["Frank and Beans. ",{"act":"laughs"}," Always makes her laugh."]}
+{"who":"pam","manner":"goofy voice","say":"Frank and beans!"}
 {"scene":3}
 {"who":"michael","say":"Is there someone there? Who is there? I hear voices, is somebody there?"}
 {"who":"dwight","say":"Yeah!"}
@@ -38,7 +38,7 @@
 {"who":"jim","say":"Do we have a conversation scheduled?"}
 {"who":"dwight","say":["Number one, do not leave your things on my desk. It's not some kind of personal pen receptacle for you. I don't care how high they promote you, which brings me to item number two... I never formally congratulated you on your promotion, so I'd just like to say... ",{"act":"high voice, holding up wooden mallard"}," con-quack-ulations!"]}
 {"who":"jim","say":"Wow, that's... really thoughtful of you, Dwight, thank you."}
-{"who":"dwight","say":[{"act":"duck voice"}," You're welcome! ",{"act":"quacks, laughs"}]}
+{"who":"dwight","manner":"duck voice","say":["You're welcome! ",{"act":"quacks, laughs"}]}
 {"scene":7}
 {"who":"dwight","say":"I inserted a listening device into the belly of the mallard. Now I can observe Jim, trap Jim, and destroy Jim, just like in the Bavarian fairy tale. Only this time, the mallard skins the toad alive. And of course in this version you lose the whole veiled critique of the Kaiser thing."}
 {"scene":8}
@@ -144,7 +144,7 @@
 {"who":"michael","say":"That could have gone one of two ways, but I never expected her to get upset."}
 {"scene":15}
 {"who":"pam","say":[{"act":"screams out in the parking lot, Michael watches from his office window"}]}
-{"who":"dwight","say":[{"act":"to Michael"}," You seem tense. Hey, you want me to give you the chills?"]}
+{"who":"dwight","to":"michael","say":"You seem tense. Hey, you want me to give you the chills?"}
 {"who":"michael","say":"Okay."}
 {"who":"dwight","say":"There's an egg on your head and the yolk is running down, the yolk is running down..."}
 {"who":"michael","say":[{"act":"sighs"}," Feels good."]}
@@ -153,7 +153,7 @@
 {"who":"dwight","say":"...the blood is gushing down, the blood is gushing down... You know, I really would have appreciated a heads-up that you were into dating mothers. I would have introduced you to mine."}
 {"scene":16}
 {"who":"pam","say":[{"act":"outside, on cell phone"}," How could you do this to me? He's my boss! How many times have I complained about him to you? No, I am not being dramatic, you are being crazy!"]}
-{"who":"jim","say":[{"act":"singsong voice"}," Who wants a hot chocolate?"]}
+{"who":"jim","manner":"singsong voice","say":"Who wants a hot chocolate?"}
 {"who":"pam","say":"Thank you."}
 {"who":"jim","say":[{"act":"sighs"}," Oh, so Dwight gave me this wooden mallard as a gift, and I found a recording device in it. Yes. So, I think if I played it just right I can get Dwight to play out the plot of National Treasure."]}
 {"who":"pam","say":"You need to be more upset about this. She's your mother too now. Your mother is sleeping with Michael Scott."}
@@ -195,12 +195,12 @@
 {"who":"jim","say":"Yes!  Angela!  Please..."}
 {"who":"michael","say":[{"act":"Michael leaves to answer his phone"}," Can you hold down the fort?   ",{"act":"on phone"}," Hey boo!"]}
 {"who":"angela","say":"Thank you.  Sure well first of all I think that we could totally..."}
-{"who":"michael","say":[{"act":"on phone"}," What's it... why are you crying?"]}
+{"who":"michael","manner":"on phone","say":"What's it... why are you crying?"}
 {"who":"jim","say":"Yes!  I think we should look into that.  If you could just speak up louder..."}
-{"who":"kevin","say":[{"act":"to Angela"}," Shhhh..."]}
+{"who":"kevin","to":"angela","say":"Shhhh..."}
 {"who":"angela","say":"Well, for our profit..."}
-{"who":"kevin","say":[{"act":"to Angela"}," Shhh..."]}
-{"who":"michael","say":[{"act":"on phone"}," No, no, no, I'll talk to her.  I will... No... nobody talks to my baby that way... uh ah... yeah, I'll let you know how it goes.  Alright, by pickle."]}
+{"who":"kevin","to":"angela","say":"Shhh..."}
+{"who":"michael","manner":"on phone","say":"No, no, no, I'll talk to her.  I will... No... nobody talks to my baby that way... uh ah... yeah, I'll let you know how it goes.  Alright, by pickle."}
 {"who":"kevin","say":"Who's pickle?"}
 {"who":"michael","say":[{"act":"hangs up phone and walks back into conference room"}," Pamela Morgan Beesly, you need to apologize to your mother right now."]}
 {"who":"angela","say":"I'm sorry, I was told I had the floor."}
@@ -260,7 +260,7 @@
 {"who":"ryan","say":"Twenty."}
 {"who":"dwight","say":"Ten."}
 {"who":"ryan","say":["Deal. ",{"act":"pays Ryan and takes the mallard back"}]}
-{"who":"kelly","say":[{"act":"to Ryan"}," You're so cool."]}
+{"who":"kelly","to":"ryan","say":"You're so cool."}
 {"who":"ryan","say":"This reminds me, you owe me three bucks for gas."}
 {"scene":23}
 {"who":"michael","say":[{"act":"walks into Toby's office"}," Hey Toby, could I talk to you for a minute?"]}
@@ -283,10 +283,10 @@
 {"who":"toby","say":[{"act":"walks up to Pam's desk with a binder"}," Hey Pam, could I talk to you for a sec?"]}
 {"who":"pam","say":"Sure, what's up?"}
 {"who":"toby","say":"Well, I was hoping that maybe in light of everything that's happened today, it would be a good idea if today, you, me, and Michael could head into the conference room for some conflict resolution."}
-{"who":"pam","say":[{"act":"to Michael"}," What's the matter, you can't fight your own battles?"]}
+{"who":"pam","to":"michael","say":"What's the matter, you can't fight your own battles?"}
 {"who":"michael","say":"No... that's..."}
 {"who":"toby","say":"Maybe you could just take the rest of the day off... you know..."}
-{"who":"pam","say":[{"act":"to Michael"}," Oh, would that make you feel better?"]}
+{"who":"pam","to":"michael","say":"Oh, would that make you feel better?"}
 {"who":"michael","say":"I don't... um... I can't hear your conversation."}
 {"who":"pam","say":"You can tell Michael that I'm not leaving."}
 {"who":"toby","say":[{"act":"gets up and puts a hand on Michael's shoulder"}," Buddy, I think that..."]}
@@ -294,7 +294,7 @@
 {"who":"stanley","say":"Heh, heh, heh."}
 {"who":"pam","say":"Michael, you're just her rebound!"}
 {"who":"michael","say":"You were right Jim, shoulda listened to you, should never have told her."}
-{"who":"pam","say":[{"act":"to Jim"}," What!  You knew?"]}
+{"who":"pam","to":"jim","say":"What!  You knew?"}
 {"who":"jim","say":"Barely, I... I don't have all the facts.  Frank and Bean..."}
 {"who":"michael","say":[{"act":"Pam storms into break room"}," Okay, do you want me to stop seeing your mom?  Is that how we're gonna get past this?  Cause, I will."]}
 {"who":"pam","say":"Mmmmm, yes!"}

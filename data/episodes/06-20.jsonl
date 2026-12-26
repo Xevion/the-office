@@ -201,7 +201,7 @@
 {"who":"kevin","say":"Erin, you know, if I had been engaged to anyone before you, I would've told you."}
 {"who":"erin","say":"Thanks."}
 {"who":"kevin","say":"So if you need anything, I'm right over there."}
-{"who":"pam","say":[{"act":"imitating Cookie Monster"}," \"Hey, Erin, You look delicious. I mean, beautiful.\""]}
+{"who":"pam","manner":"imitating Cookie Monster","say":"\"Hey, Erin, You look delicious. I mean, beautiful.\""}
 {"who":"gabe","say":"Ok. Ok there. I heard that. So I'm sorry, Pam, but that's it. I'm going to have to suspend you without pay for two days."}
 {"who":"pam","say":"What? What do you mean, suspend me?"}
 {"who":"jim","say":"I think you need to go a little easy. You can't just suspend someone form work."}
@@ -234,7 +234,7 @@
 {"who":"erin","say":"I hope you find what you're looking for."}
 {"who":"pam","say":["Thank you. ",{"act":"kisses Jim on the cheek"}]}
 {"scene":29}
-{"who":"gabe","say":[{"act":"talking on the phone"}," So I can reprimand them but I can't suspend them. Oh I can't do either. Uh huh. Fair enough."]}
+{"who":"gabe","manner":"talking on the phone","say":"So I can reprimand them but I can't suspend them. Oh I can't do either. Uh huh. Fair enough."}
 {"scene":30}
 {"who":"pam","say":[{"act":"answers phone"}," Hey Toby."]}
 {"who":"toby","say":"I called Tallahassee. He can ask you not to come in, but he can't dock your pay. That's not legal."}
@@ -268,7 +268,7 @@
 {"who":"gabe","say":["Can I buy everyone coffees? ",{"act":"everyone shakes their heads"}," ",{"act":"in Cookie Monster voice"}," \"Or cookies.\""]}
 {"who":"dwight","say":"What was that? Are you kidding me? Was that an impression?"}
 {"who":"gabe","say":"Alright."}
-{"who":"kevin","say":[{"act":"imitating Gabe"}," Uh guys, I'm now going to apologize for the mess that we're in because corporate told me to. I just want you to know that I laugh like a crazy person."]}
+{"who":"kevin","manner":"imitating Gabe","say":"Uh guys, I'm now going to apologize for the mess that we're in because corporate told me to. I just want you to know that I laugh like a crazy person."}
 {"who":"gabe","say":"You got to be able to laugh at yourself. I'm one of the gang."}
 {"who":"dwight","say":"\"I have to go back to the zoo to the stick insect exhibit.\""}
 {"who":"kevin","say":"\"Ciao\" Right? \"Ciao. I say Ciao because I'm fancy from Tallahassee.\""}

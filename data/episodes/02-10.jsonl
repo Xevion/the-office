@@ -302,7 +302,7 @@
 {"who":"michael","say":"You're welcome."}
 {"who":"todd-packer","say":[{"act":"grabbing Michael around the neck"}," Merry Christmas, asswipe!"]}
 {"who":"michael","say":"No way. Oh, you're kidding me. Packer! Yes! Todd Packer, ladies and gentlemen!"}
-{"who":"todd-packer","say":[{"act":"rapping"}," What's up my nerds. Check it out. ",{"act":"points at the mistletoe stuck down his pants"}]}
+{"who":"todd-packer","manner":"rapping","say":["What's up my nerds. Check it out. ",{"act":"points at the mistletoe stuck down his pants"}]}
 {"who":"michael","say":"Oh, no, no. Oh look at that. Icing on the cake."}
 {"who":"todd-packer","say":"Pacman need a drinky."}
 {"who":"michael","say":"Oh, let's fix you up. Who wants to fix up .. Toby. Toby's gonna fix you up."}
@@ -400,7 +400,7 @@
 {"scene":77,"deleted":10}
 {"who":"kevin","say":[{"act":"Rap music playing"}," ",{"act":"singing"}," The time is now, the place is here And the whole wide world is filled with cheer My name's DMC with the mike in my hand And I'm chilling and cooling just like a snow man"]}
 {"who":"darryl","say":"Yeah."}
-{"who":"kevin","say":[{"act":"singing"}," So open eyes Lend us an ear We wanna say Merry Christmas and Happy New Year ",{"act":"Darryl whooping"}," Yeah."]}
+{"who":"kevin","manner":"singing","say":["So open eyes Lend us an ear We wanna say Merry Christmas and Happy New Year ",{"act":"Darryl whooping"}," Yeah."]}
 {"scene":78,"deleted":10}
 {"who":"kevin","say":"I'm the DJ because I really know how to heat up a party."}
 {"scene":79,"deleted":11}

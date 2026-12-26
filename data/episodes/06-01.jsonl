@@ -15,7 +15,7 @@
 {"who":"dwight","say":[{"act":"crouching beside car"}," Jump over the camera! Jump over the camera! ",{"act":"Michael feebly attempts to jump off car, gives double thumbs up to camera"}]}
 {"who":"michael","say":[{"act":"standing on tractor trailer with Dwight and Andy, looking down"}," Okay, we all go together or we go one at a time."]}
 {"who":"andy","say":["Here it is, here it is... truck, to refrigerators, to dumpster, ",{"act":"camera pans to refrigerator boxes, then dumpster"}," 360 onto the pallets, backflip gainer to the trash can."]}
-{"who":["michael","dwight"],"as":"{michael} & {dwight}","say":[{"act":"in unison"}," Yeah! Gainer! Woohoo!"]}
+{"who":["michael","dwight"],"as":"{michael} & {dwight}","manner":"in unison","say":"Yeah! Gainer! Woohoo!"}
 {"who":"andy","say":[{"act":"to Michael's camera"}," Hardcore Parkour!"]}
 {"who":"michael","say":"Parkoooooour!"}
 {"who":"dwight","say":"Let's do it!"}
@@ -142,7 +142,7 @@
 {"who":"stanley","say":"Yeah, but Michael, I'm going to go break it off. That's where I'm headed right now. I swear."}
 {"who":"michael","say":"Oh my God! Wait a second, do people often say they're going on sales calls and then go someplace else? 'Cause that's not cool."}
 {"who":"stanley","say":"I just need you to promise not to say a word about this to anyone. Michael, please."}
-{"who":"michael","say":[{"act":"muttering"}," I'm not saying... a damn thing."]}
+{"who":"michael","manner":"muttering","say":"I'm not saying... a damn thing."}
 {"who":"stanley","say":"I'm counting on you, Michael."}
 {"who":"michael","say":[{"act":"looking afraid"}," You can count on me."]}
 {"who":"stanley","say":[{"act":"sighs"}]}
@@ -164,7 +164,7 @@
 {"who":"erin","say":"We should do something."}
 {"who":"michael","say":"Nothing can be done, we just have to tell everybody and hope for the best I guess."}
 {"scene":19}
-{"who":"michael","say":[{"act":"to Kelly"}," I'm worried about Erin, because she's not a very good worker. I don't know how long she's gonna last here."]}
+{"who":"michael","to":"kelly","say":"I'm worried about Erin, because she's not a very good worker. I don't know how long she's gonna last here."}
 {"who":"kelly","say":"Really?"}
 {"who":"michael","say":"Yeah. So... and Andy is gay."}
 {"who":"kelly","say":"Andy Bernard??"}
@@ -177,11 +177,11 @@
 {"who":"andy","say":[{"act":"making a cup of tea in kitchen area"}]}
 {"who":"kevin","say":[{"act":"looks at Andy and giggles"}]}
 {"who":"andy","say":"What?"}
-{"who":"kevin","say":[{"act":"still giggling"}," Tea."]}
+{"who":"kevin","manner":"still giggling","say":"Tea."}
 {"who":"andy","say":"So?"}
 {"who":"kevin","say":"You would."}
-{"who":"andy","say":[{"act":"laughing"}," I like tea!"]}
-{"who":"kevin","say":[{"act":"sarcastically"}," Oh, I bet you like it."]}
+{"who":"andy","manner":"laughing","say":"I like tea!"}
+{"who":"kevin","manner":"sarcastically","say":"Oh, I bet you like it."}
 {"who":"andy","say":"Hahaha! I like it a lot! I love tea!"}
 {"who":"kevin","say":"Do you like it as much as you like mens' butts?"}
 {"who":"andy","say":"WHAT??"}
@@ -205,17 +205,17 @@
 {"scene":22}
 {"who":"phyllis","say":"How far along is Pam?"}
 {"who":"meredith","say":"A few months, that's why they're rushing the wedding."}
-{"who":"michael","say":[{"act":"whispering"}," Guys, guys... you can't believe everything you hear. Like Stanley, having an affair? That is crazy! It's just... there's no stalking it. It's a weird day for false facts. Let it go."]}
+{"who":"michael","manner":"whispering","say":"Guys, guys... you can't believe everything you hear. Like Stanley, having an affair? That is crazy! It's just... there's no stalking it. It's a weird day for false facts. Let it go."}
 {"who":"michael","say":[{"act":"with everyone assembled in conference room"}," Okay everybody, big day. Last day for our interns, a lot of other stuff... who knows what to believe? Dwight, the honors."]}
 {"who":"dwight","say":[{"act":"giving envelopes to interns"}," Present these to the dean for credit. And, as a gift, I've attached my card. Call me any time of the day or night."]}
 {"who":"eric","say":"Why would we call you at night?"}
 {"who":"dwight","say":[{"act":"grabs card from Eric, crumples it, throws it to the ground"}," Well now you can't call me at all. Problem solved."]}
-{"who":"jim","say":[{"act":"to Eric"}," You're gonna regret that when you find yourself between a moose and her cubs."]}
+{"who":"jim","to":"eric","say":"You're gonna regret that when you find yourself between a moose and her cubs."}
 {"who":"dwight","say":["Look at the intern to your left. Now to your right. ",{"act":"interns do nothing"}," One of you will do exceedingly well in business, just unlimited potential. One of you will make a living, and nothing more. And one of you ",{"act":"looks directly at Megan"}," will make a great mother. It's up to you to choose which you want to be."]}
 {"scene":23}
 {"who":"erin","say":[{"act":"eating cake with Kelly"}," I am so happy you're eating again."]}
 {"who":"kelly","say":[{"act":"mouth full of cake"}," Me too!"]}
-{"who":"andy","say":[{"act":"to Jim"}," Tuna, how come you never try to set me up?"]}
+{"who":"andy","to":"jim","say":"Tuna, how come you never try to set me up?"}
 {"who":"jim","say":"Oh, I don't really do that. But Pam might have some friends, though."}
 {"who":"andy","say":"Women friends?"}
 {"who":"jim","say":"Yep."}
@@ -241,7 +241,7 @@
 {"who":"jim","say":"On what?"}
 {"who":"andy","say":[{"act":"chuckles"}," Come on... little baby Tuna. Little junior toro."]}
 {"who":"jim","say":[{"act":"looks around room nervously"}]}
-{"who":"angela","say":[{"act":"to Pam"}," Did you know a baby conceived out of wedlock is still a bastard?"]}
+{"who":"angela","to":"pam","say":"Did you know a baby conceived out of wedlock is still a bastard?"}
 {"who":"pam","say":"What?"}
 {"who":"angela","say":"Want me to say it again?"}
 {"who":"pam","say":"Why did that come into your brain?"}
@@ -254,10 +254,10 @@
 {"scene":24}
 {"who":"creed","say":"If I can't scuba, then what's this all been about? What am I working toward?"}
 {"scene":25}
-{"who":"oscar","say":[{"act":"to Andy"}," What? You think I'm the voice of the Taco Bell dog?"]}
-{"who":"toby","say":[{"act":"to Phyllis and Stanley"}," What are you guys talking about? I have a daughter. How can I be a virgin?"]}
+{"who":"oscar","to":"andy","say":"What? You think I'm the voice of the Taco Bell dog?"}
+{"who":"toby","to":["phyllis","stanley"],"say":"What are you guys talking about? I have a daughter. How can I be a virgin?"}
 {"who":"jim","say":"Hey, has everyone heard a crazy rumor about themselves today?"}
-{"who":"everyone","say":[{"act":"in unison"}," Yes."]}
+{"who":"everyone","manner":"in unison","say":"Yes."}
 {"who":"michael","say":[{"act":"entering conference room"}," Yeah, yeah... you know what? Let's discredit these rumors."]}
 {"who":"jim","say":"Yeah, sure, but... who's been saying all that stuff?"}
 {"who":"michael","say":"That's not important, Jim, I just think we shouldn't listen to any of that crap."}
@@ -269,7 +269,7 @@
 {"who":"michael","say":[{"act":"quietly leaves room"}]}
 {"scene":26}
 {"who":"pam","say":[{"act":"approaching Michael at elevators"}," Michael? ",{"act":"to others"}," He's over here!"]}
-{"who":"pam","say":[{"act":"to Michael"}," Where are you going?"]}
+{"who":"pam","to":"michael","say":"Where are you going?"}
 {"who":"michael","say":"Nowhere."}
 {"who":"dwight","say":["Michael... ",{"act":"leads Michael to corner of vestibule, then whispers"}," You told people I use store-bought manure, when I showed you where my manure comes from. Hmm? Hmm? ",{"act":"Michael looks nervously to camera as elevator doors open"}]}
 {"who":"pam","say":["Don't get on it. ",{"act":"Michael inches toward elevator"}]}
@@ -325,7 +325,7 @@
 {"scene":28}
 {"who":"pam","say":[{"act":"talking head with Jim"}," It's clear why we were trying not to tell people. That's clear now. ",{"act":"Jim nods, looking at floor"}]}
 {"scene":29}
-{"who":"michael","say":[{"act":"to Jim and Pam"}," How long have you known about the pregnancy?"]}
+{"who":"michael","to":["jim","pam"],"say":"How long have you known about the pregnancy?"}
 {"who":["jim","pam"],"as":"{jim} & {pam}","say":[{"act":"look at each other uncertainly"}]}
 {"who":"michael","say":"A week? A month? A year?"}
 {"who":"jim","say":"Michael, we only told our parents last week."}

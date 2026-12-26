@@ -20,7 +20,7 @@
 {"who":"michael","say":"That's what I've heard."}
 {"who":"deangelo","say":"I'm an olympics nut."}
 {"who":"michael","say":"Oh yeah? Me too. Summer or winter?"}
-{"who":["deangelo","michael"],"as":"{deangelo}/{michael}","say":[{"act":"in unison"}," Summer!"]}
+{"who":["deangelo","michael"],"as":"{deangelo}/{michael}","manner":"in unison","say":"Summer!"}
 {"who":"deangelo","say":[{"act":"holds out fist"}," Knuckles! Actually, I gotta come around and give you..."]}
 {"scene":2}
 {"who":"deangelo","say":"You know, it's funny, I tried to get an animal olympics going."}
@@ -151,7 +151,7 @@
 {"who":"erin","say":"What do you think?"}
 {"who":"deangelo","say":"I think a change would be nice."}
 {"who":"michael","say":["You can do the old way or whatever you think would work. ",{"act":"phone rings"}]}
-{"who":"deangelo","say":[{"act":"whispering"}," Change it."]}
+{"who":"deangelo","manner":"whispering","say":"Change it."}
 {"who":"erin","say":[{"act":"picks up phone"}," ...I'm so sorry. Sorry. ",{"act":"hangs up"}]}
 {"scene":21}
 {"who":"deangelo","say":"Hey, funny guy. Wanna have a little mid-day lawl here. Make me laugh, huh? What you got? I can't even look at you."}
@@ -164,7 +164,7 @@
 {"who":"ryan","say":[{"act":"a barber enters the office for Deangelo"}," That is so badass. So hardcore."]}
 {"who":"phyllis","say":"Yeah, real cool. Real power move."}
 {"who":"deangelo","say":"I saw a hawk today. Just sitting right there on the overpass. Looking at me."}
-{"who":"michael","say":[{"act":"to Erin"}," Shave me. ",{"act":"walks into office with Deangelo"}," This is going to be funny! Looks like we are going to be shaving buddies!"]}
+{"who":"michael","to":"erin","say":["Shave me. ",{"act":"walks into office with Deangelo"}," This is going to be funny! Looks like we are going to be shaving buddies!"]}
 {"who":"deangelo","say":"Ok, alright! I love it! I love it! Michael, this is Reggie. He is the #1 yelp reviewed shaver in Scranton. It's not even close."}
 {"who":"michael","say":["And this is Erin and she is going to shave my face. Here we go. ",{"act":"Erin puts too much shaving cream on Michael's face, none on the neck"}]}
 {"who":"deangelo","say":"Alright. This is how we do it. Feels nice, doesn't it?"}

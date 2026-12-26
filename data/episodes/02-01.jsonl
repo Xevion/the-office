@@ -37,7 +37,7 @@
 {"who":"none","say":[{"act":"Somebody sits in front of the camera on the video, so even though nothing can be seen, Michael can still be heard"}]}
 {"who":"michael","say":[{"act":"in video"},"...a little bit of Phyllis everywhere..."]}
 {"who":"pam","say":"Oh, yeah, this is the part where Kevin sat in front of the camcorder all night. It's great."}
-{"who":"michael","say":[{"act":"on video"}," ...a little bit of Roooy eating chicken crispers... ...a little bit of Jim with some ribs, a little bit of..."]}
+{"who":"michael","manner":"on video","say":"...a little bit of Roooy eating chicken crispers... ...a little bit of Jim with some ribs, a little bit of..."}
 {"scene":11}
 {"who":"kelly","say":"It was you."}
 {"who":"phyllis","say":"Live and learn."}
@@ -49,22 +49,22 @@
 {"who":"dwight","say":"So who are we laughing at?"}
 {"who":"pam","say":"Um, just something somebody wrote."}
 {"who":"dwight","say":"Who? Dave Barry?"}
-{"who":"kelly","say":[{"act":"laughing"}," No. No, just something that was written in the ladies' room wall."]}
+{"who":"kelly","manner":"laughing","say":"No. No, just something that was written in the ladies' room wall."}
 {"who":"dwight","say":"What is it? Who wrote it?"}
 {"who":"pam","say":"Um, it's kind of private."}
-{"who":"phyllis","say":[{"act":"whispering"}," It's about Michael."]}
+{"who":"phyllis","manner":"whispering","say":"It's about Michael."}
 {"who":"dwight","say":"That is defacement of company property. So you better tell me. Kelly, if you tell me, you'll be punished less."}
 {"who":"pam","say":"Okay, now I'm laughing at you."}
 {"scene":13}
 {"who":"michael","say":[{"act":"talking to the speakerphone"}," Will her highness, Jan Levinson-Gould, be descending from her corporate throne this evening to visit us lowly serfs here at Dunder Mifflin Scranton?"]}
-{"who":"jan","say":[{"act":"on speaker phone"}," It's a, it's, it's a two and a half hour drive from New York, Michael."]}
+{"who":"jan","manner":"on speaker phone","say":"It's a, it's, it's a two and a half hour drive from New York, Michael."}
 {"who":"michael","say":"Well, you could take the bus.  You could work on the way here. Sleep on the way home."}
 {"who":"jan","say":"No."}
 {"who":"michael","say":"Wuh... Come on, Jan. This is important. I mean, this is, this is, validation to my employees here that you and corporate approve of this. So..."}
 {"who":"jan","say":"No, we don't approve of this Michael. I mean, y-you only had the budget for one office party a year, so... we're not paying for this."}
 {"who":"michael","say":"Um..."}
 {"who":"none","say":[{"act":"Michael looks at the camera and motions for the camera to leave the office"}]}
-{"who":"michael","say":[{"act":"to camera"}," Could you...?"]}
+{"who":"michael","manner":"to camera","say":"Could you...?"}
 {"who":"jan","say":"Are you there Michael?"}
 {"who":"michael","say":"Yeah, I'm here, I just wanted to, uh, talk to you for a second about that."}
 {"who":"none","say":[{"act":"Michael closes the blinds"}]}
@@ -105,10 +105,10 @@
 {"who":"none","say":[{"act":"Pam just sits there stirring her drink, rolls her eyes and glances over at Jim"}]}
 {"who":"none","say":[{"act":"Jim, at the adjacent table, crosses his arms and glances over at Pam, both look annoyed"}]}
 {"who":"michael","say":"Whoooo! When is that girl gonna get married? That's what I have to say. Ah, Roy's accepting."}
-{"who":"roy","say":[{"act":"on video"}," Yes."]}
-{"who":"michael","say":[{"act":"on video"}," Thank you Roy. Are there any words you'd like to say, on Pam's behalf?"]}
-{"who":"roy","say":[{"act":"on video"}," Ah, w-we'll see you next year."]}
-{"who":"michael","say":[{"act":"on video"}," Yeah, oh, hope not! Oh God!"]}
+{"who":"roy","manner":"on video","say":"Yes."}
+{"who":"michael","manner":"on video","say":"Thank you Roy. Are there any words you'd like to say, on Pam's behalf?"}
+{"who":"roy","manner":"on video","say":"Ah, w-we'll see you next year."}
+{"who":"michael","manner":"on video","say":"Yeah, oh, hope not! Oh God!"}
 {"scene":17}
 {"who":"michael","say":"I'm not changing that, it's the best one."}
 {"who":"jim","say":"No, it's hilarious, you're right. I just think, um, \"world's longest engagement\", um, we're all expecting it, you know?"}
@@ -151,7 +151,7 @@
 {"who":"dwight","say":"The waitress tripped on the cord."}
 {"who":"michael","say":["Alright, alright, joke landed. So we are here, thank you all for coming to the 2005 Dundie awards. ",{"act":"takes off sweater to reveal tuxedo"}," I am your host, Michael Scott. And I just want to tell you please, please, do not drink and drive. Because you may hit a bump and spill the drink!"]}
 {"scene":25}
-{"who":"kevin","say":[{"act":"to waitress"}," Oh, just put these on the group tab."]}
+{"who":"kevin","to":"waitress","say":"Oh, just put these on the group tab."}
 {"who":"michael","say":"Nope, actually this year, ah, no group tab, we're going to be doing separate checks."}
 {"who":"stanley","say":"You said, we could bring our families."}
 {"who":"michael","say":"I did. And why didn't ya Stanley?"}
@@ -439,15 +439,15 @@
 {"scene":72,"deleted":12}
 {"who":"michael","say":["Here we go. ",{"act":"organizing his costumes"}," And that. ",{"act":"to waitress"}," Hey. How you doing?"]}
 {"scene":73,"deleted":12}
-{"who":"michael","say":[{"act":"singing"}," You down with the Dundies?"]}
+{"who":"michael","manner":"singing","say":"You down with the Dundies?"}
 {"who":"dwight","say":"Yeah, you know me."}
-{"who":"michael","say":[{"act":"singing"}," You down with the Dundies?"]}
+{"who":"michael","manner":"singing","say":"You down with the Dundies?"}
 {"who":"dwight","say":"The Dundies!"}
-{"who":"michael","say":[{"act":"singing"}," You down with the Dundies? You're all my homies"]}
+{"who":"michael","manner":"singing","say":"You down with the Dundies? You're all my homies"}
 {"who":"dwight","say":"You know me."}
-{"who":"michael","say":[{"act":"singing"}," You down with the Dundies?"]}
+{"who":"michael","manner":"singing","say":"You down with the Dundies?"}
 {"who":"dwight","say":"Yeah, you know me."}
-{"who":"michael","say":[{"act":"singing"}," Yeah, all the homies"]}
+{"who":"michael","manner":"singing","say":"Yeah, all the homies"}
 {"scene":74,"deleted":12}
 {"who":"michael","say":["I have listened to that song so many times and I still don't know what OPP stands for. Other people's... Something. I... ",{"act":"shakes head"}]}
 {"scene":75,"deleted":13}
@@ -483,7 +483,7 @@
 {"who":"dwight","say":"Jim, not now! We need to cushion her head. Lie still. Please, Pam. Do not move."}
 {"who":"jim","say":"Dwight, Dwight."}
 {"who":"dwight","say":"I'm sorry."}
-{"who":"pam","say":[{"act":"laughing"}," I am fine."]}
+{"who":"pam","manner":"laughing","say":"I am fine."}
 {"who":"dwight","say":"Jim, don't interfere."}
 {"who":"manager","say":"You have to put your clothes back on. People are trying to eat."}
 {"who":"pam","say":"Oh, my God."}

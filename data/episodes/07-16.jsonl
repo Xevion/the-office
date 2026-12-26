@@ -169,7 +169,7 @@
 {"who":"kevin","say":"It's like one of the best movies I've ever seen in my life."}
 {"who":"ryan","say":"You should enter it in festivals!"}
 {"who":"kevin","say":"Or carnivals!"}
-{"who":"michael","say":[{"act":"to Holly"}," Well that's a... pretty good reaction. ",{"act":"Holly nods"}," Pretty cool, right? Did you like it? Did you like that?"]}
+{"who":"michael","to":"holly","say":["Well that's a... pretty good reaction. ",{"act":"Holly nods"}," Pretty cool, right? Did you like it? Did you like that?"]}
 {"who":"holly","say":"Uh... which part?"}
 {"who":"michael","say":["Okay. ",{"act":"Stands up and leaves the conference room to the dismay of the office"}," No, it's not good enough. It's not good enough..."]}
 {"who":"andy","say":"Some people are really popping on screen!"}
@@ -185,7 +185,7 @@
 {"who":"holly","say":"Uhm..."}
 {"who":"michael","say":"Is it, is it because you're afraid of where this is gonna take me? See, because I need you... to keep me grounded."}
 {"who":"holly","say":"Not worried about that."}
-{"who":"michael","say":[{"act":"angrily"}," It was eleven years, okay? This has been my dream for eleven years, and if you don't think it's great than you're basically saying that you don't believe in my dream."]}
+{"who":"michael","manner":"angrily","say":"It was eleven years, okay? This has been my dream for eleven years, and if you don't think it's great than you're basically saying that you don't believe in my dream."}
 {"who":"holly","say":"Wha- It's your dream and you never even mentioned it before!"}
 {"who":"michael","say":"I talk about a lot of things, Holly! I was eventually gonna get around to my dream! Obviously! Eleven years I could've been working on the Scarn Nebulus."}
 {"who":"holly","say":"Well why do you have to make a movie at all?"}
@@ -203,7 +203,7 @@
 {"who":"samuel","say":"Michael! You have to get to that puck before halftime! Or the whole stadium will explode!"}
 {"who":"michael","say":"I know, it's a good thing my trainer and mentor is here to cheer me on!"}
 {"who":"samuel","say":"Cherokee Jack? Michael he died."}
-{"who":"michael","say":[{"act":"crying"}," This one's for you Cherokee Jack. ",{"act":"Michael skates into the rink of an already in-play match"}]}
+{"who":"michael","manner":"crying","say":["This one's for you Cherokee Jack. ",{"act":"Michael skates into the rink of an already in-play match"}]}
 {"scene":47}
 {"who":"michael","say":"We filmed this during an actual Scranton High School Hockey Game, trying to qualify for states."}
 {"scene":48}
@@ -239,7 +239,7 @@
 {"who":"michael","say":"Oh yeah, I guess I did let him be a robot."}
 {"scene":60}
 {"who":"michael","say":[{"act":"phone rings"}," I'll get it! Man I love being retired! Scarn here!"]}
-{"who":"president","say":[{"act":"on phone"}," Michael, it's the president."]}
+{"who":"president","manner":"on phone","say":"Michael, it's the president."}
 {"who":"michael","say":"Hello sir."}
 {"who":"president","say":"I need you for another mission."}
 {"who":"michael","say":["Ugh... ",{"act":"after a little thought"}," I'm in."]}

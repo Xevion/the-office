@@ -40,7 +40,7 @@
 {"who":"everyone","say":["Goodbye! Good luck! ",{"act":"empty bottle falls to the ground"}]}
 {"who":"pam","say":"False alarm."}
 {"scene":7}
-{"who":"andy","say":[{"act":"on the phone"}," What?! They took another client from us? Okay, bye. Man! Business is war! Customers, clients- it's like a war out there."]}
+{"who":"andy","manner":"on the phone","say":"What?! They took another client from us? Okay, bye. Man! Business is war! Customers, clients- it's like a war out there."}
 {"scene":8}
 {"who":"andy","say":"I am a leader. But you can only inspire people so much in a place like this. So today I'm turning the inspire-factor up to ten with a little help from my friend America's bloodiest battle."}
 {"scene":9}
@@ -114,7 +114,7 @@
 {"who":"andy","say":"Unless you're going on the very specially-created and meticulously-researched Andy Bernard tour."}
 {"scene":17}
 {"who":"andy","say":"After Chancellorsville, Lee brought his army up the Shenandoah Valley, right through here! They stopped in this field for a picnic, which they called lunch."}
-{"who":"erin","say":[{"act":"to Dwight"}," Yeah, but I'm confused..."]}
+{"who":"erin","to":"dwight","say":"Yeah, but I'm confused..."}
 {"who":"dwight","say":"Total deaths belongs to Gettysburg but when you're talking about D.P.A., that's deaths per acre..."}
 {"who":"erin","say":"Mm-hmm."}
 {"who":"dwight","say":"...nothing beats the battle of Schrute Farms."}
@@ -242,7 +242,7 @@
 {"who":"oscar","say":"You're right.  There should be a monument to this."}
 {"scene":33}
 {"who":"kevin","say":"Never trust a cookie with a woman's name.  Pecan Sandy.  Lorna Doone.  Madeline.  They'll just break your heart."}
-{"who":"robert","say":[{"act":"laughing"}," Kevin!"]}
+{"who":"robert","manner":"laughing","say":"Kevin!"}
 {"who":"ryan","say":"Robert I hate to interrupt.  But I would love to pitch you one last idea.  I call it the Big Mac idea."}
 {"who":"kevin","say":"What?!? No!"}
 {"who":"robert","say":"Big Mac idea.  That sounds encouraging."}

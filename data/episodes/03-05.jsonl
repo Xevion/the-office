@@ -104,7 +104,7 @@
 {"who":"dwight","say":"Congratulations resourceful salesman. You have passed the second challenge. Welcome to Schrute Farm."}
 {"scene":22}
 {"who":"karen","say":[{"act":"rocks in squeaky chair"}]}
-{"who":"jim","say":[{"act":"sings"}," Love me, love me, say that you love me, fool me, fool me,"]}
+{"who":"jim","manner":"sings","say":"Love me, love me, say that you love me, fool me, fool me,"}
 {"who":"karen","say":"stop."}
 {"who":"jim","say":"Go on and fool me. Love me, love me, say that you love me"}
 {"who":"karen","say":"This is not fair, this is going to be in my head all day. Please."}

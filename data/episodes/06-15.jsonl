@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"hotel-employee","say":[{"act":"on phone"}," Vancouver Court Hotel, how many I help you?"]}
+{"who":"hotel-employee","manner":"on phone","say":"Vancouver Court Hotel, how many I help you?"}
 {"who":"michael","say":"Hello Vancouver, this is Michael Scott calling from the United States of America!  I have a reservation in your fair city from February 12th to the 19th, first week of the Olympics."}
 {"who":"hotel-employee","say":"Well, we are looking forward to having you, so, let me just pull up your information here..."}
 {"who":"michael","say":"Okey doke."}
@@ -27,7 +27,7 @@
 {"who":"andy","say":"They sure do."}
 {"who":"jo","say":"You should take that as a compliment!"}
 {"who":"andy","say":"Oh, I do!"}
-{"who":"jo","say":[{"act":"to Dwight"}," Hello."]}
+{"who":"jo","to":"dwight","say":"Hello."}
 {"who":"dwight","say":"Hello."}
 {"who":"jo","say":"Do you always stay seated when a lady enters the room?"}
 {"who":"dwight","say":"I am treating you the same as a man, for whom I would also not stand. Unless it was the President. Or Judge Judy."}
@@ -61,7 +61,7 @@
 {"scene":10}
 {"who":"andy","say":[{"act":"almost running into Erin"}," Whoa-oh, traffic jam!"]}
 {"who":"erin","say":"Uh-oh, traffic jam on route three!"}
-{"who":"andy","say":[{"act":"imitating car noises"}," Beep-beep! Beeooop-beep!"]}
+{"who":"andy","manner":"imitating car noises","say":"Beep-beep! Beeooop-beep!"}
 {"who":"erin","say":"Beep! Twenty people dead in a pile-up!"}
 {"who":"andy","say":"There's blood everywhere! Um, I got you a Valentine's card."}
 {"who":"erin","say":[{"act":"opening card"}," Oh, you did? Aw, a bird and a dog!"]}
@@ -144,7 +144,7 @@
 {"who":"pam","say":[{"act":"pointing to the window in Michael's office"}," Oh, Michael marked his heights. He's grown!"]}
 {"who":"jim","say":"Mm!"}
 {"scene":23}
-{"who":"dwight","say":[{"act":"on phone"}," Bobcat, this is Dragon. Listen. He's been promoted to sole manager. We've got to step this up. Meet me behind the dumpster in ninety seconds. ",{"act":"hangs up phone"}," 89... 88..."]}
+{"who":"dwight","manner":"on phone","say":["Bobcat, this is Dragon. Listen. He's been promoted to sole manager. We've got to step this up. Meet me behind the dumpster in ninety seconds. ",{"act":"hangs up phone"}," 89... 88..."]}
 {"scene":24}
 {"who":"dwight","say":"You're twenty minutes late!"}
 {"who":"ryan","say":[{"act":"walking up"}," Um, I was at another dumpster!"]}
@@ -176,7 +176,7 @@
 {"who":"michael","say":"No excuses Erin, come on! Make it happen."}
 {"who":"erin","say":"You know, I actually think I should get back to work. Jim asked me to do some stuff, and he's manager."}
 {"who":"michael","say":["Oh, yeah. Fine, fine. Leave it here. I have to make some sales anyway. Who should I call with my magic sales fingers? ",{"act":"Michael's phone rings"}," Michael Scott, head of sales."]}
-{"who":"jim","say":[{"act":"on phone"}," You gotta do something, man. You can't just sit there."]}
+{"who":"jim","manner":"on phone","say":"You gotta do something, man. You can't just sit there."}
 {"scene":28}
 {"who":"dwight","say":"The new IT guy. Nick."}
 {"who":"ryan","say":"Nick."}
@@ -200,7 +200,7 @@
 {"who":"jim","say":"Yeah. Thank you."}
 {"who":"erin","say":"Well."}
 {"scene":31}
-{"who":"michael","say":[{"act":"on phone"}," It will be a pleasure doing business with you. Thanks, bye. ",{"act":"hangs up phone, blows train whistle"}," I just got a new account for the gentleman's club in Carbondale. It is called \"Curves.\" I went by there the other day, saw some of the women walking in. Not really my cup of tea. Actually, Kevin, you might like it!"]}
+{"who":"michael","manner":"on phone","say":["It will be a pleasure doing business with you. Thanks, bye. ",{"act":"hangs up phone, blows train whistle"}," I just got a new account for the gentleman's club in Carbondale. It is called \"Curves.\" I went by there the other day, saw some of the women walking in. Not really my cup of tea. Actually, Kevin, you might like it!"]}
 {"who":"kevin","say":"Nice!"}
 {"who":"dwight","say":"You know, we really don't announce out loud our sales that much."}
 {"who":"michael","say":"Why not? It's part of the sales experience."}

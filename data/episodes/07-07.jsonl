@@ -3,7 +3,7 @@
 {"who":"kelly","say":"I heard your momma had more bacteria per square inch than a toilet seat."}
 {"who":"michael","say":"That's true, that's true. I dated her momma, and you know what-"}
 {"who":"jim","say":"Stop."}
-{"who":"michael","say":[{"act":"under his breath"}," Um... kay. Uh, alright."]}
+{"who":"michael","manner":"under his breath","say":"Um... kay. Uh, alright."}
 {"who":"pam","say":"One of the simplest ways to cut down on the spread of germs is to use something called the vampire cough."}
 {"who":"erin","say":"Di-Did you say vampire?"}
 {"who":"pam","say":["Oh, no, it's just that if a vampire had to cough, he would do it like this. ",{"act":"coughs into elbow"}]}
@@ -54,7 +54,7 @@
 {"who":"pam","say":"Okay, Michael. Um, you know I love when you do that voice, but today, I'm so sorry. I need you to tell me that you know you're not Cece's godfather."}
 {"who":"michael","say":"Yeah."}
 {"who":"pam","say":"I'm sorry, Michael. I need you to say it. I'm so sorry."}
-{"who":"michael","say":[{"act":"normal voice"}," I'm not the godfather."]}
+{"who":"michael","manner":"normal voice","say":"I'm not the godfather."}
 {"who":"pam","say":"Okay, thank you."}
 {"who":"michael","say":[{"act":"clears his throat"}," So who is the godfather?"]}
 {"who":"pam","say":"Our friend, Seth, and his wife there."}
@@ -65,7 +65,7 @@
 {"scene":12}
 {"who":"michael","say":"I don't even know how to say this, but Cece is turning out to be a little b-i-t-c-h. And that's not true, but her parents are kind of boxing me out."}
 {"scene":13}
-{"who":"church-congregation","say":[{"act":"singing"}," We ask you, Lord, come to our aid."]}
+{"who":"church-congregation","manner":"singing","say":"We ask you, Lord, come to our aid."}
 {"who":"pastor","say":"Good morning."}
 {"who":"all","say":"Good morning."}
 {"who":"michael","say":"Good morning."}
@@ -109,9 +109,9 @@
 {"who":"ryan","say":"For all their generosity of spirit, they password-protect their wireless?"}
 {"who":"kelly","say":"Try \"Jesus.\""}
 {"who":"dwight","say":"Opus dei."}
-{"who":"male-church-member","say":[{"act":"to Michael"}," Hi. Good morning."]}
+{"who":"male-church-member","to":"michael","say":"Hi. Good morning."}
 {"who":"michael","say":"Good morning."}
-{"who":"female-church-member","say":[{"act":"to Michael"}," Good morning."]}
+{"who":"female-church-member","to":"michael","say":"Good morning."}
 {"who":"michael","say":"Good morning."}
 {"who":"ryan","say":"Hello."}
 {"who":"dwight","say":"Shh, shh, shh."}
@@ -132,7 +132,7 @@
 {"who":"angela","say":"You don't know them all?"}
 {"who":"pam","say":"Nope, and we're gonna need a loaves and fishes kind of miracle to feed 'em all."}
 {"who":"angela","say":["Jesus is not your caterer. ",{"act":"baby voice to Cece"}," But he should be your caterer 'cause you're a little angel. Why didn't your parents get you a caterer? ",{"act":"normal voice"}," They don't think."]}
-{"who":"pam","say":[{"act":"to Cece"}," Hm. Don't listen to her. She's just jealous 'cause she doesn't get to come home to someone as cute as you."]}
+{"who":"pam","to":"cece","say":"Hm. Don't listen to her. She's just jealous 'cause she doesn't get to come home to someone as cute as you."}
 {"who":"jim","say":"Huh, you think she is jealous about having a baby?"}
 {"who":"pam","say":"I don't know. I'm just hungry."}
 {"who":"jim","say":["Okay, well, you know what? Everybody's hungry. ",{"act":"Pam looks at Jim"}," Sorry. I think I'm just hungry."]}
@@ -149,10 +149,10 @@
 {"who":"kevin","say":"With what? How? Sometimes, Michael. Sometimes."}
 {"scene":28}
 {"who":"girl","say":["Excuse me, everyone, on behalf of the youth ministry that's leaving for Mexico, I just wanted to thank our hosts and tell you about those good-looking guys and gals over there. ",{"act":"group of young adults cheer and applaud"}]}
-{"who":"ryan","say":[{"act":"whispering"}," Teach for America girls are way hotter, but they're nuts."]}
+{"who":"ryan","manner":"whispering","say":"Teach for America girls are way hotter, but they're nuts."}
 {"scene":29}
 {"who":"girl","say":"This is Jessica Ortega. I met her when both she and I were both seven years old when my parents took me to Quimixto on a service trip."}
-{"who":"phyllis","say":[{"act":"chuckling"}," Who takes a kid to Mexico?"]}
+{"who":"phyllis","manner":"chuckling","say":"Who takes a kid to Mexico?"}
 {"who":"stanley","say":"I would run to Mexico if that's where the sandwiches are."}
 {"who":"michael","say":"Shh."}
 {"scene":30}
@@ -279,14 +279,14 @@
 {"who":"kevin","say":[{"act":"reaching into her purse"}," Give me the baby!"]}
 {"who":"angela","say":"What? Kevin!"}
 {"who":"helene","say":[{"act":"holding the baby, walks up to Jim"}," Hi, honey. I was just changing the baby."]}
-{"who":"jim","say":[{"act":"baby voice"}," Hi."]}
+{"who":"jim","manner":"baby voice","say":"Hi."}
 {"who":"pam","say":[{"act":"walks up"}," Honey."]}
 {"who":"jim","say":[{"act":"to Cece"}," Hi. ",{"act":"to everyone"}," All right. Travel safe, Angela."]}
 {"who":"angela","say":"Did you think I stole your baby?"}
 {"who":"jim","say":"What's that? Oh, yeah, back then I did. Just now. So, don't, because I've got my eye on you."}
 {"who":"kevin","say":[{"act":"gasping as he looks into Angela's purse"}," Look at these scones, Jim. Thousands of them. What kind of a person steals scones from a baby?"]}
 {"who":"angela","say":"Someone put them in my bag."}
-{"who":"doug","say":[{"act":"to Pam"}," So that was lunch, eh? McPherson troop, let's haul out. Rendezvous at Friendly's."]}
+{"who":"doug","to":"pam","say":"So that was lunch, eh? McPherson troop, let's haul out. Rendezvous at Friendly's."}
 {"who":"pam","say":"Did you lose Cece?"}
 {"who":"jim","say":"Yeah. Yeah, a little bit. I did."}
 {"scene":46}

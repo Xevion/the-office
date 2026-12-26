@@ -120,7 +120,7 @@
 {"scene":23}
 {"who":"jim","say":"I can't believe I'm saying this, but Michael is actually killing it with Holly. And I think I know why. It's because Holly is kind of a major dork."}
 {"scene":24}
-{"who":"michael","say":[{"act":"rapping"}," I'm MC Mike Scott, and I am hot. She's DJ Jazzy Flax, and she is the best. All those sucker branches can suck our fat!"]}
+{"who":"michael","manner":"rapping","say":"I'm MC Mike Scott, and I am hot. She's DJ Jazzy Flax, and she is the best. All those sucker branches can suck our fat!"}
 {"who":"holly","say":"Wikka wikka wikka what?"}
 {"scene":25}
 {"who":"ronnie","say":"Dunder Mifflin, this is Ronnie."}
@@ -403,7 +403,7 @@
 {"who":"dwight","say":["And you burned over a thousand calories walking home.  And this branch just got a little bit closer to winning the contest.  Phyllis Vance, ladies and gentlemen! ",{"act":"claps"}]}
 {"who":"phyllis","say":"You left me in a bad part of town!"}
 {"who":"dwight","say":["Yeah, I took your purse.  What are you worried about?  ",{"act":"Phyllis storms to her desk, picks up phone and dials"},"  You look great.  I can definitely see the difference."]}
-{"who":"phyllis","say":[{"act":"into phone"}," Phyllis Vance for David Wallace."]}
+{"who":"phyllis","manner":"into phone","say":"Phyllis Vance for David Wallace."}
 {"scene":80}
 {"who":"holly","say":"\"...or that Dunder Mifflin does not discriminate.  Nor does it condone unhealthy dieting habits or extreme weight loss strategies.  As was clearly stated in the official starting--\""}
 {"who":"michael","say":[{"act":"in a fat suit, speaking in his Michael Clump voice"}," Ohhhh!  Bang!  Boom!  Say Clump! Why hello everybody!"]}
@@ -432,7 +432,7 @@
 {"who":"ryan","say":[{"act":"at a loss for words"}]}
 {"scene":83}
 {"who":"professor","say":["So, in the year 2000, fungus and even black mold was discovered growing in the cave.  Some blame it on the new air conditioning system they installed.  Some, on the high powered lights. ",{"act":"Pam's friend shows Pam a drawing mocking the professor, they laugh"}," Others feel that fungus is do to an over--"]}
-{"who":"pam","say":[{"act":"to friend"}," Nice."]}
+{"who":"pam","to":"friend","say":"Nice."}
 {"who":"professor","say":"Quiet please."}
 {"who":"pam","say":"Sorry."}
 {"who":"friend","say":"Sorry."}
@@ -595,7 +595,7 @@
 {"scene":100}
 {"who":"toby","say":[{"act":"in a hospital bed, watching Entourage in Spanish"}," Oh, I went zip lining my third day in Costa Rica.  I guess the harness wasn't strapped in exactly right.  I broke my neck.  And, I've been in the hospital five weeks now.  I still haven't seen the beach.  It's nice to have visitors."]}
 {"scene":101}
-{"who":"kelly","say":[{"act":"to Holly"}," I'm doing the blood type diet."]}
+{"who":"kelly","to":"holly","say":"I'm doing the blood type diet."}
 {"who":"meredith","say":["Who gives a f",{"act":"bleep"},"?"]}
 {"who":"kelly","say":["What'd you say h",{"act":"bleep"},"?"]}
 {"who":"holly","say":"Okay, great.  I got it."}

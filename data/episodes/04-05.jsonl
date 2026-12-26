@@ -9,7 +9,7 @@
 {"who":"jim","say":"Nobody tell him!"}
 {"who":"andy","say":"What? No, why?"}
 {"who":"jim","say":"You got it, you're so close!"}
-{"who":"andy","say":[{"act":"singing"}," Break me off a piece of that... huh huh huh... br- applesauce."]}
+{"who":"andy","manner":"singing","say":"Break me off a piece of that... huh huh huh... br- applesauce."}
 {"who":"jim","say":"Break me off a piece of that applesauce, I don't think..."}
 {"who":"andy","say":"Break me off a piece of that Chrysler car."}
 {"who":"jim","say":"Nope."}
@@ -96,7 +96,7 @@
 {"who":"ad-guy","say":"Okay I'm not going to argue with this guy. Let's go. Good luck dude."}
 {"who":"michael","say":"Hey thanks. Thank you."}
 {"scene":14}
-{"who":"david-wallace","say":[{"act":"on phone"}," Michael, David Wallace.  What is this about dismissing the ad people?"]}
+{"who":"david-wallace","manner":"on phone","say":"Michael, David Wallace.  What is this about dismissing the ad people?"}
 {"who":"michael","say":"Yeah, I'm glad you called. Ryan is being a little bitch again."}
 {"who":"ryan","say":"I'm on Michael."}
 {"who":"michael","say":"What's up my brotha? Listen, David, I would like to do this ad in house. I want to use only the creativity that we have right here in the office. And I will send it to you tomorrow morning, take a look at it, and if you do not think that it's ready to air, send the ad agency back down here, and we'll do it on my dime."}
@@ -132,7 +132,7 @@
 {"who":"michael","say":"Line it up Phyllis."}
 {"who":"creed","say":"Get her Phyll."}
 {"scene":23}
-{"who":"darryl","say":[{"act":"singing"}," Out of paper, out of stock, there's friendly faces around the block, break loose from the chains that are causing your pain."]}
+{"who":"darryl","manner":"singing","say":"Out of paper, out of stock, there's friendly faces around the block, break loose from the chains that are causing your pain."}
 {"who":["andy","creed","kevin","kelly","darryl"],"as":"{andy}, {creed}, {kevin}, {kelly}, {darryl}","say":"Call Michael or Stanley, Jim, Dwight or Creed. Call Andy and Kelly for your business paper needs."}
 {"who":"darryl","say":"Dunder Mifflin."}
 {"who":["andy","creed","kevin","kelly"],"as":"{andy}, {creed}, {kevin}, {kelly}","say":"The people person's paper people."}
@@ -177,15 +177,15 @@
 {"who":"darryl","say":"You just said you hated it."}
 {"who":"michael","say":"No. I said I hate the, the style."}
 {"scene":27}
-{"who":"andy","say":[{"act":"singing"}," Break me off a piece of that lumber tar. Snickers bar."]}
+{"who":"andy","manner":"singing","say":"Break me off a piece of that lumber tar. Snickers bar."}
 {"who":"michael","say":"Okay, wow. Wow, this looks uh, terrible."}
 {"who":"andy","say":"Break me off a piece of that Grey Poupon."}
 {"who":"michael","say":"Andy, Andy, this is a pivotal scene in the ad. And if we don't get this, if we don't nail it, we're going to lose the whole triumph of the moment. The triumph of the will. Now, God, what? What Phyllis?"}
-{"who":"phyllis","say":[{"act":"crying"}," Well, I got in line to buy Sue Grafton's book and when it came to my turn I asked if she wanted to be in the ad and she said no thank you, but I wasn't supposed to take no for an answer."]}
+{"who":"phyllis","manner":"crying","say":"Well, I got in line to buy Sue Grafton's book and when it came to my turn I asked if she wanted to be in the ad and she said no thank you, but I wasn't supposed to take no for an answer."}
 {"who":"michael","say":"That'a girl."}
 {"who":"phyllis","say":"So I kept on asking and they finally threw me out of the store in front of all my friends."}
 {"who":"michael","say":"Did you, or did you not get Sue Grafton?"}
-{"who":"phyllis","say":[{"act":"sobbing"}," No."]}
+{"who":"phyllis","manner":"sobbing","say":"No."}
 {"who":"michael","say":["Ugh, can somebody give her a tissue please? ",{"act":"Kevin hands her piece of tape"}]}
 {"scene":28}
 {"who":"jim","say":"I hope you're not killing yourself on this, because I'm sure it's good enough for Michael's ad that will probably be seen by no one."}
@@ -212,12 +212,12 @@
 {"who":"andy","say":"Yeah. D for Andy."}
 {"who":"dwight","say":"Oh D."}
 {"who":"andy","say":"Oh D."}
-{"who":"dwight","say":[{"act":"whispers"}," Oh D."]}
+{"who":"dwight","manner":"whispers","say":"Oh D."}
 {"who":"andy","say":"Oh D!"}
 {"who":"both","say":["Ohhhhhh D! ",{"act":"laughing"}," Ohhhh D!"]}
 {"scene":33}
 {"who":"michael","say":["I'm about to send the ad to corporate... and it is sent. They'll probably watch it right away. I know I would. Okay. ",{"act":"dials phone"}]}
-{"who":"pam","say":[{"act":"on phone"}," Yes?"]}
+{"who":"pam","manner":"on phone","say":"Yes?"}
 {"who":"michael","say":"Pam, please clear my phone lines."}
 {"who":"pam","say":["Certainly. ",{"act":"makes beeping noises"}," Okay, clear."]}
 {"who":"michael","say":["They could call at any second now. ",{"act":"sighs"}," Oh God...I better call."]}
@@ -246,7 +246,7 @@
 {"who":"kevin","say":"Michael, that was fun."}
 {"who":"michael","say":"That was fun. Next round of drinks is on me, people!"}
 {"scene":41}
-{"who":"andy","say":[{"act":"singing"}," Claude Van Damme, Hair for Men, poison gas, NutraSweet. ",{"act":"speaking"}," It's gotta rhyme with \"piece.\" Fancy Feast! ",{"act":"sings"}," Break me off a piece of that Fancy Feast! It's the cat food. Nailed it."]}
+{"who":"andy","manner":"singing","say":["Claude Van Damme, Hair for Men, poison gas, NutraSweet. ",{"act":"speaking"}," It's gotta rhyme with \"piece.\" Fancy Feast! ",{"act":"sings"}," Break me off a piece of that Fancy Feast! It's the cat food. Nailed it."]}
 {"scene":42}
 {"who":"michael","say":"All right! So, anybody else? No bad ideas. Everybody, let's keep 'em coming... oh, God.  Okay, Toby?"}
 {"who":"toby","say":"Well, you know how everyone fast forwards through ads these days? Well, what about an ad in slow motion. You know, if they fast forward through it, it'll just seem normal and it will catch your eye. Plus, uh, the slogan could be:"}

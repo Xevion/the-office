@@ -153,7 +153,7 @@
 {"scene":12}
 {"who":"michael","say":[{"act":"at puppies"}," Hey you guys. Listen to me. Don't get hung up on just one girl because there are a whole lot of other girls out there. Look over there. See? They look cute. ",{"act":"at parrots"}," Hello! You guys are so beautiful. You're so colorful. I wish I could understand you. That's a metaphor I guess. ",{"act":"at snake"}," You are disgusting. You'll never find love. Yekkk. ",{"act":"holding puppy"}," Do you think she needs more time or is it never going to happen? ",{"act":"licks his nose"}," I'm being serious. Seriously."]}
 {"scene":13}
-{"who":"pam","say":[{"act":"on phone"}," Dunder Mifflin, this is Pam."]}
+{"who":"pam","manner":"on phone","say":"Dunder Mifflin, this is Pam."}
 {"who":"dwight","say":"Has Michael checked in?"}
 {"who":"pam","say":"Oh, hey Dwight."}
 {"who":"dwight","say":"I asked you a question."}
@@ -250,8 +250,8 @@
 {"who":"gabe","say":"Oh, come on. My rules could not possibly have been that oppressive."}
 {"who":"darryl","say":["You crushed our spirits, Gabe. Congrats. You're a big man, huh? Take a lot to destroy the creativity of a whole group of people. ",{"act":"notification tone"}," ",{"act":"laughter"}]}
 {"who":"gabe","say":"Hey..."}
-{"who":"stanley","say":[{"act":"whispers"}," Click the \"x\""]}
-{"who":"phyllis","say":[{"act":"whispers"}," I'm clicking!"]}
+{"who":"stanley","manner":"whispers","say":"Click the \"x\""}
+{"who":"phyllis","manner":"whispers","say":"I'm clicking!"}
 {"who":"stanley","say":"In the box."}
 {"who":"phyllis","say":"I am clicking."}
 {"who":"stanley","say":"Woman, you've had a computer for years!"}

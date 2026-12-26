@@ -24,7 +24,7 @@
 {"who":"pam","say":[{"act":"after Michael returns with coffee"}," With cream and sugar?"]}
 {"who":"michael","say":[{"act":"sighs"}," All right."]}
 {"scene":4}
-{"who":"jan","say":[{"act":"on speakerphone"}," So, I wanted to let you know that we lost Ed Truck."]}
+{"who":"jan","manner":"on speakerphone","say":"So, I wanted to let you know that we lost Ed Truck."}
 {"who":"michael","say":"Oookay.  Let me see if I have his cell.  Is this the only reason you are calling, Jan?  Or does somebody miss me?"}
 {"who":"jan","say":"Michael, Ed died over the weekend."}
 {"who":"michael","say":"Oh, wow."}
@@ -90,7 +90,7 @@
 {"who":"dwight","say":"When I die, I wanna be frozen. And if they have to freeze me in pieces, so be it.  I will wake up stronger than ever because I will have used that time to figure out exactly why I died and what moves I could have used to defend myself better now that I know what hold he had me in."}
 {"scene":14}
 {"who":"michael","say":"I don't understand. We have a day honoring Martin Luther King, but he didn't even work here."}
-{"who":"jan","say":[{"act":"on speakerphone"}," I understand how you feel, Michael.  I really do.  So, would it be helpful to give everyone the day off?"]}
+{"who":"jan","manner":"on speakerphone","say":"I understand how you feel, Michael.  I really do.  So, would it be helpful to give everyone the day off?"}
 {"who":"michael","say":"You really don't get it, do you?  You don't understand these people.  That is the last thing that they would want is a day off."}
 {"who":"jan","say":"Well, what would you suggest?"}
 {"who":"michael","say":[{"act":"thoughtfully"}," A statue."]}
@@ -156,8 +156,8 @@
 {"who":"pam","say":"I think so.  I don't know, I was mainly focused on the cup holders."}
 {"who":"roy","say":[{"act":"laughs"},"  Well, you're not still driving so fast, are you?   Yeah."]}
 {"scene":20}
-{"who":"jim","say":[{"act":"on phone"},"  Hi, yeah.  This is Mike from the West Side Market.  Well, we get a shipment of Herr's salt and vinegar chips, and we ordered that about three weeks ago and haven't ... . yeah.  You have 'em in the warehouse.  Great.  What is my store number... six.  Wait, no.  I'll call you back. ",{"act":"quickly hangs up"}," Shut up ",{"act":"to Karen"},"."]}
-{"who":"karen","say":[{"act":"laughing"}," Six?"]}
+{"who":"jim","manner":"on phone","say":["Hi, yeah.  This is Mike from the West Side Market.  Well, we get a shipment of Herr's salt and vinegar chips, and we ordered that about three weeks ago and haven't ... . yeah.  You have 'em in the warehouse.  Great.  What is my store number... six.  Wait, no.  I'll call you back. ",{"act":"quickly hangs up"}," Shut up ",{"act":"to Karen"},"."]}
+{"who":"karen","manner":"laughing","say":"Six?"}
 {"scene":21}
 {"who":"michael","say":[{"act":"as Pam returns to conference room"}," Okay, we can start.  Um..."]}
 {"who":"pam","say":"You waited for me?"}
@@ -213,7 +213,7 @@
 {"scene":24}
 {"who":"karen","say":"I'm calling a supermarket in Montreal."}
 {"who":"jim","say":"Nice!"}
-{"who":"karen","say":[{"act":"on phone"}," Bonjour.  Je cherche des tchips de la marque Herr's.  Non?  Ah... merci quand meme.  Au revoir."]}
+{"who":"karen","manner":"on phone","say":"Bonjour.  Je cherche des tchips de la marque Herr's.  Non?  Ah... merci quand meme.  Au revoir."}
 {"who":"jim","say":"Sounded good."}
 {"who":"karen","say":"Thanks."}
 {"scene":25}
@@ -263,9 +263,9 @@
 {"who":"dwight","say":"He's not a songbird."}
 {"who":"michael","say":"Shhh."}
 {"who":"pam","say":"An impression, then.  Lastly, we can't help but notice that he was by himself when he died, but of course, we all know that doesn't mean he was alone.  Because I'm sure that there were lots of other birds out there who cared for him very much.  He will not be forgotten."}
-{"who":"angela","say":[{"act":"quickly"}," Amen."]}
+{"who":"angela","manner":"quickly","say":"Amen."}
 {"who":"dwight","say":[{"act":"begins playing recorder"}]}
-{"who":"pam","say":[{"act":"singing"}," Just smile for me and let the day begin.  You are the sunshine that lights my heart within... on the wings of love ..."]}
+{"who":"pam","manner":"singing","say":"Just smile for me and let the day begin.  You are the sunshine that lights my heart within... on the wings of love ..."}
 {"scene":35}
 {"who":"michael","say":"Society teaches us that  having feelings and crying is bad and wrong. Well, that's baloney, because grief isn't wrong. There is such a thing as good grief. Just ask Charlie Brown."}
 {"scene":36}
@@ -277,7 +277,7 @@
 {"who":"jim","say":[{"act":"chuckles"}," He's so cute."]}
 {"who":"hannah","say":"And here's his first bath. Warning:"}
 {"scene":38,"deleted":2}
-{"who":"jan","say":[{"act":"on the phone"}," Ed Truck died over the weekend."]}
+{"who":"jan","manner":"on the phone","say":"Ed Truck died over the weekend."}
 {"who":"michael","say":"Oh, wow. He..."}
 {"who":"jan","say":"Yeah. And I know... I know he was your boss, so I thought you should know."}
 {"who":"michael","say":"Does his family know?"}

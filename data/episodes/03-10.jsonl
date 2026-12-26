@@ -13,7 +13,7 @@
 {"who":"jim","say":"Dead goose."}
 {"who":"dwight","say":"And circle gets the square."}
 {"who":"jim","say":"All right."}
-{"who":"dwight","say":[{"act":"to Pam"}," So can you watch this? I'm gonna get my carving knife out of the trunk."]}
+{"who":"dwight","to":"pam","say":"So can you watch this? I'm gonna get my carving knife out of the trunk."}
 {"who":"toby","say":"Oh, Dwight, we talked about this."}
 {"who":"dwight","say":"No, Toby, this is different. He's already dead."}
 {"scene":2}
@@ -66,7 +66,7 @@
 {"who":"michael","say":["There she is. A Christmas Carol. Hello ",{"act":"kisses Carol"}," You're about five hours early to the party. You're such a blonde. ",{"act":"laughs"}]}
 {"who":"carrol","say":"Michael."}
 {"who":"michael","say":"Hey, everybody. I don't know who you haven't met yet, but I think this is one of them. This is my girlfriend - Carol. This is just the front of her. Show 'em, show 'em the other side."}
-{"who":"carrol","say":[{"act":"whispers"}," What?"]}
+{"who":"carrol","manner":"whispers","say":"What?"}
 {"who":"michael","say":["Turn around, turn around. Come on. ",{"act":"making a body turning gesture"}]}
 {"who":"carrol","say":"Get outta here."}
 {"who":"michael","say":"No, you get outta here."}
@@ -179,7 +179,7 @@
 {"who":"dwight","say":"Why don't you just buy the whole song?"}
 {"who":"michael","say":"I don't have to buy it. I just want to taste it. I just... I just want a little taste of it."}
 {"who":"dwight","say":["Oh, look at this, she saved you two thousand dollars 'cause they failed to report a mold problem. ",{"act":"Continues to sift through papers"}," But wouldn't that affect the final... How did she? Oh, oh, I see what she did. That is good. Wow. Carol is one smart cookie."]}
-{"who":"michael","say":[{"act":"singing"}," Goodbye my lover. Goodbye my friend. ",{"act":"hits repeat again"}]}
+{"who":"michael","manner":"singing","say":["Goodbye my lover. Goodbye my friend. ",{"act":"hits repeat again"}]}
 {"scene":18}
 {"who":"michael","say":"This is an old adage, but they say when you find true love, you know within the first 24 hours. With Carol, I knew within the first 24 minutes of the second day I met her."}
 {"scene":19}
@@ -267,7 +267,7 @@
 {"who":"michael","say":"She would get this little foam mustache..."}
 {"who":"dwight","say":[{"act":"still off screen"}," Carol had a mustache?"]}
 {"who":"michael","say":"And I used to say \"Hey, got latte?\" And she'd say, that's not funny."}
-{"who":"dwight","say":[{"act":"off screen"}," What are you guys talking about?"]}
+{"who":"dwight","manner":"off screen","say":"What are you guys talking about?"}
 {"who":"michael","say":"She totally got me. She understood that we didn't have to laugh to enjoy --"}
 {"who":"dwight","say":"Michael! Repeat what you said louder!"}
 {"scene":28}
@@ -360,7 +360,7 @@
 {"who":"andy","say":"Cindy, Cindy."}
 {"who":"michael","say":"I don't think... I love it!"}
 {"who":"andy","say":["I want you to close your eyes and imagine your dream house. ",{"act":"Cindy laughs"}," C'mon, do it for Michael. He's had a really long day."]}
-{"who":"michael","say":[{"act":"laughing"}," I don't know what he's doing."]}
+{"who":"michael","manner":"laughing","say":"I don't know what he's doing."}
 {"who":"andy","say":"This is great."}
 {"who":"dwight","say":"Jim! Jim! What... What's happening?"}
 {"who":"jim","say":["Oh, ",{"act":"points to Cindy"}," she's asleep."]}
@@ -420,8 +420,8 @@
 {"who":"andy","say":"My new girlfriend."}
 {"who":"angela","say":"Where's Dwight?"}
 {"who":"cindy","say":"Is he the hot one or the giant baby?"}
-{"who":"michael","say":[{"act":"whispers"}," The giant baby. Wow, I am so sorry, I had no idea this party would be so lame."]}
-{"who":"phyllis","say":[{"act":"under her breath"}," There's another party in the break room."]}
+{"who":"michael","manner":"whispers","say":"The giant baby. Wow, I am so sorry, I had no idea this party would be so lame."}
+{"who":"phyllis","manner":"under her breath","say":"There's another party in the break room."}
 {"who":"michael","say":"Oh, party in the break room! Let's go, let's go! Thank God! Let's go to the break room."}
 {"who":"angela","say":["Hey, excuse me! Waitress lady! Hey, where do you think you're going with that? ",{"act":"refers to toy she just took from table"}]}
 {"who":"cindy","say":"I thought I could have it."}
@@ -430,7 +430,7 @@
 {"who":"dwight","say":["Hey! It's Angela! ",{"act":"Angela slams door shut, but not before Kevin sneaks out"}," Hey!"]}
 {"who":"michael","say":"We're going to ..."}
 {"scene":51}
-{"who":"kevin","say":[{"act":"singing"}," I want you to know. That I'm happy for you. I wish nothing but..."]}
+{"who":"kevin","manner":"singing","say":"I want you to know. That I'm happy for you. I wish nothing but..."}
 {"scene":52}
 {"who":"michael","say":["I just think there are two, two specific kinds of people in the world. People who own houses and people who own condos. ",{"act":"turns to reach for pretzel while Second Cindy turns other direction"}," And... my question to you ",{"act":"points and pulls away other waitress"}," is do you agree?"]}
 {"who":"waitress","say":"Do I agree about what?"}
@@ -438,7 +438,7 @@
 {"who":"waitress","say":"What're you talking about?"}
 {"who":"michael","say":"What're you talking about?"}
 {"scene":53}
-{"who":"kevin","say":[{"act":"singing"}," And I'm here to remind you of the mess you left when you went away. It's not fair, to deny me of the cross I bear that you give to me. You, you, you, you, you, you, you oughta know ta know."]}
+{"who":"kevin","manner":"singing","say":"And I'm here to remind you of the mess you left when you went away. It's not fair, to deny me of the cross I bear that you give to me. You, you, you, you, you, you, you oughta know ta know."}
 {"who":"jim","say":["All right ",{"act":"high fives Kevin"}]}
 {"scene":54}
 {"who":"angela","say":"Did you have fun at Benihana's?"}
@@ -465,13 +465,13 @@
 {"who":"pam","say":"We'll go tell everyone."}
 {"who":"karen","say":"OK."}
 {"scene":57}
-{"who":["andy","michael"],"as":"{andy} and {michael}","say":[{"act":"singing"}," And if you want love, we'll make it. Swim in a big sea of blankets. Take all your big plans and break 'em. This is bound to take awhile. Your body is a wonderland. ",{"act":"Michael notices Cindy ride up to him on the bike and looks confused"}," Your body is a wonderland."]}
+{"who":["andy","michael"],"as":"{andy} and {michael}","manner":"singing","say":["And if you want love, we'll make it. Swim in a big sea of blankets. Take all your big plans and break 'em. This is bound to take awhile. Your body is a wonderland. ",{"act":"Michael notices Cindy ride up to him on the bike and looks confused"}," Your body is a wonderland."]}
 {"who":"andy","say":"Your hands."}
 {"who":"both","say":"Your body is a wonderland."}
 {"who":"andy","say":"I'll use my hands on it."}
 {"who":"both","say":"Something 'bout the way your hair falls in your face..."}
 {"scene":58}
-{"who":"kelly","say":[{"act":"singing"}," Whatever we deny or embrace. For worse or for better. We belong, we belong, we belong together... Ryan..."]}
+{"who":"kelly","manner":"singing","say":"Whatever we deny or embrace. For worse or for better. We belong, we belong, we belong together... Ryan..."}
 {"who":"michael","say":"When you know, you just know."}
 {"who":"kevin","say":"Right."}
 {"who":"michael","say":"Check her out. My little gal over there. Babe-alectable."}
@@ -489,9 +489,9 @@
 {"who":"cindy","say":"Oh."}
 {"who":"michael","say":"Oh, good. That felt good. Let's go. Party."}
 {"scene":61}
-{"who":"creed","say":[{"act":"singing"}," Spinnin' n reelin with love. Give it the time, I might come back down. But it feels so good. My feet don't touch the ground. Wha..wha..wild. Wha..wha..wild. Well everybody knows, I'm crazy about 'ya..."]}
+{"who":"creed","manner":"singing","say":"Spinnin' n reelin with love. Give it the time, I might come back down. But it feels so good. My feet don't touch the ground. Wha..wha..wild. Wha..wha..wild. Well everybody knows, I'm crazy about 'ya..."}
 {"scene":62}
-{"who":"dwight","say":[{"act":"into walkie-talkie"}," Monkey, this is Possum. Do you copy?"]}
+{"who":"dwight","manner":"into walkie-talkie","say":"Monkey, this is Possum. Do you copy?"}
 {"who":"angela","say":[{"act":"into another walkie-talkie"}," Copy, Possum. What's your twenty?"]}
 {"scene":63}
 {"who":"karen","say":["No way. ",{"act":"both hold up Bridget Jones' Diary movie DVD"}]}
@@ -512,7 +512,7 @@
 {"who":"michael","say":"You want help? OK... Merry Christmas."}
 {"who":"cindy","say":"Merry Christmas."}
 {"scene":65}
-{"who":"dwight","say":[{"act":"singing"}," Lady, from the moment I saw you standing all alone. You gave all the love that I needed..."]}
+{"who":"dwight","manner":"singing","say":"Lady, from the moment I saw you standing all alone. You gave all the love that I needed..."}
 {"scene":66}
 {"who":"michael","say":"That waitress was the one."}
 {"who":"jim","say":"No. She wasn't."}
@@ -533,16 +533,16 @@
 {"scene":68}
 {"who":"angela","say":[{"act":"singing, with Dwight holding up microphone"}," Little baby, parum pum pum pum. I am a poor boy too, parum pum pum pum. I have no gift to bring, parum pum pum pum. That's fit to give our King, parum pum pum pum.."]}
 {"scene":69}
-{"who":"michael","say":[{"act":"on phone"}," Yes, I just wanted to see if, uh you would like to come to Jamaica with me. There's this resort called Sandals. Really? OK. All right. I promise you won't be disappointed. Umm, It's all-inclusive..."]}
+{"who":"michael","manner":"on phone","say":"Yes, I just wanted to see if, uh you would like to come to Jamaica with me. There's this resort called Sandals. Really? OK. All right. I promise you won't be disappointed. Umm, It's all-inclusive..."}
 {"scene":70}
-{"who":"angela","say":[{"act":"singing"}," ... Shall I play for you, parum pum pum pum ",{"act":"Oscar and Gil walk through door"}]}
+{"who":"angela","manner":"singing","say":["... Shall I play for you, parum pum pum pum ",{"act":"Oscar and Gil walk through door"}]}
 {"who":"oscar","say":["Too soon. ",{"act":"both turn back around and walk out"}]}
-{"who":"angela","say":[{"act":"singing"}," I played my drum for Him, parum pum pum pum. I played my best for Him, parum pum pum pum, Rum pum pum pum, rum pum pum pum."]}
+{"who":"angela","manner":"singing","say":"I played my drum for Him, parum pum pum pum. I played my best for Him, parum pum pum pum, Rum pum pum pum, rum pum pum pum."}
 {"who":"dwight","say":[{"act":"singing along"}," pum pum pum pum pum pum pum"]}
 {"scene":71}
 {"who":"dwight","say":"Bye Pam."}
 {"who":"pam","say":"Night."}
-{"who":"jim","say":[{"act":"to Pam"}," Oh, you know what? Sorry, forgot to tell you. I intercepted a transmission earlier and it seems that the CIA is gonna need Dwight down at their headquarters in Langley for training and an ice cream social with the other agents."]}
+{"who":"jim","to":"pam","say":"Oh, you know what? Sorry, forgot to tell you. I intercepted a transmission earlier and it seems that the CIA is gonna need Dwight down at their headquarters in Langley for training and an ice cream social with the other agents."}
 {"who":"pam","say":["We should get him a bus ticket. ",{"act":"types on computer"}," To make his trip easier."]}
 {"who":"jim","say":"Oh no, that would be great."}
 {"who":"pam","say":"It costs seventy five dollars."}
@@ -615,7 +615,7 @@
 {"who":"ryan","say":"Are you having fun in this relationship?"}
 {"who":"kelly","say":"Sometimes."}
 {"who":"ryan","say":"I don't know Kelly, sometimes I look at us and I think..."}
-{"who":"kelly","say":[{"act":"crying"}," Don't dump me while I'm in the dumpster. Just go back inside if you're so cold. I'll just stay in the dumpster. ",{"act":"Ryan smirks"}]}
+{"who":"kelly","manner":"crying","say":["Don't dump me while I'm in the dumpster. Just go back inside if you're so cold. I'll just stay in the dumpster. ",{"act":"Ryan smirks"}]}
 {"scene":87,"deleted":13}
 {"who":"ryan","say":[{"act":"both inside dumpster"}," Did you look over here?"]}
 {"who":"kelly","say":"Who's eating all these apples?"}

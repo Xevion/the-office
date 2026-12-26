@@ -51,7 +51,7 @@
 {"scene":9}
 {"who":"erin","say":[{"act":"upon seeing Todd Packer enter the office"}," Oh, gosh."]}
 {"who":"todd-packer","say":"Hey, Moonface. Nice to see those shiny, little Chinese eyes of yours."}
-{"who":"clark","say":[{"act":"to Pam"}," Who's this guy?"]}
+{"who":"clark","to":"pam","say":"Who's this guy?"}
 {"who":"pam","say":"... bad."}
 {"who":"todd-packer","say":"Hi, all."}
 {"who":"phyllis","say":"Why are you here, Todd?"}

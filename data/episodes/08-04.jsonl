@@ -79,10 +79,10 @@
 {"who":"angela","say":"Phillip?"}
 {"who":"pam","say":"Oh, oh my gosh. Yes, but don't, don't say anything, okay? It's after my grandfather."}
 {"who":"angela","say":"Phillip is the name that we're using. It's after my favorite cat."}
-{"who":"pam","say":[{"act":"giggling"}," Oh, wow. Funny. It's after my grandfather."]}
+{"who":"pam","manner":"giggling","say":"Oh, wow. Funny. It's after my grandfather."}
 {"who":"angela","say":"It's after my cat."}
 {"scene":15}
-{"who":"robert","say":[{"act":"on the phone"}," Andrew, I've picked up two possible gifts to bring this afternoon. One, a pot of marmalade."]}
+{"who":"robert","manner":"on the phone","say":"Andrew, I've picked up two possible gifts to bring this afternoon. One, a pot of marmalade."}
 {"who":"andy","say":"Ooh, that sounds great."}
 {"who":"robert","say":"Well, that, that is what you want then, the marmalade."}
 {"who":"andy","say":"Sure."}
@@ -208,7 +208,7 @@
 {"who":"walter","say":"What do you want to do?"}
 {"who":"andy","say":["Well, how about one of our classic father/son duets? ",{"act":"starts playing guitar"}]}
 {"who":"walter","say":"Oh, whoa, sure? Really? It's a little tricky."}
-{"who":"andy","say":[{"act":"singing"}," Saying I love you is not the words..."]}
+{"who":"andy","manner":"singing","say":"Saying I love you is not the words..."}
 {"who":"walter","say":"It's too high."}
 {"who":"andy","say":"Yeah?"}
 {"who":"walter","say":"It's high but it's not that high."}
@@ -225,7 +225,7 @@
 {"who":"walter","say":"You know what, Walter Jr. is here. Why don't you come up and join us?"}
 {"who":"walter-jr","say":"Dad, no. I'm just having a good time getting to know Andy's friends here."}
 {"who":"meredith","say":"Get up there and sing or I will cut your larynx and you'll never be able to sing again. Woo!"}
-{"who":["walter","walter-jr"],"as":"{walter} & {walter-jr}","say":[{"act":"singing"}," May the good lord be with you down every road you roam. And may sunshine and happiness surround you when you're far from home. And may you grow to be proud, dignified and true. And do unto others as you'd have done to you..."]}
+{"who":["walter","walter-jr"],"as":"{walter} & {walter-jr}","manner":"singing","say":"May the good lord be with you down every road you roam. And may sunshine and happiness surround you when you're far from home. And may you grow to be proud, dignified and true. And do unto others as you'd have done to you..."}
 {"who":"andy","say":[{"act":"applauds"}," Cheers! Alright! Cheers, cheers, cheers, get your own guitar."]}
 {"who":"erin","as":"{erin}'s Cell Phone","say":"If you'd like to make a call, please hang up and try again."}
 {"who":"erin","say":"Sorry."}

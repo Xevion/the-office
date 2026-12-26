@@ -17,7 +17,7 @@ import { defaultDataDir } from './office/load';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 8;
+export const SEARCH_FORMAT = 9;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;
@@ -237,8 +237,9 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
           speakerId = speakers.push(speaker) - 1;
           speakerIds.set(speaker, speakerId);
         }
-        index.add(docs.length, quote.text);
-        docs.push([episodeIndex, sceneIndex, quoteIndex, speakerId, quote.text]);
+        const text = quote.manner ? `[${quote.manner}] ${quote.text}` : quote.text;
+        index.add(docs.length, text);
+        docs.push([episodeIndex, sceneIndex, quoteIndex, speakerId, text]);
         count += 1;
       });
     });

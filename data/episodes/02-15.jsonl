@@ -29,7 +29,7 @@
 {"who":"pam","say":"Michael's still at the door."}
 {"who":"jan","say":"Michael!"}
 {"scene":6}
-{"who":"jan","say":[{"act":"in the background"}," So one obstacle is how assertiveness is perceived differently in men and women. Men who are assertive will be admired. They're called... anyone?"]}
+{"who":"jan","manner":"in the background","say":"So one obstacle is how assertiveness is perceived differently in men and women. Men who are assertive will be admired. They're called... anyone?"}
 {"scene":7}
 {"who":"dwight","say":"It's a terrible idea."}
 {"who":"jim","say":"What is?"}
@@ -37,7 +37,7 @@
 {"scene":8}
 {"who":"michael","say":"Everyone. Guys. Circle up, please. Come on over. Bring your chairs. Toby, come on over. You're a guy... too... sort of. Let's do this!"}
 {"scene":9}
-{"who":"michael","say":[{"act":"in the background"}," Well, first of all, I, uh, just want to warm up a little bit. Let's just clap."]}
+{"who":"michael","manner":"in the background","say":"Well, first of all, I, uh, just want to warm up a little bit. Let's just clap."}
 {"scene":10}
 {"who":"michael","say":["Let's just clap. Ready? ",{"act":"clapping"}," Yeah! Yeah!"]}
 {"who":"dwight","say":"Yeah!"}
@@ -257,9 +257,9 @@
 {"who":"kelly","say":"I mean that's a baseball term, right?"}
 {"who":"jan","say":"I don't know what Michael was talking about. I don't know."}
 {"scene":39}
-{"who":"kelly","say":[{"act":"in the background"}," ...and you went to Chili's and he got to second base with you."]}
-{"who":"jan","say":[{"act":"in the background"}," Kelly, I don't know what Michael's talking about."]}
-{"who":"kelly","say":[{"act":"in the background"}," He told everybody so I just want to know is that a baseball term..."]}
+{"who":"kelly","manner":"in the background","say":"...and you went to Chili's and he got to second base with you."}
+{"who":"jan","manner":"in the background","say":"Kelly, I don't know what Michael's talking about."}
+{"who":"kelly","manner":"in the background","say":"He told everybody so I just want to know is that a baseball term..."}
 {"who":"pam","say":"Hey."}
 {"who":"jim","say":"Hey!"}
 {"who":"pam","say":"How's it going down there?"}

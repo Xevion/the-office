@@ -13,8 +13,8 @@
 {"who":"michael","say":"Like you're applying for a loan."}
 {"who":"dwight","say":"Maybe he's going to church. Or court."}
 {"who":"darryl","say":["Figured I look presentable. ",{"act":"looks Michael over"}," You? ",{"act":"Michael dressed casually in jeans and sneakers"}," Went a different way."]}
-{"who":"pam","say":[{"act":"to Darryl"}," I think you look nice."]}
-{"who":["michael","darryl"],"as":"{michael} and {darryl}","say":[{"act":"simultaneously"}," Thank you."]}
+{"who":"pam","to":"darryl","say":"I think you look nice."}
+{"who":["michael","darryl"],"as":"{michael} and {darryl}","manner":"simultaneously","say":"Thank you."}
 {"who":"michael","say":"Okay, here's what we're going to do:"}
 {"scene":4}
 {"who":"jim","say":"Today, I am meeting a potential client on the golf course, because Ryan put me on probation. You remember Ryan, he was the temp here. Yeah. And uh, it is not a good time for me to lose my job. Since I have some pretty big long term plans in my personal life with Pam, that I'd like her parents to be psyched about. So I am about to do something very bold at this job that I've never done before. Try."}
@@ -97,7 +97,7 @@
 {"scene":20}
 {"who":"dwight","say":["Thank you. ",{"act":"hangs up phone, leaves for restroom"}]}
 {"who":"angela","say":"Extension 128."}
-{"who":"creed","say":[{"act":"over phone"}," Hiya Pumpkin, it's Creed."]}
+{"who":"creed","manner":"over phone","say":"Hiya Pumpkin, it's Creed."}
 {"who":"creed","say":"Say, we're gonna ditch this bitch. You in?"}
 {"who":"angela","say":"No."}
 {"who":"creed","say":["Are you out? ",{"act":"Angela hangs up"}," Pumpkin's out, let's go gang! ",{"act":"they all make a run for the door, Dwight re-enters room with only Angela left"}]}
@@ -282,7 +282,7 @@
 {"who":"andy","say":[{"act":"tries to break club over knee"}," Ow! Ow! ",{"act":"tries again"}," Owooh!"]}
 {"who":"phil-maguire","say":"Guy's kind of a douche."}
 {"who":"jim","say":"Yeah, well, you know...Cornell."}
-{"who":"phil-maguire","say":[{"act":"chuckling"}," I guess."]}
+{"who":"phil-maguire","manner":"chuckling","say":"I guess."}
 {"scene":51}
 {"who":"michael","say":"Hey, Justin!"}
 {"who":"justin","say":"I'm sorry, I'm sort of in the middle of this."}
@@ -290,7 +290,7 @@
 {"who":"air-force-recruiter","say":"Absolutely.  Justin is smart, capable, ambitious, and he aims high."}
 {"who":"michael","say":"Time out.  You think this kid could be a fighter pilot?"}
 {"who":"air-force-recruiter","say":"I think Justin can be anything he wants to be."}
-{"who":"justin","say":[{"act":"chuckling"}," Okay."]}
+{"who":"justin","manner":"chuckling","say":"Okay."}
 {"who":"michael","say":"Okay."}
 {"scene":52}
 {"who":"michael","say":"Have you given any more thought to Dunder Mifflin?"}

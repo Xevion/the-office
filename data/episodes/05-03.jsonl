@@ -81,7 +81,7 @@
 {"who":"phyllis","say":"Sorry."}
 {"who":"michael","say":["Make the party.  Don't - make the party, please, Phyllis. ",{"act":"Phyllis starts inflating a balloon with a pump"}," Pump it!"]}
 {"scene":11}
-{"who":"pam","say":[{"act":"on phone"}," So you know Stacy, right?"]}
+{"who":"pam","manner":"on phone","say":"So you know Stacy, right?"}
 {"who":"jim","say":"Right, the one from England."}
 {"who":"pam","say":"There's no one from England, Jim.  Katie studied in Ireland - this is Stacy, the one who does the Murakami-style collages."}
 {"who":"jim","say":"Oh. Right, that style."}
@@ -174,7 +174,7 @@
 {"who":"jan","say":[{"act":"singing \"Son of a Preacher Man\" to Astrid"}," Being good isn't always easy / No matter how hard I try / When he started sweet-talking to me / He'd come and tell me everything is all right / He'd kiss and tell me everything is all right / Can I get away again tonight / The only one..."]}
 {"scene":23}
 {"who":"pam","say":"Hey you!"}
-{"who":"jim","say":[{"act":"on phone"}," Hey!  You busy?"]}
+{"who":"jim","manner":"on phone","say":"Hey!  You busy?"}
 {"who":"pam","say":"Not even. I'm doing laundry for the first time in like a month."}
 {"who":"jim","say":"OK, OK, so you gotta hear this.  So, Jan's shower is going on right now, and she's singing \"Son of a Preacher Man\" and everyone's just staring at her."}
 {"who":"pam","say":"I can't hear anything, there's like, there's like machines going-"}
@@ -239,7 +239,7 @@
 {"who":"holly","say":"Oh, I think she's on a sales call."}
 {"who":"jan","say":"On a what?"}
 {"who":"holly","say":["Waaa! More paper! Waaa! ",{"act":"she cracks herself up but Jan is unimpressed"},"  No, she's just on a coffee break."]}
-{"who":"jan","say":[{"act":"sarcastically"}," That's funny."]}
+{"who":"jan","manner":"sarcastically","say":"That's funny."}
 {"who":"holly","say":"She's with Angela."}
 {"scene":33}
 {"who":"angela","say":[{"act":"with Astrid covered in and surrounded by vegetables on a lunch table"}," That's good.  Now, I need you to - I need it to look up here.  Get the baby to look up here, ready?"]}
@@ -282,7 +282,7 @@
 {"scene":39}
 {"who":"michael","say":"I didn't feel much when I held Astrid, but I got a good feeling from Holly."}
 {"scene":40}
-{"who":"jim","say":[{"act":"on voicemail"}," Hey, it's Jim.  Leave a message."]}
+{"who":"jim","manner":"on voicemail","say":"Hey, it's Jim.  Leave a message."}
 {"who":"pam","say":"Hi."}
 {"who":"pam","say":[{"act":"on voicemail, because she's calling Jim at the same time"}," Hi, this is Pam.  Leave a message."]}
 {"who":"jim","say":[{"act":"walking to his car"}," Hey, it's me.  It is 5:03."]}
@@ -317,7 +317,7 @@
 {"who":"michael","say":"Hey! HR lady, stop whispering in the corner please.  Very rude.  You're ruining the party."}
 {"scene":42}
 {"who":"holly","say":"I'm starting to get a feeling for what life was like around here for Toby."}
-{"who":"toby","say":[{"act":"on the phone"}," It was terrible."]}
+{"who":"toby","manner":"on the phone","say":"It was terrible."}
 {"who":"holly","say":"I know."}
 {"who":"toby","say":"I prefer being stuck in a Costa Rican hospital."}
 {"who":"holly","say":"Really?"}
@@ -333,7 +333,7 @@
 {"who":"jan","say":"Well, I paid for an ideal specimen."}
 {"who":"oscar","say":"Are you saying Kevin is not an ideal specimen?"}
 {"who":"jan","say":"This is a wonderful shower, everyone.  Thank you."}
-{"who":"kevin","say":[{"act":"to camera"}," I might have done it with Jan!"]}
+{"who":"kevin","manner":"to camera","say":"I might have done it with Jan!"}
 {"scene":44}
 {"who":"jan","say":"It's not Kevin's child.  Can't possibly be.  I mean, I don't know what I would do.  Sue... icide?"}
 {"scene":45}

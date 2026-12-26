@@ -63,7 +63,7 @@
 {"scene":7}
 {"who":"dwight","say":"Here's how I'm going to help out from now on. I'm going to not care, and I'm going to sit around quietly waiting for Andy's inevitable demise."}
 {"scene":8}
-{"who":"dwight","say":[{"act":"To Oscar"}," Your friend Neil Patrick Harris really made me laugh the other night."]}
+{"who":"dwight","to":"oscar","say":"Your friend Neil Patrick Harris really made me laugh the other night."}
 {"who":"erin","say":"Um, D-Dog, you have a message."}
 {"who":"pam","say":"Erin, you don't need to call him that."}
 {"who":"erin","say":"Andy wants us to, P-Dog."}
@@ -121,7 +121,7 @@
 {"who":"none","say":[{"act":"Kevin Raises hand"}]}
 {"who":"robert","say":"Ah..."}
 {"who":"kevin","say":"This is where we go"}
-{"who":"robert","say":[{"act":"chuckling"}," Oh, you'd go someplace else.  That's not it, that's not the answer."]}
+{"who":"robert","manner":"chuckling","say":"Oh, you'd go someplace else.  That's not it, that's not the answer."}
 {"who":"kevin","say":"It's a answer."}
 {"who":"robert","say":"It's a wrong answer."}
 {"who":"kevin","say":"There are no wrong answers."}
@@ -154,7 +154,7 @@
 {"who":"kevin","say":"Don't! oh, you must think...I'm not. I'm using the fax, this isn't, no wait.  I'm not supposed to represent the company. Right? There's usually an Erin here."}
 {"who":"justine","say":"Ok....?"}
 {"who":"kevin","say":"So...DARRYL! A GIRL!"}
-{"who":"darryl","say":[{"act":"Singing"}," rub a dub dub...I got scrubbed.  'Sup, darlin'? Everybody, this is Justine. ",{"act":"murmurs of hello from the group"}," This is Jim and Oscar, everybody."]}
+{"who":"darryl","manner":"Singing","say":["rub a dub dub...I got scrubbed.  'Sup, darlin'? Everybody, this is Justine. ",{"act":"murmurs of hello from the group"}," This is Jim and Oscar, everybody."]}
 {"who":"meredith","say":"Hi."}
 {"who":"kevin","say":"Kevin."}
 {"who":"justine","say":"Can we.... go some place private?"}
@@ -229,7 +229,7 @@
 {"who":"dwight","say":"Yeah!"}
 {"who":"pam","say":["Yeah! Whoo! ",{"act":"Group cheers"}]}
 {"scene":20}
-{"who":"jim","say":[{"act":"on the phone"},"I can have it to you by the beginning of next week.  Alright? Thanks very much. ",{"act":"hangs up"}," Uh, Phyllis! Bracken Auto?"]}
+{"who":"jim","manner":"on the phone","say":["I can have it to you by the beginning of next week.  Alright? Thanks very much. ",{"act":"hangs up"}," Uh, Phyllis! Bracken Auto?"]}
 {"who":"phyllis","say":[{"act":"hands Jim folder"}," Ask for Donald, Karen's bananas."]}
 {"who":"jim","say":"Ok."}
 {"who":"andy","say":"T-bag bone..."}
@@ -237,7 +237,7 @@
 {"who":"andy","say":"Have you noticed a little bit of a mood shift around here?"}
 {"who":"jim","say":"No, I didn't notice anything."}
 {"who":"andy","say":"Really? Because I sat next to Stanley for years....and this is nap time. Open eye nap time. He balances the phone on his shoulder and just powers down.  Now look at him."}
-{"who":"stanley","say":[{"act":"On the phone"}," You've got to unleash the power of the Pyramid!"]}
+{"who":"stanley","manner":"On the phone","say":"You've got to unleash the power of the Pyramid!"}
 {"who":"jim","say":"I don't know what to tell you, man."}
 {"who":"andy","say":"You think it has something to do with that incentive program?"}
 {"who":"jim","say":"Oh, one hundred percent.  We all want to see you tattoo your ass."}
@@ -247,12 +247,12 @@
 {"who":"jim","say":["Yeah. Big sale. Don't worry about it though, I don't really care about the points.  I would like a point receipt though...",{"act":"on phone"}," Hey! Yes, this is Jim Halpert calling for Donald...can you hold on for one second? Thank you very much. ",{"act":"gets up to give Erin his point receipt"}]}
 {"who":"pam","say":"Who talked to Maggie at Kaufman's?"}
 {"who":"erin","say":["Yes! ",{"act":"adds receipt to growing pile and thumbs up Andy."}]}
-{"who":"jim","say":[{"act":"on the phone"},"and I'm back. How are you sir?....I think we can squeeze a couple more golf games in, right?"]}
+{"who":"jim","manner":"on the phone","say":"and I'm back. How are you sir?....I think we can squeeze a couple more golf games in, right?"}
 {"who":"pam","say":["Where's Angela? ",{"act":"Hands paper over her shoulder"}]}
 {"who":"andy","say":"Hey Kevin, what are you doing?"}
 {"who":"kevin","say":["Don't talk to me! ",{"act":"Everyone continues to work busily"}]}
 {"scene":21}
-{"who":"andy","say":[{"act":"on phone"}," Hi, Professor Frank, Andy Bernard, class of '95. Hey there, um, I'm a huge fan of your management book, Management. Um, quick question.  I may be missing a chapter here...De-Incentivizing. What are your strategies? Looking for a real blow to morale...uh why? Well, um I guess you could say I'm in one of those classic ass tattoo incentive situations. ",{"act":"laughs"}]}
+{"who":"andy","manner":"on phone","say":["Hi, Professor Frank, Andy Bernard, class of '95. Hey there, um, I'm a huge fan of your management book, Management. Um, quick question.  I may be missing a chapter here...De-Incentivizing. What are your strategies? Looking for a real blow to morale...uh why? Well, um I guess you could say I'm in one of those classic ass tattoo incentive situations. ",{"act":"laughs"}]}
 {"scene":22}
 {"who":"none","say":[{"act":"Erin fills in drawing showing points, crowd cheers and claps"}]}
 {"scene":23}

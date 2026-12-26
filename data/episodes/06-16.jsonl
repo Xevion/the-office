@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"pam","say":[{"act":"on the phone with a client"}," I just wanted to check and see if there's anything you needed before I went on my maternity leave...  Yeah, I'm pregnant...  Great, well, I'll write up the order.  Okay, thanks."]}
 {"who":"dwight","say":"Wait a minute!  You can't do that.  You cannot exploit your baby for sales."}
-{"who":"jim","say":[{"act":"on the phone"}," Hey, did I tell you we were going to have a baby?  Oh, thank you very much.  I'm excited.  Oh, definitely."]}
+{"who":"jim","manner":"on the phone","say":"Hey, did I tell you we were going to have a baby?  Oh, thank you very much.  I'm excited.  Oh, definitely."}
 {"who":"dwight","say":"No, no!  You need to come by your sales honorably!"}
 {"who":"pam","say":"There is nothing dishonorable about talking about your life.  People like it."}
 {"who":"dwight","say":[{"act":"on the phone with a client"},"  Hey there.  Dwight Schrute here.  Listen, uh, would you be interested in restocking on paper? ...  Yeah, I could sure use the money.  My cousin, uh, came down with a case of that nasty new goat fungus.  Oh, it's just horrific.  The  doctor says he'd never seen it beard so quickly.  Okay."]}
@@ -501,7 +501,7 @@
 {"who":"pam","say":"Um, Jim, please, please, please, I think it'd be weird if you did it."}
 {"who":"jim","say":"Okay, I'll just go get the other guy."}
 {"scene":60}
-{"who":"dwight","say":[{"act":"on the phone"},"  Hey, what's up, kid?"]}
+{"who":"dwight","manner":"on the phone","say":"Hey, what's up, kid?"}
 {"who":"angela","say":"Have you had a chance to look over the revisions on the contract I've prepared for you?"}
 {"who":"dwight","say":"Nothing left to do except dot the I's, the J's, and the umlauts.  Why don't you meet me here at exactly mid-late afternoon?"}
 {"who":"angela","say":"I look forward to it."}

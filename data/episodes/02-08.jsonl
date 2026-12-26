@@ -116,11 +116,11 @@
 {"who":"kelly","say":"You said \"constructive complements\"; that doesn't make any sense."}
 {"who":"michael","say":"Well, Kelly, that was neither constructive nor a compliment, so maybe you should stop criticizing my English and start making some suggestions. 'K?"}
 {"scene":18}
-{"who":"jim","say":[{"act":"on phone"}," Hey, Dan, this is Jim, and it is about 11:15, and I wanted to know what you were up to tomorrow, which is the fifteenth, and that is a..."]}
+{"who":"jim","manner":"on phone","say":"Hey, Dan, this is Jim, and it is about 11:15, and I wanted to know what you were up to tomorrow, which is the fifteenth, and that is a..."}
 {"who":"dwight","say":"Saturday."}
 {"who":"jim","say":[{"act":"pumps fist"}," ...Saturday, so just let me know what you're doing tomorrow, Saturday, for lunch. Ok, talk to you soon."]}
 {"scene":19}
-{"who":"jan","say":[{"act":"on phone"},"  We'll address this in the meeting then. Ok. Ok, bye-bye. ",{"act":"to Pam"},"  Could you please tell Michael that I'm here?"]}
+{"who":"jan","manner":"on phone","say":["We'll address this in the meeting then. Ok. Ok, bye-bye. ",{"act":"to Pam"},"  Could you please tell Michael that I'm here?"]}
 {"who":"pam","say":"Sure."}
 {"who":"michael","say":"Hi, Jan.  How are you?"}
 {"who":"jan","say":"I'm good; how are you?"}

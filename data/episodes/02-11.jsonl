@@ -91,7 +91,7 @@
 {"who":"michael","say":"The... no, no. No, I didn't... okay. Well, okay, in a nutshell, what I'm saying is... leadership. We'll talk more about that on the boat. Ship."}
 {"who":"dwight","say":"Aye aye, Captain."}
 {"scene":13}
-{"who":"michael","say":[{"act":"singing"}," A three-hour tour, a three-hour tour."]}
+{"who":"michael","manner":"singing","say":"A three-hour tour, a three-hour tour."}
 {"scene":14}
 {"who":"michael","say":["Pam, you are Mary Ann! We have the Professor and Ginger, welcome aboard. Angela, you are Mrs. Howell. Lovey. ",{"act":"to Kelly"}," Uh... the native. Sometimes they come from neighboring... ",{"act":"to Stanley"}," We have one of the Globetrotters, I am the Skipper, and Dwight, you will be Gilligan."]}
 {"who":"dwight","say":"Cool."}
@@ -165,11 +165,11 @@
 {"scene":23}
 {"who":"michael","say":"Sometimes you have to take a break from being the kind of boss that's always trying to teach people things. Sometimes you have to just be the boss of dancing."}
 {"scene":24}
-{"who":"dwight","say":[{"act":"singing"}," What do you do with a drunken sailor? What do you do with a drunken sailor? What do you do with a drunken sailor early in the morning?"]}
+{"who":"dwight","manner":"singing","say":"What do you do with a drunken sailor? What do you do with a drunken sailor? What do you do with a drunken sailor early in the morning?"}
 {"who":"angela","say":"Hey, come inside and talk to me."}
 {"who":"dwight","say":"I can't. Do you want us to run aground, woman?!"}
 {"scene":25}
-{"who":["darryl","katy"],"as":"{darryl} and {katy}","say":[{"act":"chanting"}," Snorkel shot! Snorkel shot!"]}
+{"who":["darryl","katy"],"as":"{darryl} and {katy}","manner":"chanting","say":"Snorkel shot! Snorkel shot!"}
 {"who":"roy","say":"Whoo! Who's next? Come on, Pam! Come on! Come on!"}
 {"who":"pam","say":"No, I'm not going to do that."}
 {"who":"roy","say":"Come on!"}
@@ -390,7 +390,7 @@
 {"who":"jim","say":"Yeah."}
 {"who":"michael","say":"Thanks."}
 {"scene":54,"deleted":11}
-{"who":"phyllis","say":[{"act":"to Angela"}," So this is..."]}
+{"who":"phyllis","to":"angela","say":"So this is..."}
 {"who":"stanley","say":[{"act":"storms out of Michael's office"}," Well, we're not going to Florida."]}
 {"who":"phyllis","say":"Oh. Someplace with a pool, then?"}
 {"who":"stanley","say":[{"act":"gives Phyllis a look"}]}

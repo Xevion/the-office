@@ -28,7 +28,7 @@
 {"who":"pam","say":"Um, no, I was just, um, just having a cup of coffee, kind of warming up for the day."}
 {"who":"robert","say":"People, you should come to work already warm. Nine to ten a.m. is the most productive potential that a human being-"}
 {"who":"nellie","say":"Sorry, sorry, everyone, I'm late! But you all are here, so no harm done at all by my lateness."}
-{"who":"robert","say":[{"act":"laughing"}," Nellie, really, nine fifty?"]}
+{"who":"robert","manner":"laughing","say":"Nellie, really, nine fifty?"}
 {"who":"nellie","say":"Oh, here's what happened. Seven forty-six, my alarm clock goes off. I hear it. Whack the snooze."}
 {"who":"robert","say":"Ah."}
 {"who":"nellie","say":"Nine minutes. Bzz! Off it goes again. Whack! Seven more times I did that. Bzz, whack. Bzz, whack! By the time I got up, it was ten minutes ago. No willpower. That is my curse!"}
@@ -38,7 +38,7 @@
 {"who":"nellie","say":"Oh, I assure you, I would have done. I did, and I will keep doing it."}
 {"who":"robert","say":"No, no, no, no. There's something going on. Some stress in your life."}
 {"who":"nellie","say":"Well, yes, uh... there is the whole moving to Scranton nonsense. Thirty boxes arrived yesterday from England and two trunks from Florida. Then I have to move in to my apartment in this dreadful, God knows where it is backwater suburb of a suburb, and I mean, no offense but are there a lot of Irish people living around here?"}
-{"who":["kevin","meredith"],"as":"{kevin} & {meredith}","say":[{"act":"in unison"}," Yes."]}
+{"who":["kevin","meredith"],"as":"{kevin} & {meredith}","manner":"in unison","say":"Yes."}
 {"who":"nellie","say":"Ugh! I hate that! No offense."}
 {"who":"kevin","say":"None taken."}
 {"who":"oscar","say":"Actually, Nellie, this monologue you're delivering is very offensive."}
@@ -64,8 +64,8 @@
 {"scene":6}
 {"who":"jim","say":"Why is she here?"}
 {"scene":7}
-{"who":"andy","say":[{"act":"sings"}," Two crazy kids on the journey of life."]}
-{"who":"erin","say":[{"act":"sings"}," Going to Pennsylvania."]}
+{"who":"andy","manner":"sings","say":"Two crazy kids on the journey of life."}
+{"who":"erin","manner":"sings","say":"Going to Pennsylvania."}
 {"scene":8}
 {"who":"andy","say":"On the road with my new girlfriend. But first, a small pit stop to break up with my current girlfriend who is at her parents' cabin in southern Pennsylvania."}
 {"who":"erin","say":"Oh. That must be nice."}
@@ -73,7 +73,7 @@
 {"who":"erin","say":"Oh, no, no, I meant that it must be nice to have parents."}
 {"who":"andy","say":"Oh. Hmm."}
 {"scene":9}
-{"who":"andy","say":[{"act":"sings"}," Time to have a little kiss!"]}
+{"who":"andy","manner":"sings","say":"Time to have a little kiss!"}
 {"who":"erin","say":"No."}
 {"who":"andy","say":"Mm. Sorry. Right. No kisses till the breakup is official."}
 {"who":"erin","say":"Yes."}
@@ -111,7 +111,7 @@
 {"who":"jim","say":[{"act":"cell phone rings"}," Excuse me, one second. Hi."]}
 {"who":"pam","say":"Hey, what's up?"}
 {"who":"jim","say":"Ah, nothing, just hauling some cube with Dwight."}
-{"who":"dwight","say":[{"act":"shouting"}," Haulin' cube!"]}
+{"who":"dwight","manner":"shouting","say":"Haulin' cube!"}
 {"who":"jim","say":"That's moving boxes. We just came up with the term to make it sound cooler."}
 {"who":"pam","say":"So we're planning this party for Nellie, and we're gonna make it really bad."}
 {"who":"jim","say":"Sounds like every other party."}
@@ -209,7 +209,7 @@
 {"who":"megan","say":"Aww. Are you going to sing for us?"}
 {"who":"andy","say":"Well, you guys are doing a pretty good job with the scary yelling, so..."}
 {"who":"megan","say":"That's not like you. That's not like you. Come on, sing! Sing!"}
-{"who":"andy","say":[{"act":"singing"}," By yon bonnie banks and by yon bonnie braes..."]}
+{"who":"andy","manner":"singing","say":"By yon bonnie banks and by yon bonnie braes..."}
 {"scene":18}
 {"who":"pam","say":["Okay, they're almost here- What? Come on. If you guys are gonna be mean, could you at least be subtle? ",{"act":"rips down ugly photo of Nellie"}]}
 {"who":"darryl","say":"Oh, in the warehouse we use code names for people we want to talk about. Andy was Jelly Roll. Mike was Dennis the Menace. Ryan was douche bag."}
@@ -285,12 +285,12 @@
 {"who":"jim","say":[{"act":"picks a card"}," It's the four of hearts."]}
 {"who":"robert","say":"Oh, no, you-"}
 {"who":"magician","say":["Looks like we got a guy from another country here, huh? No hablo el cardo, senor? Hmm? Ha. All right, the card is picked. Now sir, will you please shuffled the deck? ",{"act":"Jim drops the cards"}," You didn't just do that on purpose, did ya?"]}
-{"who":"robert","say":[{"act":"to Dwight"}," Why is Jim treating the magician poorly?"]}
+{"who":"robert","to":"dwight","say":"Why is Jim treating the magician poorly?"}
 {"who":"magician","say":"Little known fact about me. Before I was a magician, I used to work at a rope factory."}
 {"who":"jim","say":"Not true. 'Cause that's not a real place."}
 {"who":"magician","say":"But I never could seem to figure out those knots."}
 {"who":"pam","say":"That's not a real knot. When you pull on it, it disappears."}
-{"who":"magician","say":[{"act":"yells"}," What the hell? All right, where's Phyllis? Who's Phyllis? Look. This is really uncool, okay? I put on a clean show here-"]}
+{"who":"magician","manner":"yells","say":"What the hell? All right, where's Phyllis? Who's Phyllis? Look. This is really uncool, okay? I put on a clean show here-"}
 {"who":"dwight","say":"Okay scram, wizard."}
 {"who":"magician","say":"What?"}
 {"who":"dwight","say":"You heard me!"}

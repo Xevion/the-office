@@ -68,7 +68,7 @@
 {"scene":13}
 {"who":"robert","say":"Excuse me, has anyone seen Andy this morning?"}
 {"who":"kevin","say":"Huh. Yeah, that's weird. He's usually here by now. Right guys?"}
-{"who":"andy","say":[{"act":"on phone"}," Hello."]}
+{"who":"andy","manner":"on phone","say":"Hello."}
 {"who":"robert","say":"Andy, it's Robert. Why aren't you at work?"}
 {"who":"andy","say":"Hey, Robert. Ah, I really wish I could come in to work today, but I'm super sick."}
 {"who":"robert","say":"I don't care, I don't care. Please come to work immediately."}
@@ -93,7 +93,7 @@
 {"who":"irene","say":"Did you wash your hands?"}
 {"who":"erin","say":"Yes."}
 {"who":["erin","irene"],"as":"{erin} and {irene}","say":[{"act":"screaming as Andy busts out of box"}]}
-{"who":"andy","say":[{"act":"singing"}," Here I am; Signed, sealed, delivered; I'm yours!"]}
+{"who":"andy","manner":"singing","say":"Here I am; Signed, sealed, delivered; I'm yours!"}
 {"who":"erin","say":"Andy, what are you doing here? It's great to see you."}
 {"scene":20}
 {"who":"andy","say":"Uh, I am here to take you back to Scranton. Because I love you and I want to be with you."}
@@ -103,7 +103,7 @@
 {"who":"erin","say":"Uh, would you guys mind if we talked privately for a second? Sorry, Glenn."}
 {"who":"erin","say":"Um, Andy... I am so happy to see you. But I'm not coming back with you."}
 {"who":"glenn","say":[{"act":"whispering off screen"}," Why won't she go with him?"]}
-{"who":"irene","say":[{"act":"whispering"}," I don't know. Maybe it's 'cause he's not that handsome."]}
+{"who":"irene","manner":"whispering","say":"I don't know. Maybe it's 'cause he's not that handsome."}
 {"who":"erin","say":"Hey... don't listen."}
 {"scene":21}
 {"who":"nellie","say":["So what is going on? That does seem to be the question, doesn't it? ",{"act":"in American accent"}," Hey, this is messed up, bro. Who is this weird lady? ",{"act":"normal voice"}," I know. It's a lot. So, who knows what's going on? Anyone? You, yes. Wait, I am very good at intuiting names. Is it... chumbo?"]}
@@ -144,7 +144,7 @@
 {"who":"andy","say":"I don't think it does that."}
 {"who":"irene","say":"Just go to preferences, then click -"}
 {"who":"glenn","say":[{"act":"answering Andy's phone"}," Proctology."]}
-{"who":"jim","say":[{"act":"on phone"}," Andy?"]}
+{"who":"jim","manner":"on phone","say":"Andy?"}
 {"who":"andy","say":"Jim?"}
 {"who":"jim","say":"Andy, where are you?"}
 {"who":"andy","say":"I- I'm home in bed. I've been in bed all day. I got the- I got the serious poops, man."}

@@ -138,7 +138,7 @@
 {"scene":27}
 {"who":"andy","say":"Just checking my e-mails. See if I got any last-minute \"break a legs\" or \"I still love you\" type texts. Doesn't look like I got anything.  Maybe on my Facebook wall."}
 {"scene":28}
-{"who":"creed","say":[{"act":"on cell phone"}," Unfortunately, in this ham-fisted production of Sweeney Todd, the real terror comes from the vocal performances. New paragraph."]}
+{"who":"creed","manner":"on cell phone","say":"Unfortunately, in this ham-fisted production of Sweeney Todd, the real terror comes from the vocal performances. New paragraph."}
 {"scene":29}
 {"who":"andy","say":"Mr. Todd! Mr. Todd! I found her!"}
 {"who":"sweeney-todd","say":"You found Johanna."}
@@ -149,7 +149,7 @@
 {"who":"andy","say":["Oh, it appears the bird was in mine own pocket this whole time. He's gone to sleep now, I've closed his beak. ",{"act":"Michael laughs"}]}
 {"who":"sweeney-todd","say":"What is the news of my darling daughter Johanna?"}
 {"who":"andy","say":[{"act":"text message chime"}," You know what? Let me just double check, that bird... Okay, good. It's off. I mean, silenced. I silenced it by killing it. I've killed it! I'm a murderer! Just like you, Sweeney Todd. See, it all connects. Not that I know you're a murderer. My character doesn't know that yet. But I'm suspicious, because of all the razors that you have laying around. And you spend time alone. But you're a barber, so that's legit. So there's that. But..."]}
-{"who":"sweeney-todd","say":[{"act":"yelling"}," Where is Johanna?"]}
+{"who":"sweeney-todd","manner":"yelling","say":"Where is Johanna?"}
 {"who":"andy","say":"A madhouse."}
 {"who":"sweeney-todd","say":"A madhouse?"}
 {"who":"andy","say":"Yes, a madhouse."}

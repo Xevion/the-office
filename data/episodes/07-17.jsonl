@@ -25,12 +25,12 @@
 {"who":"michael","say":"And it also helps if you've had five shots."}
 {"who":"holly","say":"I already have."}
 {"who":"michael","say":"Whoa!"}
-{"who":"jim","say":[{"act":"to Michael"}," Why is Packer back?"]}
+{"who":"jim","to":"michael","say":"Why is Packer back?"}
 {"who":"michael","say":"Is Packer here?"}
 {"who":"dwight","say":"Why's he talking to Holly?"}
 {"who":"michael","say":[{"act":"peering into conference room"}," Don't know, don't care."]}
 {"who":"holly","say":[{"act":"to Todd"}," Michael loves you, and your sales speak for themselves."]}
-{"who":"todd","say":[{"act":"excitedly"}," Oh!"]}
+{"who":"todd","manner":"excitedly","say":"Oh!"}
 {"who":"michael","say":[{"act":"sees Holly and Todd shaking hands in the conference room"}," Yes! The Pack is back! Ladies and gentlemen, I would like to introduce you to a man who needs no introduction, probably because most of you have done it with him. Just kidding he wouldn't be interested in any of you. In all seriousness, Todd Packer, is a permanent salesman at this branch. And I would like to invite you to welcome him with open arms."]}
 {"who":"kevin","say":"Yes!"}
 {"who":"jim","say":"What!?"}
@@ -116,7 +116,7 @@
 {"who":"pam","say":"Sorry Andy."}
 {"scene":13}
 {"who":"todd","say":["Hey what's going on you guys? ",{"act":"walking into the kitchen with Holly, Dwight, and Kevin, with whom he fist bumps"}," Yeahh! Three muska-queers!"]}
-{"who":"kevin","say":[{"act":"giggling"}," Mean but good!"]}
+{"who":"kevin","manner":"giggling","say":"Mean but good!"}
 {"who":"holly","say":"So, Todd, this must be nice for you getting off the road. You get to spend some time with your daughter."}
 {"who":"todd","say":["I don't know, I love her and all, but she turned into a bitch. Mostly she's great, but some days she acts like her mom. ",{"act":"Holly is un-amused"}]}
 {"who":"holly","say":"Well, some girls go through a phase."}
@@ -136,7 +136,7 @@
 {"who":"pam","say":"I'm not freaking out, Andy."}
 {"who":"andy","say":"-take a few breaths, and then I ask myself:"}
 {"scene":15}
-{"who":"todd","say":[{"act":"to Jim"}," So you two are married to each other now, right?"]}
+{"who":"todd","to":"jim","say":"So you two are married to each other now, right?"}
 {"who":"jim","say":"Yeah."}
 {"who":"todd","say":"That's sweet. How's the sex?"}
 {"who":"jim","say":[{"act":"continues working"}]}
@@ -159,7 +159,7 @@
 {"who":"jim","say":"Here we go."}
 {"who":"dwight","say":"Pepto-Bismol, in his hot chocolate."}
 {"who":"jim","say":"You've gotta stop with the hot chocolate stuff. I was thinking we can jam his drawers, so they only comes out two inches, then he can see everything in them but he can't get to them."}
-{"who":"dwight","say":[{"act":"mocking"}," Ooh does Edgar Allan Poe know about that one? So sinister! That wouldn't annoy a person at all! Where do you come up with this stuff?"]}
+{"who":"dwight","manner":"mocking","say":"Ooh does Edgar Allan Poe know about that one? So sinister! That wouldn't annoy a person at all! Where do you come up with this stuff?"}
 {"who":"jim","say":"Okay! Well this isn't my best, but call Froggy101, say that we're the tour manager for Justin Bieber, and we're giving away free tickets, we give him a number to call for the tickets, and it's his own number."}
 {"who":"dwight","say":"Who is Justice Beaver?"}
 {"who":"jim","say":"He... It's a crime fighting beaver."}
@@ -216,7 +216,7 @@
 {"who":"kelly","say":"Don't do it Kevin, that's the fake kind of apology."}
 {"who":"michael","say":"Okay, go back to the annex."}
 {"who":"kelly","say":"This is textbook. It's so uncool. Ryan does this to me all the time. Like it's some offense to have feelings. Don't do it Kevin."}
-{"who":"ryan","say":[{"act":"muttering"}," Sometimes you over react."]}
+{"who":"ryan","manner":"muttering","say":"Sometimes you over react."}
 {"who":"oscar","say":"Michael how's this supposed to work? Packer's gonna keep saying terrible things, and then he's just gonna make half-assed apologies. And we're back to square one."}
 {"who":"todd","say":"Okay. You want an apology? Here it goes. Kevin, I am so sorry. You are skinny, and you are a genius."}
 {"who":"michael","say":["That-That was maybe too much. Packer is a survivor of divorce Stanley. Packer doesn't speak with his child, Meredith. Packer never lived up to his parent's expectations, Andy. ",{"act":"Andy looks confused and shrugs"}," Angela loves pussy cats, and Packer loves-"]}
@@ -274,7 +274,7 @@
 {"scene":28}
 {"who":"holly","say":"I'm sorry about your friend."}
 {"who":"michael","say":"Nah, he's an ass."}
-{"who":"holly","say":[{"act":"Brooklyn accent"}," You ahh."]}
+{"who":"holly","manner":"Brooklyn accent","say":"You ahh."}
 {"who":"michael","say":[{"act":"imitating"}," You ahh."]}
 {"who":"holly","say":"What ah you wicked smaht?"}
 {"who":"michael","say":"No you ahh."}

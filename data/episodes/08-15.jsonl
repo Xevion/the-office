@@ -112,7 +112,7 @@
 {"who":"todd-packer","say":"I can do it."}
 {"who":"dwight","say":["Mmm! ",{"act":"screams, pulls down screen"}," There we go."]}
 {"scene":16}
-{"who":"dwight","say":[{"act":"on phone"}," Yes, a complete inability to pass gas, pervert. Ugh, yeah, it's tender. It can't be appendicitis, I eat more than enough bacon. Okay, what poison mimics the symptoms of appendicitis? Oh, you don't know? Hold on. ",{"act":"to Jim"}," What kind of poison did you use?"]}
+{"who":"dwight","manner":"on phone","say":["Yes, a complete inability to pass gas, pervert. Ugh, yeah, it's tender. It can't be appendicitis, I eat more than enough bacon. Okay, what poison mimics the symptoms of appendicitis? Oh, you don't know? Hold on. ",{"act":"to Jim"}," What kind of poison did you use?"]}
 {"who":"jim","say":"Dwight, I didn't poison you. I was kidding."}
 {"who":"dwight","say":["Yeah, I'm gonna need an ambulance. Hold on, I have the address in my phone. ",{"act":"sees chart on screen"}," Hold on. Hold on one second. Uh, quick question. Vice president, uh, who is that? There's no name listed."]}
 {"who":"nellie","say":["Is there not? Maybe I'm just waiting for someone to wow me. ",{"act":"winks"}]}
@@ -225,7 +225,7 @@
 {"scene":31}
 {"who":"dwight","say":"Anderson's three pillars of retail. Crucial. So important. Next. Are there any questions?"}
 {"who":"nellie","say":"What are the three pillars of retail?"}
-{"who":"erin","say":[{"act":"whispers"}," Convenience."]}
+{"who":"erin","manner":"whispers","say":"Convenience."}
 {"who":"dwight","say":"Ingredients."}
 {"who":"erin","say":"Service."}
 {"who":"dwight","say":"Burgers."}

@@ -215,7 +215,7 @@
 {"who":"darryl","say":"C'mon Gwenneth."}
 {"who":"gwenneth","say":"Sad."}
 {"scene":27}
-{"who":"david-wallace","say":[{"act":"on phone"}," This is David."]}
+{"who":"david-wallace","manner":"on phone","say":"This is David."}
 {"who":"michael","say":["Hey David, this is Michael Scott.  ",{"act":"Jim pushes speaker phone button"},"  Michael Scott here."]}
 {"who":"david-wallace","say":"Yep."}
 {"who":"michael","say":"Just wanted to talk to you about  Jim Halpert.  I understand that he did not receive the promotion.  And I wanted to see what I could do to nudge you in the right direction."}
@@ -256,7 +256,7 @@
 {"who":"erin","say":"Should I tell him you'll call him back?"}
 {"who":"michael","say":"I, yeah... no, I'll tell him myself.  Let's both."}
 {"scene":31}
-{"who":"michael","say":[{"act":"on phone"}," Hello."]}
+{"who":"michael","manner":"on phone","say":"Hello."}
 {"who":"david-wallace","say":"Hey Michael, you got Jim there with you?"}
 {"who":"michael","say":"No, it's just us."}
 {"who":"david-wallace","say":"Actually, can you call Jim in? I want him on, please."}

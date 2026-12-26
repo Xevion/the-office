@@ -57,14 +57,14 @@
 {"who":"eric","say":"So, the staff?"}
 {"who":"toby","say":"Mm-hmm."}
 {"who":"eric","say":"Are people generally happy?"}
-{"who":"toby","say":[{"act":"laughing"}," Happy's a funny word."]}
+{"who":"toby","manner":"laughing","say":"Happy's a funny word."}
 {"who":"eric","say":"In what way?"}
 {"who":"toby","say":["You know, uh, what does it mean to be happy. ",{"act":"shakes head"}," Keep philosophers busy for awhile."]}
 {"who":"eric","say":"So... generally?"}
 {"who":"toby","say":"Yes."}
 {"who":"eric","say":"Generally."}
 {"who":"toby","say":["Generally happy. ",{"act":"clip montage"}]}
-{"who":"eric","say":[{"act":"whispering"}," Generally happy."]}
+{"who":"eric","manner":"whispering","say":"Generally happy."}
 {"scene":12}
 {"who":"eric","say":"What about non-safety issues, in terms of liability? Sexual harassment. Anything like that?"}
 {"who":"toby","say":"Oh, I don't know."}
@@ -94,7 +94,7 @@
 {"scene":15}
 {"who":"eric","say":["Is anyone near retirement age? ",{"act":"Michael and Toby look at each other - Creed clip montage"}]}
 {"scene":16}
-{"who":"eric","say":[{"act":"on the phone"}," Hey, uh, yeah, I finally got a chance to sit down with HR. So... well, I think I'm gonna be here for awhile."]}
+{"who":"eric","manner":"on the phone","say":"Hey, uh, yeah, I finally got a chance to sit down with HR. So... well, I think I'm gonna be here for awhile."}
 {"scene":17}
 {"who":"michael","say":["This is a building where friends become lovers and lovers become sexually interactive. ",{"act":"to Toby"}," Right? Would you agree with that?"]}
 {"who":"toby","say":"Michael, this is really inappropriate to talk about."}

@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"michael","say":[{"act":"to Jim"}," Hey, you ready?"]}
+{"who":"michael","to":"jim","say":"Hey, you ready?"}
 {"who":"michael","say":["All right, all right, secret sign. Hey, Ryan. ",{"act":"Ryan holds up his bag"}," Very good. Excellent, excellent."]}
 {"who":"dwight","say":"Michael!"}
 {"scene":2}
@@ -9,16 +9,16 @@
 {"who":"dwight","say":"Michael, can I talk to you, please? Privately? In your office? I think I should be on the team."}
 {"who":"michael","say":"No. And that's not me being mean, Dwight. That is based on your past behavior."}
 {"who":"dwight","say":"Oh, please."}
-{"who":"michael","say":[{"act":"to camera"}," When I let him come to my pick-up game..."]}
+{"who":"michael","manner":"to camera","say":"When I let him come to my pick-up game..."}
 {"who":"dwight","say":"I apologized for that."}
-{"who":"michael","say":[{"act":"to Dwight"}," I vouched for you."]}
+{"who":"michael","to":"dwight","say":"I vouched for you."}
 {"who":"dwight","say":"Michael, I..."}
 {"who":"michael","say":"I vouched for you in front of Todd Packer, Dwight.  All right, here's what I'm going to do. The hand strikes and gives a flower. You are not going to play basketball. But I need somebody to come in and take over the holiday and weekend work calendar."}
 {"who":"dwight","say":"I can handle that."}
 {"who":"michael","say":"Good. Excellent, it'll be fun. Because corporate, uh, wants someone to be here on Saturday. And so we're going to have to have some people come in on the weekend, and I know nobody's gonna want to do it and I know everybody's gonna complain and bitch and I don't want to have to deal with that."}
 {"who":"dwight","say":"And that's why you have an assistant regional manager."}
 {"who":"michael","say":"Yes it is. Assistant to  the regional manager."}
-{"who":"dwight","say":[{"act":"to camera"}," Same thing."]}
+{"who":"dwight","manner":"to camera","say":"Same thing."}
 {"who":"michael","say":"No, it's not. It's lower, so..."}
 {"who":"dwight","say":"It's close."}
 {"scene":4}
@@ -41,7 +41,7 @@
 {"who":"ryan","say":"Yeah, yeah."}
 {"who":"michael","say":"You still getting it regular man? Huh? I mean, I can tell her it's part of the job!  Rapport!"}
 {"scene":7}
-{"who":"pam","say":[{"act":"on the phone"}," No, no, I know that the warranty's expired, but isn't it supposed to last longer than two years if it isn't defective? OK, fine, three years."]}
+{"who":"pam","manner":"on the phone","say":"No, no, I know that the warranty's expired, but isn't it supposed to last longer than two years if it isn't defective? OK, fine, three years."}
 {"scene":8}
 {"who":"jim","say":"Pam gets a little down.  Her toaster oven broke. Um, which she got at her engagement shower. Um, for a wedding that still has yet to be set... and that was three years ago."}
 {"scene":9}
@@ -54,7 +54,7 @@
 {"who":"michael","say":"All right, see you at one."}
 {"scene":10}
 {"who":"michael","say":"Are we ready for the game?"}
-{"who":"everybody","say":[{"act":"half-heartedly"}," Yeah."]}
+{"who":"everybody","manner":"half-heartedly","say":"Yeah."}
 {"who":"michael","say":"I... yeah, yeah. I know, grumble, grumble. But you would follow me to the ends of the earth, grumbling all the way. Like that, uh, dwarf from Lord of the Rings."}
 {"who":"dwight","say":"Gimli."}
 {"who":"michael","say":"Nerd. That is why you're not on the team."}
@@ -119,7 +119,7 @@
 {"who":"darryl","say":"You're on."}
 {"who":"michael","say":["OK. Cool, you're on. ",{"act":"to Dwight"}," Don't screw this up."]}
 {"scene":13}
-{"who":"michael","say":[{"act":"to camera"}," Classic beginner's mistake, eating before a game."]}
+{"who":"michael","manner":"to camera","say":"Classic beginner's mistake, eating before a game."}
 {"scene":14}
 {"who":"angela","say":["Has anyone seen the first-aid kit? ",{"act":"Dwight holds the kit up"}," How many times have I told you? I'm the safety officer, not you."]}
 {"scene":15}
@@ -131,7 +131,7 @@
 {"who":"pam","say":"Yeah, you're gonna need it."}
 {"who":"jim","say":"Whoa."}
 {"who":"jim","say":"Is that trash talk from Pam?"}
-{"who":"pam","say":[{"act":"laughing"}," I'm just saying, Roy is very competitive."]}
+{"who":"pam","manner":"laughing","say":"I'm just saying, Roy is very competitive."}
 {"who":"jim","say":"Oh."}
 {"who":"pam","say":"And he wants to take the WaveRunners to the lake this Saturday so..."}
 {"who":"jim","say":"Well, I'm going to the outlet mall on Saturday, so if you wanna save big on brand names and Roy has to work, which he will, because I'm also competitive, you should feel free to come along."}
@@ -197,7 +197,7 @@
 {"scene":27}
 {"who":"michael","say":["Football is like rock and roll, it's just bam-bam-boo... And basketball is like jazz, you know? You're kind of... Dupee-doo, dupee-do. It's all downbeat, it's in the pocket, it's like... ",{"act":"singing"}," Dupee-do, dupee-do, dapee-dah..."]}
 {"scene":28}
-{"who":"michael","say":[{"act":"singing"}," Du-du-du-du-dupee-do, de-do-do-do. Du-du-du-du-dupee-do, de-do-do-do. Harlem Globetrotter..."]}
+{"who":"michael","manner":"singing","say":"Du-du-du-du-dupee-do, de-do-do-do. Du-du-du-du-dupee-do, de-do-do-do. Harlem Globetrotter..."}
 {"who":"roy","say":[{"act":"steals the ball, scores, mimics singing"}," Du-du-du-du-dupee-do. Your ball."]}
 {"who":"michael","say":"All right, time, time out. Come on, sales, over here. Bring it in! Come on!"}
 {"who":"michael","say":"What's going on? What's going on? You're playing like a bunch of girls."}
@@ -234,7 +234,7 @@
 {"who":"darryl","say":"Take your shot man!"}
 {"who":"michael","say":"No, no, no, no. That was a flagrant, personal, intentional foul. Right there."}
 {"who":"worker","say":"No it wasn't."}
-{"who":"michael","say":[{"act":"mocking voice"}," Yes, it was. You know what, I'm just being fair."]}
+{"who":"michael","manner":"mocking voice","say":"Yes, it was. You know what, I'm just being fair."}
 {"who":"worker","say":"Oh, really? No, I just put my arm up..."}
 {"who":"michael","say":"Game over. Game over. That is it! I'm sorry, you know? I hate to do it this way but, you know, that's just... we're having a friendly game. It's a shame. This is a damn shame, but we're like a family here and that just, that won't fly."}
 {"who":"angela","say":"This is a cold pack..."}
@@ -250,14 +250,14 @@
 {"who":"lonny","say":"So what's that? We're coming in on Monday, right?"}
 {"who":"michael","say":"Hey, hey..."}
 {"who":"lonny","say":"Monday?"}
-{"who":"michael","say":[{"act":"laughing"}," You guys believed me? Come on. Dogs, you know, you should know me better than that. No, oh, do you think that would've been good for morale? No. No. No. Exactly, no. I'm embarrassed it was even that close though. So... nah, of course, we're coming in Saturday. Good game. Word."]}
+{"who":"michael","manner":"laughing","say":"You guys believed me? Come on. Dogs, you know, you should know me better than that. No, oh, do you think that would've been good for morale? No. No. No. Exactly, no. I'm embarrassed it was even that close though. So... nah, of course, we're coming in Saturday. Good game. Word."}
 {"scene":35}
-{"who":"jim","say":[{"act":"to Pam"}," ...so I talked to the scout, it looks good."]}
+{"who":"jim","to":"pam","say":"...so I talked to the scout, it looks good."}
 {"who":"pam","say":"Mmm-hmm."}
 {"who":"jim","say":"I didn't sign anything."}
 {"who":"roy","say":"Hey baby."}
 {"who":"pam","say":"Hey."}
-{"who":"roy","say":[{"act":"to Jim"}," Look at Larry Bird. Larry Legend."]}
+{"who":"roy","to":"jim","say":"Look at Larry Bird. Larry Legend."}
 {"who":"pam","say":["Yeah, he's, uh, pretty good, huh? ",{"act":"to Roy"}," Let's get you into a tub."]}
 {"who":"roy","say":"Yeah? Let's get you into a tub."}
 {"scene":36}
@@ -276,7 +276,7 @@
 {"who":"michael","say":"Uh..."}
 {"who":"dwight","say":["In your office? ",{"act":"in Michael's office"}," You know that is why you have an assistant regional manager."]}
 {"who":"michael","say":"Yes, yes. Assistant to  the regional manager."}
-{"who":"dwight","say":[{"act":"to camera"}," Same thing."]}
+{"who":"dwight","manner":"to camera","say":"Same thing."}
 {"who":"michael","say":"No, it's not. It's lower."}
 {"who":"dwight","say":"It's close."}
 {"who":"michael","say":"What was that?"}
@@ -302,23 +302,23 @@
 {"who":"kevin","say":"It's a Steve Miller Tribute Band."}
 {"who":"dwight","say":"I tell you what. You give me a tape of your band and a tape of the Steve Miller Band and I'll get back to you. That is all."}
 {"scene":42,"deleted":4}
-{"who":"todd-packer","say":[{"act":"on the phone"}," Mello."]}
+{"who":"todd-packer","manner":"on the phone","say":"Mello."}
 {"who":"michael","say":"Packer. Pac-man."}
 {"who":"todd-packer","say":"Whoa. Hey."}
 {"who":"michael","say":["Pac-man ",{"act":"imitating the noises of the video game Pac-man eating dots"}]}
-{"who":"todd-packer","say":[{"act":"on the phone"}," Is this Michael Scott? My secret lover. My intercom, I told you never to call me here. Never! ",{"act":"Michael's laughing"}]}
+{"who":"todd-packer","manner":"on the phone","say":["Is this Michael Scott? My secret lover. My intercom, I told you never to call me here. Never! ",{"act":"Michael's laughing"}]}
 {"who":"michael","say":"I'm not your lover! I'm am not Michael Scott, I am Dr. Bergerstein. Your proctologist."}
-{"who":"todd-packer","say":[{"act":"on the phone"}," Bergerstein!"]}
+{"who":"todd-packer","manner":"on the phone","say":"Bergerstein!"}
 {"who":"michael","say":["Ah, yes. Ah. ",{"act":"laughs"}]}
-{"who":"todd-packer","say":[{"act":"on the phone"}," Bergerstein!"]}
+{"who":"todd-packer","manner":"on the phone","say":"Bergerstein!"}
 {"who":"michael","say":"It's not a Jewish joke, so don't worry."}
-{"who":"todd-packer","say":[{"act":"on the phone"}," I want my money back you greedy Hebrew. Bergerstein!"]}
+{"who":"todd-packer","manner":"on the phone","say":"I want my money back you greedy Hebrew. Bergerstein!"}
 {"who":"michael","say":[{"act":"clears throat"}," No, hey, hey , hey. You know what I just wanted to remind you about the game today. One 'o clock. Big game, big game."]}
 {"who":"todd-packer","say":[{"act":"sounds sick on the phone"}," I can't make it."]}
 {"who":"michael","say":"Mmm. No, you said you could man. We're counting on ya. You know you're playing point guard."}
-{"who":"todd-packer","say":[{"act":"on the phone"}," I... I'm not coming."]}
+{"who":"todd-packer","manner":"on the phone","say":"I... I'm not coming."}
 {"who":"michael","say":"No. Hey... I mean, although it's just for fun, you know we want... I was counting on you man."}
-{"who":"todd-packer","say":[{"act":"on the phone"}," Oh, God! Stop whining. You know, you only come to the pick up game once a year. You little bitch. ",{"act":"Michael picks up phone, takes it off speakerphone"}," All right, yup. Hey, okay. No problem, you know, best you can do. Hey, you know. Hey, nice talking to you too. All right take care. ",{"act":"sighs"}," Michael Scoot. That's funny. He's a good friend."]}
+{"who":"todd-packer","manner":"on the phone","say":["Oh, God! Stop whining. You know, you only come to the pick up game once a year. You little bitch. ",{"act":"Michael picks up phone, takes it off speakerphone"}," All right, yup. Hey, okay. No problem, you know, best you can do. Hey, you know. Hey, nice talking to you too. All right take care. ",{"act":"sighs"}," Michael Scoot. That's funny. He's a good friend."]}
 {"scene":43,"deleted":5}
 {"who":"dwight","say":[{"act":"eating Tootsie Rolls from Angela's candy on her desk"}," Mmm. Good. Mmm."]}
 {"who":"angela","say":["They're one per person. ",{"act":"points to sign \"Please take one!!"}]}

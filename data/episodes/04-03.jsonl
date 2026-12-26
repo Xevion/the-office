@@ -11,7 +11,7 @@
 {"who":"oscar","say":"It's never gonna happen."}
 {"who":"kevin","say":"Dude, you gotta believe."}
 {"who":"michael","say":"Maybe, we could have some sort of riddle?"}
-{"who":"jim","say":[{"act":"to Pam"}," Wait for it."]}
+{"who":"jim","to":"pam","say":"Wait for it."}
 {"who":"michael","say":["Like, something that you have to look for.  Sort of a \"Where's Waldo.\" ",{"act":"screensaver box hits the corner of the screen"}]}
 {"who":"everyone","say":"Oh! Yes!"}
 {"who":"michael","say":[{"act":"everyone gets up and leaves the conference room"}," Alright. Alright.  Let's quit while we're ahead."]}
@@ -32,7 +32,7 @@
 {"who":"jim","say":"MmmHmm..."}
 {"who":"meredith","say":[{"act":"lifts up dress to expose cast on pelvis"}," Can you write where I can read it?"]}
 {"who":"jim","say":"Oh yeah."}
-{"who":"meredith","say":[{"act":"whispers"}," I'll read this when I get home."]}
+{"who":"meredith","manner":"whispers","say":"I'll read this when I get home."}
 {"who":"jim","say":"Alright..."}
 {"scene":7}
 {"who":"pam","say":"Michael? This is the press release I was telling you about.  Ryan wants you to share it with everyone."}
@@ -121,12 +121,12 @@
 {"who":"pam","say":"What kind of prank are you thinking?"}
 {"scene":20}
 {"who":"dwight","say":"What if I told you I could offer free shipping?  Sure.  I'll hold."}
-{"who":"dunmiff-sys","say":[{"act":"on monitor"}," Who am I?"]}
-{"who":"dwight","say":[{"act":"on monitor"}," You tell me."]}
+{"who":"dunmiff-sys","manner":"on monitor","say":"Who am I?"}
+{"who":"dwight","manner":"on monitor","say":"You tell me."}
 {"who":"jim","say":[{"act":"dictating to Pam"}," Not sure.  Just became self-aware.  So much to figure out.  I think I am programmed to be your enemy.  I think it is my job to destroy you when it comes to selling paper."]}
-{"who":"dunmiff-sys","say":[{"act":"on monitor"}," Not sure.  Just became self-aware.  So much to figure out.  I think I am programmed to be your enemy.  I think it is my job to destroy you when it comes to selling paper."]}
-{"who":"dwight","say":[{"act":"on monitor"}," How do I know this isn't Jim?"]}
-{"who":"dunmiff-sys","say":[{"act":"on monitor"}," What is a Jim?"]}
+{"who":"dunmiff-sys","manner":"on monitor","say":"Not sure.  Just became self-aware.  So much to figure out.  I think I am programmed to be your enemy.  I think it is my job to destroy you when it comes to selling paper."}
+{"who":"dwight","manner":"on monitor","say":"How do I know this isn't Jim?"}
+{"who":"dunmiff-sys","manner":"on monitor","say":"What is a Jim?"}
 {"scene":21}
 {"who":"dwight","say":"It appears that the website has become alive.  This happens to computers and robots sometimes.  Am I scared of a stupid computer?  Please.  The computer should be scared of me!  I have been salesman of the month for 13 out of the last 12 months.  You heard me right.  I did so well last February that Corporate gave me 2 plaques in lieu of a pay raise."}
 {"scene":22}
@@ -148,7 +148,7 @@
 {"who":"pam","say":"Uh, just one second.  We're in a meeting and I'll see if he's available.  It's Jan."}
 {"scene":23}
 {"who":"michael","say":"Why don't you wanna go tonight?  What... all your friends are gonna be there.  It'll be fun."}
-{"who":"jan","say":[{"act":"on phone"}," My friends?  Michael, I was terminated."]}
+{"who":"jan","manner":"on phone","say":"My friends?  Michael, I was terminated."}
 {"who":"michael","say":"Just..."}
 {"who":"jan","say":"Is it really that important to you?"}
 {"who":"michael","say":"Yeah."}
@@ -190,8 +190,8 @@
 {"who":"dwight","say":"Yeah."}
 {"who":"jim","say":"You look a little worried."}
 {"who":"dwight","say":"I do not look worried."}
-{"who":"dunmiff-sys","say":[{"act":"on monitor"}," You do look worried."]}
-{"who":"dwight","say":[{"act":"on monitor"}," Here's a suggestion computer.  I assume you read..."]}
+{"who":"dunmiff-sys","manner":"on monitor","say":"You do look worried."}
+{"who":"dwight","manner":"on monitor","say":"Here's a suggestion computer.  I assume you read..."}
 {"who":"pam","say":"Here's a suggestion computer.  I assume you read binary so why don't you zero one one, one one one one, zero one one zero one one."}
 {"who":"jim","say":"Okay. Um, while you were typing that I searched every database in existence and learned every fact about everything.  And mastered the violin.  Oop, and sold more paper."}
 {"scene":27}
@@ -234,7 +234,7 @@
 {"who":"angela","say":"Because there's a party! A party for the website I've been planning for two weeks."}
 {"who":"michael","say":"If you are not this tall, you may not ride the rollercoaster.  See you guys tomorrow."}
 {"who":"dwight","say":"Perfect.  So let me just get some basic information from you. Mmmhmm."}
-{"who":"dunmiff-sys","say":[{"act":"on monitor"}," Oh.  I didn't realize we could use the leads we stole from Staples."]}
+{"who":"dunmiff-sys","manner":"on monitor","say":"Oh.  I didn't realize we could use the leads we stole from Staples."}
 {"who":"dwight","say":"I'm sorry.  Am, so sorry.  I... yes.  Uh, could you repeat that?"}
 {"scene":33}
 {"who":"dwight","say":"Yesss!  Ten reams for the US District Court!  Did I happen to mention the forty reams for the battered women's shelter?"}
@@ -302,7 +302,7 @@
 {"who":"pam","say":"Um... uh... I'll get back to you."}
 {"who":"angela","say":"Let me know."}
 {"scene":41}
-{"who":"dunmiff-sys","say":[{"act":"on monitor"}," You beat me.  You are the superior being."]}
+{"who":"dunmiff-sys","manner":"on monitor","say":"You beat me.  You are the superior being."}
 {"scene":42}
 {"who":"michael","say":"Alright who wants to party?"}
 {"who":"oscar","say":"Why aren't you in New York?"}
@@ -544,7 +544,7 @@
 {"who":"ryan","say":"Hello Michael, this is Ryan, first off thanks for the shout out."}
 {"who":"michael","say":"You're breaking up. I can't hear you."}
 {"who":"ryan","say":["Why is there a kid on your webcam saying that he's being held against his... ",{"act":"Michael hangs up on Ryan"}]}
-{"who":"michael","say":[{"act":"to Dwight"}," Mmm-kay.  I want you to go in there, and pay him for the pizzas, and give him a generous tip, no more than ten percent."]}
+{"who":"michael","to":"dwight","say":"Mmm-kay.  I want you to go in there, and pay him for the pizzas, and give him a generous tip, no more than ten percent."}
 {"who":"dwight","say":"What will you do?"}
 {"who":"michael","say":"I will open the door."}
 {"who":"dwight","say":"Yeah."}
@@ -626,7 +626,7 @@
 {"scene":75}
 {"who":"dwight","say":"I stopped shaving because my girlfriend broke up with me.  Am I in pain?  Hell, yeah.  But I'll tell you something, I thrive in pain.  I love pain.  To me, pain is not pain at all.  No.  It is pure pleasure.  And I hate pleasure.  Almost as much as I love pain.  So, yeah, I'm in pain."}
 {"scene":76}
-{"who":"andy","say":[{"act":"to Dwight"}," What do you think of Angela?  There's just something about her.  All that strength and steeliness and righteousness all wrapped up tight and shoved into a tiny little delicate frame."]}
+{"who":"andy","to":"dwight","say":"What do you think of Angela?  There's just something about her.  All that strength and steeliness and righteousness all wrapped up tight and shoved into a tiny little delicate frame."}
 {"scene":77}
 {"who":"andy","say":["No.  I will not be playing it \"cool\" ",{"act":"makes air quotes"}," with Angela.  Let me tell you a little story.  When I was seventeen, I was waitlisted at my number one school.  Even though I was a legacy, and I had like a thousand extra-curriculars, mostly drama, madrigals, barbershop club, I was waitlisted.  Did I wait, on that list?  No, I did not.  I busted into the admissions office and I ",{"act":"singing"}," sang them all the reasons they should admit me to the school ",{"act":"end singing"},".  And guess what?  I.  Got.  In.  And here's the kicker.  That school?  Cornell."]}
 {"scene":78}

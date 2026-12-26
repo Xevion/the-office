@@ -149,7 +149,7 @@
 {"who":"kevin","say":"Y'all."}
 {"scene":26}
 {"who":"creed","say":[{"act":"Creed pulls into the parking lot and goes into the office"},"  Sorry I'm late, boss.  What's going on?"]}
-{"who":"michael","say":[{"act":"accent"}," Sir, there has been a murder, and you are a suspect."]}
+{"who":"michael","manner":"accent","say":"Sir, there has been a murder, and you are a suspect."}
 {"who":"creed","say":"OK. Hang on just a second.  Let me just settle in and I'll be right back."}
 {"who":"michael","say":["Very good, very good.  Now, no one was there in the wine cellar. ",{"act":"Creed gets in his car and drives away"}]}
 {"scene":27}
@@ -176,14 +176,14 @@
 {"who":"oscar","say":"I just got an email from corporate, specifically for Accounting to stop all payments to our vendors."}
 {"who":"phyllis","say":"What does that mean?"}
 {"who":"oscar","say":"Well, maybe nothing but it could mean a problem with liquidity-"}
-{"who":"michael","say":[{"act":"accent"}," Whoa. What's this strange Yankee accent coming out of your mouth, son?  This here's Savannah."]}
+{"who":"michael","manner":"accent","say":"Whoa. What's this strange Yankee accent coming out of your mouth, son?  This here's Savannah."}
 {"who":"oscar","say":[{"act":"tries to speak in a high-pitched southern accent"}," This plantation, we're running low on greenbacks.  We're having problems paying the people who give us the seeds and the dirt.  We can't pay... ",{"act":"in regular voice"}," - Michael, I can't - Basically it could mean a lot of things, but it is unprecedented, so it's cause for concern."]}
 {"who":"jim","say":"OK, I'm going back to work."}
 {"who":"michael","say":["No no no no no no no. ",{"act":"accent"}," I'm going to skip forward to a relevant clue.  Here we go."]}
 {"scene":33}
 {"who":"voice-on-cd-player","say":"Well by now you've figured out that ol' Beatrix Bourbon was the killer."}
 {"who":"phyllis","say":"Michael, I was doing so well."}
-{"who":"michael","say":[{"act":"accent"}," Are you going to believe that? That is a mis- that's a misdirection.  We still don't know who the murderer is.  ",{"act":"everyone leaves"}," Nellie Nutmeg, come back in here.  I can't do this myself.  Voodoo Mama Juju... what am I gonna do?"]}
+{"who":"michael","manner":"accent","say":["Are you going to believe that? That is a mis- that's a misdirection.  We still don't know who the murderer is.  ",{"act":"everyone leaves"}," Nellie Nutmeg, come back in here.  I can't do this myself.  Voodoo Mama Juju... what am I gonna do?"]}
 {"scene":34}
 {"who":"jim","say":"OK, so Corporate is still in their meeting."}
 {"who":"kevin","say":"That could be a good sign."}
@@ -192,7 +192,7 @@
 {"who":"kevin","say":"Now, Jim telling us all to work?  I think that is a very good sign."}
 {"who":"angela","say":"Don't just say things."}
 {"who":"jim","say":[{"act":"Michael walks in"}," Oh, hey, Michael. Listen, I brought up those sales targets.  Do you want to-"]}
-{"who":"michael","say":[{"act":"accent"}," I do believe you have me mistaken, my name is Caleb Crawdad. Y'all skedaddled way too soon.  We need to reopen this case."]}
+{"who":"michael","manner":"accent","say":"I do believe you have me mistaken, my name is Caleb Crawdad. Y'all skedaddled way too soon.  We need to reopen this case."}
 {"who":"jim","say":"No, you're not reopening the case.  The case is closed."}
 {"who":"michael","say":"No it ain't."}
 {"scene":35}
@@ -201,11 +201,11 @@
 {"who":"andy","say":"Just thinking about Weekend at Bernie's.  It's funny, the guy's dead the whole time."}
 {"who":"erin","say":"I haven't seen it."}
 {"who":"andy","say":"Speaking of weekends, you excited about our date this weekend?"}
-{"who":"erin","say":[{"act":"accent"}," Of course, Nathaniel."]}
+{"who":"erin","manner":"accent","say":"Of course, Nathaniel."}
 {"who":"andy","say":"Yeah, OK."}
-{"who":"erin","say":[{"act":"accent"}," Where are you taking me?"]}
-{"who":"andy","say":[{"act":"accent"}," Well, finest steakhouse in all Savannah."]}
-{"who":"erin","say":[{"act":"accent"}," Savannah?  That's a far way from Scranton."]}
+{"who":"erin","manner":"accent","say":"Where are you taking me?"}
+{"who":"andy","manner":"accent","say":"Well, finest steakhouse in all Savannah."}
+{"who":"erin","manner":"accent","say":"Savannah?  That's a far way from Scranton."}
 {"who":"andy","say":"Did you mean a real date?"}
 {"who":"erin","say":["No. ",{"act":"laughs"}," Did you?"]}
 {"who":"andy","say":["Totally... not. ",{"act":"Erin gets up and walks away"}]}
@@ -246,7 +246,7 @@
 {"who":"jim","say":"Today of all days..."}
 {"who":"michael","say":["No, you shut up.  They need this game, Jim.  Let us have this stupid little game, alright? ",{"act":"Jim nods"}]}
 {"scene":44}
-{"who":"michael","say":[{"act":"accent"}," Oh, you startled me.  My stars, my heart nearly leapt out of my chest.  What can I do you for?"]}
+{"who":"michael","manner":"accent","say":"Oh, you startled me.  My stars, my heart nearly leapt out of my chest.  What can I do you for?"}
 {"who":"erin","say":"Wallace is on the phone.  He's returning your call."}
 {"who":"michael","say":"Detective Wallace?"}
 {"who":"erin","say":"I don't think so.  I think it's David Wallace from Dunder Mifflin."}
@@ -293,6 +293,6 @@
 {"who":"jim","say":"Andy revealed himself to be a double agent.  At which point Dwight felt comfortable revealing that he also was double agent.  And then Michael announced to everybody that - get this- he was a double agent.  Oh, and it is 6:00."}
 {"scene":51}
 {"who":"jim","say":[{"act":"Michael, Dwight, Andy and now Pam are in the circle and training their 'weapons' on each other, Jim walks in"},"  Really?"]}
-{"who":"pam","say":[{"act":"accent"}," It wasn't me.  I'm not goin' down for this!"]}
+{"who":"pam","manner":"accent","say":"It wasn't me.  I'm not goin' down for this!"}
 {"who":"jim","say":"Yeah, I want to go home."}
 {"who":"pam","say":["Get the keys out of my purse, start the car. ",{"act":"Jim and Pam slowly back out of the office, Pam has her weapon trained on everyone and then they run out"}]}

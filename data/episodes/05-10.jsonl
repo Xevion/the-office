@@ -50,7 +50,7 @@
 {"who":"jim","say":["Stupid.  Everyone knows to ask for a hundred more wishes. ",{"act":"Pam laughs"}," Dumb."]}
 {"who":"andy","say":[{"act":"sitting on floor playing the sitar"}," Hey, hey... Ange... check it out.  ",{"act":"sings"}," There's a place in France where the naked ladies dance. ",{"act":"laughs"}]}
 {"who":"angela","say":"Really Andy? It's Christmas and your singing about nudity and France."}
-{"who":"andy","say":[{"act":"sings"}," There's a hole in the wall where the men can see it all."]}
+{"who":"andy","manner":"sings","say":"There's a hole in the wall where the men can see it all."}
 {"scene":14}
 {"who":"michael","say":"Jim, Jim...."}
 {"who":"jim","say":"What is it?"}
@@ -93,7 +93,7 @@
 {"who":"oscar","say":"Now? It's our Christmas party."}
 {"who":"michael","say":"We'll do it quickly."}
 {"who":"jim","say":"Well what if we can't do it quickly."}
-{"who":"michael","say":[{"act":"mimicking"}," What if we can't do it quickly? What if we cant do it-"]}
+{"who":"michael","manner":"mimicking","say":"What if we can't do it quickly? What if we cant do it-"}
 {"who":"oscar","say":"Do you know how to do an intervention?"}
 {"who":"michael","say":"Hey, shut up. Here we go. Everybody gather up."}
 {"scene":24}
@@ -216,7 +216,7 @@
 {"who":"meredith","say":"Yeah that's better."}
 {"who":"michael","say":"We're party girls."}
 {"scene":42}
-{"who":"toby","say":[{"act":"on phone"}," Hey Sasha, it's daddy.  Have you ever heard of this doll , Princess Unicorn?"]}
+{"who":"toby","manner":"on phone","say":"Hey Sasha, it's daddy.  Have you ever heard of this doll , Princess Unicorn?"}
 {"who":"sasha","say":[{"act":"shouting excitedly over the phone"}," Daddy, daddy, daddy!!"]}
 {"who":"toby","say":"No, No, No.  No, I'm just curious if you've heard of it."}
 {"scene":43}

@@ -3,7 +3,7 @@
 {"scene":2}
 {"who":"creed","say":["Do I love being manager?... I love my kids. I love real estate. ",{"act":"slowly getting more excited"}," I love ceramics. I love my job. I-I love wrestling."]}
 {"scene":3}
-{"who":"creed","say":[{"act":"to Jordan"}," Find out what language this is. ",{"act":"speaking in strange language"}]}
+{"who":"creed","to":"jordan","say":["Find out what language this is. ",{"act":"speaking in strange language"}]}
 {"scene":4}
 {"who":"creed","say":[{"act":"running a meeting in the conference room"}," Okay, team building! On this side of the room, Stanley, Phyllis, Jim, Ted, Elroy, ",{"act":"camera switches to show only Meredith and Kevin have attended the meeting, Jim walks by and sees this"}," and this side of the room, Pam, Meredith, Phyllis, Creed..."]}
 {"scene":5}
@@ -81,7 +81,7 @@
 {"who":"jim","say":"Heh. We think that 25 cents a mile is pretty generous."}
 {"who":"warren","say":"How about 27? And uh, when I make long-distance calls, will they be monitored or is it on the honor system?"}
 {"scene":18}
-{"who":"angela","say":[{"act":"on phone"}," Okay. ",{"act":"hangs up, smiling"}," How odd, a very unusual phone call from the Senator's office. The Senator wants me to have lunch with him at The Botanical Gardens."]}
+{"who":"angela","manner":"on phone","say":["Okay. ",{"act":"hangs up, smiling"}," How odd, a very unusual phone call from the Senator's office. The Senator wants me to have lunch with him at The Botanical Gardens."]}
 {"who":"kevin","say":"The Botanical Gardens, Scranton's hidden gem. Don't eat any berries you don't recognize."}
 {"scene":19}
 {"who":"toby","say":"How will your experience selling refinery equipment translate to our smaller scale here?"}
@@ -158,7 +158,7 @@
 {"who":"meredith","say":"Tell us the freaking story!"}
 {"who":"kevin","say":"Yeah! Tell us a story."}
 {"who":"angela","say":"Okay. He took me to the replica of Monet's Japanese bridge, and then he put this flower behind my ear, which normally, I would hate, 'cause it's so civil rightsy. Then he got down on one knee, and he said, will you be a Senator's wife?"}
-{"who":"pam","say":[{"act":"laughing"}," Oh-ho-ho! He talked about himself in the third person?"]}
+{"who":"pam","manner":"laughing","say":"Oh-ho-ho! He talked about himself in the third person?"}
 {"who":"angela","say":["Yes, Pam. Not everyone is as informal as you and Jim. ",{"act":"imitating Jim's voice"}," Oh, hey Pam, dude, whatever, wanna marry me? ",{"act":"Erin, Kelly, and Meredith laugh"}]}
 {"who":"pam","say":"That's not accurate."}
 {"who":"angela","say":["Then I saw flashes. Reporters were there. They always find us. And everyone was crying, even his aide. ",{"act":"camera pans and shows Oscar in disbelief"}]}
@@ -187,16 +187,16 @@
 {"who":"gabe","say":"Critical thinking. Common, on-the-spot question asked in an interview."}
 {"who":"andy","say":"Okay. Let me think... are you counting car windows?"}
 {"who":"gabe","say":"No... How far away is the Sun?"}
-{"who":"andy","say":[{"act":"happily"}," Uh, 93 million miles."]}
-{"who":"jim","say":[{"act":"to Gabe"}," Is it?"]}
+{"who":"andy","manner":"happily","say":"Uh, 93 million miles."}
+{"who":"jim","to":"gabe","say":"Is it?"}
 {"who":"andy","say":["Yeah! And the diameter of the Sun is 870,000 miles, which makes it 109 times wider than the Earth, and... ",{"act":"Gabe looks visibily annoyed"}," 333,000 times heavier than the Earth,..."]}
 {"who":"gabe","say":["Shut up about the Sun! SHUT UP about the SUN! ",{"act":"slams fist, hurting his hand"}]}
 {"scene":37}
 {"who":"andy","say":[{"act":"alone in his car"}," I am unhappy with the confusing and, at times, confrontational nature of that meeting. I wanted it to go better. I WANTED IT TO GO BETTER!!"]}
 {"scene":38}
-{"who":"darryl","say":[{"act":"on phone"}," Yes, there used to be a paper clip that would pop up and say \"Looks like you are writing a letter or resume. Would you like help? I believe his name was... ",{"act":"looks embarrassed at camera"}," Clippy."]}
+{"who":"darryl","manner":"on phone","say":["Yes, there used to be a paper clip that would pop up and say \"Looks like you are writing a letter or resume. Would you like help? I believe his name was... ",{"act":"looks embarrassed at camera"}," Clippy."]}
 {"scene":39}
-{"who":"creed","say":[{"act":"on phone"}," First of all, I want to thank you for your years of patronizing our company. I've got some bad news. We're going out of business. ",{"act":"covers phone, whispers to Pam"}," Saving face. ",{"act":"uncovers phone"}," Yep, yep. I understand that. Basically everything is falling apart here. Pam looks around the office and realizes only she has overheard this]"]}
+{"who":"creed","manner":"on phone","say":["First of all, I want to thank you for your years of patronizing our company. I've got some bad news. We're going out of business. ",{"act":"covers phone, whispers to Pam"}," Saving face. ",{"act":"uncovers phone"}," Yep, yep. I understand that. Basically everything is falling apart here. Pam looks around the office and realizes only she has overheard this]"]}
 {"scene":40}
 {"who":"pam","say":"How is this on me?"}
 {"scene":41}
@@ -244,7 +244,7 @@
 {"scene":45}
 {"who":"oscar","say":"Pam... I think Robert is gay."}
 {"who":"pam","say":["The Senator? ",{"act":"Oscar nods"}," He was married before, and he has a kid."]}
-{"who":"oscar","say":[{"act":"whispers"}," So!?"]}
+{"who":"oscar","manner":"whispers","say":"So!?"}
 {"who":"pam","say":"And don't say that thing about how lots of gay guys have kids."}
 {"who":"oscar","say":"I have a very strong suspicion."}
 {"who":"pam","say":"Did you see him at a bathhouse?"}
@@ -329,7 +329,7 @@
 {"who":"jo","say":"Coordinated and implemented receipt storage and delivery of over 2.5 billion units of inventory. 2.5 billion, Darryl? 2.5 billion units of what?"}
 {"who":"darryl","say":"Paper material, ma'am."}
 {"who":"jo","say":"Paper material?"}
-{"who":"darryl","say":[{"act":"softly"}," Pieces of paper. ",{"act":"Jo rolls her eyes"}]}
+{"who":"darryl","manner":"softly","say":["Pieces of paper. ",{"act":"Jo rolls her eyes"}]}
 {"who":"dwight","say":[{"act":"clears throat"}," Jo, may I speak to you for a second?"]}
 {"who":"jo","say":"Or what? You gonna shoot me?"}
 {"who":"dwight","say":"Ha ha ha! Ha ha ha! Ohh, I enjoy laughing at my mistakes, because I've learned so much from them. I'd like to be interviewed for the position."}
@@ -355,7 +355,7 @@
 {"who":"kelly","say":["Uh,... can it be in private? ",{"act":"to Gabe"}," Don't worry, it's not about you. ",{"act":"Gabe smiles and leaves"}," As Minority Executive, I think it's my responsibility to let you know that Gabe is gross. I don't think it's professional that he was sleeping with the receptionist, and then when Erin dumped him, so that she could be with Andy, he became a total crazy stalker psycho."]}
 {"who":"jo","say":["Welcome to Scranton, Jo. Land of a thousand problems only you can fix. ",{"act":"Jo's phone starts vibrating, she picks it up and sees Dwight has texted her \"Dwight's ability as a manager has lead him to higher levels of proffesional success,\""}," Oh for god's sake. He's texting me his resume one line at a time. These are costing me ten cents a piece, you jackass! I'm roaming!"]}
 {"scene":57}
-{"who":"creed","say":[{"act":"to Jordan"}," Get me our biggest client on the phone, right this instant. ",{"act":"closes his office door"}]}
+{"who":"creed","to":"jordan","say":["Get me our biggest client on the phone, right this instant. ",{"act":"closes his office door"}]}
 {"who":"jordan","say":"Who is our biggest client?"}
 {"who":"pam","say":"Uh, just put him through to me."}
 {"who":"jordan","say":[{"act":"laughs"}," Okay."]}
@@ -382,7 +382,7 @@
 {"who":"jo","say":["I want to talk to Dwight Schrute for a second. I want to ask him a question. ",{"act":"Gabe gets up to leave"}," If he isn't here in sixty seconds..."]}
 {"who":"dwight","say":["Uhh. Wait. Wait! No. Stop! Stop. Jo... ",{"act":"takes off sunglasses and reveals his face"}," It's me. I'm Dwight."]}
 {"who":"jim","say":[{"act":"looks extremely confused"}," No. No! Wait, but, I mean, you're Dwight, and then... he's the... ",{"act":"trails off"}]}
-{"who":"dwight","say":[{"act":"whispers"}," Yeah."]}
+{"who":"dwight","manner":"whispers","say":"Yeah."}
 {"who":"jim","say":[{"act":"looks astonished"}," Ohhhh!"]}
 {"who":"gabe","say":"Very unprofessional, \"Jacques.\" Or, should I say, Dwight."}
 {"who":"jo","say":"Let's just say I had hired this Jack Souvenir. Then what?"}
@@ -437,7 +437,7 @@
 {"scene":64}
 {"who":"andy","say":["Erin's my best friend in this office, hands down, but... when she asked me out, I just didn't have that feeling, you know? ",{"act":"clip jumps ahead"}," Aren't there some things that you really want to like, but you just can't... seem to like it, like, Mad Men... or football... ",{"act":"clips jumps ahead"}," Let's not forget, Erin chose Gabe over me. That happened. I'm not going to apologize for getting over her, okay? I'm sorry. ",{"act":"clip jumps ahead"}," I would go for someone who's more... she's great, though."]}
 {"scene":65}
-{"who":"angela","say":[{"act":"loudly"}," Stanley, I won't be able to invite everyone to the wedding, because we want to keep it to 350."]}
+{"who":"angela","manner":"loudly","say":"Stanley, I won't be able to invite everyone to the wedding, because we want to keep it to 350."}
 {"who":"stanley","say":"I'll get over it."}
 {"who":"angela","say":["I mean, we just have to see how many Senators and members of Congress want to attend, before we can open it up to regular people. Pam, you know how you and Jim did your ironic wedding? ",{"act":"Pam looks confused"}," Do you still have the plans for the dream wedding that you couldn't afford?"]}
 {"who":"pam","say":"That was our dream wedding."}
@@ -554,7 +554,7 @@
 {"scene":77}
 {"who":"robert","say":[{"act":"chuckles"}," I will get offered the job. That's a... call I've received many times. The slight hopefulness in their voice, the pregnant pause... while they wait to hear my response, and then... my response."]}
 {"scene":78}
-{"who":"finger-lakes-guy","say":[{"act":"geeky voice"}," I want the job. I really do. It's just, the rest of my family's in the Finger Lakes right now. I'm supposed to be in the Finger Lakes right now. I told them I was on a hike; snuck away to do this interview. I gotta get back pretty soon; they'll worry. People disappear in the Finger Lakes."]}
+{"who":"finger-lakes-guy","manner":"geeky voice","say":"I want the job. I really do. It's just, the rest of my family's in the Finger Lakes right now. I'm supposed to be in the Finger Lakes right now. I told them I was on a hike; snuck away to do this interview. I gotta get back pretty soon; they'll worry. People disappear in the Finger Lakes."}
 {"scene":79}
 {"who":"dwight","say":["I will run this branch, or I will destroy this branch, or... ",{"act":"shrugs"}," I don't know. Something always works out. ",{"act":"leaves"}]}
 {"scene":80}

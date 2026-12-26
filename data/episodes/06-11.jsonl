@@ -16,8 +16,8 @@
 {"who":"andy","say":"Well if I we're complaining, a lot of people think your Elvis voice is annoying."}
 {"who":"michael","say":"Okay, who said that?"}
 {"who":"andy","say":"I don't-just people.  For the record, I think it's pretty fantastic."}
-{"who":"michael","say":[{"act":"Elvis voice"}," Well, thank you... thank you a lot.  And for what it's worth I think your baby voice is tops."]}
-{"who":"andy","say":[{"act":"baby voice"}," Tank you Mr. Elwis."]}
+{"who":"michael","manner":"Elvis voice","say":"Well, thank you... thank you a lot.  And for what it's worth I think your baby voice is tops."}
+{"who":"andy","manner":"baby voice","say":"Tank you Mr. Elwis."}
 {"who":"michael","say":[{"act":"as Elvis"}," You're welcome, baby."]}
 {"scene":2}
 {"who":"andy","say":"Dr. Tuna, MD, I have some terrible news."}
@@ -159,7 +159,7 @@
 {"who":"teacher","say":"Politicians are always coming around, telling us they're going to fix our schools, promising this and that.  But you, Mr. Scott, you are actually doing it.  You have taught these kids with hard work, that anything is possible.  You are a dream maker and I thank you!  I thank you, I thank you, I thank you, I thank you!  So much."}
 {"scene":20}
 {"who":"lefevre","say":"There were a lot of times over the years where I was pressured to get into the drug game.  But I always thought back to my guardian angel, and the gift that you gave me.  So I just want to thank you for giving me the opportunity to go to college, educate myself, and become the next President Obama."}
-{"who":"michael","say":[{"act":"crying"}," Oh, God.  Oh, God."]}
+{"who":"michael","manner":"crying","say":"Oh, God.  Oh, God."}
 {"scene":21}
 {"who":"jim","say":"Okay, ladies and gentlemen, Welcome.  I know you're all very excited, but no matter who gets this, I just want to say that you are all employees of the monthin my eyes.  And the winner is, employee number nine.  And that is?"}
 {"who":"andy","say":"Number nine, number nine.  Jim Halpert."}
@@ -220,13 +220,13 @@
 {"who":"kelly","say":"I'm going to have some cake."}
 {"scene":29}
 {"who":"stephanie","say":"David Wallace's office."}
-{"who":"dwight","say":[{"act":"imitating Kevin"}," This is Kevin Malone, is David there?"]}
+{"who":"dwight","manner":"imitating Kevin","say":"This is Kevin Malone, is David there?"}
 {"who":"stephanie","say":"No, he's in his weekly staff meeting, can I take a message?"}
 {"who":"dwight","say":"Tell him I'm mad at Jim, because he's asking us to give money to Pam."}
 {"scene":30}
-{"who":"dwight","say":[{"act":"imitating Stanley"}," This is Stanley Hudson.  Jim Halpert is a menace."]}
+{"who":"dwight","manner":"imitating Stanley","say":"This is Stanley Hudson.  Jim Halpert is a menace."}
 {"scene":31}
-{"who":"dwight","say":[{"act":"imitating Toby"}," It's Toby Flenderson.  Listen, things are getting really bad down here."]}
+{"who":"dwight","manner":"imitating Toby","say":"It's Toby Flenderson.  Listen, things are getting really bad down here."}
 {"scene":32}
 {"who":"lefevre","say":"Hey, Mr. Scott."}
 {"who":"michael","say":"Erin, can you give us a second?"}

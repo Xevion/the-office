@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"oscar","say":[{"act":"to camera crew"}," Can you guys come with me for a minute?"]}
+{"who":"oscar","to":"camera-crew","say":"Can you guys come with me for a minute?"}
 {"scene":2}
 {"who":"oscar","say":["I know you saw me with the Senator. I think I'm in love, possibly for the first time. So yes, Senator Lipton and I are having an affair.  I hope that I can count on your sensitivity, maturity and discretion. ",{"act":"turns to see Kevin has overheard him"},"...Why?"]}
 {"scene":3}
@@ -21,7 +21,7 @@
 {"who":"kevin","say":"I really want to. Whatever happens, always remember that."}
 {"who":"oscar","say":"I don't know what that means. Hey, hey-"}
 {"scene":7}
-{"who":"pam","say":[{"act":"On phone"}," Oh, great! Yeah, um, I'll get right back to you. ",{"act":"hangs up"}," Hey guys! Anyone ever heard of Iris Black on the radio?"]}
+{"who":"pam","manner":"On phone","say":["Oh, great! Yeah, um, I'll get right back to you. ",{"act":"hangs up"}," Hey guys! Anyone ever heard of Iris Black on the radio?"]}
 {"who":"creed","say":"Yeah, she hosts the Dr. Laura Show."}
 {"who":"pam","say":["Nope, that's Dr. Laura. Well, her show Biz Whiz wants someone from Dunder Mifflin to come on the air today. Does anybody feel particularly passionate about local business issues? ",{"act":"Dwight raises hand"}]}
 {"who":"dwight","say":"I do! I do. I do. I do. I do."}
@@ -50,7 +50,7 @@
 {"who":"kevin","say":"Yeah, I think this day could get worse."}
 {"who":"angela","say":"What does that mean?"}
 {"who":"oscar","say":"Kevin!"}
-{"who":"kevin","say":[{"act":"to Angela"}," I don't know what you're talking about. ",{"act":"Thumbs up Oscar"}]}
+{"who":"kevin","to":"angela","say":["I don't know what you're talking about. ",{"act":"Thumbs up Oscar"}]}
 {"who":"erin","say":"She could get like sixty packages of Ramen noodles for five bucks. She could eat for a month."}
 {"who":"andy","say":"Alright, what's the grand total? Did we make our nut?"}
 {"who":"darryl","say":"If we sell everything but the boat, your mom should be set for about six months."}
@@ -63,7 +63,7 @@
 {"scene":12}
 {"who":"andy","say":["Yes the boat means everything to my family, but we need the money. Got the memories, don't need the boat. Can't cry about it.  What are you gonna do? Cry about it? ",{"act":"chokes up"}," Excuse me."]}
 {"scene":13}
-{"who":"pam","say":[{"act":"On phone"}," Oh, OK. No problem. Thanks. Hey guys, WPTU called.  The interview's off. They're opening a new cupcake store at the Steamtown Mall and Iris wants to cover that, so..."]}
+{"who":"pam","manner":"On phone","say":"Oh, OK. No problem. Thanks. Hey guys, WPTU called.  The interview's off. They're opening a new cupcake store at the Steamtown Mall and Iris wants to cover that, so..."}
 {"who":"nellie","say":"Well why don't I go and tell Dwight so he can stop being such a complete nipple."}
 {"who":"pam","say":"He's gonna be disappointed."}
 {"who":"jim","say":"Yes. He is. And you know what? We cannot let that happen."}
@@ -117,7 +117,7 @@
 {"who":"andy","say":"Let's do it."}
 {"who":"erin","say":"Let's do it!"}
 {"scene":23}
-{"who":"dwight","say":[{"act":"On speakerphone"}," Iris, let me tell you. David Wallace is the CEO, but he's not hands on."]}
+{"who":"dwight","manner":"On speakerphone","say":"Iris, let me tell you. David Wallace is the CEO, but he's not hands on."}
 {"who":"nellie","say":[{"act":"As Iris"}," So the day-to-day operations are entirely under your command?"]}
 {"who":"dwight","say":"Entirely is the perfect way to describe it, Iris."}
 {"who":"nellie","say":["Uh, excuse me. ",{"act":"reading card held up by Jim"}," I'm being told by my sound engineer, Steve that uh there is a clinking sound coming from your end. Does your shirt have buttons?"]}
@@ -153,7 +153,7 @@
 {"scene":29}
 {"who":"dwight","say":["This is slander, Ms. Black. Slander I say! ",{"act":"Pam tells Jim to leave the conference room"}," I dare you to produce one credible source about this."]}
 {"who":"nellie","say":["Well, as it happens we have with us the foreman of your upstate New York paper mill, Sandra Mc...Sandra Mick ",{"act":"points to Pam"}]}
-{"who":"pam","say":[{"act":"changing voice"}," Good afternoon Iris, it's a pleasure."]}
+{"who":"pam","manner":"changing voice","say":"Good afternoon Iris, it's a pleasure."}
 {"who":"nellie","say":"Let's get straight to the point. Is your paper toxic?"}
 {"who":"pam","say":"No the paper's not toxic."}
 {"who":"dwight","say":"Thank you Sandra!"}
@@ -168,7 +168,7 @@
 {"who":"nellie","say":"Are you insulting my guests?"}
 {"who":"dwight","say":[{"act":"chokes up"}]}
 {"scene":30}
-{"who":"kevin","say":[{"act":"on phone"}," Yeah, I will be right there. Hey Oscar, what if I'm getting a promotion?"]}
+{"who":"kevin","manner":"on phone","say":"Yeah, I will be right there. Hey Oscar, what if I'm getting a promotion?"}
 {"who":"oscar","say":"I hope that's it, Kevin."}
 {"who":"kevin","say":"Me too. Cause then, I would get my own office. And I wouldn't screw up your secret with Angela. I've been really worried about that."}
 {"scene":31}
@@ -264,7 +264,7 @@
 {"who":"erin","say":"Bahamas, Andy."}
 {"who":"andy","say":["Same thing. ",{"act":"To Walt"}," Come on. I need a crew. You should be my crew. Three weeks, open ocean, no booze. You need this. I need it, we need this. Serious bro time, come on."]}
 {"scene":39}
-{"who":"david-wallace","say":[{"act":"On phone"}," Hello?"]}
+{"who":"david-wallace","manner":"On phone","say":"Hello?"}
 {"who":"dwight","say":"David, is that you?"}
 {"who":"david-wallace","say":"Dwight?"}
 {"who":"dwight","say":"Oh, thank god. Oh, thank god. Are you ok? Is everyone ok?"}

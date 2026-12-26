@@ -47,7 +47,7 @@
 {"scene":3}
 {"who":"andy","say":["The warehouse crew won the lottery yesterday. Nine hundred and fifty thousand dollars. And then they quit!...and no one else can focus. ",{"act":"shot shows warehouse crew going wild in the office"}," This is it. This is all on my shoulders. I'm the one who has to tell everyone to get back to work, I'm the one who has to tell Darryl to hire a new warehouse crew. I'm the one who has to say those things."]}
 {"scene":4}
-{"who":"darryl","say":[{"act":"On phone"}," Hello?....Justine! ",{"act":"laughs"}," Nice surprise! How you doin' baby?....Nah. No no, I didn't win. When I got promoted I stop-...what?...Yeah. Yeah, Glenn won....Oh, you wanna call him? Yeah, you should call him, congratulate him. That'll be-...What?....Oh, his number's in your old phone. Oh, you know what? I might have it right- ",{"act":"hangs up"}," Whoops."]}
+{"who":"darryl","manner":"On phone","say":["Hello?....Justine! ",{"act":"laughs"}," Nice surprise! How you doin' baby?....Nah. No no, I didn't win. When I got promoted I stop-...what?...Yeah. Yeah, Glenn won....Oh, you wanna call him? Yeah, you should call him, congratulate him. That'll be-...What?....Oh, his number's in your old phone. Oh, you know what? I might have it right- ",{"act":"hangs up"}," Whoops."]}
 {"scene":5}
 {"who":"darryl","say":"When I worked in the warehouse, I was part of that lotto pool. They won ... playing my birthday."}
 {"scene":6}
@@ -70,7 +70,7 @@
 {"who":"jim","say":"Stop. I'm a barista in your fantasy?"}
 {"who":"pam","say":"Well in your fantasy we're Stephen King characters."}
 {"who":"jim","say":"I don't know about Stephen King, I mean..."}
-{"who":"meredith","say":[{"act":"under her breath"}," get a divorce...get a divorce..."]}
+{"who":"meredith","manner":"under her breath","say":"get a divorce...get a divorce..."}
 {"scene":7}
 {"who":"kelly","say":"I think I would keep working. And for my salary I guess I would take like a dollar a year....I mean obviously I wouldn't come in till noon and I wouldn't do anything I didn't wanna do. I mean I'm getting paid a dollar a year, OK? You can chill."}
 {"scene":8}
@@ -295,7 +295,7 @@
 {"who":"jim","say":"That's alright."}
 {"who":"kevin","say":"No Jim, tell 'em what a name is."}
 {"who":"jim","say":"Doesn't matter what the name is. Señor Loadenstein, that's stupid."}
-{"who":"kevin","say":[{"act":"laughing"}," Señor Loadenstein. Tell 'em why it's called that, Jim."]}
+{"who":"kevin","manner":"laughing","say":"Señor Loadenstein. Tell 'em why it's called that, Jim."}
 {"who":"jim","say":"That's OK, we're good."}
 {"who":"erin","say":"Jim..."}
 {"who":"andy","say":"No, Jim. Tell us why it's called Señor Loadenstein."}

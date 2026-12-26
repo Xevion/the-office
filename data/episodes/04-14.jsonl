@@ -62,7 +62,7 @@
 {"who":"pam","say":"So how much antigravity potion do you want?"}
 {"who":"angela","say":"No! No! You know what? This is not a party-planning committee anymore! And I don't want your foot money, and I feel uncomfortable participating."}
 {"who":"michael","say":"Phyllis, can you do this?"}
-{"who":"phyllis","say":[{"act":"whispers"}," Yes."]}
+{"who":"phyllis","manner":"whispers","say":"Yes."}
 {"scene":12}
 {"who":"pam","say":"Hi, can I help you?"}
 {"who":"holly","say":"Hi. Yes, uh, I'm Holly Flax. I was told to ask for a Mr. Flenderson?"}
@@ -135,7 +135,7 @@
 {"scene":22}
 {"who":"creed","say":"What is wrong with this woman? She's asking about stuff that's nobody's business. \"What do I do?\"... Really, what do I do here? I should've written it down. \"Qua\" something, uh... qua... quar... quibo, qual...quir-quabity. Quabity assuance! No. No, no, no, no, but I'm getting close."}
 {"scene":23}
-{"who":"dwight","say":[{"act":"whispering"}," Have you been introduced to Kevin?"]}
+{"who":"dwight","manner":"whispering","say":"Have you been introduced to Kevin?"}
 {"who":"holly","say":["No. Which one's Kevin? ",{"act":"they glance over at Kevin subtly, who is stifling a giggle"}]}
 {"who":"dwight","say":"He's here on a special work program. He's slow, you know, in his brain."}
 {"who":"holly","say":"Oh. Good for you guys."}
@@ -178,7 +178,7 @@
 {"who":"pam","say":"Okay..."}
 {"who":"toby","say":["I'm gonna... I'll go get one. Stay. ",{"act":"runs out of the office"}]}
 {"scene":27}
-{"who":"jim","say":[{"act":"on the phone"}," So I just got the fax closing the sale, and uh, it's big. It is really big."]}
+{"who":"jim","manner":"on the phone","say":"So I just got the fax closing the sale, and uh, it's big. It is really big."}
 {"who":"ryan","say":"Congratulations!"}
 {"who":"jim","say":"Thanks."}
 {"who":"ryan","say":"Don't interrupt."}
@@ -421,7 +421,7 @@
 {"who":"kevin","say":"Okay, bye."}
 {"who":"holly","say":"Bye. Kevin, I'm really proud of you."}
 {"scene":57}
-{"who":"michael","say":[{"act":"on microphone"}," Alright! Let's hear it for Darryl and his band. ",{"act":"applause"}," You know what? Let's also give a shout-out to Phyllis for this awesome party, huh?"]}
+{"who":"michael","manner":"on microphone","say":["Alright! Let's hear it for Darryl and his band. ",{"act":"applause"}," You know what? Let's also give a shout-out to Phyllis for this awesome party, huh?"]}
 {"who":"pam","say":[{"act":"everyone applauds"}," Yay, Phyllis!"]}
 {"who":"michael","say":["Probably the best one that we have ever had, right? ",{"act":"cheers and applause"}," But the real reason that we are here, is to say goodbye to a guy who we will probably never ever see again. Now, a lot of you know that I am an accomplished songwriter."]}
 {"who":"pam","say":"Song parody writer."}
@@ -434,11 +434,11 @@
 {"who":"pam","say":"I like that one."}
 {"who":"michael","say":["I love to sing them, but I am not going to be doing that today. I am going to be doing something I wrote specifically for Toby. ",{"act":"to band"}," Do you know, um, \"Goodbye Stranger\"? Supertramp?"]}
 {"who":"darryl","say":["Yeah. ",{"act":"music starts"}]}
-{"who":"michael","say":[{"act":"sings"}," It was early morning yesterday... I was up before the dawn... and I really have enjoyed my stay... Toby must be movin' on."]}
+{"who":"michael","manner":"sings","say":"It was early morning yesterday... I was up before the dawn... and I really have enjoyed my stay... Toby must be movin' on."}
 {"scene":58}
 {"who":"pam","say":"I'm gonna to miss Toby. He has a nice, calming presence in the office."}
 {"scene":59}
-{"who":"michael","say":[{"act":"singing"}," Goodbye Toby, it's been nice. Hope you find your paradise..."]}
+{"who":"michael","manner":"singing","say":"Goodbye Toby, it's been nice. Hope you find your paradise..."}
 {"scene":60}
 {"who":"pam","say":"Don't tell him I said this, but I always thought he was kinda cute."}
 {"scene":61}
@@ -516,10 +516,10 @@
 {"scene":68}
 {"who":"pam","say":["Oh look, they're starting. ",{"act":"all watch fireworks display; scattered applause and cheers; Darryl's band plays soft music"}]}
 {"scene":69}
-{"who":"angela","say":[{"act":"to Phyllis"}," Well, I hope you had fun today, because you're never ever throwing a party again."]}
+{"who":"angela","to":"phyllis","say":"Well, I hope you had fun today, because you're never ever throwing a party again."}
 {"scene":70}
 {"who":"jim","say":[{"act":"gets engagement ring from his pocket"}," Hey..."]}
-{"who":"andy","say":[{"act":"on microphone"}," Can I have your attention please? ",{"act":"music stops"}," I was waiting for the right time to do this, and I can't think of a better time than right now, with the music playing, and all our friends around, and fireworks going off... My parents are here! Andrew and Ellen Bernard. Thank you for sharing in this joyous moment. Miss Angela Martin, will you please join me onstage? ",{"act":"Angela shakes her head 'no'"}," Okay, then I will come to you, my flower. ",{"act":"knocks over Darryl's keyboard"}]}
+{"who":"andy","manner":"on microphone","say":["Can I have your attention please? ",{"act":"music stops"}," I was waiting for the right time to do this, and I can't think of a better time than right now, with the music playing, and all our friends around, and fireworks going off... My parents are here! Andrew and Ellen Bernard. Thank you for sharing in this joyous moment. Miss Angela Martin, will you please join me onstage? ",{"act":"Angela shakes her head 'no'"}," Okay, then I will come to you, my flower. ",{"act":"knocks over Darryl's keyboard"}]}
 {"who":"darryl","say":"Unh! Damn it!"}
 {"who":"andy","say":["Angela, will you do me the honor... of giving me your tiny hand in marriage? ",{"act":"shows her a ring"}]}
 {"who":"angela","say":"...Okay."}
@@ -593,7 +593,7 @@
 {"who":"jim","say":"Hi."}
 {"who":"toby","say":"And Pam Beesly."}
 {"who":"holly","say":"Oh, Pam!  Toby says such nice things about you."}
-{"who":"pam","say":[{"act":"to Toby"}," Thank you!"]}
+{"who":"pam","to":"toby","say":"Thank you!"}
 {"who":"jim","say":"He didn't mention me, did he?"}
 {"who":"holly","say":"Oh, no, he said you were a really good salesman."}
 {"who":"jim","say":"Thanks, Toby."}
@@ -615,7 +615,7 @@
 {"who":"meredith","say":["Make your own ",{"act":"bleep"},"in' sandwich."]}
 {"who":"dwight","say":"Will you please?  Make a sandwich.  Now, according to my sources, you have an issue with the new H.R. woman.  Well, so do I.  And so does our secret benefactor.  That's too much peanut butter.  What I propose is a good old-fashioned hazing, and I need your help.  If you choose to accept this mission...Wipe the knife off before you stick it in the jelly.  Have you ever made a sandwich before?  Dammit, Meredith!"}
 {"scene":88}
-{"who":"phyllis","say":[{"act":"on phone"}," Well, who can do a party of this size?  But you're in the business, you must surely know of some other businesses.  Okay, well, I JUST WANT A DAMN DANCE FLOOR!  Sorry. So sorry, I shouldn't have sworn, I'm so sorry.  Um, thanks for your time. ",{"act":"knock on door"},"  What?  Sorry, I shouldn't have said 'what' like that, it was really rude."]}
+{"who":"phyllis","manner":"on phone","say":["Well, who can do a party of this size?  But you're in the business, you must surely know of some other businesses.  Okay, well, I JUST WANT A DAMN DANCE FLOOR!  Sorry. So sorry, I shouldn't have sworn, I'm so sorry.  Um, thanks for your time. ",{"act":"knock on door"},"  What?  Sorry, I shouldn't have said 'what' like that, it was really rude."]}
 {"who":"jim","say":"Scared me.  How's the party planning going?"}
 {"who":"phyllis","say":["Jim, I am so f",{"act":"bleep"},"ed."]}
 {"who":"jim","say":"So it's going great, sounds like."}
@@ -681,7 +681,7 @@
 {"who":"oscar","say":"Totally, they're the best."}
 {"who":"stanley","say":"Corn dogs should be the standard.  Corn dogs should be called hot dogs, and hot dogs should be called bad dogs."}
 {"who":"oscar","say":"Why don't we make corn burgers?"}
-{"who":"stanley","say":[{"act":"chuckling"}," What a messed up world."]}
+{"who":"stanley","manner":"chuckling","say":"What a messed up world."}
 {"who":"oscar","say":"Seriously, do you like my idea?  Corn burgers."}
 {"scene":100}
 {"who":"angela","say":"I need you to make an announcement that this party is a disaster."}

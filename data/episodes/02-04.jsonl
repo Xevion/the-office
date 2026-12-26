@@ -5,7 +5,7 @@
 {"who":"pam","say":"Katy and Jim met in the office. And now I guess they're like going out, or dating, or something. And, uh... I don't know! You know? They're just... She calls him, and they... You know, I'm sorry. I feel like I'm talking really loud. Am I talking really loud?"}
 {"scene":3}
 {"who":"jim","say":"So we're still on for lunch? You're meeting me here? Okay. Great. Bye."}
-{"who":"pam","say":[{"act":"to Jim"}," Hey! You can just give her your extension."]}
+{"who":"pam","to":"jim","say":"Hey! You can just give her your extension."}
 {"who":"jim","say":"Okay."}
 {"scene":4}
 {"who":"michael","say":"Howard, slash Ryan, Ryan Howard is sitting in my office. And he has been a temp here for a couple of months and he's kind of gotten the lay of the land a little bit. Had a few laughs along the way. And now he wants to know what I think."}
@@ -138,7 +138,7 @@
 {"scene":29}
 {"who":"dwight","say":"Is this your car, Ryan?"}
 {"who":"michael","say":"Wow, some pretty big books back there, huh?"}
-{"who":"ryan","say":[{"act":"to Dwight"}," Don't..."]}
+{"who":"ryan","to":"dwight","say":"Don't..."}
 {"who":"dwight","say":"Good shocks."}
 {"who":"michael","say":"Hello, Mr. Egghead! Woop!  So... oh, Stanley Kaplan! I know him. 'M' is for Murder, 'P' is for..."}
 {"who":"ryan","say":"That's actually a test prep book."}
@@ -173,7 +173,7 @@
 {"who":"michael","say":"You know what, Dwight? You don't need to help me here. Okay? Well, you know... Maybe you should go to business school like Ryan, then... then you'd know what you're talking about."}
 {"who":"dwight","say":[{"act":"scoffs"}," Come on. I'm studying with the master, huh?"]}
 {"who":"michael","say":"For instance, why don't you go to business..."}
-{"who":"dwight","say":[{"act":"to Ryan"}," You should learn from him, right?"]}
+{"who":"dwight","to":"ryan","say":"You should learn from him, right?"}
 {"who":"ryan","say":"I am."}
 {"who":"dwight","say":"Right?"}
 {"who":"ryan","say":"I am."}
@@ -281,11 +281,11 @@
 {"who":"pam","say":"Um... Oscar's kind of cute."}
 {"who":"phyllis","say":"Yeah, I like Oscar."}
 {"who":"pam","say":"Ooh, Toby!"}
-{"who":"michael","say":[{"act":"in the background"}," How long does it take to find a cell phone? I don't know either."]}
+{"who":"michael","manner":"in the background","say":"How long does it take to find a cell phone? I don't know either."}
 {"who":"meredith","say":"Is there anybody else."}
 {"who":"kevin","say":[{"act":"clears his throat"}]}
 {"scene":40}
-{"who":"jim","say":[{"act":"on the phone"}," Hey, where are you? Oh good. Yeah. We're just here, we're playing Desert Island. It's when you pick your five favorite DVDs..."]}
+{"who":"jim","manner":"on the phone","say":"Hey, where are you? Oh good. Yeah. We're just here, we're playing Desert Island. It's when you pick your five favorite DVDs..."}
 {"who":"michael","say":"Seriously, where the hell is Dwight? Hey, call my cell phone. It'll make it easier for him to find."}
 {"who":"ryan","say":"What's your number?"}
 {"who":"michael","say":"I gave it to you in the car."}
@@ -309,15 +309,15 @@
 {"who":"michael","say":"Hey! I know what'll impress everybody, I'll start a fire. Oh, man. Bad idea. Bad idea jeans."}
 {"scene":42}
 {"who":"dwight","say":["I have a song. Attention, everyone! That I want to sing. That I wrote especially for this occasion when I was up there among the flames. Ready? ",{"act":"sings to Billy Joel's \"We Didn't Start the Fire\""}," Ryan started the fire! It was always burning since the world's been turning!"]}
-{"who":["dwight","michael"],"as":"{dwight} and {michael}","say":[{"act":"singing"}," Ryan started the fire! It was always burning--"]}
+{"who":["dwight","michael"],"as":"{dwight} and {michael}","manner":"singing","say":"Ryan started the fire! It was always burning--"}
 {"who":"dwight","say":"Everybody!"}
-{"who":"michael","say":[{"act":"singing"}," ...since the world was turning."]}
+{"who":"michael","manner":"singing","say":"...since the world was turning."}
 {"scene":43}
 {"who":"ryan","say":"I can't believe I started the fire."}
 {"scene":44}
 {"who":["dwight","michael"],"as":"{dwight} and {michael}","say":[{"act":"sing gibberish to \"We Didn't Start the Fire\""}]}
-{"who":"dwight","say":[{"act":"singing"},"  ... Marilyn Monroe!"]}
-{"who":["dwight","michael"],"as":"{dwight} and {michael}","say":[{"act":"singing"}," Ryan started the fire! It was always burning..."]}
+{"who":"dwight","manner":"singing","say":"... Marilyn Monroe!"}
+{"who":["dwight","michael"],"as":"{dwight} and {michael}","manner":"singing","say":"Ryan started the fire! It was always burning..."}
 {"who":"dwight","say":"Eat it! You gotta eat it. You have to eat it!"}
 {"scene":45}
 {"who":"katy","say":"Hi!"}
@@ -355,7 +355,7 @@
 {"who":"ryan","say":"I'm really sorry, Dwight."}
 {"who":"dwight","say":"The fire guy! The fire guy!"}
 {"scene":50}
-{"who":"dwight","say":[{"act":"sings"}," Joe McCarthy, Richard Nixon, Studebaker, television, North Korea, South Korea, Marilyn Monroe, Ryan started the fire!"]}
+{"who":"dwight","manner":"sings","say":"Joe McCarthy, Richard Nixon, Studebaker, television, North Korea, South Korea, Marilyn Monroe, Ryan started the fire!"}
 {"scene":51}
 {"who":"michael","say":"Okay. Rule five - safety first,  i.e. don't burn the building down. Okay? That should be a no brainer."}
 {"scene":52}

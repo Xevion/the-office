@@ -2,9 +2,10 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
+import { buildScenes } from '../derive';
 import { loadOffice } from '../index';
 import { isSceneHeader, parseJsonlLine } from '../schema';
-import type { JsonlRecord } from '../schema';
+import type { CharactersFile, JsonlRecord } from '../schema';
 
 const repoRoot = fileURLToPath(new URL('../../../../', import.meta.url));
 const dataDir = join(repoRoot, 'data');
@@ -159,15 +160,81 @@ describe('legacy-DTO adapter', () => {
     expect(labels).toContain("{kevin}'s Computer");
   });
 
-  it('flattens a bracketed line back to its original dialogue text', () => {
+  it('carries the delivery beside the dialogue text', () => {
     const scenes = office.episode('01-01')!.scenes();
     const quote = scenes[0]!.quotes[5]!;
     expect(quote.isAnnotated).toBe(false);
     if (quote.isAnnotated) return;
     expect(quote.character).toBe('michael');
     expect(quote.speaker).toBe('Michael Scott');
+    expect(quote.manner).toBe('on the phone');
     expect(quote.text).toBe(
-      "[on the phone] Yes, I'd like to speak to your office manager, please. Yes, hello. This is Michael Scott. I am the Regional Manager of Dunder Mifflin Paper Products. Just wanted to talk to you manager-a-manger.",
+      "Yes, I'd like to speak to your office manager, please. Yes, hello. This is Michael Scott. I am the Regional Manager of Dunder Mifflin Paper Products. Just wanted to talk to you manager-a-manger.",
     );
+  });
+});
+
+describe('addressees and delivery', () => {
+  const characters: CharactersFile = {
+    jim: { name: 'Jim Halpert', type: 'main' },
+    pam: { name: 'Pam Beasley', type: 'main' },
+    dwight: { name: 'Dwight Schrute', type: 'main' },
+  };
+  const addressees = (records: JsonlRecord[]) =>
+    buildScenes(characters, [{ scene: 1 }, ...records]).flatMap((scene) =>
+      scene.quotes.map((quote) => quote.to),
+    );
+
+  it.each<[string, JsonlRecord[], (string[] | undefined)[]]>([
+    [
+      'hides the addressee when only two people speak',
+      [
+        { who: 'pam', say: 'Hi.' },
+        { who: 'pam', to: 'jim', say: 'You there?' },
+        { who: 'jim', say: 'Yes.' },
+      ],
+      [undefined, undefined, undefined],
+    ],
+    [
+      'shows it once a third person speaks in the scene',
+      [
+        { who: 'dwight', say: 'Quiet.' },
+        { who: 'pam', to: 'jim', say: 'You there?' },
+        { who: 'jim', say: 'Yes.' },
+      ],
+      [undefined, ['Jim Halpert'], undefined],
+    ],
+    [
+      'hides it in a crowd when the target has just spoken',
+      [
+        { who: 'dwight', say: 'Quiet.' },
+        { who: 'jim', say: 'No.' },
+        { who: 'pam', to: 'jim', say: 'Agreed.' },
+      ],
+      [undefined, undefined, undefined],
+    ],
+    [
+      'shows a target who never speaks in the scene',
+      [{ who: 'pam', to: 'jim', say: 'Bye.' }],
+      [['Jim Halpert']],
+    ],
+    [
+      'shows every name when several people are addressed',
+      [
+        { who: 'jim', say: 'Hi.' },
+        { who: 'pam', to: ['jim', 'dwight'], say: 'Lunch?' },
+      ],
+      [undefined, ['Jim Halpert', 'Dwight Schrute']],
+    ],
+  ])('%s', (_, records, expected) => {
+    expect(addressees(records)).toEqual(expected);
+  });
+
+  it('refers only to characters or speakers that exist', () => {
+    const speakers = new Set([...manualLineTally.keys()]);
+    const unknown = readAllRecords()
+      .flatMap((record) => (isSceneHeader(record) || !record.to ? [] : [record.to].flat()))
+      .filter((slug) => !speakers.has(slug));
+    expect(unknown).toEqual([]);
   });
 });

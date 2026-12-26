@@ -219,7 +219,7 @@
 {"who":"dwight","say":["No revolution is worth anything unless it can defend itself. ",{"act":"bangs fists"}]}
 {"who":"crowd","say":[{"act":"claps"}]}
 {"who":"dwight","say":"Some people will tell you salesman is a bad word. They'll conjure up images of used car dealers and door to door charlatans. This is our duty - to change their perception. I say salesmen... and women of the world unite! We must never acquiesce for it is together, TOGETHER, THAT WE PREVAIL!  We must never cede control of the motherland! For it is..."}
-{"who":"crowd","say":[{"act":"shouts"}," Together that we prevail! ",{"act":"cheering and clapping"}]}
+{"who":"crowd","manner":"shouts","say":["Together that we prevail! ",{"act":"cheering and clapping"}]}
 {"scene":40}
 {"who":"pam","say":"Australia? I have always wanted to go there?"}
 {"who":"jim","say":"I'm going. I'm a little nervous to run into Dwight on his connecting flight to Mordor. But, other than that... um, yeah, I bought the ticket, non-refundable."}
@@ -280,7 +280,7 @@
 {"who":"phyllis","say":"What are we supposed to talk about?"}
 {"who":"michael","say":"Anything your heart desires."}
 {"who":"phyllis","say":"I would like to toast to the good fortune I've been having lately..."}
-{"who":"michael","say":[{"act":"shouting"}," Louder!"]}
+{"who":"michael","manner":"shouting","say":"Louder!"}
 {"who":"phyllis","say":"I, uh, I met a man and I'm totally in love, and that's a chapter of my life that I thought had closed. Uh, I was terribly depressed for the longest time and I have to admit I had some very dark thoughts..."}
 {"who":"michael","say":"Good. Good, good, good. That's good. Now see, that's not so hard, right? All right. Who's next? Who are we going to... Ryan. Ryan's next."}
 {"who":"ryan","say":"Why am I next? I thought we'd go in order?"}

@@ -24,7 +24,7 @@
 {"scene":9}
 {"who":"jim","say":"I am meeting Dr. J today, otherwise known as Julius Irving, famed 76er and my own personal hero. But i have to be careful not to rub it in Pam's face because let's be honest, how would I feel if I was at home stuck with the kids while she was go carting with John Stamos."}
 {"scene":10}
-{"who":"jim","say":[{"act":"talking on phone"}," You sound tired. Everything ok?"]}
+{"who":"jim","manner":"talking on phone","say":"You sound tired. Everything ok?"}
 {"who":"pam","say":"Great. Everything's great. Hey are you nervous about your big meeting?"}
 {"who":"jim","say":"Uhh, a little bit. It's a lot of pressure, you know, but that's what I signed up for right?"}
 {"who":"worker","say":"Jim, limo's here."}
@@ -223,7 +223,7 @@
 {"who":"val","say":"Yeah, Kevin asked me out. I was kinda feeling good about reentering the dating pool, but then Kevin asked me out. Thought I might trade up to a new level of man. Then Kevin asked me out."}
 {"scene":37}
 {"who":"pam","say":[{"act":"phone rings"},"  Hello?"]}
-{"who":"helene","say":[{"act":"on speaker phone"}," Hi, honey, it's mom. Look, Cece's school just called. She still has lice."]}
+{"who":"helene","manner":"on speaker phone","say":"Hi, honey, it's mom. Look, Cece's school just called. She still has lice."}
 {"who":"pam","say":"What, no. That can't...I don't..."}
 {"who":"helene","say":["Now, don't worry, don't worry. I'm on my way to pick her up, but you might have lice too. You know, lice can be tricky. Sometimes lice, like...",{"act":"Pam hangs up phone"}]}
 {"who":"angela","say":"Oh my God."}
@@ -302,4 +302,4 @@
 {"who":"pam","say":[{"act":"Pam and Meredith singing karaoke"}," This one's for all you ladies out there."]}
 {"who":"meredith","say":[{"act":"starts singing"}," I come..."]}
 {"who":"pam","say":"Not yet."}
-{"who":"both","say":[{"act":"singing"}," I come home in the middle of the night. My mother says when you gonna live your life right? Oh Mother dear, we're not the fortunate ones. And girls, they want to have fun. Oh girls just want to have fun."]}
+{"who":"both","manner":"singing","say":"I come home in the middle of the night. My mother says when you gonna live your life right? Oh Mother dear, we're not the fortunate ones. And girls, they want to have fun. Oh girls just want to have fun."}

@@ -267,7 +267,7 @@
 {"scene":40}
 {"who":"dwight","say":"I don't care what Jim says, that is not the real Ben Franklin.  I am 99% sure."}
 {"scene":41}
-{"who":"jan","say":[{"act":"On speaker phone"}," Michael, I left a meeting.  What is so urgent?  Are you, are you okay?"]}
+{"who":"jan","manner":"On speaker phone","say":"Michael, I left a meeting.  What is so urgent?  Are you, are you okay?"}
 {"who":"michael","say":"Not really, look I don't know how to say this so I just will."}
 {"who":"jan","say":"Okay."}
 {"who":"michael","say":"I went to a bachelor party and things got a little out of hand."}

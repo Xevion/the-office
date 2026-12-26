@@ -3,7 +3,7 @@
 {"who":"brian","say":"Yeah, hold on a sec."}
 {"who":"pam","say":"I feel awful."}
 {"who":"brian","say":["It's fine. It was my first slip up in nine years of miking you. ",{"act":"phone rings"}]}
-{"who":"erin","say":[{"act":"in background"}," Dunder Mifflin, this is Erin."]}
+{"who":"erin","manner":"in background","say":"Dunder Mifflin, this is Erin."}
 {"who":"pam","say":"Well, thanks for being a good friend."}
 {"who":"brian","say":"Sure, anytime. Uh, how about you and Jim? Everything squared away?"}
 {"who":"pam","say":"Yeah, mostly."}
@@ -174,7 +174,7 @@
 {"who":"oscar","say":"Yeah, but Jim, Dwight's a weirdo. We can't blame a weirdo for bringing in weirdos. We can blame a normal for creating a situation where a weirdo was allowed to bring in weirdos."}
 {"who":"pam","say":["Hey, I'm the one who has to sit next to this weirdo when Jim's away. I'm in a position where I'm rooting for Nate, and that just feels wrong. ",{"act":"sighs"}," Forget it.  I need to work on my mural. I have some pointy trees that I need to round off."]}
 {"scene":28}
-{"who":"david-wallace","say":[{"act":"on phone"}," Hey Jim, I thought our call was for later."]}
+{"who":"david-wallace","manner":"on phone","say":"Hey Jim, I thought our call was for later."}
 {"who":"jim","say":"Yeah, this is actually about the new sales guy. Uh, Dwight has brought in a bunch of real weirdos. And I was wondering if I could have some input--"}
 {"who":"dwight","say":[{"act":"presses speaker button"}," This is Dwight Schrute. Who am I speaking to? And don't lie. I can tell if you're lying."]}
 {"who":"david-wallace","say":"Hey, Dwight. It's David."}
@@ -197,7 +197,7 @@
 {"who":"jim","say":"There's a very exciting opportunity to be a core investor -"}
 {"who":"david-wallace","say":"Okay. Jim, I'm gonna have to stop you right there."}
 {"who":"jim","say":"Yes, okay. Bye."}
-{"who":"dwight","say":[{"act":"whispers"}," I'd love to invest."]}
+{"who":"dwight","manner":"whispers","say":"I'd love to invest."}
 {"who":"jim","say":"No, thanks."}
 {"who":"dwight","say":["I'd like to give you $100 million. ",{"act":"snickers"}," ",{"act":"phone ringing"}]}
 {"scene":29}
@@ -286,7 +286,7 @@
 {"who":"rolf","say":"Yeah, it's that weird hour where it's too late to start a slow roast and too early for a Swanson's."}
 {"who":"rolf","say":"I got it. Paintball."}
 {"who":"dwight","say":"Oh, that sounds awesome. Can we wait till I get off work?"}
-{"who":"trevor","say":[{"act":"yelling"}," And what are we supposed to do until then?"]}
+{"who":"trevor","manner":"yelling","say":"And what are we supposed to do until then?"}
 {"who":"dwight","say":"Okay."}
 {"who":"rolf","say":"Let's just go, you guys."}
 {"who":"rolf","say":"Yeah. No limit on weapons class, right?"}

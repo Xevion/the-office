@@ -121,7 +121,7 @@
 {"who":"robert","say":"Andrew, I think this may have been a bad idea. Why don't you let me pay for you and Erin to go out to a great romantic dinner tonight?"}
 {"who":"andy","say":"Don't need you to pay for me. I'm doing just fine, thank you. Why don't you quit harshing our mellow?"}
 {"who":"robert","say":"Andy you should leave. Now."}
-{"who":"andy","say":[{"act":"to Waiter."}," Excuse me. I would like to purchase two seats at another table, please."]}
+{"who":"andy","to":"waiter","say":"Excuse me. I would like to purchase two seats at another table, please."}
 {"who":"waiter","say":"I'm sorry, the tables are sold as complete units."}
 {"who":"andy","say":"then I'll take a table!"}
 {"who":"waiter","say":"Okay"}

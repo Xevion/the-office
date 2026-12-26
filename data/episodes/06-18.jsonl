@@ -9,7 +9,7 @@
 {"who":"jim","say":"Oh my God, that's right. I read in People magazine that he was looking for a two-bedroom condo in Scranton."}
 {"who":"michael","say":"I am flipping out, man. I mean, you remember my idea for the fourth Pirates movie."}
 {"who":"jim","say":"Sure. That they should do one."}
-{"who":"michael","say":[{"act":"feigning accent"}," Hey, Jim, Jim - where, where do I find the Black Pearl?"]}
+{"who":"michael","manner":"feigning accent","say":"Hey, Jim, Jim - where, where do I find the Black Pearl?"}
 {"who":"jim","say":"Who's that?"}
 {"who":"michael","say":"Captain Jack Sparrow. Captain Jack Sparrow, Jim."}
 {"who":"jim","say":"John Dillinger."}
@@ -64,7 +64,7 @@
 {"who":"michael","say":"I'm just saying, that -"}
 {"who":"jim","say":["Michael - ",{"act":"Michael signs"}," Great."]}
 {"scene":8}
-{"who":"andy","say":[{"act":"on phone"}," Very nice. Let me just, let me just write that down real quick. ",{"act":"motions to Darryl"}," Pencil? Can you give me that pencil? Hang on Teddy... ",{"act":"covers phone"}," I'm making a sale. Sales."]}
+{"who":"andy","manner":"on phone","say":["Very nice. Let me just, let me just write that down real quick. ",{"act":"motions to Darryl"}," Pencil? Can you give me that pencil? Hang on Teddy... ",{"act":"covers phone"}," I'm making a sale. Sales."]}
 {"who":"darryl","say":"There's other pencil's in this office."}
 {"who":"andy","say":["Give me that ",{"act":"wrestles with Darryl, Andy falls over chair and to the floor"}]}
 {"scene":9}
@@ -93,7 +93,7 @@
 {"who":"michael","say":["Alright. Then I guess I should give them out. Hold on. You know what I'm thinking? I'm thinking that I have something that you want. You guys are acting like you own this place. And you don't. Not even Sabre owns this place. It's a rental. I'm kind of sick of the attitude around here. I'm sick of the cocky walk, I am sick of you throwing your paycheck in my face, I am sick of your uppity attitude, Jim... I think I am not going to give these to you. ",{"act":"Angela, Kevin and Oscar applaud"}]}
 {"who":"stanley","say":"We need those leads, Michael. It's our job Michael. Michael!"}
 {"scene":11}
-{"who":"gabe","say":[{"act":"on phone"}," Michael, we spent a lot of money on those leads. You have to give them out."]}
+{"who":"gabe","manner":"on phone","say":"Michael, we spent a lot of money on those leads. You have to give them out."}
 {"who":"michael","say":"Then we are just rewarding their bad behaviour. Okay. Just - imagine that instead of going to jail for murdering someone, you got an ice-cream cone. If that were the case, then in the summertime, everyone would go around killing people for the pleasure of an ice-cream cone."}
 {"who":"gabe","say":"Michael, I don't want to incentivise murder. But - we've tried to make it clear that our policy emphasises sales staff -"}
 {"who":"michael","say":"They act like I have no power."}
@@ -143,7 +143,7 @@
 {"who":"kelly","say":"It's about a family. A real-life family."}
 {"who":"ryan","say":"No, Stanley, do you -"}
 {"scene":16}
-{"who":"pam","say":[{"act":"over phone"}," Hey baby, what's up?"]}
+{"who":"pam","manner":"over phone","say":"Hey baby, what's up?"}
 {"who":"jim","say":"I am currently reading incoherent riddles on blue index cards to find vital information that Michael has hidden all over the office. How are you?"}
 {"who":"pam","say":"Nothing but vomit and diapers over here."}
 {"who":"jim","say":"Oh my god, I couldn't envy you more."}
@@ -218,7 +218,7 @@
 {"who":"dwight","say":"Yeah, well, the acorn becomes the oak."}
 {"who":"michael","say":"Yeah. Sometimes the acorn just stays the acorn. If you don't believe me, look in my gutters."}
 {"scene":27}
-{"who":"kelly","say":[{"act":"to Oscar"}," You're adorable. You need to go for it. ",{"act":"Jim enters the break room"}," I'm going to be, like, mad at you if you don't -"]}
+{"who":"kelly","to":"oscar","say":["You're adorable. You need to go for it. ",{"act":"Jim enters the break room"}," I'm going to be, like, mad at you if you don't -"]}
 {"who":"jim","say":"Phew! Can't wait for this day to be over."}
 {"who":"kelly","say":"Why?"}
 {"who":"jim","say":"Just all the - drama."}

@@ -53,7 +53,7 @@
 {"who":"andy","say":"Good one. Okay, you ready?"}
 {"who":"angela","say":"Mmhmm."}
 {"who":"andy","say":[{"act":"reads"}," The tall man entered the nice building to visit a very nice man. \"Sit down, Mr. Smith, can I interest you in any good... cat food?\""]}
-{"who":"angela","say":[{"act":"laughing"}," It's a man eating cat food."]}
+{"who":"angela","manner":"laughing","say":"It's a man eating cat food."}
 {"who":"andy","say":"What about a cat eating man food?"}
 {"scene":5}
 {"who":"dwight","say":"Andy and Angela seem very happy... I hope nothing horrible ever happens to them."}
@@ -233,7 +233,7 @@
 {"who":"jim","say":"Okay, you know what? Why don't you take my hand, and leave them, and let's get out of here."}
 {"who":"pam","say":"Okay, okay."}
 {"scene":26}
-{"who":"kevin","say":[{"act":"chuckling"}," It's Michael versus Stanley, and it is the clash of the titans. In one corner, you have Michael, and he is mad. And then, in the other corner, you have Stanley, and he's mad. So that's about it!"]}
+{"who":"kevin","manner":"chuckling","say":"It's Michael versus Stanley, and it is the clash of the titans. In one corner, you have Michael, and he is mad. And then, in the other corner, you have Stanley, and he's mad. So that's about it!"}
 {"scene":27}
 {"who":"michael","say":[{"act":"starts to cry"}," I don't understand why you keep picking on me."]}
 {"who":"stanley","say":"Oh, for the love of God."}

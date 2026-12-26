@@ -94,7 +94,7 @@
 {"scene":14}
 {"who":"michael","say":["My lips are sealed. ",{"act":"singing"}," My lips are sealed... Bangles."]}
 {"who":"jim","say":"Alright. Great. Thank you."}
-{"who":"michael","say":[{"act":"singing"}," Can you hear me, they talk about us..."]}
+{"who":"michael","manner":"singing","say":"Can you hear me, they talk about us..."}
 {"scene":15}
 {"who":"dwight","say":"Listen Temp. I am conducting a little investigation so I'm no longer going to be able to head up spring cleaning.  Do you think you can handle it?"}
 {"who":"ryan","say":"Yeah, I think I can handle it."}

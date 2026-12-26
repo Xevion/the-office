@@ -35,7 +35,7 @@
 {"who":"erin","say":"Oh no, no. It's fine, Kelly."}
 {"who":"kelly","say":"It's really no problem. I was already planning on being mean to her."}
 {"who":"erin","say":"That's OK, I don't want you to do that."}
-{"who":"robert","say":[{"act":"laughing"}," Hello, ah. Merry Christmas, Erin. Kelly, Happy Pancha Ganapati."]}
+{"who":"robert","manner":"laughing","say":"Hello, ah. Merry Christmas, Erin. Kelly, Happy Pancha Ganapati."}
 {"who":"kelly","say":"Eww, what is that?"}
 {"who":"robert","say":"The five day Hindu celebration in December honoring the god Ganesh, Patron of the Arts."}
 {"who":"kelly","say":"Cool."}
@@ -131,11 +131,11 @@
 {"who":"erin","say":["Yeah! ",{"act":"laughs"}]}
 {"who":"oscar","say":"Wow."}
 {"scene":16}
-{"who":"jim","say":[{"act":"on phone"}," Uh, yeah. I just got my replacement credit card...you want the number? Oh it's uh four seven nine three, zero zero three two, three three one three. The security code is nine two seven. OK great. Thank you very much. Bye."]}
+{"who":"jim","manner":"on phone","say":"Uh, yeah. I just got my replacement credit card...you want the number? Oh it's uh four seven nine three, zero zero three two, three three one three. The security code is nine two seven. OK great. Thank you very much. Bye."}
 {"scene":17}
 {"who":"jim","say":"So Dwight did take the bait. He used my credit card numbers to send a two hundred dollar bouquet of flowers, to my wife...from me."}
 {"scene":18}
-{"who":"dwight","say":[{"act":"laughing"}," Boom!"]}
+{"who":"dwight","manner":"laughing","say":"Boom!"}
 {"scene":19}
 {"who":"ryan","say":["But look, it's Christmas, so you're allowed...",{"act":"Val walks in dressed very formally"}," whoa, hello. Um, you're allowed to do..."]}
 {"who":"kevin","say":"Good cookie."}
@@ -147,7 +147,7 @@
 {"who":"darryl","say":"Come on, stay, alright? It's good for people to get to know you."}
 {"who":"val","say":"As a contestant on Dancing with the Stars, maybe."}
 {"scene":21}
-{"who":"erin","say":[{"act":"imitating Stanley"}," I want.. my sugar free cookie, and then I want a sugar cookie. ",{"act":"group laughs"}," and then I want my nap!"]}
+{"who":"erin","manner":"imitating Stanley","say":["I want.. my sugar free cookie, and then I want a sugar cookie. ",{"act":"group laughs"}," and then I want my nap!"]}
 {"who":"stanley","say":["That's right. ",{"act":"laughs"}]}
 {"who":"erin","say":["Whoo! ",{"act":"group laughs"}," Thank you."]}
 {"who":"robert","say":"She, she is remarkable."}
@@ -182,9 +182,9 @@
 {"who":"jim","say":"OK, you know what? Why don't we just call animal control..."}
 {"who":"dwight","say":"Might wanna run that by Angela cause it's so cute."}
 {"who":"angela","say":"No. Porcupines don't have souls. They're like dogs."}
-{"who":"jim","say":[{"act":"on phone"}," Yes, I'm calling from Dunder Mifflin. We have a very rabid porcupine in our office, someone should come pick it up."]}
+{"who":"jim","manner":"on phone","say":"Yes, I'm calling from Dunder Mifflin. We have a very rabid porcupine in our office, someone should come pick it up."}
 {"who":"dwight","say":"Come down right away!"}
-{"who":"jim","say":[{"act":"on phone"},"Uh, I don't know, let me ask. ",{"act":"to Dwight"}," Uh, were you quilled?"]}
+{"who":"jim","manner":"on phone","say":["Uh, I don't know, let me ask. ",{"act":"to Dwight"}," Uh, were you quilled?"]}
 {"who":"dwight","say":"Yes, I was quilled."}
 {"who":"jim","say":"And what's it's name?"}
 {"who":"dwight","say":"Henrietta."}

@@ -65,7 +65,7 @@
 {"who":"jim","say":"Shut up."}
 {"who":"dwight","say":"Ha ha. Hey Erin, look, these are Nerds. I'm eating Jims."}
 {"who":"erin","say":[{"act":"laughs"}]}
-{"who":"dwight","say":[{"act":"laughing"}," Must eat more Jims. Oink oink oink oink."]}
+{"who":"dwight","manner":"laughing","say":"Must eat more Jims. Oink oink oink oink."}
 {"who":"erin","say":[{"act":"laughing hysterically"}," Stop it! Stop it! Stop it!"]}
 {"who":"dwight","say":["Oh no, I'm spilling Jim all over the carpet. ",{"act":"laughing"}]}
 {"who":"erin","say":"Stop it stop it stop it stop it!"}
@@ -75,7 +75,7 @@
 {"scene":13}
 {"who":"pam","say":"Okay I give up. What are you?"}
 {"who":"nellie","say":"I'm sexy Toby."}
-{"who":"pam","say":[{"act":"laughing"}," Gross. I love it."]}
+{"who":"pam","manner":"laughing","say":"Gross. I love it."}
 {"who":"dwight","say":"Dumatril!"}
 {"who":"nellie","say":"Something wrong Dwight?"}
 {"who":"dwight","say":"Dumatril."}
@@ -144,10 +144,10 @@
 {"who":"darryl","say":"Take it all the way up to your lip, yeah."}
 {"who":"dwight","say":"Is that how they like to get in?"}
 {"who":"darryl","say":"Yeah, that's crazy."}
-{"who":"dwight","say":[{"act":"whispering"}," I don't know. I just don't know."]}
+{"who":"dwight","manner":"whispering","say":"I don't know. I just don't know."}
 {"scene":24}
 {"who":"andy","say":"Yo! Bad boys of a capella."}
-{"who":"here-comes-treble","say":[{"act":"mumbling"}," Hey."]}
+{"who":"here-comes-treble","manner":"mumbling","say":"Hey."}
 {"who":"andy","say":"Heard any good stories lately? Or new twists on old stories?"}
 {"who":"hct-member","say":"Yeah, I got a call from Broccoli Rob. I guess you really are the Boner Champ."}
 {"who":"andy","say":"Did he tell you how I got the name?"}
@@ -187,7 +187,7 @@
 {"who":"toby","say":[{"act":"unintelligible mumbling"}]}
 {"who":"nellie","say":"Yes. I thought I'd you know, be you."}
 {"who":"toby","say":["Look at.. Look at me. ",{"act":"laughs"}]}
-{"who":"nellie","say":[{"act":"laughing"}," It's funny right? ",{"act":"Toby starts to lean in for a kiss, then runs away"}]}
+{"who":"nellie","manner":"laughing","say":["It's funny right? ",{"act":"Toby starts to lean in for a kiss, then runs away"}]}
 {"who":"dwight","say":"All right. All right, just ...stay focused on the pill."}
 {"who":"nellie","say":"Okay, look Dwight, let's just call this thing off. I mean, it's just an anxiety pill. Lots of people have anxiety."}
 {"who":"dwight","say":"You think I don't have anxiety? I have anxiety all the time. Every waking moment of my life is sheer torture. I have land disputes I've got to settle and idiot cousins to protect. And ne'er- do- well siblings to take care of. But I don't need some stupid pill to get me through all this."}
@@ -305,7 +305,7 @@
 {"who":"kevin","say":"It turns out, that Pam? Really, really hates 'Monster Mash.' I mean like, never bring that song up in front of her. Even though Jim was making great points, like, in favor of the song, Pam was like, No! Hate it! Stupid!"}
 {"scene":37}
 {"who":"andy","say":"This is all so silly right? What am I gonna do? Move back to Cornell?"}
-{"who":"erin","say":[{"act":"laughing"}," Yeah."]}
+{"who":"erin","manner":"laughing","say":"Yeah."}
 {"who":"andy","say":"I mean, what if we did that? Like we got jobs and we were happy all the time?"}
 {"who":"erin","say":"Oh well, Andy, we're not moving to Cornell."}
 {"who":"andy","say":"Duh. I know. That would be insane."}
@@ -319,7 +319,7 @@
 {"who":"andy","say":"Yes. I am gonna make a donation. And it just so happens that I know someone who works at the Bernard Family Foundation. Her name is mom."}
 {"who":"erin","say":"Oh."}
 {"scene":38}
-{"who":"dwight","say":[{"act":"whispering"}," I want some of those pills."]}
+{"who":"dwight","manner":"whispering","say":"I want some of those pills."}
 {"who":"nellie","say":"Oh, well good for you. I mean, you'll need a prescription."}
 {"who":"dwight","say":"Oh, no. No, no, no. no. They're not for me. They're for my cousin Mose. He's just having a tough time, being wifeless, and a high pressure job and his crazy cousin Mose. Other cousin Mose."}
 {"who":"nellie","say":"Mm. Got it. Well, you tell Mose that he's a good man and that I hope he feels better."}
@@ -327,7 +327,7 @@
 {"who":"nellie","say":"The real Mose."}
 {"who":"dwight","say":"He says Thank you."}
 {"scene":39}
-{"who":"andy","say":[{"act":"on phone"}," Mom, I had this really charitable idea to set up this scholarship for a capella kids at Cornell and just need to wire some money over there. ",{"act":"pause"}," What?"]}
+{"who":"andy","manner":"on phone","say":["Mom, I had this really charitable idea to set up this scholarship for a capella kids at Cornell and just need to wire some money over there. ",{"act":"pause"}," What?"]}
 {"who":"none","say":[{"act":"HTC singing Cornell Alma Mater"}]}
 {"who":"erin","say":"What's wrong?"}
 {"who":"andy","say":"My parents are broke."}

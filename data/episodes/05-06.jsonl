@@ -23,7 +23,7 @@
 {"who":"michael","say":["I don't want to do that. ",{"act":"chanting continues"}," All right. ",{"act":"picks up phone and dials"}," She is going to freak out!"]}
 {"who":"andy","say":[{"act":"punches button"}," Speakerphone!"]}
 {"who":"michael","say":"That's -- thanks."}
-{"who":"mother","say":[{"act":"on speakerphone"}," Hello?"]}
+{"who":"mother","manner":"on speakerphone","say":"Hello?"}
 {"who":"michael","say":"Mom, I'm getting married."}
 {"who":"mother","say":"No, you're not."}
 {"who":"michael","say":"Why do you always do that? Whenever I'm getting married, you don't believe me."}
@@ -44,7 +44,7 @@
 {"who":"jim","say":"Aww."}
 {"scene":7}
 {"who":"pam","say":"It's the world's tiniest Bluetooth. I found it in a Japanese gadget store in the village. I got one for Jim, too. Jim, say something."}
-{"who":"jim","say":[{"act":"on Bluetooth"}," Testing, testing. Hello, everybody."]}
+{"who":"jim","manner":"on Bluetooth","say":"Testing, testing. Hello, everybody."}
 {"who":"pam","say":"We wanted to stay on the phone all day, but the company has a policy against eight-hour personal calls. So we're not telling anyone."}
 {"who":"alex","say":"Uh, Pam. What do you want on your coffee?"}
 {"who":["jim","pam"],"as":"{jim} and {pam}","say":"Sprinkle of cinnamon."}
@@ -113,11 +113,11 @@
 {"scene":11}
 {"who":"dwight","say":"I've caught Jim talking to himself several times today. What a loser. Get a friend, loser."}
 {"scene":12}
-{"who":"andy","say":[{"act":"on phone"}," Yeah, I'm looking at it right now. It's really gorgeous. You guys do great work."]}
+{"who":"andy","manner":"on phone","say":"Yeah, I'm looking at it right now. It's really gorgeous. You guys do great work."}
 {"scene":13}
 {"who":"andy","say":["I found the best tentist on the east coast. He personally tented Giuliani's first and third weddings. And I got him. ",{"act":"shakes fist"}," I got him!"]}
 {"scene":14}
-{"who":"andy","say":[{"act":"on phone"}," Would you be able to do the same design, but with walls of gray? And a top that's gray too? Fabulous."]}
+{"who":"andy","manner":"on phone","say":"Would you be able to do the same design, but with walls of gray? And a top that's gray too? Fabulous."}
 {"scene":15}
 {"who":"michael","say":"Oh, come on."}
 {"who":"jim","say":"What?"}
@@ -151,7 +151,7 @@
 {"who":"jim","say":"Wow, that's great, because I need paper."}
 {"who":"dwight","say":"Excellent, then you are in luck, because we are having a limited-time offer only on everything."}
 {"who":"jim","say":"Wow, this is my lucky day."}
-{"who":"michael","say":[{"act":"whispers"}," Ask him his name."]}
+{"who":"michael","manner":"whispers","say":"Ask him his name."}
 {"who":"dwight","say":"What is your name, sir?"}
 {"who":"jim","say":"I am Bill Buttlicker."}
 {"who":"dwight","say":"Really, that's your real name?"}
@@ -175,7 +175,7 @@
 {"who":"jim","say":"Son, you have to talk louder."}
 {"who":"dwight","say":"...never been lower!"}
 {"who":"jim","say":"Louder, son!"}
-{"who":"dwight","say":[{"act":"shouting"}," Buttlicker! Our prices have never been lower!"]}
+{"who":"dwight","manner":"shouting","say":"Buttlicker! Our prices have never been lower!"}
 {"who":"michael","say":"Stop it! Stop it!"}
 {"who":"dwight","say":"He --"}
 {"who":"michael","say":"That is totally inappropriate. You never yell at the client. You never yell at the client."}
@@ -232,7 +232,7 @@
 {"who":"jim","say":"The mob, maybe NASA."}
 {"who":"dwight","say":"Could be the mob. But then Dunder-Mifflin would need to be a front for money laundering, and there's little evidence of that."}
 {"who":"jim","say":"Is there some evidence?"}
-{"who":"pam","say":[{"act":"on Bluetooth"}," Ooh, cute shoes online."]}
+{"who":"pam","manner":"on Bluetooth","say":"Ooh, cute shoes online."}
 {"who":"jim","say":"How many shoes do you need?"}
 {"who":"dwight","say":"I don't know. Two, maybe three if one wears out. How many shoes do you need?"}
 {"scene":22}
@@ -248,7 +248,7 @@
 {"scene":25}
 {"who":"andy","say":"I found it. I found the perfect place. A local bed-and-breakfast on a 60-acre beet farm. And even better, I have an in with the owner. Oh, yeah. We work together. It's Dwight Schrute. As in Schrute Farms."}
 {"scene":26}
-{"who":"customer","say":[{"act":"on phone"}," So I'd like to redouble my order, if  you could put me down for, um --"]}
+{"who":"customer","manner":"on phone","say":"So I'd like to redouble my order, if  you could put me down for, um --"}
 {"who":"dwight","say":"Wait, shut up."}
 {"who":"customer","say":"I'm sorry?"}
 {"who":"dwight","say":"Shh. Do you hear that?"}
@@ -276,7 +276,7 @@
 {"who":"jim","say":"Hey, how are you and Darryl?"}
 {"who":"kelly","say":["Um, we're cool. ",{"act":"gets up to leave"}," Bye."]}
 {"who":"jim","say":"Bye."}
-{"who":"pam","say":[{"act":"on Bluetooth"}," That was weird."]}
+{"who":"pam","manner":"on Bluetooth","say":"That was weird."}
 {"who":"jim","say":"What was?"}
 {"who":"pam","say":"Have you ever had a conversation with Kelly where she didn't go on for 15 minutes without taking a breath?"}
 {"who":"jim","say":"No, actually."}
@@ -399,7 +399,7 @@
 {"who":"michael","say":"Why are surveys important? Okay, hypothetical:"}
 {"scene":41}
 {"who":"michael","say":["Great marks, Phyllis. ",{"act":"Phyllis walks out of Michael's office smiling"}]}
-{"who":"phyllis","say":[{"act":"to Stanley"}," Hey, I did good too!"]}
+{"who":"phyllis","to":"stanley","say":"Hey, I did good too!"}
 {"who":"stanley","say":["I knew it. Haha! ",{"act":"they high five"}]}
 {"who":"andy","say":[{"act":"hand up, seeking a high five"}," Up! Don't leave me hangin'! ",{"act":"they do"}]}
 {"scene":42}
@@ -417,7 +417,7 @@
 {"who":"dwight","say":["My job is to manipulate the customer into buying paper. In return, they give me money. I am the predator and they are the prey. Would a mouse give a positive review to a hawk? Should the hawk even care? ",{"act":"sighs heavily, nearly starts to cry"}," Excuse me, I've got work to do."]}
 {"scene":47}
 {"who":"stanley","say":[{"act":"laughs heartily and passes a newspaper to Phyllis"}]}
-{"who":"phyllis","say":[{"act":"laughing"}," It's good!"]}
+{"who":"phyllis","manner":"laughing","say":"It's good!"}
 {"who":"dwight","say":"Hey, what are you laughing at?"}
 {"who":["stanley","phyllis"],"as":"{stanley} & {phyllis}","say":[{"act":"continue to laugh"}]}
 {"who":"dwight","say":"Are you laughing at me?"}

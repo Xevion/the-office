@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"dwight","say":[{"act":"yelling"}," Attention everyone! Jim and I, on behalf of-"]}
+{"who":"dwight","manner":"yelling","say":"Attention everyone! Jim and I, on behalf of-"}
 {"who":"jim","say":"Too loud."}
 {"who":"dwight","say":"-the party planning committee..."}
 {"who":"jim","say":"Too, too loud. Too Loud."}
@@ -87,8 +87,8 @@
 {"scene":14}
 {"who":"michael","say":"If this were Russia, yeah sure. Everyone would go to one Santa, and there would be a line around the block and once you sat on her lap and she'd ask you what you wanted, you would say probably \"freedom.\" At which point the KGB would arrest you and send you to Siberia. It's a good thing Russia doesn't exist anymore."}
 {"scene":15}
-{"who":"michael","say":[{"act":"santa voice"}," Ho ho ho! Why pay more to sit next to old Tranny Claus over there, when you can sit on my lap. Phyllis is only ... pretending to be a man, I'm the real thing. Sit down on my lap and there will be no doubt!"]}
-{"who":"group","say":[{"act":"mutters"}," Okay..."]}
+{"who":"michael","manner":"santa voice","say":"Ho ho ho! Why pay more to sit next to old Tranny Claus over there, when you can sit on my lap. Phyllis is only ... pretending to be a man, I'm the real thing. Sit down on my lap and there will be no doubt!"}
+{"who":"group","manner":"mutters","say":"Okay..."}
 {"who":"michael","say":["No it's not, not like penis-wise. ",{"act":"as Santa"}," Hello little boy, what's your name?"]}
 {"who":"kevin","say":"Michael it's me, Kevin. Phyllis says I'm too big for her lap."}
 {"who":"michael","say":"Oh! I am so sorry that Phyllis hates you. And hates your body. But, Santa remembers a reindeer that was just a tiny bit different as well."}
@@ -189,7 +189,7 @@
 {"who":"phyllis","say":"All right sweetie, I'll tell her its Michael."}
 {"who":"andy","say":"Okay."}
 {"scene":25}
-{"who":["kelly","erin"],"as":"{kelly} and {erin}","say":[{"act":"singing"}," I saw three ships come sailing in, on Christmas day, on Christmas day..."]}
+{"who":["kelly","erin"],"as":"{kelly} and {erin}","manner":"singing","say":"I saw three ships come sailing in, on Christmas day, on Christmas day..."}
 {"who":"pam","say":"Have you talked to him?"}
 {"who":"oscar","say":"Who?"}
 {"who":"pam","say":"Matt?"}
@@ -211,20 +211,20 @@
 {"who":"michael","say":["Oh yes. It's space garbage. Dwight's gonna be able to build himself a friend! ",{"act":"sings"}," Deck the halls with crappy gifts..."]}
 {"who":"phyllis","say":"Ho ho ho! For Stanley! Ho ho ho! You've been very good this year -"}
 {"who":"stanley","say":"I have."}
-{"who":"michael","say":[{"act":"on microphone"}," Yeah, except for cheating on your wife. Adultery's a sin, look it up in the Bible people. What'd you get?"]}
+{"who":"michael","manner":"on microphone","say":"Yeah, except for cheating on your wife. Adultery's a sin, look it up in the Bible people. What'd you get?"}
 {"who":"kevin","say":"He got scented candles!"}
-{"who":"michael","say":[{"act":"on microphone"}," Oh, that's appropriate. Lot of fire where you're going. Better get used to it. You're going to H-E-L-L double hockey sticks. You're going to Hell Stanley."]}
+{"who":"michael","manner":"on microphone","say":"Oh, that's appropriate. Lot of fire where you're going. Better get used to it. You're going to H-E-L-L double hockey sticks. You're going to Hell Stanley."}
 {"who":"angela","say":"Amen."}
 {"who":"phyllis","say":"And this brings us to you, little one."}
-{"who":"michael","say":[{"act":"on microphone"}," I can't see from here people. Somebody shout it out, don't make me get up."]}
+{"who":"michael","manner":"on microphone","say":"I can't see from here people. Somebody shout it out, don't make me get up."}
 {"who":"angela","say":"It's fabric! I really wanted this."}
-{"who":"michael","say":[{"act":"on microphone"}," That's fantastic. You can make another dress that goes past your feet."]}
+{"who":"michael","manner":"on microphone","say":"That's fantastic. You can make another dress that goes past your feet."}
 {"who":"angela","say":"Andy, is this you?"}
-{"who":"michael","say":[{"act":"on microphone"}," No!"]}
+{"who":"michael","manner":"on microphone","say":"No!"}
 {"who":"phyllis","say":"It's a secret."}
-{"who":"michael","say":[{"act":"on microphone"}," Andy had Erin."]}
+{"who":"michael","manner":"on microphone","say":"Andy had Erin."}
 {"who":"andy","say":"Nnnnya."}
-{"who":"michael","say":[{"act":"on microphone"}," What? Was I not supposed to say it? ",{"act":"Jim unplugs mic"}," What? Turn it back on."]}
+{"who":"michael","manner":"on microphone","say":["What? Was I not supposed to say it? ",{"act":"Jim unplugs mic"}," What? Turn it back on."]}
 {"who":"jim","say":["No. ",{"act":"Michael gets up and walks into his office"}]}
 {"scene":28}
 {"who":"david-wallace","say":"Yes Michael, what is so urgent?"}
@@ -327,12 +327,12 @@
 {"who":"dwight","say":"Yeah!"}
 {"who":"michael","say":["Woo hoo! ",{"act":"climbs on desk, stage dives into crowd of employees"}]}
 {"scene":36}
-{"who":"dwight","say":[{"act":"singing"}," I walk a lonely road, the only one that I have ever known. Don't know where it goes, but it's home to me and I walk alone. ",{"act":"Meredith and Madge help right the Christmas tree"}]}
+{"who":"dwight","manner":"singing","say":["I walk a lonely road, the only one that I have ever known. Don't know where it goes, but it's home to me and I walk alone. ",{"act":"Meredith and Madge help right the Christmas tree"}]}
 {"who":"dwight","say":"It's true. We all walk alone."}
 {"scene":37}
 {"who":"kelly","say":[{"act":"opens \"New Moon\" poster"}," Jim.... Jim! ",{"act":"Hugs him"}]}
 {"scene":38}
-{"who":"dwight","say":[{"act":"singing"}," My shadow's the only one that walks beside me. My shallow heart's the only thing that's beating..."]}
+{"who":"dwight","manner":"singing","say":"My shadow's the only one that walks beside me. My shallow heart's the only thing that's beating..."}
 {"scene":39}
 {"who":"toby","say":[{"act":"opening kite from Ryan"}," Wow! Cause... ",{"act":"reveals Kite Runner book"}]}
 {"who":"ryan","say":"Yeah! That was the idea."}
@@ -340,7 +340,7 @@
 {"who":"ryan","say":"Awesome!"}
 {"who":"toby","say":["Thanks man! ",{"act":"awkwardly tries to hug Ryan, pats him on the back"}]}
 {"scene":40}
-{"who":"kevin","say":[{"act":"singing"}," Christmas tree, oh Christmas tree, thy leaves are so unchanging..."]}
+{"who":"kevin","manner":"singing","say":"Christmas tree, oh Christmas tree, thy leaves are so unchanging..."}
 {"scene":41}
 {"who":"michael","say":["Oh! You got it? What is that? ",{"act":"Dwight building his gift"}]}
 {"who":"dwight","say":"I have no idea."}

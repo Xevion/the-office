@@ -92,7 +92,7 @@
 {"who":"michael","say":"Go ahead, ask me for a raise."}
 {"who":"jim","say":"Can I have a raise?"}
 {"who":"michael","say":[{"act":"gets up and begins to walk out of the room"}]}
-{"who":"jim","say":[{"act":"softly"}," Sex, Steve Martin, Terri Hatcher."]}
+{"who":"jim","manner":"softly","say":"Sex, Steve Martin, Terri Hatcher."}
 {"who":"michael","say":"What?"}
 {"who":"jim","say":"What?"}
 {"who":"michael","say":"No, what did you say?"}
@@ -195,9 +195,9 @@
 {"who":"darryl","say":"Well, it's simple Mike. I mean we merged these two branches right?  So now we're shipping twice as many orders as we used to.  With Roy gone we got a smaller crew.  And I'm pickin' up all of his slack, so I think I should be compensated fairly, by gettin' a raise."}
 {"who":"michael","say":[{"act":"mumbles jibberish"}]}
 {"who":"darryl","say":"What?  I can't hear you."}
-{"who":"michael","say":[{"act":"mumbling softly"}," That was a very good point."]}
+{"who":"michael","manner":"mumbling softly","say":"That was a very good point."}
 {"who":"darryl","say":"I can't-- what, Mike?  Are you--"}
-{"who":"michael","say":[{"act":"mumbling softly"}," You make a very compelling argument."]}
+{"who":"michael","manner":"mumbling softly","say":"You make a very compelling argument."}
 {"scene":28}
 {"who":"pam","say":"Sorry I almost got you killed."}
 {"who":"jim","say":"Yeah, that was nuts."}
@@ -247,7 +247,7 @@
 {"scene":34}
 {"who":"stanley","say":"Yeah, I heard how much Michael makes.  I still think he's way overpaid."}
 {"scene":35}
-{"who":"darryl","say":[{"act":"on cell phone"}," Fourteen years.  Fourteen.  I know.  ",{"act":"laughing"},"  Ok, alright.  I gotta go.  Later.  ",{"act":"hangs up"}]}
+{"who":"darryl","manner":"on cell phone","say":["Fourteen years.  Fourteen.  I know.  ",{"act":"laughing"},"  Ok, alright.  I gotta go.  Later.  ",{"act":"hangs up"}]}
 {"who":"michael","say":"Okay.  Okay, here's the straight... dope.  No tricks.  No Wikipedia."}
 {"who":"darryl","say":"What?"}
 {"who":"michael","say":"I talked to corporate, and they told me that I can only give you a 5% raise."}
@@ -301,7 +301,7 @@
 {"who":"michael","say":"Yeah.  Fine."}
 {"who":"darryl","say":"How about you, man.  Comfortable?"}
 {"who":"toby","say":"No."}
-{"who":"michael","say":[{"act":"imitating Chris Tucker"}," Don't ever touch a black man's radio!  ...Chris Tucker.  Rush Hour.  I won't touch yours, by the way."]}
+{"who":"michael","manner":"imitating Chris Tucker","say":"Don't ever touch a black man's radio!  ...Chris Tucker.  Rush Hour.  I won't touch yours, by the way."}
 {"who":"darryl","say":"Thank you."}
 {"who":"michael","say":"Well..."}
 {"who":"darryl","say":"I haven't been to New York in a long time."}
@@ -368,7 +368,7 @@
 {"who":"dwight","say":"Certificate of Bravery, from the Scranton Police Department.  \"Recognizing outstanding citizenship from a very brave young man.  Dwight K. Schrute\""}
 {"who":"jim","say":"Wow.  I guess word got around.  That's a nice... honor."}
 {"who":"dwight","say":"Please.  They hand these out to little kids.  Look.  There's a teddy bear in a policeman's cap."}
-{"who":"jim","say":[{"act":"under his breath"}," Didn't think you'd notice..."]}
+{"who":"jim","manner":"under his breath","say":"Didn't think you'd notice..."}
 {"scene":48}
 {"who":"michael","say":"Why don't you just take that pen and stab me in the heart.  This is me, Jan.  This is me!"}
 {"who":"jan","say":"Okay, Michael.  Please, why don't we just take a break.  This is really going nowhere."}

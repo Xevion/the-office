@@ -57,7 +57,7 @@
 {"scene":10}
 {"who":"phyllis","say":"I'm glad Michael is getting help. He as a lot of issues, and he's stupid."}
 {"scene":11}
-{"who":"pam","say":[{"act":"on phone"}," Look, I'm not going to tell you that we have lower prices. Is price something that is important to you? Ok, well let me know if anything changes."]}
+{"who":"pam","manner":"on phone","say":"Look, I'm not going to tell you that we have lower prices. Is price something that is important to you? Ok, well let me know if anything changes."}
 {"who":"jim","say":"Pam?"}
 {"who":"pam","say":"I can't do this. I don't have this sales gene, or whatever it is. Tell me everything is going to be ok."}
 {"who":"jim","say":"Everything is going to be ok."}
@@ -164,7 +164,7 @@
 {"who":"dwight","say":"Copy. Thank you."}
 {"who":"angela","say":"Thank you."}
 {"who":"dwight","say":"Please."}
-{"who":"andy","say":[{"act":"in a cockney accent"}," I think he's got it!"]}
+{"who":"andy","manner":"in a cockney accent","say":"I think he's got it!"}
 {"scene":26}
 {"who":"michael","say":["And I was raised by wolves. I was 25 years old before I saw my first human being. Wait, is it a full moon tonight? ",{"act":"howls and growls like a werewolf"}]}
 {"who":"toby","say":"Come on Michael. Those are all fake stories."}

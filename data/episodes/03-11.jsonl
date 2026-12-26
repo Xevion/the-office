@@ -76,7 +76,7 @@
 {"scene":10}
 {"who":"michael","say":"Jan told me to play it cool and not tell anybody because it can get us both in trouble. So officially, I did not see her. But I did see Jan there. In our room. At night. And in the morning. That's all I'm gonna say. Sex. We had sex. I had sex with her. I had sex with Jan."}
 {"scene":11}
-{"who":"michael","say":[{"act":"on phone"}," Hey dude. I just got back from Jamaica."]}
+{"who":"michael","manner":"on phone","say":"Hey dude. I just got back from Jamaica."}
 {"who":"todd-packer","say":"Big whoop! I was in Hot-lanta. That whole town is whacked."}
 {"who":"michael","say":"Yeah, that sounds amazing. You know what? The lady Jan Levinson wanted to go to Montego Bay."}
 {"who":"todd-packer","say":"You took the ice queen? I don't buy it."}
@@ -160,11 +160,11 @@
 {"who":"phyllis","say":"I called every grocery store in Scranton, and no one sells whole pigs."}
 {"who":"angela","say":"Did you try the petting zoo?"}
 {"scene":21}
-{"who":"pam","say":[{"act":"on phone"}," Dunder Mifflin, this is Pam. Just a second. Michael, it's Jan on the phone for you."]}
+{"who":"pam","manner":"on phone","say":"Dunder Mifflin, this is Pam. Just a second. Michael, it's Jan on the phone for you."}
 {"who":"michael","say":"Oh, God, no. No, no! Hang up! Hang up! Tell her I'm not here. Tell... tell her, I ran out for cash. I hit a deer. I hit a deer with my car. Tell her I hit a cat. Tell her I hit a cat."}
 {"who":"pam","say":"He'll call you back. OK, great."}
 {"who":"michael","say":["She bought it? ",{"act":"Pam nods"}," OK. OK."]}
-{"who":"dwight","say":[{"act":"to Jim and Ryan"}," Michael hit a deer?"]}
+{"who":"dwight","to":["jim","ryan"],"say":"Michael hit a deer?"}
 {"scene":22}
 {"who":"dwight","say":["Michael! Michael! ",{"act":"pokes head through blinds in Michael's office"}," There's an emergency in the warehouse."]}
 {"who":"michael","say":"There an accident? Somebody hurt?"}

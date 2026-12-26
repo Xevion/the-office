@@ -12,11 +12,11 @@
 {"who":"jim","say":"... MICHAEL!"}
 {"who":"dwight","say":"Oh, that's funny.  MICHAEL!"}
 {"scene":4}
-{"who":"pam","say":[{"act":"on phone"}," Yes, I understand.  Can I transfer you to customer relations?"]}
-{"who":"jim","say":[{"act":"on phone"}," Absolutely.  I couldn't be more sorry about this."]}
-{"who":"phyllis","say":[{"act":"on phone"}," I know, I know.  We're all trying to get to the bottom of this."]}
-{"who":"stanley","say":[{"act":"on phone"}," I am upset.  Don't I sound upset?"]}
-{"who":"michael","say":[{"act":"on phone"}," It is disgusting.  I totally agree.  Well, we're going to recalling all of that paper."]}
+{"who":"pam","manner":"on phone","say":"Yes, I understand.  Can I transfer you to customer relations?"}
+{"who":"jim","manner":"on phone","say":"Absolutely.  I couldn't be more sorry about this."}
+{"who":"phyllis","manner":"on phone","say":"I know, I know.  We're all trying to get to the bottom of this."}
+{"who":"stanley","manner":"on phone","say":"I am upset.  Don't I sound upset?"}
+{"who":"michael","manner":"on phone","say":"It is disgusting.  I totally agree.  Well, we're going to recalling all of that paper."}
 {"scene":5}
 {"who":"michael","say":"We have a crisis.  Apparently, a disgruntled employee at the paper mill decided that it would be funny to put an obscene watermark on our 24 pound cream butter stock.  Five hundred boxes has gone out, with the image of a beloved cartoon duck, performing...  unspeakable acts upon a certain cartoon mouse that a lot of people like.  I've never been a fan."}
 {"scene":6}
@@ -51,7 +51,7 @@
 {"who":"michael","say":"I want you to bring a partner."}
 {"who":"ryan","say":"I'll go."}
 {"who":"michael","say":"No, sweet cheeks.  We need someone who's actually made a sale.  Andy, you go."}
-{"who":"andy","say":[{"act":"English accent"}," William Dolittle at your service.  A.K.A., Will Do."]}
+{"who":"andy","manner":"English accent","say":"William Dolittle at your service.  A.K.A., Will Do."}
 {"who":"jim","say":"Yeah, I'm definitely gonna go alone."}
 {"who":"michael","say":"No, no.  I need two men on this.  That's what she said.  No time!  But she did.  NO TIME!  Guys, get on this.  Dwight, I want you to be in charge of the press conference."}
 {"who":"dwight","say":"Yes!  You are entering the \"No Spin Zone!\""}
@@ -75,10 +75,10 @@
 {"who":"angela","say":"Can you just tell us what we need to do so we can go?"}
 {"who":"kelly","say":["OK, Angela.  I love your enthusiasm.  All you need to know how to do is pick up the phone and say \"Customer Service, this is Kelly!\"  Except don't say \"Kelly,\" say your own name.  Or if you're bored, you can just make up a name.  Like one time, I said I was Bridget Jones, ",{"act":"in an English accent"}," and I talked like this for the whole conversation!"]}
 {"who":"kevin","say":["Oh! Can I be ",{"act":"horrible Australian accent"}," Australian, mate?"]}
-{"who":"kelly","say":[{"act":"in accent"}," Absolutely!"]}
-{"who":"kevin","say":[{"act":"in accent"}," 'ello, mate!"]}
-{"who":"kelly","say":[{"act":"in accent"}," I like ice cream!  I need a boyfriend."]}
-{"who":"kevin","say":[{"act":"in accent"}," I like ice cream too, mate.  Alligators and dingo babies."]}
+{"who":"kelly","manner":"in accent","say":"Absolutely!"}
+{"who":"kevin","manner":"in accent","say":"'ello, mate!"}
+{"who":"kelly","manner":"in accent","say":"I like ice cream!  I need a boyfriend."}
+{"who":"kevin","manner":"in accent","say":"I like ice cream too, mate.  Alligators and dingo babies."}
 {"scene":17}
 {"who":"andy","say":"Beer me!"}
 {"who":"jim","say":"What's that?"}
@@ -145,9 +145,9 @@
 {"who":"jim","say":"Well... that's not gonna hold up in court."}
 {"who":"andy","say":"Huh... We didn't do anything illegal.  Except knock over a mailbox with her friends."}
 {"scene":25}
-{"who":"kevin","say":[{"act":"on phone"}," Sir, yes, you have a valid point.  I'm sorry.  No, I am so sorry."]}
-{"who":"oscar","say":[{"act":"on phone"}," Really, Dixon City? ...Carbondale."]}
-{"who":"angela","say":[{"act":"on phone"}," Excuse me?  Well, I don't see how that's our fault.  And I've already told you, the official position of Dunder Mifflin is apologetic, so I don't know what you want from me. ",{"act":"hangs up"}]}
+{"who":"kevin","manner":"on phone","say":"Sir, yes, you have a valid point.  I'm sorry.  No, I am so sorry."}
+{"who":"oscar","manner":"on phone","say":"Really, Dixon City? ...Carbondale."}
+{"who":"angela","manner":"on phone","say":["Excuse me?  Well, I don't see how that's our fault.  And I've already told you, the official position of Dunder Mifflin is apologetic, so I don't know what you want from me. ",{"act":"hangs up"}]}
 {"who":"kelly","say":"OK, first, I just wanna say that you are doing sooo good.  Look, you have so many good qualities, that the one that you might wanna work on is, apologizing?"}
 {"scene":26}
 {"who":"creed","say":"When I went over Wednesday, for the spot-check, I got a call from Debbie Brown, saying she has an emergency dentist appointment."}
@@ -188,9 +188,9 @@
 {"who":"andy","say":"That's not what I had in mind."}
 {"scene":33}
 {"who":"kelly","say":"Ask where he's from."}
-{"who":"angela","say":[{"act":"on phone"}," Where are you from?  Ohio?  That's nice.  So what do you want?  ",{"act":"to Kelly"}," He's upset about the watermark."]}
+{"who":"angela","manner":"on phone","say":["Where are you from?  Ohio?  That's nice.  So what do you want?  ",{"act":"to Kelly"}," He's upset about the watermark."]}
 {"who":"kelly","say":"OK, great.  Now tell him that it was an unfortunate error, and we're doing everything we can do to fix it, and that you're sorry."}
-{"who":"angela","say":[{"act":"on phone"}," It was an unfortunate error.  We're fixing it.  And you already got your money back..."]}
+{"who":"angela","manner":"on phone","say":"It was an unfortunate error.  We're fixing it.  And you already got your money back..."}
 {"who":"kelly","say":"And you're sorry."}
 {"who":"angela","say":["...and the company has already apologized, so you can take that apology or not. ",{"act":"hangs up"}," ",{"act":"to Kelly"}," I think he had Tourette's or something!"]}
 {"scene":34}
@@ -271,7 +271,7 @@
 {"who":"pam","say":"Cut.  That was your best apology video ever."}
 {"who":"michael","say":"Thought so too."}
 {"scene":43}
-{"who":"creed","say":[{"act":"to Dwight"}," Got a farewell card for Debbie Brown.  I thought maybe you'd like to sign it.  Maybe throw a couple of bucks in there for her.  She's got some children."]}
+{"who":"creed","to":"dwight","say":"Got a farewell card for Debbie Brown.  I thought maybe you'd like to sign it.  Maybe throw a couple of bucks in there for her.  She's got some children."}
 {"scene":44}
 {"who":"creed","say":"I feel terrible about Debbie Brown.  She got fired because of Dwight.  So I thought I'd pass around a goodbye card, maybe everyone could put in a couple of bucks to help her through these difficult times.  Why do bad things always happen to the good people?  It's tragic.  Just tragic."}
 {"scene":45}
@@ -360,7 +360,7 @@
 {"who":"barbara-allen","say":"No, we're not."}
 {"who":"michael","say":"I'm sorry."}
 {"who":"barbara-allen","say":"Well, okay. But I don't accept."}
-{"who":"dwight","say":[{"act":"whispering"}," Say you're sorry times infinity..."]}
+{"who":"dwight","manner":"whispering","say":"Say you're sorry times infinity..."}
 {"who":"michael","say":"Okay."}
 {"who":"dwight","say":"...'cause there's no comeback for that."}
 {"who":"michael","say":"All right. We are infinitely sorry."}

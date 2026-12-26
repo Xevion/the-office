@@ -32,12 +32,12 @@
 {"who":"dwight","say":"You know what? I should be getting this client, Michael. My numbers are better than either of theirs."}
 {"who":"michael","say":"I went with the people I thought would put the best face on the company."}
 {"who":"dwight","say":"If you want people to put the best face on something, why would you get two people who probably never cut the face off of anything in their lives?"}
-{"who":"jim","say":[{"act":"whispers"}," That's a good point."]}
+{"who":"jim","manner":"whispers","say":"That's a good point."}
 {"scene":9}
 {"who":"pam","say":"This is our first joint sales pitch. I think we're gonna work really well together."}
 {"who":"jim","say":"Yeah I think we have complimentary strengths. We understand each other."}
 {"who":"pam","say":["We have good give and take. ",{"act":"vaudeville delivery"}," I give, he takes."]}
-{"who":"jim","say":[{"act":"whispering"}," I don't even know who you are anymore."]}
+{"who":"jim","manner":"whispering","say":"I don't even know who you are anymore."}
 {"who":"pam","say":[{"act":"vaudeville delivery"}," Yee."]}
 {"scene":10}
 {"who":"donna","say":"Hi, uh, Donna Newton, here to see Michael Scott."}
@@ -45,7 +45,7 @@
 {"who":"donna","say":"Hi!"}
 {"who":"jim","say":"How are you?"}
 {"who":"michael","say":"Did somebody order a hooker over here?"}
-{"who":"donna","say":[{"act":"laughing"}," Oh, stop that."]}
+{"who":"donna","manner":"laughing","say":"Oh, stop that."}
 {"who":"michael","say":"Hi. How are you?"}
 {"scene":11}
 {"who":"michael","say":"There's this woman I met a few weeks ago. Her name is Donna, the manager of Sid & Dexter's and, right now, we're in the midst of a passionate love affair. Um, no. But she is coming by today. Maybe to buy some printers, so..."}
@@ -87,7 +87,7 @@
 {"scene":15}
 {"who":"dwight","say":"One minority from this branch is going to get into this program. Who would I refer? Hmm... the competent, hardworking one who does things his own way, or the malleable simpleton who can be bought for a few fashion magazines?"}
 {"scene":16}
-{"who":"kelly","say":[{"act":"on phone"}," This is the second time that you've sent me the wrong size. I mean, I know what a four feels like. I've been a four my whole life. You know what? You can go to Hell. All right? Thanks for nothing."]}
+{"who":"kelly","manner":"on phone","say":"This is the second time that you've sent me the wrong size. I mean, I know what a four feels like. I've been a four my whole life. You know what? You can go to Hell. All right? Thanks for nothing."}
 {"who":"dwight","say":"Oh, man. White people, right?"}
 {"who":"kelly","say":"I don't know if she was white."}
 {"who":"dwight","say":"Well, you can kinda tell from the voice."}
@@ -268,7 +268,7 @@
 {"who":"donna","say":"Thank you. Did I... get everything?"}
 {"who":"michael","say":"I don't know. I think so."}
 {"who":"donna","say":"Yeah, I think so."}
-{"who":"michael","say":[{"act":"whispers"}," Okay. So... Oh, Donna?"]}
+{"who":"michael","manner":"whispers","say":"Okay. So... Oh, Donna?"}
 {"who":"donna","say":"Yeah? Do you need validation? We don't... we don't validate."}
 {"who":"donna","say":"No, it's just in the lot, so..."}
 {"who":"michael","say":"Thank you so much."}

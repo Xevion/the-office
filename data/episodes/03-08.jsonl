@@ -118,9 +118,9 @@
 {"scene":18}
 {"who":"martin","say":"...which is why they need a passing game."}
 {"who":"jim","say":"Right."}
-{"who":"michael","say":[{"act":"to Jim"}," No way. Get him out of here. We don't want any of this kind in here. Good to see you, man."]}
+{"who":"michael","to":"jim","say":"No way. Get him out of here. We don't want any of this kind in here. Good to see you, man."}
 {"who":"jim","say":"Okay."}
-{"who":"michael","say":[{"act":"to Martin"}," How are you? Martin Nash, I presume? This is a little gift bag for you."]}
+{"who":"michael","to":"martin","say":"How are you? Martin Nash, I presume? This is a little gift bag for you."}
 {"who":"martin","say":"Oh! Thanks."}
 {"who":"michael","say":["Free of charge. Follow me, I will show you where all the slaves work. ",{"act":"shakes head"}," Not... so, your desk is..."]}
 {"who":"jim","say":"Hi, I'm Jim. I'm new here."}
@@ -156,7 +156,7 @@
 {"who":"ryan","say":"Um... unless you really, really want it back."}
 {"who":"jim","say":"You know, man, it's really you're call."}
 {"who":"ryan","say":"Cool, thank you."}
-{"who":"jim","say":[{"act":"whispers"}," Let me get that for you."]}
+{"who":"jim","manner":"whispers","say":"Let me get that for you."}
 {"who":"ryan","say":"Yuh."}
 {"who":"jim","say":"This one taken? No. Good."}
 {"scene":21}
@@ -196,7 +196,7 @@
 {"who":"toby","say":"All right... sorry... sorry about that."}
 {"who":"jim","say":"No problem."}
 {"who":"toby","say":"It was just..."}
-{"who":"jim","say":[{"act":"off camera"}," ...what?"]}
+{"who":"jim","manner":"off camera","say":"...what?"}
 {"who":"toby","say":"Nothing."}
 {"scene":26}
 {"who":"kevin","say":["This thing is so awesome. It will shred anything. Ooh! It will shred a CD. It will shred... a credit card. It will shred... oh! ",{"act":"whispers"}," Shoot."]}
@@ -346,7 +346,7 @@
 {"who":"michael","say":"Ssshh stupid! Um..."}
 {"who":"andy","say":[{"act":"sings drum beat intro to 'What is Love?'"}]}
 {"who":"michael","say":"That's it!"}
-{"who":"andy","say":[{"act":"sings"}," What is love?"]}
+{"who":"andy","manner":"sings","say":"What is love?"}
 {"who":"michael","say":"Yes, yes! Okay!"}
 {"who":"andy","say":"Baby, don't hurt me."}
 {"who":"michael","say":"Okay, here we go."}
@@ -446,7 +446,7 @@
 {"who":"michael","say":["Why? I will tell you why. Because they saved the worst for me. They put a hate note under my windshield wiper. Check this out. It's so hateful. ",{"act":"reads note"}," \"You guys SUCK! You can never pull together as one and revenge us. That is why you SUCK!\""]}
 {"who":"hannah","say":"For crying out loud."}
 {"who":"michael","say":"No. No, no, no. No.  You are falling for it. You're playing right into their hands. This is just what they want you to do. Don't, oh..."}
-{"who":"martin","say":[{"act":"to Stanley"}," What's up with this guy?"]}
+{"who":"martin","to":"stanley","say":"What's up with this guy?"}
 {"who":"stanley","say":"Got an hour? I'll try to explain."}
 {"who":"michael","say":"THIS IS EGREGIOUS! This is egregious!"}
 {"scene":55}
@@ -485,8 +485,8 @@
 {"who":"dwight","say":"has brought..."}
 {"who":"michael","say":["Shut it! That's... ",{"act":"whispers to camera"}," suck up!"]}
 {"scene":58}
-{"who":"jim","say":[{"act":"talking on cellphone"}," Hey! Where you at, Filippelli?"]}
-{"who":"karen","say":[{"act":"off camera"}," I'm at the grocery store buying a corkscrew to give myself a lobotomy."]}
+{"who":"jim","manner":"talking on cellphone","say":"Hey! Where you at, Filippelli?"}
+{"who":"karen","manner":"off camera","say":"I'm at the grocery store buying a corkscrew to give myself a lobotomy."}
 {"who":"jim","say":[{"act":"laughs"}," What's wrong? You didn't have a good first day?"]}
 {"who":"karen","say":"Oh my god! Hey! You want to meet at Cooper's in an hour? I need a drink."}
 {"who":"jim","say":["Yeah. Sure. Sounds good. I... . ",{"act":"sees Pam in rearview mirror"}," Hey! You know what? Can I give you a call right back?"]}
@@ -553,7 +553,7 @@
 {"who":"jim","say":"Bye, Angela. All right, Kev."}
 {"who":"kevin","say":"See you later, Jim."}
 {"who":"jim","say":"See you later."}
-{"who":"kevin","say":[{"act":"to Angela"}," It's his first day back."]}
+{"who":"kevin","to":"angela","say":"It's his first day back."}
 {"who":"angela","say":"His hair's flipping out on the sides."}
 {"who":"kevin","say":[{"act":"smiles"}," I like it."]}
 {"who":"angela","say":"Oh, my Lord."}
@@ -640,7 +640,7 @@
 {"who":"michael","say":["What I want all of you ",{"act":"points at Scranton branch"}," to do is approach one of the new people and tell them the one thing that you like most about them. Who wants to start? Who wants to give it a shot?"]}
 {"who":"meredith","say":[{"act":"raises hand"}," I want to."]}
 {"who":"michael","say":"Okay Meredith, let's give it a shot."}
-{"who":"meredith","say":[{"act":"to Martin"}," I love your complexion. It's like devil's food cake."]}
+{"who":"meredith","to":"martin","say":"I love your complexion. It's like devil's food cake."}
 {"who":"martin","say":"Thank you."}
 {"who":"michael","say":[{"act":"clapping"}," Beautiful. Very good, nice."]}
 {"scene":75,"deleted":14}

@@ -8,8 +8,8 @@
 {"scene":2}
 {"who":"jim","say":["So as it turns out, unless you're a young child or a prison inmate, you don't need anyone supervising you. People just come in and do their work on their schedule. Imagine that - people like us allowed to sell paper. Unsupervised. ",{"act":"Darryl, Phyllis, Stanley, and Oscar are working while Andy and Ryan play on a foosball table"}," And yet, somehow it works. It must be because the stakes are so high."]}
 {"scene":3}
-{"who":"jim","say":[{"act":"on phone"}," Well, I really appreciate the offer, but I'm just happy the way things are. Okay. Thank you. ",{"act":"to Pam"}," That was Jo, asking me if I wanted to take over as acting manager while they find a replacement. I told her... I don't want to mess this up, right? There's a consensus, people are happy."]}
-{"who":"dwight","say":[{"act":"on phone"}," Dwight Schrute. Yes, I would. Thank you. ",{"act":"hangs up"}," Jordan, gather my things from my desk. ",{"act":"Dwight walks to the manager's office, rubs the door frame, sits at the desk reverently"}]}
+{"who":"jim","manner":"on phone","say":["Well, I really appreciate the offer, but I'm just happy the way things are. Okay. Thank you. ",{"act":"to Pam"}," That was Jo, asking me if I wanted to take over as acting manager while they find a replacement. I told her... I don't want to mess this up, right? There's a consensus, people are happy."]}
+{"who":"dwight","manner":"on phone","say":["Dwight Schrute. Yes, I would. Thank you. ",{"act":"hangs up"}," Jordan, gather my things from my desk. ",{"act":"Dwight walks to the manager's office, rubs the door frame, sits at the desk reverently"}]}
 {"who":"jim","say":"Wait..."}
 {"who":"pam","say":"What have you done?"}
 {"who":"dwight","say":"Mose... you'll never guess where I am right now."}
@@ -31,7 +31,7 @@
 {"who":"erin","say":"Ooh, about what?"}
 {"who":"dwight","say":"That's on a need-to-know basis."}
 {"who":"erin","say":"I thought I needed to know for your calendar."}
-{"who":"dwight","say":[{"act":"quietly"}," General meet-and-greet. So I expect you to be on your best behavior, which means none of you will be insubordinate, nor will you foment insurrection."]}
+{"who":"dwight","manner":"quietly","say":"General meet-and-greet. So I expect you to be on your best behavior, which means none of you will be insubordinate, nor will you foment insurrection."}
 {"who":"jim","say":"Question, if we already fomented insurrection, may we be grandfathered in?"}
 {"who":"dwight","say":"Define foment."}
 {"who":"jim","say":"You define foment."}
@@ -81,11 +81,11 @@
 {"who":"creed","say":"No. The blueberry Slurpee pouch."}
 {"who":"phyllis","say":"He means the ice pack."}
 {"scene":15}
-{"who":"erin","say":[{"act":"on phone"}," 2:00 should probably be okay. I can either take your number or - ",{"act":"Gabe ends the call"}]}
+{"who":"erin","manner":"on phone","say":["2:00 should probably be okay. I can either take your number or - ",{"act":"Gabe ends the call"}]}
 {"who":"gabe","say":"I'm sorry. This can't wait."}
 {"who":"erin","say":"He's just gonna call back."}
 {"who":"gabe","say":["Erin, I am in love with you. I don't believe in much, okay? I don't believe in horoscopes. I don't believe in Christmas. Uh, uh, I sure as hell don't believe in God. ",{"act":"Erin and Angela both look taken aback"}]}
-{"who":"erin","say":[{"act":"quietly"}," What?"]}
+{"who":"erin","manner":"quietly","say":"What?"}
 {"who":"gabe","say":["Or maybe there's a God. I don't know. I mean, it's just not a guy with a long white beard. ",{"act":"Erin looks shocked"}," Or it could be. I mean, it's possible that that is exactly what - what God is. But for all of the disbelief ",{"act":"phone rings"}," I believe in us. I believe in love. You have made me believe that for all of the hokum ",{"act":"phone continues ringing"}," out... there... uh, do we not have voicemail?"]}
 {"who":"erin","say":"Dwight doesn't trust robots to give us our messages."}
 {"who":"gabe","say":["Well... it's just... ",{"act":"ringing"}," it messes up my rhythm."]}
@@ -104,7 +104,7 @@
 {"who":"dwight","say":"Don't make me pre-fire you."}
 {"who":"jim","say":"You wouldn't dare."}
 {"who":"dwight","say":"Watch this. You're pre-fired. And when I'm promoted, you'll be full fired."}
-{"who":"jim","say":[{"act":"quietly"}," If you get promoted, and if you haven't fallen in love with me by then."]}
+{"who":"jim","manner":"quietly","say":"If you get promoted, and if you haven't fallen in love with me by then."}
 {"who":"dwight","say":"What?"}
 {"scene":18}
 {"who":"jim","say":"If I had thought that there was a real chance that Dwight would be permanent manager, I would have pre-quit. And you might be saying to yourself, \"Well that's pretty premature to think,\" but I always say, it's better to be pre-pre-preprepared."}
@@ -154,7 +154,7 @@
 {"who":"andy","say":"It's my ear."}
 {"who":"darryl","say":"Yeah."}
 {"who":"andy","say":"Okay, sorry."}
-{"who":"toby","say":[{"act":"excitedly"}," Oh, I should get the accident report binder. I've never used the gun violence forms before."]}
+{"who":"toby","manner":"excitedly","say":"Oh, I should get the accident report binder. I've never used the gun violence forms before."}
 {"who":"gabe","say":"I'm gonna keep trying Jo."}
 {"who":"dwight","say":"Okay, everyone! Conference room, right now!"}
 {"scene":22}
@@ -187,7 +187,7 @@
 {"who":"dwight","say":"American Idol? What? No."}
 {"who":"kelly","say":"Okay. I guess I can just not go. Do you guys wanna hear my solo?"}
 {"who":"dwight","say":"No."}
-{"who":"kelly","say":[{"act":"singing"}," Why did my temporary boss go on a shooting spree?"]}
+{"who":"kelly","manner":"singing","say":"Why did my temporary boss go on a shooting spree?"}
 {"who":"dwight","say":"Okay, fine. You can go on your singing audition."}
 {"who":"phyllis","say":"Okay, well, then I want an extra vacation day."}
 {"who":"angela","say":"Pet Day! I want Pet Day back - no dogs."}

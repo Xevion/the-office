@@ -32,8 +32,8 @@
 {"who":"michael","say":"I am telling Andy."}
 {"who":"dwight","say":"No. You can't do that. It shouldn't come from you."}
 {"who":"michael","say":"Who should it come from, then?"}
-{"who":"everyone","say":[{"act":"simultaneously"}," Angela."]}
-{"who":"michael","say":[{"act":"to Dwight"}," Are you still having intercourse with her? ",{"act":"Dwight's expression implies 'yes'"}]}
+{"who":"everyone","manner":"simultaneously","say":"Angela."}
+{"who":"michael","to":"dwight","say":["Are you still having intercourse with her? ",{"act":"Dwight's expression implies 'yes'"}]}
 {"who":"oscar","say":"What is wrong with you? She is engaged."}
 {"who":"michael","say":["Did you ever have intercourse in this office? ",{"act":"Dwight's expression implies 'yes'"}]}
 {"who":"oscar","say":["Are you serious? Ugh. Where? ",{"act":"Dwight stares at Oscar; more forcefully"}," Where? ",{"act":"Dwight's expression implies 'at your desk'; Oscar's voice breaks"}," Where, Dwight?"]}
@@ -47,7 +47,7 @@
 {"who":"kevin","say":"How about, \"I'm sorry I did such a whorish job filling out this form?\""}
 {"who":"oscar","say":"There you go."}
 {"scene":9}
-{"who":"andy","say":[{"act":"on the phone"}," That cannot be true! ",{"act":"Dwight jumps"}," You're going to charge me a fee to cut my own cake? Uh, no. No, no, no. What I'm saying is, I want to cut it myself..."]}
+{"who":"andy","manner":"on the phone","say":["That cannot be true! ",{"act":"Dwight jumps"}," You're going to charge me a fee to cut my own cake? Uh, no. No, no, no. What I'm saying is, I want to cut it myself..."]}
 {"who":"dwight","say":[{"act":"whispering to Jim"}," Trade seats with me."]}
 {"who":"jim","say":"No."}
 {"who":"dwight","say":"I've got a better angle on Pam. I can see everything."}
@@ -127,7 +127,7 @@
 {"who":"meredith","say":"I knew something bad was gonna happen today."}
 {"who":"oscar","say":"You said that yesterday."}
 {"who":"meredith","say":"Yeah, my neighbor got murdered."}
-{"who":"jim","say":[{"act":"to Dwight"}," What are you standing for?"]}
+{"who":"jim","to":"dwight","say":"What are you standing for?"}
 {"who":"dwight","say":"If I'm sitting, I can't disable his neck or his groin."}
 {"who":"jim","say":"You're not going to do anything to his neck or his groin."}
 {"who":"dwight","say":"If I'm sitting, I don't have the option to."}
@@ -151,7 +151,7 @@
 {"who":"andy","say":"Who else knows about it?"}
 {"who":"angela","say":"Michael."}
 {"who":"andy","say":"Who else?"}
-{"who":"angela","say":[{"act":"quietly"}," Let me think about it... I, um... there... ",{"act":"Andy looks over to see everyone watching them"}]}
+{"who":"angela","manner":"quietly","say":["Let me think about it... I, um... there... ",{"act":"Andy looks over to see everyone watching them"}]}
 {"who":"andy","say":"Oh God. Come on!"}
 {"scene":18}
 {"who":"david-wallace","say":"So listen, Michael, your branch has been doing great lately, and your sales staff is reporting very strong numbers. Out-performing last year, in fact. Um, and I don't know exactly how to put this, but... what are you doing right?"}
@@ -230,7 +230,7 @@
 {"who":"meredith","say":"I call loser!"}
 {"who":"andy","say":"I will be taking my break at 4:00 in the parking lot."}
 {"who":"dwight","say":"I will also be talking my break at the exact same time and in the same location."}
-{"who":"andy","say":[{"act":"softly"}," What a coincidence."]}
+{"who":"andy","manner":"softly","say":"What a coincidence."}
 {"who":"dwight","say":"Mm."}
 {"scene":26}
 {"who":"jim","say":"So, I either get more involved, or I take a sick day... leaving Dwight in charge. Oh God."}
@@ -249,7 +249,7 @@
 {"who":"michael","say":["Okay. ",{"act":"sits back down to continue eating"}]}
 {"who":"david-wallace","say":[{"act":"opens his office door"}," Yeah, finish up."]}
 {"scene":29}
-{"who":"dwight","say":[{"act":"shouting"}," Come on! Where are you? Let's do this thing! Come on! Come on out!"]}
+{"who":"dwight","manner":"shouting","say":"Come on! Where are you? Let's do this thing! Come on! Come on out!"}
 {"who":"angela","say":[{"act":"watching from the conference room"}," I can't believe they're gonna fight over me."]}
 {"who":"kelly","say":"I guess people have fewer choices as they get older."}
 {"who":"dwight","say":"Come on!"}

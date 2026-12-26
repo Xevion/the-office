@@ -129,7 +129,7 @@
 {"who":"andy","say":"Whoa, whoa, whoa.  I think if he was sexist, I'd be able to tell.  I took a crapload of women's studies courses at Cornell.  And I wrote my own companion piece to the \"Vagina Monologues\" called the \"Penis Apologies.\"  So I know a thing or two."}
 {"who":"angela","say":"Okay.  Then how about I'm the head of the Accounting Department, but he only ever talks to Kevin?  What about Pam and Kelly?  Also department heads.  But has he ever met with you or even asked you to do anything?"}
 {"who":"andy","say":"How could I not see it?  You're so right."}
-{"who":"pam","say":[{"act":"to Jim"}," Why don't you talk to him about it?"]}
+{"who":"pam","to":"jim","say":"Why don't you talk to him about it?"}
 {"who":"jim","say":"And say what?  \"Hey Deangelo, are you shy or just a sexist?\""}
 {"who":"pam","say":"Why don't you just tell him how his actions are being perceived by the women in this office?"}
 {"who":"jim","say":"Mmm-hmm."}
@@ -160,7 +160,7 @@
 {"who":"jim","say":"That's awesome."}
 {"who":"deangelo","say":"Thank you."}
 {"scene":22}
-{"who":"kelly","say":[{"act":"on phone"}," Mom, Ryan's taking us out to dinner tonight.  No, no, he's not going to stand us up like he did last time.  He won't ever stand us up again."]}
+{"who":"kelly","manner":"on phone","say":"Mom, Ryan's taking us out to dinner tonight.  No, no, he's not going to stand us up like he did last time.  He won't ever stand us up again."}
 {"scene":23}
 {"who":"ryan","say":[{"act":"joint talking head with Kelly"}," So I am the new customer service supervisor."]}
 {"who":"kelly","say":"When Deangelo's around."}
@@ -200,10 +200,10 @@
 {"who":"andy","say":"Yes!  I'm in."}
 {"who":"angela","say":"Andy, what are you doing?"}
 {"who":"andy","say":["I'm going in, into the belly of the beast.  Gonna infiltrate and change from within.  ",{"act":"joins the group in Deangelo's office"},"  What's up, mancave! ",{"act":"makes barking noises"}]}
-{"who":"pam","say":[{"act":"to Jim"}," Just go in.  Just go in, he probably forgot to text you."]}
+{"who":"pam","to":"jim","say":"Just go in.  Just go in, he probably forgot to text you."}
 {"scene":26}
 {"who":"deangelo","say":["Internally, for office use ",{"act":"Jim quietly enters Deangelo's office and sits down"}," where do we get our paper from?  Do we go -"]}
-{"who":"jim","say":[{"act":"to Jordan"}," Don't worry, the first day's always the hardest."]}
+{"who":"jim","to":"jordan","say":"Don't worry, the first day's always the hardest."}
 {"who":"deangelo","say":[{"act":"staring at Jim"}," Hey Jim."]}
 {"who":"jim","say":"Yeah."}
 {"who":"deangelo","say":"Can I help you?"}

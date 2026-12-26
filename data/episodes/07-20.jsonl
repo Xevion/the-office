@@ -35,7 +35,7 @@
 {"who":"meredith","say":"Ahh, Nice! I got a Dundie nomination!"}
 {"who":"michael","say":"Yes you did. That's right! Congratulations Meredith. We should head out."}
 {"who":"meredith","say":["No no no! You guys stay! No no no! I have Vienna Sausages and I have napkins. ",{"act":"walks into her house"}," Let me fix you breakfast!"]}
-{"who":"deangelo","say":[{"act":"whispers"}," I'm not going in there."]}
+{"who":"deangelo","manner":"whispers","say":"I'm not going in there."}
 {"who":"michael","say":[{"act":"quietly shuts the door"}," Go."]}
 {"scene":6}
 {"who":"michael","say":[{"act":"walking into the office"}," Good morning Erin."]}
@@ -261,7 +261,7 @@
 {"who":"andy","say":"I mean, we actually all really wanna thank you, for everything."}
 {"who":"darryl","say":[{"act":"starts playing the tune to Seasons of Love while Andy sits down"}]}
 {"who":"michael","say":"Oh my God, something's happening."}
-{"who":"andy","say":[{"act":"singing"}," Nine million, nine hundred eighty six thousand minutes! We actually sat down, and did the math."]}
+{"who":"andy","manner":"singing","say":"Nine million, nine hundred eighty six thousand minutes! We actually sat down, and did the math."}
 {"who":"all","say":"Nine million, nine hundred eighty six thousand minutes! That's how many minutes, that you've worked here."}
 {"who":"pam","say":"In costumes!"}
 {"who":"jim","say":"And impressions!"}
@@ -277,7 +277,7 @@
 {"who":"oscar","say":"I forgive you for kissing me!"}
 {"who":"all","say":"Remember to, call. Call. Remember to, call. Call. Remember to, call. Call."}
 {"who":["kelly","erin"],"as":"{kelly} and {erin}","say":"Call, text or e-mail, or call."}
-{"who":"deangelo","say":[{"act":"falsetto"}," Measure your life in love!"]}
+{"who":"deangelo","manner":"falsetto","say":"Measure your life in love!"}
 {"who":"all","say":"Remember to call, remember to, call. Remember to call."}
 {"scene":28}
 {"who":"michael","say":[{"act":"choked up"}," Yeah, okay. ",{"act":"pauses, then takes a deep breath"}," Well this is gonna hurt like a mother",{"act":"bleep"},"."]}

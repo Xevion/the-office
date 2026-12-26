@@ -16,7 +16,7 @@
 {"who":"dwight","say":"Hustle!"}
 {"who":"kevin","say":"Hold it."}
 {"who":"andy","say":"You are murdering the Nard-dog!"}
-{"who":"kevin","say":[{"act":"on phone"}," This is Kevin. Please hold and I will transfer you. ",{"act":"Phyllis's phone rings"}]}
+{"who":"kevin","manner":"on phone","say":["This is Kevin. Please hold and I will transfer you. ",{"act":"Phyllis's phone rings"}]}
 {"who":"angela","say":"You're bad at this too!"}
 {"who":"kevin","say":[{"act":"running to the phone"}," Just... don't answer that call!"]}
 {"who":"stanley","say":"Just transfer the damn call."}
@@ -47,7 +47,7 @@
 {"who":"charles","say":["Actually, I meant questions more about the day-to-day operations of the company. Kay. ",{"act":"Andy raises hand"}," Yeah."]}
 {"who":"andy","say":"How are operations of the company? Just, day-to day."}
 {"who":"charles","say":["Okay, let's go over non-discretionary cuts. Okay, guys? ",{"act":"Charles sees Stanley with his crossword, Charles stares and he puts it away"}," Thank you. So, umm..."]}
-{"who":"jim","say":[{"act":"whispering"}," Would you please stop that?"]}
+{"who":"jim","manner":"whispering","say":"Would you please stop that?"}
 {"who":"dwight","say":"What?"}
 {"who":"jim","say":"You're breathing very heavily."}
 {"who":"dwight","say":"This is how I breathe."}

@@ -2,12 +2,12 @@
 {"who":"jim","say":"Oh ho! Look who's back reporting for duty."}
 {"who":"pam","say":"Hey guys!"}
 {"who":"all","say":"Hey."}
-{"who":"pam","say":[{"act":"laughing"}," Hi."]}
+{"who":"pam","manner":"laughing","say":"Hi."}
 {"who":"andy","say":["Pam! Ahh! Look what I can do now that she's no longer pregnant. ",{"act":"pretends to punch Pam in the stomach"}," Bam! Bam! Bam! Bam!"]}
 {"who":"phyllis","say":"Are you glad to be back?"}
 {"who":"pam","say":"Yeah. Yeah, I mean I could have used another week, or three."}
 {"who":"stanley","say":"You still had eight weeks more than we did."}
-{"who":"pam","say":[{"act":"laughing"}," Well, it's not exactly a vacation."]}
+{"who":"pam","manner":"laughing","say":"Well, it's not exactly a vacation."}
 {"who":"angela","say":"Hello everyone! Remember little old me. Hi!"}
 {"who":"dwight","say":"What are you doing here? You just had our baby. Our collective Dunder Mifflin...family baby. Four days ago."}
 {"who":"angela","say":["I wanted to come back to work. Not everybody needs some long luxurious Parisian maternity leave. ",{"act":"removes coat"}]}
@@ -120,7 +120,7 @@
 {"who":"jim","say":"Duh- Wait. I just feel weird. I should just call him."}
 {"who":"kelly","say":"You wanna call someone? That texted you!? Do you wanna drive them away? I mean, ugh."}
 {"scene":15}
-{"who":"darryl","say":[{"act":"on phone"}," This is Darryl."]}
+{"who":"darryl","manner":"on phone","say":"This is Darryl."}
 {"who":"bob","say":"Oh, sorry I asked for the main shipping number. I just need the address for the warehouse? I want to send my girlfriend some flowers."}
 {"who":"darryl","say":"Your girlfriend? Is your girlfriend Val?"}
 {"who":"bob","say":"Yeah, do you know her?"}
@@ -328,4 +328,4 @@
 {"who":"erin","say":"Goodbye for a very very long time."}
 {"who":"andy","say":"Oh, K. It's only three weeks."}
 {"scene":41}
-{"who":"kathy","say":[{"act":"On phone"}," All expenses paid. Yeah, Jim's gonna be there. Their marriage is not good. Nobody knows better than me. Definitely we will. It's three weeks in Tallahassee, what else is there to do?"]}
+{"who":"kathy","manner":"On phone","say":"All expenses paid. Yeah, Jim's gonna be there. Their marriage is not good. Nobody knows better than me. Definitely we will. It's three weeks in Tallahassee, what else is there to do?"}

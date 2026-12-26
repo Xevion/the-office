@@ -254,7 +254,7 @@
 {"who":"oscar","say":"C'est la vie."}
 {"who":"angela","say":"Please don't teach the cat French."}
 {"scene":46}
-{"who":"oscar","say":[{"act":"on phone"}," Yeah. Good news, tonight when you come over for dinner, you can play with your old buddy Comstock."]}
+{"who":"oscar","manner":"on phone","say":"Yeah. Good news, tonight when you come over for dinner, you can play with your old buddy Comstock."}
 {"scene":47}
 {"who":"pam","say":"You ready?"}
 {"who":"jim","say":"Yeah. You know what? I'll meet you down there. Just gotta make a quick call."}

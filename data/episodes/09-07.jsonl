@@ -8,7 +8,7 @@
 {"scene":2}
 {"who":"erin","say":"Last week Andy set sail for the Bahamas to sell his family's boat, and he took his brother, but not me. I was kind of sad at first, but then I remembered that Bob Marley song -- No, woman. No cry."}
 {"scene":3}
-{"who":"andy","say":[{"act":"on computer"}," Check this out. Keeps my hair out of my stare, also helps me combat the glare bear. That's what I call the sun now."]}
+{"who":"andy","manner":"on computer","say":"Check this out. Keeps my hair out of my stare, also helps me combat the glare bear. That's what I call the sun now."}
 {"who":"darryl","say":"Andy, it's Darryl. Take your drawers off your head."}
 {"who":"andy","say":"What else can I show you? Oh, damn it!"}
 {"who":"erin","say":"Oh, Andy, was.. was that your drinking water?"}
@@ -18,13 +18,13 @@
 {"scene":4}
 {"who":"darryl","say":"He's been sailing for two days."}
 {"scene":5}
-{"who":"andy","say":[{"act":"on computer"}," I will leave you with this. The image of a man and his boat. Burn this into your brains."]}
-{"who":"erin","say":[{"act":"laughing"}," Yeah."]}
+{"who":"andy","manner":"on computer","say":"I will leave you with this. The image of a man and his boat. Burn this into your brains."}
+{"who":"erin","manner":"laughing","say":"Yeah."}
 {"who":"andy","say":["No. No! Nooo! ",{"act":"computer falls into ocean"}]}
 {"who":"erin","say":"Andy? Andy! Andy! Andy. Oh."}
 {"scene":6}
 {"who":"dwight","say":[{"act":"answering phone"}," Dwight Schrute. ",{"act":"turns on speakerphone"}," Well, hi there David Wallace. Why would you ever call me when the manager is out of town?"]}
-{"who":"david-wallace","say":[{"act":"on speakerphone"}," Well, I have some very exciting news."]}
+{"who":"david-wallace","manner":"on speakerphone","say":"Well, I have some very exciting news."}
 {"who":"dwight","say":"And you didn't call Jim - that seems significant."}
 {"who":"jim","say":"Hi, David."}
 {"who":"david-wallace","say":"Jim, good! You should hear this too."}
@@ -86,7 +86,7 @@
 {"who":"oscar","say":"Hi."}
 {"who":"angela","say":"Spring cleaning?"}
 {"who":"oscar","say":["More like fall cleaning. ",{"act":"chuckles"}]}
-{"who":"angela","say":[{"act":"whispering"}," I think the senator is having an affair."]}
+{"who":"angela","manner":"whispering","say":"I think the senator is having an affair."}
 {"who":"oscar","say":[{"act":"dropping desk drawer"}," This doesn't... I'm sorry. Wha... what?"]}
 {"who":"angela","say":"I think the senator is having an affair."}
 {"scene":18}
@@ -126,18 +126,18 @@
 {"who":"dwight","say":"I thought it went great."}
 {"who":"nellie","say":"I have uh, written down a few questions. One, have you ever killed a woman? Two, how many women have you killed? Please, sir, will you not kill me?"}
 {"scene":21}
-{"who":"business-partner","say":[{"act":"on phone"}," Okay lets get started."]}
+{"who":"business-partner","manner":"on phone","say":"Okay lets get started."}
 {"who":"jim","say":"Yeah, I'm here. Are we all on?"}
 {"who":"business-partner","say":"Uh,, well you're the only one 'on' - we're all here."}
 {"who":"jim","say":[{"act":"nervous laughter"}," Right. Okay, uh, over the next three months..."]}
 {"who":"kevin","say":"That's the winter season., three months."}
 {"who":"jim","say":"I uh, I have some ideas, actually..."}
 {"who":"business-partner","say":"Are you at your office right now?"}
-{"who":"jim","say":[{"act":"hushed voice"}," Uh yeah. Trust me, I'd rather be with you guys."]}
-{"who":"business-partner","say":[{"act":"laughing"}," Uh, yeah, that sounded kinda spooky-sexy, over here Halpert."]}
+{"who":"jim","manner":"hushed voice","say":"Uh yeah. Trust me, I'd rather be with you guys."}
+{"who":"business-partner","manner":"laughing","say":"Uh, yeah, that sounded kinda spooky-sexy, over here Halpert."}
 {"who":"jim","say":["Oh, ",{"act":"clearing throat, deeper voice"}," Sorry, I uh... was just saying that we should uh..."]}
 {"who":"business-partner","say":["Whoa. ",{"act":"laughing"}," I think there's been a bit of a mistake. We're trying to reach Jim Halpert, not Batman."]}
-{"who":"jim","say":[{"act":"laughing"},"  Um, you know what?  I.. should have just had... I should have just had you call me on my cell."]}
+{"who":"jim","manner":"laughing","say":"Um, you know what?  I.. should have just had... I should have just had you call me on my cell."}
 {"who":"business-partner","say":"Uh, yeah..."}
 {"who":"jim","say":"I'm gonna try a different spot. Okay?"}
 {"who":"business-partner","say":"Okay, yeah."}
@@ -187,7 +187,7 @@
 {"who":"angela","say":"Which one is the instructor? There all fatties."}
 {"who":"oscar","say":["Angela! ",{"act":"whispering"}," Angela. There."]}
 {"who":"angela","say":"Where?"}
-{"who":"oscar","say":[{"act":"whispering"}," On the stairs. Stay calm. Stay down. Oh, so wait. Blake is a her."]}
+{"who":"oscar","manner":"whispering","say":"On the stairs. Stay calm. Stay down. Oh, so wait. Blake is a her."}
 {"who":"angela","say":"Oh my God! She's so stunningly tiny!  She's like a petite double zero, for sure. For sure! Holy cow! Look at what they're doing."}
 {"who":"oscar","say":"She's repositioning his hips for downward facing dog."}
 {"who":"angela","say":[{"act":"gasps"}," I've heard of this - dog style. Oh wait. Oh look Oscar, Thumbelina has a boyfriend! And he has a ponytail - ew. I'd like to see that run for office. Oscar, you were right. I had nothing to be worried about. Thank you. Let's go."]}
@@ -199,15 +199,15 @@
 {"who":"toby","say":"This is fun. You know? I mean, this is fun."}
 {"scene":27}
 {"who":"jim","say":"What I was saying is the genius of Air Jordan was not in the market saturation, it was in --"}
-{"who":"business-partner","say":[{"act":"on phone"}," It was in what? Jim, we're having a lot of trouble hearing you."]}
+{"who":"business-partner","manner":"on phone","say":"It was in what? Jim, we're having a lot of trouble hearing you."}
 {"who":"jim","say":["The... the... the... what I was saying is the real genius was...",{"act":"car alarm blaring"}," was in the..."]}
 {"who":"hank","say":"Hey! Are those skateboarders back?"}
-{"who":"business-partner","say":[{"act":"on phone"}," Jim? Jim, are you there?"]}
+{"who":"business-partner","manner":"on phone","say":"Jim? Jim, are you there?"}
 {"who":"hank","say":"Where are they?"}
 {"who":"jim","say":"It was, uh in the authentic design, right? So I mean, you really felt like Michael Jordan was wearing these shoes, so ..."}
 {"who":"meredith","say":"Who was messing with my van?"}
 {"who":"jim","say":"Nobody!"}
-{"who":"business-partner","say":[{"act":"on phone"},"  Jordan wore them for nobody? We're not following you, Halpert."]}
+{"who":"business-partner","manner":"on phone","say":"Jordan wore them for nobody? We're not following you, Halpert."}
 {"who":"jim","say":"No, no, no."}
 {"who":"hank","say":"This ends now!"}
 {"scene":28}
@@ -281,12 +281,12 @@
 {"who":"jan","say":"Can you spell it? Try to spell it, Pam."}
 {"who":"pam","say":"Um... \"A\"... \"X\"? I don't -- you got me."}
 {"who":"jan","say":"Don't patronize me."}
-{"who":"pam","say":[{"act":"whispering"}," I'm so sorry. I hate this. You're better."]}
+{"who":"pam","manner":"whispering","say":"I'm so sorry. I hate this. You're better."}
 {"scene":35}
-{"who":"angela","say":[{"act":"whispering"}," Okay, we should go now. Let's go."]}
+{"who":"angela","manner":"whispering","say":"Okay, we should go now. Let's go."}
 {"who":"oscar","say":[{"act":"stammering wildly"}," Just wait. Just a minute. Just watch. ",{"act":"scoffs"}]}
 {"who":"angela","say":"Wait. Why are you... Oh. are you getting your jollies right now? Can't get enough of the show?  Your jollies are all on fire --"}
-{"who":"oscar","say":[{"act":"whispering"}," Please. It's Robert who's enjoying it."]}
+{"who":"oscar","manner":"whispering","say":"Please. It's Robert who's enjoying it."}
 {"who":"angela","say":"What?"}
 {"who":"oscar","say":["This could be the affair that you're scared of. Politicians are wonderful liars. You never know who they really are. ",{"act":"pause"}," But uh, he's probably not gay. He's straight. He's straight, so..."]}
 {"scene":36}
@@ -304,10 +304,10 @@
 {"who":"dwight","say":"He's been growing that mustache for weeks. Best he can do... So young."}
 {"who":"jan","say":["Will you uh, ",{"act":"clicks tongue"}," you. Can you turn around for me, please? Dwight you can go. I will call you in a week or so and let you know whether I want your business."]}
 {"who":"dwight","say":"Very good."}
-{"who":"jan","say":[{"act":"to Clark"}," Do you have a valid passport?"]}
+{"who":"jan","to":"clark","say":"Do you have a valid passport?"}
 {"scene":37}
 {"who":"jim","say":"Jim Halpert."}
-{"who":"colin","say":[{"act":"on phone"}," Hey, it's Colin."]}
+{"who":"colin","manner":"on phone","say":"Hey, it's Colin."}
 {"who":"jim","say":"Hey man. I am so sorry about that."}
 {"who":"colin","say":"I know. Don't worry about it."}
 {"who":"jim","say":[{"act":"laughs"}]}

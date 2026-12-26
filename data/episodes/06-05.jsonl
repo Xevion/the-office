@@ -374,7 +374,7 @@
 {"who":"erin","say":"How do you return coffee?"}
 {"who":"michael","say":"Go.  Any questions?"}
 {"scene":31}
-{"who":"pam","say":[{"act":"on phone"}," Are you kidding me?"]}
+{"who":"pam","manner":"on phone","say":"Are you kidding me?"}
 {"who":"kevin","say":"Hi Pam, is Jim there?"}
 {"who":"pam","say":"Listen our credit card has been cancelled and we have to deal with that, and I really can't handle the fact that you're calling us here!"}
 {"who":"kevin","say":"Okay, that sounds good. Um, I'll let you go, just -tell Jim, that I said hi."}

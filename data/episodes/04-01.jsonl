@@ -64,7 +64,7 @@
 {"who":"pam","say":"Angela?"}
 {"who":"oscar","say":[{"act":"whispers to Kevin"}," Subtle."]}
 {"who":"kevin","say":"What"}
-{"who":"pam","say":[{"act":"to Angela"}," Are you coming?"]}
+{"who":"pam","to":"angela","say":"Are you coming?"}
 {"who":"angela","say":"I can't, Sprinkles is sick."}
 {"scene":12}
 {"who":"angela","say":"She's been sick for some time. Thank you for asking, no one asks... about Sprinkles."}
@@ -115,7 +115,7 @@
 {"who":"michael","say":"So, like a freedom tree."}
 {"who":"pam","say":"I can take 3 people."}
 {"who":"jim","say":"I can also take 3 people."}
-{"who":"oscar","say":[{"act":"to Kevin"}," Separate cars."]}
+{"who":"oscar","to":"kevin","say":"Separate cars."}
 {"who":"michael","say":"Pam."}
 {"who":"pam","say":"Alright, I will get a card at the hospital and we'll sign it outside her room."}
 {"who":"michael","say":"Pam."}
@@ -190,7 +190,7 @@
 {"who":"dwight","say":"Actually the place that she's in is the freezer, because of the odor."}
 {"who":"angela","say":[{"act":"still sobbing"}]}
 {"scene":24}
-{"who":"pam","say":[{"act":"to Angela"}," It's gonna be OK."]}
+{"who":"pam","to":"angela","say":"It's gonna be OK."}
 {"who":"michael","say":"OK, you know what? Everybody, let's just get over the whole Meredith thing. She cracked her pelvis, a tiny little crack. She going to be fine, so let's just..."}
 {"who":"pam","say":"Michael, Angela's cat died."}
 {"who":"michael","say":"Sprinkles?"}
@@ -285,7 +285,7 @@
 {"scene":36}
 {"who":"michael","say":"A woman shouldn't have to be hit by a car, to learn that she may have rabies. But that is where we are in America. And that does not sit right with me. And that is why I'm hosting a fun run race for the cure for rabies. To raise awareness of the fact that there is a cure for rabies. A disease that has largely been eradicated in the US. But not very many people know that."}
 {"scene":37}
-{"who":"stanley","say":[{"act":"on the phone"}," No, rabies... Babies would be a good idea. Can I put you down for a dime?"]}
+{"who":"stanley","manner":"on the phone","say":"No, rabies... Babies would be a good idea. Can I put you down for a dime?"}
 {"who":"michael","say":"Hi Stanley, how many sponsors so far?"}
 {"who":"stanley","say":"Zero."}
 {"who":"michael","say":"Come on man, gotta step it up! It's for a good cause. Jan called this morning and pledged $500.00."}

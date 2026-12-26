@@ -23,7 +23,7 @@
 {"who":"dwight","say":"Oh, my God."}
 {"scene":4}
 {"who":"michael","say":"I try not to think of it as lagging behind. It's more of a David-and-Goliath thing."}
-{"who":"jan","say":[{"act":"on phone"}," Yeah, but... Well, the fact of the matter is that your branch is currently number four of the five branches that I oversee."]}
+{"who":"jan","manner":"on phone","say":"Yeah, but... Well, the fact of the matter is that your branch is currently number four of the five branches that I oversee."}
 {"who":"michael","say":"Top 80 percent!"}
 {"who":"jan","say":"Michael?"}
 {"who":"michael","say":"Yeah?"}
@@ -154,7 +154,7 @@
 {"who":"pam","say":"Sometimes I don't put Michael through until he's already said something. I look at it as a practice run for him. He usually does better on the second attempt."}
 {"scene":26}
 {"who":"pam","say":"Carol, you're on with Michael."}
-{"who":"carrol","say":[{"act":"on phone"}," Hello, Michael?"]}
+{"who":"carrol","manner":"on phone","say":"Hello, Michael?"}
 {"who":"michael","say":"Hi, Carol. How you doing?"}
 {"who":"carrol","say":"I'm great. I just needed one last signature for your mortgage insurance."}
 {"who":"michael","say":"Oh, hey, no problemo. Incidentally, I love the place."}
@@ -229,7 +229,7 @@
 {"who":"michael","say":"Chili's is great."}
 {"scene":32}
 {"who":"michael","say":"Welkommen, Bienvenue, and welcome to Monte Carlo! Dwight. I am no longer your boss. Lady Fortune is your boss."}
-{"who":"stanley","say":[{"act":"Under his breath"}," Will Lady Fortune give me a raise?"]}
+{"who":"stanley","manner":"Under his breath","say":"Will Lady Fortune give me a raise?"}
 {"who":"michael","say":"Shut it, shut it, shut it. Will Lady Fortune be your mistress? Only time will tell, my friends. Leave all your preconceived notions about casinos at the door. Old friends, new lovers, and the disabled!  Welcome all! Great, okay. Shuffle up and deal. Let's get it started! Black-Eyed Crows."}
 {"who":"dealer","say":"Okay, the game is No-Limit Texas Hold'em. Good luck, everybody. That's at least four red chips to you, sir."}
 {"who":"michael","say":["All-in. ",{"act":"Other players fold their hands"}]}
@@ -419,7 +419,7 @@
 {"scene":53}
 {"who":"michael","say":"Love triangle. Drama. All worked out in the end, though. The hero got the girl. Who saw that coming? I did. And Jan was really happy for me. So actually the hero got two girls. He got the girl that he works with and he got the girl that he buys real estate from. So, I've got my New York girl and my local flavor. Life is good."}
 {"scene":54}
-{"who":"pam","say":[{"act":"On phone"}," About 10 minutes ago. No, I didn't know what to say.  Yes, I know.  Um, I don't know, mom, he's my best friend.  Yeah, he's great.  Yeah, I think I am. ",{"act":"Jim enters"}," I have to go. I will. Listen, Jim... ",{"act":"They kiss"}]}
+{"who":"pam","manner":"On phone","say":["About 10 minutes ago. No, I didn't know what to say.  Yes, I know.  Um, I don't know, mom, he's my best friend.  Yeah, he's great.  Yeah, I think I am. ",{"act":"Jim enters"}," I have to go. I will. Listen, Jim... ",{"act":"They kiss"}]}
 {"scene":55,"deleted":1}
 {"who":"michael","say":"Everybody, in the conference room now, please. Thank you. Time is money."}
 {"who":"dwight","say":"Do you need anything?"}

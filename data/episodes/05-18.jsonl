@@ -35,7 +35,7 @@
 {"who":"pam","say":"Hi, can I help you?"}
 {"who":"charles","say":"Yeah, I'm Charles Miner, here to see Michael Scott."}
 {"who":"pam","say":"Sure. Just one second. Please have a seat."}
-{"who":"michael","say":[{"act":"on speakerphone"}," Yes?"]}
+{"who":"michael","manner":"on speakerphone","say":"Yes?"}
 {"who":"pam","say":"Michael, there's a Charles Miner here to see you."}
 {"who":"michael","say":"Miner? I hardly know her!... Hello?"}
 {"who":"pam","say":"Yeah, are you coming out now?"}
@@ -121,7 +121,7 @@
 {"scene":12}
 {"who":"michael","say":"I am thrilled that the new boss has taken such an active interest in all of the responsibilities that I'm supposed to have. Thrilled."}
 {"scene":13}
-{"who":"michael","say":[{"act":"on speakerphone"}," David, it was my understanding that I was not going to be managed."]}
+{"who":"michael","manner":"on speakerphone","say":"David, it was my understanding that I was not going to be managed."}
 {"who":"david-wallace","say":"What gave you that idea?"}
 {"who":"michael","say":"It was my understanding."}
 {"who":"david-wallace","say":"I see."}
@@ -156,7 +156,7 @@
 {"who":"michael","say":"Whatever David wants."}
 {"who":"charles","say":"Ok."}
 {"scene":15}
-{"who":"michael","say":[{"act":"on phone"}," Michael Scott calling for David. Well, just tell him to call me ASAP as possible. Thanks."]}
+{"who":"michael","manner":"on phone","say":"Michael Scott calling for David. Well, just tell him to call me ASAP as possible. Thanks."}
 {"who":"dwight","say":["Oh, Michael, come on, no. You have to charm 'em. ",{"act":"calls back on speakerphone"}]}
 {"who":"stephanie","say":"David Wallace's office."}
 {"who":"dwight","say":"Hey there, gorgeous. How you doing today?"}
@@ -170,7 +170,7 @@
 {"who":"stephanie","say":"Michael..."}
 {"who":"michael","say":"And I really really need to talk to David."}
 {"who":"stephanie","say":"Please hold."}
-{"who":"charles","say":[{"act":"on cell phone"}," Charles Miner. Hello? Hello, who is this? Who is this?"]}
+{"who":"charles","manner":"on cell phone","say":"Charles Miner. Hello? Hello, who is this? Who is this?"}
 {"who":"michael","say":["I was never given a name. ",{"act":"hangs up, he and Dwight sigh in relief"}]}
 {"scene":16}
 {"who":"pam","say":[{"act":"to delivery men"}," Uh, hi, can I help you? I don't think anyone here-"]}
@@ -187,7 +187,7 @@
 {"who":"michael","say":"For breakfast. Except Charles. You say no more parties, and then you spend all of this money on lunch, I think it's a little hypercritical."}
 {"who":"charles","say":"I do this for every branch I go to. If you do not like it, then I think there are some bagels left over from this morning."}
 {"scene":17}
-{"who":"michael","say":[{"act":"on phone"}," Damn it, Stephanie, put me through to him. Is that him in the background? David? David! David, pick up the phone!"]}
+{"who":"michael","manner":"on phone","say":"Damn it, Stephanie, put me through to him. Is that him in the background? David? David! David, pick up the phone!"}
 {"scene":18}
 {"who":"kelly","say":"Should I seduce him?"}
 {"who":"angela","say":["No. No one wants to see that. ",{"act":"both smile at David"}]}

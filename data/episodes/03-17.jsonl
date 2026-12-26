@@ -348,7 +348,7 @@
 {"who":"ryan","say":"Maybe."}
 {"who":"kelly","say":"I'm going and so are both of you.  We're all going."}
 {"who":"ryan","say":"Hey, isn't there some rule against inter-office dating?"}
-{"who":"toby","say":[{"act":"whispering"}," I am not doing your dirty work for you."]}
+{"who":"toby","manner":"whispering","say":"I am not doing your dirty work for you."}
 {"who":"kelly","say":"I hear whispering."}
 {"scene":52}
 {"who":"jim","say":"Ok, so promise that you'll wait till we leave the parking lot before you go to the bar."}

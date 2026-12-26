@@ -162,7 +162,7 @@
 {"who":"michael","say":[{"act":"grunts"}," Your life. ",{"act":"sits down, upset"}," Oh, wow. Whew. Ahh, legs are sorta giving out. Long drive in the car, so let's just- We'll just continue. ",{"act":"sighs, falls to floor, gets more upset"}," Oh, wow. ",{"act":"takes deep breath"}," Ooh, okay."]}
 {"who":"pam","say":"Michael, get off the floor!"}
 {"who":"michael","say":"Yeah, yeah... uh, I can't do this Pam. Just read from- just read the cards."}
-{"who":"pam","say":[{"act":"whispering"}," No, no, no, you have to do it-"]}
+{"who":"pam","manner":"whispering","say":"No, no, no, you have to do it-"}
 {"who":"michael","say":["No, no, I'm okay. I'm all right. ",{"act":"sighs heavily"}," Okay... okay."]}
 {"who":"pam","say":["That was weird, huh? It's all part of the presentation. It was confusing, right? Because confusing situations happen to us all the time in our jobs. ",{"act":"pauses"}," I'm just trying to bridge the gap between what just happened and the fact that I'm going to be doing the rest of the presentation.  ",{"act":"reading from the cards, in Forrest Gump voice"}," Sales is like a box a chocolates, you never know which vendor you're gonna get. Forrest Gump."]}
 {"scene":21}
@@ -210,7 +210,7 @@
 {"who":"michael","say":"No, you don't have to do that."}
 {"who":"pam","say":"Go get your laptop."}
 {"who":"michael","say":["Okay. ",{"act":"leaves to get laptop"}]}
-{"who":"pam","say":[{"act":"to camera"}," What? I'm not in love with her."]}
+{"who":"pam","manner":"to camera","say":"What? I'm not in love with her."}
 {"scene":28}
 {"who":"dwight","say":[{"act":"blowing up balloon, breathes loudly"}," You have to write my suggestions down, too."]}
 {"who":"jim","say":"I'm not writing, \"Horse Hunt.\" I don't even know what that means."}
@@ -223,7 +223,7 @@
 {"who":"dwight","say":["Schrutes don't celebrate birthdays, idiot. It started as a Depression-era practicality, and then moved on to an awesome tradition that I look forward to every year. ",{"act":"rolls eyes"}," What about you?"]}
 {"who":"jim","say":"Actually, when I was seven, my Dad took me to the Natural History Museum in New York. And we looked at fossils all day. And at the end of the day, he got me a little plastic triceratops. It was awesome."}
 {"who":"dwight","say":"That's cool. Hey, you know what's even cooler than triceratops? Every other dinosaur that ever existed."}
-{"who":"jim","say":[{"act":"to camera"}," Didn't see that one coming."]}
+{"who":"jim","manner":"to camera","say":"Didn't see that one coming."}
 {"scene":29}
 {"who":"pam","say":[{"act":"closes laptop"}," It's deleted."]}
 {"who":"michael","say":"Well?"}

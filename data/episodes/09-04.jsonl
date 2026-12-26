@@ -38,7 +38,7 @@
 {"who":"stanley","say":"Well I'm not getting paid to work in a microwave oven."}
 {"who":"dwight","say":"OK, listen. Everything here is up to code."}
 {"scene":3}
-{"who":"dwight","say":[{"act":"mocking"}," Oh, the wires need insulation. ",{"act":"normal voice"}," It's a wire people. I'm not buying it a fur coat."]}
+{"who":"dwight","manner":"mocking","say":["Oh, the wires need insulation. ",{"act":"normal voice"}," It's a wire people. I'm not buying it a fur coat."]}
 {"scene":4}
 {"who":"pam","say":[{"act":"Jim rushes to open door for her"}," Thank you."]}
 {"who":"jim","say":"You got it."}
@@ -84,7 +84,7 @@
 {"who":"clark","say":"No, dude, I'm not. I'm not the tutorial."}
 {"who":"darryl","say":"You could be."}
 {"who":"clark","say":"Mm-mm."}
-{"who":"darryl","say":[{"act":"to Jim"}," What are you doing?"]}
+{"who":"darryl","to":"jim","say":"What are you doing?"}
 {"who":"jim","say":"Getting my wife a week off from work."}
 {"who":"darryl","say":"You popped one kernel."}
 {"who":"jim","say":["Awesome, right? ",{"act":"leaves"}]}
@@ -130,8 +130,8 @@
 {"scene":15}
 {"who":"dwight","say":["Roll into the future with Work Bus. Say goodbye to wasteful buildings. These days a mobile office isn't just for hotshot politicians. Now anyone can rent a work bus. ",{"act":"Meredith and Kevin bump chairs in bus angrily"}," If you've got a parking lot, a work space is just a phone call away. ",{"act":"Erin tapes candy dish to pole"}," In this age of belt tightening and less empowered workers, a work bus is how tomorrow gets things done."]}
 {"scene":16}
-{"who":"stanley","say":[{"act":"on phone"}," There are a hundred packs.."]}
-{"who":"oscar","say":[{"act":"On phone"}," No six after the eight, no...."]}
+{"who":"stanley","manner":"on phone","say":"There are a hundred packs.."}
+{"who":"oscar","manner":"On phone","say":"No six after the eight, no...."}
 {"who":"stanley","say":"Shh!"}
 {"who":"oscar","say":"Shh!"}
 {"who":"stanley","say":"Ninety nine cases..yeah."}
@@ -150,7 +150,7 @@
 {"who":"nellie","say":"Listen, I'm really struggling with this form. But as you know the system, you think maybe you could..?"}
 {"who":"erin","say":"Absolutely.  I know exactly what they want to hear. I would love to help."}
 {"who":"nellie","say":"Oh thank you so much!"}
-{"who":"erin","say":[{"act":"whispers"}," Just don't tell Andy, because.."]}
+{"who":"erin","manner":"whispers","say":"Just don't tell Andy, because.."}
 {"who":"nellie","say":["He hates me and thinks I'm a monster. Should go back to Loch Ness. ",{"act":"Erin nods"}]}
 {"scene":19}
 {"who":"clark","say":"Stretch. Alright."}
@@ -161,7 +161,7 @@
 {"who":"clark","say":"It's a medical thing."}
 {"who":"jim","say":"Just...you good?"}
 {"who":"clark","say":"I'm good. I.."}
-{"who":"jim","say":[{"act":"to Pam"}," I'm so sorry for all of this."]}
+{"who":"jim","to":"pam","say":"I'm so sorry for all of this."}
 {"who":"pam","say":"It's OK. You know what they say, a change is as good as a rest."}
 {"who":"angela","say":["I, I need to get to the paper please. ",{"act":"Reaching for overhead bin above Pam, papers fall and Pam has liquid spilled on her"}]}
 {"who":"pam","say":"Oh my god! Ah!"}
@@ -184,7 +184,7 @@
 {"who":"erin","say":["Yes! ",{"act":"Group cheers"}]}
 {"who":"jim","say":"Next stop: Laverne's Pies Tires Fixed Also."}
 {"who":"pam","say":["Oh! Yes! ",{"act":"Group cheers, Dwight moves to driver seat"}]}
-{"who":"jim","say":[{"act":"To Dwight"}," So it looks like this work bus was a pretty good idea after all, huh?"]}
+{"who":"jim","to":"dwight","say":"So it looks like this work bus was a pretty good idea after all, huh?"}
 {"who":"dwight","say":"Get your foot behind the yellow line."}
 {"who":"jim","say":"You got it."}
 {"who":"erin","say":["Yeah Jim! ",{"act":"Group claps"}]}
@@ -264,7 +264,7 @@
 {"who":"phyllis","say":[{"act":"Dwight's footsteps sound from the ceiling"}," Just drive away. Just.."]}
 {"who":"pam","say":"Phyllis! That's not safe."}
 {"who":"kevin","say":"Guys, we only have eighteen minutes left.  At sixty one miles an hour we're just gonna barely make it."}
-{"who":"pam","say":[{"act":"to Jim"}," Go up and check on him. He's upset."]}
+{"who":"pam","to":"jim","say":"Go up and check on him. He's upset."}
 {"who":"jim","say":"You know he's doing all this on purpose."}
 {"who":"pam","say":["Please? Just make sure he's OK? ",{"act":"Jim climbs through hatch"}]}
 {"who":"stanley","say":"Hurry it up for god's sake. They're gonna be out of banana cream!"}

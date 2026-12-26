@@ -202,7 +202,7 @@
 {"who":"dwight","say":"Oh, I doubt you'll make it. Very few do who've tried to be a star. But, listen, you've saved up enough money to take a couple of years off to pursue your dream and have some fun, right?"}
 {"who":"andy","say":"No, I just applied for more overdraft protection."}
 {"who":"dwight","say":"Andy, I have nothing to gain from getting you to stay, and everything to gain from you leaving. But please, I have known you for years, I have seen you perform. Dear god, don't quit your day job."}
-{"who":"andy","say":[{"act":"cockney accent"}," Nothing is impossible to him who will try. ",{"act":"normal"}," Alexander the Great, if he were cockney."]}
+{"who":"andy","manner":"cockney accent","say":["Nothing is impossible to him who will try. ",{"act":"normal"}," Alexander the Great, if he were cockney."]}
 {"who":"dwight","say":"You're bad."}
 {"scene":32}
 {"who":"andy","say":"I'm gonna make it. Every person that has been on Conan has a crazy story about how they made it. Every person."}
@@ -284,7 +284,7 @@
 {"who":"dwight","say":"Just wait and send it to voicemail."}
 {"who":"david-wallace","say":"Yeah."}
 {"who":"dwight","say":"Come on. Come on."}
-{"who":"david-wallace","say":[{"act":"on phone"}," Then we'll get him a new set of drums."]}
+{"who":"david-wallace","manner":"on phone","say":"Then we'll get him a new set of drums."}
 {"who":"dwight","say":[{"act":"climbs up on desk"}," Dwight Schrute is manager! ",{"act":"everyone cheers and applauds"}]}
 {"who":"andy","say":"Brava, brava."}
 {"who":"creed","say":[{"act":"from atop his desk"}," Creed Bratton is the new manager! ",{"act":"nobody responds"}]}
@@ -376,8 +376,8 @@
 {"who":"stanley","say":"Can't you just leave?"}
 {"who":"jim","say":"You know, Andy, you could just say a really nice goodbye."}
 {"who":"andy","say":["Tuna, I'm a performer. And perform I shall. ",{"act":"sings 'I Will Remember You'--everyone is slightly impressed"}]}
-{"who":"dwight","say":[{"act":"whispering"}," You okay?"]}
-{"who":"angela","say":[{"act":"crying"}," It's just a really nice song."]}
+{"who":"dwight","manner":"whispering","say":"You okay?"}
+{"who":"angela","manner":"crying","say":"It's just a really nice song."}
 {"who":"kevin","say":[{"act":"everyone applauding"}," Awesome!"]}
 {"scene":49}
 {"who":"phyllis","say":"Who knows? Maybe Andy will make it. He's not terrible."}

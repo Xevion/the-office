@@ -20,6 +20,7 @@ import type {
   JsonlRecord,
   LineRecord,
   SayRecord,
+  SceneHeaderRecord,
 } from './schema';
 import type { RawEpisode, RawOffice } from './load';
 
@@ -67,14 +68,38 @@ function rosterName(characters: CharactersFile, slug: string): string {
   return characters[slug]?.name ?? titleCaseSlug(slug);
 }
 
-function lineToQuote(characters: CharactersFile, line: LineRecord): Quote {
+/** Speakers around a line, used to decide whether naming its addressee adds anything. */
+interface LineContext {
+  sceneSpeakers: Set<string>;
+  previous: LineRecord | undefined;
+}
+
+/** Addressee names, or undefined when a reader can already tell who the line is aimed at. */
+function visibleAddressees(
+  characters: CharactersFile,
+  line: LineRecord,
+  { sceneSpeakers, previous }: LineContext,
+): string[] | undefined {
+  if (line.to === undefined) return undefined;
+  const targets = typeof line.to === 'string' ? [line.to] : line.to;
+  if (targets.length === 1 && sceneSpeakers.has(targets[0]!)) {
+    const answersPrevious = previous !== undefined && whoSlugs(previous).includes(targets[0]!);
+    if (sceneSpeakers.size <= 2 || answersPrevious) return undefined;
+  }
+  return targets.map((slug) => rosterName(characters, slug));
+}
+
+function lineToQuote(characters: CharactersFile, line: LineRecord, context: LineContext): Quote {
   const text = flattenSay(line.say);
+  const to = visibleAddressees(characters, line, context);
+  const extras = { ...(line.manner && { manner: line.manner }), ...(to && { to }) };
   if (typeof line.who === 'string' && line.as === undefined) {
     return {
       isAnnotated: false,
       speaker: rosterName(characters, line.who),
       text,
       character: line.who,
+      ...extras,
     };
   }
   const slugs = whoSlugs(line);
@@ -83,28 +108,33 @@ function lineToQuote(characters: CharactersFile, line: LineRecord): Quote {
     speaker: line.as ?? slugs.map((slug) => rosterName(characters, slug)).join(' and '),
     text,
     characters: Object.fromEntries(slugs.map((slug) => [slug, rosterName(characters, slug)])),
+    ...extras,
   };
 }
 
 /** Groups a jsonl record stream into `Scene[]`, carrying the header fields; deleted scenes are included. */
 export function buildScenes(characters: CharactersFile, records: JsonlRecord[]): Scene[] {
-  const scenes: Scene[] = [];
-  let current: Scene | undefined;
+  const groups: { header: SceneHeaderRecord; lines: LineRecord[] }[] = [];
   for (const record of records) {
     if (isSceneHeader(record)) {
-      current = { number: record.scene, quotes: [] };
-      if (record.deleted !== undefined) current.deleted = record.deleted;
-      if (record.loc !== undefined) current.loc = record.loc;
-      scenes.push(current);
+      groups.push({ header: record, lines: [] });
       continue;
     }
-    if (!current) {
-      current = { number: scenes.length + 1, quotes: [] };
-      scenes.push(current);
-    }
-    current.quotes.push(lineToQuote(characters, record));
+    if (groups.length === 0) groups.push({ header: { scene: 1 }, lines: [] });
+    groups[groups.length - 1]!.lines.push(record);
   }
-  return scenes;
+
+  return groups.map(({ header, lines }) => {
+    const sceneSpeakers = new Set(lines.flatMap(whoSlugs));
+    return {
+      number: header.scene,
+      ...(header.deleted !== undefined && { deleted: header.deleted }),
+      ...(header.loc !== undefined && { loc: header.loc }),
+      quotes: lines.map((line, index) =>
+        lineToQuote(characters, line, { sceneSpeakers, previous: lines[index - 1] }),
+      ),
+    };
+  });
 }
 
 /** Speaker slug -> hand-picked hue, for episode speakers whose profile defines one. */

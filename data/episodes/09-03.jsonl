@@ -44,12 +44,12 @@
 {"who":"nellie","say":"Hmm? Oh--oh, yeah. Yeah, yeah, yeah, fine. Fine, fine, fine.  I'm mean, I d--I just don't wanna--burden you with my massive stress freak outs!"}
 {"who":"pam","say":"Great."}
 {"who":"nellie","say":["It's just that I am taking my driver's license test in two days, and I need to practice with an experienced driver in the car. But I've had no time to do that, thanks to \"Demandy\"...",{"act":"Points to Andy's office with her thumb"},".  I just want to hit the open road and drive, man! But...in who's car?"]}
-{"who":"andy","say":[{"act":"yells"}," Nellie! Get your wrinkly old balls in here."]}
+{"who":"andy","manner":"yells","say":"Nellie! Get your wrinkly old balls in here."}
 {"who":"nellie","say":[{"act":"sighs"}]}
 {"who":"pam","say":"Nellie, I could practice with you in my car at lunchtime."}
 {"who":"nellie","say":["Oh, Pam, thank you! You are my savior!  ",{"act":"hugs Pam"}]}
-{"who":["nellie","pam"],"as":"{nellie} and {pam}","say":[{"act":"giggling"}," ohhhhhhhhhhhhhh!!!"]}
-{"who":"pam","say":[{"act":"to Jim"}," I'm sorry, I'm leaving you alone for lunch."]}
+{"who":["nellie","pam"],"as":"{nellie} and {pam}","manner":"giggling","say":"ohhhhhhhhhhhhhh!!!"}
+{"who":"pam","to":"jim","say":"I'm sorry, I'm leaving you alone for lunch."}
 {"who":"jim","say":"Don't worry about it. I have a thing. A thing of soup. Which I've been wanting to try."}
 {"scene":10}
 {"who":"nellie","say":"This is my research into how we might produce child-proof paper that doesn't give you paper cuts. We can't. And here is a print out of your genealogy from thisisyourfamilytree.com"}
@@ -126,7 +126,7 @@
 {"scene":23}
 {"who":"pam","say":"Nellie's pretty fearless. And I think she might be maybe even almost sort of fun."}
 {"scene":24}
-{"who":"nellie","say":[{"act":"whispers"}," Pam! ",{"act":"she pretends to slam a wrench over the tire service guy's head"},"."]}
+{"who":"nellie","manner":"whispers","say":["Pam! ",{"act":"she pretends to slam a wrench over the tire service guy's head"},"."]}
 {"who":"pam","say":[{"act":"laughs"}]}
 {"scene":25}
 {"who":"oscar","say":["Well, if there's another explanation, I don't really see what it could possibly be. I--",{"act":"gets cut by Andy barging into the convo"}]}
@@ -164,7 +164,7 @@
 {"who":"nellie","say":"That's amazing, Pam! Oh, I love the lion in the tuxedo!"}
 {"who":"pam","say":"Angela insisted that all the animals be fully clothed."}
 {"scene":31}
-{"who":"andy","say":[{"act":"to Erin"},". Heyyy, has anyone turned in their status reports up here?"]}
+{"who":"andy","to":"erin","say":". Heyyy, has anyone turned in their status reports up here?"}
 {"who":"erin","say":"Vos!"}
 {"who":"andy","say":"So, no? You think maybe you could remind people? I'm trying to down play the whole bossy boss thing today."}
 {"who":"erin","say":"Because of your slaves."}
@@ -283,11 +283,11 @@
 {"who":"jim","say":"Hey! Can I talk you? For a second?"}
 {"who":"nellie","say":"Anything you have to say to her, you can say to me. She never loved you!"}
 {"who":"pam","say":["What?! No! I-I got this. ",{"act":"Laughs"}," Okay?"]}
-{"who":"nellie","say":[{"act":"quietly"}," This is his fault. It is not your fault. I'm gonna find you someone better, and rich."]}
+{"who":"nellie","manner":"quietly","say":"This is his fault. It is not your fault. I'm gonna find you someone better, and rich."}
 {"scene":42}
 {"who":"nellie","say":"And Filipino. But we'll break that to her later."}
 {"scene":43}
-{"who":"nellie","say":[{"act":"to Darryl"}," You know what this is all about."]}
+{"who":"nellie","to":"darryl","say":"You know what this is all about."}
 {"who":"darryl","say":"Yeah. You too, huh?"}
 {"who":"nellie","say":"Yeah. Go on, spill it. Tell her all the gory details, youuuu sssnake!"}
 {"scene":44}

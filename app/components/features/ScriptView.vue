@@ -33,11 +33,14 @@ interface LineItem {
   href: string | null;
   who: string;
   color: string | undefined;
+  to: string | null;
   segments: Seg[];
   len: number;
 }
 
 type Item = SeparatorItem | LineItem;
+
+const listFormat = new Intl.ListFormat('en-US');
 
 function segmentize(text: string): Seg[] {
   if (!text.includes('[')) return [{ text, act: false }];
@@ -73,7 +76,16 @@ const items = computed<Item[]>(() => {
             : null,
         who: slugs.join(' '),
         color: props.colors[primary],
-        segments: segmentize(quote.text),
+        to: quote.to ? listFormat.format(quote.to) : null,
+        segments: [
+          ...(quote.manner
+            ? [
+                { text: `[${quote.manner}]`, act: true },
+                { text: ' ', act: false },
+              ]
+            : []),
+          ...segmentize(quote.text),
+        ],
         len: quote.text.length,
       });
     });
@@ -165,6 +177,7 @@ async function onCopy(event: MouseEvent) {
         </div>
 
         <p class="sc-body">
+          <span v-if="item.to" class="sc-to">to {{ item.to }}</span>
           <template v-for="(segment, index) in item.segments" :key="index"
             ><span v-if="segment.act" class="sc-act">{{ segment.text.slice(1, -1) }}</span
             ><template v-else>{{ segment.text }}</template></template
@@ -271,6 +284,12 @@ a.sc-name:hover {
   font-size: 1.02rem;
   line-height: 1.6;
   color: var(--sc-ink);
+}
+.sc-to {
+  margin-right: 0.6em;
+  font-family: var(--sc-label);
+  font-size: 0.85rem;
+  color: var(--sc-muted);
 }
 .sc-act {
   font-style: italic;

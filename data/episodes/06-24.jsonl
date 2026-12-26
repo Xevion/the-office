@@ -156,7 +156,7 @@
 {"who":"kelly","say":"Of course I'm the leak! I think I Tweeted it! I can't control what I say to people, I spend the whole day talking! I mean, I video chat, I Skype, I text, I Tweet, I phone, I Woof..."}
 {"scene":24}
 {"who":"ryan","say":["Woof is a site that I'm launching to be the last word in social networking. For just $12.99 a month, Woof links up all your communication portals so you are always within reach. It's part of the dog pack, as I call it. But, look, why tell you when I can show you. ",{"act":"types on his phone"}," I just sent myself a Woof. ",{"act":"fax machine makes noise, several windows pop up on computer behind Ryan with accompanying sounds, including barking"}]}
-{"who":"erin","say":[{"act":"on phone"}," Ryan, you have a Woof on line 1."]}
+{"who":"erin","manner":"on phone","say":"Ryan, you have a Woof on line 1."}
 {"who":"ryan","say":"Thank you, Erin. Woof!"}
 {"scene":25}
 {"who":"michael","say":"Okay, here's what we do. I say we just smash all the computers. We destroy the evidence. No evidence, no case."}
@@ -174,7 +174,7 @@
 {"who":"dwight","say":[{"act":"sees Toby banging on the vending machine"}," Let me give you a hand."]}
 {"who":"toby","say":"I'm hungry."}
 {"who":"dwight","say":["Ready? ",{"act":"they pull the vending machine towards them; Dwight's phone rings"}," Got it? Oh shoot. Got it? ",{"act":"walks away, opens phone"}," Dwight Schrute."]}
-{"who":"realtor","say":[{"act":"on phone"}," The property you're looking at is in great shape. By the way, it has a very spacious basement office."]}
+{"who":"realtor","manner":"on phone","say":"The property you're looking at is in great shape. By the way, it has a very spacious basement office."}
 {"who":"dwight","say":"Basement office? You mean like a lair?"}
 {"scene":27}
 {"who":"michael","say":"Hey Jo."}
@@ -196,7 +196,7 @@
 {"who":"michael","say":"Are you going to kill me?"}
 {"who":"jo","say":"Hahahahahaha."}
 {"scene":31}
-{"who":"realtor","say":[{"act":"on phone"}," I just need you to come by later and sign a few forms."]}
+{"who":"realtor","manner":"on phone","say":"I just need you to come by later and sign a few forms."}
 {"who":"dwight","say":"Okay."}
 {"who":"realtor","say":["What time works for you? ",{"act":"Dwight looks across the street"}," Mr. Schrute, what time works?"]}
 {"who":"dwight","say":"Cancel it. I want you to make an offer at seventeen twenty-five Slough Avenue. Make 'em an offer they can't refuse. No, on second thought, low ball them. Don't call me 'til you have it."}
@@ -239,7 +239,7 @@
 {"who":"nick","say":"Hey guys, uh, sorry to interrupt. I just wanted to say goodbye to everyone. Through Teach for America, I'm going to go down to Detroit and teach, uh, inner city kids about computers."}
 {"who":"gabe","say":"Uh, not now."}
 {"who":"nick","say":"Oh yeah, it's just that my friends are in the car waiting, so I thought I would..."}
-{"who":"stanley","say":[{"act":"quietly"}," Phyllis, what's this guy's name again?"]}
+{"who":"stanley","manner":"quietly","say":"Phyllis, what's this guy's name again?"}
 {"who":"phyllis","say":"I don't know, is it Shadow or Garth, it's something weird, I..."}
 {"who":"nick","say":"My name is Nick."}
 {"who":"angela","say":"Okay, well, Nick, we're in a meeting."}

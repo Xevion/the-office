@@ -13,7 +13,7 @@
 {"who":"toby","say":["Hey I left my glasses down here somewhere. Crossing through, beep beep. ",{"act":"Pam's plane hit Toby in the eye"}]}
 {"who":"toby","say":"Ow! Ow!"}
 {"who":"pam","say":"I didn't see you! You should have yelled \"Crossing!\""}
-{"who":"toby","say":[{"act":"crying"}," I'm sorry!"]}
+{"who":"toby","manner":"crying","say":"I'm sorry!"}
 {"who":"pam","say":"Ok, so is that my spot?"}
 {"scene":5}
 {"who":"nellie","say":"We are now down to an elite eight.  Well, seven and Toby."}
@@ -135,7 +135,7 @@
 {"who":"pam","say":"Well, to speak my truth, I switched to coffee in March.  There's a new espresso machine. But I still acknowledge and appreciate the gesture."}
 {"scene":28}
 {"who":"director","say":"We are rolling and...action!"}
-{"who":"andy","say":[{"act":"Happily"}," This video is to demonstrate the HPRDC chemical handling protocols. These protocols could save you from severe injury, even death."]}
+{"who":"andy","manner":"Happily","say":"This video is to demonstrate the HPRDC chemical handling protocols. These protocols could save you from severe injury, even death."}
 {"who":"producer","say":"Ok, um, stop. Um, why are you smiling so much?"}
 {"who":"andy","say":"Just made a character choice to be a scientist who really likes what he does and enjoys his job."}
 {"who":"director","say":"Ok, well maybe no smiling on this one."}
@@ -198,7 +198,7 @@
 {"who":"angela","say":[{"act":"throws plane far"}," Oh my god! Oh my god. Ok it's your turn. [Toby crumples plane and steps aside."]}
 {"who":"nellie","say":"Well, Angela is the winner."}
 {"who":"angela","say":"Yes!"}
-{"who":"esther","say":[{"act":"to Dwight"}," Is there a reason that we're excited for that little woman?"]}
+{"who":"esther","to":"dwight","say":"Is there a reason that we're excited for that little woman?"}
 {"who":"dwight","say":"Yes. I pity her. She was recently in a situation where she could have had it all, and instead she lost everything."}
 {"who":"esther","say":"Oh. Is she a gambler?"}
 {"who":"dwight","say":"In a way.  But not in a stand up and cheer kind of way, like the song."}
@@ -260,7 +260,7 @@
 {"who":"angela","say":["Don't you dare tank this. ",{"act":"Dwight throws plane far, Angela fake throws and drops her plane"}]}
 {"who":"nellie","say":"And we have a winner. And it's Dwight. And it is everyone because this is over."}
 {"who":"creed","say":"Two grand huh? I know a guy who can turn that into eight hundred dollars. And it's me."}
-{"who":"angela","say":[{"act":"To Esther"}," Well, I guess you needed the money more than me huh? Use it wisely."]}
+{"who":"angela","to":"esther","say":"Well, I guess you needed the money more than me huh? Use it wisely."}
 {"scene":42}
 {"who":"angela","say":"I was disappointed in Dwight today. He showed a weakness that was unbecoming. Even if he did do it for me. I don't need pity and I don't need charity. I have my dignity and that's enough. And as long as I have that, I'll be ok."}
 {"scene":43}

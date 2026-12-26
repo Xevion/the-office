@@ -6,7 +6,7 @@
 {"who":"michael","say":"Ahh, thank you. Like a butler."}
 {"who":"dwight","say":"Colorado specialty, Rocky Mountain Oysters."}
 {"who":"michael","say":[{"act":"Michael takes one and bites"}," Oh, these do not taste like oysters."]}
-{"who":"dwight","say":[{"act":"angrily"}," That's because they're Not oysters, they're bull testicles! I cut them off fresh this morning! ",{"act":"Michael spits it out"}," Hah!"]}
+{"who":"dwight","manner":"angrily","say":["That's because they're Not oysters, they're bull testicles! I cut them off fresh this morning! ",{"act":"Michael spits it out"}," Hah!"]}
 {"who":"michael","say":"Sick freak! What is wrong with you?"}
 {"who":"dwight","say":"What is wrong with you? I'm the sick freak? After what you did? You expect to be buttled? You didn't recommend me?!"}
 {"who":"michael","say":["I don't own Dunder Mifflin, okay? ",{"act":"Dwight scoffs"}," The job was not mine to give. ",{"act":"sighs"}," Look, I need your advice on something. I am told that there are bears in the Rockies."]}
@@ -61,7 +61,7 @@
 {"who":"meredith","say":[{"act":"walking up behind the glass"}," Hey! What are you saying?!"]}
 {"who":"angela","say":"The dream team... and Meredith."}
 {"scene":9}
-{"who":"meredith","say":[{"act":"to Michael"}," We decided on the ice cream. Mint chocolate chip, your favorite."]}
+{"who":"meredith","to":"michael","say":"We decided on the ice cream. Mint chocolate chip, your favorite."}
 {"who":"michael","say":"Mmm!"}
 {"who":"phyllis","say":"Yeah that was a surprise..."}
 {"who":"michael","say":"You know what, I'm thinking maybe we should get ice cream that everybody'll like. How about vanilla? Let's get vanilla."}
@@ -102,7 +102,7 @@
 {"who":"michael","say":"Just do your best! I have faith in you."}
 {"who":"stanley","say":[{"act":"as Michael walks away, Stanley whispers angrily to Andy"}," Gimme those clients!"]}
 {"who":"andy","say":"No."}
-{"who":"phyllis","say":[{"act":"to Dwight"}," Do you believe that?!"]}
+{"who":"phyllis","to":"dwight","say":"Do you believe that?!"}
 {"scene":14}
 {"who":"dwight","say":"I've given up expecting Michael to do the right thing. Or the decent thing. Or even the comprehensible thing."}
 {"scene":15}
@@ -123,7 +123,7 @@
 {"who":"michael","say":[{"act":"quietly groans"}," Okay, you know what? Just do your best buddy! Okay, Oscar, you are very smart, and you have a gigantic education. And, I think of you as my scarecrow, because you gave me a brain. So that's why I made you this. ",{"act":"takes a sack tied in the upper middle making a crude head, with a face drawn on, obviously the product of poor craftsmanship, Oscar pretends to like it"}]}
 {"who":"oscar","say":"Thank you Michael. It's beautiful."}
 {"scene":17}
-{"who":"michael","say":[{"act":"laughing"}," It looks like a ",{"act":"more laughing"}," It looks like it was made by a two year old monkey on a farm! He just accepted, accepted that I put all this work into it! ",{"act":"laughs more"}," He has the lowest opinion of me, of anybody!"]}
+{"who":"michael","manner":"laughing","say":["It looks like a ",{"act":"more laughing"}," It looks like it was made by a two year old monkey on a farm! He just accepted, accepted that I put all this work into it! ",{"act":"laughs more"}," He has the lowest opinion of me, of anybody!"]}
 {"scene":18}
 {"who":"michael","say":"Was it just me, or did you think that we were going to have sex at some point?"}
 {"who":"angela","say":"It was just you..."}
@@ -156,7 +156,7 @@
 {"scene":22}
 {"who":"pam","say":[{"act":"Michael sits alone eating at the back of the kitchen, Pam comes in with Jim, Creed and Kevin"}," You should do more stuff like that."]}
 {"who":"kevin","say":"I'm going to!"}
-{"who":"jim","say":[{"act":"to Michael"}," Hey! It's almost your last day, come sit with us."]}
+{"who":"jim","to":"michael","say":"Hey! It's almost your last day, come sit with us."}
 {"who":"michael","say":"Nah, I'm almost done."}
 {"who":"jim","say":"You sure?"}
 {"who":"michael","say":"Yeah."}
@@ -170,15 +170,15 @@
 {"who":"kevin","say":["No, it's just... that old shredder sucks. ",{"act":"Michael looks tearful"}," Just get one that'll shred magazines."]}
 {"who":"pam","say":"I don't think any of them are supposed to shred magazines."}
 {"scene":23}
-{"who":"michael","say":[{"act":"crying"}," I can't do this. All the channels are gonna be different there. I'm not gonna be able to find my shows. I'm not going to start improv at level one, and I don't think my credits will transfer. Ugh, and you know what? I just figured out where I was supposed to go to vote. ",{"act":"picks World's Best Boss mug out of the trashcan and puts it back on his desk"}," I gotta call her, and I'm going to tell her, that I cannot come. ",{"act":"dials on his phone"}]}
-{"who":"holly","say":[{"act":"on phone"}," Hello there!"]}
+{"who":"michael","manner":"crying","say":["I can't do this. All the channels are gonna be different there. I'm not gonna be able to find my shows. I'm not going to start improv at level one, and I don't think my credits will transfer. Ugh, and you know what? I just figured out where I was supposed to go to vote. ",{"act":"picks World's Best Boss mug out of the trashcan and puts it back on his desk"}," I gotta call her, and I'm going to tell her, that I cannot come. ",{"act":"dials on his phone"}]}
+{"who":"holly","manner":"on phone","say":"Hello there!"}
 {"who":"michael","say":"Hi. What is the name of our town?"}
 {"who":"holly","say":"Boulder. Is something wrong? Are you okay?"}
 {"who":"michael","say":"No, no. I just needed to hear your voice."}
-{"who":"holly","say":[{"act":"Yoda voice"}," Oh you mean this?"]}
-{"who":"michael","say":[{"act":"laughing"}," Yes. ",{"act":"Olive Oyl impression"}," Yes my hero!"]}
+{"who":"holly","manner":"Yoda voice","say":"Oh you mean this?"}
+{"who":"michael","manner":"laughing","say":["Yes. ",{"act":"Olive Oyl impression"}," Yes my hero!"]}
 {"who":"holly","say":[{"act":"deep man voice"}," I'll pay the rent! ",{"act":"Michael laughs"}," Okay, my mom's looking at me and she has no sense of humor. It's a joke mom!"]}
-{"who":"michael","say":[{"act":"laughing"}," Ohh, I miss you."]}
+{"who":"michael","manner":"laughing","say":"Ohh, I miss you."}
 {"who":"holly","say":"Well I'll see you tonight. I'll pick you up outside baggage claim."}
 {"who":"michael","say":"Okay. I'll see you tonight. I love you."}
 {"who":"holly","say":"I love you too."}
@@ -200,7 +200,7 @@
 {"who":"ryan","say":"No."}
 {"scene":26}
 {"who":"pam","say":[{"act":"in conference room with the party planning committee"}," So Michael said we can do whatever we want cake-wise. What do we want?"]}
-{"who":"meredith","say":[{"act":"quickly"}," Erotic."]}
+{"who":"meredith","manner":"quickly","say":"Erotic."}
 {"who":"angela","say":"See? This is what happens. You can't let a stray dog into the house."}
 {"who":"phyllis","say":["Hmm, let's hear here out. I would like to hear more about these cakes. ",{"act":"Angela and Pam look uncomfortable"}]}
 {"who":"meredith","say":"I know these Ethiopians that run a cake shop."}
@@ -254,7 +254,7 @@
 {"who":"andy","say":"I thought we'd just talk about our customer service and exceptional paper quality."}
 {"who":"deangelo","say":["That's stupid. ",{"act":"laughing. Nervously, Andy laughs with him"}]}
 {"who":"andy","say":[{"act":"joking"}," What do I know?"]}
-{"who":"deangelo","say":[{"act":"still laughing"}," What do you know? We gotta get psyched up! Okay? Guy? Let's get psyched! Is there an animal shelter on the way?"]}
+{"who":"deangelo","manner":"still laughing","say":"What do you know? We gotta get psyched up! Okay? Guy? Let's get psyched! Is there an animal shelter on the way?"}
 {"who":"andy","say":[{"act":"confused"}," Yeah."]}
 {"who":"deangelo","say":"Awesome! Ani Ani Shelto! Here we come. Do you know how to high-five?"}
 {"who":"andy","say":"Yeah!"}
@@ -287,7 +287,7 @@
 {"who":"erin","say":"I know."}
 {"who":"michael","say":["Okay. ",{"act":"both chuckling. Michael leaves Erin, looking thoughtful"}]}
 {"scene":36}
-{"who":"phyllis","say":[{"act":"on the phone"}," You want the 27-26 or the 27-30?"]}
+{"who":"phyllis","manner":"on the phone","say":"You want the 27-26 or the 27-30?"}
 {"who":"michael","say":"Phyllis. Phyllis, are my mittens done?"}
 {"who":"phyllis","say":["No. ",{"act":"trying to finish her sale when Michael hangs up the phone"}," I'm on a sale!"]}
 {"who":"michael","say":"Listen to me. It's two p.m. From now until four, your priority is knitting. Knit like the wind."}
@@ -328,7 +328,7 @@
 {"who":"client","say":"Keep talking."}
 {"scene":47}
 {"who":"deangelo","say":[{"act":"on his phone waiting for Andy, next to their car"}," Yes. Okay, alright. No, well thank you! Alright, take care. ",{"act":"hangs up"}," You'll never guess, we did it!"]}
-{"who":"andy","say":[{"act":"laughing"}," Hey! ",{"act":"they hug"}," Good job boss!"]}
+{"who":"andy","manner":"laughing","say":["Hey! ",{"act":"they hug"}," Good job boss!"]}
 {"who":"deangelo","say":"We did it!"}
 {"scene":48}
 {"who":"michael","say":[{"act":"standing in front of his office, sees that it is three forty five"}," Okay, everybody come on. Conference room five seconds! Let's go! Hurry up, let's do this! ",{"act":"Dwight runs into the conference room. All others follow"}]}
@@ -379,4 +379,4 @@
 {"who":"pam","say":[{"act":"watching Michael's plane take off. Crying and has smeared make up on"}," No he wasn't sad. He was full of hope. About Colorado, and he was hoping to get an upgrade as an award's member. And he said he was just real excited to get home and see Holly."]}
 {"scene":53}
 {"who":"deangelo","say":[{"act":"all are in the conference room for Michael's party. Michael isn't there. Jim gives the camera a knowing look"}," Well if he's not gonna make it at least we should go ahead and eat the cake. ",{"act":"Kevin nods"}," I for one love the corners. ",{"act":"cuts a corner piece, picks it up with his bare hands, and takes a bite"}," Why'd I just do that? It's not even that good. I don't even want it. I had cake for lunch. ",{"act":"throws the piece in the garbage"}," No, you know what? I've been good. I deserve this. ",{"act":"grabs a piece from another corner. The office groans"}," What am I doing? ",{"act":"chucks it into the trashcan"}," Come on DeAngelo! ",{"act":"DeAngelo tries to lick the cake, everybody yells no"}]}
-{"who":"dwight","say":[{"act":"to Jim"}," Uh oh... ",{"act":"Jim, tearful, nods"}]}
+{"who":"dwight","to":"jim","say":["Uh oh... ",{"act":"Jim, tearful, nods"}]}

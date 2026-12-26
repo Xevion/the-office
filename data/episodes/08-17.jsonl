@@ -99,7 +99,7 @@
 {"who":"nellie","say":"Yes!"}
 {"who":"blogger","say":"Okay."}
 {"who":"nellie","say":"I wasn't really sure which one of you is Chuck."}
-{"who":"jim","say":[{"act":"on phone"}," Yeah, no, it seems to be going great. Andy got beat up by a fifth grade girl?"]}
+{"who":"jim","manner":"on phone","say":"Yeah, no, it seems to be going great. Andy got beat up by a fifth grade girl?"}
 {"who":"blogger","say":"Look at that guy. He's got his Sabre phone on, and he's not even using it."}
 {"who":"blogger","say":"This is a perfect photo for my Daily Fail blog."}
 {"who":"jim","say":"Uh, I - I gotta go. Okay."}
@@ -136,7 +136,7 @@
 {"who":"angela","say":"Can I please leave? I have a rape flute."}
 {"who":"toby","say":"All right, well, let's try one simple technique together. Okay, why doesn't everyone stand? Okay, so... you're being attacked. You've got your hands up. Simple palm strike to the chin. Up to the chin. One, two."}
 {"who":"everyone","say":"One, two."}
-{"who":"andy","say":[{"act":"softly"}," Take that, kid."]}
+{"who":"andy","manner":"softly","say":"Take that, kid."}
 {"scene":18}
 {"who":"dwight","say":"Cathy, I would like to introduce you to Fatty Gruesome. He is a freelancer for Wired magazine."}
 {"who":"lady-blogger","say":"Patty Grossman. I'm a woman."}
@@ -169,7 +169,7 @@
 {"scene":20}
 {"who":"toby","say":"Now, if your attacker is willing to defile a corpse, you better stop playing dead right away and just make it known that you're alive."}
 {"who":"lady","say":"Forgive me for interrupting. I believe my daughter had an altercation with somebody here, some fancy gentleman with a squeaky voice?"}
-{"who":"andy","say":[{"act":"deep voice"}," I think you guys might have the wrong Office."]}
+{"who":"andy","manner":"deep voice","say":"I think you guys might have the wrong Office."}
 {"who":"girl","say":"That's him... the guy I hit."}
 {"who":"darryl","say":"What?"}
 {"who":"oscar","say":"You've gotta be kidding me."}
@@ -184,7 +184,7 @@
 {"who":"girl","say":"Sorry I kicked your ass in front of your \"thin\" girlfriend."}
 {"who":"pam","say":"How 'bout we wait til next year after you have your kid?"}
 {"who":"lady","say":"You know what? Tiffy's going to college."}
-{"who":"andy","say":[{"act":"deep voice"}," Listen, I don't know what you guys are talking about, but I guess I'll just accept your apology so we can get on with our day."]}
+{"who":"andy","manner":"deep voice","say":"Listen, I don't know what you guys are talking about, but I guess I'll just accept your apology so we can get on with our day."}
 {"who":"lady","say":"God bless. Friend of mine uses your paper. You do good work. Bye bye."}
 {"who":"kevin","say":"Bye."}
 {"who":"kelly","say":"So, Toby, I think we should do a different self-defense seminar -- \"How to protect ourselves against tiny little girls.\""}
@@ -199,10 +199,10 @@
 {"who":"blogger","say":"When's the presentation?"}
 {"who":"dwight","say":"It's moments away. Just stay here!"}
 {"scene":22}
-{"who":"ryan","say":[{"act":"on phone"}," Hey Uncle Lucas, it's your nephew Ryan. Honestly, I could use a prescription for ritalin right now. Well, I know you did one for Aunt Carol. Oh, so it's different because it's your wife?  Well, that doesn't make any sense to me."]}
+{"who":"ryan","manner":"on phone","say":"Hey Uncle Lucas, it's your nephew Ryan. Honestly, I could use a prescription for ritalin right now. Well, I know you did one for Aunt Carol. Oh, so it's different because it's your wife?  Well, that doesn't make any sense to me."}
 {"who":"nellie","say":"How you doing?"}
 {"who":"ryan","say":["Don't talk to me right now. I'm sorry. I- I know you're my boss, but seriously, you need to get the hell out of my face. What I don't understand is... ",{"act":"voice fades"}]}
-{"who":"nellie","say":[{"act":"to Dwight"}," Your little man is unraveling. Now go and fix it."]}
+{"who":"nellie","to":"dwight","say":"Your little man is unraveling. Now go and fix it."}
 {"scene":23}
 {"who":"erin","say":"Sorry about kicking you out. It's just, we don't want our brand associated with death."}
 {"who":"old-lady","say":"It's okay. I'll go to the Costco and search for handsome men."}

@@ -389,24 +389,24 @@
 {"scene":49}
 {"who":"pam","say":"Andy, I am getting married in 8 hours."}
 {"who":"andy","say":"Everyone else is too drunk.  Just don't let me die here."}
-{"who":"pam","say":[{"act":"on the phone"}," Hey, hey! Where are you?  Can you take Andy to the hospital?"]}
-{"who":"jim","say":[{"act":"over phone"}," What?"]}
+{"who":"pam","manner":"on the phone","say":"Hey, hey! Where are you?  Can you take Andy to the hospital?"}
+{"who":"jim","manner":"over phone","say":"What?"}
 {"who":"pam","say":"He tore his scrotum dancing."}
-{"who":"jim","say":[{"act":"over phone"}," What?"]}
+{"who":"jim","manner":"over phone","say":"What?"}
 {"who":"pam","say":"He is in my room icing his balls."}
-{"who":"jim","say":[{"act":"over phone"}," What?"]}
+{"who":"jim","manner":"over phone","say":"What?"}
 {"who":"pam","say":"Please stop saying what.  Can you take him?"}
 {"who":"jim","say":"Look, I would so take him in any other circumstance, but I'm pretty certain I'm completely wasted."}
 {"who":"pam","say":"Your brothers took you out drinking?"}
 {"who":"jim","say":"Uh..."}
-{"who":"michael","say":[{"act":"over phone"},"  Is that Pam?  Hey, have her come out!  Have her come out!  It would be like Coyote Ugly."]}
+{"who":"michael","manner":"over phone","say":"Is that Pam?  Hey, have her come out!  Have her come out!  It would be like Coyote Ugly."}
 {"who":"pam","say":"That's Michael.  You're out with Michael?"}
-{"who":"jim","say":[{"act":"over phone"}," And Dwight."]}
-{"who":"dwight","say":[{"act":"over phone"}," Hey-O!"]}
+{"who":"jim","manner":"over phone","say":"And Dwight."}
+{"who":"dwight","manner":"over phone","say":"Hey-O!"}
 {"who":"jim","say":"Pam, it just happened."}
 {"who":"pam","say":"Okay, fine.  I'll take him."}
 {"who":"jim","say":"I love you.  Okay, I gotta-I gotta go!"}
-{"who":"michael","say":[{"act":"over phone"}," I love you! ",{"act":"laughs"}]}
+{"who":"michael","manner":"over phone","say":["I love you! ",{"act":"laughs"}]}
 {"who":"pam","say":"Are you pushing me off the phone?"}
 {"who":"jim","say":"No. Let's talk for a long time."}
 {"who":"pam","say":["Goodbye. ",{"act":"hangs up phone"}]}
@@ -539,7 +539,7 @@
 {"who":"dwight","say":["Oh.  Fine.  Isabel, ",{"act":"holds out hand"}," nice to see you.  What do you want?"]}
 {"who":"isabel","say":["Um... ",{"act":"shakes head"}," nothing.  Anymore."]}
 {"who":"dwight","say":[{"act":"turns back to other woman"}," So, uh tell me again the difference between Filene's and Filene's basement."]}
-{"who":"michael","say":[{"act":"to Isabel"}," Hey, hey... He's not sitting with me either.  Where are you sitting?  You need a seat buddy?"]}
+{"who":"michael","to":"isabel","say":"Hey, hey... He's not sitting with me either.  Where are you sitting?  You need a seat buddy?"}
 {"who":"isabel","say":"I'm standing.  I'm a bridesmaid."}
 {"who":"michael","say":"Oh, I wish I was a bridesmaid.  Where am I gonna go?"}
 {"scene":66}
@@ -588,7 +588,7 @@
 {"who":"tom","say":"Heard you might have a whoopee cushion on you."}
 {"who":"pete-halpert","say":"Sisters in the can and we totally want to get her when she comes back."}
 {"who":"michael","say":["Oh, wow.  That sounds hilarious.  I do actually. ",{"act":"pulls whoopee cushion out of pocket and hands it to them"},"  There you go.  Use it in good health."]}
-{"who":["tom-halpert","pete-halpert"],"as":"{tom-halpert} and {pete-halpert}","say":[{"act":"laughing"}," Yes!"]}
+{"who":["tom-halpert","pete-halpert"],"as":"{tom-halpert} and {pete-halpert}","manner":"laughing","say":"Yes!"}
 {"scene":72}
 {"who":"meredith","say":"Whoa, whoa.  Wait a minute.  What is the etiquette on taking the gifts?  Can you only take your own back or is it a whatever you can carry type of thing?"}
 {"who":"stanley","say":"Anyone have anything they want to trade for a toaster?"}

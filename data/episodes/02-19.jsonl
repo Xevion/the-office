@@ -97,7 +97,7 @@
 {"who":"delivery-woman","say":"Hi, delivery for Michael Scott."}
 {"who":"michael","say":["Here we go. Ohhhkay, this is great! ",{"act":"giggles"}," Thank you my friends, she is perfect! Ahhh, Dwight, may I have your chair please? And, um, some singles, if you will! Allllright. Nnnnn-dink! ",{"act":"puts single into delivery woman's pocket, giggles"}," Okay, um, alright. This has arms. Is that gonna be a... is that alright?"]}
 {"who":"delivery-woman","say":"Uh... s-sure."}
-{"who":"michael","say":[{"act":"laughing"}," Okay. I'm so nervous."]}
+{"who":"michael","manner":"laughing","say":"Okay. I'm so nervous."}
 {"who":"pam","say":"I can sign for it."}
 {"who":"delivery-woman","say":"Oh. Thanks."}
 {"scene":15}
@@ -173,12 +173,12 @@
 {"who":"angela","say":[{"act":"grabs cake"}," Oh. Thank you."]}
 {"who":"dwight","say":"Oh. I got it."}
 {"who":"angela","say":"What are-- it's... the party planning committee."}
-{"who":"dwight","say":[{"act":"whispering"}," This is the most important day of the year. I can't risk anything."]}
+{"who":"dwight","manner":"whispering","say":"This is the most important day of the year. I can't risk anything."}
 {"who":"angela","say":"Fine."}
 {"who":"dwight","say":"What about that meeting... later... to discuss finances?"}
 {"who":"angela","say":["Yes... ",{"act":"whispering"}," but don't expect any cookie."]}
-{"who":"dwight","say":[{"act":"whispering"}," But what if i'm hungry?"]}
-{"who":"angela","say":[{"act":"whispering"}," No cookie."]}
+{"who":"dwight","manner":"whispering","say":"But what if i'm hungry?"}
+{"who":"angela","manner":"whispering","say":"No cookie."}
 {"scene":26}
 {"who":"jim","say":[{"act":"puts fabric softener into cart"}," ...What?"]}
 {"who":"pam","say":"You use fabric softener?"}
@@ -186,7 +186,7 @@
 {"who":"pam","say":"No, I do."}
 {"who":"jim","say":"...Okay."}
 {"scene":27}
-{"who":"office-staff","say":[{"act":"singing"}," Happy birthday dear Michael, ",{"act":"Michael joins in, Kevin's phone rings"}," Happy birthday... ",{"act":"everyone but Dwight stops"}," ...tooo youuuu."]}
+{"who":"office-staff","manner":"singing","say":["Happy birthday dear Michael, ",{"act":"Michael joins in, Kevin's phone rings"}," Happy birthday... ",{"act":"everyone but Dwight stops"}," ...tooo youuuu."]}
 {"who":"kevin","say":"Hello? Hey."}
 {"who":"michael","say":"Kevin? Respect the birthday please."}
 {"who":"kevin","say":["No, um, no not yet. I will. Bye. ",{"act":"hangs up"}," It was just Stacy."]}
@@ -212,7 +212,7 @@
 {"who":"jim","say":"How old are you?"}
 {"who":"pam","say":"I hate you."}
 {"scene":29}
-{"who":"toby","say":[{"act":"to Kevin"}," Honestly, is there any way you can get on your fiancee's plan? Our health plan is s... just... it's terrible."]}
+{"who":"toby","to":"kevin","say":"Honestly, is there any way you can get on your fiancee's plan? Our health plan is s... just... it's terrible."}
 {"who":"michael","say":"There you are. Good news. Did some research. It turns out that 98% of people with skin cancer fully recover."}
 {"who":"kevin","say":"Still scary."}
 {"who":"michael","say":"Yeah, but it's not brain cancer. And it shouldn't stop us from having fun. You know what they say the best medicine is."}
@@ -221,7 +221,7 @@
 {"who":"toby","say":"I don't really think people are in the laughing mood."}
 {"who":"michael","say":"Why are you here? I didn't even invite you to my birthday party."}
 {"who":"toby","say":"I work here."}
-{"who":"michael","say":[{"act":"mocking voice"}," Nyeh, I work here. ",{"act":"to Kevin"}," Alright, well, you know what, since Toby doesn't speak for everybody and I am your boss, I... think you should just go home. Take the rest of the afternoon off. Take a sick day."]}
+{"who":"michael","manner":"mocking voice","say":["Nyeh, I work here. ",{"act":"to Kevin"}," Alright, well, you know what, since Toby doesn't speak for everybody and I am your boss, I... think you should just go home. Take the rest of the afternoon off. Take a sick day."]}
 {"who":"kevin","say":"If I go home now, I'll just drive myself crazy."}
 {"who":"michael","say":"Well, you're pretty much driving everyone else here crazy... crazy with worry."}
 {"scene":30}

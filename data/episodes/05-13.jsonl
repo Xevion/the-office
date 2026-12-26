@@ -37,7 +37,7 @@
 {"who":"andy","say":"Aah! This ones hot too!"}
 {"who":"michael","say":"Okay, we're trapped.  Everyone for himself."}
 {"who":"dwight","say":"Okay, let's go."}
-{"who":"everyone","say":[{"act":"shouting"}," Out of my way! Let's go. Get out of my way!"]}
+{"who":"everyone","manner":"shouting","say":"Out of my way! Let's go. Get out of my way!"}
 {"who":"dwight","say":"Calm, please"}
 {"who":"andy","say":"Get out of the way!"}
 {"who":"dwight","say":"Have you ever seen a burn victim?"}
@@ -143,7 +143,7 @@
 {"who":"stanley","say":"But the doctor said if I can't find a new way to relate more positively to my surroundings I'm going to die."}
 {"scene":10}
 {"who":"michael","say":"Andy."}
-{"who":"andy","say":[{"act":"in a British accent"}," A throne for your highness."]}
+{"who":"andy","manner":"in a British accent","say":"A throne for your highness."}
 {"who":"stanley","say":"I'm not sitting in a wheelchair."}
 {"who":"michael","say":"No, no, no. No debate. You are going to sit in that wheelchair until you are back on your feet."}
 {"scene":11}
@@ -194,14 +194,14 @@
 {"who":"michael","say":["Yes, yes I do.  I love that song. ",{"act":"clears throat, begins to sing"}," First I was afraid, I was petrified."]}
 {"who":"rose","say":"No, it's-Ah, Ah, Ah, Ah, stayin' alive, stayin' alive."}
 {"who":"michael","say":"Okay, I got it."}
-{"who":"creed","say":[{"act":"to Rose"}," You were in the parking lot earlier. That's how I know you."]}
+{"who":"creed","to":"rose","say":"You were in the parking lot earlier. That's how I know you."}
 {"who":"michael","say":["Ah, Ah, Ah, Ah, stayin' alive, stayin' alive ",{"act":"Andy joins in"}," Ah, Ah, Ah, Ah, stayin' alive, stayin' alive."]}
 {"who":"michael","say":"Ah, Ah, Ah, Ah..."}
 {"who":"andy","say":["Oh you can tell by the way I use my walk I'm a woman's man, no time to talk. Music loud, women warm, been kicked around since I was born. Oh, it's alright, it's okay, ",{"act":"Michael and Kelly join in"}," you can look the other way. Loo do do!"]}
 {"who":"rose","say":"Okay!"}
 {"who":"andy","say":"Da, da, da, da, da, da, da"}
 {"who":"rose","say":"Okay!"}
-{"who":"everyone","say":[{"act":"muttering"}," Stayin' alive, stayin' alive."]}
+{"who":"everyone","manner":"muttering","say":"Stayin' alive, stayin' alive."}
 {"who":"rose","say":"Yeah, okay.  You didn't maintain 100 beats per minute, and the ambulance didn't arrive because nobody called 911. So you lost him."}
 {"who":"dwight","say":"Okay, he's dead.  Anyone know what we do next? Anybody? Rose?"}
 {"who":"rose","say":"I have no idea."}
@@ -284,7 +284,7 @@
 {"who":"lily","say":"Get that done already."}
 {"who":"sam","say":"I know but if I get it in deeper..."}
 {"scene":31}
-{"who":"jim","say":[{"act":"to Pam"}," Can you believe this? ",{"act":"pause"}," He was pretty talkative at breakfast."]}
+{"who":"jim","to":"pam","say":["Can you believe this? ",{"act":"pause"}," He was pretty talkative at breakfast."]}
 {"who":"andy","say":"Yeah... but... eh... breakfast? You mean when they were eating soup? I don't think that was breakfast. Unless soup, does soup symbolize breakfast?"}
 {"who":"pam","say":"So he doesn't share it with his daughter but he shares it with his daughter's fiance?"}
 {"who":"andy","say":"You guys, they're making out."}
@@ -358,7 +358,7 @@
 {"who":"oscar","say":"That's offensive."}
 {"who":"michael","say":"It's not! It's not offensive during a roast! Anything goes! I want you guys to really get crackin on this. I want you to take me down. Don't hold back. I want you to really make fun of anything about me. It could be my race, could be the fact that I'm so fit, or I'm a womanizer... fair game. Whatever. I don't want to write your stuff for you, but I just want it to be good."}
 {"scene":43}
-{"who":"kevin","say":[{"act":"giggling"}," Oh my GOD... Oh man... Ohhhhh my God..."]}
+{"who":"kevin","manner":"giggling","say":"Oh my GOD... Oh man... Ohhhhh my God..."}
 {"scene":44}
 {"who":"oscar","say":"I consider myself a good person. But I'm gonna try to make him cry."}
 {"scene":45}

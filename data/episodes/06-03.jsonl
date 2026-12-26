@@ -157,7 +157,7 @@
 {"who":"jim","say":"You just came up with that."}
 {"who":"michael","say":"As I was saying it."}
 {"who":"jim","say":"Yeah. Okay, so for the 1.5% increase, pro- everyone gets a little bit."}
-{"who":"michael","say":[{"act":"in nerdy voice"}," Con- you look like a nerd."]}
+{"who":"michael","manner":"in nerdy voice","say":"Con- you look like a nerd."}
 {"who":"jim","say":"Con- no one gets as much as they did last year."}
 {"who":"michael","say":"Pro- you get to share your pros and cons list with the other nerds."}
 {"who":"jim","say":"Pro- no favoritism."}
@@ -200,7 +200,7 @@
 {"who":"jim","say":"But maybe I'm here for a reason, because I might have some good ideas, too. I've been sitting out there, and I've been learning a lot, and maybe I can just bring something different to the table."}
 {"who":"michael","say":["Okay, Skippy, here we go. Why don't you run yourself out there and tell them? ",{"act":"laughs"}," You call it."]}
 {"who":"jim","say":[{"act":"leave the conference room to address everyone"}]}
-{"who":"michael","say":[{"act":"to the camera"}," This had better be terrible."]}
+{"who":"michael","manner":"to the camera","say":"This had better be terrible."}
 {"who":"jim","say":"Could I have everyone's attention, please? I have some tough news, so I'm just gonna give it to you straight. Truth is, we only have so much money for raises this year, so the simple fact is some people will get raises, and some people won't. Now, what we've decided is, we are gonna give those raises to the sales staff."}
 {"who":"meredith","say":"Wait. Seriously?!"}
 {"who":"jim","say":"Look, you guys are smart, so I'm just leveling with you. I'm just trying to treat you like adults."}
@@ -244,7 +244,7 @@
 {"who":"michael","say":"What about a raise based on merit?"}
 {"who":"jim","say":"Rank each person individually?"}
 {"who":"michael","say":"Mm-hmm. Piece of cake. Ryan, obviously the best."}
-{"who":"jim","say":[{"act":"sarcastically"}," Well, obviously. Too bad he's a temp and doesn't count, so let's get started. ",{"act":"starts to write on a piece of paper"}]}
+{"who":"jim","manner":"sarcastically","say":["Well, obviously. Too bad he's a temp and doesn't count, so let's get started. ",{"act":"starts to write on a piece of paper"}]}
 {"who":"michael","say":"Are you making a-"}
 {"who":"jim","say":"Nope. I'm numbering the paper."}
 {"scene":22}
@@ -257,7 +257,7 @@
 {"who":"dwight","say":"I think it was Creed."}
 {"who":"creed","say":"Yep."}
 {"scene":23}
-{"who":"jim","say":[{"act":"to camera"}," It's going really well, actually."]}
+{"who":"jim","manner":"to camera","say":"It's going really well, actually."}
 {"who":"jim","say":[{"act":"to camera, holds up a bean"}," Each Boston Baked Bean represents half a percent raise. We each got 24 beans, so the idea is, you place the bean on the picture ",{"act":"walking around the table"}," of who you think deserv- who's that? ",{"act":"picture that Michael drew of toby, looks like a monster"}]}
 {"who":"michael","say":"Toby."}
 {"who":"jim","say":"He's not a part of this. You know that."}
@@ -310,7 +310,7 @@
 {"who":"phyllis","say":"Michael!"}
 {"who":"kevin","say":"Michael!"}
 {"who":"phyllis","say":"Come on! This isn't fair!"}
-{"who":"jim","say":[{"act":"to camera"}," Michael's my only friend left in the office. Except Pam... I think. Is she still upset?"]}
+{"who":"jim","manner":"to camera","say":"Michael's my only friend left in the office. Except Pam... I think. Is she still upset?"}
 {"who":"phyllis","say":[{"act":"at Michael return to Jim's office"}," Michael, you cannot just keep avoiding us like this!"]}
 {"who":"jim","say":[{"act":"Michael give Jim a \"World's Best Boss\" mug"}," Thank you."]}
 {"who":"michael","say":"You're welcome."}

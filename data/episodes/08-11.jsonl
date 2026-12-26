@@ -80,7 +80,7 @@
 {"who":"darryl","say":"What?"}
 {"who":"andy","say":"We'd have to leave work, like, right now, to do this."}
 {"scene":10}
-{"who":"gabe","say":[{"act":"on the phone"}," You can reduce your prices by ten percent or we're going to be finding a new source for our morning bagels. All right. ",{"act":"hangs up"}]}
+{"who":"gabe","manner":"on the phone","say":["You can reduce your prices by ten percent or we're going to be finding a new source for our morning bagels. All right. ",{"act":"hangs up"}]}
 {"who":"dwight","say":"Gabe, I always wondered what it is you did around here. Now I found out. You're the bagel guy."}
 {"who":"gabe","say":"Yeah. But not just bagels. All unwanted problems. Question: What's the most important appliance in your house?"}
 {"who":"dwight","say":"Meat grinder."}

@@ -20,7 +20,7 @@
 {"scene":4}
 {"who":"michael","say":"Yeah, Jan, it um... looks like a check, piece of paper of some sort. Receipt. I don't know."}
 {"who":"angela","say":"Jan, this is Angela Martin from accounting."}
-{"who":"jan","say":[{"act":"over phone"}," Mmhmm."]}
+{"who":"jan","manner":"over phone","say":"Mmhmm."}
 {"who":"angela","say":"Look, we have a rebate from... the Federal Work Opportunity Program and no one knows what that means."}
 {"who":"jan","say":"We get that money for hiring an ex-convict."}
 {"who":"michael","say":["I didn't hire an ex-convict. Unless they mean Toby. Convicted rapist. ",{"act":"Jan sighs"}," ... I'm just kidding."]}
@@ -31,7 +31,7 @@
 {"who":"michael","say":"Hey Jan, speaking of Stamford, Hannah brought in her baby."}
 {"who":"angela","say":"Jan, which one of the new employees is a criminal?"}
 {"who":"jan","say":"Uh, reformed convict, and, uh, I'm not sure. Though hang on, let me email our HR, stay on the line."}
-{"who":"pam","say":[{"act":"whispering"}," Who is it?"]}
+{"who":"pam","manner":"whispering","say":"Who is it?"}
 {"who":"michael","say":"Hannah?"}
 {"who":"kevin","say":"Hmm."}
 {"who":"angela","say":"Hmm."}
@@ -59,7 +59,7 @@
 {"who":"michael","say":["Good. All right. ",{"act":"everyone leaves"}]}
 {"scene":7}
 {"who":"jim","say":[{"act":"picks up phone"}," Jim Halpert."]}
-{"who":"andy","say":[{"act":"over phone"}," I am so horny."]}
+{"who":"andy","manner":"over phone","say":"I am so horny."}
 {"who":"jim","say":"...Okay I can't... help you... with that."}
 {"who":"andy","say":"Oh, I think you can, Big Tuna. Tell me about that Indian chick, Kelly. She seems pretty slutty. Good for a romp in the sack."}
 {"who":"jim","say":"She is dating Ryan, I think."}
@@ -133,7 +133,7 @@
 {"scene":18}
 {"who":"michael","say":"This place is not prison. It's... way better than prison."}
 {"scene":19}
-{"who":"creed","say":[{"act":"singsong voice"}," Baby. Hello baby. Here you want to play with this?"]}
+{"who":"creed","manner":"singsong voice","say":"Baby. Hello baby. Here you want to play with this?"}
 {"who":"karen","say":"You can't give paperclips to a baby. He could swallow."}
 {"who":"creed","say":"Oh, it's okay. I've got tons of them. You like that? Goo-goo-goo-goo?"}
 {"scene":20}
@@ -165,7 +165,7 @@
 {"who":"jim","say":"Quick question - do you play the guitar?"}
 {"who":"andy","say":"I play the banjo."}
 {"who":"jim","say":"Hold on, let me think about that, yes, that'll work. But can you sing in a sexy high falsetto voice?"}
-{"who":"andy","say":[{"act":"singing"}," You know I can, my man."]}
+{"who":"andy","manner":"singing","say":"You know I can, my man."}
 {"who":"jim","say":"Yup. That's perfect."}
 {"who":"karen","say":"Hey."}
 {"who":"jim","say":"Hey."}
@@ -220,7 +220,7 @@
 {"scene":31}
 {"who":"michael","say":"Martin went from being a new guy from Stamford... to a convict, to... my friend. Back to a convict. Then to... a kind of a nuisance, actually, to be completely honest. And finally, to... a quitter. And I will not miss him. And that is not because he is black."}
 {"scene":32}
-{"who":"andy","say":[{"act":"singing"}," So we've been told, and some choose to believe it, I know they're wrong, wait and see, 'cause one day we'll find it, the ainbowray onnectionkay, the lovers, the dreamers, and meeee..."]}
+{"who":"andy","manner":"singing","say":"So we've been told, and some choose to believe it, I know they're wrong, wait and see, 'cause one day we'll find it, the ainbowray onnectionkay, the lovers, the dreamers, and meeee..."}
 {"scene":33,"deleted":9}
 {"who":"ryan","say":"You have something you want to say to me about the baby?"}
 {"who":"kelly","say":"No"}

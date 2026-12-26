@@ -30,9 +30,9 @@
 {"who":"nellie","say":"Trick... there's no such thing. It's not even a real English duo."}
 {"who":"dwight","say":"Ah!"}
 {"who":"nellie","say":"I just made you look like the goat of Dover. And that doesn't exist either."}
-{"who":"dwight","say":[{"act":"to Robert"}," You think you're excited? You should feel my nipples. ",{"act":"Robert gives a fake laugh"}]}
+{"who":"dwight","to":"robert","say":["You think you're excited? You should feel my nipples. ",{"act":"Robert gives a fake laugh"}]}
 {"who":"jim","say":["Oh, that reminds me. ",{"act":"reaching into golf cart"}," Little something from all of us. ",{"act":"hand Dwight a small wrapped gift"}]}
-{"who":"dwight","say":[{"act":"sarcastically"}," Oh my gosh, thank you Jim, that's so thoughtful. ",{"act":"sets gift on golf tee"}," Four! ",{"act":"smashes gift"}," Oh yeah!"]}
+{"who":"dwight","manner":"sarcastically","say":["Oh my gosh, thank you Jim, that's so thoughtful. ",{"act":"sets gift on golf tee"}," Four! ",{"act":"smashes gift"}," Oh yeah!"]}
 {"who":"nellie","say":"He doesn't even care."}
 {"who":"dwight","say":"Don't even care!"}
 {"scene":7}
@@ -72,18 +72,18 @@
 {"who":"darryl","say":[{"act":"approaches Kevin"}," Would you like to buy some cookies?"]}
 {"who":"kevin","say":"Cookies, eh?"}
 {"scene":15}
-{"who":"kevin","say":[{"act":"singing"}," Oh, the springtime thinks that it's the best. And fall time thinks that it's the best. Cold time has, kind of a strut. And Valentine's thinks that it's the best. But gather round, peeps, I'll tell you the truth. Nothing beats the cookie season, that's the truth."]}
+{"who":"kevin","manner":"singing","say":"Oh, the springtime thinks that it's the best. And fall time thinks that it's the best. Cold time has, kind of a strut. And Valentine's thinks that it's the best. But gather round, peeps, I'll tell you the truth. Nothing beats the cookie season, that's the truth."}
 {"scene":16}
 {"who":"darryl","say":[{"act":"Kevin scratches cookie order form and sniffs it"}," It's not a scratch-and-sniff, Kev."]}
 {"who":"kevin","say":"I know. But sometimes you still get a little something."}
-{"who":"toby","say":[{"act":"to Darryl"}," Hey, you tricked me. You just wanted Kevin."]}
+{"who":"toby","to":"darryl","say":"Hey, you tricked me. You just wanted Kevin."}
 {"who":"darryl","say":"You're new to the game. You learned a lesson today. See you next year, sport."}
 {"who":"toby","say":"No, no, no. It's not fair. What if Kevin wants to buy cookies from me?"}
 {"who":"kevin","say":"I do."}
 {"who":"toby","say":"See?"}
 {"who":"darryl","say":["That doesn't mean anything. ",{"act":"to Kevin"}," Kevin, do you want to buy cookies from me?"]}
 {"who":"kevin","say":"Oh, I definitely do."}
-{"who":"darryl","say":[{"act":"to Toby"}," Huh. Hit the road, jack."]}
+{"who":"darryl","to":"toby","say":"Huh. Hit the road, jack."}
 {"who":"toby","say":"No, you hit the road, jack."}
 {"who":"kevin","say":[{"act":"looking pleased"}," Hey guys, come on. Don't fight over me."]}
 {"who":"toby","say":"You know, why don't we split the order? It's only fair."}
@@ -92,7 +92,7 @@
 {"who":"kevin","say":["Metaphorically 69ed. Ew. Perverts... no offence Oscar. ",{"act":"Oscar looks flabbergasted"}]}
 {"scene":17}
 {"who":"nellie","say":"Hop in, we have places to be. No rest for the wicked."}
-{"who":"jim","say":[{"act":"to Dwight"}," All right. So... I guess this is it."]}
+{"who":"jim","to":"dwight","say":"All right. So... I guess this is it."}
 {"who":"dwight","say":["Well, Jim, I just want to say that we haven't always got along and at times, I've even hated your guts. But...",{"act":"smiles"}," bye, bye. I win."]}
 {"who":"jim","say":[{"act":"attempts to shake Dwight's hand"}," Goodbye, Dwight."]}
 {"who":"dwight","say":[{"act":"drops golf ball into Jim's open hand"}," Robert, race you to the clubhouse, gentlemen's bet. Woohoo! ",{"act":"takes off in golf cart"}]}
@@ -113,7 +113,7 @@
 {"who":"dwight","say":[{"act":"at Sabre headquarters"}," The math is simple folks. Deeper market penetration, plus greater visibility, will raise Sabre ",{"act":"Nellie emerges from behind Dwight"}," ",{"act":"together"}," to the power of two."]}
 {"who":"nellie","say":"How did that look?"}
 {"who":"gabe","say":"I'm not just saying this, that was the best thing I've ever seen."}
-{"who":"dwight","say":[{"act":"to Nellie"}," I told you."]}
+{"who":"dwight","to":"nellie","say":"I told you."}
 {"who":"todd-packer","say":["When you guys do that whole power of two shebang, how 'bout I pop up also? I guess we'd have to say 'power of three'. Hm, actually, you know what, yeah, that actually works. ",{"act":"to Nellie"}," You'd spin off right. I'd spin off-"]}
 {"who":"dwight","say":"You know what? That is a great idea. Cathy, write that down and print it out. It's gonna make some really good toilet paper."}
 {"who":"jim","say":[{"act":"enters room"}," All right. There he is."]}
@@ -155,7 +155,7 @@
 {"who":"pam","say":"If Dwight's about to get fired, you have to tell him. Just get the words out. That's all you can do."}
 {"who":"jim","say":"OK. All right."}
 {"scene":23}
-{"who":"darryl","say":[{"act":"to Kevin"}," What's a skinny guy like Toby know about cookies? You can't trust him to understand the wants and needs of the thick man. Maybe Toby from two years ago."]}
+{"who":"darryl","to":"kevin","say":"What's a skinny guy like Toby know about cookies? You can't trust him to understand the wants and needs of the thick man. Maybe Toby from two years ago."}
 {"who":"phyllis","say":[{"act":"laughs"}," Yeah."]}
 {"who":"kevin","say":"That's true. If I have a question about my cookies at midnight, who am I gonna call? Darryl. Toby's probably in bed with some model."}
 {"who":"darryl","say":"Thank you."}
@@ -165,7 +165,7 @@
 {"scene":24}
 {"who":"darryl","say":"Baby, if you're watching this, you're not chubby, you're beautiful. Daddy's just got to sell some cookies. And we're also gonna exercise more. It's gonna be fun."}
 {"scene":25}
-{"who":"kelly","say":[{"act":"to Kevin"}," Oh, you know what you have to do? To decide? You need to make them do things for you. And, like, buy you things."]}
+{"who":"kelly","to":"kevin","say":"Oh, you know what you have to do? To decide? You need to make them do things for you. And, like, buy you things."}
 {"who":"pam","say":"Or have them sing that song! That the frog does in Looney Tunes."}
 {"who":"phyllis","say":"Make them kiss each other."}
 {"who":"meredith","say":["Make them kiss me. ",{"act":"everyone 'ew's"}," ",{"act":"Toby and Darryl look at each other"}]}
@@ -226,7 +226,7 @@
 {"who":"jim","say":"You all right? You ok?"}
 {"who":"dwight","say":[{"act":"stops whining and charges Jim"}," Rrrah!"]}
 {"scene":30}
-{"who":"nellie","say":[{"act":"to Cathy"}," Where the hell is he? I cannot do this without him."]}
+{"who":"nellie","to":"cathy","say":"Where the hell is he? I cannot do this without him."}
 {"who":"cathy","say":"I don't know. He's not picking up."}
 {"who":"todd-packer","say":"Well, looks like Shnoot's a no-show. Guess he wasn't vice presy material after all. But I am. Put me in, babe. I got the info down backwards, forwards, and doggy-style. I'm your man."}
 {"who":"nellie","say":[{"act":"considers and decides on Packer"}," Right, let's begin then. Ladies and gentlemen, allow me to introduce the vice president of Sabre Retail, Mr. Todd Packer."]}
@@ -253,9 +253,9 @@
 {"who":"dwight","say":[{"act":"tries to jump off wall"}," Jackie Chan! ",{"act":"falls and groans"}]}
 {"scene":33}
 {"who":"kevin","say":[{"act":"holding mobile phone up"}," Go."]}
-{"who":"darryl","say":[{"act":"in a feminine voice"}," Hi. This is Alex."]}
-{"who":"toby","say":[{"act":"in feminine voice"}," And this is Sam."]}
-{"who":"darryl","say":[{"act":"in a feminine voice"}," Kevin can't come to the phone right now because he's busy with us."]}
+{"who":"darryl","manner":"in a feminine voice","say":"Hi. This is Alex."}
+{"who":"toby","manner":"in feminine voice","say":"And this is Sam."}
+{"who":"darryl","manner":"in a feminine voice","say":"Kevin can't come to the phone right now because he's busy with us."}
 {"who":"kevin","say":"Perfect! Now people will think I'm doing hot girls all day."}
 {"who":"darryl","say":"I don't know, man, they might think we're drag queens."}
 {"who":"toby","say":"Yeah, I don't know why you picked names that are also guys' names."}
@@ -293,9 +293,9 @@
 {"who":"kelly","say":"Dwight, what are you doing here? I thought you were supposed to be in Florida?"}
 {"who":"jim","say":"Yeah, the crazy thing about that is, um, wow you look great. Did you lose some weight?"}
 {"who":"kelly","say":"Thank you, for someone who actually notices this. No, I didn't lose weight. But I started using my makeup to contour my face to look skinnier. I actually put on five pounds."}
-{"who":"phyllis","say":[{"act":"to Stanley"}," Hey! Good to have you back."]}
+{"who":"phyllis","to":"stanley","say":"Hey! Good to have you back."}
 {"who":"stanley","say":[{"act":"insincerely"}," Good to be back."]}
-{"who":"pam","say":[{"act":"to Jim"}," Hey, stranger!"]}
+{"who":"pam","to":"jim","say":"Hey, stranger!"}
 {"who":"jim","say":"Hey."}
 {"who":"pam","say":"Aw, I missed you."}
 {"who":"jim","say":["I missed you. ",{"act":"they embrace and kiss as Andy watches on sadly"}]}

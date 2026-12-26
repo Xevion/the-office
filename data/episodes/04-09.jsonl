@@ -124,7 +124,7 @@
 {"who":"jan","say":"Well I think he's probably just about as reliable as Pam being that it usually takes you an afternoon to get back to me."}
 {"who":"angela","say":"Sometimes I think she holds on to faxes."}
 {"scene":9}
-{"who":"pam","say":[{"act":"To camera"}," I don't care what they say, I just want to eat. Which I realize is a lot to ask for... at a dinner party."]}
+{"who":"pam","manner":"To camera","say":"I don't care what they say, I just want to eat. Which I realize is a lot to ask for... at a dinner party."}
 {"scene":10}
 {"who":"andy","say":[{"act":"playing charades"}," No it's a... hump. There's a hump."]}
 {"who":"jan","say":"Joe Camel!"}
@@ -207,7 +207,7 @@
 {"who":"dwight","say":"Hello."}
 {"who":"jan","say":"What are you doing here?"}
 {"who":"dwight","say":"We came here to eat dinner and to party, this is a dinner party right?"}
-{"who":"pam","say":[{"act":"whispering"}," Awesome."]}
+{"who":"pam","manner":"whispering","say":"Awesome."}
 {"who":"jan","say":"What is he doing here?"}
 {"who":"angela","say":"Yes, What are you doing here?"}
 {"who":"michael","say":"Dwight is my friend."}
@@ -223,14 +223,14 @@
 {"who":"dwight","say":"So can we come in?"}
 {"scene":17}
 {"who":"dwight","say":"Hmmm... Mmm... great turkey leg."}
-{"who":"jan","say":[{"act":"crying"}," I'm just gonna check on dinner. ",{"act":"Jan gets up from the table"}]}
+{"who":"jan","manner":"crying","say":["I'm just gonna check on dinner. ",{"act":"Jan gets up from the table"}]}
 {"who":"dwight","say":"Angela, would you like some of my beet salad?"}
 {"who":"angela","say":"I hate beet salad."}
 {"who":"woman","say":"It's actually really good."}
 {"who":"dwight","say":["Hey hey hey hey. ",{"act":"to Angela"}," I know you love beet salad. I've seen you eat it many times."]}
 {"who":"angela","say":"The thought of popping one of your beets into my mouth makes me want to vomit."}
 {"who":"michael","say":[{"act":"leans across to Pam whispering"}," Pam... I hope she didn't do anything to the food."]}
-{"who":"pam","say":[{"act":"whispers"}," Like... like what?"]}
+{"who":"pam","manner":"whispers","say":"Like... like what?"}
 {"who":"michael","say":["I can't prove it but I think she might be trying to poison me. ",{"act":"Jan serves the food"}," Hey, looks great babe."]}
 {"who":"andy","say":"Yeah it does."}
 {"scene":18}
@@ -258,14 +258,14 @@
 {"who":"michael","say":[{"act":"to the guests"}," Jan thinks Hunter is very talented. You know what? I don't think he's that good."]}
 {"who":"jan","say":"At least he's an artist."}
 {"who":"michael","say":"BFD. I'm a screenwriter."}
-{"who":"jan","say":[{"act":"shouting"}," AND I'M A CANDLEMAKER BUT YOU DON'T HEAR ME BRAGGING ABOUT IT!"]}
+{"who":"jan","manner":"shouting","say":"AND I'M A CANDLEMAKER BUT YOU DON'T HEAR ME BRAGGING ABOUT IT!"}
 {"who":"michael","say":"NO ALL YOU DO IS YOU GET ME TO TRY TO WORK ON MY RICH FRIENDS!"}
 {"who":"jan","say":"FOR AN INVESTMENT OPPORTUNITY!"}
 {"who":"michael","say":"MAN! I WOULD LOVE TO BURN YOUR CANDLES!"}
 {"who":"jan","say":"YOU BURN IT. YOU BUY IT!"}
 {"who":"michael","say":"OH GOOD. I'LL BE YOUR FIRST CUSTOMER!"}
 {"who":"jan","say":"AND YOU'RE HARDLY MY FIRST!"}
-{"who":"michael","say":[{"act":"yells"}," THAT'S WHAT SHE SAID! ",{"act":"Jan gets an evil look on her face and picks up Michael's dundie and throws it into his plasma screen tv"}," THAT IS A 200 DOLLAR PLASMA SCREEN TV YOU JUST KILLED! Good luck paying me back on your zero dollars a year salary plus benefits, babe! ",{"act":"Jan goes upstairs crying."}]}
+{"who":"michael","manner":"yells","say":["THAT'S WHAT SHE SAID! ",{"act":"Jan gets an evil look on her face and picks up Michael's dundie and throws it into his plasma screen tv"}," THAT IS A 200 DOLLAR PLASMA SCREEN TV YOU JUST KILLED! Good luck paying me back on your zero dollars a year salary plus benefits, babe! ",{"act":"Jan goes upstairs crying."}]}
 {"who":"woman","say":"I'm gonna get going."}
 {"who":"dwight","say":"Fine. Get outta here."}
 {"who":"jim","say":"It's getting late."}
@@ -287,7 +287,7 @@
 {"who":"dwight","say":[{"act":"puts his hand on the Officer's shoulder"}," Michael can come home with me."]}
 {"who":"michael","say":"Jim? Pam?"}
 {"who":"jim","say":"Oh... my apartment's on fire"}
-{"who":"pam","say":[{"act":"whispers"}," Flooded."]}
+{"who":"pam","manner":"whispers","say":"Flooded."}
 {"who":"jim","say":"Flooded."}
 {"who":"dwight","say":["You people. ",{"act":"to Michael"}," Come on. You're sleeping with me."]}
 {"who":"michael","say":"No."}
@@ -326,7 +326,7 @@
 {"who":"angela","say":"The reason I ask is that Andy went to Cornell."}
 {"who":"jan","say":[{"act":"Michael comes out of the powder room to rejoin the group"}," Ahh, did you wash your hands, babe?"]}
 {"who":"michael","say":["Yes, I did, for you, princess.  Even though I only went number one. ",{"act":"quietly to Jim"}," I didn't really wash my hands.  Ohhh, what have we here?  This looks delicious. ",{"act":"picks up amuse-bouche tray"}]}
-{"who":"pam","say":[{"act":"quietly"}," Not with your hands."]}
+{"who":"pam","manner":"quietly","say":"Not with your hands."}
 {"who":"michael","say":[{"act":"touching and moving each amuse-bouche"}," They need to be presented... royally... anyone?"]}
 {"who":"andy","say":["Mmm. ",{"act":"takes one and eats it"}]}
 {"who":"michael","say":"Good stuff.  All right.   Let's get down to some wine drinking."}

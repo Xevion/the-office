@@ -95,7 +95,7 @@
 {"who":"dwight","say":"So what I'm hearing you say is, \"Make Stanley go out on the sales call by whatever means possible\"?"}
 {"who":"andy","say":"Yes! I'm sorry I'm being curt, it's just I'm about to land a top talent agent."}
 {"who":"dwight","say":"Mm-hmm. Good luck."}
-{"who":"andy","say":[{"act":"on the phone"}," Directory? Movie Star department. Back. Directory."]}
+{"who":"andy","manner":"on the phone","say":"Directory? Movie Star department. Back. Directory."}
 {"scene":20}
 {"who":"dwight","say":"For five years I've held my instincts in check because I wanted to be made manager. Maybe it's time for me to just let that thought go. It's kind of painful, but it's also freeing in a way. Now it's all about my instincts."}
 {"scene":21}
@@ -268,7 +268,7 @@
 {"who":"nellie","say":"Well, they deserve each other, then."}
 {"who":"toby","say":"They do. That they do."}
 {"who":"nellie","say":"That is for sure."}
-{"who":"toby","say":[{"act":"whispers"}," That they do."]}
+{"who":"toby","manner":"whispers","say":"That they do."}
 {"scene":45}
 {"who":"dwight","say":["And for--oh, whoopsie daisy. ",{"act":"chuckles"}]}
 {"who":"mrs-davis","say":"Stanley, what is going on here?"}
@@ -293,7 +293,7 @@
 {"scene":47}
 {"who":"dwight","say":"Yeah, maybe I'll never be manager, but I just managed to get our most stubborn salesman to close a sale with one of our biggest clients, and I must say, it's the most pleasant I've ever seen Stanley. I think we should consider injecting him with bull tranquilizer on a daily basis."}
 {"who":"carla-fern","say":"So, what can you do?"}
-{"who":"andy","say":[{"act":"Australian accent"}," Well, what can't I do? Right, I can sing, I can dance, I can play the banjo, innit? And if you hadn't noticed, I've got a pretty good British accent."]}
+{"who":"andy","manner":"Australian accent","say":"Well, what can't I do? Right, I can sing, I can dance, I can play the banjo, innit? And if you hadn't noticed, I've got a pretty good British accent."}
 {"who":"carla-fern","say":"Can you drive a car?"}
 {"who":"andy","say":"At the risk of sounding arrogant, I did drive myself here."}
 {"who":"carla-fern","say":"Why do you have, uh, a high school musical here on your resume? What are you, like, 40? 45?"}

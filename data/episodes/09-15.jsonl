@@ -1,11 +1,11 @@
 {"scene":1}
-{"who":"pam","say":[{"act":"to Jim"}," Hey. I feel so lucky we're in the same city for Valentine's Day."]}
+{"who":"pam","to":"jim","say":"Hey. I feel so lucky we're in the same city for Valentine's Day."}
 {"who":"jim","say":"It's like magic. Or, it's like me getting on my hands and knees and begging my partners to switch a Tuesday for a Thursday."}
 {"who":"pam","say":[{"act":"makes magic trick hand gesture"}," Alakazam!"]}
 {"who":"jim","say":"By the way, they do need an extra day next week."}
 {"who":"pam","say":["And, poof! He disappears. ",{"act":"Jim snaps, playing along"}]}
 {"scene":2}
-{"who":"erin","say":[{"act":"to Pete"}," Hey! Wanna play hookey today?"]}
+{"who":"erin","to":"pete","say":"Hey! Wanna play hookey today?"}
 {"who":"pete","say":"Oh, maybe. What do you have in mind?"}
 {"who":"erin","say":"We can do anything you want."}
 {"scene":3}
@@ -34,7 +34,7 @@
 {"who":"stanley","say":"Phil, I'll pretend to be your husband. I'm already sick of you, so it'll seem realistic."}
 {"who":"phyllis","say":"Oh..."}
 {"who":"angela","say":["They have a nail salon there where I get my feet detailed. ",{"act":"to Meredith"}," They use a watch repair kit."]}
-{"who":"kevin","say":[{"act":"to Angela"}," Ew! I'll be your foot buddy."]}
+{"who":"kevin","to":"angela","say":"Ew! I'll be your foot buddy."}
 {"who":"nellie","say":"Everyone, it is our last day here with no manager. I say we go to the mini mall. Clark, you will be my fake boyfriend so I can get the discount."}
 {"who":"clark","say":["It's what I do. ",{"act":"everyone begins to leave"}]}
 {"who":"oscar","say":"Darryl, everyone seems to be pairing off. Do you want to pretend to be a couple so we get the..."}
@@ -55,7 +55,7 @@
 {"who":"jim","say":"I'm very excited to see Brian. Brian's a great guy. And Pam and I have gotten really close to he and his wife, Alyssa over the years. And he got fired for protecting my wife from a jerk in the warehouse. I'm sorry, but you know him. He's a good guy."}
 {"scene":12}
 {"who":"nail-stylist","say":["Oh, tiny, poor lady is back. Oh, get the baby clipper. ",{"act":"other nails stylists gush over Angela"}]}
-{"who":"nail-stylist","say":[{"act":"to Clark"}," You take off your glasses."]}
+{"who":"nail-stylist","to":"clark","say":"You take off your glasses."}
 {"who":"clark","say":["'Kay. ",{"act":"removes glasses"}]}
 {"who":"nellie","say":[{"act":"nail stylist 2 giggles"}," What?"]}
 {"who":"nail-stylist","say":"Your boyfriend. He look like a pretty girl."}
@@ -152,14 +152,14 @@
 {"who":"dwight","say":["No! ",{"act":"Andy makes a call"}," What do you think you're doing?"]}
 {"who":"andy","say":"Just gonna call the Scranton White Pages and clear this right up."}
 {"who":"dwight","say":"Don't you dare! Andy!"}
-{"who":"jan","say":[{"act":"on phone"}," Hello?"]}
+{"who":"jan","manner":"on phone","say":"Hello?"}
 {"who":"andy","say":"Hey, Jan. Nard dog here."}
 {"who":"jan","say":"Oh, Andy."}
 {"who":"andy","say":"I was just looking over the paperwork. I found a little hiccup."}
 {"who":"jan","say":"Really?"}
 {"who":"andy","say":"Yeah. It appears my employee offered you a price that he was not authorized to."}
 {"who":"jan","say":"Hmm."}
-{"who":"dwight","say":[{"act":"whispers"}," Coolio."]}
+{"who":"dwight","manner":"whispers","say":"Coolio."}
 {"who":"jan","say":"Seriously? You're calling me a few weeks after finalizing our contract to gouge me now for more money? Is that what you're doing?"}
 {"who":"dwight","say":"Coolio. Coolio."}
 {"who":"andy","say":"No. No, no, no Jan I think you misunderstood."}
@@ -217,7 +217,7 @@
 {"who":"david-wallace","say":"Well, finish up. I'm gonna meet with Val about that warehouse guy you had to let go and you and I will talk in 15 minutes?"}
 {"who":"andy","say":"Great!"}
 {"who":"david-wallace","say":[{"act":"leaving"}," Great job, everybody!"]}
-{"who":"andy","say":[{"act":"whispering"}," We had to let a warehouse guy go?!"]}
+{"who":"andy","manner":"whispering","say":"We had to let a warehouse guy go?!"}
 {"who":"kevin","say":"You know Pam's mural? Well, Frank..."}
 {"who":"dwight","say":[{"act":"interrupting"}," ... lit the whole thing on fire. It was crazy."]}
 {"who":"andy","say":"What?!"}
@@ -292,4 +292,4 @@
 {"who":"pete","say":["Oh, you don't have to apologize. I just... I just want you to be happy. OK? ",{"act":"Erin smiles and kisses Pete"}]}
 {"scene":35}
 {"who":"erin","say":[{"act":"bursts into Andy's office"}," We're breaking up. And just so you know, I was worried that you were dead. You were gone for three months."]}
-{"who":"david-wallace","say":[{"act":"on phone"}," Hey, Andy. It's David. Still here. What was that about three months?"]}
+{"who":"david-wallace","manner":"on phone","say":"Hey, Andy. It's David. Still here. What was that about three months?"}

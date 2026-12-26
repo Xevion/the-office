@@ -208,7 +208,7 @@
 {"who":"andy","say":"Hey-o!"}
 {"who":"dwight","say":"So... why don't we try this out, we'll see what would happen. Give it a little test drive, what do you say? You pretend to be Angela's father, you will play Angela, and uh, I will pretend to be you. That way you can see what it looks like when you're up here."}
 {"who":"andy","say":[{"act":"whistling Pachelbel's \"Canon in D;\" switches to singing then back to whistling"}]}
-{"who":"angela","say":[{"act":"to minister"}," Hello, I'm Angela Martin, and-"]}
+{"who":"angela","to":"minister","say":"Hello, I'm Angela Martin, and-"}
 {"who":"andy","say":"I'm Andy."}
 {"who":"angela","say":"I work with Dwight."}
 {"who":"dwight","say":"He doesn't understand a word you're saying."}
@@ -263,7 +263,7 @@
 {"who":"dwight","say":"My... It's not my fault you don't understand German; I've been telling you to take it for years!"}
 {"who":"andy","say":["Are we, uh... are we leaving or what? ",{"act":"Mose hits Andy in the head with a deflated ball"}," Ow!"]}
 {"scene":21}
-{"who":"david-wallace","say":[{"act":"on speakerphone"}," Michael."]}
+{"who":"david-wallace","manner":"on speakerphone","say":"Michael."}
 {"who":"michael","say":["Hey David- ",{"act":"begins coughing violently"}," I'm sorry. I'm sorry. I'm eating tiramisu. Some of the chocolate powder just went down my throat. I'm stopping now."]}
 {"who":"david-wallace","say":"Is this why you're calling me?"}
 {"who":"michael","say":["No, no, no, no, no. No. I'm calling- ",{"act":"coughs again"}," I'm sorry."]}
@@ -278,7 +278,7 @@
 {"scene":22}
 {"who":"michael","say":"I hate disappointing just one person. And I really hate disappointing everyone. But I love Burlington Coat Factory. You go in there with $645, you are literally a king."}
 {"scene":23}
-{"who":"jim","say":[{"act":"on the phone"}," We have that going out Tuesday... Okay? Sure, no, I can... I'll double-check that for you."]}
+{"who":"jim","manner":"on the phone","say":"We have that going out Tuesday... Okay? Sure, no, I can... I'll double-check that for you."}
 {"who":"michael","say":"All right, attention everyone."}
 {"who":"jim","say":"Let me call you right back. Okay."}
 {"who":"michael","say":["I have made my decision. We do not need a new copier. We do not need new chairs. This copier... is... ",{"act":"puts paper on glass and makes a copy, then takes paper from glass"}," working perfectly."]}

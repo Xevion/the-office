@@ -25,7 +25,7 @@
 {"who":"jim","say":"Dwight says that he actually doesn't know one single fact about bear attacks."}
 {"who":"andy","say":"You guys..."}
 {"who":"dwight","say":"Ok, no.  Jim, tell him that bears can climb faster than they can run.  Jim!  Tell him!"}
-{"who":"jim","say":[{"act":"half-heartedly"}," Andy!  Nah, that's too far."]}
+{"who":"jim","manner":"half-heartedly","say":"Andy!  Nah, that's too far."}
 {"who":"dwight","say":"Damn you."}
 {"scene":6}
 {"who":"michael","say":"Today is Safety Training Day.  Toby is leading ours upstairs.  Yeauck.  But, I am giving everyone a little bit of a treat.  We are going to listen in on Darryl's presentation to the warehouse.  And if I know Darryl, it gonna be zoppity."}
@@ -68,7 +68,7 @@
 {"who":"jim","say":"Ok, you're on."}
 {"who":"darryl","say":"Ten people, Michael. Ten people.  Would you like to be one of them?"}
 {"who":"kevin","say":[{"act":"mouths"}," Damn..."]}
-{"who":"darryl","say":[{"act":"in background"}," You have to be alert, and calm. And always careful..."]}
+{"who":"darryl","manner":"in background","say":"You have to be alert, and calm. And always careful..."}
 {"who":"jim","say":"No, don't worry about it.  We'll just got double or nothin'."}
 {"who":"kevin","say":"On what?"}
 {"who":"jim","say":"I don't know, we'll figure somethin' out."}
@@ -232,13 +232,13 @@
 {"who":"michael","say":"Rock n' roll!"}
 {"who":"dwight","say":"Yeah!"}
 {"who":"michael","say":"That's right!  I am not thinking."}
-{"who":"dwight","say":[{"act":"imitating the sound and playing an air guitar"}," Near near near near near!"]}
+{"who":"dwight","manner":"imitating the sound and playing an air guitar","say":"Near near near near near!"}
 {"who":"michael","say":"Yes!  Yeah!"}
-{"who":"dwight","say":[{"act":"singing"}," Michael is awesome!  Jumpin' off the roof!"]}
+{"who":"dwight","manner":"singing","say":"Michael is awesome!  Jumpin' off the roof!"}
 {"who":"michael","say":"Woo!"}
-{"who":"dwight","say":[{"act":"singing"}," Bouncin' on the bouncy bounce!  Show 'em who's boss!"]}
+{"who":"dwight","manner":"singing","say":"Bouncin' on the bouncy bounce!  Show 'em who's boss!"}
 {"who":"michael","say":"Woo!"}
-{"who":"dwight","say":[{"act":"singing"}," Rip a hole in the suuuuuuun!"]}
+{"who":"dwight","manner":"singing","say":"Rip a hole in the suuuuuuun!"}
 {"who":"michael","say":["I am ready to do this!  I am ready to make a point! ",{"act":"Dwight continues air guitar"}]}
 {"scene":28}
 {"who":"dwight","say":[{"act":"out of breath"}," Guys!  Listen up!  Michael is up on the roof, and acting strange!"]}

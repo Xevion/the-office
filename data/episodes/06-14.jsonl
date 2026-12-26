@@ -59,7 +59,7 @@
 {"who":"dwight","say":"Oh. Of course."}
 {"who":"michael","say":"Yes, say-ber. Good. Take it away guys."}
 {"who":"andy","say":["Ok. ",{"act":"playing guitar to the tune of Miley Cyrus' Party in the USA"}]}
-{"who":["andy","erin"],"as":"{andy} & {erin}","say":[{"act":"singing"}," Hopped off the train in Scranton, PA, another cloudy gray afternoon. Jumped in the cab, here you are for the first time, look to the right see the \"Electric City\" sign. This is gonna be good day, for Dunder Mifflin and Sob-ray. Sab - ",{"act":"guitar stops"}]}
+{"who":["andy","erin"],"as":"{andy} & {erin}","manner":"singing","say":["Hopped off the train in Scranton, PA, another cloudy gray afternoon. Jumped in the cab, here you are for the first time, look to the right see the \"Electric City\" sign. This is gonna be good day, for Dunder Mifflin and Sob-ray. Sab - ",{"act":"guitar stops"}]}
 {"who":"michael","say":"Saber."}
 {"who":"andy","say":["Saber. ",{"act":"sings"}," Dunder Mifflin and Saber. So yeah, yeah, yay, yay."]}
 {"who":["andy","erin"],"as":"{andy} & {erin}","say":["Dunder Mifflin is a part of Sob-ray. So yeah, yeah, yay, yay. Dunder Mifflin is a part of Sabre. ",{"act":"music stops"}]}
@@ -294,7 +294,7 @@
 {"who":"michael","say":"Mm. Wow. That is metallicy. Ugh. That's like drinking a battery. Ah, really gets you in the fillings, doesn't it? Okay, anyway, welcome."}
 {"scene":43}
 {"who":"none","say":[{"act":"David Wallace at keyboard, Teddy playing drums"}]}
-{"who":"david-wallace","say":[{"act":"singing"}," Well, it's a mess, what a mess. What you gonna do? You're going to take out your Suck It and you suck it. Suck it. Yeah, take out your Suck It and you suck it."]}
+{"who":"david-wallace","manner":"singing","say":"Well, it's a mess, what a mess. What you gonna do? You're going to take out your Suck It and you suck it. Suck it. Yeah, take out your Suck It and you suck it."}
 {"who":"teddy","say":"Suck it!"}
 {"who":"david-wallace","say":"Yeah!"}
 {"who":"teddy","say":"Suck it!"}

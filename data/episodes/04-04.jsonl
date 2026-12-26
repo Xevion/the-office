@@ -37,17 +37,17 @@
 {"who":"michael","say":"Yes. Money has been a little tight lately. But, at the end of my life, when I'm sitting on my yacht, am I gonna be thinking about how much money I have? No. I'm going to be thinking about how many friends I have, and my children, and my comedy albums. I mean, I have a yacht, so I obviously did pretty well money wise."}
 {"scene":10}
 {"who":"michael","say":["It's just that you say it's gonna cost what it costs-- ",{"act":"phone rings"}]}
-{"who":"pam","say":[{"act":"on the phone"}," Michael, it's Ryan for you."]}
+{"who":"pam","manner":"on the phone","say":"Michael, it's Ryan for you."}
 {"who":"jan","say":"Conniving little runt. Put him through."}
 {"who":"michael","say":"Put him through. Yes. Ryan, my man!"}
-{"who":"ryan","say":[{"act":"on the phone"}," I sent you an email about the new Powerpoint."]}
+{"who":"ryan","manner":"on the phone","say":"I sent you an email about the new Powerpoint."}
 {"who":"michael","say":"Yes, and thank you for sending that to me."}
 {"who":"ryan","say":"I had IT install the updated Powerpoint on the computer so you can use it for the presentation. I really want people there using Powerpoint."}
 {"who":"michael","say":"Okay, yeah, I dunno. I dunno, I think those IT guys messed up."}
 {"who":"ryan","say":"Hold on, I'll get them on the phone."}
 {"who":"michael","say":[{"act":"looking at nothing"}," Wait, oh, no, here it is, here it is. Found it."]}
 {"scene":11}
-{"who":"jim","say":[{"act":"talking on phone"}," Sure, I can hold."]}
+{"who":"jim","manner":"talking on phone","say":"Sure, I can hold."}
 {"who":"dwight","say":[{"act":"picks up phone"},"  Dunder Mifflin, Dwight Schrute. Please hold. ",{"act":"opens book, then picks up phone"}," Schrute Farms, guten tag. How can I help you? Yes, we have availability on those nights. How many in your party? Oh no, I'm sorry, no king beds. No queen either. Well, we make our own mattresses that don't conform to the traditional sizes. Closest would be twin. Thank you so much for calling. Call back again. Aufedersein!"]}
 {"who":"jim","say":"Hey Dwight."}
 {"who":"dwight","say":"None of your business, Jim."}
@@ -152,17 +152,17 @@
 {"who":"dwight","say":"Mose, what are you doing? No Mose! Put the-- Put the manure down! Put it down! Do not throw it! DO NOT THROW IT! Ow!"}
 {"scene":30}
 {"who":"michael","say":"Yes, is Mr. Hudson there?"}
-{"who":"stanley","say":[{"act":"on the phone"}," Yes, who is this?"]}
+{"who":"stanley","manner":"on the phone","say":"Yes, who is this?"}
 {"who":"michael","say":"I'm just calling because you responded positively to the--"}
 {"who":"stanley","say":"Michael?"}
 {"who":"michael","say":"...Stanley?"}
 {"who":"stanley","say":"Why are you calling me here at home?"}
-{"who":"michael","say":[{"act":"Spanish accent"}," Senor, are you happy with your--"]}
+{"who":"michael","manner":"Spanish accent","say":"Senor, are you happy with your--"}
 {"who":"stanley","say":"Michael, I know that's you. Why are you calling me here at home?"}
 {"who":"michael","say":[{"act":"speaking with a different voice"}," Have you-- Have you considered satellite television?"]}
 {"who":"stanley","say":["Michael, I know that's you. I know your voice. Why are you calling me here at home? ",{"act":"Michael hands up"}]}
 {"scene":31}
-{"who":"stanley","say":[{"act":"on the phone"}," When I'm at home at night in my own house in my sweats drinking some red wine watching my mystery stories, the last thing in the whole God forsaken world I want to hear is the voice of Michael Scott."]}
+{"who":"stanley","manner":"on the phone","say":"When I'm at home at night in my own house in my sweats drinking some red wine watching my mystery stories, the last thing in the whole God forsaken world I want to hear is the voice of Michael Scott."}
 {"scene":32}
 {"who":"michael","say":"Well your son sounds like he's really motivated. I think it's crazy the coach won't play him frankly."}
 {"who":"nick","say":[{"act":"hangs up phone"}," My office."]}
@@ -466,21 +466,21 @@
 {"who":"pam","say":"We really did.  It was fun."}
 {"scene":72}
 {"who":"oscar","say":"So due to Michael's clever financial maneuvering, he finds himself tremendously in debt."}
-{"who":"jan","say":[{"act":"on phone"}," You're broke?"]}
+{"who":"jan","manner":"on phone","say":"You're broke?"}
 {"who":"michael","say":"Um, that's, how did you get that from what Oscar's saying?"}
-{"who":"jan","say":[{"act":"on phone"}," Michael, how did this happen?  Where did all your money go?  I don't, I don't get this.  I really don't.  I don't know how you could be so irresponsible.  I mean, this is, it is astounding to me, really.  I don't know what more to say."]}
+{"who":"jan","manner":"on phone","say":"Michael, how did this happen?  Where did all your money go?  I don't, I don't get this.  I really don't.  I don't know how you could be so irresponsible.  I mean, this is, it is astounding to me, really.  I don't know what more to say."}
 {"who":"oscar","say":"Jan."}
-{"who":"jan","say":[{"act":"on phone"}," Yeah, what?"]}
+{"who":"jan","manner":"on phone","say":"Yeah, what?"}
 {"who":"oscar","say":"Michael left."}
-{"who":"jan","say":[{"act":"on phone"}," Okay, where did he go?"]}
+{"who":"jan","manner":"on phone","say":"Okay, where did he go?"}
 {"who":"oscar","say":"I don't know."}
-{"who":"jan","say":[{"act":"on phone"}," Well, is he coming right back?"]}
+{"who":"jan","manner":"on phone","say":"Well, is he coming right back?"}
 {"who":"oscar","say":"I don't think so."}
-{"who":"jan","say":[{"act":"on phone"}," I'll be right there."]}
+{"who":"jan","manner":"on phone","say":"I'll be right there."}
 {"scene":73}
 {"who":"michael","say":"What am I doing? I am blowing dodge. I'm getting out of town. Whatever you call it, I am running away from my responsibilities. And it feels good."}
 {"scene":74}
-{"who":"angela","say":[{"act":"to Andy"}," You may ask me out to dinner. Nothing fancy or foreign, no bars, no patios, no vegetables, and no seafood."]}
+{"who":"angela","to":"andy","say":"You may ask me out to dinner. Nothing fancy or foreign, no bars, no patios, no vegetables, and no seafood."}
 {"scene":75}
 {"who":"pam","say":"Dwight."}
 {"scene":76}
@@ -506,7 +506,7 @@
 {"who":"oscar","say":"Jan, he went running that way."}
 {"who":"jan","say":["Alright. ",{"act":"throws her keys at Oscar"}]}
 {"scene":81}
-{"who":"michael","say":[{"act":"singing"}," Runaway train, never come back.  Runaway and I'm never coming back."]}
+{"who":"michael","manner":"singing","say":"Runaway train, never come back.  Runaway and I'm never coming back."}
 {"who":"jan","say":"Michael."}
 {"who":"michael","say":"Hey Jan."}
 {"who":"jan","say":"What's going on?"}
@@ -558,7 +558,7 @@
 {"who":"michael","say":"I do."}
 {"who":"oscar","say":"Okay, good, okay.  What bank?"}
 {"who":"michael","say":"My CDs are in a portfolio, a rather large portfolio, um, called Case Logic"}
-{"who":"oscar","say":[{"act":"whispers"}," Case Logic."]}
+{"who":"oscar","manner":"whispers","say":"Case Logic."}
 {"who":"michael","say":["And, um the Case Logic portfolio is currently in the back seat of my car.  There is another smaller Case Logic portfolio clipped to my visor ",{"act":"Oscar vigorously shakes his head"},"  What?"]}
 {"who":"oscar","say":"I'm asking about Certificates of Deposit."}
 {"scene":86}

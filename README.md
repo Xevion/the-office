@@ -47,6 +47,13 @@ A line names its speaker (`who`, a slug or a list of slugs) and what they say. `
 { "who": "kevin", "as": "{kevin}'s Computer", "say": [{ "act": "monkey noises" }] }
 ```
 
+Two optional fields describe a whole line: `manner` is how it is delivered, and `to` is who it is said to. A direction that covers only part of a line stays inside `say`:
+
+```json
+{ "who": "michael", "manner": "on the phone", "say": "Yes, hello." }
+{ "who": "pam", "to": "jim", "say": ["Look. ", { "act": "points" }, " There."] }
+```
+
 The schemas live in `server/utils/office/schema.ts`, and every file is validated on load. Counts, appearances and neighbors are computed by the accessor in `server/utils/office/`, never stored.
 
 Episode and character images live under `public/img/`.

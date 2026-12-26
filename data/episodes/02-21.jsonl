@@ -287,7 +287,7 @@
 {"who":"photographer","say":"That'll be another 20."}
 {"who":"michael","say":"What?"}
 {"who":"pam","say":"Angela, I want to talk to you about something."}
-{"who":"michael","say":[{"act":"off camera"}," You just press the button."]}
+{"who":"michael","manner":"off camera","say":"You just press the button."}
 {"who":"angela","say":"What?"}
 {"who":"jim","say":"No, Pam."}
 {"who":"pam","say":[{"act":"looks at to Jim"}," I am. ",{"act":"looks at Angela"}," It's about the Save The Date."]}
@@ -295,13 +295,13 @@
 {"who":"pam","say":"What?!"}
 {"who":"jim","say":"I'm the one who complained about you."}
 {"who":"jim","say":["I... I didn't know that Toby was gonna write it down. ",{"act":"the camera flashes"}," I was just venting."]}
-{"who":"michael","say":[{"act":"off camera"}," Okay, good. Check that out."]}
+{"who":"michael","manner":"off camera","say":"Okay, good. Check that out."}
 {"who":"jim","say":"You know, it was one day."}
-{"who":"michael","say":[{"act":"off camera"}," That's terrible."]}
+{"who":"michael","manner":"off camera","say":"That's terrible."}
 {"who":"jim","say":"And I took it right back. It was like..."}
 {"who":"pam","say":"Okay."}
 {"who":"phyllis","say":"Oh, dear."}
-{"who":"michael","say":[{"act":"off camera"}," Let's pay Mr. Price Gouger. ",{"act":"rejoins the group, on camera"}," Okay... we can do this. Come on, everybody. All right. Here we go. ",{"act":"flash goes off before he sits down"}]}
+{"who":"michael","manner":"off camera","say":["Let's pay Mr. Price Gouger. ",{"act":"rejoins the group, on camera"}," Okay... we can do this. Come on, everybody. All right. Here we go. ",{"act":"flash goes off before he sits down"}]}
 {"scene":55}
 {"who":"michael","say":"It was really hard getting a good picture of fifteen people. He would not give me a good discount. And eight tries added up."}
 {"scene":56}

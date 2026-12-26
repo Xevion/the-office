@@ -2,7 +2,7 @@
 {"who":"kelly","say":"Here you go."}
 {"who":"michael","say":"Nice dress, Ryan."}
 {"who":"kelly","say":"It's not a dress. It's a kurta."}
-{"who":"michael","say":[{"act":"laughing"}," OK."]}
+{"who":"michael","manner":"laughing","say":"OK."}
 {"scene":2}
 {"who":"michael","say":["Tonight, one of our most ethnic co-workers, Kelly, has invited us all to a Diwali celebration put on by her community. What is Diwali, you may ask? Well, to have Kelly explain it ",{"act":"girly voice"}," it's ada blah blah blah, it's so super fun and it's going to be great. ",{"act":"normal voice"}," Lot of gods with unpronounceable names. Twenty minutes later you find out that is essentially a Hindu Halloween."]}
 {"scene":3}
@@ -171,7 +171,7 @@
 {"who":"michael","say":"What do you say?"}
 {"who":"carrol","say":"Can we talk about this in private?"}
 {"who":"michael","say":["I didn't hear you. ",{"act":"laughs"}]}
-{"who":"carrol","say":[{"act":"louder"}," Can we talk about this in private?"]}
+{"who":"carrol","manner":"louder","say":"Can we talk about this in private?"}
 {"who":"michael","say":[{"act":"lowers microphone"}," Oh, you've got to be kidding me. Okay."]}
 {"scene":36}
 {"who":"michael","say":"No. I get it. I get it. You're not ready. We'll wait. This is a classic..."}
@@ -203,7 +203,7 @@
 {"scene":40}
 {"who":"andy","say":[{"act":"sings Indigo Girls"}," I went to the doctor. I went to the mountains. I looked to the children..."]}
 {"who":"karen","say":"Andy, no acappella."}
-{"who":"andy","say":[{"act":"sings"}," I looked to the children, I drank from the fountain."]}
+{"who":"andy","manner":"sings","say":"I looked to the children, I drank from the fountain."}
 {"who":["andy","jim"],"as":"{andy} and {jim}","say":[{"act":"sing"}," There's more than one answer to these questions pointing me in a crooked line"]}
 {"who":"andy","say":"Wait, wait."}
 {"who":["andy","jim"],"as":"{andy} and {jim}","say":[{"act":"sing"}," the less I seek my source..."]}
@@ -262,7 +262,7 @@
 {"who":"michael","say":"Oh, please, stop talking. Three words or less."}
 {"who":"kelly","say":"Like, an Indian Halloween?"}
 {"who":"michael","say":["An Indian Halloween. Okay, great. ",{"act":"to phone"}," Pam, could you put Jan on, please?"]}
-{"who":"pam","say":[{"act":"on phone"}," Michael, you're on with Jan."]}
+{"who":"pam","manner":"on phone","say":"Michael, you're on with Jan."}
 {"who":"michael","say":"Hello, Jan."}
 {"who":"jan","say":"Michael, what is this about you letting everyone leave work early today?"}
 {"who":"michael","say":"Well, I was letting everybody go to the big Diwali party."}

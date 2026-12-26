@@ -8,7 +8,7 @@
 {"who":"pam","say":"No, I'm familiar with spinning. It's just that wouldn't work with a chore wheel because people might get the same chore-"}
 {"who":"andy","say":[{"act":"interrupting"}," Bugh, boring. All she talks about is chores."]}
 {"who":"creed","say":"A wheel wants to spin, Pam."}
-{"who":"jim","say":[{"act":"reluctantly"}," Spinning would be more fun."]}
+{"who":"jim","manner":"reluctantly","say":"Spinning would be more fun."}
 {"who":"pam","say":[{"act":"frustrated"}," 'Kay."]}
 {"scene":3}
 {"who":"kevin","say":[{"act":"spinning a new 'chore wheel' while everyone claps"}," Okay, that's what I'm talking about! Big money, big money! ",{"act":"wheel stops on 'mug duty', disappointed"}," Mug duty?"]}
@@ -26,24 +26,24 @@
 {"scene":7}
 {"who":"jim","say":[{"act":"at the Halpert residence as Cece twirls in the front yard, exiting front door"}," Pam, we gotta go. Cece, go back inside. Grandma's got breakfast, OK? ",{"act":"to camera"}," We are going to Roy's wedding. Yep, Roy. I think the only weird thing about going to your wife's ex-fiancé's wedding on a weekday at eight AM is that it's your wife's ex-fiancé."]}
 {"who":"pam","say":[{"act":"exiting house"}," Thanks, mom!"]}
-{"who":"jim","say":[{"act":"to Pam"}," A banana?"]}
+{"who":"jim","to":"pam","say":"A banana?"}
 {"who":"pam","say":"Yeah. I'm afraid he's only gonna have hot dogs."}
 {"who":"jim","say":"Oh, come on. Not even Roy will have hot dogs at his wedding."}
 {"who":"pam","say":"Planned a wedding with him. He wanted hot dogs."}
-{"who":"jim","say":[{"act":"to camera"}," Just... so weird."]}
+{"who":"jim","manner":"to camera","say":"Just... so weird."}
 {"scene":8}
 {"who":"erin","say":[{"act":"as Pete and Clark enter office"}," Oh, Pete, you've got mail."]}
 {"who":"pete","say":"Really? I got something?"}
 {"who":"erin","say":"Well, it's addressed to Customer Service so, it's your mail."}
 {"who":"clark","say":"Well, you know, I'm also Customer Service."}
 {"who":"erin","say":["Yeah, I'm alternating. ",{"act":"gestures both men"}]}
-{"who":"pete","say":[{"act":"sarcastically"}," Yay, another person yelling at me."]}
+{"who":"pete","manner":"sarcastically","say":"Yay, another person yelling at me."}
 {"who":"erin","say":"Well, it could be a nice letter. I write nice letters to companies all the time."}
 {"who":"pete","say":"That's really nice."}
 {"who":"clark","say":[{"act":"looking down at Erin's desk"}," Wow, Newsweek, huh? This election... thing is crazy, right?"]}
 {"who":"pete","say":[{"act":"referring to the letter"}," It's open."]}
 {"who":"erin","say":"Oh yeah, I accidentally read it. It's not a nice letter."}
-{"who":"pete","say":[{"act":"whispering"}," OK."]}
+{"who":"pete","manner":"whispering","say":"OK."}
 {"scene":9}
 {"who":"nellie","say":[{"act":"distributing paperwork to the office"}," Get excited. The special projects fairy has arrived."]}
 {"who":"creed","say":"I know you don't really exist."}
@@ -63,7 +63,7 @@
 {"who":"jim","say":"OK."}
 {"who":"pam","say":[{"act":"as Jim receives and declines a call"}," Who's that?"]}
 {"who":"jim","say":"Uh, my ex-fiancé."}
-{"who":"pam","say":[{"act":"sarcastically"}," Ha-ha."]}
+{"who":"pam","manner":"sarcastically","say":"Ha-ha."}
 {"scene":13}
 {"who":"jim","say":"I started a new business with my college friend. But, Pam doesn't know. Um... actually I did tell Pam and we decided 'no'. But, then I decided 'yes' anyway. So, I'm thinking there's another conversation coming. And, it's hard to know when that will be."}
 {"scene":14}
@@ -112,7 +112,7 @@
 {"who":"kenny","say":["Hey bro, stop wasting time with this haircut. ",{"act":"referring to Jim"}," He's got a fifty-thousand dollar sports car. Cheers."]}
 {"who":"jim","say":"OK, Kenny."}
 {"scene":18}
-{"who":"clark","say":[{"act":"talking on phone"}," Duncan, listen, I would love to help you out but where am I gonna find somebody that's pretty, smart and well-informed? Huh? Hold on, hold on. ",{"act":"covers phone's receiver"}," Erin, do you know anybody that might want... ",{"act":"has realization"}," Oh my gosh. You love the news, right?"]}
+{"who":"clark","manner":"talking on phone","say":["Duncan, listen, I would love to help you out but where am I gonna find somebody that's pretty, smart and well-informed? Huh? Hold on, hold on. ",{"act":"covers phone's receiver"}," Erin, do you know anybody that might want... ",{"act":"has realization"}," Oh my gosh. You love the news, right?"]}
 {"who":"erin","say":"Well, it depends. I mean, sometimes I find out things that are really sad."}
 {"who":"clark","say":"Well, I got a buddy that's a big time local news producer and I can't tell you his name, but it'd blow your mind."}
 {"who":"pete","say":"Uh, is it Duncan?"}
@@ -195,10 +195,10 @@
 {"scene":31}
 {"who":"oscar","say":[{"act":"in kitchen with several people around"}," Next question for our oldie-weds-"]}
 {"who":"kevin","say":"What's the craziest place you've ever made whoopie?"}
-{"who":"angela","say":[{"act":"to Kevin"}," Language."]}
+{"who":"angela","to":"kevin","say":"Language."}
 {"who":"phyllis","say":"Who was Pam's first celebrity crush?"}
 {"who":"oscar","say":"Pam's first celebrity crush."}
-{"who":"toby","say":[{"act":"whispering"}," John Stamos."]}
+{"who":"toby","manner":"whispering","say":"John Stamos."}
 {"who":"jim","say":"Ready?"}
 {"who":"pam","say":"Uh-huh."}
 {"who":"jim","say":[{"act":"as he and Pam flip their cards"}," John Stamos."]}
@@ -240,7 +240,7 @@
 {"who":"andy","say":"She's gonna be amazing. Look at her. She's gonna light up the screen."}
 {"who":"erin","say":"This is a first for me. And, I don't get a lot of chances, so I have to take them really seriously. I will do whatever it takes to get the job."}
 {"who":"clark","say":[{"act":"whispering to Pete"}," Whatever it takes."]}
-{"who":"pete","say":[{"act":"whispering"}," Yeah, I know, I heard. I heard."]}
+{"who":"pete","manner":"whispering","say":"Yeah, I know, I heard. I heard."}
 {"scene":38}
 {"who":"dwight","say":[{"act":"places Nellie's hand on a board and holds up cleaver"}," This is it. Any questions?"]}
 {"who":"nellie","say":"Is it gonna be long?"}
@@ -296,7 +296,7 @@
 {"who":"andy","say":"All right!"}
 {"who":"clark","say":"Come on in."}
 {"who":"andy","say":"Nice."}
-{"who":"clark","say":[{"act":"to Pete"}," What're you doing here?"]}
+{"who":"clark","to":"pete","say":"What're you doing here?"}
 {"who":"pete","say":"Sorry, man. Andy though Erin needed a co-anchor. I'm his makeup guy. My hands are tied."}
 {"scene":45}
 {"who":"erin","say":[{"act":"news anchor audition"}," The victim was released from the hospital with second-degree burns."]}
@@ -318,7 +318,7 @@
 {"who":"pete","say":"Yeah, whatever you say, boss."}
 {"who":"andy","say":["OK. ",{"act":"to Erin"}," I'll call you later."]}
 {"who":"erin","say":"OK."}
-{"who":"andy","say":[{"act":"to Clark"}," So this is a single."]}
+{"who":"andy","to":"clark","say":"So this is a single."}
 {"scene":46}
 {"who":"erin","say":"Hey, even if this doesn't work out for me, I'm just glad I had the guts to do it. And, maybe it'll work out for Andy."}
 {"scene":47}

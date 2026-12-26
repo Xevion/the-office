@@ -12,7 +12,7 @@
 {"who":"jan","say":"Michael."}
 {"who":"michael","say":"...thing in the morning. Love to start my morning with a hearty bowl of Jan."}
 {"who":"jan","say":"Michael."}
-{"who":"michael","say":[{"act":"singing"}," Just call me Levinson in the morning, baby."]}
+{"who":"michael","manner":"singing","say":"Just call me Levinson in the morning, baby."}
 {"who":"jan","say":"Michael."}
 {"who":"michael","say":"Yes."}
 {"who":"jan","say":"I am here to tell you that we are closing the Scranton branch."}
@@ -135,7 +135,7 @@
 {"who":"josh","say":"Jan, hey."}
 {"who":"jan","say":"Oh, good. You're both here. Ready to talk logistics?"}
 {"scene":28}
-{"who":"ryan","say":[{"act":"to Kelly"}," I just feel like it could have been something special if we could have kept working together, but I'm gonna go someplace else and you're gonna go someplace else. It just doesn't make sense."]}
+{"who":"ryan","to":"kelly","say":"I just feel like it could have been something special if we could have kept working together, but I'm gonna go someplace else and you're gonna go someplace else. It just doesn't make sense."}
 {"scene":29}
 {"who":"ryan","say":"This kinda worked out perfectly for me. I got some good experience. Uh, Michael's gonna write me a great recommendation. And as far as me and Kelly goes, I think it's for the best."}
 {"scene":30}
@@ -273,7 +273,7 @@
 {"who":"kevin","say":[{"act":"interupting"}," Hey Ryan, you coming?"]}
 {"who":"ryan","say":"Uh yeah, we'll meet you there."}
 {"who":"kevin","say":"Awesome. Let's go, Phyllis."}
-{"who":"phyllis","say":[{"act":"to Pam"}," I'll tell you later."]}
+{"who":"phyllis","to":"pam","say":"I'll tell you later."}
 {"who":"pam","say":"Okay."}
 {"scene":46}
 {"who":"roy","say":"Crazy day, huh?"}
@@ -292,7 +292,7 @@
 {"who":"michael","say":"What are we still doing here? It's over. Let's go home. Get the car."}
 {"who":"dwight","say":[{"act":"picks up his beeping cell phone"}]}
 {"who":"michael","say":"Oh, this was such a stupid idea! This was so stupid. I am such a stupid idiot. I let everybody down. Everybody hates me. I lost everybody's jobs. Nobody likes me anymore!"}
-{"who":"dwight","say":[{"act":"on the phone"}," Oh my God!"]}
+{"who":"dwight","manner":"on the phone","say":"Oh my God!"}
 {"who":"michael","say":"What?!"}
 {"who":"dwight","say":": Stranford is closed! Michael, we're not closed. Stamford is closed. Stamford is closed."}
 {"who":"michael","say":"We did it? We did it."}

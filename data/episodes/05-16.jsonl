@@ -28,7 +28,7 @@
 {"who":["jim","pam","michael","dwight"],"as":"{jim}, {pam}, {michael} and {dwight}","say":"Ayyyy!"}
 {"who":"phone-salesman","say":"Ok.  I'm, uh, I'll be going."}
 {"who":["jim","pam","michael","dwight"],"as":"{jim}, {pam}, {michael} and {dwight}","say":"Ayyyy!"}
-{"who":"michael","say":[{"act":"laughing"}," What was that?"]}
+{"who":"michael","manner":"laughing","say":"What was that?"}
 {"who":"pam","say":"That was funny."}
 {"who":"michael","say":"That was funny.  Let's go do it to somebody else.   Ayyyy!"}
 {"scene":4}

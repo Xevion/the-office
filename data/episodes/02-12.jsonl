@@ -1,6 +1,6 @@
 {"scene":1}
 {"who":"oscar","say":"...Lord of the Rings trilogy, if you see it back to back, it's really long.  But it's good."}
-{"who":"jim","say":[{"act":"off camera"}," Yeah, that's right."]}
+{"who":"jim","manner":"off camera","say":"Yeah, that's right."}
 {"scene":2}
 {"who":"pam","say":"Dunder Mifflin, this is Pam."}
 {"who":"michael","say":"Pam! It's Michael.  Help me!  I need help right now."}
@@ -299,7 +299,7 @@
 {"who":"michael","say":"Give it to me Dwight."}
 {"who":"dwight","say":["No. ",{"act":"takes a drink"}]}
 {"who":"michael","say":"Give me the bottle!!"}
-{"who":"jim","say":[{"act":"to Michael"}," Will you stop?"]}
+{"who":"jim","to":"michael","say":"Will you stop?"}
 {"who":"michael","say":"Gimme the bottle, Dwight!"}
 {"who":"jim","say":"Michael stop."}
 {"who":"dwight","say":[{"act":"drinks"}," Mmmmm..."]}
@@ -328,7 +328,7 @@
 {"who":"michael","say":"Doctor, what is more serious, a head injury or a foot injury?"}
 {"who":"doctor","say":"A head injury."}
 {"who":"michael","say":"Well, you don't have all the information. The foot as been fairly severely burned and healed quickly, very quickly, actually like suspiciously quickly."}
-{"who":"doctor","say":[{"act":"to Dwight"}," So, I'm ordering a CAT scan."]}
+{"who":"doctor","to":"dwight","say":"So, I'm ordering a CAT scan."}
 {"who":"dwight","say":"What is that?"}
 {"who":"michael","say":"Look since you have the machine up and running, can I just stick my foot, we take a look?"}
 {"who":"doctor","say":"Well, for a burn, you really just need to look at the outside of the foot."}
@@ -389,7 +389,7 @@
 {"scene":43,"deleted":6}
 {"who":"angela","say":["Ooo! Who made popcorn? ",{"act":"Michael rubbing butter on his foot"}]}
 {"scene":44,"deleted":7}
-{"who":"toby","say":[{"act":"on speakerphone"}," Well you know, frankly a lot of us have been saying this for a long time."]}
+{"who":"toby","manner":"on speakerphone","say":"Well you know, frankly a lot of us have been saying this for a long time."}
 {"who":"michael","say":"Yeah, I've been sayin that."}
 {"who":"toby","say":"Yeah, and I, uh, I think that the very fact that we're including it in our agenda frankly, is a big step forward."}
 {"who":"michael","say":"Did you know I used to be in HR?"}

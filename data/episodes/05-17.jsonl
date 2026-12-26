@@ -1,11 +1,11 @@
 {"scene":1}
-{"who":"pam","say":[{"act":"on the phone"}," Yeah, that's no problem."]}
+{"who":"pam","manner":"on the phone","say":"Yeah, that's no problem."}
 {"who":"michael","say":"Pam?"}
-{"who":"pam","say":[{"act":"on the phone"}," Sure. Uh huh."]}
+{"who":"pam","manner":"on the phone","say":"Sure. Uh huh."}
 {"who":"michael","say":"Pam? Knock, knock."}
 {"who":"pam","say":"I'm on the phone."}
 {"who":"michael","say":"I know you are. Knock, knock."}
-{"who":"pam","say":[{"act":"on the phone"}," You can fax it over. Yeah, 5-7-0-5-5-5-0-1-"]}
+{"who":"pam","manner":"on the phone","say":"You can fax it over. Yeah, 5-7-0-5-5-5-0-1-"}
 {"who":"michael","say":[{"act":"at same time as Pam"}," 4-9-1-7-4-5-1"]}
 {"who":"pam","say":["0-1-7-5. Thank you. Bye, bye. ",{"act":"to Michael"}," It really makes us look unprofessional."]}
 {"who":"michael","say":["They would never know it was me doing it. Here we go, Knock, knock. ",{"act":"Dwight walks over"}]}
@@ -25,7 +25,7 @@
 {"who":"michael","say":"Who's there?"}
 {"who":"dwight","say":"KGB."}
 {"who":"michael","say":["KGB - ",{"act":"Dwight slaps Michael on the face"}]}
-{"who":"dwight","say":[{"act":"in Russian accent"}," We will ask the questions!"]}
+{"who":"dwight","manner":"in Russian accent","say":"We will ask the questions!"}
 {"who":"michael","say":["What the hell was that? ",{"act":"Michael starts to fight with Dwight"}]}
 {"who":"dwight","say":"What are you doing?"}
 {"who":"michael","say":"What are you doing?"}
@@ -34,7 +34,7 @@
 {"who":"dwight","say":"C'mon. What are you doing? Mine was a part of my hilarious joke."}
 {"who":"michael","say":"Mine was retribution. What are you doing? No more knock-knock jokes. That's it."}
 {"who":"jim","say":"Ding Dong."}
-{"who":"michael","say":[{"act":"to Jim"}," Who's there?"]}
+{"who":"michael","to":"jim","say":"Who's there?"}
 {"who":"jim","say":"KGB."}
 {"who":"michael","say":"Dwight, get the door."}
 {"who":"dwight","say":"I'm not answering it."}
@@ -73,7 +73,7 @@
 {"who":"andy","say":"Well that's not what we agreed on."}
 {"who":"jim","say":"What are you doing?"}
 {"who":"andy","say":"Huh?"}
-{"who":"jim","say":[{"act":"to Kevin"}," Why don't you just go out on a date with her? Try to spark up an on going joke and then in a month or two, if it feels right, you'll know."]}
+{"who":"jim","to":"kevin","say":"Why don't you just go out on a date with her? Try to spark up an on going joke and then in a month or two, if it feels right, you'll know."}
 {"who":"andy","say":"No."}
 {"who":"pam","say":"You don't have to wait that long. I mean, you don't have to wait a month to ask her out. Just ask her out."}
 {"who":"andy","say":"You're asking him to give up all of his power."}
@@ -86,22 +86,22 @@
 {"who":"jim","say":"Well guys with girlfriends don't."}
 {"who":"andy","say":"That's low, Tuna."}
 {"scene":8}
-{"who":"jim","say":[{"act":"on phone"}," Hey, Tom. What's that? Oh, you found a golden ticket. ",{"act":"puts hand on receiver and speaks to office"}," One of my clients found a golden ticket. ",{"act":"Michael screams in excitement"}," ",{"act":"Jim back on phone"}," Yup. No, congratulations. ",{"act":"Michael dances in background"}]}
+{"who":"jim","manner":"on phone","say":["Hey, Tom. What's that? Oh, you found a golden ticket. ",{"act":"puts hand on receiver and speaks to office"}," One of my clients found a golden ticket. ",{"act":"Michael screams in excitement"}," ",{"act":"Jim back on phone"}," Yup. No, congratulations. ",{"act":"Michael dances in background"}]}
 {"who":"michael","say":"Woo hoo."}
-{"who":"jim","say":[{"act":"on phone"}," I'll take that down right now."]}
+{"who":"jim","manner":"on phone","say":"I'll take that down right now."}
 {"who":"michael","say":"Tell me; was it a spoiled little girl with big lips..."}
 {"who":"jim","say":"I'm on the phone."}
 {"who":"michael","say":"...or an odd little boy with a cowboy obsession?"}
-{"who":"jim","say":[{"act":"on phone"}," Hold on one second."]}
+{"who":"jim","manner":"on phone","say":"Hold on one second."}
 {"who":"michael","say":"Invite them on the tour."}
-{"who":"jim","say":[{"act":"to Michael"}," It's actually Blue Cross from Pennsylvania."]}
+{"who":"jim","to":"michael","say":"It's actually Blue Cross from Pennsylvania."}
 {"who":"michael","say":["Really? That's kind of a big client. ",{"act":"gets up and heads toward Oscar"}," Hey, Oscar. Woo hoo hoo. Um, how much of a hit is ten percent of our Blue Cross account?"]}
 {"who":"oscar","say":"Ten percent?"}
 {"who":"michael","say":"Yeah?"}
 {"who":"oscar","say":"They're our largest client."}
 {"who":"michael","say":"Yeah."}
 {"who":"oscar","say":"It's gonna hurt."}
-{"who":"jim","say":[{"act":"on phone"}," Hold on one sec. Hold on one sec, Tom, what's that? You found five golden tickets? And does it say limit one per customer? Nope, it doesn't."]}
+{"who":"jim","manner":"on phone","say":"Hold on one sec. Hold on one sec, Tom, what's that? You found five golden tickets? And does it say limit one per customer? Nope, it doesn't."}
 {"scene":9}
 {"who":"jim","say":"How do you not spread out the tickets into different shipments?"}
 {"who":"michael","say":"I thought I did. So..."}
@@ -142,10 +142,10 @@
 {"who":"michael","say":["OK, don't get that. Please? ",{"act":"Pam gets up to answer her phone"}]}
 {"who":"stanley","say":"I've got a golden ticket idea. Why don't you skip on up to the roof and jump off?"}
 {"who":"michael","say":"That is not constructive."}
-{"who":"pam","say":[{"act":"on phone"}," Dunder Mifflin, this is Pam. Oh hi, David. He's having a colonoscopy. Alright, I'll find out if he's out yet."]}
+{"who":"pam","manner":"on phone","say":"Dunder Mifflin, this is Pam. Oh hi, David. He's having a colonoscopy. Alright, I'll find out if he's out yet."}
 {"scene":15}
-{"who":"michael","say":[{"act":"on phone"}," Hello David. I just got back from my procedure, so-"]}
-{"who":"david-wallace","say":[{"act":"on speaker phone"}," Michael, what the hell is going on here?"]}
+{"who":"michael","manner":"on phone","say":"Hello David. I just got back from my procedure, so-"}
+{"who":"david-wallace","manner":"on speaker phone","say":"Michael, what the hell is going on here?"}
 {"who":"michael","say":"How are you doing?"}
 {"who":"david-wallace","say":"Fine. What is going on?"}
 {"who":"michael","say":[{"act":"reading from computer"}," My colonoscopy was an examination of my large colon and the distal part of my small bowel with a camera."]}
@@ -274,7 +274,7 @@
 {"who":"jim","say":["Yeah, let's face it. This meeting sounds like it's Wonka fans only. He's never seen the movie. ",{"act":"David laughs"}]}
 {"who":"dwight","say":"Alright."}
 {"scene":28}
-{"who":"david-wallace","say":[{"act":"on speakerphone"}," Hey guys, I have with me Dwight Schrute. Dwight, take it away."]}
+{"who":"david-wallace","manner":"on speakerphone","say":"Hey guys, I have with me Dwight Schrute. Dwight, take it away."}
 {"who":"dwight","say":"OK guys, listen up. Here's the deal. I love candy. Sweet sugary candy from the second it touches my tongue to the moment it's metabolized by my stomach acids, so naturally I liked Willy Wonka."}
 {"who":"man-on-phone","say":["Wait, do you guys hear that? There's not a dog listening in, is there? ",{"act":"cut to show Michael on the other line"}," I hear panting."]}
 {"who":"david-wallace","say":"No. No dogs."}
@@ -284,7 +284,7 @@
 {"who":"dwight","say":"Pam..."}
 {"who":"michael","say":"I can't... vouch for that. But I do know this. He is a liar. He has taken my idea."}
 {"who":"dwight","say":"That is my idea."}
-{"who":"david-wallace","say":[{"act":"on phone"}," We are gonna call you back guys. ",{"act":"to Michael"}," What is going on here?"]}
+{"who":"david-wallace","manner":"on phone","say":["We are gonna call you back guys. ",{"act":"to Michael"}," What is going on here?"]}
 {"who":"michael","say":"OK, here's what happened, David. It was all my idea. You called me and you were really angry at me and I got scared, so I had Dwight take the fall, but now, it turns out that it's a great idea and Dwight will not confess. Can you believe that?"}
 {"who":"david-wallace","say":"No, no."}
 {"who":"dwight","say":"It is my idea."}
@@ -331,7 +331,7 @@
 {"who":"jim","say":"Who is it?"}
 {"who":"dwight","say":"KGB."}
 {"who":"jim","say":"Alright. I just got out of the shower, I'll be one second."}
-{"who":"dwight","say":[{"act":"in accent"}," When you are done, open the door. ... Hello in there?"]}
+{"who":"dwight","manner":"in accent","say":"When you are done, open the door. ... Hello in there?"}
 {"who":"jim","say":"Yeah, I'm late for work, so I have to brush my teeth, it's a whole routine."}
 {"who":"dwight","say":"We have more houses to visit."}
 {"who":"jim","say":"If you want to come back then, that'll be fine."}

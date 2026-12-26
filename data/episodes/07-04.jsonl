@@ -20,7 +20,7 @@
 {"who":"dwight","say":"You speak English?"}
 {"who":"nate","say":"Yes, I'm really good at English."}
 {"who":"dwight","say":"Ok, good. Me too, get in the car."}
-{"who":"nate","say":[{"act":"quietly"}," Okay."]}
+{"who":"nate","manner":"quietly","say":"Okay."}
 {"who":"dwight","say":[{"act":"nods to camera"}]}
 {"scene":5}
 {"who":"angela","say":[{"act":"seeing the worker Dwight picked up in the parking lot"}," Who's this guy by our cars?"]}
@@ -101,7 +101,7 @@
 {"scene":13}
 {"who":"dwight","say":"No, I'm no doctor, but it seems to me that we all have an obligation to the public health to track down anyone who gives us a disease, inform them of it, and take overwhelming revenge on that person. Again, I'm no doctor. I'm just a normal guy who enjoys revenge."}
 {"scene":14}
-{"who":"donna","say":[{"act":"on phone"}," Hello?"]}
+{"who":"donna","manner":"on phone","say":"Hello?"}
 {"who":"michael","say":"Hi Donna. It's Michael."}
 {"who":"donna","say":"Michael, I didn't think I'd here from you. How have you been?"}
 {"who":"michael","say":"I have a disease, for which there is no known cure, that has been sexually transmitted to me."}
@@ -130,7 +130,7 @@
 {"who":"stanley","say":[{"act":"agreement around the office"}," That's what I was thinking, you kept announcing scores."]}
 {"who":"andy","say":["It's the world's only international sport! ",{"act":"sits down"}]}
 {"scene":16}
-{"who":"holly","say":[{"act":"on phone"}," This is Holly."]}
+{"who":"holly","manner":"on phone","say":"This is Holly."}
 {"who":"michael","say":"No this is Holly."}
 {"who":"holly","say":"No this is Holly."}
 {"who":"michael","say":"No this is Holly."}
@@ -143,7 +143,7 @@
 {"who":"holly","say":["Three nuns, ",{"act":"Michael laughs"}," from a Missionary in South Africa."]}
 {"who":"michael","say":[{"act":"Dwight looks confused to the camera"}," Were they in the missionary position? ",{"act":"Holly laughs"}]}
 {"scene":17}
-{"who":"andy","say":[{"act":"singing"}," Ba na na na na. Hot pizza, check it and see. Ba na na na. Got a whole bunch of pepperoni. Ba na na na na. ",{"act":"stops singing"}," Yeah, now you're looking at me. Anyone who's interested in entering into an honest discussion about the sexual mores and taboos of modern society will be rewarded with a pizza break."]}
+{"who":"andy","manner":"singing","say":["Ba na na na na. Hot pizza, check it and see. Ba na na na. Got a whole bunch of pepperoni. Ba na na na na. ",{"act":"stops singing"}," Yeah, now you're looking at me. Anyone who's interested in entering into an honest discussion about the sexual mores and taboos of modern society will be rewarded with a pizza break."]}
 {"scene":18}
 {"who":"michael","say":[{"act":"still on phone with Holly"}," Do you ever wonder what life would have been like if you hadn't been transferred?"]}
 {"who":"holly","say":"Yeah."}
@@ -163,7 +163,7 @@
 {"who":"holly","say":"I don't know what you're getting so upset about, we had to break up a long time ago, it was a good memory."}
 {"who":"michael","say":"Ok, alright I gotta go."}
 {"who":"holly","say":["Michael... ",{"act":"Michael hangs up"}]}
-{"who":"dwight","say":[{"act":"to the camera"}," He forgot to mention the herpes."]}
+{"who":"dwight","manner":"to the camera","say":"He forgot to mention the herpes."}
 {"who":"michael","say":"It didn't come up organically."}
 {"scene":19}
 {"who":"jan","say":[{"act":"to a client"}," ...to accommodate the, uh, suppliers. ",{"act":"Seeing Michael and Dwight"}," Gentlemen! Nice to see you, it'll be just a moment. If you could show them into Conference Room B. ",{"act":"to client again"}," The pharmaceutical aspects should be able to..."]}
@@ -206,7 +206,7 @@
 {"who":"astrid","say":"Mommy!"}
 {"who":"jan","say":"Assy! Awwhhh how was school?"}
 {"who":"astrid","say":"It was cool."}
-{"who":"jan","say":[{"act":"singing"}," What did you learn?"]}
+{"who":"jan","manner":"singing","say":"What did you learn?"}
 {"who":"astrid","say":"What did I learn?"}
 {"who":"jan","say":"You might have learned shapes, or blocks, or clocks, or colors. Or you might have learned that we're all, sisters and brothers."}
 {"who":"michael","say":"I have herpes."}

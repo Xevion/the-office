@@ -58,7 +58,7 @@
 {"who":"michael","say":"Uh, okay."}
 {"who":"dwight","say":[{"act":"sobbing, holding letter to chest"}," Thank you so much."]}
 {"who":"michael","say":"Stop crying."}
-{"who":"dwight","say":[{"act":"sobbing"}," Thank you."]}
+{"who":"dwight","manner":"sobbing","say":"Thank you."}
 {"who":"michael","say":"Ohhhhh..."}
 {"scene":8}
 {"who":"pam","say":"Hey."}
@@ -228,7 +228,7 @@
 {"scene":29}
 {"who":"pam","say":["Oh my God. ",{"act":"mouths to Jim"}," Huge!"]}
 {"who":"jim","say":"Yeah, bigger actually."}
-{"who":"pam","say":[{"act":"whispers"}," That's crazy!"]}
+{"who":"pam","manner":"whispers","say":"That's crazy!"}
 {"who":"jim","say":"Mm-hm."}
 {"who":"pam","say":[{"act":"mouths"}," Wow!"]}
 {"who":"karen","say":[{"act":"moves to block Jim from Pam's eyeline"}," Oh my God.  Can you believe that?"]}
@@ -260,7 +260,7 @@
 {"who":"dwight","say":"No! Hey, hey, hey, hey!  Do not wish them luck.  Do not wish them luck.  All luck must be wished unto Michael."}
 {"who":"oscar","say":["Good luck, you guys! ",{"act":"everyone wishes them luck"}]}
 {"who":"dwight","say":"What did I say!?"}
-{"who":"pam","say":[{"act":"to Jim"}," Good luck."]}
+{"who":"pam","to":"jim","say":"Good luck."}
 {"who":"jim","say":"Thanks."}
 {"scene":37}
 {"who":"pam","say":["I'm happy for him.  I hope he gets the job.  I really just want him to be happy.  And I know that sounds cliche.  And I know saying it sounds cliche, sounds cliche...  Maybe I'm being cliche.  I don't care.  Cause I am what I am. ",{"act":"thinks"}," That's Popeye."]}
@@ -521,8 +521,8 @@
 {"who":"michael","say":"I know.  I know, I'm sorry about that.  That was terrible."}
 {"who":"jan","say":["Oh, just... No, actually I think it's good, you know?  It's fine, actually, I do.  I really think it's great that it happened.  Because, you know, my work has always been the thing that has gotten in the way of my happiness, so... ",{"act":"laughs"}]}
 {"who":"michael","say":["Well, it's... ",{"act":"Jan starts crying, high pitched whining"}," No, don't cry, it's gonna be OK."]}
-{"who":"jan","say":[{"act":"sobbing"}," Oh, I know, I know.  It's just... I'm sorry.  It's just these painkillers that I started taking since the surgery.  Ohhh!  They make my moods totally unpredictable!  Wow!  What am I gonna do?"]}
-{"who":"michael","say":[{"act":"whispers"}," I don't know.  ",{"act":"normal volume"}," Well I guess... you could come and stay at my condo.  I think I could back out of the sale. ",{"act":"Jan exhales"}," Probably get some negative feedback on my eBay profile."]}
+{"who":"jan","manner":"sobbing","say":"Oh, I know, I know.  It's just... I'm sorry.  It's just these painkillers that I started taking since the surgery.  Ohhh!  They make my moods totally unpredictable!  Wow!  What am I gonna do?"}
+{"who":"michael","manner":"whispers","say":["I don't know.  ",{"act":"normal volume"}," Well I guess... you could come and stay at my condo.  I think I could back out of the sale. ",{"act":"Jan exhales"}," Probably get some negative feedback on my eBay profile."]}
 {"who":"jan","say":["Live together.  Actually, wait a minute!  This could be great!  This could be perfect!  You know, my full-time job could be our relationship.  I could wear stretch pants and wait for you to come home at 5:15. ",{"act":"laughs"}," It could work.  This could work, really!"]}
 {"scene":70}
 {"who":"michael","say":[{"act":"in the office, imitating the terminator"}," I'll be baaaaack!  And I am baaaack!"]}
@@ -580,7 +580,7 @@
 {"who":"jim","say":"All right.  Then... it's a date."}
 {"who":"pam","say":[{"act":"to camera, tearing up, smiling"}," I'm sorry, what was the question?"]}
 {"scene":79}
-{"who":"david-wallace","say":[{"act":"on phone"}," So, I know we left the other day on a note of uncertainty.  But, after some more thought, I'm very pleased to be able to offer you this job.  ",{"act":"laughs"}," Great!  I'm so glad.  We're all very excited you're going to be joining us.  It'll be nice to have another MBA around here."]}
+{"who":"david-wallace","manner":"on phone","say":["So, I know we left the other day on a note of uncertainty.  But, after some more thought, I'm very pleased to be able to offer you this job.  ",{"act":"laughs"}," Great!  I'm so glad.  We're all very excited you're going to be joining us.  It'll be nice to have another MBA around here."]}
 {"who":"ryan","say":[{"act":"on phone, smiling"}," I'm excited too.  Okay.  Bye."]}
 {"who":"kelly","say":"Who was that?"}
 {"who":"ryan","say":[{"act":"still smiling"}," Nobody.  You and I are done."]}

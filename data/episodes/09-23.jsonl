@@ -30,7 +30,7 @@
 {"who":"pam","say":"Well, Toby will stop it. Anytime anyone's ever been fired, Toby's blocked it, so..."}
 {"who":"toby","say":"Yeah. Yeah, I don't think..."}
 {"who":"dwight","say":["Toby, wait. Wait. Hold that thought. Here's your cake.  ",{"act":"squirts frosting on the top"}," Bye, bye Toby."]}
-{"who":"kevin","say":[{"act":"crying"}," At least I got chocolate."]}
+{"who":"kevin","manner":"crying","say":"At least I got chocolate."}
 {"scene":4}
 {"who":"jim","say":"I bike to work now. Saves on gas, cheaper than a vasectomy and, uh, oh, yeah, it's good for the environment too."}
 {"scene":5}
@@ -41,13 +41,13 @@
 {"scene":7}
 {"who":"jim","say":"And Dwight is imitating Japanese business practices for reasons he explained to us in Japanese."}
 {"scene":8}
-{"who":"pam","say":[{"act":"whispering"}," Angela, are you ready for the wedding?"]}
-{"who":"angela","say":[{"act":"whispering"}," Yes. My heart is so open, I am so at peace. ",{"act":"scoffs"}," Look at Meredith. She's disgusting. Those feet. They're like the paws of an orangutan."]}
+{"who":"pam","manner":"whispering","say":"Angela, are you ready for the wedding?"}
+{"who":"angela","manner":"whispering","say":["Yes. My heart is so open, I am so at peace. ",{"act":"scoffs"}," Look at Meredith. She's disgusting. Those feet. They're like the paws of an orangutan."]}
 {"who":"pam","say":"I think she looks good. Now that she's wearing sports bras, we don't see her boobs as much."}
 {"who":"dwight","say":"That is all. Have a good morning."}
 {"who":"meredith","say":"Thank you."}
 {"who":"dwight","say":[{"act":"after Angela kisses Dwight"}," What was that for?"]}
-{"who":"angela","say":[{"act":"laughing"}," To remind you that our wedding's gonna be wonderful."]}
+{"who":"angela","manner":"laughing","say":"To remind you that our wedding's gonna be wonderful."}
 {"who":"dwight","say":"Ah. I know. It just feels so empty with so many of the old gang gone."}
 {"who":"angela","say":"D, it's gonna be perfect. The only people that need to be there are you and me."}
 {"who":"dwight","say":"Oh, and the old man to feed us the cheese that he's been fermenting since the day of my birth.  You keep forgetting about him."}
@@ -59,7 +59,7 @@
 {"who":"malcolm","say":"Oh, thanks. I love your fudge."}
 {"who":"phyllis","say":"Thanks."}
 {"who":"malcolm","say":"I think I gained a couple of pounds since I got here."}
-{"who":"phyllis","say":[{"act":"laughing"}," Oh, you can afford it."]}
+{"who":"phyllis","manner":"laughing","say":"Oh, you can afford it."}
 {"scene":11}
 {"who":"phyllis","say":"After 16 years, it's strange sitting across from somebody who isn't Stanley. But...he'll get there."}
 {"scene":12}
@@ -78,7 +78,7 @@
 {"scene":15}
 {"who":"andy","say":"Yeah, sure, I'll talk about it. Why not? American's next A Cappella Sensation aired my audition. And when I started sobbing uncontrollably, apparently that struck a chord with quite a lot of people. Not a very compassionate chord. The clip went viral, as they say"}
 {"scene":16}
-{"who":"casey","say":[{"act":"on computer"}," You can't just sit here and cry."]}
+{"who":"casey","manner":"on computer","say":"You can't just sit here and cry."}
 {"who":"andy","say":"Oh, I can so just sit here and cry!"}
 {"scene":17}
 {"who":"andy","say":"Two million hits in the first week and then the parodies started. One from the Philippines got 12 million hits. And the late night comedy guys had a field day with it."}
@@ -90,11 +90,11 @@
 {"who":"seth-mayers","say":"Oh, No. It's gonna be alright."}
 {"who":"bill-hader","say":[{"act":"pulling multiple tissues out"}]}
 {"who":"seth-mayers","say":"It's gonna be all right. For Weekend Update I'm Seth Meyers. That's Baby Wawa. Good night."}
-{"who":"bill-hader","say":[{"act":"still crying"}," Bye!"]}
+{"who":"bill-hader","manner":"still crying","say":"Bye!"}
 {"scene":19}
 {"who":"andy","say":["After my clip blew up, I actually got a call from the double rainbow guy and the fat Star Wars kid. Turns out they have a support group. ",{"act":"pause"}," Not really my scene."]}
 {"scene":20}
-{"who":"oscar","say":[{"act":"on the phone"}," Years ago, the senator promised a left turn lane by the Arby's. So I wanna know where in the name of horsey sauce is it? Well, yeah, you...hold on."]}
+{"who":"oscar","manner":"on the phone","say":"Years ago, the senator promised a left turn lane by the Arby's. So I wanna know where in the name of horsey sauce is it? Well, yeah, you...hold on."}
 {"who":"dakota","say":"Hi. I keep seeing this symbol in the accounts from last year. It's..it's all over the place. I don't know what it means."}
 {"who":"oscar","say":["That's the reason Kevin got fired. It's his magic number. He used to use it to balance his accounts. He used to call it a Keleven. He told Dwight, ",{"act":"imitating Kevin"}," \"A mistake plus Keleven gets you home by seven.\" He was home by 4:45 that day."]}
 {"scene":21}
@@ -284,7 +284,7 @@
 {"who":"kevin","say":"Well, well, well, well, well, well. That's six \"wells.\" Did I get that number right, Dwight?"}
 {"who":"dwight","say":"I heard you bought a bar, Kevin."}
 {"who":"kevin","say":"Yes. I did. This one. Now get out!"}
-{"who":"dwight","say":[{"act":"to Mose"}," Why did you pick this place? ",{"act":"Mose points to Jim"}]}
+{"who":"dwight","to":"mose","say":["Why did you pick this place? ",{"act":"Mose points to Jim"}]}
 {"who":"jim","say":"Ooh."}
 {"who":"dwight","say":"You? You did this as a prank. My own Bestich Mensch."}
 {"who":"jim","say":"Nope, not a prank. I think it's time for you to bury the hatchet."}
@@ -333,7 +333,7 @@
 {"scene":52}
 {"who":"kevin","say":[{"act":"watching at his bar"}," People actually dance to this. It's in my juke box. None of the money goes to Andy though."]}
 {"scene":53}
-{"who":"kevin","say":[{"act":"laughing"}," Yeah, people hate you."]}
+{"who":"kevin","manner":"laughing","say":"Yeah, people hate you."}
 {"who":"andy","say":["I'll go talk to the manager. Maybe we should just go home. ",{"act":"walks down the hall"}]}
 {"scene":54}
 {"who":"man","say":"Hey! It's Andy Bernard!"}
@@ -437,7 +437,7 @@
 {"who":"jim","say":"Best prank ever."}
 {"scene":71}
 {"who":"minister","say":"As it is traditional to the Schrutes, the lovers are standing in their own graves as a reminder that this is the only escape from what they are about to do."}
-{"who":"nellie","say":[{"act":"to Joan"}," See, I get what they are trying to do, but why are the graves so shallow?"]}
+{"who":"nellie","to":"joan","say":"See, I get what they are trying to do, but why are the graves so shallow?"}
 {"scene":72}
 {"who":"kevin","say":[{"act":"reading"}," \"Arise, my love, my fair one, and come away. For lo, the winter is passed. The rain is over and gone. The time of singing has come and the voice of the turtledove is heard in our land. Let me see your face. Let me hear your voice for your voice is sweet and your face is comely. \""]}
 {"scene":73}
@@ -472,7 +472,7 @@
 {"scene":79}
 {"who":"toby","say":[{"act":"dancing with Pam"}," ",{"act":"sobbing"}]}
 {"who":"pam","say":"Is it me? Is it Nellie?"}
-{"who":"toby","say":[{"act":"sobbing"}," It's everything."]}
+{"who":"toby","manner":"sobbing","say":"It's everything."}
 {"scene":80}
 {"who":"phyllis","say":[{"act":"dancing with Stanley"}," I missed you."]}
 {"who":"stanley","say":"I missed you too."}
@@ -480,12 +480,12 @@
 {"who":"phyllis","say":["Lots of people think that Stanley Hudson's a mean old grump. ",{"act":"laughs"}," But ",{"act":"crying"}," would a grump make this? It's me. It's me."]}
 {"scene":82}
 {"who":"ryan","say":"I love you."}
-{"who":"kelly","say":[{"act":"laughing"}," I love you too."]}
+{"who":"kelly","manner":"laughing","say":"I love you too."}
 {"who":"ryan","say":"We're gonna be together forever."}
 {"who":"kelly","say":"We're running off into the sunset."}
 {"who":"ryan","say":"I finally mastered commitment."}
 {"scene":83}
-{"who":"kevin","say":[{"act":"to Oscar"}," What was that stuff?"]}
+{"who":"kevin","to":"oscar","say":"What was that stuff?"}
 {"who":"ravi","say":"Hey, has anyone seen Ryan... or Kelly?"}
 {"who":"kevin","say":"Ooh! Yes. Uh, They left together a little while ago. Kelly was hoping that you would keep the baby so they can start a new life together."}
 {"who":"ravi","say":["Oh, that's it. Here. ",{"act":"hands Drake to Kevin"}," Call child services and report an abandoned baby. We'll find a better parent than Ryan in no time."]}
@@ -496,7 +496,7 @@
 {"scene":84}
 {"who":"nellie","say":["If Ryan wants his baby back, please tell him where to fine me. We'll be somewhere in Europe. ",{"act":"looking at Drake"}," Won't we?"]}
 {"scene":85}
-{"who":"michael","say":[{"act":"crying"}," I feel like all my kids grew up and then they married each other. It's every parent's dream."]}
+{"who":"michael","manner":"crying","say":"I feel like all my kids grew up and then they married each other. It's every parent's dream."}
 {"scene":86}
 {"who":"darryl","say":"Thank you go much."}
 {"who":"dwight","say":"Good night."}
@@ -518,7 +518,7 @@
 {"who":"carrol","say":"Oh, I'm sorry Pam."}
 {"who":"jim","say":"What's going on?"}
 {"who":"pam","say":[{"act":"sighs"}," ",{"act":"whispering"}," Why are you still here?"]}
-{"who":"carrol","say":[{"act":"whispering"}," I'm so sorry. They were an hour late."]}
+{"who":"carrol","manner":"whispering","say":"I'm so sorry. They were an hour late."}
 {"who":"jim","say":"No, really, what's going on?"}
 {"who":"pam","say":"Okay, Okay. Um... so... this past year has been really great, and you've been great and I just... I know that you had to make this choice and you had to give something up for me. But I never want you to have to give up anything. I just thought if I could get us an offer then there wouldn't be anything standing in our way and I could come to you with this big Jim gesture... and show you all at once just how much I love you and how much I really do believe in your future."}
 {"who":"jim","say":"Sorry, how long have you been showing the house?"}
@@ -597,7 +597,7 @@
 {"scene":101}
 {"who":"dwight","say":"Do I get along with my co-workers? Well, first of all, I don't have co-workers anymore, I have subordinates. So... have I gotten along with my subordinates? Let's see. My supplier relations rep, Meredith Palmer, is the only person I know who knows how to properly head bang to Motorhead. Oscar Martinez, my accountant, is now godfather to my son. Angela Schrute, my former accountant is now my wife. My top salesman, Jim Halpert was best man at my wedding and office administrator Pamela Beesley Halpert is my best friend. So...yes. I'd say I have gotten along with my subordinates."}
 {"scene":102}
-{"who":"andy","say":[{"act":"on computer"}," You might feel sorry for me but I actually feel sorry for you. Because you're about to leave Cornell. So say it with me: ",{"act":"all"},": Oh, I can so just sit here and cry."]}
+{"who":"andy","manner":"on computer","say":["You might feel sorry for me but I actually feel sorry for you. Because you're about to leave Cornell. So say it with me: ",{"act":"all"},": Oh, I can so just sit here and cry."]}
 {"who":"kevin","say":"Oh, Yes!"}
 {"who":"darryl","say":"You did good. Real good."}
 {"who":"andy","say":"Thanks Dad...Darryl."}

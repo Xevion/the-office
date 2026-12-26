@@ -94,7 +94,7 @@
 {"who":"kevin","say":[{"act":"rubbing hands in Ryan's hair"}," Fire!"]}
 {"who":"ryan","say":"Stop that! Stop that!"}
 {"who":"michael","say":"That's right! That's right!"}
-{"who":"ryan","say":[{"act":"to Kevin"}," You scared me."]}
+{"who":"ryan","to":"kevin","say":"You scared me."}
 {"who":"michael","say":"Fire guy. Don't start any fires, Ryan."}
 {"who":"andy","say":["Fire guy ",{"act":"makes flames with his hands"}]}
 {"who":"kevin","say":"You weren't here for that."}
@@ -211,7 +211,7 @@
 {"who":"pam","say":"Hi."}
 {"who":"jan","say":"Is Michael in?"}
 {"who":"pam","say":"In his office. You can go right in."}
-{"who":"jan","say":[{"act":"to Ryan"}," Hey."]}
+{"who":"jan","to":"ryan","say":"Hey."}
 {"who":"ryan","say":"Jan."}
 {"who":"jan","say":"Ryan. Ryan. Ryan, Ryan."}
 {"who":"ryan","say":"So elephant in the room, I have your old job."}
@@ -327,7 +327,7 @@
 {"who":"pam","say":"Hi."}
 {"who":"jim","say":"Hey, Amy.  How ya doing?"}
 {"who":"pam","say":"Nice to meet you."}
-{"who":"jim","say":[{"act":"under his breath"}," Nice to meet you."]}
+{"who":"jim","manner":"under his breath","say":"Nice to meet you."}
 {"who":"toby","say":[{"act":"gesturing to the rest of the office"}," This is everybody else... okay... This is the place... so thanks for the lift."]}
 {"who":"amy","say":"Yeah, sure. I'll, uh, I'll see you tonight, right?"}
 {"who":"toby","say":["Absolutely. ",{"act":"Toby kisses Amy for an extended period of time, Pam and Jim are shocked"}]}

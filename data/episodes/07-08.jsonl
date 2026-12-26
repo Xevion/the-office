@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"erin","say":[{"act":"to Gabe"}," They caught the Scranton Stranger, they trapped him in his house. ",{"act":"run to conference room, everyone is watching the news on a monitor"}]}
+{"who":"erin","to":"gabe","say":["They caught the Scranton Stranger, they trapped him in his house. ",{"act":"run to conference room, everyone is watching the news on a monitor"}]}
 {"who":"reporter","say":"Police have now surrounded the apartment complex."}
 {"who":"michael","say":[{"act":"whispering to Pam"}," They have him surrounded. It's the SWAT. The SWAT's arriving."]}
 {"who":"reporter","say":"It is unknown if he is armed with anything."}
@@ -49,7 +49,7 @@
 {"who":"angela","say":"I would watch that."}
 {"who":"dwight","say":"Tonight might be a convenient night for us to have some intercourse."}
 {"scene":11}
-{"who":"andy","say":[{"act":"to Erin"}," You're having a party at Gabe's apartment?"]}
+{"who":"andy","to":"erin","say":"You're having a party at Gabe's apartment?"}
 {"who":"erin","say":"Mhmm! I'd love it if you were there."}
 {"who":"andy","say":"You would?"}
 {"who":"erin","say":"You and Michael are always the life of the party!"}
@@ -94,7 +94,7 @@
 {"who":"pam","say":"Cece, is reverse cycling, which means she sleeps all day and is up all night. Which basically means I'm up all day and I'm up all night. And if it doesn't stop soon, I am going to be up all night."}
 {"scene":19}
 {"who":"erin","say":[{"act":"peeking into various rooms"}," The show's starting. The show's starting! The show's starting! Show's starting! ",{"act":"Glee begins as all get nearby to watch"}]}
-{"who":"phyllis","say":[{"act":"to Kelly"}," Who's that?"]}
+{"who":"phyllis","to":"kelly","say":"Who's that?"}
 {"who":"kelly","say":"Finn."}
 {"who":"phyllis","say":"Who's that?"}
 {"who":"kelly","say":"Rachel."}
@@ -128,7 +128,7 @@
 {"who":"pam","say":"Maybe I should go."}
 {"who":"dwight","say":[{"act":"continuing"}," Kelly. Kev- ",{"act":"to Pam"}," Are you gonna quiet that baby? Or do I have to? ",{"act":"Dwight grabs Cece and makes noises, Cece stops crying"}," In the Schrute family, the youngest child always raises the others. I've been raising children since I was a baby."]}
 {"scene":24}
-{"who":"darryl","say":[{"act":"to Andy"}," Take a shot."]}
+{"who":"darryl","to":"andy","say":"Take a shot."}
 {"who":"andy","say":"Oh thanks."}
 {"who":"darryl","say":"Wow, so much Asia stuff. I wonder if there's a guy in China right now, looking at a bunch of our stuff."}
 {"who":"andy","say":"Why does Erin like Gabe?"}
@@ -184,7 +184,7 @@
 {"who":"gabe","say":"Michael! You are making this harder than it has to be."}
 {"who":"michael","say":[{"act":"grimacing"}," That's what she said. ",{"act":"leaves"}]}
 {"scene":30}
-{"who":"jim","say":[{"act":"whispering"}," Hey."]}
+{"who":"jim","manner":"whispering","say":"Hey."}
 {"who":"pam","say":"It's a miracle. She loves him."}
 {"who":"jim","say":"I don't know about, love..."}
 {"who":"dwight","say":"She loves me."}
@@ -239,7 +239,7 @@
 {"who":"pam","say":"No no no, don't. I will go talk to Angela."}
 {"who":"dwight","say":"She's in heat. She will eat your face off!"}
 {"who":"pam","say":["The reverse cycling ends tonight! ",{"act":"Pam leaves"}]}
-{"who":"dwight","say":[{"act":"to Jim"}," A single piece of pepperoni please."]}
+{"who":"dwight","to":"jim","say":"A single piece of pepperoni please."}
 {"who":"jim","say":["I'm not gonna- ",{"act":"cuts himself off, Kevin walks in"}]}
 {"who":"dwight","say":"What are you doing?"}
 {"who":"kevin","say":[{"act":"getting under the bed covers"}," I wanted to eat a pig in a blanket, in a blanket!"]}

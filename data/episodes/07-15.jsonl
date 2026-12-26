@@ -56,7 +56,7 @@
 {"who":"pam","say":["I'm missing my scarf. Oh. ",{"act":"both laugh"}]}
 {"scene":9}
 {"who":"jim","say":"We decided to have a Valentine's day lunch and then that way we can spend the entire night with Cece and avoid the Valentine's day dinner thing. It's a whole thing."}
-{"who":"pam","say":[{"act":"loudly"}," Yeah, lunch was wonderful!"]}
+{"who":"pam","manner":"loudly","say":"Yeah, lunch was wonderful!"}
 {"who":"jim","say":"Shh."}
 {"who":"pam","say":"Um, there was an amazing buffet and there was a chocolate fondue... station. And what else was there?"}
 {"who":"jim","say":"Um, bottomless champagne."}
@@ -77,7 +77,7 @@
 {"who":"andy","say":["D...d...d...d...don't look. I accidentally did his Sudoku. ",{"act":"Stanley glares at Andy"}]}
 {"who":"erin","say":"Andy."}
 {"scene":11}
-{"who":"jim","say":[{"act":"on phone"}," All right, I will fax over it to you. Whoop. I will fax it over to you. Okay. Thank you. ",{"act":"chuckles"}]}
+{"who":"jim","manner":"on phone","say":["All right, I will fax over it to you. Whoop. I will fax it over to you. Okay. Thank you. ",{"act":"chuckles"}]}
 {"who":"dwight","say":["Okay, my name is j...j...j...j...j...j...j...j Jim Halpert and I will fax it in to you... under you. I'll fax it under you. Oh, excuse me. I just p...p...p...p pissed my pants. Not really. I didn't really. ",{"act":"clears throat"}]}
 {"who":"jim","say":[{"act":"goes to hand Dwight a valentines card"}," Wait."]}
 {"who":"dwight","say":"You're just filling that out right now. That wasn't meant for me. I will not be your Valentine."}
@@ -113,7 +113,7 @@
 {"who":"andy","say":"Okay."}
 {"who":"erin","say":"Ha!"}
 {"scene":14}
-{"who":"gabe","say":[{"act":"to Toby"}," I hear them kissing all the time. It's this horrible plipping sound. You know, it's like Chinese water torture. Just...",{"act":"makes popping sound"}," like it's coming from my own head."]}
+{"who":"gabe","to":"toby","say":["I hear them kissing all the time. It's this horrible plipping sound. You know, it's like Chinese water torture. Just...",{"act":"makes popping sound"}," like it's coming from my own head."]}
 {"who":"michael","say":["Sit. Okay, just close your eyes. ",{"act":"massaging Holly's back"}]}
 {"who":"holly","say":"Ohh. Can you get lower?"}
 {"who":"michael","say":"Oh, yeah."}
@@ -172,9 +172,9 @@
 {"who":"andy","say":"Whoa."}
 {"who":"erin","say":"What do you think is on it?"}
 {"who":"andy","say":[{"act":"softy"}," We should actually probably talk about it outside or we might make Darryl mad."]}
-{"who":"erin","say":[{"act":"softly"}," Not if we're talking like this. I think it's okay. He doesn't seem to hear us."]}
+{"who":"erin","manner":"softly","say":"Not if we're talking like this. I think it's okay. He doesn't seem to hear us."}
 {"who":"andy","say":"I think he can hear us."}
-{"who":"andy","say":[{"act":"softly"}," That makes sense, 'cause I feel like I'd be able to hear us at this level."]}
+{"who":"andy","manner":"softly","say":"That makes sense, 'cause I feel like I'd be able to hear us at this level."}
 {"who":"erin","say":"Darryl."}
 {"who":"andy","say":"Darryl is a jerk."}
 {"who":"erin","say":"No, he's not."}

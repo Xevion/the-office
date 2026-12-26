@@ -84,7 +84,7 @@
 {"who":"charles","say":"Definitely."}
 {"who":"dwight","say":[{"act":"sighs"}," It's firm."]}
 {"scene":16}
-{"who":"michael","say":[{"act":"on phone"}," I need you to get me the prices that you're charging Ed's tires so I can undercut Dunder Mifflin."]}
+{"who":"michael","manner":"on phone","say":"I need you to get me the prices that you're charging Ed's tires so I can undercut Dunder Mifflin."}
 {"who":"dwight","say":"I don't know that I can do that now. You know, uh, something's come up."}
 {"who":"michael","say":"Oh n- Is it Mose? Did you put the cover on that well?"}
 {"who":"dwight","say":"No, Mose is fine. I roped it off. It's not about Mose. Listen, things are changing here, Michael, they're changing fast."}
@@ -157,7 +157,7 @@
 {"who":"andy","say":"Jim."}
 {"who":"jim","say":["I said forget it. ",{"act":"drop kicks lunch across room, stomps on it"}]}
 {"scene":21}
-{"who":"dwight","say":[{"act":"on phone"}," Dwight Schrute."]}
+{"who":"dwight","manner":"on phone","say":"Dwight Schrute."}
 {"who":"michael","say":"Hello, traitor."}
 {"who":"dwight","say":"I think you have the wrong number, Michael."}
 {"who":"michael","say":"I want you to listen to me, friend, and I want you to listen to me good. I am going to come at you, and I am going to come at you hard. I am going to steal all of your clients, and then I am going to kill them in front of you."}
@@ -166,11 +166,11 @@
 {"who":"ryan","say":"Finally."}
 {"who":"michael","say":["Yes, and hear me, Dwight, when I say I brought you into this world, and I can take you out. ",{"act":"hangs up"}," Bill Cosby."]}
 {"scene":22}
-{"who":"dwight","say":[{"act":"on phone"}," Mr. Schofield, please?"]}
+{"who":"dwight","manner":"on phone","say":"Mr. Schofield, please?"}
 {"who":"secretary","say":"He's in a meeting."}
 {"who":"dwight","say":["Dammit! ",{"act":"hangs up"}]}
 {"scene":23}
-{"who":"michael","say":[{"act":"on phone"}," Is Mr. Schofield there?"]}
+{"who":"michael","manner":"on phone","say":"Is Mr. Schofield there?"}
 {"who":"automated-phone-voice","say":["If you'd like to reach an outside line, please dial nine first. ",{"act":"Michael sighs, hangs up phone"}]}
 {"scene":24}
 {"who":"stanley","say":"So, you think Michael's going after the whale, huh?"}
@@ -178,7 +178,7 @@
 {"who":"phyllis","say":"You sound worried."}
 {"who":"dwight","say":["And you have bad skin. Oh, look everyone, we're all making observations! ",{"act":"gibberish sounds"}]}
 {"scene":25}
-{"who":"michael","say":[{"act":"on phone"}," Well, if you could do me a big favor and tell Mr. Schofield that Michael Scott has tickets to the Wilkes-Barre Penguins game this weekend, and if he would like to join me... Hello, Daniel. How are you? Uh-huh. I sure do. Yes. ",{"act":"referencing rolodex card"}," Wanted to ask, did Kathy ever make JV?"]}
+{"who":"michael","manner":"on phone","say":["Well, if you could do me a big favor and tell Mr. Schofield that Michael Scott has tickets to the Wilkes-Barre Penguins game this weekend, and if he would like to join me... Hello, Daniel. How are you? Uh-huh. I sure do. Yes. ",{"act":"referencing rolodex card"}," Wanted to ask, did Kathy ever make JV?"]}
 {"who":"ryan","say":"Look at that old dude and his rolodex go."}
 {"who":"pam","say":"I spent a month putting that rolodex on his Blackberry, which he now uses as a nightlight."}
 {"who":"michael","say":"Wow. High score?"}

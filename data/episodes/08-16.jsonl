@@ -22,7 +22,7 @@
 {"who":"oscar","say":"Like her genes are so important. The world just needs more Pam/Jim DNA. Thank you, no."}
 {"who":"angela","say":"No thank you."}
 {"scene":7}
-{"who":"andy","say":[{"act":"laughing"}," Check this out. My brother just got a new sailboat. He has NO idea what he just got himself into. There's nothing harder than taking care of a boat...am i right?"]}
+{"who":"andy","manner":"laughing","say":"Check this out. My brother just got a new sailboat. He has NO idea what he just got himself into. There's nothing harder than taking care of a boat...am i right?"}
 {"scene":8}
 {"who":["angela","pam"],"as":"{angela}/{pam}","say":"Unbelievable!"}
 {"who":"oscar","say":"Un-be-liev-a-ble."}
@@ -31,7 +31,7 @@
 {"who":"todd-packer","say":"That's great."}
 {"who":"dwight","say":"Pretty good."}
 {"who":"nellie","say":["Well thank you. This is very helpful feedback. ",{"act":"Dwight raises his hand"}," Dwight, I am still not ready to name a VP."]}
-{"who":"dwight","say":[{"act":"laughing"}," That's not what I was going to ask. Gosh, jump to conclusions. Come on, I know, you've got so much on your plate. Right now, you're like 'oh, what's more important? Dwight's question, figure out who's the VP?' Dwight, VP. Dwight, VP. Dwight, VP. Dwight, VP."]}
+{"who":"dwight","manner":"laughing","say":"That's not what I was going to ask. Gosh, jump to conclusions. Come on, I know, you've got so much on your plate. Right now, you're like 'oh, what's more important? Dwight's question, figure out who's the VP?' Dwight, VP. Dwight, VP. Dwight, VP. Dwight, VP."}
 {"who":"nellie","say":"I can't be hypnotized, Dwight. I tried it, I ended up smoking more."}
 {"who":"dwight","say":"Can we at least eliminate those that are not in the running? Free them up to focus more completely on the menial. Like stacking or sorting, or-"}
 {"who":"jim","say":"Catching butterflies."}
@@ -217,8 +217,8 @@
 {"who":"ryan","say":"Right."}
 {"who":"erin","say":"... a measuring cup..."}
 {"who":"ryan","say":["Got that. ",{"act":"Metallic thud"}," Get down."]}
-{"who":"erin","say":[{"act":"whispers"}," It's the fuzz!"]}
-{"who":"ryan","say":[{"act":"whispers"}," Shh! do you want us to get scolded? Shut your beautiful, beautiful mouth, please."]}
+{"who":"erin","manner":"whispers","say":"It's the fuzz!"}
+{"who":"ryan","manner":"whispers","say":"Shh! do you want us to get scolded? Shut your beautiful, beautiful mouth, please."}
 {"scene":29}
 {"who":"darryl","say":"\"I got too much ice cream. You want some?\" \"Getting' my fry on.\""}
 {"who":"kelly","say":"Boring."}
@@ -237,7 +237,7 @@
 {"scene":30}
 {"who":"nellie","say":"You look like Ed Harris if they stretched him a little bit."}
 {"who":"dwight","say":["You wanna see a picture of me trapped under a tree? ",{"act":"cell phone rings"}," ...ahhmmm... excuse me... What?! Not now, I'm busy."]}
-{"who":"jim","say":[{"act":"on phone"}," I'm sorry, I thought you'd want to know that I saw a bedbug in my room. But, never mind, sorry to interrupt."]}
+{"who":"jim","manner":"on phone","say":"I'm sorry, I thought you'd want to know that I saw a bedbug in my room. But, never mind, sorry to interrupt."}
 {"who":"dwight","say":"Wait wait wait wait, bedbugs? Oh no... Freak, I need a favor."}
 {"who":"gabe","say":"Well, then you have to call me by my name. Gabriel Susan Lewis."}
 {"who":"dwight","say":"I gotta be gone for a few minutes. You make sure that Packer does NOT sleep with Nellie."}
@@ -333,7 +333,7 @@
 {"who":"erin","say":"We could get a dog. We could go to R-rated movies. And who knows, I mean, you're a guy, I'm a girl-"}
 {"who":"ryan","say":"Yeah."}
 {"who":"erin","say":"Maybe in six months-"}
-{"who":"ryan","say":[{"act":"louder"}," Six months?... um, okay, I'm in love with Kelly."]}
+{"who":"ryan","manner":"louder","say":"Six months?... um, okay, I'm in love with Kelly."}
 {"scene":38}
 {"who":"nellie","say":"Put your forehead near mine,  and see if you can read my thoughts."}
 {"who":"dwight","say":"Okay... Seven, one, one, nine..."}
@@ -388,6 +388,6 @@
 {"who":"dwight","say":"Second best Bananas Foster I've ever had."}
 {"who":"jim","say":"Oh yeah? What's the first best?"}
 {"who":"nellie","say":[{"act":"at the door, unsuccessfully trying to open it with the demagnetized key card"}," Dwight? ",{"act":"knocks"}," Hello? Dwight?"]}
-{"who":"jim","say":[{"act":"whispers"}," Is that Nellie?"]}
-{"who":"dwight","say":[{"act":"whispers"}," Don't let-shh!"]}
+{"who":"jim","manner":"whispers","say":"Is that Nellie?"}
+{"who":"dwight","manner":"whispers","say":"Don't let-shh!"}
 {"who":"nellie","say":["Are you in there? I can see the light on under your door. Hello? ",{"act":"knocks"}," ",{"act":"Dwight turns off the lights"}," Oh, look at that. The light went off, just as I said the light went on. Hello? ",{"act":"knocks"}," Dwight? ",{"act":"whispers"}," Dwight. ",{"act":"Dwight eats his Bananas Foster"}]}

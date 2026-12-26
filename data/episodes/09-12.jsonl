@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"dwight","say":"Gotta clear out these file cabinets people, a lot of these are dead accounts. \"Scranton Mimeograph Corp?\" I don't think we're doing business with them any time soon. That's odd.  A letter from Robert Dunder. \"A valuable artifact has come into my possession. I have hidden it until such time as a person of strong intellect may safely recover it. This golden chalice is of immeasurable historical and religious significance.\" The Holy Grail."}
 {"scene":2}
-{"who":"pam","say":[{"act":"on phone"},": Did you send Dwight on a quest for the Holy Grail?"]}
+{"who":"pam","manner":"on phone","say":": Did you send Dwight on a quest for the Holy Grail?"}
 {"who":"jim","say":["I think I'm a little too busy these days to s-- ",{"act":"whispering"}," Oh ,my God. I did send Dwight on a quest for the Holy Grail."]}
 {"scene":3}
 {"who":"jim","say":"The Dunder Code! I completely forgot about that prank. That had to be like six or seven years ago. Stayed late every night for a month. Had a lot more free time back then."}
@@ -13,7 +13,7 @@
 {"who":"kevin","say":"Whoa."}
 {"who":"dwight","say":"\"Higher than numbers go.\" The ceiling above accounting!"}
 {"who":"angela","say":"Dwight! Down, Dwight! Dwight!"}
-{"who":"jim","say":[{"act":"on phone"},": Man, I wish I was there to see his face when he gets to the end ..."]}
+{"who":"jim","manner":"on phone","say":": Man, I wish I was there to see his face when he gets to the end ..."}
 {"scene":5}
 {"who":"jim","say":"...and finds the... fake grail? No grail?"}
 {"scene":6}
@@ -69,7 +69,7 @@
 {"who":"dwight","say":"What?"}
 {"who":"darryl","say":"Yep."}
 {"scene":20}
-{"who":"dwight","say":[{"act":"on phone"}," Hey, Halpert, what's the big idea? First you jump ship. Now you're stealing Darryl too. When will it end?"]}
+{"who":"dwight","manner":"on phone","say":"Hey, Halpert, what's the big idea? First you jump ship. Now you're stealing Darryl too. When will it end?"}
 {"who":"jim","say":"Well, take your worst fear and multiply it by infinity."}
 {"who":"dwight","say":"You won't stop until you've poached us all."}
 {"who":"jim","say":"Yeah. Even you."}
@@ -174,9 +174,9 @@
 {"who":"parent-in-audience","say":"Really?"}
 {"who":"pam","say":"Oh, I'm sorry. Sorry."}
 {"who":"ballerinas","say":"One, two, three."}
-{"who":"pam","say":[{"act":"whispering"}," Hello? Yes, this is Pam Halpert. I got the mural? ",{"act":"Loudly"}," Oh, my God!"]}
+{"who":"pam","manner":"whispering","say":["Hello? Yes, this is Pam Halpert. I got the mural? ",{"act":"Loudly"}," Oh, my God!"]}
 {"who":"audience","say":"Shh!"}
-{"who":"pam","say":[{"act":"whispering"}," Um, I'm sorry. I have to go. My daughter's a ladybug. I know that doesn't make any sense. Um, thank you, thank you."]}
+{"who":"pam","manner":"whispering","say":"Um, I'm sorry. I have to go. My daughter's a ladybug. I know that doesn't make any sense. Um, thank you, thank you."}
 {"who":"parent-in-audience","say":"You're very rude."}
 {"who":"parent-in-audience","say":"Yes, very rude."}
 {"who":"pam","say":"Shh! Kids are dancing."}
@@ -207,7 +207,7 @@
 {"who":"none","say":[{"act":"cell phone vibrates"}]}
 {"who":"jim","say":"Oh, actually... uh, nope. That is my wife. Again, he'll be calling in any second."}
 {"scene":37}
-{"who":"pam","say":[{"act":"on phone"}," Hey, uh, give me a call back when you get a chance. Cece did great, and I want to tell you something."]}
+{"who":"pam","manner":"on phone","say":"Hey, uh, give me a call back when you get a chance. Cece did great, and I want to tell you something."}
 {"scene":38}
 {"who":"lonny","say":"Hey boss, you gotta jump on a delivery."}
 {"who":"darryl","say":"I don't do that anymore."}
@@ -335,9 +335,9 @@
 {"who":"brian","say":"Yeah. Let's turn the cameras off. Seriously, guys. Enough. Enough."}
 {"who":"pam","say":"Thank you."}
 {"scene":51}
-{"who":"guy","say":[{"act":"on video"}," Fire in the hole! Go! Go! Go! Go!"]}
+{"who":"guy","manner":"on video","say":"Fire in the hole! Go! Go! Go! Go!"}
 {"who":"darryl","say":[{"act":"watching you tube video, laughing"}]}
-{"who":"guy","say":[{"act":"on video"}," I nailed that guy, dude. Oh yeah."]}
+{"who":"guy","manner":"on video","say":"I nailed that guy, dude. Oh yeah."}
 {"who":"darryl","say":"And replay."}
-{"who":"guy","say":[{"act":"on video"}," Fire in the hole! Go! Go! Go! Go! I nailed that guy, dude. Oh, yeah."]}
+{"who":"guy","manner":"on video","say":"Fire in the hole! Go! Go! Go! Go! I nailed that guy, dude. Oh, yeah."}
 {"who":"darryl","say":[{"act":"sighs"}," I'm gonna miss the paper business."]}

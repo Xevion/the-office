@@ -58,7 +58,7 @@
 {"who":"michael","say":"Ever since I found out that Donna might be cheating on me, I have not eaten or slept. This not knowing, that's what's killing me."}
 {"scene":10}
 {"who":"dwight","say":"Oh, God, that tickles. What did..."}
-{"who":"michael","say":[{"act":"whispers"}," I want someone to follow Donna. I want her tailed. I need the name of a good private investigator."]}
+{"who":"michael","manner":"whispers","say":"I want someone to follow Donna. I want her tailed. I need the name of a good private investigator."}
 {"who":"dwight","say":["I think I've got one for you. ",{"act":"hands Michael a business card"}]}
 {"who":"michael","say":"This is you. How much do you charge?"}
 {"who":"dwight","say":"$100 a day, plus expenses."}
@@ -202,7 +202,7 @@
 {"who":"donna","say":"You know, I actually got them in Philadelphia, in a mall down there."}
 {"who":"kelly","say":"Franklin Mills? King of Prussia? Springfield? Governor's Place?"}
 {"who":"donna","say":"Uh, Franklin Mills."}
-{"who":"jim","say":[{"act":"to Pam"}," What?"]}
+{"who":"jim","to":"pam","say":"What?"}
 {"who":"pam","say":"Hmm? Oh. It's probably nothing."}
 {"scene":27}
 {"who":"pam","say":"Okay, heart-shaped jewelry is not something that a woman buys for herself. A man definitely bought it for her recently, and it wasn't Michael."}
@@ -232,7 +232,7 @@
 {"who":"michael","say":"Good in bed."}
 {"who":"pam","say":"Yes. Yes, I desperately want to speak with you about my sex life with Jim."}
 {"who":"michael","say":"Oh, my God. Look at how cheap street level rooms are. Am I the only person who enjoys people watching?"}
-{"who":"pam","say":[{"act":"loudly"}," I need you to sign this! So bad!"]}
+{"who":"pam","manner":"loudly","say":"I need you to sign this! So bad!"}
 {"who":"michael","say":"Okay, weirdo."}
 {"who":"pam","say":["I love ",{"act":"leans over Michael's desk to look at his computer screen"},"... this idea is neat. I've never been. It sounds lovely. ",{"act":"meanwhile Michael looks at the pictures Pam printed out"}]}
 {"who":"donna","say":"Yeah I think it'll be a nice trip. We're gonna get a lot done."}
@@ -256,7 +256,7 @@
 {"who":"andy","say":"I might have to go public here, but no one's gonna believe me. Uh... I need proof. I need, like, a printer to catch on fire."}
 {"who":"darryl","say":"I can videotape it."}
 {"who":"andy","say":"Yeah."}
-{"who":"darryl","say":[{"act":"to camera"}," There it is."]}
+{"who":"darryl","manner":"to camera","say":"There it is."}
 {"who":"andy","say":"There what is?"}
 {"who":"darryl","say":"What?"}
 {"scene":36}
@@ -275,10 +275,10 @@
 {"who":"michael","say":"I need to say, \"What the hell is that? What the hell is that?\""}
 {"who":"pam","say":"Okay. Look at this, look at this. Baby picture."}
 {"who":"michael","say":"No, God! No, no, oh, my God!"}
-{"who":"pam","say":[{"act":"in baby voice"}," Hi, Michael, hi, Michael"]}
+{"who":"pam","manner":"in baby voice","say":"Hi, Michael, hi, Michael"}
 {"who":"michael","say":[{"act":"calms down"}," Okay. Okay. Okay."]}
 {"scene":37}
-{"who":"gabe","say":[{"act":"to Andy"}," I talked to corporate. Turns out there have been 12 reports of faulty printers. Out of 400,000. ",{"act":"smiles"}," We've investigated. Every time it's been user error.  They block the vents or something, I don't know. That's why we have the fine print. Thank you for bringing this to our attention. So I'd like to reward you for that. ",{"act":"pulls out gift card"}," That's god for five bucks at Dunkin' Donuts. Any Dunkin' Donuts. ",{"act":"Andy looks over at Darryl and Darryl motions for Andy to go to him"}]}
+{"who":"gabe","to":"andy","say":["I talked to corporate. Turns out there have been 12 reports of faulty printers. Out of 400,000. ",{"act":"smiles"}," We've investigated. Every time it's been user error.  They block the vents or something, I don't know. That's why we have the fine print. Thank you for bringing this to our attention. So I'd like to reward you for that. ",{"act":"pulls out gift card"}," That's god for five bucks at Dunkin' Donuts. Any Dunkin' Donuts. ",{"act":"Andy looks over at Darryl and Darryl motions for Andy to go to him"}]}
 {"scene":38}
 {"who":"michael","say":"You know what? We should really do something fun this week."}
 {"who":"donna","say":"Yeah, we should."}

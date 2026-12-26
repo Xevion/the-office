@@ -85,7 +85,7 @@
 {"who":"angela","say":"Perfect!"}
 {"who":"dwight","say":["So, uh... ",{"act":"notices a kid walking on a bale of hay"}," Excuse me, get off of there! Those are show bales, not play bales."]}
 {"scene":9}
-{"who":"jim","say":[{"act":"on phone"}," All right, Thank you, I will-I will send the contracts over right away. All Right. ",{"act":"hangs up the phone and rubs his eyes"}," Whoo! ",{"act":"Erin jumps in the background"}]}
+{"who":"jim","manner":"on phone","say":["All right, Thank you, I will-I will send the contracts over right away. All Right. ",{"act":"hangs up the phone and rubs his eyes"}," Whoo! ",{"act":"Erin jumps in the background"}]}
 {"scene":10}
 {"who":"jim","say":["I am on the first hot sale streak of my life. I think it all comes from feeding Cece, because no matter how much she resists, I sell her those carrots. Let's be honest-if I can make mushed carrots seem better than a boob... I can pretty much sell anything. ",{"act":"laughs"}]}
 {"scene":11}
@@ -207,7 +207,7 @@
 {"who":"kelly","say":"I do, I do. This isn't right."}
 {"who":"ryan","say":"I help you with your things and you help me with my things."}
 {"who":"kelly","say":"But I-it's not right."}
-{"who":"ryan","say":[{"act":"whispering"}," I got this, it's okay. Don't worry about this."]}
+{"who":"ryan","manner":"whispering","say":"I got this, it's okay. Don't worry about this."}
 {"who":"darryl","say":"Is it any particular branch of Washington University?"}
 {"who":"ryan","say":"The Washington University Public Health Fund."}
 {"who":"darryl","say":"W.U.P.H.F."}
@@ -263,7 +263,7 @@
 {"who":"pam","say":"Yeah, but in a jokey way where you're gonna start singing."}
 {"who":"michael","say":"I thought it might make me feel better."}
 {"who":"pam","say":"Okay. Go Ahead."}
-{"who":"michael","say":[{"act":"singing"}," But it just may be a lunatic... ",{"act":"stops singing"}," No."]}
+{"who":"michael","manner":"singing","say":["But it just may be a lunatic... ",{"act":"stops singing"}," No."]}
 {"scene":29}
 {"who":"jim","say":[{"act":"hovering over Meredith's desk"}," Oh, nice, wasting time, here we go."]}
 {"who":"meredith","say":"Hey, back off. It's Solitare."}

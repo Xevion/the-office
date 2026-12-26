@@ -175,7 +175,7 @@
 {"who":"man","say":"Yeah, sure, go ahead."}
 {"who":"dwight","say":"Thanks."}
 {"who":"jim","say":"Let me talk to you about a few of the other things we can offer. Namely, we know the tax season is coming up, so by April 1st we can have you fully stocked."}
-{"who":"dwight","say":[{"act":"On Phone"}," One..."]}
+{"who":"dwight","manner":"On Phone","say":"One..."}
 {"who":"jim","say":"We have discount prices on ink cartridges..."}
 {"who":"dwight","say":"Three..."}
 {"who":"jim","say":"And, also, any forms that you are going to need..."}

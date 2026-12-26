@@ -36,7 +36,7 @@
 {"who":"erin","say":"Good morning."}
 {"who":"andy","say":["And how are you on this fine- ",{"act":"chokes up, runs into office and slams door pulling the blinds closed"}]}
 {"scene":3}
-{"who":"andy","say":[{"act":"Crying"}," Ok, we ready? ",{"act":"cut"}," Don't use that part. Last week, Erin told me that our relationship would be proceeding without me. Now I have to see her everyday at work. Which is...brutal. When people say office relationships are a good idea, they never talk about what might happen if you break up."]}
+{"who":"andy","manner":"Crying","say":["Ok, we ready? ",{"act":"cut"}," Don't use that part. Last week, Erin told me that our relationship would be proceeding without me. Now I have to see her everyday at work. Which is...brutal. When people say office relationships are a good idea, they never talk about what might happen if you break up."]}
 {"scene":4}
 {"who":"andy","say":[{"act":"Moaning from office"}," Ahhh! Oooooh! ahh"]}
 {"who":"pam","say":"He sounds like a wounded animal."}
@@ -51,7 +51,7 @@
 {"scene":7}
 {"who":"pam","say":["Jim set up a job interview for me today in Philly. It's um, with a real estate company, which is a great fit for me because I live in a house and I know what a bathroom is. ",{"act":"laughs"}," I'm sorry, I am just very nervous because honestly this is all moving a lot faster than I expected. And, and because my resume can fit on a post-it note."]}
 {"scene":8}
-{"who":"dwight","say":[{"act":"on phone"}," No, don't just let her eat the grass, she'll puke it right up. OK, just put out two bowls and see which feed she prefers. I'm sorry to be taking up so much of your precious time, Mose, but she's your aunt too. Fine. I'll see what I can do."]}
+{"who":"dwight","manner":"on phone","say":"No, don't just let her eat the grass, she'll puke it right up. OK, just put out two bowls and see which feed she prefers. I'm sorry to be taking up so much of your precious time, Mose, but she's your aunt too. Fine. I'll see what I can do."}
 {"scene":9}
 {"who":"dwight","say":[{"act":"Jumps out from behind vending machine"}," I need you."]}
 {"who":"angela","say":"Ahh! Dwight!"}
@@ -168,7 +168,7 @@
 {"scene":17}
 {"who":"pete","say":"It just occurred to me that Andy has been calling me Plop for so long, he forgot my real name. Which is Pete."}
 {"scene":18}
-{"who":"pam","say":[{"act":"whispers"}," hello!"]}
+{"who":"pam","manner":"whispers","say":"hello!"}
 {"who":"jim","say":["Hey! There she is. ",{"act":"Pam laughs"}," How you doin?"]}
 {"who":"pam","say":"Hi! Hey, do I look ok?"}
 {"who":"jim","say":"You look great."}
@@ -361,7 +361,7 @@
 {"who":"toby","say":["Well I just wanted to say I'm doing it. ",{"act":"Toby leaves"}]}
 {"who":"nellie","say":"He's doing it."}
 {"scene":36}
-{"who":"pam","say":[{"act":"on phone"}," hey!"]}
+{"who":"pam","manner":"on phone","say":"hey!"}
 {"who":"jim","say":"Hey, how'd the interview go?"}
 {"who":"pam","say":"Oh my gosh, wait until you. This guy was unbelievable. Ok so-"}
 {"who":"jim","say":"I can't wait to hear about it later. Do you want to come in at eight? And uh, don't eat because I'm ordering in."}

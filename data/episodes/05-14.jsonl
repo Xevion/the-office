@@ -128,13 +128,13 @@
 {"who":"jim","say":"I am working on it."}
 {"who":"dwight","say":"How much do you have?"}
 {"who":"jim","say":"Six dollars."}
-{"who":"dwight","say":[{"act":"yelling"}," That's how much you and I contributed! I... Damn it Jim!"]}
+{"who":"dwight","manner":"yelling","say":"That's how much you and I contributed! I... Damn it Jim!"}
 {"who":"jim","say":"I said I was working on it."}
 {"who":"dwight","say":[{"act":"sighs"}]}
 {"scene":16}
 {"who":"andy","say":[{"act":"looking into Julia's car"}," Trying to see what CD's she got. It's good to know the deets about the girl you're wooing. Eh, Aha! Fiest. Yes! ",{"act":"bangs on car and alarm goes off"}," Whoa! Aah, Aah! ",{"act":"backs up and runs into another car starting another alarm"}]}
 {"scene":17}
-{"who":"michael","say":[{"act":"on cell phone"}," NO! Oh, my God. Oh, No. That is so awful. That is the worst news. I have to go. I have to do a presentation. I'll talk to you... ",{"act":"hangs up phone, sighs"}," This is going to be hard for me to speak today. Because I just learned that my father has died. ... No, he didn't! He is alive. And this isn't even a cell phone. This is a calculator. But you bought it! And now you can't return it. Or can you? No you can't. ",{"act":"Karen raises her hand"}," Yes. Karen, do you need to go pump?"]}
+{"who":"michael","manner":"on cell phone","say":["NO! Oh, my God. Oh, No. That is so awful. That is the worst news. I have to go. I have to do a presentation. I'll talk to you... ",{"act":"hangs up phone, sighs"}," This is going to be hard for me to speak today. Because I just learned that my father has died. ... No, he didn't! He is alive. And this isn't even a cell phone. This is a calculator. But you bought it! And now you can't return it. Or can you? No you can't. ",{"act":"Karen raises her hand"}," Yes. Karen, do you need to go pump?"]}
 {"who":"karen","say":"Not gonna have to do that, till after I have the baby. No, I am wondering. What are you talking about?"}
 {"who":"michael","say":"I am talking about, how you all need to sell an experience. Like I sold you on the idea that my father had died."}
 {"who":"karen","say":"But now we think you're a liar."}
@@ -202,7 +202,7 @@
 {"who":"andy","say":[{"act":"stammers"}," Really? Is that... wow, that's so weird."]}
 {"scene":24}
 {"who":"andy","say":"Guys, stop everything. I'm about to ask out this girl, and I'm completely panicking."}
-{"who":"oscar","say":[{"act":"quietly"}," Oh, my desk is over... ",{"act":"quickly walks away"}]}
+{"who":"oscar","manner":"quietly","say":["Oh, my desk is over... ",{"act":"quickly walks away"}]}
 {"who":"creed","say":"This gal, she's really into you?"}
 {"who":"andy","say":"Yeah. Yeah. I mean, I've seen her, like, three times today. And we love all the same music, and whenever I walk into a room, she totally looks up."}
 {"who":"creed","say":"All right, all right. Say no more. So, this is how I got squeaky fromme. No small talk. Just show her who's the boss. Just go right in and kiss her."}
@@ -239,7 +239,7 @@
 {"who":"andy","say":"We lost the account."}
 {"scene":28}
 {"who":"dwight","say":[{"act":"struggling to blow up a balloon as his desk phone rings"}," Damn it! ",{"act":"answers phone"}," Dwight Schrute."]}
-{"who":"jim","say":[{"act":"over the phone"}," How old's Kelly?"]}
+{"who":"jim","manner":"over the phone","say":"How old's Kelly?"}
 {"who":"dwight","say":"Who is this?"}
 {"who":"jim","say":"It's Mose. Who do you think it is?"}
 {"who":"dwight","say":"Mose doesn't know how to use a phone. So joke's on you."}

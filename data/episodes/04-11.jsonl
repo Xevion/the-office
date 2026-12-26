@@ -200,9 +200,9 @@
 {"who":"ryan","say":"I don't know, maybe."}
 {"who":"dwight","say":"I'll order you some cranberry juice."}
 {"who":"ryan","say":"With vodka, you're the best."}
-{"who":"dwight","say":[{"act":"to troy"}," Do you have powers?"]}
+{"who":"dwight","to":"troy","say":"Do you have powers?"}
 {"scene":26}
-{"who":"jim","say":[{"act":"on phone"}," Oh thank you Hank. You are a lifesaver, Hank. Appreciate it. ",{"act":"to office co-workers"}," Alright, so Hank is gonna come down here and he's gonna let us all out. ",{"act":"lowers voice"}," He said it should just be under an hour, so... ",{"act":"everyone groans"}," we did it."]}
+{"who":"jim","manner":"on phone","say":["Oh thank you Hank. You are a lifesaver, Hank. Appreciate it. ",{"act":"to office co-workers"}," Alright, so Hank is gonna come down here and he's gonna let us all out. ",{"act":"lowers voice"}," He said it should just be under an hour, so... ",{"act":"everyone groans"}," we did it."]}
 {"who":"oscar","say":"We should all make sure to give him a big tip this Christmas."}
 {"who":"toby","say":"Sorry guys, but I don't think I tipped him for last year's."}
 {"who":"angela","say":"Yeah, neither did I."}
@@ -231,14 +231,14 @@
 {"who":"ryan","say":["Hell yeah. I'll hook it up. ",{"act":"smashes beer bottle on the floor"}]}
 {"who":"michael","say":"Ahh, wow. That's dangerous."}
 {"scene":29}
-{"who":"ryan","say":[{"act":"to bouncer"}," Check again, Ryan Howard."]}
+{"who":"ryan","to":"bouncer","say":"Check again, Ryan Howard."}
 {"who":"dwight","say":[{"act":"to tall woman in front of him, tapping her shoulder"}," Excuse me."]}
 {"who":"tall-girl","say":"Yeah?"}
 {"who":"dwight","say":[{"act":"referring to girls in front of him"}," How did you all find each other?"]}
 {"who":"tall-girl","say":"Uh, we're the Jersey State Varsity Basketball team. Northeast Regional Champs."}
 {"who":"all-girls","say":"Wooo!"}
 {"who":"dwight","say":"Amazons."}
-{"who":"ryan","say":[{"act":"to Dwight, Michael and Troy"}," It's off. It's not the dude I know. It's some other loser who won't let us in without chicks."]}
+{"who":"ryan","to":["dwight","michael","troy"],"say":"It's off. It's not the dude I know. It's some other loser who won't let us in without chicks."}
 {"who":"michael","say":"You're kidding."}
 {"who":"ryan","say":["Let's bail. ",{"act":"starts to leave"}]}
 {"who":"dwight","say":["Ok, wai, wai, wai, wait, wait. ",{"act":"turns Ryan around annd points to basketball players"}," You two, Jersey State girls, let's go."]}
@@ -282,14 +282,14 @@
 {"who":"ryan","say":"It's inevitable, right?"}
 {"who":"michael","say":"Hmm..."}
 {"scene":36}
-{"who":"jim","say":[{"act":"on phone"}," Please don't pick up, please don't pick up, please don't pick up."]}
+{"who":"jim","manner":"on phone","say":"Please don't pick up, please don't pick up, please don't pick up."}
 {"who":"hank","say":"Hello?"}
 {"who":"jim","say":"Haaank. Is that you?"}
 {"who":"hank","say":"Yeah."}
 {"who":"jim","say":"Still haven't left the house yet, huh?"}
 {"who":"hank","say":"I'll get ready to leave."}
 {"who":"jim","say":"Good. Please hurry."}
-{"who":"hank","say":[{"act":"on phone"}," Stop calling me so I can put on my damn socks!"]}
+{"who":"hank","manner":"on phone","say":"Stop calling me so I can put on my damn socks!"}
 {"who":"jim","say":["Will do. ",{"act":"hangs up"}," I'll stop calling."]}
 {"scene":37}
 {"who":"michael","say":[{"act":"on phonne"}," I am. I am getting out there. Well, no I've asked a lot of girls to dance mom. They're just, it's not... ",{"act":"Ryan is dancing feverishly and falls over"}," Yes, I shaved above my neck. Oh my God, mom, I gotta go. One of my friends is getting beaten up by some girls."]}
@@ -304,7 +304,7 @@
 {"who":"michael","say":"Well..."}
 {"who":"troy","say":["OK I gotta go. Do not take him to a hospital. ",{"act":"runs away"}]}
 {"who":"michael","say":["Pretty weird. ",{"act":"Dwight and tall girl run out of club"}]}
-{"who":"tall-girl","say":[{"act":"to Dwight"}," You have to go with me."]}
+{"who":"tall-girl","to":"dwight","say":"You have to go with me."}
 {"who":"dwight","say":"I do, I have to go."}
 {"who":"tall-girl","say":"Stay. Stay, please?"}
 {"who":"dwight","say":"No, I have to go. Good luck against Conn College, alright?"}
@@ -334,7 +334,7 @@
 {"who":"michael","say":"Dwight, I'm the boss."}
 {"who":"dwight","say":"I got floor."}
 {"who":"michael","say":"Case anyone needs to go to the bathroom in the middle of the night, I don't wannna get my head stepped on."}
-{"who":"dwight","say":[{"act":"to Ryan"}," Do you want me to sing you a song my mother used to sing me, when we were sick?"]}
+{"who":"dwight","to":"ryan","say":"Do you want me to sing you a song my mother used to sing me, when we were sick?"}
 {"who":"ryan","say":["No. ",{"act":"Dwight starts singing in German"}]}
 {"who":"michael","say":"Dwight, shh shh. Dwight. Leave him alone."}
 {"who":"dwight","say":"It's a lullaby."}
@@ -379,7 +379,7 @@
 {"scene":48}
 {"who":"stanley","say":[{"act":"through the fence to Terri, who's holding a drink for him to sip"}," Ah, we don't know.  They didn't give him his Christmas bonus this year, so..."]}
 {"scene":49}
-{"who":"hank","say":[{"act":"on phone"},"  Stop calling me so I can put on my damn socks!"]}
+{"who":"hank","manner":"on phone","say":"Stop calling me so I can put on my damn socks!"}
 {"who":"jim","say":["Will do. ",{"act":"hangs up"},"  I'll stop calling.  ",{"act":"walks into lobby"}]}
 {"scene":50}
 {"who":"kelly","say":"Was he still there?"}

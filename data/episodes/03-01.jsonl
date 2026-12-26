@@ -7,7 +7,7 @@
 {"who":"pam","say":["No... ",{"act":"Jim leans in for another kiss"}," Jim--"]}
 {"who":"jim","say":["Are you really gonna marry him?  ",{"act":"Pam nods"}," ...Ok."]}
 {"scene":3}
-{"who":"dwight","say":[{"act":"sobbing"}," Jim is gone.  He's gone.  I miss him so much.  Ooooh I cry myself to sleep, Jim!  ",{"act":"serious"}," False.  I do not miss him."]}
+{"who":"dwight","manner":"sobbing","say":["Jim is gone.  He's gone.  I miss him so much.  Ooooh I cry myself to sleep, Jim!  ",{"act":"serious"}," False.  I do not miss him."]}
 {"scene":4}
 {"who":"michael","say":"No!  That is the fun of this place.  I call everybody \"faggie\". Why would anybody find that offensive?"}
 {"who":"toby","say":"OK I think Oscar would just like if you used \"lame\" or something like that."}
@@ -134,7 +134,7 @@
 {"who":"oscar","say":"What are you doing?!"}
 {"who":"angela","say":"Watching some of your friends."}
 {"scene":37}
-{"who":"michael","say":[{"act":"yelling"}," All right, everybody in the conference room!  I don't care if you are gay, or straight, or a lesbian, or overweight!  JUST GET IN HERE!  RIGHT NOW!"]}
+{"who":"michael","manner":"yelling","say":"All right, everybody in the conference room!  I don't care if you are gay, or straight, or a lesbian, or overweight!  JUST GET IN HERE!  RIGHT NOW!"}
 {"scene":38}
 {"who":"michael","say":"Did you know that gay used to mean happy?  When I was growing up it meant lame.  And now it means a man, who makes love... to other men."}
 {"scene":39}
@@ -156,7 +156,7 @@
 {"scene":43}
 {"who":"michael","say":"But still, Phyllis, in college?  Did you ever experiment with other women?  A lot of women do!"}
 {"who":"phyllis","say":"No, you knew me in high school.  Course, we all thought you were gay in high school."}
-{"who":"michael","say":[{"act":"laughing"}," Right!  ",{"act":"serious"}," And I take that as a compliment."]}
+{"who":"michael","manner":"laughing","say":["Right!  ",{"act":"serious"}," And I take that as a compliment."]}
 {"who":"phyllis","say":"Well with your ties and your matching socks and --"}
 {"who":"michael","say":"Well, I just like to look good OK, so --"}
 {"who":"oscar","say":"You sound pretty defensive Michael."}
@@ -173,7 +173,7 @@
 {"who":"oscar","say":"No, NO!  I don't want to touch you, ever consider that?  You're ignorant, and insulting, and small!"}
 {"who":"michael","say":"All right, um... sorry."}
 {"who":"oscar","say":["Michael... I'm sorry.  That was a good idea.  Come on, come on. ",{"act":"Oscar and Michael hug"}]}
-{"who":"michael","say":[{"act":"sobbing"}," I'm sorry I called you faggie.  You're not faggie.  You're a a good guy."]}
+{"who":"michael","manner":"sobbing","say":"I'm sorry I called you faggie.  You're not faggie.  You're a a good guy."}
 {"scene":46}
 {"who":"dwight","say":"Michael appears to be gay too.  And yet he is my friend.  I guess I do have a gay friend."}
 {"scene":47}
@@ -193,17 +193,17 @@
 {"who":"oscar","say":[{"act":"Dwight is running the gay-dar over Oscar's body"},"  What are you doing?!"]}
 {"who":"dwight","say":["Shhh.  Don't be scared.  ",{"act":"gay-dar beeps over Oscar's belt buckle, Dwight smiles"}," It works.  ",{"act":"gay-dar goes off next to Dwight's belt buckle"},"  ...oh no."]}
 {"scene":54,"deleted":1}
-{"who":"jan","say":[{"act":"on speakerphone"}," Okay, what is your goal for after lunch?"]}
+{"who":"jan","manner":"on speakerphone","say":"Okay, what is your goal for after lunch?"}
 {"who":"michael","say":"I will do my job to the best of my abilities."}
-{"who":"jan","say":[{"act":"under breath"}," Heaven help us. ",{"act":"aloud"}," Specifically."]}
+{"who":"jan","manner":"under breath","say":["Heaven help us. ",{"act":"aloud"}," Specifically."]}
 {"who":"michael","say":"I will do my regional manager job to the best of my capability."}
 {"who":"jan","say":"Specifically, Michael."}
 {"who":"michael","say":"Specifically, Jan, I will make at least ten phone calls to clients."}
 {"scene":55,"deleted":1}
 {"who":"michael","say":"Yes, I have to begin every day by letting Jan know what I intend to accomplish, and then I have to call her at the end of the day to tell her what I did accomplish. But it's not mandatory. It's something that I... wanted to do... and so it's voluntary, really. Even though she... makes me. I think she just wants to hear my voice. Because we're no longer lovers, and she's just hurting. But things are going well with Carol. I've seen her seven times in the last few months, and I'm growing very fond of her kids. Tommy, who I call Tomas, and the little girl..."}
 {"scene":56,"deleted":1}
-{"who":"jan","say":[{"act":"on speakerphone"}," Are you on the toilet, Michael?"]}
-{"who":"michael","say":[{"act":"quietly"}," No."]}
+{"who":"jan","manner":"on speakerphone","say":"Are you on the toilet, Michael?"}
+{"who":"michael","manner":"quietly","say":"No."}
 {"who":"jan","say":"Well, I know sometimes you are and... that you wouldn't tell me, so I'm just going to assume that you are, and call me back when you're finished."}
 {"who":"michael","say":["Okay. ",{"act":"Jan hangs up. Toby opens the office door."}]}
 {"who":"toby","say":"Michael?"}

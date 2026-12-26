@@ -20,7 +20,7 @@
 {"who":"michael","say":"OK, everybody out. Out. Out. Out. OK."}
 {"scene":4}
 {"who":"michael","say":"To what do I owe this great honor, David Wallace?"}
-{"who":"david-wallace","say":[{"act":"on phone"}," Michael, I am calling--"]}
+{"who":"david-wallace","manner":"on phone","say":"Michael, I am calling--"}
 {"who":"michael","say":["And Gromit. ",{"act":"David sighs"}," Jan? Is Jan there?"]}
 {"who":"david-wallace","say":"Jan is out of town right now."}
 {"who":"michael","say":"Oh, you sigh like Jan. I broke Jan's heart, David, and it was awful. It was... It was never my intention to ruin a life. But you know what? Sometimes..."}
@@ -140,11 +140,11 @@
 {"scene":28}
 {"who":"andy","say":["I am okay if I lose every single contest today. Honestly. Because I see these contests as an opportunity for me to demonstrate what a good sport I am. Mallard! ",{"act":"throws a stone"}]}
 {"scene":29}
-{"who":"jim","say":[{"act":"to Karen"}," Woah, stop, stop, stop. There's a hole. Step over the hole."]}
+{"who":"jim","to":"karen","say":"Woah, stop, stop, stop. There's a hole. Step over the hole."}
 {"who":"karen","say":"Hole?"}
 {"who":"jim","say":["Yup. ",{"act":"Karen takes a big step"}," Perfect, oooh, just made it. OK, turn left."]}
 {"scene":30}
-{"who":"dwight","say":[{"act":"to Ryan"}," Come on!  Come on! Andale! Arriba! Arriba!"]}
+{"who":"dwight","to":"ryan","say":"Come on!  Come on! Andale! Arriba! Arriba!"}
 {"who":"ryan","say":"Can you just stop this right now, or I'm not gonna do this anymore."}
 {"who":"dwight","say":"What are you saying?"}
 {"who":"ryan","say":"You have to stop yelling at me or I'm not gonna do the egg race."}
@@ -152,11 +152,11 @@
 {"who":"ryan","say":"That's what being a good captain is about. It's about listening to the members of your team."}
 {"who":"dwight","say":"I am trying to bring team spirit."}
 {"scene":31}
-{"who":"jim","say":[{"act":"to Karen"}," Woah, stop, another hole. Take a big step. ",{"act":"Karen steps into lake"}," Yes!"]}
+{"who":"jim","to":"karen","say":["Woah, stop, another hole. Take a big step. ",{"act":"Karen steps into lake"}," Yes!"]}
 {"who":"karen","say":[{"act":"lifts up blindfold"}," Oh my God! You ass! ",{"act":"chases Jim and throws egg at him"}," ",{"act":"both laugh"}]}
 {"scene":32}
 {"who":"pam","say":["There's nothing better than a beautiful day at the beach, filled with sun, surf, and uh... diligent note-taking. ",{"act":"holds up notes"}]}
-{"who":"michael","say":[{"act":"off screen"}," Pam...you're missing things. ",{"act":"shakes off hand and starts writing in notebook"}]}
+{"who":"michael","manner":"off screen","say":["Pam...you're missing things. ",{"act":"shakes off hand and starts writing in notebook"}]}
 {"scene":33}
 {"who":"dwight","say":[{"act":"at Ryan holding egg in spoon"}," Let's go! Let's go! Come on! Mush! Mush! Come on you bastard! ",{"act":"Ryan takes off blindfold and throws it to ground along with egg and spoon"}," What the? Damn it temp!"]}
 {"who":"andy","say":[{"act":"begins to clap"}," Great job everyone, that was fantastic. ",{"act":"Michael sighs"}]}
@@ -217,7 +217,7 @@
 {"who":"stanley","say":[{"act":"growly noises, Jim looks terrified"}]}
 {"who":"jim","say":"What are you doing?"}
 {"who":"michael","say":"Nice, Stanley!"}
-{"who":"stanley","say":[{"act":"to Jim"}," Sorry about that. It's all about taking points away from Dwight."]}
+{"who":"stanley","to":"jim","say":"Sorry about that. It's all about taking points away from Dwight."}
 {"who":"jim","say":"Yeah. No. Good."}
 {"scene":42}
 {"who":"jim","say":"Oh, my God. I have never seen that look in a man's eyes... ever. I thought that I might die. On beach day."}
@@ -251,7 +251,7 @@
 {"who":"pam","say":"I really doubt it, Michael."}
 {"who":"michael","say":"Please just check."}
 {"scene":48}
-{"who":"jim","say":[{"act":"on cell phone"}," Great. Yeah, I'll see you next week. Thank you, and here is Karen Filipelli. Bye."]}
+{"who":"jim","manner":"on cell phone","say":"Great. Yeah, I'll see you next week. Thank you, and here is Karen Filipelli. Bye."}
 {"who":"karen","say":"Hello?  Yeah, hi David. Yes, I would like to be considered for the corporate position in well."}
 {"who":"jim","say":"In well?"}
 {"who":"karen","say":"As well."}
@@ -260,7 +260,7 @@
 {"who":"jim","say":"Wait a minute."}
 {"who":"karen","say":"That would be fine."}
 {"who":"jim","say":"If this job is in a well, I don't want it."}
-{"who":"karen","say":[{"act":"whispering"}," Cut it out!"]}
+{"who":"karen","manner":"whispering","say":"Cut it out!"}
 {"who":"jim","say":"I don't!"}
 {"scene":49}
 {"who":"michael","say":"What does a great manager need most of all? Courage."}

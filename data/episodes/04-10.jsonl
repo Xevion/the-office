@@ -11,7 +11,7 @@
 {"who":"kevin","say":[{"act":"sitting down, rubbing his feet"}," I will quit. As God as my witness, I will quit if this is not fixed."]}
 {"scene":4}
 {"who":"pam","say":"Some of us like the walk more than others."}
-{"who":"kevin","say":[{"act":"off screen"}," Hurts like hell."]}
+{"who":"kevin","manner":"off screen","say":"Hurts like hell."}
 {"scene":5}
 {"who":"pam","say":[{"act":"to Michael who is looking at a chair catalog"}," Did you pick a new chair? It's been awhile."]}
 {"who":"michael","say":"Pam, when I first opened this catalog, I thought I was just going to be picking out a chair."}
@@ -33,9 +33,9 @@
 {"who":"michael","say":"What is it like being single? I like it. I like starting each day with a sense of possibility. And I'm optimistic because every day I get a little more desperate and desperate situations yield the quickest results."}
 {"scene":9}
 {"who":"michael","say":["Ladies and gentleman, would you please open your supply catalogs and kindly turn to page 85. ",{"act":"phone rings"}]}
-{"who":"creed","say":[{"act":"on phone"}," Yo, is this his new chair?"]}
-{"who":"pam","say":[{"act":"on phone"}," No, he hasn't picked one yet."]}
-{"who":"creed","say":[{"act":"on phone"}," Daat!"]}
+{"who":"creed","manner":"on phone","say":"Yo, is this his new chair?"}
+{"who":"pam","manner":"on phone","say":"No, he hasn't picked one yet."}
+{"who":"creed","manner":"on phone","say":"Daat!"}
 {"scene":10}
 {"who":"creed","say":"When Pam gets Michael's old chair, I get Pam's old chair. Then I'll have two chairs. Only one to go."}
 {"scene":11}
@@ -44,7 +44,7 @@
 {"who":"andy","say":"I left my cell phone in my car."}
 {"who":"phyllis","say":["Call us when you get there so we know you're OK. ",{"act":"Andy gets up and leaves"}]}
 {"scene":13}
-{"who":"michael","say":[{"act":"to Kevin"}," Listen man, I am completely over Jan, so, would you set me up?"]}
+{"who":"michael","to":"kevin","say":"Listen man, I am completely over Jan, so, would you set me up?"}
 {"who":"kevin","say":"If I had someone to set you up with Michael, then I'd take her for myself."}
 {"who":"michael","say":"I thought that you were engaged?"}
 {"who":"kevin","say":"Nope. Stacy broke up with me."}
@@ -96,7 +96,7 @@
 {"scene":18}
 {"who":"stanley","say":"There's nobody I hate enough to write her name on this card."}
 {"who":"phyllis","say":"Well, I'm setting Michael up with my fat friend anyway, he can just deal with it."}
-{"who":"pam","say":[{"act":"to Jim"}," Who are you putting down?"]}
+{"who":"pam","to":"jim","say":"Who are you putting down?"}
 {"who":"jim","say":"Oh, you don't know her."}
 {"who":"pam","say":"Who is it?"}
 {"who":"jim","say":"Your mom."}
@@ -108,7 +108,7 @@
 {"who":"wendys-phone-operator","say":"This isn't Wendy."}
 {"who":"michael","say":"Oh, I'm sorry, could you put her on please?"}
 {"who":"wendys-phone-operator","say":"Dude, this is a Wendy's restaurant."}
-{"who":"michael","say":[{"act":"under breath"}," Damn it Kevin. OK, umm, could I just have a frosty and a baked potato please?"]}
+{"who":"michael","manner":"under breath","say":"Damn it Kevin. OK, umm, could I just have a frosty and a baked potato please?"}
 {"who":"wendys-phone-operator","say":"You have to come to the restaurant to order food."}
 {"who":"michael","say":"Well, I'll send somebody to come pick it up. Just have it ready."}
 {"who":"wendys-phone-operator","say":"It's ready now."}
@@ -118,7 +118,7 @@
 {"who":"dwight","say":"I wrote that. Michael, you shouldn't have to settle. This is my pledge to you. I will find her and I will bring her to you and as God as my witness, she shall bear your fruit."}
 {"who":"michael","say":["That sounds good. ",{"act":"both smile"}," Go get her. Wa-Wait, wait, wait, wait. First, go to Wendy's, get my food. Come back and then go."]}
 {"scene":20}
-{"who":"dwight","say":[{"act":"on phone"}," That is fantastic. Thank you, thank you very much. This is just what I needed."]}
+{"who":"dwight","manner":"on phone","say":"That is fantastic. Thank you, thank you very much. This is just what I needed."}
 {"scene":21}
 {"who":"dwight","say":["The furniture company gave me the name of the advertising agency. They gave me the name of the photographer. The photographer, a Spaniard, used a Wilkes-Barre modeling agency. The agency gave me the following information. ",{"act":"reads from notepad"}," Deborah Shoshlefski. 142 South Windsor Lane. Dead. Car accident. Case closed."]}
 {"scene":22}
@@ -146,7 +146,7 @@
 {"who":"kevin","say":"The five families are the five companies of Scranton Business Park. The bosses rarely meet. There's Michael Scott, Regional Manager, Dunder Mifflin. Bob Vance, Vance Refrigeration. Paul Faust of Disaster Kits Limited. They call him \"Cool Guy Paul.\" W.B. Jones of W.B. Jones Heating and Air. Grade A Bad Ass. And Bill Cress of Cress Tool and Dye. Bill Cress is super old and really mean."}
 {"scene":27}
 {"who":"michael","say":[{"act":"still brushing teeth"}," Sorry, I don't have time for this right now. I'm trying to get a date with Pam's hot friend. And she needs to meet me right now."]}
-{"who":"kevin","say":[{"act":"to Andy"}," I'm calling the meeting anyway."]}
+{"who":"kevin","to":"andy","say":"I'm calling the meeting anyway."}
 {"scene":28}
 {"who":"michael","say":[{"act":"to cashier at coffee shop"}," Thank you very much. Our suspect has straight brown hair. She is wearing blue jeans and a black top. So... behold our bachelorette ",{"act":"cut to a blonde woman in a skirt"},". Give her ten for looks and a three for her ability to describe herself. Hello, my lady. ",{"act":"woman walks right by and doesn't respond"}]}
 {"who":"margaret","say":"Michael?"}
@@ -166,7 +166,7 @@
 {"who":"michael","say":["You wanna see what I walked out on? This is gonna blow your mind. ",{"act":"holds up cell phone with a picture of Jan"}," Look at that."]}
 {"who":"margaret","say":"She's beautiful."}
 {"who":"michael","say":"Yeah. Yeah, and you can't see her whole body. Down here, she's got a boob job. Just... she was just crazy smart and really manipulative and I don't know."}
-{"who":"jan","say":[{"act":"on phone"}," Michael? Hello? Michael? ",{"act":"Michael hangs up phone"}]}
+{"who":"jan","manner":"on phone","say":["Michael? Hello? Michael? ",{"act":"Michael hangs up phone"}]}
 {"who":"margaret","say":"I'm gonna head out."}
 {"who":"michael","say":"Oh, OK. Well, umm... I enjoyed this conversation. It was very nice. It was like talking to the sweet old lady on the bus."}
 {"who":"margaret","say":"That's incredibly rude."}
@@ -253,9 +253,9 @@
 {"who":"jim","say":"No, no, no."}
 {"who":"pam","say":"How could I have thought that? How could I have thought that?"}
 {"scene":40}
-{"who":"michael","say":[{"act":"singing"}," Bye, bye, Ms. Chair Model lady. I dreamt that we were married and you treated me nice. We had lots of kids...drinking whiskey and rye, oh why'd you have to go off and die? Why'd you have to go off ",{"act":"with Dwight"}," and die?"]}
+{"who":"michael","manner":"singing","say":["Bye, bye, Ms. Chair Model lady. I dreamt that we were married and you treated me nice. We had lots of kids...drinking whiskey and rye, oh why'd you have to go off and die? Why'd you have to go off ",{"act":"with Dwight"}," and die?"]}
 {"scene":41}
-{"who":["michael","dwight"],"as":"{michael}/{dwight}","say":[{"act":"singing"}," OH! You believe in rock 'n roll. Can music save your mortal soul? And then ",{"act":"jumbling up the words"}," can you have to dance real slow. Well, I know that you're in love with him. 'Cause I saw you dancing in the gym. ",{"act":"more jumbled words"}," 'You both kicked off your shoes. Those rhythm and blues..."]}
+{"who":["michael","dwight"],"as":"{michael}/{dwight}","manner":"singing","say":["OH! You believe in rock 'n roll. Can music save your mortal soul? And then ",{"act":"jumbling up the words"}," can you have to dance real slow. Well, I know that you're in love with him. 'Cause I saw you dancing in the gym. ",{"act":"more jumbled words"}," 'You both kicked off your shoes. Those rhythm and blues..."]}
 {"who":"michael","say":"Return."}
 {"who":"dwight","say":"Rhythm and blues..."}
 {"who":"michael","say":["This'll be ",{"act":"with Dwight"}," the day that I died."]}

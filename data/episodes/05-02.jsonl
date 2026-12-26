@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"pam","say":[{"act":"on the phone"}," Well, I should go."]}
+{"who":"pam","manner":"on the phone","say":"Well, I should go."}
 {"who":"jim","say":"Alright.  I'll tell everybody here that you say hi."}
 {"who":"pam","say":"No, don't.  I'm mad at them."}
 {"who":"jim","say":"Why, what happened?"}
@@ -23,7 +23,7 @@
 {"who":"michael","say":[{"act":"walking in"}," What's going on?"]}
 {"who":"pam","say":["No, nothing.  Nothing Michael!  Just saying hi. ",{"act":"Michael waves \"hi\" at the phone"}]}
 {"who":"creed","say":"The tall guy got engaged."}
-{"who":"michael","say":[{"act":"to Jim"}," To be married?"]}
+{"who":"michael","to":"jim","say":"To be married?"}
 {"who":"jim","say":["Yep. ",{"act":"Michael hugs/tackles Jim"}]}
 {"who":"pam","say":"Sorry."}
 {"scene":2}
@@ -53,7 +53,7 @@
 {"who":"stanley","say":"This meeting."}
 {"who":"andy","say":"Hey-oh!"}
 {"who":"dwight","say":"Yes."}
-{"who":"michael","say":[{"act":"to Holly"}," Can't set 'em up like that."]}
+{"who":"michael","to":"holly","say":"Can't set 'em up like that."}
 {"who":"kelly","say":"Why is ok for smokers to take breaks all the time?  If I want to go outside and hang out once an hour, then I'll just take up smoking.  I'll do it.  I don't care."}
 {"who":"meredith","say":"I'll smoke with you.  I got a bag of cigars in my purse."}
 {"who":"holly","say":"Stealing office supplies is another big ethical area that there seems to be some confusion about."}
@@ -203,7 +203,7 @@
 {"who":"michael","say":"You get me."}
 {"who":"holly","say":"Can I sit?"}
 {"who":"michael","say":"I don't know.  Can you?  Kendall, my main man."}
-{"who":"kendall","say":[{"act":"on speakerphone"}," Listen, Holly, Michael, I just got the report that your branch submitted and there's a lot of stuff about a relationship Meredith is having with.."]}
+{"who":"kendall","manner":"on speakerphone","say":"Listen, Holly, Michael, I just got the report that your branch submitted and there's a lot of stuff about a relationship Meredith is having with.."}
 {"who":"holly","say":"Yes, that came out during the ethics seminar."}
 {"who":"michael","say":"Let the record show that it was during the immunity part of the seminar."}
 {"who":"kendall","say":"Well, I'm not sure these circumstances warrant any action."}

@@ -100,7 +100,7 @@
 {"who":"michael","say":"That... exists?"}
 {"who":"pam","say":"Yes."}
 {"who":"michael","say":"Okay, well, I'll have to take a rain check, but thanks for the offer."}
-{"who":"pam","say":[{"act":"shouts"}," Michael Scott, are you still seeing Donna?"]}
+{"who":"pam","manner":"shouts","say":"Michael Scott, are you still seeing Donna?"}
 {"who":"michael","say":"Okay, Pam... she's not invisible so stop asking silly questions."}
 {"who":"phyllis","say":"Oh Michael."}
 {"who":"michael","say":"Since when is this an office where we delve into each other's personal lives?"}
@@ -229,7 +229,7 @@
 {"who":"andy","say":"You guys are awesome! Best game I've ever seen in my life."}
 {"who":"shane","say":"Yeah, right. You must be rootin' for the other guys."}
 {"who":"andy","say":"Ha. The other guys can go die."}
-{"who":"michael","say":[{"act":"whispers"}," Okay."]}
+{"who":"michael","manner":"whispers","say":"Okay."}
 {"who":"andy","say":"Baseball! Go talk to him."}
 {"who":"michael","say":"No. God. You go talk to him."}
 {"scene":28}
@@ -303,7 +303,7 @@
 {"who":"ryan","say":"You know what? I think you're attractive, and I wanna sleep with you."}
 {"who":"erin","say":"What about Kelly?"}
 {"who":"ryan","say":"You read my mind."}
-{"who":"erin","say":[{"act":"quietly"}," Is this a joke?"]}
+{"who":"erin","manner":"quietly","say":"Is this a joke?"}
 {"who":"ryan","say":"Yep."}
 {"scene":33}
 {"who":"ryan","say":"It's hard to live that way man. You gotta really not care what people think about you. I-I don't know how you do it, Michael, I-I-I can't be that cold."}

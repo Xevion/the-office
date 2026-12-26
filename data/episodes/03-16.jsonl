@@ -262,7 +262,7 @@
 {"who":"oscar","say":"Well, I'm not going to get over myself... it's wrong."}
 {"who":"meredith","say":["Because Roy use to... ",{"act":"long censor beep"},"... with the rice... ",{"act":"long censor beep"},"... ",{"act":"laughs"}]}
 {"who":"oscar","say":[{"act":"laughs"}," That's disgusting."]}
-{"who":"meredith","say":[{"act":"still laughing"}," I know."]}
+{"who":"meredith","manner":"still laughing","say":"I know."}
 {"scene":47}
 {"who":"michael","say":["Everybody please stand, and get up on your desks. ",{"act":"goes to stand on desk"}," Just stand right up."]}
 {"who":"ryan","say":"Michael it's not... It's not..."}

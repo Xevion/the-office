@@ -25,10 +25,10 @@
 {"scene":7}
 {"who":"phyllis","say":"I mean, normally the rain would make me want to stay home, curled up with a good book. But everybody's being so nice to me today.  I'm really happy being here."}
 {"scene":8}
-{"who":"andy","say":[{"act":"singing"}," My girlfriend's back and there's gonna be trouble-"]}
+{"who":"andy","manner":"singing","say":"My girlfriend's back and there's gonna be trouble-"}
 {"who":["andy","erin"],"as":"{andy} & {erin}","say":"Hey la, hey la..."}
 {"who":"andy","say":"...my girlfriend's back!"}
-{"who":"erin","say":[{"act":"simultaneously"}," ...his girlfriend's back! ",{"act":"others cheer and applaud"}]}
+{"who":"erin","manner":"simultaneously","say":["...his girlfriend's back! ",{"act":"others cheer and applaud"}]}
 {"who":"andy","say":"Anyway, I know it's the end of the day. We just wanted to stop by and say hi."}
 {"who":"kevin","say":"Welcome home."}
 {"who":"erin","say":"Thank you."}
@@ -96,7 +96,7 @@
 {"who":"robert","say":"I never allow sexual desire to influence a business decision. So I find it best to excuse myself temporarily until I've had a chance to make love and then go back and analyze the situation rationally. Buffett operates the same way."}
 {"scene":19}
 {"who":"nellie","say":"I'm gonna count down from five and if you are not out of my office, I'm going to dock your pay one hundred dollars."}
-{"who":"andy","say":[{"act":"chuckling"}," Okay."]}
+{"who":"andy","manner":"chuckling","say":"Okay."}
 {"who":"nellie","say":"Five... four..."}
 {"who":"andy","say":"You can't dock my pay-"}
 {"who":"nellie","say":"Angela! Dock Andy's pay one hundred dollars."}
@@ -184,7 +184,7 @@
 {"who":"dwight","say":"It's not just a human problem. Flounders frequently experience impotence, especially when converting from male to female and then back again to male."}
 {"who":"oscar","say":"Nellie, does the person affected by this want us to help her in any way in particular?"}
 {"who":"nellie","say":"Oh, oh, it's not me. No, no. I've never had any problem in that arena. And I have been with several older men."}
-{"who":["robert","creed"],"as":"{robert} & {creed}","say":[{"act":"in unison"}," How old?"]}
+{"who":["robert","creed"],"as":"{robert} & {creed}","manner":"in unison","say":"How old?"}
 {"who":"creed","say":"Jinx. Buy me some Coke."}
 {"who":"nellie","say":"Dwight told me about it earlier."}
 {"who":"erin","say":"Dwight!"}
@@ -241,7 +241,7 @@
 {"scene":40}
 {"who":"robert","say":["I almost didn't come in today. ",{"act":"laughs"}]}
 {"scene":41}
-{"who":"andy","say":[{"act":"on the phone"}," Dad, don't think of it as a demotion. Just think of it as a promotion to a lower level. I don't think you have to tell your friends anything. It hasn't been decided yet."]}
+{"who":"andy","manner":"on the phone","say":"Dad, don't think of it as a demotion. Just think of it as a promotion to a lower level. I don't think you have to tell your friends anything. It hasn't been decided yet."}
 {"who":"nellie","say":"Erin, on phone memos you're writing the date American style. Month, day, year. I prefer it day, month, year. Small, bigger, biggest. Oh, sexual innuendo. Not intentional."}
 {"who":"erin","say":["Shut up. Shut up! I am sick of your dumb opinions. And if you don't like the way that I take phone messages, here! ",{"act":"throws phone"}," Take 'em yourself!"]}
 {"who":"andy","say":"Oh, and another thing! Our sex life is none of your businesses!"}
@@ -317,7 +317,7 @@
 {"who":"robert","say":"Look, Andrew, we can discuss the specifics of the job."}
 {"who":"andy","say":"No."}
 {"who":"nellie","say":"It's the apology. I really have to insist."}
-{"who":"andy","say":[{"act":"British accent"}," No."]}
+{"who":"andy","manner":"British accent","say":"No."}
 {"who":"nellie","say":"Stop saying no."}
 {"who":"andy","say":"No."}
 {"who":"robert","say":"Andrew, if you say no one more time, you're fired. So... is there anything else you wanna say?"}

@@ -11,7 +11,7 @@
 {"who":"michael","say":"My boss is sending me abroad to do a presentation to an international client and I have always been intrigued by all things international.  The women, the pancakes, the man of mystery..."}
 {"scene":3}
 {"who":"michael","say":"Meredith, I would like you to pretend that you are from Abu Dhabi."}
-{"who":"meredith","say":[{"act":"British accent"}," Hello."]}
+{"who":"meredith","manner":"British accent","say":"Hello."}
 {"who":"michael","say":["I am ashamed at your naked face. I must cover it with my jacket. ",{"act":"covers Meredith's face with his jacket"}," You are now sexy in your culture."]}
 {"scene":4}
 {"who":"kevin","say":"T minus..."}
@@ -23,7 +23,7 @@
 {"who":"phyllis","say":["On more week. ",{"act":"chuckles"}]}
 {"who":"stanley","say":["Heh heh. ",{"act":"Jim gives camera an odd look"}]}
 {"scene":7}
-{"who":"david-wallace","say":[{"act":"on speakerphone"}," Do you have your passport?"]}
+{"who":"david-wallace","manner":"on speakerphone","say":"Do you have your passport?"}
 {"who":"michael","say":["I have my passport. ",{"act":"pats jacket pocket"}]}
 {"who":"david-wallace","say":"Got your per diem?"}
 {"who":"michael","say":["I have my per diem. ",{"act":"holds up money"}," I already know what I am going to spend this on.  I am going to buy a sweater."]}
@@ -38,7 +38,7 @@
 {"who":"david-wallace","say":"And in terms of nightlife, when you get there just ask the concierge."}
 {"who":"michael","say":"They have one of those?"}
 {"scene":10}
-{"who":"michael","say":[{"act":"in a singsong voice"}," Lets do this!"]}
+{"who":"michael","manner":"in a singsong voice","say":"Lets do this!"}
 {"who":"dwight","say":"Wait, why do you need three suitcases?"}
 {"who":"michael","say":"Two are for souvenirs."}
 {"who":"dwight","say":"Do you have your money belt?"}
@@ -73,12 +73,12 @@
 {"who":"michael","say":"Get back, get back.  Come on, get back to the slums."}
 {"who":"andy","say":["Oh boy. ",{"act":"follows Oscar back to coach"}]}
 {"who":"michael","say":[{"act":"whisper"}," Hey... guys, check it out.  My own personal DVD player and 20 movies."]}
-{"who":"oscar","say":[{"act":"whispers"}," Andy brought one too."]}
-{"who":"andy","say":[{"act":"loudly"}," Harry and the Henderson's"]}
+{"who":"oscar","manner":"whispers","say":"Andy brought one too."}
+{"who":"andy","manner":"loudly","say":"Harry and the Henderson's"}
 {"who":"michael","say":"Shhhh! Keep it down."}
 {"who":"oscar","say":["I made egg salad sandwiches. Do you want one? ",{"act":"holds up sandwich"}]}
 {"who":"michael","say":["Could you have picked something stinkier to bring on a plane? ",{"act":"Andy laughs"}," My God, Oscar. Really? Do you have a bag of baby poop in there too, to share with everybody? No, I will be ordering my own food, thank you very much."]}
-{"who":"michael","say":[{"act":"to stewardess"}," Hi."]}
+{"who":"michael","to":"stewardess","say":"Hi."}
 {"who":"beth","say":"Hi."}
 {"who":"michael","say":"Um. I'd like to see a menu please."}
 {"who":"beth","say":"Oh, I'm sorry. There are no meals on flights less than two hours."}
@@ -118,7 +118,7 @@
 {"scene":17}
 {"who":"pam","say":[{"act":"at school in NYC"}," Can't believe this. ",{"act":"pulls out cell phone... sighs"}]}
 {"who":"jim","say":[{"act":"in office"}," Are you sure?"]}
-{"who":"pam","say":[{"act":"over the phone"}," I just talked to my advisor. Failing."]}
+{"who":"pam","manner":"over the phone","say":"I just talked to my advisor. Failing."}
 {"who":"jim","say":"Wow. I thought you were good at Flash."}
 {"who":"pam","say":"I was, and then they switched to Acrobat just as I was learning Quark.  I hate computers."}
 {"who":"jim","say":"Okay, okay, it's no big deal.  So you're not a computer geek."}
@@ -126,15 +126,15 @@
 {"who":"jim","say":[{"act":"looks shocked"}," W--Wow. Um. Well... okay."]}
 {"who":"pam","say":["That means another twelve weeks.  ",{"act":"pause"}," Can you do this for another three months?"]}
 {"who":"jim","say":"It's not-- It's not about me.  I mean, this your dream."}
-{"who":"pam","say":[{"act":"over phone"}," I know."]}
+{"who":"pam","manner":"over phone","say":"I know."}
 {"who":"jim","say":"And you went to New York to do this.  So when you come back you come back the right way. Right?"}
 {"who":"pam","say":[{"act":"starting to cry"}," Right."]}
 {"who":"jim","say":[{"act":"concerned look on face"}," You okay?"]}
-{"who":"pam","say":[{"act":"over phone"}," Yeah I'm fine.  Um... my cell phone battery's low, so I have to let you go."]}
+{"who":"pam","manner":"over phone","say":"Yeah I'm fine.  Um... my cell phone battery's low, so I have to let you go."}
 {"who":"jim","say":"Okay."}
 {"who":"pam","say":"Alright."}
 {"who":"jim","say":"Alright."}
-{"who":"pam","say":[{"act":"over phone"}," Love you. Bye."]}
+{"who":"pam","manner":"over phone","say":"Love you. Bye."}
 {"who":"jim","say":["Love you too. ",{"act":"hangs up phone, Pam sits on a bench crying"}]}
 {"scene":18}
 {"who":"michael","say":"Guys, she's in there."}
@@ -211,7 +211,7 @@
 {"who":"andy","say":"I should call her and ask her. What is wrong with her?"}
 {"who":"oscar","say":["Do it! It's a-- Call her! ",{"act":"Andy holds up phone"},"  Oh my God, don't call her! Don't call her, Andy. ",{"act":"giggling"}," Andy, don't call her!"]}
 {"who":"andy","say":["Too late, too late. It's dialing... now it's ringing. ",{"act":"Oscar laughs"}," Shh..."]}
-{"who":"angela","say":[{"act":"on phone"}," Hello? Hello?"]}
+{"who":"angela","manner":"on phone","say":"Hello? Hello?"}
 {"who":"andy","say":"What is wrong with you?"}
 {"who":"oscar","say":"Why won't you do Andy?"}
 {"who":"angela","say":"What?"}
@@ -221,7 +221,7 @@
 {"who":"angela","say":"I know who this is!"}
 {"who":"andy","say":"I wanna take you to sex school."}
 {"who":"angela","say":"What?"}
-{"who":"dwight","say":[{"act":"over phone"}," Who is that monkey?"]}
+{"who":"dwight","manner":"over phone","say":"Who is that monkey?"}
 {"who":"andy","say":"Is somebody there?"}
 {"who":"angela","say":"Are you drunk?"}
 {"who":"andy","say":"I have needs."}
@@ -304,7 +304,7 @@
 {"scene":31}
 {"who":"andy","say":["I had to go all the way to Canada to get to know a guy who sits 20 feet away from me.  And he's delightful! ",{"act":"laughs"}]}
 {"scene":32}
-{"who":"david-wallace","say":[{"act":"on phone"}," Hey! I just heard you guys made the sale."]}
+{"who":"david-wallace","manner":"on phone","say":"Hey! I just heard you guys made the sale."}
 {"who":"michael","say":"Yeah, we locked him up for two years."}
 {"who":"david-wallace","say":"Good, very good.  See, told you.  Sounds like somebody had a good trip."}
 {"who":"michael","say":"No. Actually the trip sucked."}
@@ -346,4 +346,4 @@
 {"who":"kelly","say":"They tried to keep us apart, but they couldnt. It was like destiny."}
 {"who":"ryan","say":"I-- I realized that for whatever reason I... just couldn't do better than kelly."}
 {"who":"kelly","say":"Oh!"}
-{"who":"ryan","say":[{"act":"whispers"}," Yeah."]}
+{"who":"ryan","manner":"whispers","say":"Yeah."}

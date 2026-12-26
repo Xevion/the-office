@@ -95,7 +95,7 @@
 {"who":"andy","say":"No!"}
 {"who":"casey","say":"America wants it!"}
 {"who":"andy","say":"No, this is my time! You don't belt on my time! I belt on my time."}
-{"who":"casey","say":[{"act":"singing"}," Casey Dean!"]}
+{"who":"casey","manner":"singing","say":"Casey Dean!"}
 {"who":"andy","say":[{"act":"vocalizing over her"}," Casey Dean!"]}
 {"who":"casey","say":"Man, those are some nice pipes."}
 {"who":"andy","say":"Yeah."}
@@ -417,7 +417,7 @@
 {"who":"aaron-rodgers","say":"Look, man, you're not terrible. We've heard a lot of really good singers today and you're just not good enough."}
 {"who":"andy","say":"Wow, you guys are really mean. I guess that's the show. Let me try a different song, okay?"}
 {"who":"aaron-rodgers","say":"Can he do this?"}
-{"who":"andy","say":[{"act":"singing"}," Hey, hobo man, hey, dapper Dan, you both got your style, but, brother, you're never fully dressed without a smile. ",{"act":"falters at the judges' reactions"}," Yeah. Your clothes may be beau brummelly--"]}
+{"who":"andy","manner":"singing","say":["Hey, hobo man, hey, dapper Dan, you both got your style, but, brother, you're never fully dressed without a smile. ",{"act":"falters at the judges' reactions"}," Yeah. Your clothes may be beau brummelly--"]}
 {"who":"santigold","say":["Look, you gotta go. ",{"act":"Andy falls to his knees, sobbing"}," You can't just sit here and cry."]}
 {"who":"andy","say":"Oh I can so just sit here and cry!"}
 {"scene":55}

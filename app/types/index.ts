@@ -31,7 +31,14 @@ export interface SeasonDetail {
   episodes: SeasonEpisode[];
 }
 
-export interface SpokenQuote {
+interface QuoteDetails {
+  /** How the whole line is delivered, e.g. "whispering" or "on the phone". */
+  manner?: string;
+  /** Addressee names, present only when the scene leaves them unclear. */
+  to?: string[];
+}
+
+export interface SpokenQuote extends QuoteDetails {
   isAnnotated: false;
   speaker: string;
   text: string;
@@ -39,7 +46,7 @@ export interface SpokenQuote {
 }
 
 /** Several speakers or a custom label; `{slug}` in `speaker` resolves through `characters`. */
-export interface AnnotatedQuote {
+export interface AnnotatedQuote extends QuoteDetails {
   isAnnotated: true;
   speaker: string;
   text: string;

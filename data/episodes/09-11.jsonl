@@ -66,7 +66,7 @@
 {"who":"darryl","say":"Yeah, I guess..."}
 {"who":"pam","say":["Really, you can't be scared of a room full of Jims. I love the guy, but he's basically Gumby with hair. ",{"act":"Darryl laughs"}]}
 {"scene":12}
-{"who":"suit-store-father","say":[{"act":"chuckling"}," It's kind of funny, a father and son sales team meeting with a father and son suit store."]}
+{"who":"suit-store-father","manner":"chuckling","say":"It's kind of funny, a father and son sales team meeting with a father and son suit store."}
 {"who":"dwight","say":["You know, you're right! We hadn't even thought of that, had we boy? ",{"act":"to Clark"}]}
 {"who":"clark","say":["No, we sure hadn't Pop. ",{"act":"both chuckling"}]}
 {"who":"dwight","say":[{"act":"Takes picture from desk"}," Oh! You're a hunter I see. Spend your early mornings out in the blinds, like Clarky and me. Huh? ",{"act":"grabs Clark's shoulder"}]}
@@ -100,7 +100,7 @@
 {"who":"phyllis","say":"Hey, where's my ring?"}
 {"who":"creed","say":"I'm sure it'll turn up."}
 {"scene":14}
-{"who":"athlead-employee","say":[{"act":"in the background"}," Yes ma'am, you want to go east on Franklin, take that all the way to Commonweath. You'll see us on the right side, you can't miss us."]}
+{"who":"athlead-employee","manner":"in the background","say":"Yes ma'am, you want to go east on Franklin, take that all the way to Commonweath. You'll see us on the right side, you can't miss us."}
 {"who":"dennis","say":"...And I want to reach every demographic possible."}
 {"who":"jim","say":"No, I hear what you're saying, and we will. The thing is, we gotta lock down this key demographic first. The rest will come, I promise. Just give me a couple weeks, alright?"}
 {"who":"dennis","say":"We're talking weeks here, not months, right?"}
@@ -135,7 +135,7 @@
 {"who":"pam","say":"Wow, this place is... so great. I had no idea - on the phone, you made it sound kind of dinky."}
 {"who":"jim","say":"Well, I mean, I don't even have the paycheck yet. It is a startup, so... These things go down all the time."}
 {"who":"darryl","say":"If this company's going down, I wanna go down on it. With it. I wanna go down with it."}
-{"who":"jim","say":[{"act":"to Pam"}," Are you cool to just hang out?"]}
+{"who":"jim","to":"pam","say":"Are you cool to just hang out?"}
 {"who":"pam","say":"Sure, no problem."}
 {"who":"jim","say":["Yeah? ",{"act":"to Darryl"}," You ready?"]}
 {"who":"darryl","say":"Yeah."}
@@ -199,7 +199,7 @@
 {"scene":22}
 {"who":"stanley","say":"I usually take a siesta about now."}
 {"scene":23}
-{"who":"pete","say":[{"act":"to Erin"}," Stocking pens, huh? You're like the new office administrator."]}
+{"who":"pete","to":"erin","say":"Stocking pens, huh? You're like the new office administrator."}
 {"who":"erin","say":"No, I just took over the pen shipment because Pam had to leave. When I say it out loud, I know that sounds insane, but it's the truth, I swear."}
 {"who":"kevin","say":"Pam! Pam, look out! Erin's gunning for your job!"}
 {"who":"erin","say":["No, I'm not! ",{"act":"Kevin imitates gunfire"}," It's not like that at all! Forget it, I'm so sorry."]}
@@ -274,7 +274,7 @@
 {"who":"nellie","say":"Whoo!"}
 {"scene":33}
 {"who":"darryl","say":["Kill their fish, and they still hire me. That's how you do that, baby. It's all good, I'm ready. Y'all ready for this? ",{"act":"sings intro to \"Everybody dance now\", points to Pam to sing first line"}]}
-{"who":"pam","say":[{"act":"reluctantly"}," Everybody dance now... ",{"act":"Darryl continues singing"}]}
+{"who":"pam","manner":"reluctantly","say":["Everybody dance now... ",{"act":"Darryl continues singing"}]}
 {"scene":34}
 {"who":"oscar","say":"Kevin, move. I can't pull up the rug if you're standing on it with your rhinoceros feet."}
 {"who":"kevin","say":"Well I can't stand here if you pull the carpet out from under me."}

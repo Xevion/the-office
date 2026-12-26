@@ -32,7 +32,7 @@
 {"who":"andy","say":"Yeah. Um line 1?"}
 {"who":"erin","say":"Line 2."}
 {"who":"andy","say":"Hi."}
-{"who":"darryl","say":[{"act":"on phone"},"It's Darryl. Erin told me to pretend to be a cop and say your mom died."]}
+{"who":"darryl","manner":"on phone","say":"It's Darryl. Erin told me to pretend to be a cop and say your mom died."}
 {"who":"andy","say":"Ooh, gosh!"}
 {"who":"darryl","say":"Dude."}
 {"who":"andy","say":"Officer."}
@@ -97,7 +97,7 @@
 {"who":"phyllis","say":"No we're not."}
 {"who":"dwight","say":"Yes you are. And another thing. Helen Mirren was born Helen Mironov. That's right. You're fake salivating over a Soviet era Russian."}
 {"scene":8}
-{"who":"andy","say":[{"act":"scatting"}," Ske-be-do-bah-bap-bah-de, ske-be-de-bapa-de-bapa-boopa-dooten-bebe-daten-booray."]}
+{"who":"andy","manner":"scatting","say":"Ske-be-do-bah-bap-bah-de, ske-be-de-bapa-de-bapa-boopa-dooten-bebe-daten-booray."}
 {"who":"darryl","say":"Nice scatting, man."}
 {"who":"andy","say":"Thank you. I think I said doop instead of boop at one point."}
 {"who":"val","say":"Not bad fellas, you're better than you look."}
@@ -113,7 +113,7 @@
 {"who":"andy","say":"Miss no more! What do you play? Join us!"}
 {"who":"kevin","say":"I have a tambourine."}
 {"who":"robert","say":"Tambourine? You know I'm the CEO, right?"}
-{"who":"andy","say":[{"act":"to Kevin"}," CEOs don't play tambourines. Tambourines are for girlfriends."]}
+{"who":"andy","to":"kevin","say":"CEOs don't play tambourines. Tambourines are for girlfriends."}
 {"who":"robert","say":"I play harmonica. I think I have one in the car."}
 {"who":"andy","say":"Great!"}
 {"who":"kevin","say":"Nice guys, Robert is going to be a Zit!"}
@@ -179,7 +179,7 @@
 {"who":"curtis","say":"You guys sound great, man."}
 {"who":"robert","say":"Darryl, Andy, Kevin, this is Curtis Dorough, local musician and the officiate at my wedding."}
 {"who":"darryl","say":"Local musician? Local legend! I used to come hear you play every week at the Deerhead."}
-{"who":"kevin","say":[{"act":"to drummer"}," Dude, you're on TV! You're the sportscaster on channel seven."]}
+{"who":"kevin","to":"drummer","say":"Dude, you're on TV! You're the sportscaster on channel seven."}
 {"who":"drummer","say":["Go Eagles! ",{"act":"laughs"}]}
 {"who":"kevin","say":"You do that on TV!"}
 {"who":"robert","say":"You guys mind if they join us?"}
@@ -192,7 +192,7 @@
 {"who":"robert","say":"Midnight Rambler?"}
 {"who":"curtis","say":"Yeah."}
 {"who":"andy","say":"Midnight what?"}
-{"who":"curtis","say":[{"act":"singing"}," Have you heard about the midnight rambler? ",{"act":"Lisa, the guitarist, enters"}," Hey, come on in, baby. Yeah!"]}
+{"who":"curtis","manner":"singing","say":["Have you heard about the midnight rambler? ",{"act":"Lisa, the guitarist, enters"}," Hey, come on in, baby. Yeah!"]}
 {"scene":18}
 {"who":"pam","say":"Hey, I was talking to Cathy. Turns out she is single."}
 {"who":"jim","say":"Oh, I stand corrected."}
@@ -246,26 +246,26 @@
 {"who":"dwight","say":"I'm fine, I'm totally fine."}
 {"who":"jim","say":"Dwight! Dwight!"}
 {"who":"dwight","say":["Yes? ",{"act":"Jim pushes Dwight's hands away"}," Wha- Jim."]}
-{"who":"jim","say":[{"act":"to Cathy"}," Sorry about that."]}
+{"who":"jim","to":"cathy","say":"Sorry about that."}
 {"who":"dwight","say":["Aw, cramp, I'm just- ",{"act":"grabs Jim's crotch again"}]}
 {"who":"jim","say":["Dwight! ",{"act":"pushes Dwight's hands away"}," Why?"]}
 {"who":"dwight","say":"I'm sorry, I fell down, Mr. Balance."}
 {"who":"jim","say":"Leave."}
-{"who":"dwight","say":[{"act":"to Pam"}," Does your husband have very soft erections? Because if not, I just grabbed a very soft penis for nothing."]}
+{"who":"dwight","to":"pam","say":"Does your husband have very soft erections? Because if not, I just grabbed a very soft penis for nothing."}
 {"scene":24}
 {"who":"pam","say":"Why was he making her laugh so much?"}
 {"scene":25}
 {"who":"pam","say":"Oh, hey, I'll just be a second."}
 {"who":"cathy","say":"Yeah, take your time."}
 {"who":"pam","say":"Okay."}
-{"who":"cathy","say":[{"act":"to Jim"}," Oh, that line from Zoolander?"]}
+{"who":"cathy","to":"jim","say":"Oh, that line from Zoolander?"}
 {"who":"jim","say":"Mm-hmm?"}
 {"who":"cathy","say":"It was from a deleted scene so we were both right."}
 {"who":"jim","say":[{"act":"laughs"}," Told you."]}
 {"who":"cathy","say":"Um, do I hand in my expense reports to a particular accountant or-"}
 {"who":"pam","say":"Oscar, Cathy has a question!"}
 {"who":"cathy","say":"Sorry, um, I'll just go ask Oscar."}
-{"who":"pam","say":[{"act":"to Jim"}," Yeah?"]}
+{"who":"pam","to":"jim","say":"Yeah?"}
 {"who":"jim","say":"You okay?"}
 {"who":"pam","say":"Why won't you just admit that she's attractive? It's kind of annoying that you won't say it."}
 {"who":"jim","say":"Okay, what can I do to make you believe me?"}
@@ -281,7 +281,7 @@
 {"who":"kevin","say":"Mm-hmm."}
 {"who":"andy","say":"Did you know that Lisa toured with Chaka Khan?"}
 {"who":"kevin","say":"Are you serious? From Star Trek?"}
-{"who":"darryl","say":[{"act":"to Val"}," Hey, you caught some of that?"]}
+{"who":"darryl","to":"val","say":"Hey, you caught some of that?"}
 {"who":"val","say":"I caught it."}
 {"who":"darryl","say":"What, you don't like the blues?"}
 {"who":"val","say":"I might enjoy seeing you guys play the blues."}
@@ -290,8 +290,8 @@
 {"scene":30}
 {"who":"dwight","say":"Come on."}
 {"who":"jim","say":"Stop shoving me."}
-{"who":"dwight","say":[{"act":"mocking"}," Stop shoving me. Stop grabbing my penis. Grow up. Take off your jacket and take a seat. When it lies, the human body exhibits many telltale signs."]}
-{"who":"jim","say":[{"act":"to Pam"}," Really?"]}
+{"who":"dwight","manner":"mocking","say":"Stop shoving me. Stop grabbing my penis. Grow up. Take off your jacket and take a seat. When it lies, the human body exhibits many telltale signs."}
+{"who":"jim","to":"pam","say":"Really?"}
 {"who":"pam","say":"This could all go away if you just tell me the truth."}
 {"who":"old-man","say":"Uh, are you all in line?"}
 {"who":"dwight","say":["Why don't you go check out the sympathy cards, old man? ",{"act":"to Jim"}," Now I'm going to ask you just a few simple questions. Wait for this to constrict. Here we go. Is your name Jim Halpert?"]}
@@ -299,7 +299,7 @@
 {"who":"pam","say":"Wait, that's it? That's the question you're going to ask him?"}
 {"who":"dwight","say":"We have to start with a baseline question to establish what the truth is."}
 {"who":"old-man","say":"You have to share the machine with others."}
-{"who":"dwight","say":[{"act":"mimicking"}," Well, that's what they taught me in my 19th century kindergarten."]}
+{"who":"dwight","manner":"mimicking","say":"Well, that's what they taught me in my 19th century kindergarten."}
 {"who":"jim","say":["Okay, Dwight, come on. ",{"act":"to old man"}," You can go first."]}
 {"who":"old-man","say":"Thank you."}
 {"who":"dwight","say":"Jim, are you serious?"}
@@ -317,7 +317,7 @@
 {"who":"andy","say":"Well-"}
 {"who":"darryl","say":"No, no, no."}
 {"scene":33}
-{"who":"dwight","say":[{"act":"to old man"}," Okay, you're done."]}
+{"who":"dwight","to":"old-man","say":"Okay, you're done."}
 {"who":"old-man","say":"I have a new heart, you know."}
 {"who":"dwight","say":"Do you really, Tin Man? Okay, where were we?"}
 {"scene":34}
@@ -355,4 +355,4 @@
 {"who":["andy","darryl"],"as":"{andy} and {darryl}","say":"Wanna be with you night and day."}
 {"who":["darryl","kevin"],"as":"{darryl} and {kevin}","say":"And day."}
 {"who":["andy","darryl"],"as":"{andy} and {darryl}","say":"Oh baby I love your way."}
-{"who":"andy","say":[{"act":"scatting"}," Rudit-do-do-do-di-do."]}
+{"who":"andy","manner":"scatting","say":"Rudit-do-do-do-di-do."}

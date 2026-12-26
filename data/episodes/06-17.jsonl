@@ -127,7 +127,7 @@
 {"scene":18}
 {"who":"michael","say":"Let's follow the chain of events. Jo likes Michael. Jo invites Michael to house. Jo doesn't like Michael anymore. Hmmm."}
 {"scene":19}
-{"who":"darryl","say":[{"act":"singing"}," Moving on up, to the East Side, to the deluxe apartment in the sky..."]}
+{"who":"darryl","manner":"singing","say":"Moving on up, to the East Side, to the deluxe apartment in the sky..."}
 {"scene":20}
 {"who":"michael","say":"Hello. I want you to stop what you're doing right now. You are stressed, and I'm taking you to lunch."}
 {"who":"jo","say":"No, that's very generous of you, but I'm all set."}
@@ -138,7 +138,7 @@
 {"who":"michael","say":[{"act":"laughs"}," I'll be over there."]}
 {"scene":21}
 {"who":"jim","say":"And I'm actually pleased to be able to offer you printer cartridges and toner now."}
-{"who":"dwight","say":[{"act":"Whispers"}," Oh Jim, Jim! Sorry to bother you."]}
+{"who":"dwight","manner":"Whispers","say":"Oh Jim, Jim! Sorry to bother you."}
 {"who":"jim","say":"What?"}
 {"who":"dwight","say":"My headphones are broken."}
 {"who":"jim","say":"Right."}
@@ -147,7 +147,7 @@
 {"who":"dwight","say":["Okay? ",{"act":"Unplugs cord, sings"}," \"The cat's in the cradle and the silver spoon, little boy blue-\""]}
 {"who":"jim","say":[{"act":"Overlapping"}," When's the last time you upgraded your printer?"]}
 {"who":"dwight","say":"\"- and the man in the moon. When you coming home Dad? I don't know when-\""}
-{"who":"jim","say":[{"act":"Whispers"}," Please stop that!"]}
+{"who":"jim","manner":"Whispers","say":"Please stop that!"}
 {"who":"dwight","say":"\"-But we'll be together then-\""}
 {"who":"jim","say":"Can you grow up?"}
 {"who":"dwight","say":"\"-Dad, you know we'll have a good time then.\""}

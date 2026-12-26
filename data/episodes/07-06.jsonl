@@ -199,7 +199,7 @@
 {"who":"danny","say":"Was it two? I thought it was three."}
 {"who":"pam","say":"No, we um, we had plans for a third, but then I don't know, you never called me back, so..."}
 {"who":"jim","say":["Oooh! You can't handle the truth! ",{"act":"laughs"}]}
-{"who":"danny","say":[{"act":"laughing"}," Well, that does not sound like me."]}
+{"who":"danny","manner":"laughing","say":"Well, that does not sound like me."}
 {"who":"pam","say":["Yeah? ",{"act":"stops laughing"}," It was though, that's what happened."]}
 {"who":"danny","say":[{"act":"stops laughing"}," Well, great, I just wanted to make sure that things weren't weird."]}
 {"who":"pam","say":"Hmm-mm."}

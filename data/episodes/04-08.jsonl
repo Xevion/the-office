@@ -301,7 +301,7 @@
 {"who":"jim","say":"All right."}
 {"who":"pam","say":["On your backhand. ",{"act":"Jim opens the conference room door and enters"}]}
 {"who":"stanley","say":["Booyah! ",{"act":"laughs"}]}
-{"who":"phyllis","say":[{"act":"laughing"}," Thought we were playing for fun."]}
+{"who":"phyllis","manner":"laughing","say":"Thought we were playing for fun."}
 {"who":"stanley","say":"No one paid me to say 'Booyah.' Now pick up the ball."}
 {"who":"phyllis","say":"But it's closer to you."}
 {"who":"stanley","say":[{"act":"kicks ball toward Phyllis"}," Now it isn't."]}

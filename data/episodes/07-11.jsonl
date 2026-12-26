@@ -75,7 +75,7 @@
 {"who":"darryl","say":"I feel good today. My little girl Jada? It's my turn to have her for Christmas this year. Two years ago I had her, and we had the best time. I tivoed her favorite shows, some things I've never heard of. iCarly... You know who's funny on that show? The friend with the video camera. He's got a nice way of talking."}
 {"scene":12}
 {"who":"jim","say":"Hey, it's snowing."}
-{"who":"dwight","say":[{"act":"mocking"}," Oh, my God! It's the first snowfall of Christmas. Is that just so magical for you, little girl? Can you not wait to have a hot chocolate, and cuddle up with Papa and tell him about all your Christmas dreams, hmm? It's not even a real snow. Look, it's a dusting. Pitiful."]}
+{"who":"dwight","manner":"mocking","say":"Oh, my God! It's the first snowfall of Christmas. Is that just so magical for you, little girl? Can you not wait to have a hot chocolate, and cuddle up with Papa and tell him about all your Christmas dreams, hmm? It's not even a real snow. Look, it's a dusting. Pitiful."}
 {"who":"jim","say":[{"act":"Jim goes outside, makes a snowball, and brings it back inside"}," Hey, Dwight. ",{"act":"Jim throws the snowball at Dwight and everyone laughs"}]}
 {"who":"dwight","say":"Damn it, Jim, you cannot throw snowballs in here!"}
 {"who":"jim","say":"Well, it's not a snowball, 'cause it's only a dusting. Right?"}
@@ -211,7 +211,7 @@
 {"who":"andy","say":"I should come along, just 'cause he's my, you know, he's my hookup."}
 {"who":"pam","say":"Cool."}
 {"who":"darryl","say":"Come on, now, Justine, look... Listen, look, I've been planning this, okay? You cannot do this, Justine."}
-{"who":"justine","say":[{"act":"on the phone"}," I'm not doing it! She told me she wants to have Christmas here."]}
+{"who":"justine","manner":"on the phone","say":"I'm not doing it! She told me she wants to have Christmas here."}
 {"who":"darryl","say":"She did?"}
 {"who":"justine","say":"Yes. She wants to be around family for Christmas."}
 {"scene":24}
@@ -265,7 +265,7 @@
 {"who":"erin","say":"Oh, you're Holly! Of course. Sorry."}
 {"who":"michael","say":"Hello."}
 {"who":"holly","say":[{"act":"weak Clint Eastwood accent"}," Well, well, well, if it isn't Michael Scott. You old bastard."]}
-{"who":"michael","say":[{"act":"imitating her accent"}," Well, I never thought I'd see your face around these parts, you old bastard."]}
+{"who":"michael","manner":"imitating her accent","say":"Well, I never thought I'd see your face around these parts, you old bastard."}
 {"who":"holly","say":"Well I did show my face around these parts, you old bastard."}
 {"who":"michael","say":[{"act":"as Curly"}," Why, you're some sorta wise guy, huh?"]}
 {"who":"holly","say":[{"act":"as Curly"}," I most certainly am."]}
@@ -275,7 +275,7 @@
 {"who":"holly","say":[{"act":"as Marge"}," Oh, Homey. ",{"act":"they both laugh"}]}
 {"who":"jim","say":"Okay... Holly's back."}
 {"who":"michael","say":["Hi. Hi. Oh... ",{"act":"they hug"}]}
-{"who":"holly","say":[{"act":"in monster voice"}," Oh, huggy monster!"]}
+{"who":"holly","manner":"in monster voice","say":"Oh, huggy monster!"}
 {"who":"michael","say":["Oh no, not the huggy monster! I don't wanna die! I don't wanna die! I don't wanna die! ",{"act":"both sigh"}," Wow. Well, everybody, you remember Holly."]}
 {"who":"holly","say":"Hi."}
 {"who":"kevin","say":"Did you bring us anything from Nashua?"}
@@ -322,11 +322,11 @@
 {"who":"holly","say":"Yeah. I love him."}
 {"who":"michael","say":"Me too."}
 {"scene":35}
-{"who":"andy","say":[{"act":"singing"}," Christmas tree, Christmas tree. Won't you be my Christmas tree."]}
+{"who":"andy","manner":"singing","say":"Christmas tree, Christmas tree. Won't you be my Christmas tree."}
 {"who":"pam","say":"Hey, how about this one?"}
 {"who":"andy","say":"Ehh, seems a little full of itself, right? Kind of a pretty boy? What if we got a really beat up one, like on Charlie Brown. And we just loved it for what it is?"}
 {"who":"pam","say":"Maybe. I mean..."}
-{"who":"darryl","say":[{"act":"on the phone"}," I just, no, she be talking to your mom or something. This is my daughter too, Justine! You seem to think, ",{"act":"Justine hangs up"}," oh... pick a damn tree already."]}
+{"who":"darryl","manner":"on the phone","say":["I just, no, she be talking to your mom or something. This is my daughter too, Justine! You seem to think, ",{"act":"Justine hangs up"}," oh... pick a damn tree already."]}
 {"who":"pam","say":"Um, hey, Darryl, listen, it's none of my business, but if I couldn't have Cece for Christmas, I'd be really upset too."}
 {"who":"andy","say":"I don't have kids or anything, but if my grandmother ever dies, I'm going to kill myself."}
 {"who":"darryl","say":"Jada don't want to spend Christmas with me. She told her mom it wasn't as much fun. And how could she say that? You know, I took her to the toy store to buy her own presents."}

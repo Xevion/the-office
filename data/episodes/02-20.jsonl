@@ -88,7 +88,7 @@
 {"who":"stanley","say":"I do not think that is funny."}
 {"who":"pam","say":"He does everyone in the office."}
 {"who":"stanley","say":"Hmmmpt."}
-{"who":["pam","jim"],"as":"{pam} and {jim}","say":[{"act":"in unison"}," I do not think that is funny."]}
+{"who":["pam","jim"],"as":"{pam} and {jim}","manner":"in unison","say":"I do not think that is funny."}
 {"who":"pam","say":"Jinx! Buy me a coke."}
 {"who":"jim","say":"Oh..."}
 {"who":"pam","say":["No, no, no, no talking. Jim is not allowed to talk until after he buys me a coke.  Those are the rules of jinx, and they are unflinchingly rigid.  ",{"act":"Jim puts money in drink machine, selection is sold out"}]}
@@ -302,7 +302,7 @@
 {"who":"michael","say":"No, no! Your instinct. That... Your gut reaction is to say that, but I don't! That's, that's... Those are instincts that have been created by media and hype. And they are wrong. What I am saying is that you just do not know who drug users are. It may be the person you least suspect. It may be somebody hot, like Pam, or it could be somebody matronly, like Phyllis, but just not me."}
 {"who":"phyllis","say":"It's not me, either."}
 {"who":"michael","say":"No? okay, fine."}
-{"who":"jan","say":[{"act":"on the phone"}," Michael, I'm gonna get going. I really don't think I need to be in this meeting."]}
+{"who":"jan","manner":"on the phone","say":"Michael, I'm gonna get going. I really don't think I need to be in this meeting."}
 {"who":"michael","say":["Okay, well, I really think that... ",{"act":"dial tone beeping"}]}
 {"who":"pam","say":"Has she been on the phone the whole time?"}
 {"who":"michael","say":"Yeah. Sorry you had to hear that. It was a lovers' quarrel."}

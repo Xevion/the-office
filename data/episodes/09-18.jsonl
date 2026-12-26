@@ -44,7 +44,7 @@
 {"scene":6}
 {"who":"angela","say":["Dwight is dating a brussel sprout farmer named Esther.  She's coming here this afternoon with her father.  Who knows? Maybe she'll be pulling the horse cart! ",{"act":"laughs"}]}
 {"scene":7}
-{"who":"pam","say":[{"act":"on phone"}," Cici has been calling me 'Pamela'. Like four times this week."]}
+{"who":"pam","manner":"on phone","say":"Cici has been calling me 'Pamela'. Like four times this week."}
 {"who":"jim","say":["Oh man. ",{"act":"laughs"}]}
 {"who":"pam","say":"I wonder if she'll start calling you 'Jim'."}
 {"who":"jim","say":"Oh boy, please don't. Let's not let that happen."}
@@ -187,7 +187,7 @@
 {"who":"clark","say":"Oh, yeah. Yeah."}
 {"who":"ruger-sister","say":"You would be a great one to buy an auger with."}
 {"scene":25}
-{"who":"stanley","say":[{"act":"on phone"}," Hello, honey? I just spoke to the TV repair man, he says we need to keep our TVs turned off for a couple of months. Something about the wiring."]}
+{"who":"stanley","manner":"on phone","say":"Hello, honey? I just spoke to the TV repair man, he says we need to keep our TVs turned off for a couple of months. Something about the wiring."}
 {"scene":26}
 {"who":"andy","say":["Oh! Seven new comments. \"The guy at 0:19 is hawt!\" ",{"act":"typing"}," \"Hi Bongripper, it's me, Andy. The guy from 0:19, I'm glad that you enjoyed my work in that promo. I really enjoyed your comment, going to read some more comments now. Have a great day!\"",{"act":"reading"}," \"He's not hawt, he's gay.\" ",{"act":"typing"}," \"Dear JasonJasonJason, it's me, Andy. Nice name. Not! Guess what? I'm not gay! So you are an IDIOT. And I am hawt, according to people on this site who have a brain. Never comment on this page ever again.\" ",{"act":"reading"}," \"He is hawt!\" See, thank you, that's more like it. \"He is butt.\" God dammit! I'm about to lose my FREAKING MIND! Screw you TexasPoonTappa! Uh!"]}
 {"scene":27}
@@ -282,7 +282,7 @@
 {"who":"jim","say":"\"Buy me some peanuts and cracker jacks.\""}
 {"who":"ryan","say":"Come on man, sell it!"}
 {"who":"darryl","say":"Yeah, Jim."}
-{"who":"jim","say":[{"act":"louder"}," \"Buy me some peanuts and cracker jacks!\""]}
+{"who":"jim","manner":"louder","say":"\"Buy me some peanuts and cracker jacks!\""}
 {"who":"ryan","say":"Yeah, that's better. A bunch of hot women go: \"Oh yeah!\""}
 {"who":"jim","say":"\"Megan, I was too shy to tell you this when I was just a normal professional baseball player, but I love you.\""}
 {"who":"ryan","say":"\"They kiss. It is super emotional. Like in Toy Story.\""}
@@ -322,7 +322,7 @@
 {"who":"dwight","say":["Post hole digging. ",{"act":"points and laughs with Esther"}]}
 {"who":"esther","say":"Stupid."}
 {"scene":33}
-{"who":"senator-lipton","say":[{"act":"On speakerphone"}," You've reached Senator Robert Lipton, please leave a message. ",{"act":"beep"}]}
+{"who":"senator-lipton","manner":"On speakerphone","say":["You've reached Senator Robert Lipton, please leave a message. ",{"act":"beep"}]}
 {"who":["angela","oscar"],"as":"{angela} & {oscar}","say":"Hi honey!"}
 {"who":"oscar","say":"Oh you?"}
 {"who":"angela","say":"No you go. Hi honey!"}
@@ -345,7 +345,7 @@
 {"who":"oscar","say":"Ok!"}
 {"who":"angela","say":["Love you! ",{"act":"Oscar hangs up"}," God."]}
 {"scene":34}
-{"who":"andy","say":[{"act":"on video"}," Hey! TexasPoonTappa and JasonJasonJason and all the rest of you haters out there! Check this out. ",{"act":"plays banjo, screen types out \"you suck my nutz\" from TexasPoonTappa, camera zooms out to reveal Nellie"}]}
+{"who":"andy","manner":"on video","say":["Hey! TexasPoonTappa and JasonJasonJason and all the rest of you haters out there! Check this out. ",{"act":"plays banjo, screen types out \"you suck my nutz\" from TexasPoonTappa, camera zooms out to reveal Nellie"}]}
 {"who":"nellie","say":"Good night Andy."}
 {"who":"andy","say":["Huh? Yeah, see ya. ",{"act":"sees comment"}," Oh! What?! ",{"act":"starts crying"}]}
 {"scene":35}

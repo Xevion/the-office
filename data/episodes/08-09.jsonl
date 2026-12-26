@@ -17,7 +17,7 @@
 {"who":"darryl","say":"Good luck with that."}
 {"who":"dwight","say":["Last thing I need is luck. ",{"act":"hunches down again"}]}
 {"scene":5}
-{"who":"dwight","say":[{"act":"to Angela"}," Thank you so much. ",{"act":"hums"}]}
+{"who":"dwight","to":"angela","say":["Thank you so much. ",{"act":"hums"}]}
 {"who":"jim","say":[{"act":"sees a pole poking out Dwight's pant leg"}," What are you up to? Oops look out! ",{"act":"grabs Dwight's wallet"}]}
 {"who":"dwight","say":"What are you doing? Give that back. Come on!"}
 {"who":"jim","say":["Prank! ",{"act":"throws money from Dwight's wallet on the floor"}]}
@@ -118,7 +118,7 @@
 {"scene":17}
 {"who":"susan","say":"So what happens next?"}
 {"who":"andy","say":["We get you over to HR and then we get you set up with accounting. ",{"act":"phone rings"}," Hang on. Hello?"]}
-{"who":"robert","say":[{"act":"on phone"}," Say hello grandma."]}
+{"who":"robert","manner":"on phone","say":"Say hello grandma."}
 {"who":"andy","say":"Hi gam-gam."}
 {"who":"robert","say":"Hold one finger up to Susan. You'll just be a second. You numbskull. You were given a very simple task. I could not have been more clear with you. Now say, \"are you taking your medicine?\""}
 {"who":"andy","say":"Are you taking your med-meds?"}
@@ -177,7 +177,7 @@
 {"scene":25}
 {"who":"susan","say":"Your employees don't seem to be taking to me."}
 {"who":"robert","say":"Andy! Andy, could you step in here, please? We'll fix this."}
-{"who":"andy","say":[{"act":"in robot voice"}," What is going on?"]}
+{"who":"andy","manner":"in robot voice","say":"What is going on?"}
 {"who":"robert","say":[{"act":"chuckles"}," Please. Andrew, my wife... has brought up an issue that requires your attention. So, uh, if you'll excuse me, I should step out, get to the ATM before that homeless man sets up camp for the night."]}
 {"who":"andy","say":"Okey-dokey, artichokey. You hate it, don't you?"}
 {"who":"susan","say":"Do you not want me here?"}
@@ -208,7 +208,7 @@
 {"who":"darryl","say":"You know, get it right."}
 {"who":"dwight","say":"I know."}
 {"scene":27}
-{"who":"andy","say":[{"act":"to Susan"}," Cameras..."]}
+{"who":"andy","to":"susan","say":"Cameras..."}
 {"who":"robert","say":[{"act":"enters"}," Oh, still here. Terrific."]}
 {"who":"susan","say":"Andy and I had a great conversation. And I just want to let you know that I am not going to be working here."}
 {"who":"robert","say":"Well that's a shame."}
@@ -265,7 +265,7 @@
 {"who":"robert","say":"So I think you know what we want to know."}
 {"who":"jim","say":"Do I?"}
 {"who":"robert","say":"Yes."}
-{"who":"jim","say":[{"act":"mutters"}," I know, I do."]}
+{"who":"jim","manner":"mutters","say":"I know, I do."}
 {"who":"andy","say":"Jim, I've had enough of your unhelpfulness."}
 {"who":"jim","say":"I really wish I could help. I'm not really sure how I can..."}
 {"who":"susan","say":"For God's sake, did Robert tell you that he didn't want me working here?"}
@@ -340,7 +340,7 @@
 {"who":"jim","say":["Ok, so that's a disaster. Luckily have a two-part plan. One, run. Two, hide. It's pretty smart, right? ",{"act":"walks into Vance Refrigeration office"}," Hi, how you doing? I'm Jim Halpert from across the hall. We are redoing our supply closet and I was wondering if I could take a look at yours for some ideas."]}
 {"who":"bobs-secretary","say":"Let me just check with Bob."}
 {"who":"jim","say":["You absolutely should. He said it was ok, so till you get him, I'll just be in, you know. ",{"act":"closes door behind him to supply closet"}]}
-{"who":"bobs-secretary","say":[{"act":"on phone"}," Bob? Jim just went into the closet."]}
+{"who":"bobs-secretary","manner":"on phone","say":"Bob? Jim just went into the closet."}
 {"scene":48}
 {"who":"andy","say":"Ugh! He's always one step ahead of us! How does he do that?"}
 {"who":"susan","say":"This is insulting!"}

@@ -49,7 +49,7 @@
 {"scene":15}
 {"who":"jim","say":"Hey. So, Wade wants to send people to the Sloan conference. We gotta compile a list of our target clients."}
 {"who":"darryl","say":"Already on it. I ordered them by their Google trend ranking so we know who to hit first."}
-{"who":"jim","say":[{"act":"to camera"}," Who is this guy? We are killing it."]}
+{"who":"jim","manner":"to camera","say":"Who is this guy? We are killing it."}
 {"who":"darryl","say":["Yes sir. ",{"act":"notices Jim's using his coffee mug"}]}
 {"who":"jim","say":"Yeah!"}
 {"scene":16}
@@ -148,7 +148,7 @@
 {"who":"darryl","say":"Thank you."}
 {"scene":23}
 {"who":"nellie","say":"So, Frank. Do you have any thoughts about what was done? By you?"}
-{"who":"pam","say":[{"act":"to Nellie"}," Maybe, maybe I could, could get the ball rolling. ",{"act":"Nellie nods"}," Um, Frank? Hi. Pam. Um, I am so sorry if I've done anything to offend you. I'm sure it isn't easy for you guys to have an upstairs person coming down in your space. So. Truly. If, if, I apologize. But enough about me. Your turn."]}
+{"who":"pam","to":"nellie","say":["Maybe, maybe I could, could get the ball rolling. ",{"act":"Nellie nods"}," Um, Frank? Hi. Pam. Um, I am so sorry if I've done anything to offend you. I'm sure it isn't easy for you guys to have an upstairs person coming down in your space. So. Truly. If, if, I apologize. But enough about me. Your turn."]}
 {"who":"toby","say":[{"act":"Warehouse Worker Frank remains silent, picks ear"}," You sort of deserve an apology here. Frank?"]}
 {"who":"frank","say":"I'm sorry I didn't like your crappy doodles. I drew a butt. Big deal. Butts are funny."}
 {"who":"pam","say":"Well, I didn't think that butt was funny."}
@@ -235,7 +235,7 @@
 {"who":"party-photographer","say":"Hold on a second. Uh, Sandeep? Let's get you closer to the senator. Just about there. Great. And, Oscar? I'm gonna need you to step a little closer to the senator, as well. Somewhere there."}
 {"who":"angela","say":"He's blocking me."}
 {"who":"senator-lipton","say":"It's only a photo, honey."}
-{"who":"party-photographer","say":[{"act":"to party waiter"}," Excuse me, uh, what's your name?"]}
+{"who":"party-photographer","to":"party-waiter","say":"Excuse me, uh, what's your name?"}
 {"who":"party-waiter","say":"Sean."}
 {"who":"party-photographer","say":["LaShawn. Great. You wanna be in a photo? Right this way. ",{"act":"notices overweight man following"}," Not you. No."]}
 {"who":"oscar","say":"He put me here."}
@@ -294,5 +294,5 @@
 {"who":"darryl","say":[{"act":"playing video game with Jim"}," Oh. Come on!"]}
 {"who":"jim","say":"Oh. Oh!"}
 {"who":"darryl","say":"Damn!"}
-{"who":"jim","say":[{"act":"imitating game announcer"}," You win. ",{"act":"Darryl throws empty can on floor"}," How good did that feel?"]}
+{"who":"jim","manner":"imitating game announcer","say":["You win. ",{"act":"Darryl throws empty can on floor"}," How good did that feel?"]}
 {"who":"darryl","say":"That felt really good, actually."}

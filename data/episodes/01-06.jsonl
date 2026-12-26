@@ -167,7 +167,7 @@
 {"who":"pam","say":"Oh..."}
 {"who":"jim","say":"I'm going to be the prettiest girl in the ball.  Oh, how much?"}
 {"who":"pam","say":"Oh, God. It's sad. It's so sad."}
-{"who":"jim","say":[{"act":"whispering"}," Here he comes, shhh..."]}
+{"who":"jim","manner":"whispering","say":"Here he comes, shhh..."}
 {"who":"jim","say":[{"act":"gives Dwight a thumbs-up - mouths the word"}," Good."]}
 {"who":"pam","say":[{"act":"smiles in agreement"}]}
 {"who":"jim","say":"He did pick a good one."}
@@ -183,9 +183,9 @@
 {"who":"katy","say":"Good."}
 {"who":"michael","say":"Ah, I knew it. Guzzled it down. You greedy little thing.  So, uh, Pam is this your lunch break, or was that earlier when you were eating in the kitchen with those guys?"}
 {"who":"none","say":[{"act":"Pam sheepishly hands Katy the purse and leaves"}]}
-{"who":"katy","say":[{"act":"whispers"}," Sorry."]}
+{"who":"katy","manner":"whispers","say":"Sorry."}
 {"who":"michael","say":"Busted."}
-{"who":"katy","say":[{"act":"to Pam"}," Come back..."]}
+{"who":"katy","to":"pam","say":"Come back..."}
 {"who":"michael","say":"Oh hey, I want to show you something. Come here I want to show you something.  I know you are going to like this. Picked it up today. A thousand big ones."}
 {"who":"katy","say":"Is that from Starbucks?"}
 {"who":"michael","say":"Yes. This is a Starbucks digital barista. This is the mack daddy of espresso makers."}
@@ -265,7 +265,7 @@
 {"who":"roy","say":"Come on, you mad at me?"}
 {"who":"pam","say":["Stop it. ",{"act":"laughing"}]}
 {"who":"roy","say":"Are you still mad at me now?"}
-{"who":"pam","say":[{"act":"giggling"}," Cut it out."]}
+{"who":"pam","manner":"giggling","say":"Cut it out."}
 {"who":"roy","say":"Are you mad at me now?"}
 {"who":"pam","say":["Stop. ",{"act":"giggling"}]}
 {"who":"roy","say":"Huh? huh?  Come on... Come on, Pammy I was just kidding."}
@@ -330,7 +330,7 @@
 {"who":"michael","say":["Not it's not, there's some in the straw. ",{"act":"Michael opens bottle and wipes straw along his neck"}," There, now you may throw it out."]}
 {"who":"ryan","say":"Wow. How many filet-o-fishes did you eat?"}
 {"who":"michael","say":"That's over several months, Ryan."}
-{"who":"ryan","say":[{"act":"Under his breath"}," Still."]}
+{"who":"ryan","manner":"Under his breath","say":"Still."}
 {"scene":33}
 {"who":"jim","say":"What's up?"}
 {"who":"pam","say":"I'm bored."}

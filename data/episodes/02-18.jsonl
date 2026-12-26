@@ -15,13 +15,13 @@
 {"who":"michael","say":"They're cool."}
 {"who":"pam","say":"Michael, I think that as the boss you should really--"}
 {"who":"michael","say":"Fine, fine, fine, fine, fine, fine, fine. Hi, children. I'm Michael Scott, and... I... am in charge of this place... ahh, what'll make you... understand... I am... like Superman, and the people who work here are like citizens of Gotham City."}
-{"who":["jim","dwight"],"as":"{jim} and {dwight}","say":[{"act":"in unison"}," That's Batman."]}
+{"who":["jim","dwight"],"as":"{jim} and {dwight}","manner":"in unison","say":"That's Batman."}
 {"who":"michael","say":"Okay, I'm Aquaman. Where does he live, guys?"}
 {"who":"jim","say":"The ocean."}
-{"who":"michael","say":[{"act":"under his breath"}," I work with a bunch of nerds."]}
+{"who":"michael","manner":"under his breath","say":"I work with a bunch of nerds."}
 {"scene":5}
 {"who":"dwight","say":[{"act":"looks at Sasha"}," Mmm... hello tiny one."]}
-{"who":"toby","say":[{"act":"to Sasha"}," Come on."]}
+{"who":"toby","to":"sasha","say":"Come on."}
 {"who":"dwight","say":"You are the future!"}
 {"scene":6}
 {"who":"kevin","say":"This... is my file cabinet. Uhm... oh. This... is the partition... between my desk... and Angela's."}
@@ -45,7 +45,7 @@
 {"scene":12}
 {"who":"angela","say":"Can you put that down there?"}
 {"who":"kelly","say":["Yep. ",{"act":"spreads tablecloth"}]}
-{"who":"toby","say":[{"act":"to Sasha"}," Okay, tell them what you wanted to say."]}
+{"who":"toby","to":"sasha","say":"Okay, tell them what you wanted to say."}
 {"who":"sasha","say":"Do you need any help?"}
 {"who":"angela","say":"No. Thanks. We'd... have to explain everything, it's probably just easier if we do it ourselves."}
 {"who":"toby","say":"Alright, I wasn't expecting that. Let's uh... let's go draw."}
@@ -55,7 +55,7 @@
 {"scene":13}
 {"who":"ryan","say":"Kelly and I both agreed that we would just have fun, and, I'm learning that fun for Kelly is... getting married and having babies. Immediately. With me."}
 {"scene":14}
-{"who":"michael","say":[{"act":"on phone"}," Just compare last year's order to this year's. Uh-huh. Yeah, I'm looking at it right now. ",{"act":"Sasha walks in the door"}," ... Yes. We-yeah, they're very-they're different. ",{"act":"Sasha walks out"}," Yeah, we can stick with last year's, you're just going to have to supplement it, somehow."]}
+{"who":"michael","manner":"on phone","say":["Just compare last year's order to this year's. Uh-huh. Yeah, I'm looking at it right now. ",{"act":"Sasha walks in the door"}," ... Yes. We-yeah, they're very-they're different. ",{"act":"Sasha walks out"}," Yeah, we can stick with last year's, you're just going to have to supplement it, somehow."]}
 {"scene":15}
 {"who":"pam","say":"Hey, Abby! Do you want to help me shred some old documents? It's actually pretty cool."}
 {"who":"abby","say":"No thanks."}
@@ -78,7 +78,7 @@
 {"who":"abby","say":"Alright."}
 {"who":"jim","say":"Let's start with... your mom."}
 {"scene":18}
-{"who":"michael","say":[{"act":"on phone"}," Yes. Well... we can... ",{"act":"Sasha walks in, begins playing with Michael's toy train"}," uhm... hey, uh, you know what? Can I call you back? I'll call you right back. Yes, I promise. ...Hello, can I help you? ... You can pick that up, if you want. That's-- that's alright. ",{"act":"Sasha moves the train to Michael's desk"}," Want to bring it over... here, make some room. My name's Michael. What's your name?"]}
+{"who":"michael","manner":"on phone","say":["Yes. Well... we can... ",{"act":"Sasha walks in, begins playing with Michael's toy train"}," uhm... hey, uh, you know what? Can I call you back? I'll call you right back. Yes, I promise. ...Hello, can I help you? ... You can pick that up, if you want. That's-- that's alright. ",{"act":"Sasha moves the train to Michael's desk"}," Want to bring it over... here, make some room. My name's Michael. What's your name?"]}
 {"who":"sasha","say":"Sasha."}
 {"who":"michael","say":"Nice to meet you."}
 {"who":"sasha","say":["Ooh! ",{"act":"picks up train whistle"}]}
@@ -99,9 +99,9 @@
 {"who":"jake","say":"That's your name? Mister Poop?"}
 {"who":"dwight","say":"Schrute. Mister Schrute."}
 {"who":"jake","say":["Sure, Mister Poop. ",{"act":"Jake walks away"}]}
-{"who":"dwight","say":[{"act":"quietly"}," ... Schrute. ",{"act":"Jim and Abby snicker, Angela glares at Dwight"}]}
+{"who":"dwight","manner":"quietly","say":["... Schrute. ",{"act":"Jim and Abby snicker, Angela glares at Dwight"}]}
 {"scene":20}
-{"who":"sasha","say":[{"act":"to Phyllis"}," Are you Mother Goose?"]}
+{"who":"sasha","to":"phyllis","say":"Are you Mother Goose?"}
 {"scene":21}
 {"who":"melissa","say":"I drink like, a hundred Ice Macchiatos a day, and practically nothing else."}
 {"who":"ryan","say":"Wow."}
@@ -185,7 +185,7 @@
 {"who":"ryan","say":"No! I will... go."}
 {"who":"michael","say":"Okay! Thank you Ryan. Good attitude, hottest in the office."}
 {"scene":30}
-{"who":"michael","say":[{"act":"to Abby"}," Alright, nowwww... what kind... of pizza do you like?"]}
+{"who":"michael","to":"abby","say":"Alright, nowwww... what kind... of pizza do you like?"}
 {"scene":31}
 {"who":"michael","say":"I don't get why parents are always complaining about how tough it is to raise kids. You joke around with them, you give them pizza, you give them candy, you let them live their lives... They're adults, for God's sake."}
 {"scene":32}
@@ -293,12 +293,12 @@
 {"who":"jim","say":"Thanks, Kev. Uhm... I'm actually going on a date."}
 {"who":"kevin","say":"Niiice."}
 {"who":"michael","say":"Hey, uh, no, please? You can't leave yet. There's still one more thing we need to do."}
-{"who":"michael","say":[{"act":"singing"}," You... who are on the road... must have a code... that you can live by... ",{"act":"Dwight joins in"}," and so... become yourself... because the past... is just a goodbye... and teach... your children well..."]}
+{"who":"michael","manner":"singing","say":["You... who are on the road... must have a code... that you can live by... ",{"act":"Dwight joins in"}," and so... become yourself... because the past... is just a goodbye... and teach... your children well..."]}
 {"who":"jim","say":"Why does he own a guitar if he doesn't know how to play?"}
 {"who":"pam","say":["I think he thought his ukulele skills would transfer. ",{"act":"Jim leaves"}]}
-{"who":["michael","dwight"],"as":"{michael} and {dwight}","say":[{"act":"singing"}," ...did slowly go by... and feed... them on your dreams..."]}
+{"who":["michael","dwight"],"as":"{michael} and {dwight}","manner":"singing","say":"...did slowly go by... and feed... them on your dreams..."}
 {"who":"pam","say":["My theory is that... ",{"act":"Jim signals he's leaving, waves bye to Pam"}]}
-{"who":["michael","dwight"],"as":"{michael} and {dwight}","say":[{"act":"singing"}," ...The one they picked... the one you'll know by... don't you ever ask them why... if I told you would cry... you never look at them and sigh... and know they love you..."]}
+{"who":["michael","dwight"],"as":"{michael} and {dwight}","manner":"singing","say":"...The one they picked... the one you'll know by... don't you ever ask them why... if I told you would cry... you never look at them and sigh... and know they love you..."}
 {"who":"dwight","say":"And they do, your parents, love you very much."}
 {"who":"michael","say":["One more time. ",{"act":"singing"}," You..."]}
 {"scene":41}
@@ -322,7 +322,7 @@
 {"who":"stanley","say":"I brought my daughter Melissa in. That girl is very spoiled. That child has no idea what I have to deal with so she can have her little cell phone and spend all my money at that Steamtown Mall."}
 {"scene":46,"deleted":4}
 {"who":"abby","say":"I'm gonna go read my book now."}
-{"who":"kevin","say":[{"act":"whispering"}," Angela. Is it okay if I'm the head accountant today?"]}
+{"who":"kevin","manner":"whispering","say":"Angela. Is it okay if I'm the head accountant today?"}
 {"who":"angela","say":"I'm the head accountant."}
 {"who":"kevin","say":"Yeah, but can I say that I'm it, just for today?"}
 {"who":"angela","say":"I can't set that kind of precedent. She's a bright girl. She'd see right through that."}

@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"jim","say":[{"act":"to Pam"}," Hey."]}
+{"who":"jim","to":"pam","say":"Hey."}
 {"who":"jim","say":[{"act":"Dwight hands Jim a piece of paper"}," Oh, what's this?"]}
 {"who":"dwight","say":"That is a demerit."}
 {"who":"jim","say":[{"act":"reads demerit"}," \"Jim Halpert, tardiness.\" Ugh. I love it already."]}
@@ -24,18 +24,18 @@
 {"who":"dwight","say":[{"act":"jumps out of his chair and runs for the door"}," Move!"]}
 {"who":"jim","say":"OK, I'll call the real police."}
 {"who":"andy","say":"What happened? What can I do to help?"}
-{"who":"jim","say":[{"act":"on the phone"}," OK."]}
+{"who":"jim","manner":"on the phone","say":"OK."}
 {"who":"andy","say":"I'll check the web."}
-{"who":"jim","say":[{"act":"on the phone"}," Thank you. ",{"act":"hangs up the phone"}," The police are on it. They say they've already had three calls."]}
-{"who":"pam","say":[{"act":"to Phyllis"}," Can you tell us what happened?"]}
+{"who":"jim","manner":"on the phone","say":["Thank you. ",{"act":"hangs up the phone"}," The police are on it. They say they've already had three calls."]}
+{"who":"pam","to":"phyllis","say":"Can you tell us what happened?"}
 {"who":"phyllis","say":"Um... I was walking to the building and this man asked me for directions. And he was holding a map. And when I walked over, he had it out... on the map."}
 {"who":"angela","say":"Phyllis. You're a married woman."}
 {"who":"creed","say":"The guy was just hanging brain. I mean, what's all the fuss?"}
 {"scene":3}
 {"who":"creed","say":"If that's flashing, then lock me up."}
 {"scene":4}
-{"who":"pam","say":[{"act":"whispering"}," It's just, like, so creepy."]}
-{"who":"ryan","say":[{"act":"whispering"}," Yeah. ",{"act":"Pam and Ryan whispering"}]}
+{"who":"pam","manner":"whispering","say":"It's just, like, so creepy."}
+{"who":"ryan","manner":"whispering","say":["Yeah. ",{"act":"Pam and Ryan whispering"}]}
 {"who":"michael","say":"What's happening?"}
 {"who":"pam","say":"Oh, some guy exposed himself to Phyllis in the parking lot."}
 {"who":"michael","say":"Really? Is she OK?"}
@@ -44,7 +44,7 @@
 {"who":"angela","say":"What is so funny?"}
 {"who":"michael","say":"Um... I mean did he even see Pam? Or, uh... Karen from behind?"}
 {"who":"kevin","say":"I'm guessing not."}
-{"who":"michael","say":[{"act":"laughing softly"}," I'm sorry. It's pretty funny when you think about it."]}
+{"who":"michael","manner":"laughing softly","say":"I'm sorry. It's pretty funny when you think about it."}
 {"who":"jim","say":"Mm... not really, no."}
 {"who":"pam","say":"It's disgusting and demeaning."}
 {"who":"michael","say":["Oh, OK. Masters of comedy. A guy dropped his pants. Have you ever been to the circus? ",{"act":"everyone glares"}," OK. ",{"act":"Michael puts his finger through his pant's zipper"}," He's back! ",{"act":"laughs"}," OK. Hmm. ",{"act":"babbling with his coat pulled closed"}," Waagh! ",{"act":"flashes everyone"}]}
@@ -61,7 +61,7 @@
 {"scene":5}
 {"who":"michael","say":"In all the excitement, I forgot that my primary goal is to keep people safe. Women can't have fun if they don't feel safe. For example, Jan and I have a safe word in case things go too far. Foliage. And if one of us says that word, the other one has to stop. Although last time... she pretended she didn't hear me."}
 {"scene":6}
-{"who":"jan","say":[{"act":"on speakerphone"}," Michael, ..."]}
+{"who":"jan","manner":"on speakerphone","say":"Michael, ..."}
 {"who":"michael","say":"Huh?"}
 {"who":"jan","say":"...come over after work tonight, OK? I miss your body."}
 {"who":"michael","say":"I don't know. I feel... I drive a lot. I'm spending a fortune on gas and tolls -"}
@@ -70,7 +70,7 @@
 {"who":"jan","say":"$300?"}
 {"who":"michael","say":"I... uh, well, I don't know."}
 {"who":"jan","say":"You know whatever. Just let my assistant know if you're coming over so he can get more vodka, OK? Hunter, are you on?"}
-{"who":"hunter","say":[{"act":"on speakerphone"}," You got it, Jan."]}
+{"who":"hunter","manner":"on speakerphone","say":"You got it, Jan."}
 {"scene":7}
 {"who":"dwight","say":"Employees of this office are very small and delicate. Deserve  protection from local pervs. Better 1,000 innocent men are locked up than one guilty man roam free."}
 {"scene":8}
@@ -167,7 +167,7 @@
 {"who":"jim","say":"Not really. I've seen a bathroom before."}
 {"who":"kevin","say":"Yeah, but... it's every guy's fantasy."}
 {"who":"jim","say":"I think you mean a girl's locker room. And in the fantasy, there's usually girls in it."}
-{"who":"kevin","say":[{"act":"quietly"}," Yeah. I'm going in."]}
+{"who":"kevin","manner":"quietly","say":"Yeah. I'm going in."}
 {"who":"jim","say":"Go crazy."}
 {"who":"kevin","say":[{"act":"in women's bathroom"}," Oh... my... God."]}
 {"scene":21}
@@ -347,7 +347,7 @@
 {"scene":49}
 {"who":"michael","say":"Sometimes I imagine what it would be like to be a woman.  I have a full-length mirror in my bathroom, and before I get dressed I will tuck myself between my legs just to see.  And, um, it's uncomfortable.  So maybe I do understand."}
 {"scene":50}
-{"who":"kelly","say":[{"act":"sings"}," We're going to the mall.  Bye Ryan, bye."]}
+{"who":"kelly","manner":"sings","say":"We're going to the mall.  Bye Ryan, bye."}
 {"scene":51}
 {"who":"dwight","say":"Lets go, fall out, let's go.  Move, move, move, move, move."}
 {"scene":52}

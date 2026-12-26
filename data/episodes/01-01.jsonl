@@ -4,7 +4,7 @@
 {"who":"michael","say":"So you've come to the master for guidance? Is this what you're saying, grasshopper?"}
 {"who":"jim","say":"Actually, you called me in here, but yeah."}
 {"who":"michael","say":"All right. Well, let me show you how it's done."}
-{"who":"michael","say":[{"act":"on the phone"}," Yes, I'd like to speak to your office manager, please. Yes, hello. This is Michael Scott. I am the Regional Manager of Dunder Mifflin Paper Products. Just wanted to talk to you manager-a-manger."]}
+{"who":"michael","manner":"on the phone","say":"Yes, I'd like to speak to your office manager, please. Yes, hello. This is Michael Scott. I am the Regional Manager of Dunder Mifflin Paper Products. Just wanted to talk to you manager-a-manger."}
 {"who":"michael","say":["All right. Done deal. Thank you very much, sir. You're a gentleman and a scholar. Oh, I'm sorry. OK. I'm sorry. My mistake. ",{"act":"hangs up"}]}
 {"who":"michael","say":["That was a woman I was talking to, so... She had a very low voice. Probably a smoker, so... ",{"act":"Clears throat"}," So that's the way it's done."]}
 {"scene":2}
@@ -20,7 +20,7 @@
 {"scene":3}
 {"who":"michael","say":["People say I am the best boss. They go, \"God we've never worked in a place like this before. You're hilarious.\" \"And you get the best out of us.\" ",{"act":"shows the camera his WORLD'S BEST BOSS mug"}," I think that pretty much sums it up. I found it at Spencer Gifts."]}
 {"scene":4}
-{"who":"dwight","say":[{"act":"singing"}," Shall I play for you? Pa rum pump um pum ",{"act":"Imitates heavy drumming"}," I have no gifts for you. Pa rum pump um pum ",{"act":"Imitates heavy drumming"}]}
+{"who":"dwight","manner":"singing","say":["Shall I play for you? Pa rum pump um pum ",{"act":"Imitates heavy drumming"}," I have no gifts for you. Pa rum pump um pum ",{"act":"Imitates heavy drumming"}]}
 {"scene":5}
 {"who":"jim","say":"My job is to speak to clients on the phone about... uh, quantities and type of copier paper. You know, whether we can supply it to them. Whether they can pay for it. And... I'm boring myself just talking about this."}
 {"scene":6}
@@ -36,7 +36,7 @@
 {"who":"jim","say":"All right. Take care."}
 {"who":"michael","say":"Back to work."}
 {"scene":7}
-{"who":"jan","say":[{"act":"on her cell phone"}," Just before lunch. That would be great."]}
+{"who":"jan","manner":"on her cell phone","say":"Just before lunch. That would be great."}
 {"scene":8}
 {"who":"michael","say":["Corporate really doesn't really interfere with me at all. Jan Levinson Gould. ",{"act":"walking out of his office"}," Jan, hello.  I call her Hillary Rodham Clinton. Right? Not to her face, because... well, not because I'm scared of her. Because I'm not. But, um... Yeah."]}
 {"scene":9}
@@ -193,7 +193,7 @@
 {"who":"dwight","say":"Yeah."}
 {"who":"michael","say":"And yeah, Jim this is the time to stop putting Dwight's personal effects into Jell-O."}
 {"who":"jim","say":"OK. Dwight, I'm sorry, because I have always been your biggest flan."}
-{"who":"michael","say":[{"act":"Laughing"}," Nice. That's the way it is around here. It just kind of goes round and round."]}
+{"who":"michael","manner":"Laughing","say":"Nice. That's the way it is around here. It just kind of goes round and round."}
 {"who":"ryan","say":"You should've put him in custardy."}
 {"who":"michael","say":"Hey! Yes! New guy! He scores."}
 {"who":"dwight","say":"OK, that's great. I guess what I'm most concerned with is damage to company property. That's all."}

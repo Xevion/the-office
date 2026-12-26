@@ -19,7 +19,7 @@
 {"who":"jim","say":"Ok, thank you, gotta get back to work."}
 {"who":"dwight","say":"Wash your hands, Kevin."}
 {"scene":2}
-{"who":"jim","say":[{"act":"On the phone"}," Right, oh let me just check the pricing list.  Hold on one second..."]}
+{"who":"jim","manner":"On the phone","say":"Right, oh let me just check the pricing list.  Hold on one second..."}
 {"who":"dwight","say":[{"act":"Also on the phone"}," Sensei, hello it's Sempai..."]}
 {"who":"jim","say":"Umm..."}
 {"who":"dwight","say":"Dwight..."}
@@ -44,7 +44,7 @@
 {"who":"ryan","say":"Did you ask me here for any specific reason?"}
 {"who":"michael","say":"Uhh, yes, I did, here's the dizzle. I have a very top secret mission for you. I want you to update all the emergency contact information."}
 {"who":"ryan","say":["Why is that secret? ",{"act":"Pam knocks and walks into Michael's office"}]}
-{"who":"michael","say":[{"act":"to Pam"}," Hello, oh God, busy work. Ahh, get away, cretin."]}
+{"who":"michael","to":"pam","say":"Hello, oh God, busy work. Ahh, get away, cretin."}
 {"who":"pam","say":"Umm, I put stickers so you know where to sign."}
 {"who":"michael","say":"Yes, thank you. I know where to sign."}
 {"who":"pam","say":"It's just last year you..."}
@@ -327,7 +327,7 @@
 {"scene":41,"deleted":6}
 {"who":"master","say":["Okay. Gentlemen. ",{"act":"to Michael"}," You ready? ",{"act":"to both Michael and Dwight"}," Okay, listen up."]}
 {"who":"alyssa","say":"Hi, sensei. Hi, Dwight."}
-{"who":"master","say":[{"act":"to camera"}," That's Alyssa. My senpai. She just qualified for regionals."]}
+{"who":"master","manner":"to camera","say":"That's Alyssa. My senpai. She just qualified for regionals."}
 {"scene":42,"deleted":6}
 {"who":"dwight","say":"Alyssa? I guess she's technically the senpai. But nobody really respects her. The only reason she got into regionals was because her competition was a bunch of 13-year-old girls. Put me in that division. Let's see how she does."}
 {"scene":43,"deleted":6}

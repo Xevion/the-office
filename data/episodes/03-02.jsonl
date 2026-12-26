@@ -165,7 +165,7 @@
 {"who":"jim","say":"All right, nice meeting you, Ted. Take care."}
 {"who":"ted","say":"I'll see you soon."}
 {"who":"josh","say":"Yeah, stop by later."}
-{"who":"michael","say":[{"act":"into phone"}," See you in a bit. Bye-bye. ",{"act":"to Dwight"}," May I have a moment of your time please?"]}
+{"who":"michael","manner":"into phone","say":["See you in a bit. Bye-bye. ",{"act":"to Dwight"}," May I have a moment of your time please?"]}
 {"scene":24}
 {"who":"michael","say":"I need you to do something for me."}
 {"who":"dwight","say":"Yes. Anything."}
@@ -278,7 +278,7 @@
 {"scene":38}
 {"who":"alan","say":"See, this one is great, because it can work on a couple of different levels."}
 {"who":"pam","say":"Huh."}
-{"who":"alan","say":[{"act":"French accent"}," Freedom fries for the table."]}
+{"who":"alan","manner":"French accent","say":"Freedom fries for the table."}
 {"who":"pam","say":"Freedom fries. Yeah."}
 {"who":"alan","say":"Yeah. I mean, people always say, like, \"Don't be edgy.\" But I don't know any other way. Yeah, you get it."}
 {"scene":39}

@@ -12,7 +12,7 @@
 {"who":"michael","say":"Heh, okay, weirdo."}
 {"who":"jim","say":"Why is that, why is that weird?"}
 {"who":"michael","say":["She said she was going to give it to him right now. ",{"act":"starts laughing"}]}
-{"who":"jim","say":[{"act":"laughing"}," She's probably going to, cause they sit next to each other."]}
+{"who":"jim","manner":"laughing","say":"She's probably going to, cause they sit next to each other."}
 {"who":"michael","say":"Yeah, they used to."}
 {"who":"jim","say":"Toby works here again."}
 {"who":"michael","say":"Oh, can you imagine?"}

@@ -3,7 +3,7 @@
 {"scene":2}
 {"who":"oscar","say":["Good morning. ",{"act":"clears throat"}]}
 {"who":"angela","say":["Oscar... ",{"act":"sighs"}," can I ask you a question?"]}
-{"who":"oscar","say":[{"act":"whispering"}," Of course, ask me a que- questions."]}
+{"who":"oscar","manner":"whispering","say":"Of course, ask me a que- questions."}
 {"who":"angela","say":"Is it cool in here to you?"}
 {"who":"oscar","say":[{"act":"hoarsely"}," Yes, a little bit. ",{"act":"normal voice"}," Yes."]}
 {"who":"angela","say":"I think the thermostat is acting up again."}
@@ -52,7 +52,7 @@
 {"who":"dwight","say":[{"act":"phone vibrates"}," Oh, look at that. Yeah, he's free anytime. Not a problem."]}
 {"scene":9}
 {"who":"jim","say":"I mean, I can handle any client issues from Philly."}
-{"who":"david-wallace","say":[{"act":"on phone"}," Yeah, but I really need someone in the office. If there's a crisis -- the more I think about it --"]}
+{"who":"david-wallace","manner":"on phone","say":"Yeah, but I really need someone in the office. If there's a crisis -- the more I think about it --"}
 {"who":"jim","say":"Oh, you mean handle it in person. Oh, well, Phyllis and Stanley have agree to cover for me while I'm gone."}
 {"who":"david-wallace","say":"They did?"}
 {"who":"jim","say":"Yep."}
@@ -165,7 +165,7 @@
 {"who":"oscar","say":"I brought you a cookie."}
 {"who":"angela","say":"Oh, thanks, Oscar. You're such an angel."}
 {"scene":19}
-{"who":"oscar","say":[{"act":"talking into phone"}," I just gave her a cookie, and she called me an angel, so... yeah, we're good. Yeah. ",{"act":"exhales"}," We dodged a bullet, yes. Okay. Yeah. Yeah, yeah- Well, I gotta go now, but- Okay, bye. Bye."]}
+{"who":"oscar","manner":"talking into phone","say":["I just gave her a cookie, and she called me an angel, so... yeah, we're good. Yeah. ",{"act":"exhales"}," We dodged a bullet, yes. Okay. Yeah. Yeah, yeah- Well, I gotta go now, but- Okay, bye. Bye."]}
 {"scene":20}
 {"who":"pete","say":"There we go."}
 {"who":"everyone","say":[{"act":"cheers and applause"}]}
@@ -207,7 +207,7 @@
 {"who":"meredith","say":"You? Little Miss Priss? You wouldn't fart on a butterfly."}
 {"who":"pam","say":"No, I wouldn't. I can't even relate to that impulse. But I bet I could get us a customer complaint. I'd like to try."}
 {"who":"nellie","say":"Hmm. Yeah.  All right! Yea, go, Pam! Pam..."}
-{"who":"everyone","say":[{"act":"chanting"}," \"Pam!\""]}
+{"who":"everyone","manner":"chanting","say":"\"Pam!\""}
 {"scene":25}
 {"who":"angela","say":"What? Why did you call me out here?"}
 {"who":"dwight","say":"The target- it's Oscar, isn't it? He and the senator are gaying each other."}
@@ -242,7 +242,7 @@
 {"who":"jim","say":"Still decorative."}
 {"who":"stanley","say":"Is it white wine?"}
 {"who":"jim","say":"No."}
-{"who":"phyllis","say":[{"act":"to customer"}," Can you help me?"]}
+{"who":"phyllis","to":"customer","say":"Can you help me?"}
 {"who":"jim","say":"Don't- don't- don't pole people with knives."}
 {"who":"phyllis","say":[{"act":"groaning while trying to open giant wine bottle"}," ha ha!"]}
 {"who":"jim","say":"Phyllis!  Wow."}
@@ -269,7 +269,7 @@
 {"who":"erin","say":"Okay, the client is Heymont Brake and Tire. They're family-owned, but don't let that take away from your edge!"}
 {"who":"nellie","say":"Come on, Pam, I know you can fail. I see failure in you."}
 {"who":"creed","say":"Remember, you're a scumbag, so you think scummy thoughts. Like this."}
-{"who":"pam","say":[{"act":"into phone"}," Hello, this is Pam Halpert. I'm calling from Dunder-Mifflin. Yes, your paper provider. And I just called to say... your mama is so fat, when she wears red, people yell, \"Hey, kool-aid.\" Yeah, your mama's fat. This is Pam Halpert."]}
+{"who":"pam","manner":"into phone","say":"Hello, this is Pam Halpert. I'm calling from Dunder-Mifflin. Yes, your paper provider. And I just called to say... your mama is so fat, when she wears red, people yell, \"Hey, kool-aid.\" Yeah, your mama's fat. This is Pam Halpert."}
 {"who":"pete","say":"Did she buy it?"}
 {"who":"pam","say":"Basically I couldn't tell, but I think..."}
 {"who":"nellie","say":"Were they angry?"}
@@ -316,7 +316,7 @@
 {"scene":33}
 {"who":"angela","say":"I feel so stupid. I sit next to him every day."}
 {"who":"dwight","say":"You're not stupid. Jazz is stupid."}
-{"who":"angela","say":[{"act":"crying"}," Jazz is stupid!  I mean, just play the right notes!"]}
+{"who":"angela","manner":"crying","say":"Jazz is stupid!  I mean, just play the right notes!"}
 {"who":"dwight","say":"I know. You're gonna be okay, Monkey."}
 {"who":"angela","say":"I don't like your friend Trevor."}
 {"who":"dwight","say":"I don't like him either.  And yet I really like him."}
@@ -325,8 +325,8 @@
 {"who":"phyllis","say":"We're gonna cover for you, ya know."}
 {"who":"stanley","say":[{"act":"chuckles"}]}
 {"who":"jim","say":"Phyllis, what was that?Phyllis are you dreaming, or-"}
-{"who":"stanley","say":[{"act":"laughing"}," I did enjoy grinding your beans, son."]}
-{"who":"phyllis","say":[{"act":"laughing"}," Yeah, we really did peel your grapes."]}
+{"who":"stanley","manner":"laughing","say":"I did enjoy grinding your beans, son."}
+{"who":"phyllis","manner":"laughing","say":"Yeah, we really did peel your grapes."}
 {"who":"jim","say":"This is hilarious, but we're gonna stop with all-"}
 {"who":"stanley","say":"Shuckin' your peas."}
 {"who":"jim","say":"Shuckin' the peas.  You should go back to the first part, though. You are  gonna  cover for me?"}

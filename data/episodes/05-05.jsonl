@@ -338,7 +338,7 @@
 {"scene":43}
 {"who":"oscar","say":"We'll miss you."}
 {"who":"holly","say":"Well, I'll be around."}
-{"who":"oscar","say":[{"act":"chuckling"}," Isn't it a seven-hour drive?"]}
+{"who":"oscar","manner":"chuckling","say":"Isn't it a seven-hour drive?"}
 {"who":"holly","say":"It's not that bad. But if I'm really jonesing to see you guys, I can always fly."}
 {"who":"oscar","say":["I don't know if it'll be shorter to fly. ",{"act":"Holly gasps"}," You have to drive to Boston, right? That's an hour and a half. Get there an hour before the flight. Now you're up two and a half hours. The flight to Philadelphia is an hour fifteen. It's another two and a half hour drive to Scranton, assuming there's no traffic, because...."]}
 {"who":"holly","say":[{"act":"interrupting Oscar"}," Well, I just want to say goodbye. ",{"act":"hugs Oscar"}]}
@@ -363,7 +363,7 @@
 {"who":"darryl","say":[{"act":"talking head"}," I'm driving them up for five times what I would've made at work. I thought I made a good deal. ",{"act":"expression changes from smiling to downcast"}," Then I realized I'm gonna be trapped in a truck with Mike all day."]}
 {"scene":44}
 {"who":"michael","say":[{"act":"playing cat's cradle with Holly"}," Okay, am I grabbing this one?"]}
-{"who":"holly","say":[{"act":"chuckling"}," No, that's not what you're grabbing."]}
+{"who":"holly","manner":"chuckling","say":"No, that's not what you're grabbing."}
 {"who":"michael","say":[{"act":"laughs"}]}
 {"who":"holly","say":"Put....okay...."}
 {"who":"darryl","say":[{"act":"driving truck"}," Hey, y'all are not gonna be playing these little private games all the way."]}
@@ -381,7 +381,7 @@
 {"who":"holly","say":"Were there even cows where you grew up?"}
 {"who":"darryl","say":"Everybody got a government cow."}
 {"who":"michael","say":["Cow surfing. ",{"act":"spots a cow out the window"}," Okay, here we go, there's a cow."]}
-{"who":["holly","darryl"],"as":"{holly} & {darryl}","say":[{"act":"in unison"}," Jackson Five!"]}
+{"who":["holly","darryl"],"as":"{holly} & {darryl}","manner":"in unison","say":"Jackson Five!"}
 {"who":"michael","say":["Oh, shoot! Okay. All right. All right. ",{"act":"throws up hands"}," Pull it over. Here we go."]}
 {"who":"darryl","say":"Here we go. Go get him, Mike!"}
 {"who":"michael","say":[{"act":"reaching to open door"}," I'm gonna do it."]}

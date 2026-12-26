@@ -22,7 +22,7 @@
 {"who":"michael","say":"Yeah, I'm betting one more."}
 {"who":"phyllis","say":"Eleven, wow!"}
 {"who":"michael","say":"Good."}
-{"who":"everyone","say":[{"act":"chanting"}," Stan-ley! Stan-ley! Stan-ley..."]}
+{"who":"everyone","manner":"chanting","say":"Stan-ley! Stan-ley! Stan-ley..."}
 {"who":"michael","say":["Alright, alright. ",{"act":"chanting continues"}]}
 {"scene":2}
 {"who":"oscar","say":"Essentially, what we have here is one of those stories where a mother lifts a car to save her baby."}
@@ -73,10 +73,10 @@
 {"who":"jim","say":"I gotta tell you, this baby is amazing. She gets me out of everything. And I - and I love her. I also love her, very much."}
 {"scene":12}
 {"who":"jim","say":"So some of the co-workers were thinking of going out tonight, but I told them-"}
-{"who":"pam","say":[{"act":"on phone"}," Yes! Yes! I would love to!"]}
+{"who":"pam","manner":"on phone","say":"Yes! Yes! I would love to!"}
 {"who":"andy","say":"Ha! Knew it!"}
 {"scene":13}
-{"who":"pam","say":[{"act":"through phone"}," It's been so long since I've been with adults. I am so excited to see everybody. Creed, Ryan. Oh my God, Stanley! Stanley's going to be there. Yes, oh my God!"]}
+{"who":"pam","manner":"through phone","say":"It's been so long since I've been with adults. I am so excited to see everybody. Creed, Ryan. Oh my God, Stanley! Stanley's going to be there. Yes, oh my God!"}
 {"who":"jim","say":"I did not see this coming."}
 {"scene":14}
 {"who":"andy","say":["Erin, I need you to fax this and get me a confirmation, pronto. ",{"act":"whispering"}," Are you going later?"]}
@@ -397,7 +397,7 @@
 {"who":"dwight","say":"You are an impressive specimen."}
 {"who":"isabel","say":["Thank you. ",{"act":"Dwight and Isabel kiss"}]}
 {"scene":51}
-{"who":"kelly","say":[{"act":"crying"}," Then, I spilled my drink, and they wouldn't give me a refill."]}
+{"who":"kelly","manner":"crying","say":"Then, I spilled my drink, and they wouldn't give me a refill."}
 {"who":"pam","say":"Oh-oh, gosh. Oh."}
 {"who":"jim","say":"You all right?"}
 {"who":"pam","say":"Okay, we have to get home."}

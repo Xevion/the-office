@@ -78,7 +78,7 @@
 {"scene":19}
 {"who":"michael","say":["I would love to live in New York someday. It's a big dream of mine. Work for corporate, with Jan. It'd be awesome. Go to Broadway shows, eat hot dogs. Scranton is great, but New York, is like Scranton on acid, no on speed, no on steroids. ",{"act":"Michael sees it's the end of a street."}," OK, umm, I think, that's either the Hudson or the East, so we're back,  should be back this way. There's a lotta pressure on me right now. It's like Michael Jordan, in the NBA finals. Or, like Stormin' Norman Schwarzkopf, and this presentation is desert storm and as soon as it's over, we will not have to deal with those Iraqis anymore. Let's do it."]}
 {"scene":20}
-{"who":"jim","say":[{"act":"on phone"}," Nah that's alright. Spend money on her, instead of giving it to us. That's fine. No, I didn't even have a seat for you anyway. Yeah, hahaha, alright man, have a good night. Bye."]}
+{"who":"jim","manner":"on phone","say":"Nah that's alright. Spend money on her, instead of giving it to us. That's fine. No, I didn't even have a seat for you anyway. Yeah, hahaha, alright man, have a good night. Bye."}
 {"scene":21}
 {"who":"kevin","say":["Woah, woah ",{"act":"Delivery man with oversized bear"}]}
 {"who":"delivery-man","say":"Phyllis Lapin."}
@@ -133,8 +133,8 @@
 {"who":"kelly","say":"I don't know what he's thinking, but I would just be so psyched if we just dated forever."}
 {"who":"jim","say":["Take it slow. 'Cause it seems like a lot of the time things like that need... ",{"act":"Ryan walks in"}]}
 {"who":"ryan","say":"Soda."}
-{"who":"kelly","say":[{"act":"to Ryan"}," Cool. Hey, so... do you want to... do something tonight? Or..."]}
-{"who":"jim","say":[{"act":"under breath"}," Oh, no, not while I'm here."]}
+{"who":"kelly","to":"ryan","say":"Cool. Hey, so... do you want to... do something tonight? Or..."}
+{"who":"jim","manner":"under breath","say":"Oh, no, not while I'm here."}
 {"who":"kelly","say":"I mean, I know it's Valentine's Day, or whatever, but there's totally no pressure at all, of any kind. What so ever. So..."}
 {"who":"ryan","say":"I can't tonight. I have plans with my friends."}
 {"who":"kelly","say":"OK, That's cool. I completely understand."}

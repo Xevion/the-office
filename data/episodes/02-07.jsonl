@@ -7,7 +7,7 @@
 {"scene":2}
 {"who":"pam","say":"Michael and his jeans.  He gets in them, and I'm not exactly sure what happens.  But I can tell you, he loves the way he looks in those jeans.  I know that's why he started casual Fridays."}
 {"scene":3}
-{"who":"pam","say":[{"act":"to Ryan"}," I'll take those. Thanks. ",{"act":"throws jeans under her desk"}]}
+{"who":"pam","to":"ryan","say":["I'll take those. Thanks. ",{"act":"throws jeans under her desk"}]}
 {"scene":4}
 {"who":"jan","say":"This is a projection of the county's needs..."}
 {"who":"michael","say":"Wow, graphs and charts, somebody's really been doing their homework.  Looks like USA Today."}
@@ -45,7 +45,7 @@
 {"who":"michael","say":["Ok, let's do this thing.  ",{"act":"to Pam"}," Wish us luck."]}
 {"who":"dwight","say":"Good luck, Michael. Good luck, Jan."}
 {"who":"jan","say":"Thank you."}
-{"who":"michael","say":[{"act":"under his breath"}," Kiss ass.  Ok, probably going to go late tonight.  Burning the midnight tequila.  So, I think you could all just take off now."]}
+{"who":"michael","manner":"under his breath","say":"Kiss ass.  Ok, probably going to go late tonight.  Burning the midnight tequila.  So, I think you could all just take off now."}
 {"who":"jan","say":"Michael, shouldn't take more than an hour."}
 {"who":"michael","say":"Well..."}
 {"who":"jan","say":"Do you always shut down the entire office when you leave for an hour?"}
@@ -99,7 +99,7 @@
 {"who":"christian","say":"Right.  Well, Lackawanna County has not been immune to the slow economic growth over the past five years.  So for us, the name of the game is budget reduction-"}
 {"who":"michael","say":"Awesome blossom."}
 {"who":"jan","say":"What?"}
-{"who":"michael","say":[{"act":"to Christian"}," I think we should share an Awesome Blossom, what do you say?   They are awesome. Want to, Christian, blossom?"]}
+{"who":"michael","to":"christian","say":"I think we should share an Awesome Blossom, what do you say?   They are awesome. Want to, Christian, blossom?"}
 {"who":"christian","say":"Sure."}
 {"who":"michael","say":["Ok, it's done. Actually, ",{"act":"turns around"}," Megan, may we have an Awesome Blossom, please, extra awesome?  Now it's done."]}
 {"who":"jan","say":"So-"}
@@ -135,7 +135,7 @@
 {"scene":18}
 {"who":"michael","say":"First guy says \"Well, I'm an astronaut, so I drive a Saturn\".  And the second guy says, \"Well, I am a pimp, so I drive a cheap Escort\".  And the third guy says \"I gotcha both beat, I'm a proctologist, so I drive a brown Probe\"."}
 {"who":"christian","say":["Ohhh no! ",{"act":"laughs"}," Oh my God, that's funny!  I almost had Awesome Blossom coming out of my nose!"]}
-{"who":"jan","say":[{"act":"to waitress"},"  Excuse me, could I have a vodka tonic, please?"]}
+{"who":"jan","to":"waitress","say":"Excuse me, could I have a vodka tonic, please?"}
 {"scene":19}
 {"who":"jim","say":"Do we all have our copy of \"Threat Level: Midnight\", by Michael Scott?"}
 {"who":"everyone","say":"Yeah, yeah."}
@@ -162,9 +162,9 @@
 {"who":"michael","say":"Did somebody say \"baby back ribs\"?  Hmmm? Hmmmmm?"}
 {"who":"jan","say":"I don't think Christian has time for that."}
 {"who":"christian","say":"I have time."}
-{"who":"michael","say":[{"act":"singing"}," I want my baby back, baby back, baby back ",{"act":"Christian laughs"}]}
-{"who":["michael","christian"],"as":"{michael} and {christian}","say":[{"act":"singing"}," I want my baby back, baby back, baby back-"]}
-{"who":"michael","say":[{"act":"singing"}," Chili's baby back ribs..."]}
+{"who":"michael","manner":"singing","say":["I want my baby back, baby back, baby back ",{"act":"Christian laughs"}]}
+{"who":["michael","christian"],"as":"{michael} and {christian}","manner":"singing","say":"I want my baby back, baby back, baby back-"}
+{"who":"michael","manner":"singing","say":"Chili's baby back ribs..."}
 {"scene":23}
 {"who":"jim","say":[{"act":"reading the screenplay"}," Inside the FBI, Agent Michael Scarn sits with his feet up on his desk.  Catherine Zeta Jones enters."]}
 {"who":"phyllis","say":"Sir, you have some messages."}

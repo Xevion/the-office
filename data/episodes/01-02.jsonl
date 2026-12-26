@@ -211,10 +211,10 @@
 {"who":"michael","say":["Oh! Welcome to my convenience store. Would you like some googi googi? I have some very delicious googi, googi, only 99 cents plus tax. Try my googi, googi. ",{"act":"Lowering voice"}," Try my googi, googi. ",{"act":"High-pitched voice"}," Try my googi, googi. Try my... ",{"act":"slap!"}]}
 {"who":"michael","say":[{"act":"trying not to cry"}," All right! All right! Yes! That was great, she gets it! Now she knows what it's like to be a minority."]}
 {"scene":26}
-{"who":"jim","say":[{"act":"on the phone"}," Mr. Decker, we didn't lose your sale today, did we? Excellent. OK. Let me just get your... what's that? No, we didn't close last time. I just need your... Oh. W-What code were you given? Oh, OK. That's actually another salesman here. I can redo it if you want to do that. Oh, he gave you a discount? No, I don't blame you."]}
+{"who":"jim","manner":"on the phone","say":"Mr. Decker, we didn't lose your sale today, did we? Excellent. OK. Let me just get your... what's that? No, we didn't close last time. I just need your... Oh. W-What code were you given? Oh, OK. That's actually another salesman here. I can redo it if you want to do that. Oh, he gave you a discount? No, I don't blame you."}
 {"scene":27}
 {"who":"michael","say":"I just hated it when that guy was in here. Mr. Brown, if that was his real name. I mean, he had never met any of us before, and here he was telling us how to do our thing. I just wanted... I just wanted to do it our way. You know? On our own. Man I should have gotten some food."}
-{"who":"kevin","say":[{"act":"Italian accent"},"Maybe some spagh-etti."]}
+{"who":"kevin","manner":"Italian accent","say":"Maybe some spagh-etti."}
 {"who":"michael","say":"Okay, Kevin. You can take that off that thing, OK? That would really, really have shown him up, wouldn't it? If I'd brought in some burritos or some colored greens. Or some pad Thai. I love pad Thai."}
 {"who":"stanley","say":"It's collard greens."}
 {"who":"michael","say":"What?"}
@@ -274,7 +274,7 @@
 {"who":"pam","say":"Yeah, um, there's good things about Michael. He uh, uh... Yeah, definitely. Um..."}
 {"scene":36,"deleted":5}
 {"who":"michael","say":"\"In this way, I can truly be a hero. Signed, Daffy Duck.\""}
-{"who":"michael","say":[{"act":"laughing"}," He's going to lose it when he reads that. Doh! Hogan! Not again, Hogan! Get Col. Burkhalter on the phone! ",{"act":"laughing"}," I'm kind of a Hogan around here. And kind of, Jan is kind of Col. Burkhalter, then Dwight is Schultz. But, it's... Oh, God. We have fun. We have fun. 'Cause he's gonna be pissed. ",{"act":"making voice"}," No doubt about it."]}
+{"who":"michael","manner":"laughing","say":["He's going to lose it when he reads that. Doh! Hogan! Not again, Hogan! Get Col. Burkhalter on the phone! ",{"act":"laughing"}," I'm kind of a Hogan around here. And kind of, Jan is kind of Col. Burkhalter, then Dwight is Schultz. But, it's... Oh, God. We have fun. We have fun. 'Cause he's gonna be pissed. ",{"act":"making voice"}," No doubt about it."]}
 {"scene":37,"deleted":6}
 {"who":"dwight","say":"What you doing?"}
 {"who":"jim","say":"Freecell."}
@@ -287,7 +287,7 @@
 {"scene":38,"deleted":7}
 {"who":"michael","say":["Are we going?  ",{"act":"Dwight puts four fingers in front of the camera to start a countdown"}," Don't do that. Just say action when we're ready."]}
 {"who":"dwight","say":"Dunder Mifflin, Michael Scott, Diversity Tomorrow, take four. And action."}
-{"who":"michael","say":[{"act":"mumbling"}," Should I... turn, no. Do it again."]}
+{"who":"michael","manner":"mumbling","say":"Should I... turn, no. Do it again."}
 {"who":"dwight","say":"Diversity Tomorrow, take five. Action."}
 {"who":"michael","say":"Hi. I'm Michael Scott. I'm in charge of Dunder Mifflin Paper Products here in Scranton, Pennsylvania but I'm also the founder of Diversity Tomorrow, because today is almost over. Abraham Lincoln once said that, \"If you're a racist, I will attack you with the North.\" And those are the principles... Damn it. Okay, sorry. Don't laugh; please don't laugh this time Dwight. You're... it's, it's bugging me. Let me give myself a countdown, ready? Three, two, one."}
 {"who":"dwight","say":"Take six."}

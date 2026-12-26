@@ -70,7 +70,7 @@
 {"scene":10}
 {"who":"dwight","say":"I was in Los Angeles last year. Jim tricked me into thinking I'd won a walk-on part on NCIS, but that's not important. While I was being kicked off the lot, I saw food trucks everywhere. Everyone in Los Angeles eats from them. And nobody calls them restaurants."}
 {"scene":11}
-{"who":"oscar","say":[{"act":"whispering"}," Guys, I don't know how many of you have seen- Gabe? Bring it in. I don't know how many of you have seen a premature baby before. It's going to be really tiny, so please don't say anything offensive."]}
+{"who":"oscar","manner":"whispering","say":"Guys, I don't know how many of you have seen- Gabe? Bring it in. I don't know how many of you have seen a premature baby before. It's going to be really tiny, so please don't say anything offensive."}
 {"who":"kevin","say":"Got that, bimbo?"}
 {"who":"erin","say":["Got it, bimbo. ",{"act":"Oscar knocks at the door"}]}
 {"who":"angela","say":"Yes?"}
@@ -152,7 +152,7 @@
 {"who":"andy","say":"His car broke down. So he called me, 'cause I live near the courthouse."}
 {"who":"dwight","say":"Wait, wait. You live by the courthouse. So you drove from near the courthouse, out to Jim's house, and then back to the courthouse?"}
 {"who":"andy","say":"Thirty minutes out, thirty minutes back, easy hour. And I would watch that cute little tushie scurry up those courthouse stairs every morning and that was that."}
-{"who":"phyllis","say":[{"act":"to Ernesto"}," I'm sorry, do you have any American Mexican food?"]}
+{"who":"phyllis","to":"ernesto","say":"I'm sorry, do you have any American Mexican food?"}
 {"scene":17}
 {"who":"andy","say":"We're getting buried out there. What was that stuff about the car breaking down?"}
 {"who":"jim","say":"Well, I think you handled it pretty well."}
@@ -192,7 +192,7 @@
 {"who":"andy","say":["I know what I said. Jim, you're in deep doo-doo. Do you understand? I have one thing to say to you, and I'm going to say it in front of this whole office. Look me in the eye. ",{"act":"gives Jim a limp slap"}]}
 {"who":"dwight","say":["That's it? This is crap! ",{"act":"dumps the box on Jim's desk and leaves"}]}
 {"scene":21}
-{"who":"gabe","say":[{"act":"on voicemail"}," You've reached Gabe Lewis, I'm currently indisposed. Leave me a message. Ciao. ",{"act":"beep"}]}
+{"who":"gabe","manner":"on voicemail","say":["You've reached Gabe Lewis, I'm currently indisposed. Leave me a message. Ciao. ",{"act":"beep"}]}
 {"who":"dwight","say":"Gabe, it's Dwight again. Highest priority, triple-urgent. Call me. Immediately. That means ASAP."}
 {"scene":22}
 {"who":"dwight","say":"I'm gonna find Gabe, tell him what Jim did and let the little stickler do what he does best: stickle."}
@@ -242,7 +242,7 @@
 {"who":"senator-lipton","say":"Still. Still."}
 {"who":"angela","say":"You won't see-"}
 {"scene":28}
-{"who":"jim","say":[{"act":"to Cece"}," You want a giraffe?"]}
+{"who":"jim","to":"cece","say":"You want a giraffe?"}
 {"scene":29}
 {"who":"jim","say":"Yes, I am brining my kids in to help me get out of this hole. And you all remember my beautiful wife, Pam."}
 {"who":"pam","say":"Hi. Wow, I really thought I'd be more excited to be here."}
@@ -386,7 +386,7 @@
 {"who":"jim","say":"I'm not-"}
 {"who":"stanley","say":["EAT IT! ",{"act":"Jim begins eating black licorice"}]}
 {"scene":40}
-{"who":"jim","say":[{"act":"on phone"}," They hate me, Pam."]}
+{"who":"jim","manner":"on phone","say":"They hate me, Pam."}
 {"who":"pam","say":"They don't hate you."}
 {"who":"jim","say":"No, it's bad. Darryl canceled go-karting...."}
 {"who":"pam","say":"When were you going go-karting with Darryl?"}
@@ -408,7 +408,7 @@
 {"who":"darryl","say":"You hired your actor friend to come here as a cop?"}
 {"who":"andy","say":"That is so offensive and ridiculous. I-"}
 {"who":"darryl","say":["So if I started singing \"Down By the Old Mill Stream\", you couldn't join me in a three part harmony. ",{"act":"Andy and Officer Foley shake their heads no, Darryl begins singing"}," Down by the, down by the, down by the...."]}
-{"who":["andy","darryl","officer-foley"],"as":"{andy}, {darryl} & {officer-foley}","say":[{"act":"singing"}," Old mill stream. When I first met you, down by the old mill stream ",{"act":"Andy & Foley hold \"stream\""}]}
+{"who":["andy","darryl","officer-foley"],"as":"{andy}, {darryl} & {officer-foley}","manner":"singing","say":["Old mill stream. When I first met you, down by the old mill stream ",{"act":"Andy & Foley hold \"stream\""}]}
 {"who":"darryl","say":[{"act":"Low singing"}," Old, mill, stream."]}
 {"who":"andy","say":"Ho hah!....oh, shoot."}
 {"who":"darryl","say":"Mm hmm."}

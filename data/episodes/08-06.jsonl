@@ -6,7 +6,7 @@
 {"who":"andy","say":"Every office needs an end of the day tradition. Something to tell you the day is over.  Otherwise, you go home and the night just feels like more day.  It's weird."}
 {"scene":3}
 {"who":"andy","say":"Closing time"}
-{"who":"jim","say":[{"act":"On phone"}," ...W R K."]}
+{"who":"jim","manner":"On phone","say":"...W R K."}
 {"who":"andy","say":"One last call for alcohol so finish your whiskey and beer."}
 {"who":"jim","say":"Uh no it's W R K, as in kitten.  Oh my boss is singing Closing Time, maybe that's what you are hearing."}
 {"who":"andy","say":"Come on pam!"}
@@ -15,11 +15,11 @@
 {"who":"pam","say":["Let's see. Andy has been manager for a hundred and five days. Which means I've heard 'Closing Time' a hundred and five times. ",{"act":"nods and shakes head"}," Still don't know the words. Tah wa Ta way hm hm home and home and home."]}
 {"scene":5}
 {"who":"andy","say":["I know who I want to take me home. I know who I want to take me home. ",{"act":"Pulls towel through legs"}," I know who I want to take me home. ",{"act":"Spins Meredith in chair"}," Take me hooo...hooome! You know what fine! I try to start fun traditions for you guys, but if you don't want to sing... no traditions!"]}
-{"who":"stanley","say":[{"act":"singing"}," Closing time every new beginning..."]}
+{"who":"stanley","manner":"singing","say":"Closing time every new beginning..."}
 {"scene":6}
 {"who":"stanley","say":"I've never heard that song before. And once I heard it, I did not care for it, but that song means it's time to go home. Now...it's my favorite song."}
 {"scene":7}
-{"who":["andy","stanley"],"as":"{andy}/{stanley}","say":[{"act":"singing"}," Every new beginning comes from some other beginnings end."]}
+{"who":["andy","stanley"],"as":"{andy}/{stanley}","manner":"singing","say":"Every new beginning comes from some other beginnings end."}
 {"who":"stanley","say":"Goodnight."}
 {"scene":8}
 {"who":"andy","say":"Whose your favorite iron chef?"}
@@ -28,7 +28,7 @@
 {"who":"robert","say":"The ticketing software paints a picture of a sloppy, careless, error prone office."}
 {"who":"andy","say":"Well the monitoring software is a double edged sword. Sometimes..."}
 {"who":"dwight","say":[{"act":"runs in and interrupts"}," Sorry, go ahead."]}
-{"who":"robert","say":[{"act":"to dwight"}," Did you need something from us?"]}
+{"who":"robert","to":"dwight","say":"Did you need something from us?"}
 {"who":"dwight","say":["Wha...Yes. Your attention. Uh because... No that is all. ",{"act":"walks out"}]}
 {"scene":9}
 {"who":"dwight","say":"Last night I dreamed that the number two was the most valued number in the world. The vice president had all the power. Athletes fought for silver medals. Women were considered the best gender. And stadiums of fans shouted \"We're number two!'. As with all my dreams, I'm guessing it was about my fear of immigrants."}
@@ -240,7 +240,7 @@
 {"who":"jim","say":"Exactly. Here we go. Let's do it."}
 {"scene":33}
 {"who":"pam","say":["Are you okay, Kevin? ",{"act":"Kevin gives thumbs down"}]}
-{"who":"andy","say":[{"act":"to Dwight"}," Where you going?"]}
+{"who":"andy","to":"dwight","say":"Where you going?"}
 {"who":"dwight","say":"In. I'm hungry."}
 {"who":"pam","say":"Uh, could we come in too? Just for some water."}
 {"who":"dwight","say":"Okay. Take off your shoes. Except you Kevin, they stay on."}
@@ -250,7 +250,7 @@
 {"who":"val","say":"That's too much Doodle and not enough Lab."}
 {"who":"darryl","say":"Yeah, when are they gonna do a Labradoodle that's just Lab?"}
 {"who":"val","say":"That's what I'm sayin'."}
-{"who":"gabe","say":[{"act":"to Val"}," Hey. You're welcome."]}
+{"who":"gabe","to":"val","say":"Hey. You're welcome."}
 {"who":"val","say":"Thanks for the coffee."}
 {"who":"gabe","say":"So, tonight I was thinking, I'm gonna go to the cemetery. I'm gonna drink a little wine and I thought maybe you'd like to come with me."}
 {"who":"val","say":"Are you asking me on a date?"}

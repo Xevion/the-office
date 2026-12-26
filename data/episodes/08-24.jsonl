@@ -239,7 +239,7 @@
 {"who":"andy","say":"Erin, come- Come on. You know I've been talking to David Wallace."}
 {"who":"toby","say":"Do you see David Wallace in the room right now?"}
 {"scene":31}
-{"who":"dwight","say":[{"act":"into phone"}," Operation Phoenix is a go. Just get the car ready."]}
+{"who":"dwight","manner":"into phone","say":"Operation Phoenix is a go. Just get the car ready."}
 {"scene":32}
 {"who":"kelly","say":"Now you look at me like you're adoring me, I'm gonna look at the camera like I don't even know you're there."}
 {"who":"ravi","say":"I do adore you."}

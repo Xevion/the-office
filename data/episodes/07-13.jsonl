@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"david-brent","say":"Oh, sorry, mate."}
-{"who":"michael","say":[{"act":"English accent"}," Oh, sorry, mate. Excuse me. Mate."]}
-{"who":"david-brent","say":[{"act":"laughing"}," What you doing?"]}
+{"who":"michael","manner":"English accent","say":"Oh, sorry, mate. Excuse me. Mate."}
+{"who":"david-brent","manner":"laughing","say":"What you doing?"}
 {"who":"michael","say":"English?"}
 {"who":"david-brent","say":"You picked on the wrong person, I can tell you that."}
 {"who":"michael","say":"Oh no no, I'm not picking on you at all. You're English, correct?"}
@@ -57,7 +57,7 @@
 {"who":"jim","say":"I just have a meeting, uh, outside the office."}
 {"who":"dwight","say":"Hey."}
 {"who":"jim","say":"Hey."}
-{"who":"dwight","say":[{"act":"to Erin"}," How are the marks?"]}
+{"who":"dwight","to":"erin","say":"How are the marks?"}
 {"scene":9}
 {"who":"dwight","say":"What are some of your small business ideas?"}
 {"who":"older-guy","say":"I was thinking we could buy up of abandoned mine shafts."}
@@ -93,7 +93,7 @@
 {"who":"holly","say":"Maybe Mikanos ran away to join the Italian circus."}
 {"who":"michael","say":"Okay, yeah, like a character history. Good. Tom Hanks does that."}
 {"scene":14}
-{"who":"erin","say":[{"act":"muttering"}," Down... there. ",{"act":"to Pam"}," Is \"jlp\" a word?"]}
+{"who":"erin","manner":"muttering","say":["Down... there. ",{"act":"to Pam"}," Is \"jlp\" a word?"]}
 {"who":"pam","say":"\"Jelp?\" J-e-l-p?"}
 {"who":"erin","say":"No, j-l-p. Like, \"I jlp... I jlp you!\""}
 {"who":"pam","say":"I don't think that's a word."}
@@ -198,7 +198,7 @@
 {"who":"michael","say":"She will have a greekaccino."}
 {"who":"hank","say":"I don't know what that is."}
 {"who":"michael","say":"It..."}
-{"who":"holly","say":[{"act":"with accent"}," It's a very strong coffee with milk from a goat."]}
+{"who":"holly","manner":"with accent","say":"It's a very strong coffee with milk from a goat."}
 {"who":"michael","say":[{"act":"laughs"}," I can't believe-ee. It's a miracle. She can talk!"]}
 {"who":"holly","say":"No more brain damage."}
 {"who":"michael","say":"No more brain damage!"}
@@ -220,7 +220,7 @@
 {"who":"guy","say":"Well, I started my own golf supply company."}
 {"who":"dwight","say":[{"act":"unimpressed"}," Really?"]}
 {"who":"guy","say":"It's taken off faster than I expected, so I came here to learn about creating manageable growth."}
-{"who":"dwight","say":[{"act":"quietly"}," Phyllis?"]}
+{"who":"dwight","manner":"quietly","say":"Phyllis?"}
 {"who":"phyllis","say":"Hmm?"}
 {"who":"dwight","say":"Some of these people are for real."}
 {"scene":35}
@@ -232,13 +232,13 @@
 {"who":"andy","say":"Excuse me."}
 {"who":"dwight","say":"I got it. I got it."}
 {"who":"andy","say":[{"act":"turning towards Darryl"}," Hey, do you need a lozenge?"]}
-{"who":"darryl","say":[{"act":"whispering"}," They're a bunch of jackals."]}
+{"who":"darryl","manner":"whispering","say":"They're a bunch of jackals."}
 {"who":"andy","say":"What?"}
 {"who":"darryl","say":"They left you in the lurch, and if they want to jump in, it means you're almost there. You did this. Bring it home."}
-{"who":"andy","say":[{"act":"to Dwight, Stanley, and Phyllis"},":"]}
+{"who":"andy","to":["dwight","stanley","phyllis"],"say":":"}
 {"scene":36}
 {"who":"andy","say":["Hi. Hope you enjoyed your lunch. Welcome back. ",{"act":"to Michael and Holly"}," Ooh. Well, hello. Welcome to the seminar. Hey, man. What's goin' on?"]}
-{"who":"dwight","say":[{"act":"whispering"}," You're gonna blow it."]}
+{"who":"dwight","manner":"whispering","say":"You're gonna blow it."}
 {"who":"andy","say":"Maybe. Only maybe."}
 {"scene":37}
 {"who":"oscar","say":"We got it! Wow! We got it!"}
@@ -252,7 +252,7 @@
 {"scene":38}
 {"who":"erin","say":"I played \"ape.\""}
 {"scene":39}
-{"who":"jim","say":[{"act":"on phone"}," I just want to make a point to that last caller. I disagree. I don't think it is the running game at all. I think we do have to make a few moves in this off-season."]}
+{"who":"jim","manner":"on phone","say":"I just want to make a point to that last caller. I disagree. I don't think it is the running game at all. I think we do have to make a few moves in this off-season."}
 {"scene":40}
 {"who":"andy","say":"Wow! What a day, right? Guess you guys are probably ready to go. And you got my business card, so..."}
 {"who":"michael","say":[{"act":"as Mikanos"}," Dah, dah, dah, dah, dah. You know, I like you. I'm going to give you my secret gyro recipe. Come out here since it's a secret, and I'll tell you. ",{"act":"exits conference room"}," ",{"act":"normal voice"}," All, you have to close right now."]}
@@ -284,7 +284,7 @@
 {"who":"andy","say":["Yes! Awesome! All right, anyone else? ",{"act":"younger guy raises hand"}," Sold! Anybody else? ",{"act":"older guy raises hand"}," Yes! All right!"]}
 {"who":"kelly","say":"Yeah bitch."}
 {"who":"andy","say":"Good choice. The rest of you are dead to me. You made the stupidest decision of your life."}
-{"who":"michael","say":[{"act":"quietly"}," No, no, no."]}
+{"who":"michael","manner":"quietly","say":"No, no, no."}
 {"who":"andy","say":"But it was a pleasure meeting you, and you've got my information, so feel free to call anytime."}
 {"who":"kelly","say":"Whoo!"}
 {"scene":44}
@@ -311,7 +311,7 @@
 {"who":"dwight","say":"Andy. I didn't think you had it in ya."}
 {"who":"andy","say":"Well, I guess when you looked in me, you forgot about my balls. They're on the outside. Don't how you missed 'em."}
 {"scene":46}
-{"who":"holly","say":[{"act":"with accent"}," Wonderful seminar!"]}
+{"who":"holly","manner":"with accent","say":"Wonderful seminar!"}
 {"who":"michael","say":[{"act":"as Mikanos"}," Almost as good as the first day when we first met. You are the love of my life. Come to me, Necropolis. Put your lips on my lips. Come on."]}
 {"who":"holly","say":"Michael, I should get back to work."}
 {"who":"michael","say":["What? Come on. It's time for grapes. ",{"act":"regular voice"}," Real fun day."]}

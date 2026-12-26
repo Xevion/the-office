@@ -52,7 +52,7 @@
 {"who":"lady","say":"How much for the slip and slide?"}
 {"who":"michael","say":"Get lost."}
 {"scene":8}
-{"who":"michael","say":[{"act":"on phone"}," Yes, hello Mr. Flax this is Michael Scott, your daughter's boss. I am calling because I am going to have to fire your daughter Holly because she is such a terrible employee. I'm just kidding. I'm kidding. I'm actually calling because I'm in love with her. I love your daughter, and I have for some time. And I would like to discuss my intentions with you... which are to ask her to marry me. And I was just hoping you would give me your approval. And this isn't a joke. So call me back, when you get this. And I look forward to speaking. Thank you."]}
+{"who":"michael","manner":"on phone","say":"Yes, hello Mr. Flax this is Michael Scott, your daughter's boss. I am calling because I am going to have to fire your daughter Holly because she is such a terrible employee. I'm just kidding. I'm kidding. I'm actually calling because I'm in love with her. I love your daughter, and I have for some time. And I would like to discuss my intentions with you... which are to ask her to marry me. And I was just hoping you would give me your approval. And this isn't a joke. So call me back, when you get this. And I look forward to speaking. Thank you."}
 {"scene":9}
 {"who":"kelly","say":"Are you serious? A half used candle? Get out of here Dwight. You're blocking my table with your giant body."}
 {"who":"dwight","say":"Oh, cause there's a huge line of people waiting in line who want your spinster chotskies."}
@@ -253,7 +253,7 @@
 {"who":"ryan","say":"Nice."}
 {"who":"jim","say":["Not bad right. ",{"act":"swinging golf club"}]}
 {"who":"ryan","say":"Can't really tell the..."}
-{"who":"jim","say":[{"act":"to Dwight"}," Nice."]}
+{"who":"jim","to":"dwight","say":"Nice."}
 {"who":"dwight","say":["I know right...",{"act":"sees Jim's beans"}," what the?"]}
 {"who":"jim","say":"Oh my God."}
 {"who":"dwight","say":"That... that's impossible."}

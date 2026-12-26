@@ -2,9 +2,9 @@
 {"who":"kevin","say":"At least once a year, I like to bring in some of my Kevin's Famous Chili.  The trick is to undercook the onions.  Everybody is going to get to know each other in the pot.  I'm serious about this stuff.  I'm up the night before pressing garlic and dicing whole tomatoes.  I toast my own Ancho chilies.  It's a recipe passed down from Malone's for generations.  It's probably the thing I do best."}
 {"scene":2}
 {"who":"michael","say":"Someone is returning!  He started his own company, and now he's back.  Who could it be? I'll give you a hint.  He is a man.  A man you have missed with all your heart.  A man who has ruined all other men for you.  Who is it?"}
-{"who":"ryan","say":[{"act":"whispering"}," Who is it?"]}
-{"who":"pam","say":[{"act":"whispering"}," Who is it?"]}
-{"who":"michael","say":[{"act":"whispering"}," It's Michael Scott.  ",{"act":"applause; Michael jumps through sign"}," Hold it up.  Conference room, five minutes."]}
+{"who":"ryan","manner":"whispering","say":"Who is it?"}
+{"who":"pam","manner":"whispering","say":"Who is it?"}
+{"who":"michael","manner":"whispering","say":["It's Michael Scott.  ",{"act":"applause; Michael jumps through sign"}," Hold it up.  Conference room, five minutes."]}
 {"scene":3}
 {"who":"michael","say":["Well, I guess the first order of business is to welcome back me, and Pam and Ryan.  ",{"act":"scattered applause"}," And how about casual Friday again, huh?  Reinstituting casual Friday?  You all look great.  What I want to do right now is try something a little different.  I'm going to throw it out there, starting with this meeting.  I want you guys to run it.  I want you to say whatever you want,  take it away.  Your meeting."]}
 {"who":"dwight","say":[{"act":"after a few moments of silence"},"  Wh-what are you doing?"]}
@@ -33,7 +33,7 @@
 {"who":"dwight","say":"You were bought out.  So the company then bought out all of the stolen clients."}
 {"who":"michael","say":"Okay, Dwight.  Let me explain something to you.  I set the rules and you follow them.  Blindly. Okay?   And if you have a problem with that then you can talk to our complaint department.  It's a trash can."}
 {"scene":6}
-{"who":"meredith","say":[{"act":"to Ryan"}," Don't fall in love with me, kid."]}
+{"who":"meredith","to":"ryan","say":"Don't fall in love with me, kid."}
 {"scene":7}
 {"who":"pam","say":[{"act":"laughs"},"  Boscov's at the Steamtown Mall?"]}
 {"who":"phyllis","say":"It sure looked good on the mannequin."}
@@ -312,7 +312,7 @@
 {"who":"pam","say":"No, okay."}
 {"who":"michael","say":"I'm sorry, sorry."}
 {"who":"pam","say":["Okay, I get it. ",{"act":"Michael laughs"}," Why are you giggling?  Is this a joke?  ",{"act":"Michael continues to laugh"}," Michael, is this- did I get the job?"]}
-{"who":"michael","say":[{"act":"laughing"}," Yes, you did."]}
+{"who":"michael","manner":"laughing","say":"Yes, you did."}
 {"who":"pam","say":"I did?"}
 {"who":"michael","say":"Yep."}
 {"who":"pam","say":"For real, you're not kidding?"}
@@ -320,7 +320,7 @@
 {"who":"pam","say":"I did?"}
 {"who":"michael","say":"No, you're the best person for the job.  You're going to be great."}
 {"who":"pam","say":"Oh, Michael, thank you.  Thank you."}
-{"who":"michael","say":[{"act":"laughing"}," Oh, oh!"]}
+{"who":"michael","manner":"laughing","say":"Oh, oh!"}
 {"who":"pam","say":"Thank you.  You will not be sorry."}
 {"who":"michael","say":"You should have seen your face.  Oh man! Oh, that was classic."}
 {"who":"pam","say":["Oh. ",{"act":"laughing"}," I really thought I didn't get it."]}

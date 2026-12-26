@@ -11,7 +11,7 @@
 {"scene":6}
 {"who":"dwight","say":[{"act":"in Staples uniform"}," I got this job to make some money while I continue my employment search. And uh, it's fine for the time being. Oops. Break's over."]}
 {"scene":7}
-{"who":"andy","say":[{"act":"to Ryan"}," Big Turkey. ",{"act":"cellphone plays \"Rockin' Robin\""}]}
+{"who":"andy","to":"ryan","say":["Big Turkey. ",{"act":"cellphone plays \"Rockin' Robin\""}]}
 {"who":"jim","say":"Is that you singing?"}
 {"who":"andy","say":"All four parts. Recorded it on my computer. It took me forever."}
 {"who":"jim","say":"Nice job."}
@@ -140,7 +140,7 @@
 {"scene":27}
 {"who":"paris","say":"I don't like him, his giant head, or his beady little eyes. That's all I got to say on the matter."}
 {"scene":28}
-{"who":"andy","say":[{"act":"singing"}," In your he-ead, in your he-eyd-ed. Zombie. Zombie. Zombie. Ey, ey, ey, ey. In your he-eyd-ed."]}
+{"who":"andy","manner":"singing","say":"In your he-ead, in your he-eyd-ed. Zombie. Zombie. Zombie. Ey, ey, ey, ey. In your he-eyd-ed."}
 {"who":"jim","say":"Would you like to pull a prank on Andy?"}
 {"who":"pam","say":"Oh, I'm kind of in the middle of -- yes please."}
 {"who":"jim","say":"Okay, good. Stay right here."}
@@ -187,7 +187,7 @@
 {"who":"pam","say":"Yeah."}
 {"who":"andy","say":"Sure? Okay."}
 {"scene":35}
-{"who":"dwight","say":[{"act":"to customer"}," Well, that question is meaningless. Just go with the copy paper. It's your funeral. See how that works out for you."]}
+{"who":"dwight","to":"customer","say":"Well, that question is meaningless. Just go with the copy paper. It's your funeral. See how that works out for you."}
 {"who":"michael","say":"Hey."}
 {"who":"dwight","say":"Hey."}
 {"who":"michael","say":"What's up?"}
@@ -208,7 +208,7 @@
 {"scene":36}
 {"who":"jim","say":[{"act":"inspecting the hole in the wall"}," Oh my God, that's half-inch drywall."]}
 {"who":"pam","say":["I think we broke his brain. ",{"act":"they both snicker"}]}
-{"who":"jim","say":[{"act":"imitating Andy"}," \"It's not freakin' funny!\""]}
+{"who":"jim","manner":"imitating Andy","say":"\"It's not freakin' funny!\""}
 {"scene":37}
 {"who":"angela","say":"Are you enjoying your fiesta?"}
 {"who":"oscar","say":["Actually, yeah. I didn't think I would, but turns out -- ",{"act":"Angela walks away"}," it's great."]}

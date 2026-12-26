@@ -65,7 +65,7 @@
 {"who":"michael","say":"Shaaa-shut up. Hello."}
 {"who":"kelly","say":"What happened? Is there a ring?"}
 {"who":"michael","say":["So... high five me. We're back. To a happy... ",{"act":"grabs Holly's hand"}," look at those! Mittens. Are those a present?"]}
-{"who":"kelly","say":[{"act":"whispering"}," Come on!"]}
+{"who":"kelly","manner":"whispering","say":"Come on!"}
 {"who":"holly","say":"They're warm."}
 {"who":"michael","say":"They're so fuzzy and warm! Let me feel those. Let me feel that. Put 'er there. Give me a good firm... ooh! That's a good firm handshake. You're hired! Yes, let's get right into the Anderson account, shall we? Yes, yes, right away."}
 {"who":"dwight","say":"Hey, hey, hey. Want me to crank the thermostat up to 90, smoke her out? She can't keep those mittens on forever."}
@@ -131,14 +131,14 @@
 {"who":"holly","say":"Yeah."}
 {"who":"michael","say":"That is neat."}
 {"who":"holly","say":"I got it for Christmas. I'm so out of my league here."}
-{"who":"michael","say":[{"act":"imitating E.T."}," E.T. phone Holly. Holly like phone?"]}
-{"who":"holly","say":[{"act":"imitating E.T."}," Holly misses old phone."]}
-{"who":"michael","say":[{"act":"imitating E.T."}," Why?"]}
-{"who":"holly","say":[{"act":"imitating E.T."}," New phone is confusing. Gets bad reception."]}
-{"who":"michael","say":[{"act":"imitating E.T."}," Bummer."]}
-{"who":"holly","say":[{"act":"imitating E.T."}," Bummer."]}
-{"who":"michael","say":[{"act":"imitating E.T."}," Reese's Pieces."]}
-{"who":"holly","say":[{"act":"imitating E.T."}," Reese's Pieces?"]}
+{"who":"michael","manner":"imitating E.T.","say":"E.T. phone Holly. Holly like phone?"}
+{"who":"holly","manner":"imitating E.T.","say":"Holly misses old phone."}
+{"who":"michael","manner":"imitating E.T.","say":"Why?"}
+{"who":"holly","manner":"imitating E.T.","say":"New phone is confusing. Gets bad reception."}
+{"who":"michael","manner":"imitating E.T.","say":"Bummer."}
+{"who":"holly","manner":"imitating E.T.","say":"Bummer."}
+{"who":"michael","manner":"imitating E.T.","say":"Reese's Pieces."}
+{"who":"holly","manner":"imitating E.T.","say":"Reese's Pieces?"}
 {"who":"kelly","say":"Oh, God, please stop!"}
 {"who":"michael","say":["I still have my old phone. This thing... indestructible. ",{"act":"slams phone on desk, phone breaks"}]}
 {"who":"holly","say":[{"act":"reaches for her cell phone"}," Oh, I should get this. Hey! Oh, no, don't go see that one, I want to see that together. Yeah, go see that action one. Okay. I love you, too. All right."]}
@@ -187,7 +187,7 @@
 {"who":"dwight","say":"Oh, really? What else? Let me see."}
 {"who":"darryl","say":"No, that's uh. Porn. Pornography. Old lady... nasty... porn."}
 {"scene":21}
-{"who":"phyllis","say":[{"act":"whispering"}," Follow my lead. Hey, want some company?"]}
+{"who":"phyllis","manner":"whispering","say":"Follow my lead. Hey, want some company?"}
 {"who":"erin","say":"Want some company?"}
 {"who":"holly","say":"Oh, sure. Have a seat. How were your breaks?"}
 {"who":"phyllis","say":"Oh, really good, I went to Portugal."}
@@ -263,9 +263,9 @@
 {"who":"oscar","say":"I'll get him water."}
 {"who":"pam","say":"Okay, Michael, just settle down."}
 {"scene":24}
-{"who":"michael","say":[{"act":"imitating E.T."}," Holly Flax."]}
+{"who":"michael","manner":"imitating E.T.","say":"Holly Flax."}
 {"who":"holly","say":"Yes, Michael?"}
-{"who":"michael","say":[{"act":"imitating E.T."}," Not Michael, E.T."]}
+{"who":"michael","manner":"imitating E.T.","say":"Not Michael, E.T."}
 {"who":"holly","say":"What's up?"}
 {"who":"michael","say":"Well, I just want to talk about what happened in there."}
 {"who":"holly","say":"Oh, no, Michael, I don't want to talk about it with you. I mean, I'm fine, I just... I don't want to talk about it."}

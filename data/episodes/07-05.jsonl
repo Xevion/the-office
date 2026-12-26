@@ -23,7 +23,7 @@
 {"scene":3}
 {"who":"jim","say":"Are you sure you once knew how to do this?"}
 {"who":"michael","say":["I did, yes! I had those extra wheels on the back...that support you. ",{"act":"Pam and Jim begin wheeling him"}," Mi-chael! Mi-chael!"]}
-{"who":"all","say":[{"act":"chanting"}," Mi-chael! Mi-chael! Mi-chael! Mi-chael!"]}
+{"who":"all","manner":"chanting","say":"Mi-chael! Mi-chael! Mi-chael! Mi-chael!"}
 {"who":"dwight","say":"Yeah!"}
 {"who":"pam","say":"Come on, Michael! Yeah!"}
 {"who":"jim","say":"Just steer more now."}
@@ -106,7 +106,7 @@
 {"who":"jim","say":["The big gun thing. ",{"act":"Dwight grabs at phone"}," Stop!"]}
 {"who":"michael","say":["I will see you in ten. Bye! Hold tight. ",{"act":"hangs up"}," Well, I know a lot of you thought that my sales days were behind me, and to be honest, so did I...and the only reason I got out of the sales game was to be reluctantly called back in."]}
 {"who":"pam","say":"You don't look reluctant, Michael. You look really eager."}
-{"who":"michael","say":[{"act":"laughing"}," No, I don't have time for this. Are you kidding me?"]}
+{"who":"michael","manner":"laughing","say":"No, I don't have time for this. Are you kidding me?"}
 {"who":"pam","say":"You don't?"}
 {"who":"michael","say":["No! Okay. ",{"act":"runs out the door"}," All right."]}
 {"scene":13}
@@ -206,7 +206,7 @@
 {"who":"jim","say":"You know this isn't real TV, right?"}
 {"who":"michael","say":"Yes."}
 {"scene":23}
-{"who":["darryl","andy"],"as":"{darryl} and {andy}","say":[{"act":"singing"}," Please Mr. President, if you wanna give hope a whirl, bring our troops home safe and sound, says this little girl."]}
+{"who":["darryl","andy"],"as":"{darryl} and {andy}","manner":"singing","say":"Please Mr. President, if you wanna give hope a whirl, bring our troops home safe and sound, says this little girl."}
 {"who":"andy","say":[{"act":"in falsetto"}," Please Mr. President-"]}
 {"who":"darryl","say":["One second, one second, one second. ",{"act":"stops playing"}," So, this song is from the point of view of a little girl?"]}
 {"who":"andy","say":"Yeah."}
@@ -376,7 +376,7 @@
 {"who":"kevin","say":"Oh, nice!"}
 {"who":"andy","say":"Holy crap. Are you kidding me? You just made that-that's amazing!"}
 {"who":"darryl","say":"Go ahead."}
-{"who":"andy","say":[{"act":"singing"}," Which me am I gonna be today?"]}
+{"who":"andy","manner":"singing","say":"Which me am I gonna be today?"}
 {"who":"darryl","say":"Which me am I gonna be today?"}
 {"who":"andy","say":"I gotta closet full of mes. Am I gonna be the happy me?"}
 {"who":"kevin","say":"Or the me that stinks."}
@@ -414,7 +414,7 @@
 {"who":"kevin","say":[{"act":"singing and playing drums"}," Sun's in her eyes, tongue full of flies. Would you like to share my paaaaaaad?"]}
 {"who":"all","say":"Croak, croak, croak. Bullfrog in love. Croak, croak, croak. Bullfrog in love and I gave her the croak that meant I love you."}
 {"who":"darryl","say":"I'll be your croak monsieur."}
-{"who":"andy","say":[{"act":"falsetto"}," I'll be your croak madame."]}
+{"who":"andy","manner":"falsetto","say":"I'll be your croak madame."}
 {"who":"kevin","say":"Your mama mighta said that bullfrogs are dogs, but I'm here to tell you that I am a frog! Come and sit on my log, you little pollywog."}
 {"who":"darryl","say":"I find you absolutely ribbiting!"}
 {"who":"all","say":"Croak, croak, croak. Bullfrog in love."}

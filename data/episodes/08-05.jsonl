@@ -39,7 +39,7 @@
 {"scene":11}
 {"who":"jim","say":"I know, I know, I know. But Darryl and Kevin needed a third. They bought me this jersey. I said no. Kevin started crying. So, I am Chris Bosh."}
 {"scene":12}
-{"who":"ryan","say":[{"act":"to Kelly"}," If you get into season 1, you can really..."]}
+{"who":"ryan","to":"kelly","say":"If you get into season 1, you can really..."}
 {"who":"kelly","say":[{"act":"Dwight walks in"}," Oh my god, what the hell is wrong with you?"]}
 {"who":"dwight","say":"It's called a costume."}
 {"who":"kelly","say":"What are you, some kind of Jamaican zombie woman?"}
@@ -105,7 +105,7 @@
 {"who":"robert","say":"Well, perhaps this party will awaken the baby in all of us."}
 {"who":"andy","say":"Wow, who shot our grown-up party with a kiddie raygun? We're still getting it set up, it's gonna be really cool."}
 {"scene":22}
-{"who":"robert","say":[{"act":"laughing"}," Extraordinary. Did you plan this?"]}
+{"who":"robert","manner":"laughing","say":"Extraordinary. Did you plan this?"}
 {"who":"kelly","say":"Well, Toby and I did, yeah."}
 {"who":"gabe","say":"And I overheard, and thought, hey, that'd be fun, don't mind if I do."}
 {"who":"toby","say":"If you turn out the lights we'll do a little dance."}
@@ -192,13 +192,13 @@
 {"who":"jim","say":"You know that's..."}
 {"who":"robert","say":"What are we talking about?"}
 {"who":"jim","say":"I was talking about my wife and how she believes in ghosts. And then we had a little debate and Meredith said she believes in them too."}
-{"who":"robert","say":[{"act":"to Kevin"}," You seem unimpressed.  Ghosts don't scare you?"]}
+{"who":"robert","to":"kevin","say":"You seem unimpressed.  Ghosts don't scare you?"}
 {"who":"kevin","say":"I'm only scared of real things like serial killers and kidnappers.  Not things that don't exist like ghosts or mummies."}
 {"who":"oscar","say":"Mummies are real.  There are mummies at museums."}
 {"who":"kevin","say":["Yeah ",{"act":"nervously"},"...prank"]}
 {"who":"robert","say":"It's true.  They've been preserved for thousands of years.  They're all over."}
 {"scene":29}
-{"who":"kevin","say":[{"act":"screaming"}," Why on Earth would a museum put a mummy in it?!?"]}
+{"who":"kevin","manner":"screaming","say":"Why on Earth would a museum put a mummy in it?!?"}
 {"scene":30}
 {"who":"erin","say":"Witch's brew?"}
 {"scene":31}
@@ -206,7 +206,7 @@
 {"scene":32}
 {"who":"jim","say":"Party looks fun doesn't it?  Everybody seems to be in there having a great time.  So maybe now would be a great time for me to pop back on the computer."}
 {"who":"bert","say":["I'm using it.  I'm about to play Starcraft with him ",{"act":"points to Dwight"},"."]}
-{"who":"jim","say":[{"act":"to Dwight"}," Are you serious?"]}
+{"who":"jim","to":"dwight","say":"Are you serious?"}
 {"who":"dwight","say":"Yeah I'm serious."}
 {"who":"jim","say":"That's funny.  Ok."}
 {"who":"dwight","say":"Loser."}
@@ -224,7 +224,7 @@
 {"who":"erin","say":"Oh, so we don't have to have that talk."}
 {"who":"andy","say":["We should still have that talk.  Maybe you can come by my office at like 4:45? ",{"act":"Erin nods"}," Cool."]}
 {"scene":36}
-{"who":"erin","say":[{"act":"in ghostly voice"}," Oookayyy everybody.  Be prepared to be scared.  Ok. ",{"act":"hits play on DVD player, \"Do yes disturb meditations of horror\" appears on screen, Gabe winks at Erin, on screen food deflates, a mouse crawls across a photograph of a woman, a person brushes very dirty teeth"}]}
+{"who":"erin","manner":"in ghostly voice","say":["Oookayyy everybody.  Be prepared to be scared.  Ok. ",{"act":"hits play on DVD player, \"Do yes disturb meditations of horror\" appears on screen, Gabe winks at Erin, on screen food deflates, a mouse crawls across a photograph of a woman, a person brushes very dirty teeth"}]}
 {"scene":37}
 {"who":"gabe","say":"The cinema of the unsettling is a growing film movement.  The most well known film in the genre is an hour long shot of a squirrel with diarrhea."}
 {"scene":38}
@@ -256,7 +256,7 @@
 {"who":"robert","say":"I should go."}
 {"scene":40}
 {"who":"darryl","say":"I just don't get it, Pam. I mean, you're a rational person."}
-{"who":"jim","say":[{"act":"whispering"}," Thank you."]}
+{"who":"jim","manner":"whispering","say":"Thank you."}
 {"who":"pam","say":"Jim doesn't let me wash his NFL jersey during the playoffs. How is this any less logical?"}
 {"who":"jim","say":"Careful, whoa. First of all, it's not like I think that's going to help the Eagles win."}
 {"who":"pam","say":"Really."}
@@ -289,7 +289,7 @@
 {"scene":45}
 {"who":"meredith","say":[{"act":"talking to Robert"}," Honestly, Jim gives me the creeps."]}
 {"scene":46}
-{"who":"robert","say":[{"act":"to camera"}," What am I up to?"]}
+{"who":"robert","manner":"to camera","say":"What am I up to?"}
 {"scene":47}
 {"who":"jim","say":"Like, a few years down the road, Cece says, \"Mom, there's a ghost in my closet.\" Now, you say one of two things - one, \"You're just having a bad dream,\" or two, \"Let's go see what it was.\""}
 {"who":"pam","say":"I'm not gonna freak her out, Jim."}

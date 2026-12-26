@@ -47,7 +47,7 @@
 {"scene":7}
 {"who":"todd-packer","say":"Meant to ask you, can you think you can get someone to drive me around because of the, uh, DUI situation?"}
 {"who":"michael","say":["Oh. Bad boy. ",{"act":"to Ryan"}," Um... Ryan? ",{"act":"makes Donald Duck noise"}]}
-{"who":"todd-packer","say":[{"act":"to Ryan"}," Come on, kid. Let's go."]}
+{"who":"todd-packer","to":"ryan","say":"Come on, kid. Let's go."}
 {"who":"michael","say":"Ah! Man. That Todd Packer can do anything."}
 {"who":"jim","say":"Except pass that breathalyzer."}
 {"scene":8}
@@ -209,7 +209,7 @@
 {"who":"michael","say":"Where's the line? Where's the line, Jan."}
 {"who":"jan","say":"Do you need to see the video again, Michael?"}
 {"who":"michael","say":"No, I've seen the video."}
-{"who":"toby","say":[{"act":"to Jan"}," He talked the whole time."]}
+{"who":"toby","to":"jan","say":"He talked the whole time."}
 {"who":"michael","say":["No, I didn't. ",{"act":"to Jan"}," Huh, what? ",{"act":"everyone looks up at blow-up doll"}]}
 {"scene":34}
 {"who":"michael","say":"Attention, everyone! Hello! Ah, yes! I just want you to know that, uh, this is not my decision, but from here on out... we can no longer be friends. And when we talk about things here we must only discuss work-associated things.  And, uh, you can consider this my retirement from comedy. And in the future, if I want to say something funny or witty or do an impression, I will no longer, ever, do any of those things."}
@@ -218,7 +218,7 @@
 {"who":"jim","say":"Wow! That is really hard. You really think you can go all day long? Well, you always left me satisfied and smiling, so..."}
 {"who":"michael","say":"THAT'S WHAT SHE SAID!"}
 {"who":"jan","say":"Michael. MICHAEL!"}
-{"who":"michael","say":[{"act":"laughing"}," Come on."]}
+{"who":"michael","manner":"laughing","say":"Come on."}
 {"who":"jan","say":"Michael, please."}
 {"who":"todd-packer","say":"There he is."}
 {"who":"michael","say":["Mwah! ",{"act":"kisses hand and salutes office"}]}
@@ -231,7 +231,7 @@
 {"who":"michael","say":["Okay. ",{"act":"to man entering office"}," Hello. ",{"act":"introduces"}," Jan. Mr. O'Malley. This is my lawyer, James P. Albiny."]}
 {"who":"jan","say":"Wha..."}
 {"who":"michael","say":"I believe you may recognize his face from the billboards. He specializes in Free Speech issues."}
-{"who":"albiny","say":[{"act":"to camera"}," And motorcycle head injuries, worker's comp, and diet pill lawsuits."]}
+{"who":"albiny","manner":"to camera","say":"And motorcycle head injuries, worker's comp, and diet pill lawsuits."}
 {"who":"michael","say":"This guy does it all."}
 {"who":"jan","say":[{"act":"to Albiny"}," 'Scuse me, I'm sorry. ",{"act":"to Michael"}," Michael. Mr. O'Malley is your lawyer."]}
 {"who":"michael","say":"What?"}
@@ -264,7 +264,7 @@
 {"who":"pam","say":"Yeah, yeah, but I uh... I switched stuff around because I actually needed like more room for organization. So..."}
 {"who":"helene","say":"Sure."}
 {"who":"pam","say":"So this is like, um, an organization station..."}
-{"who":"helene","say":[{"act":"to Roy"}," Oooooh!"]}
+{"who":"helene","to":"roy","say":"Oooooh!"}
 {"who":"pam","say":"Hey!"}
 {"who":"helene","say":"Well, there he is!"}
 {"who":"roy","say":"How are ya?"}

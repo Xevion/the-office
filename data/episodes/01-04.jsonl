@@ -84,7 +84,7 @@
 {"who":"dwight","say":"Done."}
 {"who":"jim","say":"All right."}
 {"scene":16}
-{"who":"michael","say":[{"act":"to the camera"}," Can you get her? She's right there. ",{"act":"camera zooms in on Meredith at here desk"}," That is Meredith, the birthday girl. And this... is Meredith's card. Happy Bird-Day. ",{"act":"laughs"}," Um, let's see. Jim, Jim wrote, \"Meredith, I heard you're turning 46, but, come on, you're an accountant. Just fudge the numbers.\" Not bad, pretty funny, I don't appreciate condoning corporate fraud though. Uh, here's the thing. Whatever I write here has to be really, really funny. Because people out there are expecting it. I've already set the bar really high. And they're all worried about their jobs, you know. It's kinda dark out there. Can you imagine if I wrote something like, uh, \"Oh, Meredith. Happy Birthday. You're great. Love, Michael.\" ",{"act":"pretends to vomit and laughs"}]}
+{"who":"michael","manner":"to the camera","say":["Can you get her? She's right there. ",{"act":"camera zooms in on Meredith at here desk"}," That is Meredith, the birthday girl. And this... is Meredith's card. Happy Bird-Day. ",{"act":"laughs"}," Um, let's see. Jim, Jim wrote, \"Meredith, I heard you're turning 46, but, come on, you're an accountant. Just fudge the numbers.\" Not bad, pretty funny, I don't appreciate condoning corporate fraud though. Uh, here's the thing. Whatever I write here has to be really, really funny. Because people out there are expecting it. I've already set the bar really high. And they're all worried about their jobs, you know. It's kinda dark out there. Can you imagine if I wrote something like, uh, \"Oh, Meredith. Happy Birthday. You're great. Love, Michael.\" ",{"act":"pretends to vomit and laughs"}]}
 {"scene":17}
 {"who":"dwight","say":"They seem awfully chummy, don't you think?"}
 {"who":"jim","say":"Yeah, what do you think that's about?"}
@@ -129,7 +129,7 @@
 {"who":"oscar","say":"That's... that's... that's very generous."}
 {"who":"michael","say":"Oh, my gosh, well... Listen, Oscar, generosity and togetherness and community all convalescences into... morale. That's what I say, so..."}
 {"scene":24}
-{"who":"pam","say":[{"act":"whispering"}," Hey, Jim, can I talk to you for a second?"]}
+{"who":"pam","manner":"whispering","say":"Hey, Jim, can I talk to you for a second?"}
 {"who":"jim","say":"Sure, what's up?"}
 {"who":"pam","say":"Um, I don't know, I'm just like, I'm going a little crazy 'cause I keep overhearing all these conversations between Michael and corporate about like, staff issues?"}
 {"who":"jim","say":"Oh no?"}
@@ -190,7 +190,7 @@
 {"scene":34}
 {"who":"dwight","say":"Can I trust Jim? I don't know. Do I have a choice? No, frankly, I don't. Will I trust Jim? Yes. Should I trust Jim? You tell me."}
 {"scene":35}
-{"who":"everybody","say":[{"act":"singing"}," ... birthday, dear Meredith Happy birthday to you..."]}
+{"who":"everybody","manner":"singing","say":"... birthday, dear Meredith Happy birthday to you..."}
 {"who":"michael","say":"And many more!"}
 {"scene":36}
 {"who":"stanley","say":"Last year, five years ago..."}
@@ -207,7 +207,7 @@
 {"who":"pam","say":"He's in a box?"}
 {"who":"jim","say":"Pam, he's in a box. He's downstairs, in a box, on the floor, near the shelves. I'm serious. Go down there and work your magic."}
 {"scene":38}
-{"who":"pam","say":[{"act":"on her cell phone"}," Hey where are you? Yeah, we were supposed to meet here. What? Oh my gosh! That ties in perfectly with something that Michael was telling me earlier! I just don't know what some of the people in, like, accounting are going to do? It said specifically that..."]}
+{"who":"pam","manner":"on her cell phone","say":"Hey where are you? Yeah, we were supposed to meet here. What? Oh my gosh! That ties in perfectly with something that Michael was telling me earlier! I just don't know what some of the people in, like, accounting are going to do? It said specifically that..."}
 {"who":"dwight","say":[{"act":"box falls over"}," Oh."]}
 {"scene":39}
 {"who":"michael","say":"Jim, good party, huh? Just a little something I whipped up. You know, a little morale boost. No big deal."}
@@ -231,7 +231,7 @@
 {"who":"pam","say":["Happy Birthday. ",{"act":"gives Meredith her card"}]}
 {"who":"michael","say":"Read it out loud. And say who wrote everything so we know whose is the best."}
 {"who":"meredith","say":"\"Happy Bird-day\" Um... \"Meredith, good news. You're not actually a year older because you work here, where time stands still.\""}
-{"who":"michael","say":[{"act":"under his breath"}," I don't know about that."]}
+{"who":"michael","manner":"under his breath","say":"I don't know about that."}
 {"who":"meredith","say":"That was Stanley. \"Meredith, happy birthday, you're the best. Love, Pam.\""}
 {"who":"michael","say":[{"act":"pretends to vomit"}," Huh! Thanks, downer."]}
 {"who":"meredith","say":"This is from Michael. \"Meredith, let's hope the only downsizing that happens to you is that someone downsizes your age.\""}
@@ -273,9 +273,9 @@
 {"who":"pam","say":"Oh, tell me, tell me."}
 {"who":"jim","say":["OK. I have just convinced Dwight that he needs to go to Stamford and... ",{"act":"Pam starts laughing"},"... spy on our other branch. No no no."]}
 {"who":"jim","say":"But before he does so, I told him that he should dye his hair to go undercover."}
-{"who":"pam","say":[{"act":"laughing"}," That's perfect!"]}
+{"who":"pam","manner":"laughing","say":"That's perfect!"}
 {"who":"jim","say":"If we can get him to drive to Connecticut... and put peroxide in his hair..."}
-{"who":"roy","say":[{"act":"yelling"}," What the hell is this? What are you trying to cop a feel or something? Huh Halpert?"]}
+{"who":"roy","manner":"yelling","say":"What the hell is this? What are you trying to cop a feel or something? Huh Halpert?"}
 {"who":"jim","say":"No, no, dude, no."}
 {"who":"pam","say":"Hey, Hey!"}
 {"who":"jim","say":"No, dude, no, I was just, listen! Whoa."}
@@ -412,7 +412,7 @@
 {"who":"michael","say":[{"act":"clears throat"}," What's the difference between Meredith and Michael Jackson? Michael Jackson's surgery was unnecessary."]}
 {"who":"meredith","say":"You're talking about my hysterectomy."}
 {"who":"michael","say":["Yes! Thank you. God. She gets it. ",{"act":"laughs"}," We just picked the best one right? Just had it."]}
-{"who":"pam","say":[{"act":"whispering"}," I'm so sorry. ",{"act":"Angela, Phyllis, and Pam all whispering"}," ... seriously, we're just..."]}
+{"who":"pam","manner":"whispering","say":["I'm so sorry. ",{"act":"Angela, Phyllis, and Pam all whispering"}," ... seriously, we're just..."]}
 {"who":"michael","say":"Um, no, no. Come on. No. Don't comfort... don't comfort her, that's not... She doesn't need comforting. We're just joking around. I think she's... No that's very unprofessional. I think she's being very unprofessional over there."}
 {"scene":60,"deleted":11}
 {"who":"dwight","say":"I'm only going to ask you this once. Are you part of an alliance?"}

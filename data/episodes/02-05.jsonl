@@ -4,7 +4,7 @@
 {"who":"michael","say":"Ohh... OK."}
 {"scene":2}
 {"who":"michael","say":["I know why she's calling. It's the end of the month, and I was supposed to let somebody go by the end of the month.  And somehow I'm supposed to put on a costume and smile. ",{"act":"dials a number on his speaker phone"}," Okay."]}
-{"who":"sherri","say":[{"act":"on phone"}," Jan Levinson's office."]}
+{"who":"sherri","manner":"on phone","say":"Jan Levinson's office."}
 {"who":"michael","say":"Hey, Sherri. Michael Scott returning."}
 {"who":"sherri","say":"Oh, she's in a meeting. Uh, she just wanted the name of the employee you let go."}
 {"who":"michael","say":"Well, I'm gonna wait till the end of the day. Because the book said it's best to wait till the end of the day."}
@@ -143,7 +143,7 @@
 {"scene":16}
 {"who":"pam","say":"I'm guessing Angela's the one in the neighborhood who gives the trick-or-treaters some toothbrushes. Pennies. Walnuts."}
 {"scene":17}
-{"who":"pam","say":[{"act":"on phone"}," Dunder-Mifflin. This is Pam. ",{"act":"listens"}," Uh, yeah. ",{"act":"snaps her fingers in the air, getting Jim's attention"}," Just one second. I will, uh, transfer you to our manager, Michael Scott."]}
+{"who":"pam","manner":"on phone","say":["Dunder-Mifflin. This is Pam. ",{"act":"listens"}," Uh, yeah. ",{"act":"snaps her fingers in the air, getting Jim's attention"}," Just one second. I will, uh, transfer you to our manager, Michael Scott."]}
 {"scene":18}
 {"who":"jim","say":["Um... Whoa. ",{"act":"picks up ringing phone"},{"act":"in managerial voice"}," Michael Scott here. Yes, I am regional manager of this orifice. Mmm hmm. Dwight Schrute is amazing. Yeah. No, he is actually the single greatest employee of his generation. Mm  hmm. You know what? I'm gonna tell you what. You hire Dwight K. Schrute, and if he does not meet, nay, exceed every one of your wildest expectations, well then, you can hold me, Michael Gary Scott, personally and financially responsible. Okay. Okay. Okay-kay-kay-kay-kay. Okay."]}
 {"scene":19}
@@ -168,7 +168,7 @@
 {"who":"ryan","say":"Oh, your dress is stuck in the back. Kind of just..."}
 {"who":"oscar","say":["Oh. ",{"act":"fixes his dress"}]}
 {"scene":24}
-{"who":"dwight","say":[{"act":"on the phone"}," So you got the fax? So why didn't you add it to the res... ? What do you mean? Of course martial arts training is relevant. Oh, excuse me! I know about a billion Asians that would beg to differ. Uh, yeah, I get a little frustrated when I'm dealing with incompetence. Well, you know what? You can go to hell, too. And I will see you there... burning. Fine! Okay... oh wait! So you'll let me know when you've made a decis... ",{"act":"stops and hangs up phone."}]}
+{"who":"dwight","manner":"on the phone","say":["So you got the fax? So why didn't you add it to the res... ? What do you mean? Of course martial arts training is relevant. Oh, excuse me! I know about a billion Asians that would beg to differ. Uh, yeah, I get a little frustrated when I'm dealing with incompetence. Well, you know what? You can go to hell, too. And I will see you there... burning. Fine! Okay... oh wait! So you'll let me know when you've made a decis... ",{"act":"stops and hangs up phone."}]}
 {"scene":25}
 {"who":"pam","say":"Jim is really talented. And he should be the one who's getting a better job offer. Like, for real."}
 {"scene":26}
@@ -376,7 +376,7 @@
 {"scene":49,"deleted":6}
 {"who":"michael","say":"Yes. Actually, I have. I have been on a hunting trip. I shot a deer in the leg. I had to... I had to hit him, I had to hit him with a shovel for about an hour, so he... That's good eating, though. Venison's very gamey. It's hard to watch, though. It's hard to... It's hard to hit another living thing in the face with a shovel for about an hour. That... I haven't been hunting since then. I, I... 'Cause that's, you know, where's the joy in that? Where's the... There's no sport, really. Especially when you're the one with the shovel. And they're the one just lying there. Um... I would have rather hit it with my car or something and just... I was just smacking the hell out of that thing. That was a mess. And we just left him there. I didn't eat it. I didn't want to eat that. That guy. Why do you ask?"}
 {"scene":50,"deleted":7}
-{"who":"jan","say":[{"act":"on the phone"}," This is Jan."]}
+{"who":"jan","manner":"on the phone","say":"This is Jan."}
 {"who":"michael","say":"His name was Devon."}
 {"who":"jan","say":"Excuse me?"}
 {"who":"michael","say":"The human being man's name was Devon."}

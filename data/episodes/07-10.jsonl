@@ -59,7 +59,7 @@
 {"who":"dwight","say":"Pam, when I'm sitting at this desk, I'm a salesman. If you wanna talk to the new building owner, you should call Nate and schedule and appointment."}
 {"who":"pam","say":"I'm not going to do that."}
 {"who":"dwight","say":"Well then you're not going to talk to the new building owner. Which is a shame, because I hear he's a very reasonable guy."}
-{"who":"nate","say":[{"act":"on the phone"}," Y'ello."]}
+{"who":"nate","manner":"on the phone","say":"Y'ello."}
 {"who":"pam","say":"Hi Nate, Its Pam Halpert."}
 {"who":"nate","say":"Oh, hey Pam."}
 {"who":"pam","say":"Hey, I would just love to schedule a meeting today with Dwight."}

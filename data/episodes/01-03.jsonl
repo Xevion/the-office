@@ -67,7 +67,7 @@
 {"who":"stanley","say":"There's no dental, there's no vision, there's a $1,200 deductible."}
 {"scene":13}
 {"who":"pam","say":"Dunder Mifflin, this is Pam."}
-{"who":"michael","say":[{"act":"on phone"}," Pam, Michael Scott. How's tricks?"]}
+{"who":"michael","manner":"on phone","say":"Pam, Michael Scott. How's tricks?"}
 {"who":"pam","say":"Where are you?"}
 {"who":"michael","say":"Oh, I am in my office. I am swamped. I have work up to my ears I'm busy, busy, busy. Can't step away. I just wanted to check in and see how everybody's doing. Everybody cool out there?"}
 {"who":"pam","say":"Actually, people are really unhappy. Um, Dwight sent around this memo and people are freaking out 'cause the..."}
@@ -149,7 +149,7 @@
 {"who":"pam","say":"Nice."}
 {"who":"jim","say":"Thank you."}
 {"scene":23}
-{"who":"michael","say":[{"act":"on his cell phone"}," Calling you to ask you a little favoroonie my friend. Um, trying to give the troops around here a little bit of a boost. And I was thinking that maybe we could take them down to take a spin on your big ride."]}
+{"who":"michael","manner":"on his cell phone","say":"Calling you to ask you a little favoroonie my friend. Um, trying to give the troops around here a little bit of a boost. And I was thinking that maybe we could take them down to take a spin on your big ride."}
 {"who":"man-on-phone","say":"You mean the elevator that takes you down into the mineshaft? It's not really a ride."}
 {"who":"michael","say":"Its says here that it's a 300ft drop."}
 {"who":"man-on-phone","say":"It goes 300 feet into the earth, but it moves really slowly."}
@@ -194,7 +194,7 @@
 {"who":"jim","say":"No, you can't fire me."}
 {"who":"dwight","say":"Yes I can. I'm manager for the day. Clean out your desk."}
 {"who":"jim","say":["OK, can you hold on? I'm getting the, ah, beep. ",{"act":"presses button on phone"},"] Jim Halpert."]}
-{"who":"pam","say":[{"act":"on phone"}," Hey, Jim. It's Pam."]}
+{"who":"pam","manner":"on phone","say":"Hey, Jim. It's Pam."}
 {"who":"jim","say":"Hey Pam! How are you?"}
 {"who":"dwight","say":"Jim! Open the door!"}
 {"who":"pam","say":"Good, how are you? Busy?"}
@@ -241,7 +241,7 @@
 {"who":"stanley","say":"This isn't the big surprise, is it? Because we've been having a pretty horrible day."}
 {"who":"michael","say":"Uh, nope. Nope. This isn't the surprise. It's surprising, um... because you didn't expect it. But you will... you'll know it when you see it."}
 {"who":"dwight","say":"Michael. Michael?"}
-{"who":"michael","say":[{"act":"under his breath"}," Oh, Christ."]}
+{"who":"michael","manner":"under his breath","say":"Oh, Christ."}
 {"scene":31}
 {"who":"dwight","say":"I tried being rational, OK? And what happened? The employees went crazy, I got no help from corporate. That leaves me with no options."}
 {"scene":32}
@@ -324,7 +324,7 @@
 {"scene":46,"deleted":7}
 {"who":"michael","say":"Well, it is time to call in a little favor. A buddy of mine runs this tourist attraction, actually it's big. It's probably one of the most popular in the state. So..."}
 {"who":"man-on-phone","say":"Hello."}
-{"who":"michael","say":[{"act":"on his cell phone"}," Hey, hey Craigers, my man! It is Michael Scott here. ",{"act":"silence"}," Dunder Mifflin, we supply your office paper."]}
+{"who":"michael","manner":"on his cell phone","say":["Hey, hey Craigers, my man! It is Michael Scott here. ",{"act":"silence"}," Dunder Mifflin, we supply your office paper."]}
 {"who":"man-on-phone","say":"Oh, I think we already did our order this month."}
 {"who":"michael","say":"No, no, no, no. No, actually to ask you a little favoroonie my friend. Um, here's the deal. Um, trying to give the troops here a little bit of a boost. And I was thinking that maybe we could bring them down to go on your big ride."}
 {"who":"man-on-phone","say":"You mean the elevator that takes you down into the mineshaft? It's not really a ride."}

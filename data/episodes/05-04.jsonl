@@ -25,7 +25,7 @@
 {"who":"michael","say":"Well..."}
 {"who":"holly","say":"It would help."}
 {"who":"michael","say":["I, uh... ",{"act":"to camera"}," I let her win."]}
-{"who":"holly","say":[{"act":"to camera"}," No, he didn't."]}
+{"who":"holly","manner":"to camera","say":"No, he didn't."}
 {"who":"michael","say":"So, when, um, can I see you again?"}
 {"who":"holly","say":["Um, tonight, I'm free tonight. Is that too eager? ",{"act":"laughs"}]}
 {"who":"michael","say":"No."}
@@ -45,7 +45,7 @@
 {"who":"michael","say":"In my opinion, the third date is traditionally the one where... you have sex. Does Holly feel that way? I don't know. I will probably find out tonight. If she starts having sex with me I'll know for sure."}
 {"scene":8}
 {"who":"andy","say":"That's for you. And, um, oh. I am right in assuming that Dwight is short for D-Money. 'Cause that's what I wrote on your save-the-date."}
-{"who":"dwight","say":[{"act":"whispering"}," You set a date?"]}
+{"who":"dwight","manner":"whispering","say":"You set a date?"}
 {"who":"andy","say":"J-Money. Or should it be T-Money, for Tuna? Receptionist Money. K-Money."}
 {"scene":9}
 {"who":"phyllis","say":[{"act":"sigh"}," What are you making?"]}
@@ -128,7 +128,7 @@
 {"who":"angela","say":"I would very much like that."}
 {"who":"andy","say":"Yeah?"}
 {"who":"angela","say":"Yeah."}
-{"who":"andy","say":[{"act":"cockney accent"}," Consider yourself... at home!"]}
+{"who":"andy","manner":"cockney accent","say":"Consider yourself... at home!"}
 {"who":"dwight","say":[{"act":"Dwight groans"}," Ugh."]}
 {"scene":20}
 {"who":"dwight","say":"Get in."}
@@ -261,7 +261,7 @@
 {"scene":39}
 {"who":"bob","say":"When are you getting to Bruce?"}
 {"who":"michael","say":"Uh, just a few more items."}
-{"who":"all","say":[{"act":"chanting"}," Bruce! Bruce! Bruce!"]}
+{"who":"all","manner":"chanting","say":"Bruce! Bruce! Bruce!"}
 {"who":"michael","say":["All right, all right, all right, all right, all right! Here we go. All right, big ticket item. ",{"act":"cheering"}," All right, in my pocket, I have... two tickets... to Mr. Bruce Springsteen, front... Oh, where are those? Has anyone seen an envelope with Bruce Springsteen front row tickets and backstage passes? Anybody seen something like-lying around?"]}
 {"who":"stanley","say":"Do you want us to look for 'em?"}
 {"who":"michael","say":"No. I think they were stolen. I think they were stolen and they're gone forever. So... oh, that was the last good item. So, good job, everybody."}
@@ -304,7 +304,7 @@
 {"scene":40}
 {"who":"jim","say":[{"act":"driving, sighs, laughs"}," No. you know what? No. Because... I'm not that guy. And ",{"act":"laughs"}," we are not that couple. ",{"act":"turns around"}]}
 {"scene":41}
-{"who":"michael","say":[{"act":"whispering"}," Hey, that looks good. Listen, about the tickets. It's sort of a gray-kind of a gray area in terms of...whether or not I had them- ",{"act":"Holly covers Michaels mouth"}]}
+{"who":"michael","manner":"whispering","say":["Hey, that looks good. Listen, about the tickets. It's sort of a gray-kind of a gray area in terms of...whether or not I had them- ",{"act":"Holly covers Michaels mouth"}]}
 {"scene":42}
 {"who":"holly","say":"The Springsteen tickets seemed too good to be true. But, a lot of Michael seems too good to be true. So far it's all true. But yeah, those tickets, really seemed too good to be true."}
 {"scene":43}

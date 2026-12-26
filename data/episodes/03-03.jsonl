@@ -57,7 +57,7 @@
 {"scene":19}
 {"who":"jim","say":"At the Stamford branch, they all play this World War II video game called Call of Duty, and they're all really into it.  I'm told it started as a team building exercise.  Unfortunately I really suck at it.  We didn't play many video games in Scranton.  Instead we'd do stuff like, uh, Pam and I would sometimes hum the same high pitched note, and try to get Dwight to make an appointment with an ear doctor.  And uh, Pam called it... Pretendenitus."}
 {"scene":20}
-{"who":"pam","say":[{"act":"on the phone"}," Hey Kelly, my stuff just got here. ",{"act":"Kelly screams with excitement into the phone and Pam has to take it away from her ear"}]}
+{"who":"pam","manner":"on the phone","say":["Hey Kelly, my stuff just got here. ",{"act":"Kelly screams with excitement into the phone and Pam has to take it away from her ear"}]}
 {"scene":21}
 {"who":"pam","say":"Kelly really likes to online shop.  Soooo, I felt like I wanted some new clothes.  I mean, I just, I wanted to, it just, I felt like it was time, to maybe um... just get new clothes."}
 {"scene":22}
@@ -74,7 +74,7 @@
 {"who":"jim","say":"I'm just killing Germans, any way I can."}
 {"who":"andy","say":"We're on the German team.  Shoot the Brittish."}
 {"who":"jim","say":[{"act":"turning around to Karen"}," Wait, are we playing teams?"]}
-{"who":"karen","say":[{"act":"laughing"}," Yeah."]}
+{"who":"karen","manner":"laughing","say":"Yeah."}
 {"scene":24}
 {"who":"dwight","say":[{"act":"outside in the parking lot, pacing back and forth"}," WAH!  GAH!  ",{"act":"breathing heavily"}]}
 {"scene":25}
@@ -112,7 +112,7 @@
 {"who":"jan","say":"Really?"}
 {"who":"dwight","say":"If you let me run it."}
 {"who":"jan","say":"Ok."}
-{"who":"dwight","say":[{"act":"excitedly"}," \"Ok\" I can run it?"]}
+{"who":"dwight","manner":"excitedly","say":"\"Ok\" I can run it?"}
 {"who":"jan","say":"What would you do differently?"}
 {"who":"dwight","say":["Mostly get rid of waste.  Which is half the people there.  And clean house.  ",{"act":"to waitress in diner"},"  Right here.  It's all for me.  Thank you."]}
 {"who":"jan","say":"Dwight, you must feel strongly, to speak with me this way, behind Michael's back, and turn on so many of your co-workers."}
@@ -222,7 +222,7 @@
 {"who":"dwight","say":"Assistant to the regional manager.  Thank you Michael, for staying on.   I really appreciate it."}
 {"who":"michael","say":"Ohh.."}
 {"who":"dwight","say":"Hey... I can't imagine this place without you."}
-{"who":"michael","say":[{"act":"muttering"}," Can't you?  That's so nice."]}
+{"who":"michael","manner":"muttering","say":"Can't you?  That's so nice."}
 {"scene":43}
 {"who":"michael","say":"Well... I guess we should go tell the troops."}
 {"who":"dwight","say":["Yeah, when I'm ready, Mike. ",{"act":"Dwight exhales, Michael looks at the camera"}," Ok let's do it."]}
@@ -258,7 +258,7 @@
 {"who":"angela","say":"You alone?  Because I thought together we could--"}
 {"who":"dwight","say":"Oh please, don't be naive.  But you can be in charge of the women."}
 {"scene":50}
-{"who":"karen","say":[{"act":"whispering"}," Look how cute he is!  He's trying to shoot with a smoke grenade."]}
+{"who":"karen","manner":"whispering","say":"Look how cute he is!  He's trying to shoot with a smoke grenade."}
 {"who":"jim","say":"I'm sorry what are you whispering about?"}
 {"who":"karen","say":"I'm sorry nothing, just concentrate on turning around."}
 {"who":"jim","say":"I'm trying--"}
@@ -301,7 +301,7 @@
 {"who":"michael","say":"Give me one good reason why I should fire you RIGHT HERE ON THE SPOT?!"}
 {"who":"dwight","say":[{"act":"terrified"}," I HAVE EXCELLENT SALES NUMBERS!"]}
 {"who":"michael","say":"Not.  Good.  Enough!"}
-{"who":"dwight","say":[{"act":"sobbing"}," I'll do anything!  Anything!  I'll do your laundry for a month!  For a year!"]}
+{"who":"dwight","manner":"sobbing","say":"I'll do anything!  Anything!  I'll do your laundry for a month!  For a year!"}
 {"who":"michael","say":"I have a laundry machine!"}
 {"who":"dwight","say":["I'm sorry!  I'll do anything, I swear. ",{"act":"squeaking, crying"}]}
 {"who":"michael","say":"I don't know if I can trust you anymore."}

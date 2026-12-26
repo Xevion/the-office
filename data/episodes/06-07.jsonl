@@ -85,7 +85,7 @@
 {"who":"andy","say":"Industrial P.! Makin' cold calls."}
 {"who":"pam","say":"The two people with the lowest sales in the quarter have to do them."}
 {"scene":14}
-{"who":"andy","say":[{"act":"singing"}," Where are you? Dean Trophies. Suite 100. Sherman  Blinds and Rugs. Suite 202."]}
+{"who":"andy","manner":"singing","say":"Where are you? Dean Trophies. Suite 100. Sherman  Blinds and Rugs. Suite 202."}
 {"who":"pam","say":["Here it is. ",{"act":"Andy is still singing"}," Suite 401."]}
 {"who":"andy","say":"Yeah. I was gonna sing that part."}
 {"who":"pam","say":"I know. Now you don't have to."}
@@ -338,7 +338,7 @@
 {"who":"meredith","say":[{"act":"as Jim enters the kitchen"}," Hey, what's up lifeguard?"]}
 {"who":"oscar","say":["Jim, I think I'm in your way. ",{"act":"leans back - they both exit"}]}
 {"who":"michael","say":"Oscar's a douche."}
-{"who":"jim","say":[{"act":"laughing"}," He's alright."]}
+{"who":"jim","manner":"laughing","say":"He's alright."}
 {"who":"michael","say":["No. He's a- yeah, he's alright. Ok. ",{"act":"holds door open as they exit"}]}
 {"who":"jim","say":"Thanks Michael."}
 {"who":"michael","say":["You're welcome. Whoa! ",{"act":"leans back"}," Almost fell. ",{"act":"they both laugh"}]}

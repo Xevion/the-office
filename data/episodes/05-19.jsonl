@@ -233,7 +233,7 @@
 {"scene":39}
 {"who":"kevin","say":"I always thought Michael got a bad rap. He's a good guy.  And he's super funny.  Yeah, maybe I should tell him before he goes.  He's all the way over there."}
 {"scene":40}
-{"who":"michael","say":[{"act":"to everyone"}," Well here we are... I would just like to..."]}
+{"who":"michael","to":"everyone","say":"Well here we are... I would just like to..."}
 {"who":"charles","say":"No, no no no.  You're done, Michael."}
 {"scene":41}
 {"who":"michael","say":[{"act":"yelling from Parking lot"}," Alright then everybody, I'm outta here!"]}

@@ -1,5 +1,5 @@
 {"scene":1}
-{"who":"rolando","say":[{"act":"on phone"}," Dunder Mifflin, this is Rolando.  Oh yes, she's been expecting your call. ",{"act":"knocks on door"}]}
+{"who":"rolando","manner":"on phone","say":["Dunder Mifflin, this is Rolando.  Oh yes, she's been expecting your call. ",{"act":"knocks on door"}]}
 {"who":"karen","say":"Yeah."}
 {"who":"rolando","say":"Karen?  He's on line one."}
 {"who":"karen","say":"Thanks Ro.  Hey, we finally connected.  How's Scranton?"}
@@ -54,7 +54,7 @@
 {"who":"jim","say":"Oscar?"}
 {"who":"pam","say":"Some people."}
 {"scene":13}
-{"who":"karen","say":[{"act":"on phone"}," Hello?"]}
+{"who":"karen","manner":"on phone","say":"Hello?"}
 {"who":"michael","say":"Fillipellers, how's it hanging?"}
 {"who":"karen","say":"Michael..."}
 {"who":"michael","say":"To the left?"}
@@ -108,9 +108,9 @@
 {"who":"michael","say":"Yes you are.  Oh, buckle up Jim."}
 {"who":"jim","say":"No."}
 {"who":"michael","say":"We are going to make Karen wish that she had never been dumped by you."}
-{"who":["michael","dwight"],"as":"{michael} and {dwight}","say":[{"act":"chanting"}," Utica! Utica! Utica!"]}
+{"who":["michael","dwight"],"as":"{michael} and {dwight}","manner":"chanting","say":"Utica! Utica! Utica!"}
 {"scene":18}
-{"who":["michael","dwight"],"as":"{michael} and {dwight}","say":[{"act":"chanting"}," Utica! Utica!"]}
+{"who":["michael","dwight"],"as":"{michael} and {dwight}","manner":"chanting","say":"Utica! Utica!"}
 {"who":"michael","say":"In your face"}
 {"who":"dwight","say":"Yow!"}
 {"who":"jim","say":"I can't believe you guys.  I'm not going to go further piss off my ex-girlfriend."}
@@ -272,7 +272,7 @@
 {"who":"dwight","say":"Listen lady, you can expect these kind of repercussions as long as you keep trying to poach our people."}
 {"who":"karen","say":"I'm taking Stanley."}
 {"who":"dwight","say":"Then we will burn Utica to the ground."}
-{"who":"michael","say":[{"act":"whispers"}," Dwight.  Granted, maybe this was not the best idea, but at least we care enough about our employees that we are willing to fight for them.  And if you so much as harm a hair on Stanley's head, we will burn Utica to the ground. ",{"act":"they get up to leave"}]}
+{"who":"michael","manner":"whispers","say":["Dwight.  Granted, maybe this was not the best idea, but at least we care enough about our employees that we are willing to fight for them.  And if you so much as harm a hair on Stanley's head, we will burn Utica to the ground. ",{"act":"they get up to leave"}]}
 {"who":"karen","say":"Jim, hang on a second?"}
 {"who":"jim","say":"Yes?"}
 {"who":"karen","say":"So you're still doing this kind of stuff, huh?"}
@@ -298,7 +298,7 @@
 {"who":"pam","say":[{"act":"nods head yes"}]}
 {"who":"andy","say":"Oh-oh, come on!"}
 {"scene":38}
-{"who":"jim","say":[{"act":"Irish accent"}," Angela's Ashes, top o' the morning to us.  Frankie's prose is funnier than a pot of gold, say I."]}
+{"who":"jim","manner":"Irish accent","say":"Angela's Ashes, top o' the morning to us.  Frankie's prose is funnier than a pot of gold, say I."}
 {"who":"oscar","say":"Okay, did you get it out of your system."}
 {"who":"jim","say":"Yep.  No, I mean I really liked it.  I thought was uh, a fun read."}
 {"who":"toby","say":"Fun?"}
@@ -344,7 +344,7 @@
 {"who":"michael","say":"I'm sorry.  I'm sorry.  Dwight, you're handsome.  You're a very handsome man, get in the car."}
 {"who":"dwight","say":"Woohoo!"}
 {"scene":47}
-{"who":"pam","say":[{"act":"on phone"}," So, there was no sales call."]}
+{"who":"pam","manner":"on phone","say":"So, there was no sales call."}
 {"who":"jim","say":"Nnnno.  Uh, turns out, it was just a really bad idea involving fire.  But I think I fixed it."}
 {"who":"pam","say":"Wait, you're going along with this now?"}
 {"who":"jim","say":"I have to.  Pam, if I'm not there, someone's going to go to jail.  Or die."}

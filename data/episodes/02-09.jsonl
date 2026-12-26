@@ -91,7 +91,7 @@
 {"scene":16}
 {"who":"kevin","say":"That's pretty young."}
 {"who":"pam","say":"Yeah."}
-{"who":"kevin","say":[{"act":"to Michael"},"  Are you gonna eat with us?"]}
+{"who":"kevin","to":"michael","say":"Are you gonna eat with us?"}
 {"who":"michael","say":"Of course.  Hangin' with my crew, crew that I am one of.  Hangin' with my Cup of Noodles.  This is a meal in a cup."}
 {"who":"jim","say":"Uh hum."}
 {"who":"michael","say":"Hot, tasty.  Reminds me of college.  Lived on this stuff.  Brain food.  Mmmm... You know what I really, really miss about college?  The parties.  Everybody'd go.  The athletes, the, the nerds, professors."}
@@ -273,7 +273,7 @@
 {"who":"bill","say":"Ok."}
 {"who":"michael","say":"Ok, see you later.  Nice job, Bill.  Not."}
 {"scene":33}
-{"who":"phyllis","say":[{"act":"singing"}," Here I go again on my own.  Going down the only road I've ever known..."]}
+{"who":"phyllis","manner":"singing","say":"Here I go again on my own.  Going down the only road I've ever known..."}
 {"who":"jim","say":"Oh by the way how's your side project going?"}
 {"who":"pam","say":"Oh, yeah I gave that up."}
 {"who":"jim","say":"Really?"}
@@ -281,15 +281,15 @@
 {"scene":34}
 {"who":"pam","say":"Just because two people are hanging out, it doesn't mean that they're together,  you know?  Like people can just be friends.  And I think that it was really unfair to think that there was anything else going on."}
 {"scene":35}
-{"who":"kevin","say":[{"act":"singing"},"  Just turn around now, cause you're not welcome anymore."]}
+{"who":"kevin","manner":"singing","say":"Just turn around now, cause you're not welcome anymore."}
 {"who":"dwight","say":["Surprise! ",{"act":"laughs"},"  Everybody!"]}
 {"who":"phyllis","say":"Dwight..."}
 {"who":"michael","say":["Wow!  Who opened the morgue for this thing?  I'm just driving by, thought I'd drop in.  ",{"act":"to Jim"}," There's some wine. I would love a glass, if you're gonna open it.  Here ya go Temp, take my jacket!  ",{"act":"sees Sadiq"}," Oh, come on! That guy?  He is a good guy, not a terrorist.  Karaoke, I love it!  I am a karaoke fiend.  I call dibs. I got next, I got next up.  Come on, let's get this party started, ha! Ok?  Where's that wine?"]}
 {"scene":36}
 {"who":"michael","say":["Ok, yeah, this is a duet, so, need somebody else, Pam?  You wanna come up and sing this one?  Need somebody else.  Takers, please.  ",{"act":"singing"},"  Baby when I met you there was peace unknown. Kelly?  Tried to get you with a fine tooth comb.  I was soft inside, there was something goin' on.  This part goes to the, uh, girl.  You do something to me that I can't explain.  Hold me closer and I feel no pain.  In every beat of my heart, we got something goin' on.  Tender love is blind--"]}
-{"who":["michael","jim"],"as":"{michael} and {jim}","say":[{"act":"singing"}," It requires a dedication, all this love we feel needs no conversation.  Divided, together, uh huh.  Making love with each other, uh huh."]}
+{"who":["michael","jim"],"as":"{michael} and {jim}","manner":"singing","say":"It requires a dedication, all this love we feel needs no conversation.  Divided, together, uh huh.  Making love with each other, uh huh."}
 {"who":"michael","say":"We're making love!"}
-{"who":["michael","jim"],"as":"{michael} and {jim}","say":[{"act":"singing"}," Islands in the stream, that is what we are, no one in between, how can we be wrong?  Sail away with me..."]}
+{"who":["michael","jim"],"as":"{michael} and {jim}","manner":"singing","say":"Islands in the stream, that is what we are, no one in between, how can we be wrong?  Sail away with me..."}
 {"scene":37}
 {"who":"michael","say":"Talk! Just talk!"}
 {"who":"mary-beth","say":"I am-"}
