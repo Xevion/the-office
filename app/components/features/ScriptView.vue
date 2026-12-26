@@ -16,9 +16,14 @@ const props = defineProps<{
 interface SeparatorItem {
   kind: 'sep';
   key: string;
-  label: string;
+  id: string;
+  /** Missing for a deleted scene, which is numbered apart from the broadcast. */
+  number: number | null;
+  label: string | null;
   loc: string | null;
   deleted: boolean;
+  /** Only talking heads follow, so space alone sets the scene apart. */
+  quiet: boolean;
 }
 
 interface LineItem {
@@ -34,6 +39,7 @@ interface LineItem {
   to: string | null;
   paragraphs: Segment[][];
   len: number;
+  interview: boolean;
   /** First line of a talking head, which carries the marker for the run. */
   interviewStart: boolean;
   /** A long quote that is the only one in its scene, set apart from dialogue. */
@@ -49,9 +55,9 @@ interface DirectionItem {
 
 type Item = SeparatorItem | LineItem | DirectionItem;
 
-function sceneLabel(scene: Scene): string {
+function sceneLabel(scene: Scene): string | null {
   if (scene.deleted) return `Deleted Scene ${scene.deleted}`;
-  return scene.rerun ? `Scene ${scene.number}, rerun only` : `Scene ${scene.number}`;
+  return scene.rerun ? 'Rerun only' : null;
 }
 
 const listFormat = new Intl.ListFormat('en-US');
@@ -59,15 +65,24 @@ const listFormat = new Intl.ListFormat('en-US');
 const items = computed<Item[]>(() => {
   const list: Item[] = [];
   props.scenes.forEach((scene, sceneIndex) => {
+    const label = sceneLabel(scene);
+    const quotes = scene.entries.flatMap((entry) => ('direction' in entry ? [] : [entry]));
     list.push({
       kind: 'sep',
       key: `s-${sceneIndex}`,
-      label: sceneLabel(scene),
+      id: `s-${sceneIndex}`,
+      number: scene.deleted ? null : scene.number,
+      label,
       loc: scene.loc ?? null,
       deleted: scene.deleted !== undefined,
+      quiet:
+        !label &&
+        !scene.loc &&
+        quotes.length > 0 &&
+        quotes.every((quote) => quote.mode === 'talking-head'),
     });
     let inInterview = false;
-    const alone = scene.entries.filter((entry) => !('direction' in entry)).length === 1;
+    const alone = quotes.length === 1;
     scene.entries.forEach((quote, quoteIndex) => {
       if ('direction' in quote) {
         list.push({
@@ -99,6 +114,7 @@ const items = computed<Item[]>(() => {
         to: quote.to ? listFormat.format(quote.to) : null,
         paragraphs: toParagraphs(quote.manner ? `[${quote.manner}] ${quote.text}` : quote.text),
         len: quote.text.length,
+        interview,
         interviewStart,
         speech: alone && isLongQuote(quote.text),
       });
@@ -149,15 +165,40 @@ async function onCopy(event: MouseEvent) {
     <template v-for="item in items" :key="item.key">
       <div
         v-if="item.kind === 'sep'"
+        :id="item.id"
         class="sc-slug"
-        :class="{ deleted: item.deleted }"
+        :class="{ deleted: item.deleted, quiet: item.quiet }"
         data-scene-sep
       >
-        <span class="sc-slug-label">
-          {{ item.label }}
-          <span v-if="item.loc" class="sc-slug-loc">&middot; {{ item.loc }}</span>
-        </span>
-        <span class="sc-slug-rule" />
+        <span v-if="item.quiet" class="sr-only">Scene {{ item.number }}</span>
+        <template v-else>
+          <span v-if="item.number !== null" class="sc-slug-rail">
+            <a
+              :href="`#${item.id}`"
+              :data-quote="item.id"
+              :aria-label="`Copy link to scene ${item.number}`"
+              :title="`Scene ${item.number}`"
+              class="sc-slug-number"
+            >
+              <span v-if="copiedId === item.id" class="sc-copied">Copied</span>
+              <template v-else>{{ item.number }}</template>
+            </a>
+          </span>
+          <span v-if="item.label || item.loc" class="sc-slug-label">
+            <a
+              v-if="item.number === null"
+              :href="`#${item.id}`"
+              :data-quote="item.id"
+              :aria-label="`Copy link to ${item.label}`"
+              >{{ copiedId === item.id ? 'Copied' : item.label }}</a
+            >
+            <template v-else>{{ item.label }}</template>
+            <span v-if="item.loc" class="sc-slug-loc">
+              <template v-if="item.label">&middot; </template>{{ item.loc }}
+            </span>
+          </span>
+          <span class="sc-slug-rule" />
+        </template>
       </div>
 
       <p v-else-if="item.kind === 'direction'" :id="item.id" class="sc-direction">
@@ -204,6 +245,11 @@ async function onCopy(event: MouseEvent) {
         </div>
 
         <div class="sc-body">
+          <span
+            v-if="item.interview"
+            class="sc-bar speaker-bar"
+            :style="{ '--speaker': item.color }"
+          />
           <p v-for="(segments, at) in item.paragraphs" :key="at">
             <span v-if="item.to && at === 0" class="sc-to">to {{ item.to }}</span>
             <template v-for="(segment, index) in segments" :key="index"
@@ -249,10 +295,40 @@ async function onCopy(event: MouseEvent) {
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  margin: 1.9rem 0 0.6rem;
+  margin: 2rem 0 0.5rem;
+  padding-left: calc(var(--sc-speaker-w) + 1.9rem);
+  position: relative;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
 }
 .sc-slug:first-child {
   margin-top: 0.4rem;
+}
+.sc-slug.quiet {
+  height: 0;
+  margin: 1.75rem 0 0;
+}
+.sc-slug.quiet:first-child {
+  margin-top: 0;
+}
+/* Keeps the script's own font, since the column width is in its `ch`. */
+.sc-slug-rail {
+  position: absolute;
+  left: 0;
+  width: calc(var(--sc-speaker-w) + 0.5rem);
+  display: flex;
+  justify-content: flex-end;
+}
+.sc-slug-number {
+  font-family: var(--sc-label);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--sc-faint);
+}
+.sc-slug a {
+  text-decoration: none;
+}
+.sc-slug a:hover {
+  color: var(--sc-ink);
 }
 .sc-slug-label {
   flex: 0 0 auto;
@@ -268,7 +344,7 @@ async function onCopy(event: MouseEvent) {
 .sc-slug-rule {
   flex: 1 1 auto;
   height: 1px;
-  background: var(--sc-rule);
+  background: color-mix(in oklch, var(--sc-rule) 70%, transparent);
 }
 .sc-slug.deleted .sc-slug-label {
   color: var(--sc-rose);
@@ -280,8 +356,9 @@ async function onCopy(event: MouseEvent) {
 .sc-line {
   display: grid;
   grid-template-columns: var(--sc-speaker-w) 1fr auto;
+  align-items: baseline;
   gap: 0 1.4rem;
-  padding: 0.42rem 0.5rem;
+  padding: 0.3rem 0.5rem;
   border-radius: 0.3rem;
   scroll-margin-top: calc(var(--header-h) + 2rem);
   transition: background-color 0.2s;
@@ -295,13 +372,15 @@ async function onCopy(event: MouseEvent) {
 
 .sc-rail {
   text-align: right;
-  padding-top: 0.16rem;
   font-family: var(--sc-label);
   font-size: 0.92rem;
   line-height: 1.4;
 }
+/* The negative margin cancels its width, so the marker hangs left of the name without wrapping it. */
 .sc-interview {
   display: inline-block;
+  width: 0.9rem;
+  margin-left: -1.3rem;
   margin-right: 0.4rem;
   color: var(--sc-faint);
   vertical-align: -0.1em;
@@ -311,7 +390,7 @@ async function onCopy(event: MouseEvent) {
   height: 0.9rem;
 }
 .sc-direction {
-  padding: 0.42rem 0.5rem;
+  padding: 0.3rem 0.5rem;
   padding-left: calc(var(--sc-speaker-w) + 1.9rem);
   line-height: 1.6;
 }
@@ -324,6 +403,7 @@ a.sc-name:hover {
 }
 
 .sc-body {
+  position: relative;
   min-width: 0;
   max-width: 37rem;
   font-size: 1.02rem;
@@ -332,6 +412,13 @@ a.sc-name:hover {
 }
 .sc-body p + p {
   margin-top: 0.4rem;
+}
+.sc-bar {
+  position: absolute;
+  inset: 0.25rem auto 0.25rem -0.75rem;
+  width: 2px;
+  border-radius: 1px;
+  opacity: 0.55;
 }
 
 .sc-line.speech {
@@ -407,6 +494,19 @@ a.sc-name:hover {
   .sc-direction,
   .sc-line.speech {
     padding-left: 0.5rem;
+  }
+  .sc-interview {
+    margin-left: 0;
+  }
+  .sc-slug {
+    padding-left: 0.5rem;
+  }
+  .sc-slug-rail {
+    position: static;
+    width: auto;
+  }
+  .sc-bar {
+    left: -0.5rem;
   }
 }
 
