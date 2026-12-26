@@ -9,7 +9,12 @@ export default defineNuxtConfig({
     url: 'https://the-office.xevion.dev',
     name: 'The Office',
   },
-  css: ['~/assets/tailwind.css', '@fontsource-variable/roboto-slab', '@fontsource/open-sans'],
+  css: [
+    '~/assets/tailwind.css',
+    '@fontsource-variable/source-sans-3/wght.css',
+    '@fontsource-variable/source-serif-4/wght.css',
+    '@fontsource-variable/source-serif-4/wght-italic.css',
+  ],
   routeRules: {
     '/_search/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
     '/_search/manifest.json': { headers: { 'cache-control': 'no-cache' } },

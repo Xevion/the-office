@@ -4,8 +4,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-display: 'American Typewriter', sans-serif;
-  --font-roboto-slab: 'Roboto Slab', sans-serif;
+  --font-display: var(--sc-type);
+  --font-sans: var(--sc-label);
   --font-read: var(--sc-read);
 
   --color-page: var(--sc-page);
@@ -95,9 +95,10 @@
   --background: var(--sc-page);
   --foreground: var(--sc-ink);
 
-  /* Apparatus (sluglines, speaker names, labels) vs. prose and dialogue. */
-  --sc-type: 'American Typewriter', ui-monospace, 'Courier New', monospace;
-  --sc-read: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  /* Titles and navigation, interface and speaker names, then prose and dialogue. */
+  --sc-type: 'American Typewriter', 'Courier New', monospace;
+  --sc-label: 'Source Sans 3 Variable', ui-sans-serif, system-ui, sans-serif;
+  --sc-read: 'Source Serif 4 Variable', Georgia, serif;
 
   /* Site palette, light. */
   --sc-page: #f9fafb;
@@ -187,6 +188,31 @@
     font-kerning: normal;
     letter-spacing: 0.02em;
   }
+}
+
+@utility page-title {
+  font-family: var(--sc-type);
+  font-size: clamp(1.7rem, 4vw, 2.35rem);
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+  color: var(--sc-ink);
+}
+
+@utility eyebrow {
+  font-family: var(--sc-label);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sc-gold);
+}
+
+@utility prose-read {
+  font-family: var(--sc-read);
+  font-size: 1.03rem;
+  line-height: 1.6;
+  color: var(--sc-muted);
 }
 
 /* Set --speaker to a character's hue; theme lightness keeps it readable. */

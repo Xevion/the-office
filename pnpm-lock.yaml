@@ -12,12 +12,12 @@ importers:
 
   .:
     dependencies:
-      '@fontsource-variable/roboto-slab':
-        specifier: ^5.2.6
-        version: 5.2.6
-      '@fontsource/open-sans':
-        specifier: ^5.2.6
-        version: 5.2.6
+      '@fontsource-variable/source-sans-3':
+        specifier: ^6.0.0
+        version: 6.0.0
+      '@fontsource-variable/source-serif-4':
+        specifier: ^6.0.0
+        version: 6.0.0
       '@nuxt/eslint':
         specifier: 1.5.2
         version: 1.5.2(@vue/compiler-sfc@3.5.17)(eslint@9.31.0(jiti@2.4.2))(magicast@0.3.5)(typescript@5.8.3)(vite@7.0.4(@types/node@24.0.14)(jiti@2.4.2)(lightningcss@1.30.1)(sass@1.89.2)(terser@5.43.1)(yaml@2.8.0))
@@ -674,11 +674,11 @@ packages:
   '@floating-ui/vue@1.1.7':
     resolution: {integrity: sha512-idmAtbAIigGXN2SI5gItiXYBYtNfDTP9yIiObxgu13dgtG7ARCHlNfnR29GxP4LI4o13oiwsJ8wVgghj1lNqcw==}
 
-  '@fontsource-variable/roboto-slab@5.2.6':
-    resolution: {integrity: sha512-+Kz8D4cMh2ndwFOeZcFKAHnhZbFWslCmMI9QTy3uLocVkFyj30MriUmDphuiZPvBuEnotsVTZjjGMHyuM6nckQ==}
+  '@fontsource-variable/source-sans-3@6.0.0':
+    resolution: {integrity: sha512-yosOYKXRU1O37PiODtJIF1hOcuLR5xPsU9V8ZUhxTWM34D99Z2FT9jI9ntpnJGiJtCOCIsnsJxOu3+n8e/OOrg==}
 
-  '@fontsource/open-sans@5.2.6':
-    resolution: {integrity: sha512-mnfnUmBWQ+J220gqbibbzmKcc1kawV+lb3/Pspzu+Opnxza12oUffIg0ufG8g+3j1fnSznEWgyNV40MjtmJj6g==}
+  '@fontsource-variable/source-serif-4@6.0.0':
+    resolution: {integrity: sha512-i6JxhZAlKfcba3twICp/GYWIBB5Yg+0CipG0hugNdfsvAdSJe17LDbo8HGSpqJKQeV9MiGxlt7W6DvQq70OaBg==}
 
   '@humanfs/core@0.19.1':
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
@@ -6223,9 +6223,9 @@ snapshots:
       - '@vue/composition-api'
       - vue
 
-  '@fontsource-variable/roboto-slab@5.2.6': {}
+  '@fontsource-variable/source-sans-3@6.0.0': {}
 
-  '@fontsource/open-sans@5.2.6': {}
+  '@fontsource-variable/source-serif-4@6.0.0': {}
 
   '@humanfs/core@0.19.1': {}
 

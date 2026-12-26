@@ -16,8 +16,8 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@fontsource-variable/roboto-slab": "^5.2.6",
-    "@fontsource/open-sans": "^5.2.6",
+    "@fontsource-variable/source-sans-3": "^6.0.0",
+    "@fontsource-variable/source-serif-4": "^6.0.0",
     "@nuxt/eslint": "1.5.2",
     "@nuxt/image": "1.10.0",
     "@nuxt/test-utils": "3.19.2",

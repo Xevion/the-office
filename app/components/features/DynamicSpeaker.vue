@@ -45,7 +45,7 @@ const segments = computed<Segment[]>(() =>
 
 <style scoped>
 .sc-name {
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
 }
 a.sc-name:hover {

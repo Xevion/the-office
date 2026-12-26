@@ -214,9 +214,9 @@ async function onCopy(event: MouseEvent) {
 }
 .sc-slug-label {
   flex: 0 0 auto;
-  font-family: var(--sc-type);
-  font-size: 0.72rem;
-  letter-spacing: 0.2em;
+  font-family: var(--sc-label);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--sc-muted);
 }
@@ -254,13 +254,12 @@ async function onCopy(event: MouseEvent) {
 .sc-rail {
   text-align: right;
   padding-top: 0.16rem;
-  font-family: var(--sc-type);
-  font-size: 0.82rem;
-  letter-spacing: 0.02em;
+  font-family: var(--sc-label);
+  font-size: 0.92rem;
   line-height: 1.4;
 }
 .sc-name {
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
 }
 a.sc-name:hover {
@@ -305,7 +304,7 @@ a.sc-name:hover {
   opacity: 0.85;
 }
 .sc-copied {
-  font-family: var(--sc-type);
+  font-family: var(--sc-label);
   font-size: 0.68rem;
   color: var(--sc-gold);
 }

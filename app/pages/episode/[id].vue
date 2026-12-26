@@ -72,11 +72,11 @@ useSeoMeta({
           class="ep-still"
         />
         <div class="min-w-0">
-          <p class="ep-eyebrow">
+          <p class="eyebrow">
             Season {{ episode.seasonNumber }} &middot; Episode {{ episode.episodeNumber }}
           </p>
-          <h1 class="ep-title">{{ episode.title }}</h1>
-          <p v-if="episode.description" class="ep-desc">{{ episode.description }}</p>
+          <h1 class="page-title mt-1">{{ episode.title }}</h1>
+          <p v-if="episode.description" class="prose-read mt-3">{{ episode.description }}</p>
           <CharacterBadges v-if="hasCharacters" :characters="episode.characters" class="mt-4" />
         </div>
       </header>
@@ -141,32 +141,6 @@ useSeoMeta({
     flex-shrink: 0;
   }
 }
-.ep-eyebrow {
-  font-family: var(--sc-type);
-  font-size: 0.72rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--sc-gold);
-  margin: 0;
-}
-.ep-title {
-  font-family: var(--sc-type);
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  font-size: clamp(1.7rem, 4vw, 2.35rem);
-  line-height: 1.08;
-  text-wrap: balance;
-  color: var(--sc-ink);
-  margin: 0.35rem 0 0;
-}
-.ep-desc {
-  font-family: var(--sc-read);
-  font-size: 1.02rem;
-  line-height: 1.6;
-  color: var(--sc-muted);
-  margin: 0.75rem 0 0;
-}
-
 .ep-nav {
   display: flex;
   flex-direction: column;
@@ -195,9 +169,7 @@ useSeoMeta({
   text-align: right;
 }
 .ep-navlabel {
-  font-family: var(--sc-type);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
+  font-size: 0.8rem;
   color: var(--sc-faint);
 }
 .ep-navtitle {
