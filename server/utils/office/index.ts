@@ -25,8 +25,6 @@ import type {
   SiteStats,
 } from '../../../app/types';
 
-export type { CharacterView, EpisodeView } from './derive';
-
 const HOME_EXCHANGES = 60;
 const HOME_CAST = 12;
 

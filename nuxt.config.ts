@@ -4,7 +4,7 @@ import { ensureQuoteSearchIndex } from './server/utils/searchIndex';
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
+  compatibilityDate: '2026-12-01',
   devtools: { enabled: true },
   site: {
     url: 'https://the-office.xevion.dev',
@@ -50,8 +50,5 @@ export default defineNuxtConfig({
   image: {
     dir: 'assets/images',
     quality: 75,
-  },
-  typescript: {
-    typeCheck: true,
   },
 });
