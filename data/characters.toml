@@ -32,6 +32,10 @@ type = "recurring"
 actor = "Andy Daly"
 summary = "Also known as Gordon, he acts as the male entertainment for Phyllis's bachelorette party."
 
+[ben-franklin.portrait]
+src = "/characters/ben-franklin.jpg"
+focus = { x = 0.8, y = 0.5 }
+
 [ben-nugent]
 name = "Ben Nugent"
 type = "recurring"
@@ -62,6 +66,10 @@ type = "recurring"
 actor = "Bobby Ray Shafer"
 summary = "Bob Vance owns Vance Refrigeration, a company housed in the same business park as Dunder Mifflin, and is Phyllis's husband. He is best known for introducing himself with his full \"Bob Vance, Vance Refrigeration\" catchphrase whenever he appears, a running gag throughout the series."
 
+[bob-vance.portrait]
+src = "/characters/bob-vance.png"
+focus = { x = 0.6, y = 0.5 }
+
 [brian]
 name = "Brian Wittle"
 type = "recurring"
@@ -79,6 +87,10 @@ name = "Captain Jack"
 type = "recurring"
 actor = "Rob Riggle"
 summary = "Captain Jack is the gruff captain of the boat Michael charters for the office outing in \"Booze Cruise.\" A Gulf War Navy veteran, he repeatedly clashes with Michael, who keeps trying to undermine his authority and take over as captain."
+
+[captain-jack.portrait]
+src = "/characters/captain-jack.jpg"
+focus = { x = 0.15, y = 0.5 }
 
 [carla-fern]
 name = "Carla Fern"
@@ -171,6 +183,10 @@ type = "main"
 actor = "Will Ferrell"
 summary = "DeAngelo Vickers is Michael Scott's immediate replacement as regional manager of the Scranton branch. Awkward, incompetent, and prone to playing favorites with a clique of young male employees he calls his \"inner circle,\" his brief tenure as manager comes to an end after a Nerf-basketball injury leaves him hospitalized."
 
+[deangelo.portrait]
+src = "/characters/deangelo.png"
+focus = { x = 0.65, y = 0.5 }
+
 [deposition-reporter]
 name = "Deposition Reporter"
 type = "recurring"
@@ -181,6 +197,10 @@ name = "Devon White"
 type = "recurring"
 actor = "Devon Abner"
 summary = "Devon White works in supplier relations at Dunder Mifflin Scranton and is largely a background presence until \"Halloween,\" when corporate forces Michael to lay someone off. After Creed manipulates Michael into believing Devon is the weaker employee, Michael fires him, making Devon the first person let go at the Scranton branch; Devon storms out and smashes a pumpkin on Michael's car."
+
+[devon.portrait]
+src = "/characters/devon.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [diane-kelly]
 name = "Diane Kelly"
@@ -333,6 +353,10 @@ type = "main"
 actor = "Kathy Bates"
 summary = "Jo Bennett is the folksy, no-nonsense CEO of Sabre, the company that acquires Dunder Mifflin. Stubborn and set in her ways but generally well-meaning, she steps down as CEO in favor of Robert California, a decision she comes to regret as his erratic leadership drives Sabre into trouble. She eventually returns to liquidate the failing company and sell Dunder Mifflin back to David Wallace."
 
+[jo.portrait]
+src = "/characters/jo.jpg"
+focus = { x = 0.5, y = 0.5 }
+
 [josh]
 name = "Josh Porter"
 type = "recurring"
@@ -344,6 +368,10 @@ name = "Karen Filippelli"
 type = "main"
 actor = "Rashida Jones"
 summary = "Karen Filippelli is a sales representative who works alongside Jim at the Stamford branch and later transfers to Scranton after the branches merge. She and Jim date for a time, but she senses his lingering feelings for Pam and eventually leaves both Jim and Scranton behind, later becoming regional manager of the Utica branch."
+
+[karen.portrait]
+src = "/characters/karen.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [katy]
 name = "Katy"
@@ -388,6 +416,10 @@ name = "Lonny"
 type = "recurring"
 actor = "Patrice O'Neal"
 summary = "Lonny is a warehouse worker at the Scranton branch who has little patience for Michael, whom he mockingly calls \"Hasselhoff.\" A natural leader among the warehouse staff and a strong basketball player, he pushes for the warehouse crew to unionize over the pay gap between them and the office employees."
+
+[lonny.portrait]
+src = "/characters/lonny.jpg"
+focus = { x = 0.5, y = 0.5 }
 
 [madge]
 name = "Madge"
@@ -531,6 +563,10 @@ type = "main"
 actor = "James Spader"
 summary = "Robert California is a strange, magnetic businessman who is hired to be the new Scranton branch manager but instead talks his way into replacing Jo Bennett as CEO of Sabre on his very first day. Enigmatic and unpredictable, he alternates between charming and unsettling the Scranton staff during his visits and eventually drives Sabre into financial ruin before departing after David Wallace buys back Dunder Mifflin."
 
+[robert.portrait]
+src = "/characters/robert.jpg"
+focus = { x = 0.5, y = 0.1 }
+
 [robert-dunder]
 name = "Robert Dunder"
 type = "recurring"
@@ -549,11 +585,19 @@ type = "recurring"
 actor = "James Urbaniak"
 summary = "One of Dwight's friends."
 
+[rolf.portrait]
+src = "/characters/rolf.jpg"
+focus = { x = 0.55, y = 0.5 }
+
 [roy]
 name = "Roy Anderson"
 type = "recurring"
 actor = "David Denman"
 summary = "Roy Anderson works in the Dunder Mifflin Scranton warehouse and is Pam's fiancé during the show's early seasons. Blue-collar, loud, and largely unaware of Pam's growing unhappiness, he neglects their relationship until she finally calls off their long engagement. Roy later struggles to move on, briefly clashing with Jim before eventually finding his own way forward."
+
+[roy.portrait]
+src = "/characters/roy.jpg"
+focus = { x = 0.5, y = 0.5 }
 
 [ryan]
 name = "Ryan Howard"
@@ -658,4 +702,3 @@ name = "Walter Bernard Jr."
 type = "recurring"
 actor = "Josh Groban"
 summary = "Andrew Bernard's younger brother."
-
