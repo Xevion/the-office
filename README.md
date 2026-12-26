@@ -7,32 +7,36 @@ A static site for browsing episode scripts and quotes from NBC's "The Office".
 - [Nuxt 4](https://nuxt.com/) (Vue 3, `<script setup lang="ts">`)
 - Tailwind CSS v4
 - [FlexSearch](https://github.com/nextapps-de/flexsearch) for client-side quote search
-- Built as a fully static site via `nuxt generate`, served by Cloudflare Workers static assets
+- Built as a fully static site, served by Cloudflare Workers static assets
 
 ## Running locally
 
-This project uses pnpm.
+This project uses pnpm and needs Node 26 or newer.
 
 ```
 pnpm install
 pnpm dev
 ```
 
-To produce a static build:
+`pnpm check` runs the formatter, linter, type checker and tests.
+
+To produce the static site, check it for broken links and oversized files, and serve it the way Cloudflare does:
 
 ```
-pnpm generate
+pnpm build
+pnpm check:site
+pnpm preview
 ```
 
-`pnpm build` produces a Node server build instead; the deployed site uses the static `generate` output.
-
-To build and deploy it (after `wrangler login`):
+To run all of those checks, build and deploy (after `pnpm exec wrangler login`):
 
 ```
 pnpm run deploy
 ```
 
-CI also deploys each push to `master` once every check passes, but only if the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets are set. `wrangler.jsonc` sets the domain and routing, and `public/_headers` sets the caching.
+`wrangler.jsonc` sets the domain and routing, `public/_headers` sets caching and security headers, and `public/_redirects` holds redirects.
+
+CI runs the same checks but does not deploy. To make it deploy each push to `master`, set the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets and the repository variable `DEPLOY_FROM_CI` to `true`.
 
 ## Data
 

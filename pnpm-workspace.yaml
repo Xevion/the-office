@@ -1,5 +1,6 @@
 allowBuilds:
   esbuild: false
+  workerd: false
 overrides:
   # Nuxt's build tools still ask for versions with known vulnerabilities.
   'readdir-glob>minimatch': ^11.0.8

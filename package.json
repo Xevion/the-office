@@ -3,16 +3,20 @@
   "version": "0.4.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
-    "preinstall": "npx -y only-allow pnpm",
-    "build": "nuxt build",
-    "deploy": "nuxt generate && wrangler deploy",
+    "build": "nuxt generate",
+    "check": "prettier --check . && eslint . && nuxt typecheck && vitest run",
+    "check:site": "node scripts/checkSite.ts",
+    "deploy": "pnpm run check && pnpm run build && pnpm run check:site && wrangler deploy",
     "dev": "nuxt dev",
-    "generate": "nuxt generate",
-    "preview": "nuxt preview",
-    "postinstall": "nuxt prepare",
     "format": "prettier --write .",
     "lint": "eslint --fix .",
+    "postinstall": "nuxt prepare",
+    "preview": "wrangler dev",
     "test": "vitest run",
     "typecheck": "nuxt typecheck"
   },
@@ -34,7 +38,6 @@
     "vue-router": "^5.7.7",
     "zod": "^4.6.7"
   },
-  "packageManager": "pnpm@12.31.0",
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
     "@types/node": "^26.6.12",
@@ -43,6 +46,7 @@
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.4"
+    "vue-tsc": "^3.4.4",
+    "wrangler": "^4.177.0"
   }
 }
