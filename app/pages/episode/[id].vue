@@ -51,26 +51,6 @@ const credits = computed(() => {
 
 const hasCharacters = computed(() => Object.keys(episode.value?.characters ?? {}).length > 0);
 
-/** Width the speaker column needs for nearly every line, so only rare long labels wrap. */
-const speakerWidth = computed(() => {
-  const current = episode.value;
-  if (!current) return null;
-  const lengths: number[] = [];
-  for (const scene of current.scenes) {
-    for (const quote of scene.entries) {
-      if ('direction' in quote) continue;
-      const name = quote.isAnnotated
-        ? quote.speaker.replace(/{([^}]+)}/g, (_, slug: string) => quote.characters[slug] ?? slug)
-        : quote.speaker;
-      lengths.push(name.length);
-    }
-  }
-  if (lengths.length === 0) return null;
-  lengths.sort((a, b) => a - b);
-  const percentile = lengths[Math.floor(lengths.length * 0.97)] ?? lengths[lengths.length - 1]!;
-  return `${Math.min(Math.max(percentile + 1, 8), 14)}ch`;
-});
-
 usePageMeta({
   title: () => episode.value?.title ?? 'Episode',
   description: () => episode.value?.description ?? '',
@@ -114,7 +94,6 @@ usePageMeta({
           :scenes="episode.scenes"
           :speaker-index="data.speakerIndex"
           :colors="data.colors"
-          :speaker-width="speakerWidth"
         />
       </div>
 

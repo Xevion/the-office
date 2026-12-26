@@ -10,7 +10,6 @@ const props = defineProps<{
   scenes: Scene[];
   speakerIndex: Record<string, string>;
   colors: Record<string, string>;
-  speakerWidth?: string | null;
 }>();
 
 interface SeparatorItem {
@@ -157,7 +156,7 @@ async function onCopy(event: MouseEvent) {
 </script>
 
 <template>
-  <div class="sc-script" :style="{ '--sc-speaker-w': speakerWidth ?? '9.5rem' }" @click="onCopy">
+  <div class="sc-script" @click="onCopy">
     <template v-for="item in items" :key="item.key">
       <div
         v-if="item.kind === 'sep'"
@@ -281,7 +280,9 @@ async function onCopy(event: MouseEvent) {
 </template>
 
 <style scoped>
+/* The column fits all but the longest shared labels on one line. */
 .sc-script {
+  --sc-speaker-w: 8rem;
   font-family: var(--sc-read);
 }
 
