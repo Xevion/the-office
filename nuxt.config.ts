@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite';
+import { useNuxt } from 'nuxt/kit';
 import { ensureImageMeta } from './server/utils/imageMeta';
 import { ensureQuoteSearchIndex } from './server/utils/searchIndex';
 
@@ -46,7 +47,8 @@ export default defineNuxtConfig({
   hooks: {
     'build:before': async () => {
       await ensureImageMeta(process.cwd());
-      ensureQuoteSearchIndex(process.cwd());
+      const { dev, _prepare } = useNuxt().options;
+      ensureQuoteSearchIndex(process.cwd(), { force: !dev && !_prepare });
     },
     // Nuxt Image also publishes its source folder, whose subfolders would shadow page URLs.
     'nitro:init': (nitro) => {

@@ -40,7 +40,7 @@ export type SearchCharacterTuple = [string, string, number, string | null, strin
 export interface SearchManifest {
   format: number;
   stamp: string;
-  /** Directory holding the term and doc artifacts, so document ids can never span two builds. */
+  /** Directory holding the artifacts, named by a hash of their contents so it can be cached forever. */
   build: string;
   quotes: number;
   docBlock: number;
@@ -192,7 +192,41 @@ function groupTerms(map: [string, unknown][]): TermGroup[] {
   return [...byPrefix.values()].sort((a, b) => b.size - a.size);
 }
 
-export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
+/** Artifacts held in memory until their contents decide which directory they belong in. */
+class ArtifactSet {
+  private readonly bodies = new Map<string, string>();
+
+  /** Returns the size in bytes. */
+  add(path: string, value: unknown): number {
+    const body = JSON.stringify(value);
+    this.bodies.set(path, body);
+    return Buffer.byteLength(body);
+  }
+
+  hash(): string {
+    const hash = createHash('sha256');
+    for (const [path, body] of this.bodies) hash.update(`${path}\0${body}\0`);
+    return hash.digest('hex').slice(0, 12);
+  }
+
+  write(dir: string): void {
+    for (const [path, body] of this.bodies) {
+      const file = join(dir, path);
+      mkdirSync(dirname(file), { recursive: true });
+      writeFileSync(file, body);
+    }
+  }
+}
+
+export interface SearchBuildOptions {
+  /** Rebuilds even when the data files are unchanged, to pick up changes to the indexing code. */
+  force?: boolean;
+}
+
+export function buildQuoteSearchIndex(
+  publicDir: string,
+  { force = false }: SearchBuildOptions = {},
+): SearchBuildResult {
   const started = Date.now();
   const dataDir = defaultDataDir();
   const outDir = resolve(publicDir, SEARCH_DIR);
@@ -200,11 +234,9 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   const files = sourceFiles(dataDir);
   const stamp = sourceStamp(files);
-  const build = createHash('sha256').update(stamp).digest('hex').slice(0, 12);
-  const buildDir = join(outDir, build);
-  if (existsSync(manifestPath)) {
+  if (!force && existsSync(manifestPath)) {
     const existing = JSON.parse(readFileSync(manifestPath, 'utf8')) as Partial<SearchManifest>;
-    if (existing.stamp === stamp && existing.build === build && existsSync(buildDir)) {
+    if (existing.stamp === stamp && existing.build && existsSync(join(outDir, existing.build))) {
       return {
         outDir,
         files: 0,
@@ -267,8 +299,7 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     .flatMap((key) => JSON.parse(exported[key]!) as [string, unknown][]);
   if (map.length === 0) throw new Error('FlexSearch export produced no term map');
 
-  rmSync(outDir, { recursive: true, force: true });
-
+  const artifacts = new ArtifactSet();
   const bins = Array.from({ length: TERM_SHARDS }, () => ({ size: 0, entries: [] as unknown[] }));
   const routes: Record<string, number> = {};
   for (const group of groupTerms(map)) {
@@ -283,20 +314,17 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
 
   let termShardBytes = 0;
   bins.forEach((bin, i) => {
-    termShardBytes += writeJson(join(buildDir, 't', `${i}.json`), bin.entries);
+    termShardBytes += artifacts.add(`t/${i}.json`, bin.entries);
   });
 
   const docBlocks = Math.ceil(docs.length / DOC_BLOCK);
   let docBlockBytes = 0;
   for (let i = 0; i < docBlocks; i += 1) {
-    docBlockBytes += writeJson(
-      join(buildDir, 'd', `${i}.json`),
-      docs.slice(i * DOC_BLOCK, (i + 1) * DOC_BLOCK),
-    );
+    docBlockBytes += artifacts.add(`d/${i}.json`, docs.slice(i * DOC_BLOCK, (i + 1) * DOC_BLOCK));
   }
 
   const fuzzy = buildFuzzy(docs);
-  const fuzzyBytes = writeJson(join(buildDir, 'fuzzy.json'), fuzzy);
+  const fuzzyBytes = artifacts.add('fuzzy.json', fuzzy);
 
   const characters: SearchCharacterTuple[] = office
     .characters()
@@ -306,9 +334,10 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   let speakerBytes = 0;
   for (const [slug] of characters) {
     const ids = idsBySlug.get(slug) ?? [];
-    speakerBytes += writeJson(join(buildDir, 'w', `${slug}.json`), encodeIds(ids));
+    speakerBytes += artifacts.add(`w/${slug}.json`, encodeIds(ids));
   }
 
+  const build = artifacts.hash();
   const manifest: SearchManifest = {
     format: SEARCH_FORMAT,
     stamp,
@@ -324,6 +353,8 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
     characters,
     routes,
   };
+  rmSync(outDir, { recursive: true, force: true });
+  artifacts.write(join(outDir, build));
   const manifestBytes = writeJson(manifestPath, manifest);
 
   return {
@@ -341,8 +372,11 @@ export function buildQuoteSearchIndex(publicDir: string): SearchBuildResult {
   };
 }
 
-export function ensureQuoteSearchIndex(rootDir: string): SearchBuildResult {
-  const result = buildQuoteSearchIndex(resolve(rootDir, 'public'));
+export function ensureQuoteSearchIndex(
+  rootDir: string,
+  options?: SearchBuildOptions,
+): SearchBuildResult {
+  const result = buildQuoteSearchIndex(resolve(rootDir, 'public'), options);
   const size = `${(result.totalBytes / 1024 / 1024).toFixed(2)} MB`;
   if (result.skipped) {
     console.log(`[search] index up to date (${result.quotes} quotes)`);
