@@ -22,7 +22,7 @@
 {"who":"kevin","say":"Angela, this is inappropriate."}
 {"who":"angela","say":"This is my favorite day."}
 {"scene":2}
-{"who":"andy","mode":"talking-head","say":["It's Secretary's Day. And it is Erin's and my three-week anniversary. So perfect storm for a romantic gesture. ",{"act":"Andy unfurling a giant \"Happy Secretary's Day\" banner by reception, placing a teddy bear on Erin's chair"},". Want to make sure the whole office remembers it's Secretary's Day. I sent an e-mail blast, a text blast, a good, old-fashioned talk blast. I sent a snail mail blast a week ago. And a Stern reminder via fax at 7:00 this morning, so people better step up and appreciate the crap out of Erin."]}
+{"who":"andy","mode":"talking-head","say":["It's Secretary's Day. And it is Erin's and my three-week anniversary. So perfect storm for a romantic gesture. ",{"act":"Andy unfurling a giant \"Happy Secretary's Day\" banner by reception, placing a teddy bear on Erin's chair"},". Want to make sure the whole office remembers it's Secretary's Day.\n\nI sent an e-mail blast, a text blast, a good, old-fashioned talk blast. I sent a snail mail blast a week ago. And a Stern reminder via fax at 7:00 this morning, so people better step up and appreciate the crap out of Erin."]}
 {"scene":3}
 {"who":"meredith","say":"Here you go."}
 {"who":"erin","say":"Oh, thank you."}
@@ -184,7 +184,7 @@
 {"who":"michael","say":"No. No. No."}
 {"who":"andy","say":"Specific shout-out.."}
 {"who":"michael","say":"Stop talking."}
-{"who":"andy","say":["Ok. As some of you may know, I have a very special connection with Secretary's Day in the form of that 115 pound moonbeam over there named Erin Hannon. To a lot of you she may just be the person who brings you your fax confirmations. But to me, she is my girlfriend... in addition to being the person who brings me my fax confirmations. So I wrote ",{"act":"starts to use a British accent"}," a little ditty. That I would like to play for all of you right now. It's a little tune called Secretary of Love. A one, a two, a one, two, three.."]}
+{"who":"andy","say":["Ok. As some of you may know, I have a very special connection with Secretary's Day in the form of that 115 pound moonbeam over there named Erin Hannon. To a lot of you she may just be the person who brings you your fax confirmations.\n\nBut to me, she is my girlfriend... in addition to being the person who brings me my fax confirmations.\n\nSo I wrote ",{"act":"starts to use a British accent"}," a little ditty. That I would like to play for all of you right now. It's a little tune called Secretary of Love. A one, a two, a one, two, three.."]}
 {"who":"erin","say":[{"act":"throws a piece of cake at Andy's face"}," I know about Angela! I know that you were engaged to her and that you were sleeping with her! Michael told me."]}
 {"who":"michael","say":"Oh God."}
 {"who":"andy","say":"Can we talk about this in private?"}

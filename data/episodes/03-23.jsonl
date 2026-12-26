@@ -47,7 +47,7 @@
 {"who":"pam","say":"Hey. I think it looks great."}
 {"who":"jim","say":"Thanks, Pam."}
 {"scene":6}
-{"who":"pam","mode":"talking-head","say":["After I had my little outburst at the beach, Jim was really nice about it. He just basically said that he missed my friendship too and I would always mean a lot to him and I understand where he's coming from. For the record, I am not embarrassed at all. It needed to be said, and I said it, and it only took me three years to summon the courage, so ",{"act":"quietly, and mock bowing"}," thank you."]}
+{"who":"pam","mode":"talking-head","say":["After I had my little outburst at the beach, Jim was really nice about it. He just basically said that he missed my friendship too and I would always mean a lot to him and I understand where he's coming from.\n\nFor the record, I am not embarrassed at all. It needed to be said, and I said it, and it only took me three years to summon the courage, so ",{"act":"quietly, and mock bowing"}," thank you."]}
 {"scene":7}
 {"who":"michael","say":[{"act":"knock on door"}," Yeah."]}
 {"who":"dwight","say":"You wanted to see me?"}
@@ -574,7 +574,7 @@
 {"scene":77}
 {"who":"pam","say":[{"act":"phone rings, Pam answers"}," Dunder Mifflin, this is Pam. Just one moment, I'll transfer you."]}
 {"scene":78}
-{"who":"pam","mode":"talking-head","say":["I haven't heard anything, but I bet Jim got the job. I mean, why wouldn't he? He's totally qualified, and smart, everyone loves him... and, if he never comes back again... that's OK. We're friends. And I'm sure we'll stay friends. We just, we never got the timing right. You know? I shot him down, and then he did the same to me, and... But you know what? It's OK. I'm totally fine. Everything is gonna be totally-- ",{"act":"Jim walks in"}]}
+{"who":"pam","mode":"talking-head","say":["I haven't heard anything, but I bet Jim got the job. I mean, why wouldn't he? He's totally qualified, and smart, everyone loves him... and, if he never comes back again... that's OK. We're friends. And I'm sure we'll stay friends. We just, we never got the timing right. You know? I shot him down, and then he did the same to me, and...\n\nBut you know what? It's OK. I'm totally fine. Everything is gonna be totally-- ",{"act":"Jim walks in"}]}
 {"who":"jim","say":["Pam. ",{"act":"to camera"}," Sorry. ",{"act":"to Pam"}," Um, are you free for dinner tonight?"]}
 {"who":"pam","say":"Yes."}
 {"who":"jim","say":"All right. Then... it's a date."}
@@ -629,4 +629,4 @@
 {"scene":87,"deleted":3}
 {"who":"dwight","mode":"talking-head","say":"How is the new boss? Tough. Do people respect him? They have to. Do they like him? Irrelevant. They do not. And I hate them back."}
 {"scene":88,"deleted":4}
-{"who":"michael","mode":"talking-head","say":["New York real estate. I started by looking for a brownstone, like the Huxtables had, ",{"act":"shakes head"}," but instead I found this very, very, nice place in Jamaica, Queens, mon. It is on the last stop of the subway, which is wonderful, because if I fall asleep, I still end up at home. It is a suh-weeeet one bedroom. I have a roommate, uh, Vijay Chokalingham, he's a sophomore at Queens College. He actually works in the Indian restaurant right below the apartment, so... free food, and the place always smells like curry. So, win/win."]}
+{"who":"michael","mode":"talking-head","say":["New York real estate. I started by looking for a brownstone, like the Huxtables had, ",{"act":"shakes head"}," but instead I found this very, very, nice place in Jamaica, Queens, mon. It is on the last stop of the subway, which is wonderful, because if I fall asleep, I still end up at home. It is a suh-weeeet one bedroom.\n\nI have a roommate, uh, Vijay Chokalingham, he's a sophomore at Queens College. He actually works in the Indian restaurant right below the apartment, so... free food, and the place always smells like curry. So, win/win."]}

@@ -420,7 +420,7 @@
 {"who":"pam","say":"Tell him you'd like to go with him."}
 {"who":"jim","say":"We should take a look at those surveys."}
 {"scene":40,"deleted":1}
-{"who":"michael","mode":"talking-head","say":"Why are surveys important? Okay, hypothetical: A man wants to buy 500 reams of....carrots. And, so he's like \"What do I do? Where do I go? Do I go to the insensitive carrot supplier, the insensitive carrot salesman? Or do I go to the nice carrot salesman, who will maybe charge a few cents more per ream of carrot, but guarantee next-day delivery on your carrots? Most companies need their carrots the next day. Now, substitute paper for carrots, and that is why surveys are important.\""}
+{"who":"michael","mode":"talking-head","say":"Why are surveys important? Okay, hypothetical: A man wants to buy 500 reams of....carrots. And, so he's like \"What do I do? Where do I go? Do I go to the insensitive carrot supplier, the insensitive carrot salesman? Or do I go to the nice carrot salesman, who will maybe charge a few cents more per ream of carrot, but guarantee next-day delivery on your carrots? Most companies need their carrots the next day.\n\nNow, substitute paper for carrots, and that is why surveys are important.\""}
 {"scene":41,"deleted":2}
 {"who":"michael","say":["Great marks, Phyllis. ",{"act":"Phyllis walks out of Michael's office smiling"}]}
 {"who":"phyllis","to":"stanley","say":"Hey, I did good too!"}

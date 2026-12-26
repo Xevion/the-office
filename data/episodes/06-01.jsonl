@@ -108,7 +108,7 @@
 {"who":"michael","say":[{"act":"approaching Kelly's desk, whispering"}," Stanley is having an affair."]}
 {"who":"kelly","say":"WHAT??"}
 {"scene":12}
-{"who":"michael","mode":"talking-head","say":["I am very happy right now. Thrilled perhaps, to be part of the office, to be part of the conversation. When you have somebody's attention, and their eyes are lighting up because they are very interested in what you have to say, ",{"act":"Michael is seen whispering to Jim, then Pam"}," that is a great feeling, and I experienced that firsthand today. It is wonderful to be the center of attention."]}
+{"who":"michael","mode":"talking-head","say":["I am very happy right now. Thrilled perhaps, to be part of the office, to be part of the conversation.\n\nWhen you have somebody's attention, and their eyes are lighting up because they are very interested in what you have to say, ",{"act":"Michael is seen whispering to Jim, then Pam"}," that is a great feeling, and I experienced that firsthand today. It is wonderful to be the center of attention."]}
 {"scene":13}
 {"who":"michael","say":[{"act":"motioning to pad of paper with hangman game, spelling out \"S_an_ey is chea_in_ _n _eri"}," That and that are the same letter."]}
 {"who":"kevin","say":"Q."}
@@ -155,7 +155,7 @@
 {"who":"kevin","say":"Reeeeally."}
 {"who":"michael","say":["Uh huh. ",{"act":"gestures to Kevin to keep it quiet"}," Alright?"]}
 {"scene":17}
-{"who":"michael","mode":"talking-head","say":"How do you un-tell something? You can't. You can't put words back in your mouth. What you can do is spread false gossip so that people think that everything that's been said is untrue, including \"Stanley is having an affair.\" It's like the end of Spartacus. I've seen that movie half a dozen times, and I still don't know who the real Spartacus is, and that is what makes that movie a classic whodunit."}
+{"who":"michael","mode":"talking-head","say":"How do you un-tell something? You can't. You can't put words back in your mouth. What you can do is spread false gossip so that people think that everything that's been said is untrue, including \"Stanley is having an affair.\"\n\nIt's like the end of Spartacus. I've seen that movie half a dozen times, and I still don't know who the real Spartacus is, and that is what makes that movie a classic whodunit."}
 {"scene":18}
 {"who":"erin","say":"Kelly has an eating disorder?"}
 {"who":"michael","say":"Yeah."}
@@ -351,7 +351,7 @@
 {"who":"michael","say":"Hold on a second, Cynthia."}
 {"who":"jim","say":[{"act":"hangs up Michael's phone, leaves room"}]}
 {"scene":30}
-{"who":"michael","mode":"talking-head","say":["Well, it turns out that Teri was already suspicious, because she had caught Stanley and Cynthia a few months ago. So Stanley promised that he would stop, and he did, end of story. Well, not exactly. ",{"act":"camera pans down from Michael's office window to parking lot below, Stanley is seen destroying Michael's Sebring with a crowbar"}," Uhh, Cynthia kept calling him, she would not stop calling him, and she was in love with him. Oh, and get this. Cynthia, also married. So... you can't stop love, I guess ",{"act":"Jim is seen displaying fetus picture on his desk as Pam smiles"}," and quite frankly, I don't think you should ever try."]}
+{"who":"michael","mode":"talking-head","say":["Well, it turns out that Teri was already suspicious, because she had caught Stanley and Cynthia a few months ago. So Stanley promised that he would stop, and he did, end of story. Well, not exactly. ",{"act":"camera pans down from Michael's office window to parking lot below, Stanley is seen destroying Michael's Sebring with a crowbar"}," Uhh, Cynthia kept calling him, she would not stop calling him, and she was in love with him. Oh, and get this. Cynthia, also married.\n\nSo... you can't stop love, I guess ",{"act":"Jim is seen displaying fetus picture on his desk as Pam smiles"}," and quite frankly, I don't think you should ever try."]}
 {"scene":31}
 {"who":"maurie","mode":"talking-head","say":[{"act":"with Eric and Megan"}," I learned that a company can describe their internship as \"full of exciting experiences,\" even if that's a lie. There's no regulation."]}
 {"who":"megan","mode":"talking-head","say":"I learned that half these people's email password is \"password.\""}

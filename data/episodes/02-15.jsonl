@@ -50,7 +50,7 @@
 {"who":"michael","say":"We have nowhere else Jan. This..."}
 {"who":"dwight","say":"We could do it in the warehouse."}
 {"who":"jan","say":"Dwight, excellent idea. Go to the warehouse."}
-{"who":"michael","say":"OK, OK, Fine. Yeah, actually, perfect. Perfect. You know what? There's another side to this place, gentleman. And I know we all love our cushy jobs and our fun, exciting office. But do you realize that underneath us, there's another world. The warehouse world. A world that is teeming with sweat and dirt and life. Life. The bowels of the office. These guys are down there, they are real men doing real man's work. We are going to learn how a warehouse works."}
+{"who":"michael","say":"OK, OK, Fine. Yeah, actually, perfect. Perfect. You know what? There's another side to this place, gentleman. And I know we all love our cushy jobs and our fun, exciting office.\n\nBut do you realize that underneath us, there's another world. The warehouse world. A world that is teeming with sweat and dirt and life. Life. The bowels of the office. These guys are down there, they are real men doing real man's work. We are going to learn how a warehouse works."}
 {"scene":11}
 {"who":"michael","mode":"talking-head","say":"Oh, I think it's going to work out great. Because managing the warehouse is a very important part of my job. And I haven't been there in months."}
 {"scene":12}
@@ -294,7 +294,7 @@
 {"who":"michael","say":"Yuh, yuh, yes! I... I have essentially..."}
 {"who":"jan","say":"Excuse me."}
 {"who":"michael","say":"I have essentially. Yes. I've taken some..."}
-{"who":"jan","say":["Excuse me. I've been told there's been some interest in forming a Union and that Michael supported it. Obviously he's not a friend of yours because he didn't tell you the facts. So let me. If there is even a whiff of unionizing in this branch, I can guarantee you the branch will be shut down like that ",{"act":"snaps her fingers"},". They unionized in Pittsfield and we all know what happened in Pittsfield. It will cost each of you a fortune in legal fees and union dues and that will be nothing compared to the cost of losing your jobs. So I would think long and hard before sacrificing your savings and your futures just to send a message. If you have any further questions you can direct them to... to Michael."]}
+{"who":"jan","say":["Excuse me. I've been told there's been some interest in forming a Union and that Michael supported it. Obviously he's not a friend of yours because he didn't tell you the facts. So let me.\n\nIf there is even a whiff of unionizing in this branch, I can guarantee you the branch will be shut down like that ",{"act":"snaps her fingers"},". They unionized in Pittsfield and we all know what happened in Pittsfield. It will cost each of you a fortune in legal fees and union dues and that will be nothing compared to the cost of losing your jobs.\n\nSo I would think long and hard before sacrificing your savings and your futures just to send a message. If you have any further questions you can direct them to... to Michael."]}
 {"scene":43}
 {"who":"pam","mode":"talking-head","say":"Dreams are just that. They're dreams. They help get you through the day. Like the thing about the terrace. It's nice but... um... I don't know. It was just something I read in this book when I was twelve. The girl in the book has a terrace outside of her bedroom and she planted flowers on it and I just loved that. Just always kind of stuck with me."}
 {"scene":44}
@@ -363,4 +363,4 @@
 {"who":"dwight","say":["Guys! Check it out! Spudgun! Woohoo! Bon appetit! ",{"act":"Darryl's office window shatters"}," Sorry."]}
 {"who":"darryl","say":"That's my office."}
 {"scene":56,"deleted":3}
-{"who":"dwight","mode":"talking-head","say":["There was this film that I saw when I was little. It was about a kid who goes on the most incredible adventure. And even though it was really great, and she had a great time, she ends up back home in Kansas and says, \"There's no place like home.\" And that's how I feel right now. There is no place like home. What the hell was that movie called? ",{"act":"sighs"}," It's gonna drive me crazy."]}
+{"who":"dwight","mode":"talking-head","say":["There was this film that I saw when I was little. It was about a kid who goes on the most incredible adventure. And even though it was really great, and she had a great time, she ends up back home in Kansas and says, \"There's no place like home.\"\n\nAnd that's how I feel right now. There is no place like home. What the hell was that movie called? ",{"act":"sighs"}," It's gonna drive me crazy."]}

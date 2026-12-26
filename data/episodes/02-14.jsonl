@@ -99,7 +99,7 @@
 {"who":"michael","say":"Yeah."}
 {"who":"dwight","say":"And who had your office?"}
 {"scene":18}
-{"who":"michael","mode":"talking-head","say":["Ed Truck. ",{"act":"exclaiming in disgust"}," Ed Truck was the manager before me. Horrible. He hated fun. It was like, \"Oh, Ed Truck is walking toward us. Stop having fun. Start pretending to do work.\" What a jerk. He's... You know what? I swore to myself that if I ever got to walk around the room as manager, people would laugh when they saw me coming and would applaud as I walked away."]}
+{"who":"michael","mode":"talking-head","say":["Ed Truck. ",{"act":"exclaiming in disgust"}," Ed Truck was the manager before me. Horrible. He hated fun. It was like, \"Oh, Ed Truck is walking toward us. Stop having fun. Start pretending to do work.\" What a jerk. He's...\n\nYou know what? I swore to myself that if I ever got to walk around the room as manager, people would laugh when they saw me coming and would applaud as I walked away."]}
 {"scene":19}
 {"who":"kelly","to":"jim","say":"I'm serious. My closet doors will not shut. I mean, it only takes so long to measure to make sure that clothes will hang up because aren't all hangers like that big? So I don't understand why the closet engineer didn't think of that. So now I'm doing this new thing where I just leave piles of clothes on the floor and then I walk around the piles to get an outfit..."}
 {"scene":20}
@@ -188,7 +188,7 @@
 {"who":"angela","say":"Were you?"}
 {"who":"michael","say":"Well, yeah."}
 {"who":"oscar","say":"It's just that we're really swamped over here, Michael."}
-{"who":"michael","say":"Oh, and I'm not? Why would you say that? Because I'm having fun? You guys just are workin' for the weekend, aren't you? I'm workin' for the week. Sales team, listen to me. This is what we're gonna do. I'm gonna up the ante a little bit literally. Right here, I'm gonna put a crisp one hundred dollar bill. The person with the most sales at the end of the day gets to keep the cash. Sound good?"}
+{"who":"michael","say":"Oh, and I'm not? Why would you say that? Because I'm having fun? You guys just are workin' for the weekend, aren't you? I'm workin' for the week.\n\nSales team, listen to me. This is what we're gonna do. I'm gonna up the ante a little bit literally. Right here, I'm gonna put a crisp one hundred dollar bill. The person with the most sales at the end of the day gets to keep the cash. Sound good?"}
 {"who":"dwight","say":"Yeah!"}
 {"who":"michael","say":[{"act":"counting cash"}," Seventy, eighty, one, two three. Eighty-three dollars. Still a lotta money and I'm going to ... ",{"act":"moves money after seeing workmen walk by"}," ... I'm gonna leave it right over here where everybody can see it. I will be taking Jim's clients today because he is not here and out of sight, out of the contest. Let's see who winds up with the cash, shall we?"]}
 {"who":"phyllis","say":"You're gonna compete against us?"}
@@ -274,7 +274,7 @@
 {"scene":46}
 {"who":"michael","mode":"talking-head","say":"Last week I would have given a kidney to anyone in this office. I would have reached right into my stomach and pulled it out for them. But now, no. I don't have the relationship with these people that I thought I did. I hope they ask, so they can hear me say, \"Uh... no. I only give my organs to my real friends. Go get yourself a monkey kidney.\""}
 {"scene":47}
-{"who":"jim","manner":"on the phone","say":"Hey, Brenda. This is, uh, Jim Halpert from the boat. And I got your number from the corporate directory and, well, I was assuming that you probably gave it to them because you wanted me to ask you out, right? Um, so gimme a call back. You can get my number from said directory, um, or just check your e-mail 'cause I just sent you one. Yikes. Uh... give me a call back, I hope. I'll talk to you later. Bye."}
+{"who":"jim","manner":"on the phone","say":"Hey, Brenda. This is, uh, Jim Halpert from the boat. And I got your number from the corporate directory and, well, I was assuming that you probably gave it to them because you wanted me to ask you out, right?\n\nUm, so gimme a call back. You can get my number from said directory, um, or just check your e-mail 'cause I just sent you one. Yikes. Uh... give me a call back, I hope. I'll talk to you later. Bye."}
 {"who":"kelly","say":"You just asked a girl out on the phone!"}
 {"who":"jim","say":"Yep."}
 {"scene":48}

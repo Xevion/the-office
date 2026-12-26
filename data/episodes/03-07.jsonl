@@ -34,7 +34,7 @@
 {"who":"jan","say":"Our CFO believes that Josh is going to play an important role in our company's future."}
 {"who":"michael","say":"Oh really, what role is that? King of the stupid universe?"}
 {"scene":5}
-{"who":"michael","mode":"talking-head","say":"It is an outrage, that's all. It's... they're making a huge, huge mistake. Let's see Josh replace these people. Let's see Josh find another Stanley. You think Stanleys grow on trees? Well they don't. There is no Stanley tree. Do you think the world is crawling with Phyllises? Show me that farm. With Phyllises and Kevins sprouting up all over the place. Ripe for the plucking. Show me that farm."}
+{"who":"michael","mode":"talking-head","say":"It is an outrage, that's all. It's... they're making a huge, huge mistake. Let's see Josh replace these people. Let's see Josh find another Stanley. You think Stanleys grow on trees? Well they don't. There is no Stanley tree.\n\nDo you think the world is crawling with Phyllises? Show me that farm. With Phyllises and Kevins sprouting up all over the place. Ripe for the plucking. Show me that farm."}
 {"scene":6}
 {"who":"michael","say":["Pictures. Memories. ",{"act":"Picks up a framed photo of Stanley's daughter from Stanley's desk"}," Look at that. They grow up so fast."]}
 {"scene":7}
@@ -139,7 +139,7 @@
 {"scene":29}
 {"who":"ryan","mode":"talking-head","say":"This kinda worked out perfectly for me. I got some good experience. Uh, Michael's gonna write me a great recommendation. And as far as me and Kelly goes, I think it's for the best."}
 {"scene":30}
-{"who":"michael","mode":"talking-head","say":["Okay, this is it. ",{"act":"runs up the stairs of CFO's house, with Dwight"}," This is exactly what Michael Moore does, famous documentarian. He goes up to people with a camera and he's like \"Why did you do this? Why did you pollute? You are bad. You're a bad person.\" It's very dramatic. Although, I can't say I was a big fan of 'Bowling for Columbine', because I thought it was going to be a bowling movie, like 'Kingpin'. And it wasn't. It was something else."]}
+{"who":"michael","mode":"talking-head","say":["Okay, this is it. ",{"act":"runs up the stairs of CFO's house, with Dwight"}," This is exactly what Michael Moore does, famous documentarian. He goes up to people with a camera and he's like \"Why did you do this? Why did you pollute? You are bad. You're a bad person.\" It's very dramatic.\n\nAlthough, I can't say I was a big fan of 'Bowling for Columbine', because I thought it was going to be a bowling movie, like 'Kingpin'. And it wasn't. It was something else."]}
 {"scene":31}
 {"who":"jan","say":"So, Josh will be running what is now called Dunder-Mifflin ,Northeast, which is all the offices north of Stamford. And Jim, if you want the job, you'll be his number two."}
 {"who":"josh","say":"Wow. Uh, sure. Absolutely."}

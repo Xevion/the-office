@@ -32,7 +32,7 @@
 {"who":"jim","say":"Ah. You brought in your doll collection."}
 {"who":"dwight","say":"These are not dolls, Jim. These are commodities. Same as gold or oil."}
 {"scene":10}
-{"who":"dwight","mode":"talking-head","say":["Every year I do research to determine which toy will be the most popular of the Christmas season. This year it's a doll. Half girl, half unicorn. Catchphrase: \"My horn can pierce the sky\". Pathetic. I bought out every store in the area over the last couple of weeks. And as lazy parents become desperate I will sell them for an enormous profit. Isn't that right princess? ",{"act":"makes doll nod"}]}
+{"who":"dwight","mode":"talking-head","say":["Every year I do research to determine which toy will be the most popular of the Christmas season. This year it's a doll. Half girl, half unicorn. Catchphrase: \"My horn can pierce the sky\". Pathetic.\n\nI bought out every store in the area over the last couple of weeks. And as lazy parents become desperate I will sell them for an enormous profit. Isn't that right princess? ",{"act":"makes doll nod"}]}
 {"scene":11}
 {"who":"jim","say":"That's the Christmas spirit."}
 {"who":"dwight","say":"I am simply punishing those parents that would wait till the last minute to get their child a gift. And such a genetically improbable one. Look at that. How does that happen? King has sex with a unicorn? Man with a horn has sex with a royal horse?"}
@@ -118,7 +118,7 @@
 {"who":"meredith","say":"I don't care what everyone thinks. I know I am not an alcoholic."}
 {"who":"michael","say":["Alright, well, let's look at this a little bit closer then shall we? ",{"act":"pulls a piece of paper out of his pocket"}]}
 {"scene":27}
-{"who":"andy","mode":"talking-head","say":"When I was in college I used to get wicked hammered. My nickname was puke. I would chug a fifth of socos, sneak into a frat party, polish off a few people's empties, some brewskies, some Jell-O shots, do some body shots off myself, pass out, wake up the next morning, puke, rally, more soco, head to class. Probably would have gotten expelled if I had let it affect my grades, but I aced all my courses. They called me Ace. It was totally awesome. Got straight B's. They called me Buzz."}
+{"who":"andy","mode":"talking-head","say":"When I was in college I used to get wicked hammered. My nickname was puke. I would chug a fifth of socos, sneak into a frat party, polish off a few people's empties, some brewskies, some Jell-O shots, do some body shots off myself, pass out, wake up the next morning, puke, rally, more soco, head to class.\n\nProbably would have gotten expelled if I had let it affect my grades, but I aced all my courses. They called me Ace. It was totally awesome. Got straight B's. They called me Buzz."}
 {"scene":28}
 {"who":"michael","say":"Meredith, have you ever used alcohol to alter your mood or deliberately change your state of mind?"}
 {"who":"meredith","say":"Sure."}
@@ -130,7 +130,7 @@
 {"who":"toby","say":"Michael, We should contact some experts. You don't know what you're doing."}
 {"who":"michael","say":"Okay, you know what Toby? One of my employees is undergoing a crisis and I wish for just once you would take my side on this. I'm doing your job man. Hey, are you texting?"}
 {"who":"kelly","say":"Yeah, 'cause this is kind of a drag."}
-{"who":"michael","say":["Alcohol is a drag. Yes. Here's what I'd like to do. I'd like to go around the room and have us each express to Meredith how her alcoholism has affected us. I'll begin. This Christmas party is perhaps the best Christmas party I have ever been to, but then you got so drunk that we had to stop and do this. That's how your drinking affected me. Anybody else? Another time when Meredith's drinking affected you? Come on people. If we don't say anything she's not going to get any better. ",{"act":"Kevin raises his hand"}," Yes, Kevin."]}
+{"who":"michael","say":["Alcohol is a drag. Yes. Here's what I'd like to do. I'd like to go around the room and have us each express to Meredith how her alcoholism has affected us.\n\nI'll begin. This Christmas party is perhaps the best Christmas party I have ever been to, but then you got so drunk that we had to stop and do this. That's how your drinking affected me.\n\nAnybody else? Another time when Meredith's drinking affected you? Come on people. If we don't say anything she's not going to get any better. ",{"act":"Kevin raises his hand"}," Yes, Kevin."]}
 {"who":"kevin","say":"Well, Meredith, there was that one time you bought movie tickets and then you got too drunk to go, so you gave them to me. And that was really cool."}
 {"who":"michael","say":"That's- you didn't- you weren't hurt by that."}
 {"who":"kevin","say":"Yeah, you said affected by it. Thanks again, Meredith."}

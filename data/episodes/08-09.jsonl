@@ -97,7 +97,7 @@
 {"scene":15}
 {"who":"dwight","say":"Ready? What do you think?"}
 {"who":"darryl","say":"Um no. This is not a gym. This is like a scene out of Saw 5."}
-{"who":"dwight","say":["You haven't even looked around yet. Look. Gravel bucket squat yoke ",{"act":"squats, grunts and lifts"}," Right? Dedicated phone book ripping station ",{"act":"tries and fails to tear a phone book in half"},". You ever cut tin before? Five yards in and your forearms will be on fire. Plus I will buy the tin back from you that you cut for two cents a yard. Now let's go over membership. I'm going to need the first month's and the last month's up front. $49 per month. But every third month is $59 a month. But the fourth month is a discount month at $19 per month..."]}
+{"who":"dwight","say":["You haven't even looked around yet. Look. Gravel bucket squat yoke ",{"act":"squats, grunts and lifts"}," Right? Dedicated phone book ripping station ",{"act":"tries and fails to tear a phone book in half"},".\n\nYou ever cut tin before? Five yards in and your forearms will be on fire. Plus I will buy the tin back from you that you cut for two cents a yard.\n\nNow let's go over membership. I'm going to need the first month's and the last month's up front. $49 per month. But every third month is $59 a month. But the fourth month is a discount month at $19 per month..."]}
 {"who":"darryl","say":"Obviously you know how a gym works. So you know I'm not going to pay money for this. You want people to come to your gym? Make a real gym."}
 {"who":"dwight","say":["Darryl... ",{"act":"picks up sledgehammer and swings it at a hanging tire"}]}
 {"who":"darryl","say":"Make a real gym."}
@@ -277,7 +277,7 @@
 {"who":"susan","say":"Jim..."}
 {"who":"jim","say":"Yes?"}
 {"who":"susan","say":"Answer the question, please."}
-{"who":"jim","say":[{"act":"sighs"}," I don't know what you want me to tell you. To be really honest, my wife works here. And I love it. She literally makes me work harder. She makes me smarter. She makes me remember why I'm here. And between us, she's on maternity leave right now, and I would love to leave this room and see her face. I would love it. I don't know how this helps, but it's just what I'm thinking."]}
+{"who":"jim","say":[{"act":"sighs"}," I don't know what you want me to tell you. To be really honest, my wife works here. And I love it. She literally makes me work harder. She makes me smarter. She makes me remember why I'm here.\n\nAnd between us, she's on maternity leave right now, and I would love to leave this room and see her face. I would love it. I don't know how this helps, but it's just what I'm thinking."]}
 {"who":"robert","say":"All right. Thanks."}
 {"who":"jim","say":["Yes. All right. Great. ",{"act":"leaves"}]}
 {"who":"andy","say":"Uh..."}

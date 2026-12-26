@@ -145,7 +145,7 @@
 {"scene":17}
 {"who":"pam","manner":"on the phone","say":["Dunder-Mifflin. This is Pam. ",{"act":"listens"}," Uh, yeah. ",{"act":"snaps her fingers in the air, getting Jim's attention"}," Just one second. I will, uh, transfer you to our manager, Michael Scott."]}
 {"scene":18}
-{"who":"jim","say":["Um... Whoa. ",{"act":"picks up ringing phone"},{"act":"in managerial voice"}," Michael Scott here. Yes, I am regional manager of this orifice. Mmm hmm. Dwight Schrute is amazing. Yeah. No, he is actually the single greatest employee of his generation. Mm hmm. You know what? I'm gonna tell you what. You hire Dwight K. Schrute, and if he does not meet, nay, exceed every one of your wildest expectations, well then, you can hold me, Michael Gary Scott, personally and financially responsible. Okay. Okay. Okay-kay-kay-kay-kay. Okay."]}
+{"who":"jim","say":["Um... Whoa. ",{"act":"picks up ringing phone"},{"act":"in managerial voice"}," Michael Scott here. Yes, I am regional manager of this orifice. Mmm hmm. Dwight Schrute is amazing. Yeah. No, he is actually the single greatest employee of his generation. Mm hmm.\n\nYou know what? I'm gonna tell you what. You hire Dwight K. Schrute, and if he does not meet, nay, exceed every one of your wildest expectations, well then, you can hold me, Michael Gary Scott, personally and financially responsible. Okay. Okay. Okay-kay-kay-kay-kay. Okay."]}
 {"scene":19}
 {"who":"dwight","say":"Stanley, could you come with me, please."}
 {"who":"stanley","say":"No."}
@@ -168,7 +168,7 @@
 {"who":"ryan","say":"Oh, your dress is stuck in the back. Kind of just..."}
 {"who":"oscar","say":["Oh. ",{"act":"fixes his dress"}]}
 {"scene":24}
-{"who":"dwight","manner":"on the phone","say":["So you got the fax? So why didn't you add it to the res... ? What do you mean? Of course martial arts training is relevant. Oh, excuse me! I know about a billion Asians that would beg to differ. Uh, yeah, I get a little frustrated when I'm dealing with incompetence. Well, you know what? You can go to hell, too. And I will see you there... burning. Fine! Okay... oh wait! So you'll let me know when you've made a decis... ",{"act":"stops and hangs up phone."}]}
+{"who":"dwight","manner":"on the phone","say":["So you got the fax? So why didn't you add it to the res... ? What do you mean? Of course martial arts training is relevant. Oh, excuse me! I know about a billion Asians that would beg to differ. Uh, yeah, I get a little frustrated when I'm dealing with incompetence.\n\nWell, you know what? You can go to hell, too. And I will see you there... burning. Fine!\n\nOkay... oh wait! So you'll let me know when you've made a decis... ",{"act":"stops and hangs up phone."}]}
 {"scene":25}
 {"who":"pam","mode":"talking-head","say":"Jim is really talented. And he should be the one who's getting a better job offer. Like, for real."}
 {"scene":26}
@@ -298,7 +298,7 @@
 {"scene":39}
 {"who":"jim","mode":"talking-head","say":"That's just a figure of speech, you know? Blow your brains out? Come on. All it really means is that we're friends. Who else is she gonna talk to if I'm gone, right? I mean, if she left, I wouldn't blow my brains out. Of course, I would take that job in Maryland. Because it's double the pay, and soft shell crab just happens to be my favorite food."}
 {"scene":40}
-{"who":"michael","mode":"talking-head","say":"I love Halloween. You know, it's just, it's just fun. Every year, it's just fun. Last Halloween I came as Janet Jackson's boob. It was topical. People got a... a big kick out of it. The year before that, I came as Monica Lewinsky, and I wore a stained dress. The year before that, I also came as Monica Lewinsky. And before that, I was O.J. It was pretty funny. Oh, I wish you were here last year."}
+{"who":"michael","mode":"talking-head","say":"I love Halloween. You know, it's just, it's just fun. Every year, it's just fun.\n\nLast Halloween I came as Janet Jackson's boob. It was topical. People got a... a big kick out of it. The year before that, I came as Monica Lewinsky, and I wore a stained dress. The year before that, I also came as Monica Lewinsky. And before that, I was O.J. It was pretty funny. Oh, I wish you were here last year."}
 {"scene":41}
 {"who":"children","say":[{"act":"ringing the doorbell of Michael's Condo"}," Trick or treat!"]}
 {"who":"michael","say":"He... Hey, hey, hey, hey! How you doing? Wow! You guys looks great."}
@@ -374,7 +374,7 @@
 {"who":"creed","say":"I do not."}
 {"who":"michael","say":"Oh, here we go. This... um, here's the deal."}
 {"scene":49,"deleted":6}
-{"who":"michael","mode":"talking-head","say":"Yes. Actually, I have. I have been on a hunting trip. I shot a deer in the leg. I had to... I had to hit him, I had to hit him with a shovel for about an hour, so he... That's good eating, though. Venison's very gamey. It's hard to watch, though. It's hard to... It's hard to hit another living thing in the face with a shovel for about an hour. That... I haven't been hunting since then. I, I... 'Cause that's, you know, where's the joy in that? Where's the... There's no sport, really. Especially when you're the one with the shovel. And they're the one just lying there. Um... I would have rather hit it with my car or something and just... I was just smacking the hell out of that thing. That was a mess. And we just left him there. I didn't eat it. I didn't want to eat that. That guy. Why do you ask?"}
+{"who":"michael","mode":"talking-head","say":"Yes. Actually, I have. I have been on a hunting trip. I shot a deer in the leg. I had to... I had to hit him, I had to hit him with a shovel for about an hour, so he...\n\nThat's good eating, though. Venison's very gamey. It's hard to watch, though. It's hard to... It's hard to hit another living thing in the face with a shovel for about an hour.\n\nThat... I haven't been hunting since then. I, I... 'Cause that's, you know, where's the joy in that? Where's the... There's no sport, really. Especially when you're the one with the shovel. And they're the one just lying there.\n\nUm... I would have rather hit it with my car or something and just... I was just smacking the hell out of that thing. That was a mess. And we just left him there. I didn't eat it. I didn't want to eat that. That guy. Why do you ask?"}
 {"scene":50,"deleted":7}
 {"who":"jan","manner":"on the phone","say":"This is Jan."}
 {"who":"michael","say":"His name was Devon."}

@@ -1,7 +1,7 @@
 {"scene":1}
 {"who":"michael","say":["And the same thing goes for quarterly reports. They are unreadable. They're just numbers and boring and blech. So what I was thinking is that maybe we should have some sort of graphic, like if we have a bad quarter, put in a storm cloud? And... when we have a good quarter, fireworks? Or a racecar? ",{"act":"everyone groans"}," Doesn't have to be a racecar. Use your imagination."]}
 {"scene":2}
-{"who":"jim","mode":"talking-head","say":"There's this cube on the screen, and it bounces around all day, and sometimes it looks like it's heading right into the corner of the screen, and at the last minute it hits a wall and bounces away. And we are all just dying to see it go right into the corner. Pam claims that she saw it one day when she was alone in the conference room. Okay. I believe she thinks she saw it."}
+{"who":"jim","mode":"talking-head","say":"There's this cube on the screen, and it bounces around all day, and sometimes it looks like it's heading right into the corner of the screen, and at the last minute it hits a wall and bounces away. And we are all just dying to see it go right into the corner.\n\nPam claims that she saw it one day when she was alone in the conference room. Okay. I believe she thinks she saw it."}
 {"scene":3}
 {"who":"pam","mode":"talking-head","say":"I saw it. I saw it, and it was amazing! Who said I didn't see it? Did Jim say that I didn't see it? I saw it!"}
 {"scene":4}
@@ -38,7 +38,7 @@
 {"who":"pam","say":"Michael? This is the press release I was telling you about. Ryan wants you to share it with everyone."}
 {"who":"michael","say":"Oh, does he?"}
 {"who":"pam","say":"He does."}
-{"who":"michael","say":"Mmmmmm. Okay. Attention. Earthlings. I have some news. Beep beep beep beep, beep beep beep beep beep, beep beep beep beep beep, beep beep beep beep beep, beep beep beep beep. Okay. Today is the big day that I am heading to New York to attend a party with sushi and important people. On an unrelated note, if anyone has an interesting anecdote that is not boring and easy to memorize please drop by my office before I leave. Thank you."}
+{"who":"michael","say":"Mmmmmm. Okay. Attention. Earthlings. I have some news. Beep beep beep beep, beep beep beep beep beep, beep beep beep beep beep, beep beep beep beep beep, beep beep beep beep.\n\nOkay. Today is the big day that I am heading to New York to attend a party with sushi and important people.\n\nOn an unrelated note, if anyone has an interesting anecdote that is not boring and easy to memorize please drop by my office before I leave. Thank you."}
 {"who":"jim","say":"Whoops. Is that really what Ryan wanted you to tell us?"}
 {"who":"michael","say":"And... today the Dunder-Mifflin Infinity website officially launches."}
 {"scene":8}
@@ -273,7 +273,7 @@
 {"who":"michael","say":"Yes."}
 {"who":"jim","say":"Yep."}
 {"scene":35}
-{"who":"michael","say":"Well the invitation says VIPs only. Is this how you treat your VIPs, Ryan? We're already in the city. The main part with the buildings. What am I supposed to do? What do you want me to do tonight? And if you tell me, that I have to drive back to Scranton, to the satellite party, I am going to throw up! Okay I'm going to throw up. I'm throwing up. You're making me throw up, Ryan."}
+{"who":"michael","say":"Well the invitation says VIPs only. Is this how you treat your VIPs, Ryan? We're already in the city. The main part with the buildings.\n\nWhat am I supposed to do? What do you want me to do tonight? And if you tell me, that I have to drive back to Scranton, to the satellite party, I am going to throw up! Okay I'm going to throw up. I'm throwing up. You're making me throw up, Ryan."}
 {"scene":36}
 {"who":"michael","mode":"talking-head","say":"You know what this is like? I'll tell you what this is like. This is like when the Freshmen would throw a party and wouldn't let any of the Seniors go."}
 {"scene":37}
@@ -563,7 +563,7 @@
 {"who":"pam","say":"Ah-ha."}
 {"scene":70}
 {"who":"andy","say":[{"act":"answers two ringing phones"}," Hello, hey hang on a second. Hello, hang on."]}
-{"who":"andy","say":[{"act":"Andy plus two voices on the phone singing"}," If you change your mind, I'll be first in line. Honey, I'm still free, take a chance on me. If you need me let me know, gonna be around. If you got no place to go, if you're feeling down. If you're all alone when the pretty birds have flown, honey I'm still free, take a chance on me. Gonna do my very best, and that ain't no lie, if you put me to the test, if you let me try. Take a chance on me, that's all I ask of you Angela. Take a chance on me."]}
+{"who":"andy","say":[{"act":"Andy plus two voices on the phone singing"}," If you change your mind, I'll be first in line. Honey, I'm still free, take a chance on me.\n\nIf you need me let me know, gonna be around. If you got no place to go, if you're feeling down. If you're all alone when the pretty birds have flown, honey I'm still free, take a chance on me.\n\nGonna do my very best, and that ain't no lie, if you put me to the test, if you let me try. Take a chance on me, that's all I ask of you Angela. Take a chance on me."]}
 {"who":"voice","say":"Hey how'd it go?"}
 {"who":"voice-on-phone","say":"Yeah, what'd she say?"}
 {"who":"andy","say":"I don't know yet, I have to call you back."}
@@ -628,7 +628,7 @@
 {"scene":76,"deleted":1}
 {"who":"andy","to":"dwight","say":"What do you think of Angela? There's just something about her. All that strength and steeliness and righteousness all wrapped up tight and shoved into a tiny little delicate frame."}
 {"scene":77,"deleted":1}
-{"who":"andy","mode":"talking-head","say":["No. I will not be playing it \"cool\" ",{"act":"makes air quotes"}," with Angela. Let me tell you a little story. When I was seventeen, I was waitlisted at my number one school. Even though I was a legacy, and I had like a thousand extra-curriculars, mostly drama, madrigals, barbershop club, I was waitlisted. Did I wait, on that list? No, I did not. I busted into the admissions office and I ",{"act":"singing"}," sang them all the reasons they should admit me to the school ",{"act":"end singing"},". And guess what? I. Got. In. And here's the kicker. That school? Cornell."]}
+{"who":"andy","mode":"talking-head","say":["No. I will not be playing it \"cool\" ",{"act":"makes air quotes"}," with Angela. Let me tell you a little story.\n\nWhen I was seventeen, I was waitlisted at my number one school. Even though I was a legacy, and I had like a thousand extra-curriculars, mostly drama, madrigals, barbershop club, I was waitlisted. Did I wait, on that list? No, I did not. I busted into the admissions office and I ",{"act":"singing"}," sang them all the reasons they should admit me to the school ",{"act":"end singing"},". And guess what? I. Got. In.\n\nAnd here's the kicker. That school? Cornell."]}
 {"scene":78,"deleted":2}
 {"who":"michael","say":"What's wrong with me?"}
 {"who":"pam","say":"Excuse me?"}

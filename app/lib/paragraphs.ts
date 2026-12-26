@@ -39,13 +39,16 @@ function trimEnds(segments: Segment[]): Segment[] {
 /**
  * Splits a quote into paragraphs of speech and stage directions.
  *
- * A long quote breaks before a direction, where the speaker pauses or turns to someone else, as
- * long as the sentence before it is finished and there is enough speech on both sides.
+ * Every blank line in the text starts a paragraph. A long quote also breaks before a direction,
+ * where the speaker pauses or turns to someone else, as long as the sentence before it is finished
+ * and there is enough speech on both sides.
  */
 export function toParagraphs(text: string): Segment[][] {
-  const segments = segmentize(text);
-  if (!isLongQuote(text)) return [segments];
+  const blocks = text.split('\n\n').map(segmentize);
+  return isLongQuote(text) ? blocks.flatMap(breakAtDirections) : blocks;
+}
 
+function breakAtDirections(segments: Segment[]): Segment[][] {
   const paragraphs: Segment[][] = [[]];
   segments.forEach((segment, index) => {
     const current = paragraphs.at(-1)!;

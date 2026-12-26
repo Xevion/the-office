@@ -279,7 +279,7 @@
 {"who":"dwight","say":"Where are you?"}
 {"who":"oscar","say":"Mm-mm. It's 4:10, I don't think he's gonna show."}
 {"who":"kevin","say":"Oh come on, man! Believe in something."}
-{"who":"dwight","say":["Come on, coward! Where are you? Where... ",{"act":"spots a note attached to the bushes; goes to read it"}," \"From the desk of Andrew Bernard.\" ",{"act":"scoffs"}," A note. Pathetic. \"Dear Dwight, by now you have received my note. How are you? I am well. You are no doubt wondering why I have left this note. It has come to my attention that in any physical match with you, I would surely be bested.\" True. \"The soft underbelly of my refined upbringing is my soft underbelly...\" ",{"act":"as Dwight continues to read, Andy drives around the corner very slowly"}]}
+{"who":"dwight","say":["Come on, coward! Where are you? Where... ",{"act":"spots a note attached to the bushes; goes to read it"}," \"From the desk of Andrew Bernard.\" ",{"act":"scoffs"}," A note. Pathetic. \"Dear Dwight, by now you have received my note. How are you? I am well. You are no doubt wondering why I have left this note. It has come to my attention that in any physical match with you, I would surely be bested.\" True.\n\n\"The soft underbelly of my refined upbringing is my soft underbelly...\" ",{"act":"as Dwight continues to read, Andy drives around the corner very slowly"}]}
 {"scene":30}
 {"who":"kelly","say":"There's Andy, he's in his car. You guys, what is he doing?"}
 {"who":"phyllis","say":"Why isn't Dwight turning around?"}

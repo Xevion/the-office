@@ -83,7 +83,7 @@
 {"who":"dwight","say":"You are incorrect. I was recently scrubbing my room of memories, and I didn't see it there."}
 {"who":"angela","say":"Fine."}
 {"scene":19}
-{"who":"dwight","mode":"talking-head","say":"My girlfriend and I broke up recently. And I must say, I am relieved. Gives me a chance to sow my wild oats. In the Schrute family, we have a tradition, where when the male has sex with another woman, he is rewarded with a bag of wild oats left on his door step by his parents. You can use these oats to make oatmeal, bread, whatever you want. I don't care, they're your oats."}
+{"who":"dwight","mode":"talking-head","say":"My girlfriend and I broke up recently. And I must say, I am relieved. Gives me a chance to sow my wild oats.\n\nIn the Schrute family, we have a tradition, where when the male has sex with another woman, he is rewarded with a bag of wild oats left on his door step by his parents. You can use these oats to make oatmeal, bread, whatever you want. I don't care, they're your oats."}
 {"scene":20}
 {"who":"kevin","say":"The bar uses an applause meter. That is why it's so important that you all come and applaud only for my band. Scrantonicity 2. NOT Scrantonicity, which I am no longer a part of. Michael, can I count on you?"}
 {"who":"michael","say":"You can not, I have a thing tonight."}
@@ -103,7 +103,7 @@
 {"who":"jim","say":"I wouldn't understand or a secret?"}
 {"who":"pam","say":"You wouldn't understand, Jim. It's a secret."}
 {"scene":21}
-{"who":"michael","say":["I'm sorry Mr. O'Brian, I didn't mean to interrupt your dinner. I just have a very exciting offer. My records indicate that you have expressed interest in losing some weight. Well, what if I told you that I have a pill that will make you 50 pounds lighter in 5 minutes? How does that sound? Amazing right? Well, it won't be that fast, but it will-",{"act":"notices camera"},"- it will be that easy."]}
+{"who":"michael","say":["I'm sorry Mr. O'Brian, I didn't mean to interrupt your dinner. I just have a very exciting offer.\n\nMy records indicate that you have expressed interest in losing some weight. Well, what if I told you that I have a pill that will make you 50 pounds lighter in 5 minutes? How does that sound? Amazing right? Well, it won't be that fast, but it will-",{"act":"notices camera"},"- it will be that easy."]}
 {"scene":22}
 {"who":"jim","say":"I can't believe this place is real. I mean, I've heard about his beet farm for years, but wow."}
 {"who":"pam","say":"The Beets Motel."}
@@ -203,7 +203,7 @@
 {"scene":38}
 {"who":"pam","say":[{"act":"Pam sees Mose in an outhouse"}," Oh my God. What century is this?"]}
 {"scene":39}
-{"who":"michael","say":"You know what, here's the thing about Die Hard 4. Die Hard one, the original, John McClane was just this normal guy. You know, he's just a normal New York City cop, who gets his feet cut, and gets beat up. But he's an everyday guy. In Die Hard 4, he is jumping a motorcycle into a helicopter. In air. You know? He's invincible. It just sort of lost what Die Hard was. It's not Terminator."}
+{"who":"michael","say":"You know what, here's the thing about Die Hard 4. Die Hard one, the original, John McClane was just this normal guy. You know, he's just a normal New York City cop, who gets his feet cut, and gets beat up. But he's an everyday guy.\n\nIn Die Hard 4, he is jumping a motorcycle into a helicopter. In air. You know? He's invincible. It just sort of lost what Die Hard was. It's not Terminator."}
 {"who":"coworker","say":["Dude, you should review movies. ",{"act":"other co-workers agree"}]}
 {"who":"michael","say":"I actually wrote a movie."}
 {"who":"coworker","say":"Really?"}
@@ -348,7 +348,7 @@
 {"scene":51}
 {"who":"michael","say":"Hey Kevin, you're a gambler right? A rounder, you play the ponies, small horses."}
 {"who":"kevin","say":"I do gamble Michael."}
-{"who":"michael","say":"Yeah, I was thinking about doing some gambling myself. You know, just a little bit of money. Maybe doubling it, and them doubling it seven more times. I don't know, kind of just for fun. I was thinking, do you have tips, or ideas about sure things. Like a boxer who is going to throw the big fight, you know, like, like he's tied into some crooked dealings, maybe his kid is sick or something. Like, who do I call about that?"}
+{"who":"michael","say":"Yeah, I was thinking about doing some gambling myself. You know, just a little bit of money. Maybe doubling it, and them doubling it seven more times. I don't know, kind of just for fun.\n\nI was thinking, do you have tips, or ideas about sure things. Like a boxer who is going to throw the big fight, you know, like, like he's tied into some crooked dealings, maybe his kid is sick or something. Like, who do I call about that?"}
 {"who":"kevin","say":"The mob."}
 {"who":"michael","say":"Do you know anybody in the mob?"}
 {"who":"kevin","say":[{"act":"shakes head no"}]}

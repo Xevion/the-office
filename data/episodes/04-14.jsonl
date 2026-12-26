@@ -57,7 +57,7 @@
 {"who":"angela","say":"You always do this! We have a nice, modest party planned, and then you come in and demand the world. Let me be clear. There is simply no money for anything other than a cake and to develop a few more slides... although Toby won't be in them."}
 {"who":"michael","say":["I thought that you might say that. ",{"act":"takes off his shoe; hums; takes out cash from shoe"}]}
 {"scene":10}
-{"who":"michael","mode":"talking-head","say":"Every year, my sweet, sweet grandmother sends me a check on my birthday for fifty dollars. And lately, she has been sending me, like nine or ten checks a year... uh, as Nana starts to... but, I knew I should be saving it for something, I just didn't know what I should be saving it for. And then I had an awakening. \"Michael, buy a motorcycle.\" So I put the money in my shoe, and then I forgot about it until now."}
+{"who":"michael","mode":"talking-head","say":"Every year, my sweet, sweet grandmother sends me a check on my birthday for fifty dollars. And lately, she has been sending me, like nine or ten checks a year... uh, as Nana starts to... but, I knew I should be saving it for something, I just didn't know what I should be saving it for.\n\nAnd then I had an awakening. \"Michael, buy a motorcycle.\" So I put the money in my shoe, and then I forgot about it until now."}
 {"scene":11}
 {"who":"michael","say":"I want a party that makes me feel like I am flying through the air without this... ugly weight holding me down, you know?... I want an antigravity machine. I saw it in a movie. You drink a potion, and then you just start floating all around."}
 {"who":"pam","say":"So how much antigravity potion do you want?"}
@@ -231,7 +231,7 @@
 {"who":"michael","say":"This thing with Holly feels a lot like love to me."}
 {"who":"jim","say":"And that's really sweet. And you can think that. But you don't say that out loud, and you definitely don't say it to her."}
 {"who":"michael","say":"I don't want her to get away."}
-{"who":"jim","say":"I know. Here, Michael, you can court her as you get to know her, you know? I mean, the office is a great place for that. Pam and I, we got to know each other right out there. I mean, the first time we joked around was at my desk. And the first meal we ever had was, in the break room, actually. We were at two separate tables and, I remember that. The first time we kissed even, was right outside, and... Look, all I'm saying is that you can get to know someone really really well, like I did, right here at work."}
+{"who":"jim","say":"I know. Here, Michael, you can court her as you get to know her, you know? I mean, the office is a great place for that.\n\nPam and I, we got to know each other right out there. I mean, the first time we joked around was at my desk. And the first meal we ever had was, in the break room, actually. We were at two separate tables and, I remember that. The first time we kissed even, was right outside, and...\n\nLook, all I'm saying is that you can get to know someone really really well, like I did, right here at work."}
 {"scene":29}
 {"who":"jim","say":"I was thinking... fireworks for the party. What do you think?"}
 {"who":"phyllis","say":"Oh boy. I appreciate your help, but I can't..."}
@@ -254,7 +254,7 @@
 {"scene":32}
 {"who":"kevin","mode":"talking-head","say":"I'm totally gonna bang Holly! She is cute, and helpful, and she really seems into me."}
 {"scene":33}
-{"who":"jim","say":[{"act":"on phone, leaving a message"}," Hey, Ryan, it's Jim. Look man, I don't know what's gotten into you lately, but you know what? I really don't care, because you're trying to get rid of me. And I bet you don't think I care enough about this job to actually fight back, but you're wrong, because I do, and I will. So you can keep trying to push me out of this place, but guess what? I'm not going anywhere. ",{"act":"hangs up and exhales sharply"}]}
+{"who":"jim","say":[{"act":"on phone, leaving a message"}," Hey, Ryan, it's Jim. Look man, I don't know what's gotten into you lately, but you know what? I really don't care, because you're trying to get rid of me. And I bet you don't think I care enough about this job to actually fight back, but you're wrong, because I do, and I will.\n\nSo you can keep trying to push me out of this place, but guess what? I'm not going anywhere. ",{"act":"hangs up and exhales sharply"}]}
 {"scene":34}
 {"who":"holly","say":[{"act":"tool clicking"}," Damn it!"]}
 {"who":"michael","say":["Hello, Holly. ",{"act":"Holly is on the floor with her desk chair in pieces"}," Woah, what are you doing? You don't, uh, you don't have to do that. I mean, we have already put-together chairs. That's how we buy them actually."]}
@@ -407,7 +407,7 @@
 {"who":"dwight","say":"N-no there's not."}
 {"who":"michael","say":"Why did you do that?"}
 {"who":"dwight","say":"It was playful hazing."}
-{"who":"michael","say":["No. There is no such thing as playful hazing. Dwight, I want you to look at Holly right now. Everybody, I want you to look at Holly right now, and maybe if you look at her deeply enough, you will see what I see in her. And that is that we are all very lucky to have her here. Holly is the best thing that has happened to this company since World War II. Fifty years, she is the best. ",{"act":"to Dwight"}," Take care of that, all right?"]}
+{"who":"michael","say":["No. There is no such thing as playful hazing. Dwight, I want you to look at Holly right now. Everybody, I want you to look at Holly right now, and maybe if you look at her deeply enough, you will see what I see in her. And that is that we are all very lucky to have her here.\n\nHolly is the best thing that has happened to this company since World War II. Fifty years, she is the best. ",{"act":"to Dwight"}," Take care of that, all right?"]}
 {"who":"dwight","say":"It's not rabid."}
 {"who":"michael","say":"Shh..."}
 {"who":"meredith","say":"Thanks for bringing that up."}
@@ -621,7 +621,7 @@
 {"who":"meredith","say":"Pretend? Or really make one?"}
 {"who":"dwight","say":"Really make one."}
 {"who":"meredith","say":["Make your own ",{"act":"bleep"},"in' sandwich."]}
-{"who":"dwight","say":"Will you please? Make a sandwich. Now, according to my sources, you have an issue with the new H.R. woman. Well, so do I. And so does our secret benefactor. That's too much peanut butter. What I propose is a good old-fashioned hazing, and I need your help. If you choose to accept this mission...Wipe the knife off before you stick it in the jelly. Have you ever made a sandwich before? Dammit, Meredith!"}
+{"who":"dwight","say":"Will you please? Make a sandwich.\n\nNow, according to my sources, you have an issue with the new H.R. woman. Well, so do I. And so does our secret benefactor. That's too much peanut butter.\n\nWhat I propose is a good old-fashioned hazing, and I need your help. If you choose to accept this mission...Wipe the knife off before you stick it in the jelly. Have you ever made a sandwich before? Dammit, Meredith!"}
 {"scene":88,"deleted":2}
 {"who":"phyllis","manner":"on the phone","say":["Well, who can do a party of this size? But you're in the business, you must surely know of some other businesses. Okay, well, I JUST WANT A DAMN DANCE FLOOR! Sorry. So sorry, I shouldn't have sworn, I'm so sorry. Um, thanks for your time. ",{"act":"knock on door"}," What? Sorry, I shouldn't have said 'what' like that, it was really rude."]}
 {"who":"jim","say":"Scared me. How's the party planning going?"}
@@ -631,7 +631,7 @@
 {"scene":89,"deleted":2}
 {"who":"phyllis","mode":"talking-head","say":"When I was growing up, my mom said, \"the sky's the limit.\" I could do anything. Be a teacher's aide, nurse's assistant, some kind of volunteer. But now, I, I'm not so sure."}
 {"scene":90,"deleted":3}
-{"who":"toby","mode":"talking-head","say":"This is a picture I've been carrying around in my wallet for about six years. It's this unspoiled beach in Costa Rica, Playa Grande. Um, I take it out when I get stressed or depressed, and it really calms me down. Never thought I'd get to live here, you know. But it turns out they built these great new condos there, so, this could be me, right around, uh, where the trees used to be."}
+{"who":"toby","mode":"talking-head","say":"This is a picture I've been carrying around in my wallet for about six years. It's this unspoiled beach in Costa Rica, Playa Grande. Um, I take it out when I get stressed or depressed, and it really calms me down.\n\nNever thought I'd get to live here, you know. But it turns out they built these great new condos there, so, this could be me, right around, uh, where the trees used to be."}
 {"scene":91,"deleted":3}
 {"who":"toby","say":"Hey."}
 {"who":"jim","say":"Hey."}

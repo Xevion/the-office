@@ -147,7 +147,7 @@
 {"who":"robert","say":"I am so eager to hear your game-changers. Let's dig in, shall we?"}
 {"who":"ryan","say":"May I go first?"}
 {"who":"robert","say":"Absolutely."}
-{"who":"ryan","say":"Raw fish- the disgusting food from Japan that Americans would never want to eat. Now, we can't get enough of it. From movie stars to construction workers, sushi is what's for dinner. Let me throw another idea at you. Origami. What? The crazy art of paper folding from, that's right, Japan. Don't you wish you could go back to 1980 and open the first sushi restaurant in Manhattan? We can do that! With... origami. It's the sushi of paper."}
+{"who":"ryan","say":"Raw fish- the disgusting food from Japan that Americans would never want to eat. Now, we can't get enough of it. From movie stars to construction workers, sushi is what's for dinner.\n\nLet me throw another idea at you. Origami. What? The crazy art of paper folding from, that's right, Japan. Don't you wish you could go back to 1980 and open the first sushi restaurant in Manhattan? We can do that! With... origami. It's the sushi of paper."}
 {"who":"robert","say":"This idea hasn't gripped me. What else did you come up with?"}
 {"who":"ryan","say":"Well I had to memorize the presentation, Robert, and it took a long time to build the swan, so-"}
 {"who":"robert","say":"That was bad."}
@@ -205,7 +205,7 @@
 {"who":"darryl","say":"Hunger for hamburger."}
 {"who":"erin","say":"Hunger for chicken chimichangas. Right, Darryl?"}
 {"who":"darryl","say":"That's good."}
-{"who":"andy","say":["Exactly. Now do you know the Civil War soldiers were hungry for? Pride! Now, each battalion had its own flag and they guarded these flags with their lives. Colonel Harrison Jeffords of the Fourth Michigan Infantry saw his flag being carried away, chased it down with nothing but a sword. Fought tooth and nail at the foot of that flag until he died. He wasn't about to let them have that flag. Pride. Right, guys? ",{"act":"holds up flag"}," I commissioned this flag for Dunder Mifflin. Cost me two hundred dollars."]}
+{"who":"andy","say":["Exactly. Now do you know the Civil War soldiers were hungry for? Pride! Now, each battalion had its own flag and they guarded these flags with their lives.\n\nColonel Harrison Jeffords of the Fourth Michigan Infantry saw his flag being carried away, chased it down with nothing but a sword. Fought tooth and nail at the foot of that flag until he died. He wasn't about to let them have that flag. Pride. Right, guys? ",{"act":"holds up flag"}," I commissioned this flag for Dunder Mifflin. Cost me two hundred dollars."]}
 {"who":"jim","say":"Only two hundred dollars?"}
 {"who":"andy","say":"We are all branches on this tree. And from the tree comes paper. We're all part of a business. But business is war. What's that I hear? Uh, a rebel paper company is coming to take our flag! Wha- what's going on here? Wee-hoo! Come and get it! Who's gonna get the flag? Who's getting it? Whoa! Hey! Ho! Don't look where I am, look where I'm going. Juke right, juke left."}
 {"who":"darryl","say":"Andy, this is inappropriate. People died here, man."}
@@ -236,7 +236,7 @@
 {"who":"soldier","say":"Dearest mother I'm sorry it has been so long since my last letter. It is three months since I arrived at Schrute Farms and I fear I may never leave this place alive. Melvin Fifer Garris."}
 {"who":"dwight","say":"Hallowed ground."}
 {"who":"narrator","say":"But the Battle at Schrute Farms was no battle at all. It was a code used by pacifists from both North and South who turned the Pennsylvania farmhouse into an artistic community and a refuge from the war."}
-{"who":"amanda","say":[{"act":"on film"}," You have to understand. Poets, artists, dancers - these kind of men preferred peace to war. These delicate lovely men found a place of refuge among the Schrutes at Schrute Farms. Amidst the macho brutality of war this was a place where dandies and dreamers could put on plays and sing tender ballads and dance in the moonlight. I like to think of Schrute Farms as the Underground Railroad for the sensitive... and well... fabulous."]}
+{"who":"amanda","say":[{"act":"on film"}," You have to understand. Poets, artists, dancers - these kind of men preferred peace to war. These delicate lovely men found a place of refuge among the Schrutes at Schrute Farms. Amidst the macho brutality of war this was a place where dandies and dreamers could put on plays and sing tender ballads and dance in the moonlight.\n\nI like to think of Schrute Farms as the Underground Railroad for the sensitive... and well... fabulous."]}
 {"who":"oscar","say":"Wow. This is so much better than the story you made up."}
 {"who":"dwight","say":"I've seen enough."}
 {"who":"oscar","say":"You're right. There should be a monument to this."}
@@ -262,13 +262,13 @@
 {"who":"andy","say":"Even without an audience you're still at it."}
 {"who":"jim","say":"What are you talking about?"}
 {"who":"andy","say":"Our office has a disease. And it goes by many names. Sarcasm. Snark. Wisecracks. You take things people care about and you make them feel lame about it with your jokes. That's what you did with this trip."}
-{"who":"jim","say":"Andy - this whole idea of our situation being just like war? It's just not true. We just work at a paper company. And you're our regional manager. And guess what man? You don't have to prove anything. We like you as regional manager. Andy if you don't believe me take a look at what's on my head. I'm wearing a very pink hat. I've been getting weird looks all day because I'm pretty sure \"DM does GB\" means something kinda sexual. But guess who's wearing them? All of us. Just for you man. That's huge."}
+{"who":"jim","say":"Andy - this whole idea of our situation being just like war? It's just not true. We just work at a paper company. And you're our regional manager. And guess what man? You don't have to prove anything. We like you as regional manager.\n\nAndy if you don't believe me take a look at what's on my head. I'm wearing a very pink hat. I've been getting weird looks all day because I'm pretty sure \"DM does GB\" means something kinda sexual. But guess who's wearing them? All of us. Just for you man. That's huge."}
 {"who":"andy","say":"You don't like the hats?"}
 {"who":"jim","say":"They're terrible."}
 {"who":"darryl","say":"I hate myself."}
 {"who":"andy","say":"They just didn't turn out how I wanted. In my head they were cooler, but they do look weird."}
 {"scene":35}
-{"who":"andy","mode":"talking-head","say":[{"act":"voiceover the three walking"}," The world will little note, nor long remember the fight Jim and I had here at Gettysburg and that's good because I was basically wrong. I wanted my team to be, like, this army and I was their general. But I guess it's really more like they're just people who work in an office and I'm their manager. Yeah that's really probably a better analogy now that I think about it."]}
+{"who":"andy","mode":"talking-head","say":[{"act":"voiceover the three walking"}," The world will little note, nor long remember the fight Jim and I had here at Gettysburg and that's good because I was basically wrong.\n\nI wanted my team to be, like, this army and I was their general. But I guess it's really more like they're just people who work in an office and I'm their manager. Yeah that's really probably a better analogy now that I think about it."]}
 {"scene":36}
 {"who":"gabe","say":["Abe and Mary are seated watching the show. ",{"act":"in Lincoln voice"}," Oh Mary this is wonderful... Ok Mary stop your scolding. I'll be quiet. ",{"act":"aside to the audience"}," I need her like I need a hole in the head! ",{"act":"scattered chuckles from the crowd"}," ",{"act":"Gabe raises his hand with a finger pointed in the shape of a gun to his head"}," BANG! Ooh ",{"act":"Gabe falls to the ground and the crowd claps, Gabe picks up the Lincoln hat, bows, runs to the crowd and trades it back for his pink \"DM does GB\" hat and runs off"}]}
 {"scene":37,"deleted":1}

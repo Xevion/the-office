@@ -74,7 +74,7 @@
 {"scene":16}
 {"who":"michael","say":"Dating shouldn't be hard for somebody like me, but it is and you know why? Because nobody here is willing to help me. Nothing would ever get done in this office without a formal request, would it? Well, fine. Here goes."}
 {"who":"angela","say":"I don't think that this is--"}
-{"who":"michael","say":"Well, now OK, I know that this is probably not appropriate, but I need help. Because I want to play ball with my kids before I get too old. And before that happens I need to get laid. And before that happens I need to be in love. And I don't wanna hear \"Ahnnn... I can't help elhh la la.\" No. No. I'm a catch and I am not going to be the one who got away. So, this is what we're going to do. Dwight is going to hand out index cards and I want you all to write down the name of an eligible woman for me to date by the end of the day. No, by the end of the hour or you are fired."}
+{"who":"michael","say":"Well, now OK, I know that this is probably not appropriate, but I need help. Because I want to play ball with my kids before I get too old. And before that happens I need to get laid. And before that happens I need to be in love.\n\nAnd I don't wanna hear \"Ahnnn... I can't help elhh la la.\" No. No. I'm a catch and I am not going to be the one who got away.\n\nSo, this is what we're going to do. Dwight is going to hand out index cards and I want you all to write down the name of an eligible woman for me to date by the end of the day. No, by the end of the hour or you are fired."}
 {"who":"dwight","say":[{"act":"gets up from chair"}," Write legibly people."]}
 {"scene":17}
 {"who":"andy","say":"Because of the construction at W.B. Jones, half of us have to park in the satellite lot."}
@@ -143,7 +143,7 @@
 {"who":"michael","say":[{"act":"while brushing teeth with an electric toothbrush"}," No, not the five families."]}
 {"who":"kevin","say":"We have to."}
 {"scene":26}
-{"who":"kevin","mode":"talking-head","say":"The five families are the five companies of Scranton Business Park. The bosses rarely meet. There's Michael Scott, Regional Manager, Dunder Mifflin. Bob Vance, Vance Refrigeration. Paul Faust of Disaster Kits Limited. They call him \"Cool Guy Paul.\" W.B. Jones of W.B. Jones Heating and Air. Grade A Bad Ass. And Bill Cress of Cress Tool and Dye. Bill Cress is super old and really mean."}
+{"who":"kevin","mode":"talking-head","say":"The five families are the five companies of Scranton Business Park. The bosses rarely meet.\n\nThere's Michael Scott, Regional Manager, Dunder Mifflin. Bob Vance, Vance Refrigeration. Paul Faust of Disaster Kits Limited. They call him \"Cool Guy Paul.\" W.B. Jones of W.B. Jones Heating and Air. Grade A Bad Ass. And Bill Cress of Cress Tool and Dye. Bill Cress is super old and really mean."}
 {"scene":27}
 {"who":"michael","say":[{"act":"still brushing teeth"}," Sorry, I don't have time for this right now. I'm trying to get a date with Pam's hot friend. And she needs to meet me right now."]}
 {"who":"kevin","to":"andy","say":"I'm calling the meeting anyway."}
@@ -260,7 +260,7 @@
 {"who":"dwight","say":"Rhythm and blues..."}
 {"who":"michael","say":["This'll be ",{"act":"with Dwight"}," the day that I died."]}
 {"scene":42,"deleted":1}
-{"who":"michael","mode":"talking-head","say":["It is moving day. I have spent the last month here at Dwight's lovely farm, taking a little bit of a vacation, clearing my head after Jan and I, um ",{"act":"Dwight puts his fingers to his head and makes a shooting noise"}," ssp... No, I did not kill her. We were just at different places in our lives. No, I thought I'd be the bigger man and allow her to stay at the condo. She has since moved on; she is staying with her sister in Scottsdale. Fresh outlook, and it's all good."]}
+{"who":"michael","mode":"talking-head","say":["It is moving day. I have spent the last month here at Dwight's lovely farm, taking a little bit of a vacation, clearing my head after Jan and I, um ",{"act":"Dwight puts his fingers to his head and makes a shooting noise"}," ssp... No, I did not kill her. We were just at different places in our lives. No, I thought I'd be the bigger man and allow her to stay at the condo.\n\nShe has since moved on; she is staying with her sister in Scottsdale. Fresh outlook, and it's all good."]}
 {"who":"dwight","say":"Okay, so look that over, make sure it's accurate."}
 {"who":"michael","say":"Oh. What is this?"}
 {"who":"dwight","say":"Your bill, minus the ten percent Dunder Mifflin corporate discount."}

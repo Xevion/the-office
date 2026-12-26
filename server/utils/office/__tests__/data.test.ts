@@ -93,8 +93,9 @@ describe('dialogue text', () => {
     expect(failing(({ line, last }) => last && /:\]?$/.test(flattenSay(line.say)))).toEqual([]);
   });
 
-  it('has no repeated, leading or trailing whitespace', () => {
-    expect(failing(({ line }) => /^\s|\s$|\s\s/.test(flattenSay(line.say)))).toEqual([]);
+  it('has no stray whitespace besides single blank lines between paragraphs', () => {
+    const stray = /^\s|\s$|[^\S\n]{2}|[^\S\n]\n|\n[^\S\n]|(?<!\n)\n(?!\n)|\n{3}/;
+    expect(failing(({ line }) => stray.test(flattenSay(line.say)))).toEqual([]);
   });
 
   it('uses every declared minor speaker', () => {

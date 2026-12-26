@@ -356,7 +356,7 @@
 {"who":"oscar","say":"Michael are you serious? You really want us to roast you?"}
 {"who":"michael","say":"Si senor."}
 {"who":"oscar","say":"That's offensive."}
-{"who":"michael","say":"It's not! It's not offensive during a roast! Anything goes! I want you guys to really get crackin on this. I want you to take me down. Don't hold back. I want you to really make fun of anything about me. It could be my race, could be the fact that I'm so fit, or I'm a womanizer... fair game. Whatever. I don't want to write your stuff for you, but I just want it to be good."}
+{"who":"michael","say":"It's not! It's not offensive during a roast! Anything goes! I want you guys to really get crackin on this. I want you to take me down. Don't hold back. I want you to really make fun of anything about me. It could be my race, could be the fact that I'm so fit, or I'm a womanizer... fair game. Whatever.\n\nI don't want to write your stuff for you, but I just want it to be good."}
 {"scene":43}
 {"who":"kevin","manner":"giggling","say":"Oh my GOD... Oh man... Ohhhhh my God..."}
 {"scene":44}
@@ -435,7 +435,7 @@
 {"scene":58}
 {"who":"pam","say":"Dunder Mifflin this is Pam. Uh, I'm sorry, Michael's not here right now can I take a message? Great. I will. Thanks."}
 {"scene":59}
-{"who":"dwight","mode":"talking-head","say":"It's very unusual for Michael not to show up to work. My guess? He's either deeply depressed, or an icicle has snapped off his roof and impaled his brain. He has this terrible habit of standing directly underneath them and staring up at them. And I always say Michael, take two steps back, and stare at the icicle from the side. And he's like no, I like the way they look from standing directly underneath them."}
+{"who":"dwight","mode":"talking-head","say":"It's very unusual for Michael not to show up to work. My guess? He's either deeply depressed, or an icicle has snapped off his roof and impaled his brain.\n\nHe has this terrible habit of standing directly underneath them and staring up at them. And I always say Michael, take two steps back, and stare at the icicle from the side. And he's like no, I like the way they look from standing directly underneath them."}
 {"scene":60}
 {"who":"kevin","say":[{"act":"in the lunch room, with a sock puppet"}," He is so dumb that he tries to put his M&Ms in alphabetical order. ",{"act":"giggles"}]}
 {"who":"oscar","say":"Alright Kevin. Enough with the Michael jokes. I think he got it bad enough yesterday."}
@@ -479,7 +479,7 @@
 {"who":"oscar","say":["Michael, I feel like I was a little harsh yesterday. ",{"act":"murmurs of agreement"}]}
 {"who":"michael","say":"I um, I spent the afternoon in the park trying to feed the pigeons, I guess they all flew west for the winter, and I, I just had some thoughts that I wanted to share with you people."}
 {"who":"pam","say":"What?"}
-{"who":"michael","say":["Well I wrote them down so I wouldn't forget. Jim, you're 6'11 and you weigh 90 pounds, Gumby has a better body than you. Boom. Roasted. Dwight, you're a kiss ass. Boom. Roasted. Pam, you failed art school. Boom. Roasted. Meredith, you've slept with so many guys you're starting to look like one. Boom. Roasted. Kevin, I can't decide between a fat joke and a dumb joke. Boom. Roasted. Creed, your teeth called, your breath stinks. Boom. Roasted. Angela where's Angela? ",{"act":"Angela raises her hand"}," Whoa there you are, I didn't see you there behind that grain of rice. Boom. Roasted. Stanley, you crush your wife during sex and your heart sucks. Boom. Roasted. Oscar, you are... ",{"act":"Stanley is laughing"}," Oscar, you're gay."]}
+{"who":"michael","say":["Well I wrote them down so I wouldn't forget.\n\nJim, you're 6'11 and you weigh 90 pounds, Gumby has a better body than you. Boom. Roasted.\n\nDwight, you're a kiss ass. Boom. Roasted.\n\nPam, you failed art school. Boom. Roasted.\n\nMeredith, you've slept with so many guys you're starting to look like one. Boom. Roasted.\n\nKevin, I can't decide between a fat joke and a dumb joke. Boom. Roasted.\n\nCreed, your teeth called, your breath stinks. Boom. Roasted.\n\nAngela where's Angela?\n\n",{"act":"Angela raises her hand"}," Whoa there you are, I didn't see you there behind that grain of rice. Boom. Roasted.\n\nStanley, you crush your wife during sex and your heart sucks. Boom. Roasted.\n\nOscar, you are... ",{"act":"Stanley is laughing"}," Oscar, you're gay."]}
 {"who":"oscar","say":"Wow."}
 {"who":"michael","say":["Andy, Cornell called, they think you suck. And you're gayer than Oscar. Boom. Roasted. ",{"act":"Stanley is still laughing"}," Alright. Alright everybody, you know I kid, you know I kid. You guys are the reason I went into the paper business, so, uh, goodnight, God bless, God bless America, and get home safe. ",{"act":"clapping and murmurs of appreciation"}]}
 {"scene":70}

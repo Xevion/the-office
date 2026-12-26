@@ -23,7 +23,7 @@
 {"who":"michael","say":["And I want you to listen to a voicemail from my boss. ",{"act":"Jan on recording"}," \"Michael, it's Jan. I guess I missed you. I'll, uh, be there this afternoon for performance reviews. I hope it's understood that that will be our only topic of discussion. See you soon.\" First impressions?"]}
 {"who":"pam","say":"Uh, just off the top... I think she'll be here this afternoon."}
 {"scene":5}
-{"who":"michael","mode":"talking-head","say":["My boss is coming in today, the lovely Jan Levinson-Gould will, well, no Gould. The Gould has been ",{"act":"makes slashing neck hand motion"}," swack, divorced. Um, the awkward part is that this will be the first time that we'll be seeing each other since, well, uh, it was really nothing. We just sort of got caught up in the moment. The vulnerable divorcee gives herself to the understanding, with rugged good-looks, office manager. Just, uh, she didn't want it to continue for some reason. It, we both, I didn't want it, we both didn't want it to continue. Was not professional. Um, when people say something's mutual, it never is. But this was mutual."]}
+{"who":"michael","mode":"talking-head","say":["My boss is coming in today, the lovely Jan Levinson-Gould will, well, no Gould. The Gould has been ",{"act":"makes slashing neck hand motion"}," swack, divorced.\n\nUm, the awkward part is that this will be the first time that we'll be seeing each other since, well, uh, it was really nothing. We just sort of got caught up in the moment. The vulnerable divorcee gives herself to the understanding, with rugged good-looks, office manager. Just, uh, she didn't want it to continue for some reason. It, we both, I didn't want it, we both didn't want it to continue. Was not professional. Um, when people say something's mutual, it never is. But this was mutual."]}
 {"scene":6}
 {"who":"michael","say":[{"act":"playing Jan's message"}," \"I guess I missed you.\" I guess I missed you. So, she misses me?"]}
 {"who":"pam","say":"She missed you."}
@@ -196,7 +196,7 @@
 {"who":"toby","say":"Aren't the suggestions meant for you?"}
 {"who":"michael","say":"Well, Toby, if by me you are inferring that I have B.O., then I would say that is a very poor choice of words."}
 {"who":"creed","say":"Uh, Michael, he wasn't inferring, he was implying. You were inferring."}
-{"who":"michael","say":"Was I, Creed?! Ok, well, you know what? I am implying is that when we're on an elevator together, I should maybe take the stairs, because talk about stank. Not that I would ever say something like that in public, and I never have, and I never will. I just think it's something that we should all be aware of. Ok? Now that we've learned this, let's continue. See, this is good, we're learning and we're figuring some stuff out. \"You need to do something about your coffee breath\"-"}
+{"who":"michael","say":"Was I, Creed?! Ok, well, you know what? I am implying is that when we're on an elevator together, I should maybe take the stairs, because talk about stank. Not that I would ever say something like that in public, and I never have, and I never will. I just think it's something that we should all be aware of. Ok?\n\nNow that we've learned this, let's continue. See, this is good, we're learning and we're figuring some stuff out. \"You need to do something about your coffee breath\"-"}
 {"who":"dwight","say":"You need-"}
 {"who":"michael","say":"Ok."}
 {"who":"dwight","say":"To do something about-"}
@@ -425,7 +425,7 @@
 {"scene":47,"deleted":9}
 {"who":"michael","mode":"talking-head","say":"Yeah, that got a little out of control. Jan's taking a break, which is fine. I'm doing the same, just chilling. Getting my mind off of us. She's right. I need to be more professional at the office. When I'm at work, I need to focus on work. I should call her ex-husband."}
 {"scene":48,"deleted":9}
-{"who":"michael","say":"Hello, is this R. Gould? Hi there. My name is Michael Scott, I work at Dunder Mifflin. I believe I work with your wife, ex-wife, Jan. Yeah, that's right, yes. Um... I was wondering if I could ask a personal question about her. Mmm-hmm. Okay, well, could I ask anyway? Uh-huh. Well, I'm just gonna ask. When you guys were dating was she sort of easy to get and then really hard to get?"}
+{"who":"michael","say":"Hello, is this R. Gould? Hi there. My name is Michael Scott, I work at Dunder Mifflin. I believe I work with your wife, ex-wife, Jan. Yeah, that's right, yes.\n\nUm... I was wondering if I could ask a personal question about her. Mmm-hmm. Okay, well, could I ask anyway? Uh-huh. Well, I'm just gonna ask. When you guys were dating was she sort of easy to get and then really hard to get?"}
 {"scene":49,"deleted":9}
 {"who":"michael","mode":"talking-head","say":"Yeah, that Gould is a real interesting guy, a gem. I can see why he and Jan are no longer together. If my conversation with him is any measure of their relationship, he was verbally abusive, he was curt. He was... He had an inability to communicate, shall I say? He was emotionally unavailable. I don't know how she dealt with that as long as she did."}
 {"scene":50,"deleted":10}
@@ -450,4 +450,4 @@
 {"scene":51,"deleted":11}
 {"who":"ryan","say":"\"Look under the suggestion box.\" \"I can't believe I kept this up all day.\" Signed, me."}
 {"scene":52,"deleted":11}
-{"who":"michael","mode":"talking-head","say":"What is an office? Is it a group of people? Maybe. Is it an idea? Of course, yes. Is it a living organism? Exactly, yes. And any single cell organism has to have a spine, and that's me. But the spine is always controlled by a brain, and that is Jan. But the brain needs a heart, and that is me again. So ironic. You know what? The heart is smarter than the brain. But the brain is so effing hot."}
+{"who":"michael","mode":"talking-head","say":"What is an office? Is it a group of people? Maybe. Is it an idea? Of course, yes. Is it a living organism? Exactly, yes. And any single cell organism has to have a spine, and that's me. But the spine is always controlled by a brain, and that is Jan. But the brain needs a heart, and that is me again. So ironic.\n\nYou know what? The heart is smarter than the brain. But the brain is so effing hot."}

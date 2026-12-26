@@ -77,7 +77,7 @@
 {"scene":15}
 {"who":"female-church-member","say":"And thank you for your prayers for Justin. We hope for a speedy recovery."}
 {"who":"pastor","say":["Thank you. Anyone else with a prayer or a remembrance? ",{"act":"Dwight and an elderly man stand up at the same time, Dwight stares at him, man sits back down"}]}
-{"who":"dwight","say":"Good morning. Dwight Schrute. Thank you all for your prayers and your remembrances. Like Justin and his disfigurement, I too have had a horrible year. They say that the middle class is disappearing, and with it, the soul of America. So, as a gift to this beautiful congregation, I would like to offer a 4% discount on all Dunder Mifflin Sabre products if you buy a printer at full price."}
+{"who":"dwight","say":"Good morning. Dwight Schrute. Thank you all for your prayers and your remembrances. Like Justin and his disfigurement, I too have had a horrible year.\n\nThey say that the middle class is disappearing, and with it, the soul of America. So, as a gift to this beautiful congregation, I would like to offer a 4% discount on all Dunder Mifflin Sabre products if you buy a printer at full price."}
 {"scene":16}
 {"who":"pastor","say":"Christening calls to repentance, to faithfulness, and to discipleship. We've come to celebrate these babies."}
 {"who":"pam","say":[{"act":"looking at Cece's diaper"}," Somebody needs a change."]}
@@ -191,7 +191,7 @@
 {"who":"phyllis","say":"Church isn't a party, Michael."}
 {"who":"michael","say":"Well, it's, it's-"}
 {"who":"ryan","say":"Welcome to the party. Everybody have their kool-aid?"}
-{"who":"michael","say":"No. Okay, you know what? This is inappropriate. What is wrong with you guys? What is wrong with you? What is so horrible about wanting to get together and do something nice? Why did you guys even come today? What's so great about your lives that you think you're better than everybody else? That you can make fun of everybody else? You're mean. You're mean girls. Like the movie, Mean Girls. And Kevin and Stanley, if you don't stop worrying so much about what you're gonna put in your gullet, you're gonna die in about a month."}
+{"who":"michael","say":"No. Okay, you know what? This is inappropriate. What is wrong with you guys? What is wrong with you? What is so horrible about wanting to get together and do something nice?\n\nWhy did you guys even come today? What's so great about your lives that you think you're better than everybody else? That you can make fun of everybody else? You're mean. You're mean girls. Like the movie, Mean Girls.\n\nAnd Kevin and Stanley, if you don't stop worrying so much about what you're gonna put in your gullet, you're gonna die in about a month."}
 {"scene":35}
 {"who":"jim","say":"Oh, hey, Mee-Maw, would you watch Cece for a second? Don't worry. She's asleep. I'm just gonna track down some more chairs."}
 {"who":"sylvia","say":"Fine, fine. I guess I'll watch Suzanne's purse and your baby."}

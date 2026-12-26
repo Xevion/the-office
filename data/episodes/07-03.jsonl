@@ -129,7 +129,7 @@
 {"who":"angela","say":"These are just my dirty old gardening clothes. They were all that I had in my car."}
 {"who":"dwight","say":"Let's go."}
 {"scene":25}
-{"who":"pam","say":"Hey, Erin, it's Pam. How ya doing? No, no, don't put Cece on the phone, because she can't talk yet. Okay. No, I was just calling to see how everything's going. Yeah? Yeah? It's good? The play? The play is kind of great. I mean, it's fun to hear Andy sing in the appropriate setting. Now, he's really sorry you couldn't make it, too. Yeah. So thank you so much, again. We're having a great time. Oh, they're flashing the lights so we should go in. Thanks. Bye. Okay, so we called. And everything's fine!"}
+{"who":"pam","say":"Hey, Erin, it's Pam. How ya doing? No, no, don't put Cece on the phone, because she can't talk yet. Okay. No, I was just calling to see how everything's going. Yeah? Yeah? It's good? The play? The play is kind of great. I mean, it's fun to hear Andy sing in the appropriate setting. Now, he's really sorry you couldn't make it, too. Yeah. So thank you so much, again. We're having a great time.\n\nOh, they're flashing the lights so we should go in. Thanks. Bye.\n\nOkay, so we called. And everything's fine!"}
 {"who":"jim","say":"Everything's fine."}
 {"who":"pam","say":"We can relax."}
 {"who":"jim","say":"We can relax. Let's get our Sweeney on."}
@@ -148,7 +148,7 @@
 {"who":"sweeney-todd","say":"The bird continues to call. Someone please turn off your... bird. Oh, for the love-turn your phone off! There are signs!"}
 {"who":"andy","say":["Oh, it appears the bird was in mine own pocket this whole time. He's gone to sleep now, I've closed his beak. ",{"act":"Michael laughs"}]}
 {"who":"sweeney-todd","say":"What is the news of my darling daughter Johanna?"}
-{"who":"andy","say":[{"act":"text message chime"}," You know what? Let me just double check, that bird... Okay, good. It's off. I mean, silenced. I silenced it by killing it. I've killed it! I'm a murderer! Just like you, Sweeney Todd. See, it all connects. Not that I know you're a murderer. My character doesn't know that yet. But I'm suspicious, because of all the razors that you have laying around. And you spend time alone. But you're a barber, so that's legit. So there's that. But..."]}
+{"who":"andy","say":[{"act":"text message chime"}," You know what? Let me just double check, that bird... Okay, good. It's off. I mean, silenced. I silenced it by killing it. I've killed it!\n\nI'm a murderer! Just like you, Sweeney Todd. See, it all connects. Not that I know you're a murderer. My character doesn't know that yet. But I'm suspicious, because of all the razors that you have laying around. And you spend time alone. But you're a barber, so that's legit. So there's that. But..."]}
 {"who":"sweeney-todd","manner":"yelling","say":"Where is Johanna?"}
 {"who":"andy","say":"A madhouse."}
 {"who":"sweeney-todd","say":"A madhouse?"}

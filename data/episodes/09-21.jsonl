@@ -48,7 +48,7 @@
 {"who":"david-wallace","say":"Hey, Andy. Can we go in your office and talk?"}
 {"who":"andy","say":"Yeah."}
 {"scene":10}
-{"who":"david-wallace","mode":"talking-head","say":"This isn't going to be an easy conversation. I told Andy that he was on very thin ice when he snuck away from three months to the Caribbean. Then last week he used company money to buy a top-of-the-line photo printer. In his words, \"The kind that's good for head shots.\" And yesterday, he asked me to pay for cheek implants. Claimed it's gonna boost office morale. Now, he's a good guy. But honestly, at some point, the ice gets too thin and you fall through. And that is when you get fired."}
+{"who":"david-wallace","mode":"talking-head","say":"This isn't going to be an easy conversation. I told Andy that he was on very thin ice when he snuck away from three months to the Caribbean. Then last week he used company money to buy a top-of-the-line photo printer. In his words, \"The kind that's good for head shots.\" And yesterday, he asked me to pay for cheek implants. Claimed it's gonna boost office morale.\n\nNow, he's a good guy. But honestly, at some point, the ice gets too thin and you fall through. And that is when you get fired."}
 {"scene":11}
 {"who":"david-wallace","say":"Andy--"}
 {"who":"andy","say":"I'm gonna stop you right there. David, this documentary is going to air in two weeks. I feel like it's a once-in-a-lifetime opportunity to pursue my dream."}
@@ -343,7 +343,7 @@
 {"who":"toby","say":"No, no. Andy."}
 {"who":"andy","say":"Okay, all right. Groped you good. Off to Hollywood!"}
 {"scene":44}
-{"who":"angela","say":[{"act":"answering phone"}," This is Angela. Oh. Hello, Miss Polodnikovski. Uh, how can I help you? Did my rent check not clear? Because I just transferred another $25 to that account. So if there's a problem it's clearly on your end. And--oh. Oh. Oh, okay. Good. Then... um... what is this about? No, no. Hey, hey! No, you are out of line Miss Polodnikovski. No, no you are. No you are! Evicted? Fine! I didn't want to live in that cesspool anyway! Listen, I get my security deposit back. Yes, I do. This is not fair! That is not fair! Well, you know what? You have so many hairs on your chin that Animal Control should've taken you away. That is very unladylike! You are disgusting! ",{"act":"hangs up phone"}]}
+{"who":"angela","say":[{"act":"answering phone"}," This is Angela. Oh. Hello, Miss Polodnikovski. Uh, how can I help you? Did my rent check not clear? Because I just transferred another $25 to that account. So if there's a problem it's clearly on your end. And--oh. Oh. Oh, okay. Good.\n\nThen... um... what is this about? No, no. Hey, hey! No, you are out of line Miss Polodnikovski. No, no you are. No you are!\n\nEvicted? Fine! I didn't want to live in that cesspool anyway! Listen, I get my security deposit back. Yes, I do. This is not fair! That is not fair!\n\nWell, you know what? You have so many hairs on your chin that Animal Control should've taken you away. That is very unladylike! You are disgusting! ",{"act":"hangs up phone"}]}
 {"who":"kevin","say":"What do you think that was about?"}
 {"scene":45}
 {"who":"andy","say":"David. I lost the Scranton White Pages account. Do you have any idea how much paper that is? And I'd just like to point out, I was mad at Dwight. I did it out of spite."}

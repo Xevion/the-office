@@ -55,7 +55,7 @@
 {"who":"pam","say":"Jelly beans."}
 {"who":"michael","say":"No, no, no. They are not just ordinary jelly beans little girl. These are extraordinary jelly beans!"}
 {"scene":3}
-{"who":"michael","mode":"talking-head","say":"The Willy Wonka Golden Ticket promotional idea is probably the best idea I have ever had. It's probably the best idea anybody has ever had. Three days ago, I slipped five pieces of gold paper into random paper shipments. This entitles the customer to ten percent off of their total order. It will be a day for them that is full of whimsy, and full of excitement and full of fantasy."}
+{"who":"michael","mode":"talking-head","say":"The Willy Wonka Golden Ticket promotional idea is probably the best idea I have ever had. It's probably the best idea anybody has ever had.\n\nThree days ago, I slipped five pieces of gold paper into random paper shipments. This entitles the customer to ten percent off of their total order. It will be a day for them that is full of whimsy, and full of excitement and full of fantasy."}
 {"scene":4}
 {"who":"michael","say":["I've written these things because it is my responsibility, as manager of this branch, to profiligate great ideas and I think I have done my part with the golden ticket promotion. Now it is your turn. I want to hear some great ideas from you that are just as good as mine. ",{"act":"Jim raises hand"}," Umm hmm."]}
 {"who":"jim","say":"We own our own delivery trucks. We could lease them out on the weekends --"}

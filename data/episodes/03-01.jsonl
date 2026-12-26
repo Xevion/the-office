@@ -28,7 +28,7 @@
 {"scene":7}
 {"who":"michael","say":"Listen man, I am so sorry. I had no idea."}
 {"who":"oscar","say":"No, it's fine."}
-{"who":"michael","say":"No. No it's not. I feel terrible about it. I have been calling people \"faggie\" since I was in junior high, and I have never made this mistake. If I don't know how to behave, it is because I am just so far the opposite way, you know? I'm just... I, I can't even imagine... the... thing. Maybe we could go out for a beer sometime. And you could tell me... how... you do that to another dude."}
+{"who":"michael","say":"No. No it's not. I feel terrible about it. I have been calling people \"faggie\" since I was in junior high, and I have never made this mistake. If I don't know how to behave, it is because I am just so far the opposite way, you know? I'm just... I, I can't even imagine... the... thing.\n\nMaybe we could go out for a beer sometime. And you could tell me... how... you do that to another dude."}
 {"who":"oscar","say":"That sounds like a great, wonderful idea, let's do that."}
 {"scene":8}
 {"who":"angela","mode":"talking-head","say":[{"act":"in reference to Oscar being gay"}," It explains so much."]}
@@ -200,7 +200,7 @@
 {"who":"jan","say":"Specifically, Michael."}
 {"who":"michael","say":"Specifically, Jan, I will make at least ten phone calls to clients."}
 {"scene":55,"deleted":1}
-{"who":"michael","mode":"talking-head","say":"Yes, I have to begin every day by letting Jan know what I intend to accomplish, and then I have to call her at the end of the day to tell her what I did accomplish. But it's not mandatory. It's something that I... wanted to do... and so it's voluntary, really. Even though she... makes me. I think she just wants to hear my voice. Because we're no longer lovers, and she's just hurting. But things are going well with Carol. I've seen her seven times in the last few months, and I'm growing very fond of her kids. Tommy, who I call Tomas, and the little girl..."}
+{"who":"michael","mode":"talking-head","say":"Yes, I have to begin every day by letting Jan know what I intend to accomplish, and then I have to call her at the end of the day to tell her what I did accomplish. But it's not mandatory. It's something that I... wanted to do... and so it's voluntary, really. Even though she... makes me. I think she just wants to hear my voice. Because we're no longer lovers, and she's just hurting.\n\nBut things are going well with Carol. I've seen her seven times in the last few months, and I'm growing very fond of her kids. Tommy, who I call Tomas, and the little girl..."}
 {"scene":56,"deleted":1}
 {"who":"jan","manner":"on speakerphone","say":"Are you on the toilet, Michael?"}
 {"who":"michael","manner":"quietly","say":"No."}

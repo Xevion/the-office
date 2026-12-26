@@ -228,7 +228,7 @@
 {"who":"dwight","say":"Her kid needs shoes, Jim!"}
 {"who":"meredith","say":["What the hell?! ",{"act":"everyone complaining at Jim"}]}
 {"who":"jim","say":["Wow! I'm just gonna rewind and back off a bit, so... ",{"act":"imitates a tape rewinding and chuckles, Michael comes over by Jim laughing"}]}
-{"who":"michael","say":["That was good! That was good! Okay, all right. Well, we all know it's hard to be a boss, right? You know what? Look around you. These are your best friends. These are the people who will open their hearts to you. They all have heart-ons for you ",{"act":"someone groans in disgust"},", and that is a gift. So in terms of gifts, we should be giving each other gifts. Angela, yes, lend Oscar a cup of sugar. This-"]}
+{"who":"michael","say":["That was good! That was good! Okay, all right. Well, we all know it's hard to be a boss, right?\n\nYou know what? Look around you. These are your best friends. These are the people who will open their hearts to you. They all have heart-ons for you ",{"act":"someone groans in disgust"},", and that is a gift.\n\nSo in terms of gifts, we should be giving each other gifts. Angela, yes, lend Oscar a cup of sugar. This-"]}
 {"who":"angela","say":"What are you talking about Michael?"}
 {"who":"stanley","say":"We just need to hear your plan for our raise."}
 {"who":"michael","say":"My plan- a man- panama."}
@@ -270,7 +270,7 @@
 {"who":"michael","say":"I need more time."}
 {"who":"erin","say":["Wallace sent an e-mail about a meeting next week. He wants you both to respond. ",{"act":"Michael and Jim leave, Dwight sneaks in"}]}
 {"scene":24}
-{"who":"dwight","mode":"talking-head","say":"People are starting to notice how terrible Jim is. It's great. Eventually, they'll rise up and revolt. My only hope is that they do it sooner rather than later. If the people here were our founding fathers, the Revolutionary War would have been delayed ten years, because Stanley Washington was napping, and Phyllis Hancock was still signing the declaration, and Kevin Jefferson was distracted by a butterfly."}
+{"who":"dwight","mode":"talking-head","say":"People are starting to notice how terrible Jim is. It's great. Eventually, they'll rise up and revolt. My only hope is that they do it sooner rather than later.\n\nIf the people here were our founding fathers, the Revolutionary War would have been delayed ten years, because Stanley Washington was napping, and Phyllis Hancock was still signing the declaration, and Kevin Jefferson was distracted by a butterfly."}
 {"scene":25}
 {"who":"dwight","say":["Come on in. ",{"act":"everyone looking around at all the pictures and beans on the table"}," That's right. Come in, feast your eyes. They determine our worth by putting beans upon our faces."]}
 {"who":"oscar","say":"What the hell?!"}
@@ -291,7 +291,7 @@
 {"who":"phyllis","say":"It's not so much that I might not get a raise. It's just demeaning!"}
 {"who":"andy","say":"Thank you! That is exactly- by the way, I would also like a raise."}
 {"who":"phyllis","say":"Yeah, I would, too."}
-{"who":"dwight","say":["Are we idiots? ",{"act":"gets up, starts walking around"}," What right does Jim have to claim authority, hmm? Is he as good a salesman as I? Is he as matronly as Phyllis? There are moments where we can effect change. For a few seconds every decade, we exist, and these are those seconds! Let us storm his castle! Come on! Tick- let's get him. Tock- let's get Jim! Tick- and drag Jim out of his office! Tock- take his keys away from him! Tick- that's a clock! The time is getting very close! It's now or never! What say you?!"]}
+{"who":"dwight","say":["Are we idiots? ",{"act":"gets up, starts walking around"}," What right does Jim have to claim authority, hmm? Is he as good a salesman as I? Is he as matronly as Phyllis?\n\nThere are moments where we can effect change. For a few seconds every decade, we exist, and these are those seconds!\n\nLet us storm his castle! Come on! Tick- let's get him. Tock- let's get Jim! Tick- and drag Jim out of his office! Tock- take his keys away from him! Tick- that's a clock! The time is getting very close! It's now or never! What say you?!"]}
 {"who":"phyllis","say":"I say no."}
 {"who":"dwight","say":["No, I mean, what do you say to my plan? ",{"act":"all groan"}," Okay."]}
 {"who":"michael","say":[{"act":"leaving his office, hurrying to Jim's office"}]}

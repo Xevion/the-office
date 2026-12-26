@@ -76,7 +76,7 @@
 {"who":"dwight","say":"Oh, I bet you will before the day is over."}
 {"who":"angela","say":"Really? Well, I hope I do."}
 {"scene":19}
-{"who":"michael","mode":"talking-head","say":["I would love to live in New York someday. It's a big dream of mine. Work for corporate, with Jan. It'd be awesome. Go to Broadway shows, eat hot dogs. Scranton is great, but New York, is like Scranton on acid, no on speed, no on steroids. ",{"act":"Michael sees it's the end of a street."}," OK, umm, I think, that's either the Hudson or the East, so we're back, should be back this way. There's a lotta pressure on me right now. It's like Michael Jordan, in the NBA finals. Or, like Stormin' Norman Schwarzkopf, and this presentation is desert storm and as soon as it's over, we will not have to deal with those Iraqis anymore. Let's do it."]}
+{"who":"michael","mode":"talking-head","say":["I would love to live in New York someday. It's a big dream of mine. Work for corporate, with Jan. It'd be awesome. Go to Broadway shows, eat hot dogs. Scranton is great, but New York, is like Scranton on acid, no on speed, no on steroids. ",{"act":"Michael sees it's the end of a street."}," OK, umm, I think, that's either the Hudson or the East, so we're back, should be back this way.\n\nThere's a lotta pressure on me right now. It's like Michael Jordan, in the NBA finals. Or, like Stormin' Norman Schwarzkopf, and this presentation is desert storm and as soon as it's over, we will not have to deal with those Iraqis anymore. Let's do it."]}
 {"scene":20}
 {"who":"jim","manner":"on the phone","say":"Nah that's alright. Spend money on her, instead of giving it to us. That's fine. No, I didn't even have a seat for you anyway. Yeah, hahaha, alright man, have a good night. Bye."}
 {"scene":21}
@@ -156,11 +156,11 @@
 {"who":"josh","say":"Thank you."}
 {"who":"david-wallace","say":"OK, Michael."}
 {"who":"michael","say":["What is a business? Is it a collection of numbers and sales reports? Sure. But as you know, David and Jan, it is much more. ",{"act":"plays video on screen. David and Jan have confused looks on their faces."}]}
-{"who":"michael","say":"Life moves a little slower in Scranton, Pennsylvania. And that's the way we like it. Because at Dunder Mifflin Scranton, we're not just in the paper business, we're in the people business. Let's meet some of the folks that make the Scranton branch so special. This is Stanley Hudson, one of our talented salesman. An African-American father of two, Stanley's dedication is no doubt one of the hallmarks of the foundation of the business we're hoping to build our bases on."}
+{"who":"michael","say":"Life moves a little slower in Scranton, Pennsylvania. And that's the way we like it. Because at Dunder Mifflin Scranton, we're not just in the paper business, we're in the people business.\n\nLet's meet some of the folks that make the Scranton branch so special. This is Stanley Hudson, one of our talented salesman. An African-American father of two, Stanley's dedication is no doubt one of the hallmarks of the foundation of the business we're hoping to build our bases on."}
 {"scene":30}
 {"who":"michael","mode":"talking-head","say":"Yeah, I shot a bunch of footage around the office, edited it together on my Mac. I was thinking of entering it into some festivals. Probably won't. You know, not what this is about."}
 {"scene":31}
-{"who":"michael","say":"And finally, Pam Beesly. Look at her. Look how cute. Not bad at all. As the receptionist, Pam is truly the gateway to our world. Well, I hope this gave you a little taste of what life is like here at Dunder Mifflin, Scranton. What it's like to walk a mile in Oscar's shoes. Or try on Phyllis' pants. Maybe even one of Angela's famous brownies. And you'll know, that you're home."}
+{"who":"michael","say":"And finally, Pam Beesly. Look at her. Look how cute. Not bad at all. As the receptionist, Pam is truly the gateway to our world.\n\nWell, I hope this gave you a little taste of what life is like here at Dunder Mifflin, Scranton. What it's like to walk a mile in Oscar's shoes. Or try on Phyllis' pants. Maybe even one of Angela's famous brownies. And you'll know, that you're home."}
 {"who":"michael","say":"Questions?"}
 {"scene":32}
 {"who":"david-wallace","say":"Wow. OK, OK, thank you Michael, that was great."}
@@ -263,7 +263,7 @@
 {"scene":50,"deleted":4}
 {"who":"creed","mode":"talking-head","say":"I'm not good with names."}
 {"scene":51,"deleted":5}
-{"who":"michael","mode":"talking-head","say":"This is where it's all happening. We got TGI Fridays. I'm in the picture! Sometimes I just jump into people's pictures. Lot of people have their picture taken. It's kind of a New Yorker thing. You jump in on a tourist's picture and kind of ruin it. There's an energy to New York that you just feel. Um, everybody... Don't get hit. Everybody is kind of together and everybody hates each other, but loves each other at the same time. Screw off! People just yell at each other in New York, and it's great."}
+{"who":"michael","mode":"talking-head","say":"This is where it's all happening. We got TGI Fridays. I'm in the picture! Sometimes I just jump into people's pictures. Lot of people have their picture taken. It's kind of a New Yorker thing. You jump in on a tourist's picture and kind of ruin it.\n\nThere's an energy to New York that you just feel. Um, everybody... Don't get hit. Everybody is kind of together and everybody hates each other, but loves each other at the same time. Screw off! People just yell at each other in New York, and it's great."}
 {"scene":52,"deleted":6}
 {"who":"phyllis","say":"I'm gonna go call Bob."}
 {"who":"vance-refrigeration-worker","say":"So, what are you doing for Valentine's Day?"}

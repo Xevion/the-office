@@ -185,7 +185,7 @@
 {"who":"diane-kelly","say":"Thank you, Mr. Scott. That's all we needed to know."}
 {"who":"lester","say":"Wait, we'd like to enter to the record a page from Michael Scott's personal journal."}
 {"who":"michael","say":"Whoa whoa whoa whoa! What are you doing with my diary?"}
-{"who":"lester","say":"This is plaintiff's exhibit 107. I quote from an entry dated January 4 of this past year. \"Just got back from Jamaica. Tan almost everywhere. Jan almost everywhere. Hehe. Oh diary, what a week. I had sex with my boss. I don't know if it's going to go anywhere. Jan was very specific that this is not going anywhere, that it was a one time mistake. But we had sex six times so you tell me. I am definitely feeling very eerie.\""}
+{"who":"lester","say":"This is plaintiff's exhibit 107. I quote from an entry dated January 4 of this past year.\n\n\"Just got back from Jamaica. Tan almost everywhere. Jan almost everywhere. Hehe. Oh diary, what a week.\n\nI had sex with my boss. I don't know if it's going to go anywhere. Jan was very specific that this is not going anywhere, that it was a one time mistake. But we had sex six times so you tell me. I am definitely feeling very eerie.\""}
 {"who":"michael","say":"Irie."}
 {"who":"lester","say":"Irie, sorry. \"More tomorrow. xoxo, Michael.\" It would appear, that neither you nor Ms. Levinson considered you had a relationship in any sense of the word. Is that correct?"}
 {"who":"diane-kelly","say":"We're gonna need to see a copy of that entire journal before we proceed."}
@@ -196,7 +196,7 @@
 {"who":"man","say":"Eleven, sure. And we'll break for lunch, so everyone can have a look."}
 {"scene":31}
 {"who":"michael","say":[{"act":"looking for a place to sit, goes to Toby's table"}," Can I sit here?"]}
-{"who":"toby","say":[{"act":"nods"}," ...You know, I, uh, I know a little about what you're going through in a way. Um, when I was a kid, my parents got divorced. They both wanted custody, and they both asked me to testify against the other one in court. So, I don't know, I didn't want them getting divorced in the first place you know? I loved them both so much. I just wanted... ",{"act":"Michael pushes Toby's food tray off the table and walks off"}]}
+{"who":"toby","say":[{"act":"nods"}," ...You know, I, uh, I know a little about what you're going through in a way. Um, when I was a kid, my parents got divorced. They both wanted custody, and they both asked me to testify against the other one in court.\n\nSo, I don't know, I didn't want them getting divorced in the first place you know? I loved them both so much. I just wanted... ",{"act":"Michael pushes Toby's food tray off the table and walks off"}]}
 {"scene":32}
 {"who":"michael","say":"How can you give up my diary like that?"}
 {"who":"jan","say":"I had to, I'm sorry but I need to win this. We need to win this."}
@@ -330,7 +330,7 @@
 {"scene":46,"deleted":2}
 {"who":"michael","say":"Before we continue, I would like to make an opening statement."}
 {"who":"man","say":"Fine. Please be brief."}
-{"who":"michael","say":[{"act":"clears throat and stands"}," Ladies and gentlemen of... the... table. I would just like to say what a joy it is for me to be here today, but frankly, at my age, it's a joy to be anywhere ",{"act":"no one laughs"},". I'm only forty-four, so I'm not old, and I guess that doesn't really play. But the point is, I have a sense of humor. And I implore you all to have a sense of humor as well. Jan, David, my wonderful girlfriend ",{"act":"indicates Jan, then turns to David Wallace"},", my gorgeous company... Why don't we all just take a big deep breath... and just relax ",{"act":"breathes in deeply, no one responds"},". Good. That feels good ",{"act":"sits"},". All right. Everybody feel better?"]}
+{"who":"michael","say":[{"act":"clears throat and stands"}," Ladies and gentlemen of... the... table. I would just like to say what a joy it is for me to be here today, but frankly, at my age, it's a joy to be anywhere ",{"act":"no one laughs"},". I'm only forty-four, so I'm not old, and I guess that doesn't really play.\n\nBut the point is, I have a sense of humor. And I implore you all to have a sense of humor as well.\n\nJan, David, my wonderful girlfriend ",{"act":"indicates Jan, then turns to David Wallace"},", my gorgeous company... Why don't we all just take a big deep breath... and just relax ",{"act":"breathes in deeply, no one responds"},". Good. That feels good ",{"act":"sits"},". All right. Everybody feel better?"]}
 {"who":"diane-kelly","say":["Two years ago, when you quote \"kissed and fondled in the Chili's parking lot\" ",{"act":"Jan sighs and shakes her head"},", were you aware of company guidelines specifically discouraging that behavior?"]}
 {"who":"michael","say":"Na, Na-oh, Naa-es."}
 {"who":"diane-kelly","say":"Yeah, I'm sorry, that's not a word."}

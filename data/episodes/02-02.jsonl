@@ -225,7 +225,7 @@
 {"who":"toby","to":"jan","say":"He talked the whole time."}
 {"who":"michael","say":["No, I didn't. ",{"act":"to Jan"}," Huh, what? ",{"act":"everyone looks up at blow-up doll"}]}
 {"scene":34}
-{"who":"michael","say":"Attention, everyone! Hello! Ah, yes! I just want you to know that, uh, this is not my decision, but from here on out... we can no longer be friends. And when we talk about things here we must only discuss work-associated things. And, uh, you can consider this my retirement from comedy. And in the future, if I want to say something funny or witty or do an impression, I will no longer, ever, do any of those things."}
+{"who":"michael","say":"Attention, everyone! Hello! Ah, yes! I just want you to know that, uh, this is not my decision, but from here on out... we can no longer be friends. And when we talk about things here we must only discuss work-associated things.\n\nAnd, uh, you can consider this my retirement from comedy. And in the future, if I want to say something funny or witty or do an impression, I will no longer, ever, do any of those things."}
 {"who":"jim","say":"Does that include 'That's What She Said'?"}
 {"who":"michael","say":"Mmmhmm. Yes."}
 {"who":"jim","say":"Wow! That is really hard. You really think you can go all day long? Well, you always left me satisfied and smiling, so..."}
@@ -359,7 +359,7 @@
 {"who":"pam","say":"I would drown myself."}
 {"who":"michael","say":"And now Roy and Pam are dead, and we have your stupid rules to blame, Toby."}
 {"scene":50,"deleted":5}
-{"who":"michael","mode":"talking-head","say":"Toby actually gets alimony from his ex-wife because she makes more, so that's kind of embarrassing. Not that I'd mind, but it would never happen to me because I would make the marriage work. People seem to like him because they think he's one of us, but he's not. He's this weird loner who just tells people, \"Don't do this, don't do that. Hire this person for this reason.\" I would complain about him, but who would I go to, to complain about Toby? Toby. Bias. And what does he do about that? Nothing. Because he's Toby. What kind of name is that? It's almost a girl's name. I think I've known more girls named Toby than guys. He just kind of makes my skin crawl a little bit. Toby is the devil. Toby's the devil."}
+{"who":"michael","mode":"talking-head","say":"Toby actually gets alimony from his ex-wife because she makes more, so that's kind of embarrassing. Not that I'd mind, but it would never happen to me because I would make the marriage work.\n\nPeople seem to like him because they think he's one of us, but he's not. He's this weird loner who just tells people, \"Don't do this, don't do that. Hire this person for this reason.\" I would complain about him, but who would I go to, to complain about Toby? Toby. Bias. And what does he do about that? Nothing. Because he's Toby.\n\nWhat kind of name is that? It's almost a girl's name. I think I've known more girls named Toby than guys. He just kind of makes my skin crawl a little bit. Toby is the devil. Toby's the devil."}
 {"scene":51,"deleted":6}
 {"who":"pam","say":"Hey."}
 {"who":"jim","say":"Hey."}

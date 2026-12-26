@@ -2,7 +2,7 @@
 {"who":"erin","say":"The tea in Nepal is very hot."}
 {"who":"kevin","say":["But the coffee in Peru is much hotter. ",{"act":"Erin buzzes him into the office"}]}
 {"scene":2}
-{"who":"dwight","mode":"talking-head","say":"Last week I finally became permanent manager of Dunder Mifflin Scranton. My first project: increase security. I got these doors from a jewelry store that had recently gone out of business. Now they're protecting America's real treasure, paper. Every morning I email the day's security codes. Something that's been really missing from my life has been writing secret codes. It's not the KGB, but it's a start."}
+{"who":"dwight","mode":"talking-head","say":"Last week I finally became permanent manager of Dunder Mifflin Scranton. My first project: increase security. I got these doors from a jewelry store that had recently gone out of business. Now they're protecting America's real treasure, paper.\n\nEvery morning I email the day's security codes. Something that's been really missing from my life has been writing secret codes. It's not the KGB, but it's a start."}
 {"scene":3}
 {"who":"erin","say":"The tea in Nepal is very hot."}
 {"who":"dwight","say":"But the coffee in Peru is far hotter."}
@@ -143,7 +143,7 @@
 {"who":"andy","say":"A cappella is all about pitch, and I am nothing if not a total pitch bitch."}
 {"who":"mark-mcgrath","say":"What's up, everybody? And welcome to America's Next A Cappella Singing Sensation!"}
 {"who":"casey","say":"Ah! It's Mark McGrath! Oh my god! You're gorgeous!"}
-{"who":"mark-mcgrath","say":"Thank you, thank you so much. And thank you for your patience. And we hope to see you guys within the next five to seven hours. Now, just to give you a couple parameters of the show, each of you will sing a song for thirty seconds, after which our judges will decide if they want you in their a cappella group. Now, each group will start with 90 singers, which will compete in a series of singing and physical challenges. Oh, and look out for that pesky mole!"}
+{"who":"mark-mcgrath","say":"Thank you, thank you so much. And thank you for your patience. And we hope to see you guys within the next five to seven hours.\n\nNow, just to give you a couple parameters of the show, each of you will sing a song for thirty seconds, after which our judges will decide if they want you in their a cappella group. Now, each group will start with 90 singers, which will compete in a series of singing and physical challenges.\n\nOh, and look out for that pesky mole!"}
 {"who":"andy","say":"There's a mole?"}
 {"who":"mark-mcgrath","say":"Oops. I'm not supposed to--I'm not supposed to say that. All right, no mole. Forget I said it, all right?"}
 {"who":"andy","say":"What mole? What are you talking about? I already forgot about it."}

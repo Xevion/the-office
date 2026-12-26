@@ -27,7 +27,7 @@
 {"who":"kevin","say":"Jo, I think that I know what happened."}
 {"who":"jo","say":"I'm not sure you do, teddy bear."}
 {"who":"kevin","say":"Well, now I think I might not."}
-{"who":"jo","say":"Not long ago, we discovered a defect in one of our printers, so we got a software patch and fixed it right up, just like that. I don't know how it works. But just as we were about to send out a letter to our affected customers, giving 'em free toner, and we keep 'em, happy, but somebody here, they liked that first story better. The one where we lose half our clients for no damn good reason! Whoever it was who talked to the press, they should come forward, please."}
+{"who":"jo","say":"Not long ago, we discovered a defect in one of our printers, so we got a software patch and fixed it right up, just like that. I don't know how it works. But just as we were about to send out a letter to our affected customers, giving 'em free toner, and we keep 'em, happy, but somebody here, they liked that first story better. The one where we lose half our clients for no damn good reason!\n\nWhoever it was who talked to the press, they should come forward, please."}
 {"who":"michael","say":"Jo, Jo, I can assure you it was no one in this office."}
 {"who":"jo","say":"Can you now?"}
 {"who":"michael","say":"Absolutely. Anyone who talked to the press, please raise your hand."}
@@ -43,7 +43,7 @@
 {"who":"jo","say":"Why don't you come with me? We'll start out with the honcho, what'cha say?"}
 {"who":"michael","say":"Okay."}
 {"scene":8}
-{"who":"jo","mode":"talking-head","say":"When Mama was working as a prison guard and something went missing, she'd ask one question: What do we do when we find the guilty party? And if they said, \"Come down on him with that swift hammer of justice!\", innocent. A clear conscience don't need no mercy. But if they said \"Officer Bessie, well they may have had a reason, blah blah blah blah\", well nine times out of ten, that's the anus they'd check."}
+{"who":"jo","mode":"talking-head","say":"When Mama was working as a prison guard and something went missing, she'd ask one question: What do we do when we find the guilty party? And if they said, \"Come down on him with that swift hammer of justice!\", innocent. A clear conscience don't need no mercy.\n\nBut if they said \"Officer Bessie, well they may have had a reason, blah blah blah blah\", well nine times out of ten, that's the anus they'd check."}
 {"scene":9}
 {"who":"jo","say":"So say we catch this whistleblower, what do you think I should do with him?"}
 {"who":"michael","say":"We should give him a one-way ticket to Montego Bay, where they keep all the al-Qaeda."}
@@ -155,7 +155,7 @@
 {"scene":23}
 {"who":"kelly","mode":"talking-head","say":"Of course I'm the leak! I think I Tweeted it! I can't control what I say to people, I spend the whole day talking! I mean, I video chat, I Skype, I text, I Tweet, I phone, I Woof..."}
 {"scene":24}
-{"who":"ryan","mode":"talking-head","say":["Woof is a site that I'm launching to be the last word in social networking. For just $12.99 a month, Woof links up all your communication portals so you are always within reach. It's part of the dog pack, as I call it. But, look, why tell you when I can show you. ",{"act":"types on his phone"}," I just sent myself a Woof. ",{"act":"fax machine makes noise, several windows pop up on computer behind Ryan with accompanying sounds, including barking"}]}
+{"who":"ryan","mode":"talking-head","say":["Woof is a site that I'm launching to be the last word in social networking. For just $12.99 a month, Woof links up all your communication portals so you are always within reach. It's part of the dog pack, as I call it.\n\nBut, look, why tell you when I can show you. ",{"act":"types on his phone"}," I just sent myself a Woof. ",{"act":"fax machine makes noise, several windows pop up on computer behind Ryan with accompanying sounds, including barking"}]}
 {"who":"erin","manner":"on the phone","say":"Ryan, you have a Woof on line 1."}
 {"who":"ryan","say":"Thank you, Erin. Woof!"}
 {"scene":25}
@@ -179,7 +179,7 @@
 {"scene":27}
 {"who":"michael","say":"Hey Jo."}
 {"who":"jo","say":"Michael."}
-{"who":"michael","say":"I was thinking about our little leak problem. I was up all lunch thinking about what we should do to this individual. You know what I think we should do? We make 'em come to work, and we work 'em, and we make 'em sit next to all the people they screwed over. And, and we pay 'em but we make 'em feel like they did something really wrong. The one question I have is, do we give them a Christmas bonus? I say yes, it's Christmas, but right after they're back in the thick of it."}
+{"who":"michael","say":"I was thinking about our little leak problem. I was up all lunch thinking about what we should do to this individual.\n\nYou know what I think we should do? We make 'em come to work, and we work 'em, and we make 'em sit next to all the people they screwed over. And, and we pay 'em but we make 'em feel like they did something really wrong.\n\nThe one question I have is, do we give them a Christmas bonus? I say yes, it's Christmas, but right after they're back in the thick of it."}
 {"who":"jo","say":"Michael Scott... what do you know?"}
 {"who":"michael","say":"What?"}
 {"scene":28}
@@ -249,7 +249,7 @@
 {"who":"nick","say":"You called me man? I just said my name just now, did you forget it already?"}
 {"who":"jim","say":"No... sport."}
 {"who":"nick","say":"You, you guys have fifteen parties a week, you can't learn my name?"}
-{"who":"dwight","say":"Hey, hey, hey, hey, hey, hey, hey, hey IT guy. Here's the story, champ. None of us have spent a lot of time getting to know you, okay? We liked the last guy, Siddiq, because he kept to himself, and we also thought he might have been a terrorist. You know what, I'm going to leave you with one other thought. Inner city kids use computers for two things, games and porn. So good luck wasting your life, lurch."}
+{"who":"dwight","say":"Hey, hey, hey, hey, hey, hey, hey, hey IT guy. Here's the story, champ. None of us have spent a lot of time getting to know you, okay? We liked the last guy, Siddiq, because he kept to himself, and we also thought he might have been a terrorist.\n\nYou know what, I'm going to leave you with one other thought. Inner city kids use computers for two things, games and porn. So good luck wasting your life, lurch."}
 {"who":"nick","say":["Thank you so much for that. I saw all your hard drives, and guess what? ",{"act":"gestures to Ryan"}," You're not a photographer. ",{"act":"gestures to Kelly"}," And you definitely can't fit into a size two. Darryl, man, you're on Facebook. Why you been telling people you're not on Facebook? People want to be your friend, man! All right? And you. ",{"act":"points to Andy"}," This guy, you're the one who told the press. You wrote an e-mail to the editor. I saw it, and I also saw a QuickTime movie of your little printer fire test on your hard drive. This guy's the snitch, he's the snitch. So that's it, check it out. ",{"act":"gives the finger"}]}
 {"who":"andy","say":"You're going to believe that guy?"}
 {"scene":38}

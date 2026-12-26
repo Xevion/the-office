@@ -165,7 +165,7 @@
 {"who":"jim","say":"Oh."}
 {"scene":35}
 {"who":"carol","say":"Are you okay?"}
-{"who":"michael","say":["I'm going to be. ",{"act":"to DJ"}," Hi, I'm just going to get this for a sec... just a sec. ",{"act":"speaks in microphone"}," Um... everyone? I'm sorry, could I have your attention, please. Thank you. Ah-hah... Hi. Sorry. I just have an announcement to make. Um... okay. I have learned a lot about Indian culture tonight. But I have learned even more about love. And I know you're all thinking 'who is this crazy gringo and what is he talking about?' Well, I'm not crazy. Maybe I'm crazy in love. So without further ado, Carol? Carol Stills. I would like you to do me the honor of making me your husband."]}
+{"who":"michael","say":["I'm going to be. ",{"act":"to DJ"}," Hi, I'm just going to get this for a sec... just a sec. ",{"act":"speaks in microphone"}," Um... everyone? I'm sorry, could I have your attention, please. Thank you. Ah-hah... Hi. Sorry. I just have an announcement to make.\n\nUm... okay. I have learned a lot about Indian culture tonight. But I have learned even more about love. And I know you're all thinking 'who is this crazy gringo and what is he talking about?' Well, I'm not crazy. Maybe I'm crazy in love.\n\nSo without further ado, Carol? Carol Stills. I would like you to do me the honor of making me your husband."]}
 {"who":"crowd","say":"Awww!"}
 {"who":"carol","say":"Oh, Michael."}
 {"who":"michael","say":"What do you say?"}
@@ -254,7 +254,7 @@
 {"who":"pam","say":"You say one more word; I'm stopping the car."}
 {"who":"michael","say":"Sorry."}
 {"scene":45}
-{"who":"michael","say":["This is going out to Indians everywhere. It's a tribute to one of the greats... Mr. Adam Sandler. ",{"act":"sings"}," Diwali is a festival of lights. Let me tell you something. Tonight has been one crazy night. So put on your saris, it's time to celebrate Diwali. Everybody looks so jolly. But it's not Christmas, it's Diwali. The goddess of destruction Kali stopped by to celebrate Diwali. Don't invite any zombies to a celebration of Diwali. Along came Polly to have some fun at Diwali. If you're Indian and you love to party, have a happy, happy, happy, happy Diwali. Happy Diwali!"]}
+{"who":"michael","say":["This is going out to Indians everywhere. It's a tribute to one of the greats... Mr. Adam Sandler. ",{"act":"sings"}," Diwali is a festival of lights. Let me tell you something. Tonight has been one crazy night. So put on your saris, it's time to celebrate Diwali.\n\nEverybody looks so jolly. But it's not Christmas, it's Diwali. The goddess of destruction Kali stopped by to celebrate Diwali. Don't invite any zombies to a celebration of Diwali.\n\nAlong came Polly to have some fun at Diwali. If you're Indian and you love to party, have a happy, happy, happy, happy Diwali. Happy Diwali!"]}
 {"who":"crowd","say":[{"act":"loud clapping, cheering, and whistling"}]}
 {"scene":46,"deleted":1}
 {"who":"michael","say":"How do I explain this to Jan?"}
@@ -293,7 +293,7 @@
 {"who":"kelly","say":"She's so wonderful."}
 {"who":"michael","say":"Yeah, you should see her naked."}
 {"scene":47,"deleted":1}
-{"who":"michael","mode":"talking-head","say":["I had promised Carol a romantic evening on the town. Um, I wanted to take her on this spooky hay ride thing, but it was like seventy dollars a person, and she's allergic to hay. So I said, \"Pop a Claritin, and I will spot you the seventy bucks,\" and she's like \"I don't like to borrow money or take unnecessary medication.\" And I'm like, \"Well you're really not gonna like what I slipped in your drink last night.\" And she's like, \"What the hell are you talking about?\" And I'm like, \"I'm kidding. I didn't put a roof...\" ",{"act":"cracks himself up"}," ... We laughed so hard... It was hilarious... oh... ",{"act":"calms down"}," So yes, I'm very excited about the Diwali party."]}
+{"who":"michael","mode":"talking-head","say":["I had promised Carol a romantic evening on the town. Um, I wanted to take her on this spooky hay ride thing, but it was like seventy dollars a person, and she's allergic to hay. So I said, \"Pop a Claritin, and I will spot you the seventy bucks,\" and she's like \"I don't like to borrow money or take unnecessary medication.\"\n\nAnd I'm like, \"Well you're really not gonna like what I slipped in your drink last night.\" And she's like, \"What the hell are you talking about?\" And I'm like, \"I'm kidding. I didn't put a roof...\" ",{"act":"cracks himself up"}," ... We laughed so hard... It was hilarious... oh... ",{"act":"calms down"}," So yes, I'm very excited about the Diwali party."]}
 {"scene":48,"deleted":2}
 {"who":"kevin","say":"For Diwali 07, you must consider Scrantonicity. For a fraction of the cost of this DJ, you could have the rocking sound stylings of a Police cover band."}
 {"who":"mrs-kapoor","say":"No Police cover."}

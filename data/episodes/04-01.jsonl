@@ -103,7 +103,7 @@
 {"who":"dwight","say":"So what do you need me to do?"}
 {"who":"angela","say":"I wrote it out."}
 {"who":"dwight","say":"Mm-hmm."}
-{"who":"angela","say":"There's a diabetes shot, roll the insulin in your hand, don't shake it. She gets an ace inhibitor with her meal, but you have to put her right in front of the dish or she won't see it because of the cataracts. Mix one capsule of omega fatty acid in with her kidney medicine, um... and you want to give that to her 15 minutes after she's eaten. And, oh and there's a fungal cream because she has this infection under her tail, so you're gonna have to lift her tail and put the cream right at the base of her tail."}
+{"who":"angela","say":"There's a diabetes shot, roll the insulin in your hand, don't shake it. She gets an ace inhibitor with her meal, but you have to put her right in front of the dish or she won't see it because of the cataracts. Mix one capsule of omega fatty acid in with her kidney medicine, um... and you want to give that to her 15 minutes after she's eaten.\n\nAnd, oh and there's a fungal cream because she has this infection under her tail, so you're gonna have to lift her tail and put the cream right at the base of her tail."}
 {"scene":19}
 {"who":"michael","say":"Ok, I have an announcement."}
 {"who":"oscar","say":"You pushed Darryl out the window?"}
@@ -259,7 +259,7 @@
 {"scene":31}
 {"who":"michael","say":["You spend your whole life trying to get people to like you, and then you run over one person with your car. ",{"act":"sighs"}," And it's not even one of the popular ones, and everybody gets on your case. Doesn't make any sense... God is dead."]}
 {"who":"kelly","say":"If there was a God then Ryan and I would be married by now."}
-{"who":"michael","say":"Maybe believing in God was the mistake. What did people believe in before? The sun? Maybe there's some sort of animal, that we could make a sacrifice too. Like a giant buffalo, or some sort of monster, like something with the body of a walrus with the head of a sea lion. Or something with the body of an egret with the head of a meerkat. Or just... the head of a monkey, with the antlers of a reindeer, with, ah... the body of a porcupine."}
+{"who":"michael","say":"Maybe believing in God was the mistake. What did people believe in before? The sun?\n\nMaybe there's some sort of animal, that we could make a sacrifice too. Like a giant buffalo, or some sort of monster, like something with the body of a walrus with the head of a sea lion. Or something with the body of an egret with the head of a meerkat. Or just... the head of a monkey, with the antlers of a reindeer, with, ah... the body of a porcupine."}
 {"who":"jim","say":"I will do some research."}
 {"who":"pam","say":"I can help you with that."}
 {"scene":32}
@@ -422,7 +422,7 @@
 {"who":"jan","say":"So I heard that you were peeping on Michael."}
 {"who":"pam","say":"What? Look, no it was not..."}
 {"who":"jan","say":"I don't know what your deal is, but he's mine, OK? So hands off."}
-{"who":"michael","say":["OK everybody, listen up. Thank you for coming. Before we get started I wanted to say a few words about this deadly disease called rabies. And I'd like you to take a look into the face of rabies. ",{"act":"turns around a picture of Meredith in the hospital"}," That should scare you. It scares me. You people need to educate yourselves. Myth: 3 Americans every year die from rabies. Fact: 4 Americans every year die from rabies. How many of you know someone who has been afflicted or affected by rabies? Show of hands. One, two, three... too many to count. It is truly the silent killer. No, it is the foaming barking killer. And it is something... Darryl what are you doing."]}
+{"who":"michael","say":["OK everybody, listen up. Thank you for coming. Before we get started I wanted to say a few words about this deadly disease called rabies. And I'd like you to take a look into the face of rabies. ",{"act":"turns around a picture of Meredith in the hospital"}," That should scare you. It scares me. You people need to educate yourselves.\n\nMyth: 3 Americans every year die from rabies. Fact: 4 Americans every year die from rabies.\n\nHow many of you know someone who has been afflicted or affected by rabies? Show of hands. One, two, three... too many to count. It is truly the silent killer. No, it is the foaming barking killer. And it is something... Darryl what are you doing."]}
 {"who":"darryl","say":[{"act":"feeding a squirrel"}," I'm giving him a peanut."]}
 {"who":"michael","say":"No, don't give him... just, did you hear anything I said?"}
 {"who":"darryl","say":"Look how happy he is."}
@@ -550,7 +550,7 @@
 {"who":"pam","say":"I know you Michael, I saw you naked."}
 {"who":"michael","say":["You don't, you don't know me. You've just seen my penis. I can make a difference, remember, I'm the one who started this whole thing off by hitting Meredith with my car. And I owe it to her to finish this... GD 5k ",{"act":"gets up groaning, Jim tries to help"}," No, no!"]}
 {"scene":74}
-{"who":"michael","mode":"talking-head","say":"Finishing that 5k, was the hardest thing I have ever had to do. I ate more fettuccine alfredo and drank less water, than I have in my entire life. People always talk about triumphs of the human spirit, well today I had a triumph of the human body. That's why everybody was applauding for me at the end. My guts and my heart, and while I eventually puked my guts out, I never puked my heart out. And I'm very, very proud of that."}
+{"who":"michael","mode":"talking-head","say":"Finishing that 5k, was the hardest thing I have ever had to do. I ate more fettuccine alfredo and drank less water, than I have in my entire life.\n\nPeople always talk about triumphs of the human spirit, well today I had a triumph of the human body. That's why everybody was applauding for me at the end. My guts and my heart, and while I eventually puked my guts out, I never puked my heart out. And I'm very, very proud of that."}
 {"scene":75}
 {"who":"meredith","say":"Hey Michael."}
 {"who":"michael","say":"Hey Mer. How ya doing?"}
@@ -629,7 +629,7 @@
 {"scene":86,"deleted":4}
 {"who":"dwight","mode":"talking-head","say":"My cousin Mose's best friend was a dog. One day, he was foaming at the mouth, so I had to shoot him dead. Turns out, he had only eaten one of Mose's cream pies. Did I feel bad for killing him? No. That's how you deal with a thief."}
 {"scene":87,"deleted":4}
-{"who":"michael","mode":"talking-head","say":["Yeah, the, uh, the charity's having some financial problems. What do I look like to you, Paul Newman? That's actually not a good example, because I have been compared to a young Paul Newman, my eyes and my face. And I make my own salad dressing. I mix Newman's Ranch with Newman's Italian. Sell it at flea markets for a slight loss. I could make... I could make a profit if I changed one of the ingredients to Wishbone ",{"act":"shakes head"}," but I won't do it."]}
+{"who":"michael","mode":"talking-head","say":["Yeah, the, uh, the charity's having some financial problems. What do I look like to you, Paul Newman? That's actually not a good example, because I have been compared to a young Paul Newman, my eyes and my face.\n\nAnd I make my own salad dressing. I mix Newman's Ranch with Newman's Italian. Sell it at flea markets for a slight loss. I could make... I could make a profit if I changed one of the ingredients to Wishbone ",{"act":"shakes head"}," but I won't do it."]}
 {"scene":88,"deleted":4}
 {"who":"michael","say":"Whoa, 'scuse me! Oh!"}
 {"who":"bob-vance","say":"Let... let's pick it up, Phyllis!"}

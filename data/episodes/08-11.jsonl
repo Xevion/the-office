@@ -23,9 +23,9 @@
 {"who":"angela","say":"Andy, you want us to buy our own paper?"}
 {"who":"andy","say":"Yes!"}
 {"scene":3}
-{"who":"andy","mode":"talking-head","say":"Robert said that we needed to double our sales growth to eight percent by the end of the quarter. That's today. And we're eight hundred and thirty dollars short. And I can't afford to keep buying paper from us. So today, we need to sell eight hundred and thirty dollars of paper and the next quarter I need to sell the twenty-two hundred dollars of paper that's in my garage."}
+{"who":"andy","mode":"talking-head","say":"Robert said that we needed to double our sales growth to eight percent by the end of the quarter. That's today. And we're eight hundred and thirty dollars short. And I can't afford to keep buying paper from us.\n\nSo today, we need to sell eight hundred and thirty dollars of paper and the next quarter I need to sell the twenty-two hundred dollars of paper that's in my garage."}
 {"scene":4}
-{"who":"dwight","mode":"talking-head","say":"Animals, machines, vast virtual armies. All of these things I have successfully managed. The only thing I haven't managed is people. I saw an ad on the Sabre website for an open manager position in their printers division. I spoke to Robert California about it and he said for me to come by and see him sometime. So, like a Spanish conquistador, I have come to Florida to claim what is rightfully mine."}
+{"who":"dwight","mode":"talking-head","say":"Animals, machines, vast virtual armies. All of these things I have successfully managed. The only thing I haven't managed is people.\n\nI saw an ad on the Sabre website for an open manager position in their printers division. I spoke to Robert California about it and he said for me to come by and see him sometime. So, like a Spanish conquistador, I have come to Florida to claim what is rightfully mine."}
 {"scene":5}
 {"who":"dwight","say":"Dwight Schrute for Robert California!"}
 {"who":"receptionist","say":"Oh, hello Mr. Schrute. I'll tell him you're here. Can I get you anything at all?"}
@@ -191,7 +191,7 @@
 {"who":"dwight","say":"Robert! Robert California! Robert!"}
 {"who":"robert","say":"Dwight! How nice of Gabe to show you where I live. Come around. 102."}
 {"scene":18}
-{"who":"host","say":"All right guys, time's up. Who was the relatively unknown patent clerk who discovered that energy equals mass times the speed of light squared? Looks like everyone gets a point for Albert Einstein. Oh wait. Except for the Einsteins. That's all right. Which means the top three teams are going to finish it off in the speed round. So let's get everyone some bells. In third place we have the Einsteins."}
+{"who":"host","say":"All right guys, time's up. Who was the relatively unknown patent clerk who discovered that energy equals mass times the speed of light squared?\n\nLooks like everyone gets a point for Albert Einstein. Oh wait. Except for the Einsteins. That's all right.\n\nWhich means the top three teams are going to finish it off in the speed round. So let's get everyone some bells. In third place we have the Einsteins."}
 {"who":"kevin","say":"Oh yeah!"}
 {"who":"kelly","say":["What! ",{"act":"cheers"}]}
 {"who":"host","say":"In second place, we have the Queerenstein Bears."}

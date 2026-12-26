@@ -51,6 +51,15 @@ describe('toParagraphs', () => {
     ]);
   });
 
+  it('starts a paragraph at each blank line, alongside the breaks at directions', () => {
+    expect(joined(`${filler}\n\nNot! ${filler}[sits] ${filler}\n\nNo.`)).toEqual([
+      filler.trim(),
+      `Not! ${filler}`.trim(),
+      `[sits] ${filler}`.trim(),
+      'No.',
+    ]);
+  });
+
   it('counts a sentence that ends inside quotation marks as finished', () => {
     expect(joined(`${filler.repeat(2)}He said "No." [shrugs] ${filler}`)).toHaveLength(2);
   });

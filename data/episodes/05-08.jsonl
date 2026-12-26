@@ -68,7 +68,7 @@
 {"who":"kevin","say":"So Jim, you're gonna live in the same house that you used to pee the bed in?"}
 {"who":"jim","say":"Yeah, I guess technically Kev, you're right."}
 {"scene":8}
-{"who":"jim","mode":"talking-head","say":["Today's a big day. Today's the day that I show Pam the house that I bought for us. Without telling her. But it's my parent's house, the house I grew up in and yeah, I bought it kind of impulsively. I mean, the price was good and I was helping out my mom. It's got shag carpets. I mean you can't blame my parents it was the 70's. And why would you want to buy ugly wood from trees when you can have paneling? And a painting of some creepy clowns that is apparently crucial to the structural integrity of the building. ",{"act":"tugs and pulls in vain at the clown painting"}," She's gonna love it. Right?"]}
+{"who":"jim","mode":"talking-head","say":["Today's a big day. Today's the day that I show Pam the house that I bought for us. Without telling her. But it's my parent's house, the house I grew up in and yeah, I bought it kind of impulsively. I mean, the price was good and I was helping out my mom.\n\nIt's got shag carpets. I mean you can't blame my parents it was the 70's. And why would you want to buy ugly wood from trees when you can have paneling? And a painting of some creepy clowns that is apparently crucial to the structural integrity of the building. ",{"act":"tugs and pulls in vain at the clown painting"}," She's gonna love it. Right?"]}
 {"scene":9}
 {"who":"jim","say":"Could you guys all do me a favor and not talk about this until I tell Pam?"}
 {"who":"andy","say":"Whoa, you haven't told the misses about the castle? You're in for a spanking my friend. Myself and my lady? - no secrets."}
@@ -108,7 +108,7 @@
 {"who":"toby","say":"Are you all right, Michael?"}
 {"who":"michael","say":"Yeah, I am. I am."}
 {"scene":12}
-{"who":"michael","mode":"talking-head","say":"I tried, I tried. I tried to talk to Toby and be his friend but that is like trying to be friends with an evil... snail. I feel like I'm dying inside. I feel like Neve Campbell in Scream II. She thinks she can go off to college and be happy and then, the murderer comes back and starts killing off all of her friends. I learned a lot of lessons from that movie, this is just one of them."}
+{"who":"michael","mode":"talking-head","say":"I tried, I tried. I tried to talk to Toby and be his friend but that is like trying to be friends with an evil... snail. I feel like I'm dying inside.\n\nI feel like Neve Campbell in Scream II. She thinks she can go off to college and be happy and then, the murderer comes back and starts killing off all of her friends. I learned a lot of lessons from that movie, this is just one of them."}
 {"scene":13}
 {"who":"michael","say":"Okay, just summarize."}
 {"who":"dwight","say":"Okay, fireable offenses include: workplace violence and sexual harassment."}
@@ -218,7 +218,7 @@
 {"who":"kelly","say":"Hi, Michael."}
 {"who":"michael","say":"Hey, hey, hey. Hey. I forgot... I forgot..."}
 {"scene":20}
-{"who":"dwight","say":[{"act":"on a cell phone in the hallway"}," Yes, I repeat a drug dealer is on the premises of Dunder Mifflin. His name is Toby Flenderson ",{"act":"Michael opens Toby's desk drawer and puts something in it"}," and he recently returned from a mysterious vacation in Central America. I have risked a great deal to tell you this information. My name is Andy Bernard. Andrew Bernard, that's my name. See you soon."]}
+{"who":"dwight","say":[{"act":"on a cell phone in the hallway"}," Yes, I repeat a drug dealer is on the premises of Dunder Mifflin. His name is Toby Flenderson ",{"act":"Michael opens Toby's desk drawer and puts something in it"}," and he recently returned from a mysterious vacation in Central America.\n\nI have risked a great deal to tell you this information. My name is Andy Bernard. Andrew Bernard, that's my name. See you soon."]}
 {"scene":21}
 {"who":"officer","say":"Hi, we received a call?"}
 {"who":"pam","say":"I don't know anything about that."}
@@ -324,4 +324,4 @@
 {"who":"pam","say":"And the clown?"}
 {"who":"jim","say":"Yeah, I can't... really can't move him."}
 {"scene":29}
-{"who":"dwight","mode":"talking-head","say":"What is my perfect crime? I break into Tiffany's at midnight. Do I go for the vault? No, I go for the chandelier. It's priceless. As I'm taking it down, a woman catches me. She tells me to stop. It's her father's business. She's Tiffany. I say no. We make love all night. In the morning the cops come and I escape in one of their uniforms. I tell her to meet me in Mexico but I go to Canada. I don't trust her. Besides, I like the cold. Thirty years later, I get a postcard. I have a son and he's the chief of police. This is where the story gets interesting: I tell Tiffany to meet me in Paris, by the Trocadero. She's been waiting for me all these years; she's never taken another lover. I don't care, I don't show up. I go to Berlin. That's where I stashed the chandelier."}
+{"who":"dwight","mode":"talking-head","say":"What is my perfect crime? I break into Tiffany's at midnight. Do I go for the vault? No, I go for the chandelier. It's priceless. As I'm taking it down, a woman catches me. She tells me to stop. It's her father's business. She's Tiffany. I say no. We make love all night. In the morning the cops come and I escape in one of their uniforms. I tell her to meet me in Mexico but I go to Canada. I don't trust her. Besides, I like the cold.\n\nThirty years later, I get a postcard. I have a son and he's the chief of police. This is where the story gets interesting: I tell Tiffany to meet me in Paris, by the Trocadero. She's been waiting for me all these years; she's never taken another lover. I don't care, I don't show up. I go to Berlin. That's where I stashed the chandelier."}

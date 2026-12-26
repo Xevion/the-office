@@ -13,7 +13,7 @@
 {"who":"jim","say":"That is not the expression."}
 {"who":"dwight","say":"Well, it should be."}
 {"scene":4}
-{"who":"jim","mode":"talking-head","say":"This is my biggest sale of the year. They love me over there for some reason. I'm not really sure why but I make one call over there every year, just to renew their account, and that one call ends up being 25% of my commission for the whole year, so I buy a mini bottle of champagne, celebrate a little. And this year I'm pushing recycled paper on them for one percent more. I know. I'm getting cocky. Right?"}
+{"who":"jim","mode":"talking-head","say":"This is my biggest sale of the year. They love me over there for some reason. I'm not really sure why but I make one call over there every year, just to renew their account, and that one call ends up being 25% of my commission for the whole year, so I buy a mini bottle of champagne, celebrate a little.\n\nAnd this year I'm pushing recycled paper on them for one percent more. I know. I'm getting cocky. Right?"}
 {"scene":5}
 {"who":"jim","say":"Solitaire?"}
 {"who":"pam","say":"Yeah, Freecell."}
@@ -121,13 +121,13 @@
 {"who":"michael","mode":"talking-head","say":["\"I regret my actions. I regret offending my coworkers. I pledge to bring my best spirit of honesty, empathy, respect and open-mindedness...\" Open-mindedness, is that even a word? \"...into the workplace. In this way, I can truly be a hero. Signed, Daffy Duck.\" ",{"act":"Laughing"}," He's going to lose it when he reads that."]}
 {"scene":15}
 {"who":"jim","say":"Yeah, hi. Is Mr. Decker around? Oh, well, could you just have him call me after lunch? Thank you."}
-{"who":"michael","mode":"talking-head","say":"\"I pledge to always keep an open mind and an open heart.\" I do believe... in that part of the pledge I that just read. But a pledge? Come on. I mean who are we, the Girl Scouts? No. Look... the guy, \"Mr. Brown,\" he got us halfway there. He got us talking. Well, no. I got us talking. He got us nothing. He insulted us and he abandoned us. You call that diversity training? I don't. Were there any connections between any of us? Did anyone look each other in the eye? Was there any emotion going on? No. Where was the heart? I didn't see any heart. Where was my Oprah moment? OK, get as much done as you can before lunch because, afterward, I'm going to have you all in tears."}
+{"who":"michael","mode":"talking-head","say":"\"I pledge to always keep an open mind and an open heart.\" I do believe... in that part of the pledge I that just read.\n\nBut a pledge? Come on. I mean who are we, the Girl Scouts? No.\n\nLook... the guy, \"Mr. Brown,\" he got us halfway there. He got us talking. Well, no. I got us talking. He got us nothing. He insulted us and he abandoned us. You call that diversity training? I don't. Were there any connections between any of us? Did anyone look each other in the eye? Was there any emotion going on? No. Where was the heart? I didn't see any heart. Where was my Oprah moment?\n\nOK, get as much done as you can before lunch because, afterward, I'm going to have you all in tears."}
 {"scene":16}
 {"who":"michael","say":"All right? Everybody pretty? Come on. Here we go. It's time. Let's do some good."}
 {"who":"toby","say":["Hey, we're not all going to sit in a circle Indian style are we? ",{"act":"Laughing"}]}
 {"who":"michael","say":"Get out."}
 {"who":"toby","say":"I'm sorry."}
-{"who":"michael","say":"No, this is not a joke. OK? That was offensive and lame. So double offensive. This is an environment of welcoming and you should just get the hell out of here. OK, let's go. Let's do it. Come on. Let's have some fun, everybody. Here we go. Take a seat. Cop a squat. And um... thanks for coming in. Um... Diversity... is the cornerstone of progress as I've always said. But don't take my word for it. Let's take a look at the tape."}
+{"who":"michael","say":"No, this is not a joke. OK? That was offensive and lame. So double offensive. This is an environment of welcoming and you should just get the hell out of here.\n\nOK, let's go. Let's do it. Come on. Let's have some fun, everybody. Here we go. Take a seat. Cop a squat. And um... thanks for coming in.\n\nUm... Diversity... is the cornerstone of progress as I've always said. But don't take my word for it. Let's take a look at the tape."}
 {"scene":17}
 {"who":"michael","say":[{"act":"on the tape"}," Hi. I'm Michael Scott. I'm in charge of Dunder Mifflin Paper Products here in Scranton, Pennsylvania but I'm also the founder of Diversity Tomorrow, because today is almost over. Abraham Lincoln once said that, \"If you're a racist, I will attack you with the North.\" And those are the principles that I carry with me in the workplace."]}
 {"scene":18}
@@ -137,7 +137,7 @@
 {"who":"kevin","say":"It was kind of hard to hear."}
 {"who":"michael","say":"Uh, yes. That probably had something to do with the camera work. Anybody else? Um..."}
 {"who":"kelly","say":"I have a customer meeting."}
-{"who":"michael","say":"Yeah, well, if you leave we'll only have two left. Yes. Enjoy. Absolutely. Namaste. Ok, well since I am leading this, let's get down to business and why don't I just kind of introduce myself, OK? Um. I am Michael and I am part English, Irish, German and Scottish. Sort of a virtual United Nations. But what some of you might not know is that I am also part Native American Indian."}
+{"who":"michael","say":"Yeah, well, if you leave we'll only have two left. Yes. Enjoy. Absolutely. Namaste.\n\nOk, well since I am leading this, let's get down to business and why don't I just kind of introduce myself, OK? Um. I am Michael and I am part English, Irish, German and Scottish. Sort of a virtual United Nations. But what some of you might not know is that I am also part Native American Indian."}
 {"who":"oscar","say":"What part Native American?"}
 {"who":"michael","say":"Two fifteenths."}
 {"who":"oscar","say":"Two fifteenths, that fraction doesn't make any sense."}
@@ -160,7 +160,7 @@
 {"who":"michael","say":["...empathy, respect... ",{"act":"Phone ringing"}," Jim! Jim!"]}
 {"who":"jim","say":"Hello? Hello?"}
 {"scene":19}
-{"who":"michael","say":"I have something here. I want you to take a card. Put it on your fore... Don't look at the card. I want you to take the card and put it on your forehead and... Take a card, take a card, any card. Um... And I want you to treat other people like the race that is on their forehead. OK? So everybody has a different race. Nobody knows what their race is, so... I want you to really go for it, cause this is real. You know, this isn't just an exercise. This is real life. And... I have a dream that you will really let the sparks fly. Get 'er done."}
+{"who":"michael","say":"I have something here. I want you to take a card. Put it on your fore... Don't look at the card. I want you to take the card and put it on your forehead and... Take a card, take a card, any card.\n\nUm... And I want you to treat other people like the race that is on their forehead. OK? So everybody has a different race. Nobody knows what their race is, so... I want you to really go for it, cause this is real. You know, this isn't just an exercise. This is real life. And... I have a dream that you will really let the sparks fly. Get 'er done."}
 {"scene":20}
 {"who":"michael","mode":"talking-head","say":"Why? Because Martin Luther King is a hero of mine. There's this great Chris Rock bit about how streets named after Martin Luther King tend to be more violent. I'm not going to do it but it's..."}
 {"scene":21}
@@ -289,13 +289,13 @@
 {"who":"dwight","say":"Dunder Mifflin, Michael Scott, Diversity Tomorrow, take four. And action."}
 {"who":"michael","manner":"mumbling","say":"Should I... turn, no. Do it again."}
 {"who":"dwight","say":"Diversity Tomorrow, take five. Action."}
-{"who":"michael","say":"Hi. I'm Michael Scott. I'm in charge of Dunder Mifflin Paper Products here in Scranton, Pennsylvania but I'm also the founder of Diversity Tomorrow, because today is almost over. Abraham Lincoln once said that, \"If you're a racist, I will attack you with the North.\" And those are the principles... Damn it. Okay, sorry. Don't laugh; please don't laugh this time Dwight. You're... it's, it's bugging me. Let me give myself a countdown, ready? Three, two, one."}
+{"who":"michael","say":"Hi. I'm Michael Scott. I'm in charge of Dunder Mifflin Paper Products here in Scranton, Pennsylvania but I'm also the founder of Diversity Tomorrow, because today is almost over. Abraham Lincoln once said that, \"If you're a racist, I will attack you with the North.\" And those are the principles...\n\nDamn it. Okay, sorry. Don't laugh; please don't laugh this time Dwight. You're... it's, it's bugging me. Let me give myself a countdown, ready? Three, two, one."}
 {"who":"dwight","say":"Take six."}
 {"who":"michael","say":"Just let me do it! God! Three, two, one. Hi. I'm Michael Scott. I'm in charge of Dunder Mifflin Paper Products here in Scranton... Keep the camera steady please! People are gonna get seasick watching this. Ready? Three, two, one."}
 {"who":"dwight","say":"Action."}
 {"who":"michael","say":["Don't. Please don't say anything. ",{"act":"sighs"}," Oh, God."]}
 {"who":"dwight","say":"And action... Lights, camera, action. Whenever you're ready."}
-{"who":"michael","say":"Could I count myself down please, Dwight. Three, two, one. Hi. I'm Michael Scott. I'm in charge of Dunder Mifflin Paper Products here in Scranton, Pennsylvania but I'm also the founder of Diversity Tomorrow, because today is almost over. Abraham Lincoln once said that, \"If you're a racist, I will attack you with the North.\" And those are the principles that I carry with me in the workplace."}
+{"who":"michael","say":"Could I count myself down please, Dwight. Three, two, one.\n\nHi. I'm Michael Scott. I'm in charge of Dunder Mifflin Paper Products here in Scranton, Pennsylvania but I'm also the founder of Diversity Tomorrow, because today is almost over. Abraham Lincoln once said that, \"If you're a racist, I will attack you with the North.\" And those are the principles that I carry with me in the workplace."}
 {"who":"dwight","say":"Cut."}
 {"scene":39,"deleted":8}
 {"who":"michael","say":[{"act":"wandering around the room during his diversity exercise"}," I want you to push it. I want you to push 'cause breakthroughs are right around the corner. Something's going to pop here. Something's going to pop between a party. Feel what it's like to be in someone else's skin. What does it feel like to be a different race? It feels pretty bad doesn't it. So let that come out."]}

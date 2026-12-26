@@ -27,7 +27,7 @@
 {"who":"pam","say":"No, no."}
 {"who":"dwight","say":["Let me smell. ",{"act":"Michael breathes at Dwight"}," Good, not great."]}
 {"scene":6}
-{"who":"michael","mode":"talking-head","say":"\"Michael, you go to parties all the time, why is tonight so special?\" Well, tonight is so special because my boss's boss's boss, the CFO, not his initials, common mistake, is having a little shindig for all the managers in the company. And Jan and I are going as a couple. For the first time. So it's kind of our coming out party. Really. And that is why tonight is so special."}
+{"who":"michael","mode":"talking-head","say":"\"Michael, you go to parties all the time, why is tonight so special?\" Well, tonight is so special because my boss's boss's boss, the CFO, not his initials, common mistake, is having a little shindig for all the managers in the company.\n\nAnd Jan and I are going as a couple. For the first time. So it's kind of our coming out party. Really. And that is why tonight is so special."}
 {"scene":7}
 {"who":"michael","say":"Jimbo, last chance to carpool."}
 {"who":"jim","say":"Oh no thanks, I think Karen and I will take my car."}
@@ -376,7 +376,7 @@
 {"who":"rachel","say":"I don't know that. I'm sure the architect passed away many years ago."}
 {"who":"dwight","say":"How convenient."}
 {"scene":58,"deleted":7}
-{"who":"jan","mode":"talking-head","say":"I am attracted to weird, wrong men. I dated a violent karate instructor and then an unemployed fireman. Life has been complicated. I've made some decisions that I'm not proud of; my marriage, being overly litigious with my family. I orgasm fairly easily. Michael was kind of like my dirty secret, you know, having sex with him, oh I was just turned on by my own degradation. Um, why, anyway, I was told by somebody recently that I respect that I'm old enough to have a mature relationship, and that's what this whole evening is about and I have high hopes."}
+{"who":"jan","mode":"talking-head","say":"I am attracted to weird, wrong men. I dated a violent karate instructor and then an unemployed fireman. Life has been complicated. I've made some decisions that I'm not proud of; my marriage, being overly litigious with my family. I orgasm fairly easily.\n\nMichael was kind of like my dirty secret, you know, having sex with him, oh I was just turned on by my own degradation.\n\nUm, why, anyway, I was told by somebody recently that I respect that I'm old enough to have a mature relationship, and that's what this whole evening is about and I have high hopes."}
 {"scene":59,"deleted":8}
 {"who":"melissa","say":[{"act":"at the door"}," Hi Ryan."]}
 {"who":"ryan","say":"Hey."}

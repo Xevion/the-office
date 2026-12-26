@@ -41,7 +41,7 @@
 {"who":"michael","say":"Nope. Then my face is down. They can't see my face."}
 {"who":"meredith","say":"And it looks like you're taking a dump."}
 {"scene":14}
-{"who":"michael","mode":"talking-head","say":"Alan Brand is the CEO of the company, if title's important to you, has personally invited moi to go to New York to the shareholders' meeting and sit up on the stage with the board of directors. And at some point they are going to introduce me as the most successful branch manager that they have. And then Michael Scott turns and waves to the crowd... and the crowd goes wild."}
+{"who":"michael","mode":"talking-head","say":"Alan Brand is the CEO of the company, if title's important to you, has personally invited moi to go to New York to the shareholders' meeting and sit up on the stage with the board of directors.\n\nAnd at some point they are going to introduce me as the most successful branch manager that they have. And then Michael Scott turns and waves to the crowd... and the crowd goes wild."}
 {"scene":15}
 {"who":"andy","say":[{"act":"doing an announcer voice"}," Ladies and gentlemen from Scranton, Pennsylvania, please welcome Michael 'The Machine' Scott. ",{"act":"Michael waves, twirls and sits down"}]}
 {"who":"pam","say":"Don't do the twirl."}
@@ -271,7 +271,7 @@
 {"who":"david-wallace","say":"Please do not text anybody, now, Michael."}
 {"who":"michael","say":["It's done. ",{"act":"Oscar, sitting in the lobby, receives a text"}]}
 {"scene":43}
-{"who":"michael","say":["Oh. There he is. Come on in. Come on in. Gentleman, I would like you to meet Oscar. Come on in. Don't be shy. This is Oscar Martinez. Oscar, why don't you come over here. Let me present you. Step up. Step up there. Oscar is an accountant extraordinaire at the Scranton branch and he has a wonderful idea as to how to get us out of this murky, murky situation. Take it away. ",{"act":"Oscar stands there stunned"}]}
+{"who":"michael","say":["Oh. There he is. Come on in. Come on in. Gentleman, I would like you to meet Oscar. Come on in. Don't be shy. This is Oscar Martinez. Oscar, why don't you come over here. Let me present you. Step up. Step up there.\n\nOscar is an accountant extraordinaire at the Scranton branch and he has a wonderful idea as to how to get us out of this murky, murky situation. Take it away. ",{"act":"Oscar stands there stunned"}]}
 {"scene":44}
 {"who":"jim","say":["I think this is really gonna help. If you could just hold up here one second. ",{"act":"addresses the whole office"}," Hey, guys. Quick announcement. If I could just have everyone's attention. ",{"act":"turns back to Ryan"}," I just figured you needed a place where you can concentrate and not be bothered by bothering people."]}
 {"who":"ryan","say":"Mmm-hmm."}
@@ -305,7 +305,7 @@
 {"scene":46}
 {"who":"michael","say":[{"act":"zipping through the hall while texting"}]}
 {"scene":47}
-{"who":"michael","mode":"talking-head","say":"Yes it is a thrill to be honored by one's company. To have the people that you work for stop for a minute and say, 'Wow. Great job.' That is what it is all about. Not the perks. Perks? The perks. I could take or leave the perks. Limos are for people who make the company money not lose millions and have no plan. So we're leaving early. After all, we are the only ones with anything to celebrate."}
+{"who":"michael","mode":"talking-head","say":"Yes it is a thrill to be honored by one's company. To have the people that you work for stop for a minute and say, 'Wow. Great job.' That is what it is all about.\n\nNot the perks. Perks? The perks. I could take or leave the perks. Limos are for people who make the company money not lose millions and have no plan.\n\nSo we're leaving early. After all, we are the only ones with anything to celebrate."}
 {"scene":48}
 {"who":"okeefe","say":"He can take the bus. He's had his limo ride."}
 {"scene":49}

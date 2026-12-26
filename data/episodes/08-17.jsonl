@@ -10,7 +10,7 @@
 {"scene":2}
 {"who":"erin","mode":"talking-head","say":"Hey, my name's Tabitha. I'm camped out in front of the Sabre store so I can be first in line for the new Pyramid. Psst. It's me Erin. Dwight had me pretend to be a hipster to create hype, and it's working. There's already people camped out behind me."}
 {"scene":3}
-{"who":"nellie","say":["Test launch day, people. Now, I would like to fill you in on a little secret about me to inspire you today. Now, I know you probably all think I'm this patrician goddess. But here's the truth. I was born in the little working class town of Basildon, and until the age of 32, ",{"act":"cockney accent"}," I talked like this, which was bloody horrendous, innit? I came from dirt, no lower than ... what's lower than dirt?"]}
+{"who":"nellie","say":["Test launch day, people. Now, I would like to fill you in on a little secret about me to inspire you today. Now, I know you probably all think I'm this patrician goddess.\n\nBut here's the truth. I was born in the little working class town of Basildon, and until the age of 32, ",{"act":"cockney accent"}," I talked like this, which was bloody horrendous, innit? I came from dirt, no lower than ... what's lower than dirt?"]}
 {"who":"dwight","say":"Loam, magma, mantle, outer core, inner core."}
 {"who":"nellie","say":"Yeah, thank you. Loam. Bloody loam, I came from. I hit rock bottom when I auditioned for the Spice Girls. I didn't even get a callback."}
 {"who":"jim","say":"Which Spice Girl?"}
@@ -19,7 +19,7 @@
 {"who":"nellie","say":"Now, think about my journey here today, and let it inspire your journey."}
 {"who":"dwight","say":"Okay. Nellie, thank you. Thank you so much."}
 {"who":"todd-packer","say":"Yep"}
-{"who":"dwight","say":"Today is press day and press is gonna make or break this store. And for a tech company, press can only mean one thing - bloggers. Dossier on bloggers. Bloggers are gross. Bloggers are obese. Bloggers have halitosis. You're gonna love 'em. Ryan is going to be the main event today. He is the pitchman who is going to give the feisty yet profound speech worthy of a world's fair. Ryan, you ready to do this?"}
+{"who":"dwight","say":"Today is press day and press is gonna make or break this store. And for a tech company, press can only mean one thing - bloggers.\n\nDossier on bloggers. Bloggers are gross. Bloggers are obese. Bloggers have halitosis. You're gonna love 'em.\n\nRyan is going to be the main event today. He is the pitchman who is going to give the feisty yet profound speech worthy of a world's fair. Ryan, you ready to do this?"}
 {"who":"ryan","say":["When people see this presentation, they're gonna ",{"act":"bleep"}," in their pants."]}
 {"who":"dwight","say":"Okay."}
 {"who":"jim","say":"Come on, man."}
@@ -242,11 +242,11 @@
 {"who":"dwight","say":"You are wearing eyeliner, Jim."}
 {"scene":26}
 {"act":"Coldplay's Clocks"}
-{"who":"jim","say":["Time. Space. Gender. ",{"act":"Dwight mouthing words"}," There are no rules anymore. All boundaries are breaking down in the wake of the infinite future. The only thing that -- the only thing that remain -- the only thing that remains are the things that have stood the test of time -- love, values, and of course, the pyramids -- the strongest shape ever constructed, a shape that fits all other shapes inside of it. ",{"act":"softly"}," No, that's --"]}
+{"who":"jim","say":["Time. Space. Gender. ",{"act":"Dwight mouthing words"}," There are no rules anymore. All boundaries are breaking down in the wake of the infinite future.\n\nThe only thing that -- the only thing that remain -- the only thing that remains are the things that have stood the test of time -- love, values, and of course, the pyramids -- the strongest shape ever constructed, a shape that fits all other shapes inside of it. ",{"act":"softly"}," No, that's --"]}
 {"who":"dwight","say":"It's true."}
 {"who":"jim","say":["This... is the future, because... This is the past. I've been through a lot of issues in my life. I've seen drug addiction -- unemployment. I've been in a relationship that tore my heart apart, without ever being able to accept that love drove the pain. ",{"act":"scattered applause"}]}
 {"who":"dwight","say":"Yep."}
-{"who":"jim","say":"When I was ten years old, my parents took me to Disney world. I cried the whole time. I was not able to comprehend the beauty that was before me. I just wanted... to go home. This is what the Pyramid will do for you. It is the bridge to the world. It has a usb port. Wireless... will be available in 2013. You can play Anything from Chuck to Cars 2. With the Pyramid, you have the connection to everything -- in time... and space."}
+{"who":"jim","say":"When I was ten years old, my parents took me to Disney world. I cried the whole time. I was not able to comprehend the beauty that was before me. I just wanted... to go home.\n\nThis is what the Pyramid will do for you. It is the bridge to the world. It has a usb port. Wireless... will be available in 2013. You can play Anything from Chuck to Cars 2. With the Pyramid, you have the connection to everything -- in time... and space."}
 {"who":"crowd","say":"ahhhhhh"}
 {"who":"dwight","say":"Psst."}
 {"who":"jim","say":"Oh."}
