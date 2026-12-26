@@ -3,7 +3,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadOffice } from '../index';
-import { isSceneHeader, parseJsonlLine, type JsonlRecord } from '../schema';
+import { isSceneHeader, parseJsonlLine } from '../schema';
+import type { JsonlRecord } from '../schema';
 
 const repoRoot = fileURLToPath(new URL('../../../../', import.meta.url));
 const dataDir = join(repoRoot, 'data');

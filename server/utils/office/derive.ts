@@ -13,13 +13,13 @@ import type {
   Scene,
   SeasonEpisode,
 } from '../../../app/types';
-import {
-  isSceneHeader,
-  type CharacterProfileRecord,
-  type CharactersFile,
-  type JsonlRecord,
-  type LineRecord,
-  type SayRecord,
+import { isSceneHeader } from './schema';
+import type {
+  CharacterProfileRecord,
+  CharactersFile,
+  JsonlRecord,
+  LineRecord,
+  SayRecord,
 } from './schema';
 import type { RawEpisode, RawOffice } from './load';
 

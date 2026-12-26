@@ -1,15 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parse as parseToml } from 'smol-toml';
-import {
-  charactersFileSchema,
-  episodesFileSchema,
-  parseJsonlLine,
-  type CharactersFile,
-  type EpisodeMetaRecord,
-  type EpisodesFile,
-  type JsonlRecord,
-} from './schema';
+import { charactersFileSchema, episodesFileSchema, parseJsonlLine } from './schema';
+import type { CharactersFile, EpisodeMetaRecord, EpisodesFile, JsonlRecord } from './schema';
 
 /** One episode's metadata plus its jsonl records, in document order. */
 export interface RawEpisode {

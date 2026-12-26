@@ -1,4 +1,5 @@
-import { defaultDataDir, loadOfficeData, type RawEpisode } from './load';
+import { defaultDataDir, loadOfficeData } from './load';
+import type { RawEpisode } from './load';
 import {
   countCharacterLines,
   createCharacterView,
@@ -9,9 +10,8 @@ import {
   toListEntry,
   toListItem,
   toSeasonEpisode,
-  type CharacterView,
-  type EpisodeView,
 } from './derive';
+import type { CharacterView, EpisodeView } from './derive';
 // Relative import: office/*.ts sits three levels under repo root, and this
 // module is consumed under jiti before the @/ alias resolves.
 import type {
