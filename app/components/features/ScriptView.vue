@@ -168,18 +168,6 @@ async function onCopy(event: MouseEvent) {
       >
         <span v-if="item.quiet" class="sr-only">Scene {{ item.number }}</span>
         <template v-else>
-          <span v-if="item.number !== null" class="sc-slug-rail">
-            <a
-              :href="`#${item.id}`"
-              :data-quote="item.id"
-              :aria-label="`Copy link to scene ${item.number}`"
-              :title="`Scene ${item.number}`"
-              class="sc-slug-number"
-            >
-              <span v-if="copiedId === item.id" class="sc-copied">Copied</span>
-              <template v-else>{{ item.number }}</template>
-            </a>
-          </span>
           <span v-if="item.label || item.loc" class="sc-slug-label">
             <a
               v-if="item.number === null"
@@ -194,6 +182,16 @@ async function onCopy(event: MouseEvent) {
             </span>
           </span>
           <span class="sc-slug-rule" />
+          <a
+            v-if="item.number !== null"
+            :href="`#${item.id}`"
+            :data-quote="item.id"
+            :aria-label="`Copy link to scene ${item.number}`"
+            class="sc-slug-link"
+          >
+            <span v-if="copiedId === item.id" class="sc-copied">Copied</span>
+            <template v-else>Scene {{ item.number }}</template>
+          </a>
         </template>
       </div>
 
@@ -291,7 +289,8 @@ async function onCopy(event: MouseEvent) {
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  margin: 2rem 0 0.5rem;
+  min-height: 1.5rem;
+  margin: 1.25rem 0 -0.25rem;
   padding-left: calc(var(--sc-speaker-w) + 1.9rem);
   position: relative;
   scroll-margin-top: calc(var(--header-h) + 1rem);
@@ -300,25 +299,27 @@ async function onCopy(event: MouseEvent) {
   margin-top: 0.4rem;
 }
 .sc-slug.quiet {
-  height: 0;
+  min-height: 0;
   margin: 1.75rem 0 0;
 }
 .sc-slug.quiet:first-child {
   margin-top: 0;
 }
-/* Keeps the script's own font, since the column width is in its `ch`. */
-.sc-slug-rail {
+/* Covers the end of the rule, and only while the divider is pointed at or focused. */
+.sc-slug-link {
   position: absolute;
-  left: 0;
-  width: calc(var(--sc-speaker-w) + 0.5rem);
-  display: flex;
-  justify-content: flex-end;
-}
-.sc-slug-number {
+  right: 0;
+  padding: 0 0.5rem 0 0.75rem;
+  background: var(--sc-page);
   font-family: var(--sc-label);
-  font-size: 0.78rem;
-  font-variant-numeric: tabular-nums;
-  color: var(--sc-faint);
+  font-size: 0.8rem;
+  color: var(--sc-muted);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.sc-slug:hover .sc-slug-link,
+.sc-slug-link:focus-visible {
+  opacity: 1;
 }
 .sc-slug a {
   text-decoration: none;
@@ -477,10 +478,6 @@ a.sc-name:hover {
   }
   .sc-slug {
     padding-left: 0.5rem;
-  }
-  .sc-slug-rail {
-    position: static;
-    width: auto;
   }
   .sc-bar {
     left: -0.5rem;
