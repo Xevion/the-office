@@ -36,32 +36,30 @@ const segments = computed<TextSegment[]>(() => {
 <template>
   <NuxtLink
     :to="result.href"
-    class="border-rule bg-surface hover:border-link block rounded-lg border p-4 transition-colors hover:shadow-sm"
+    class="border-rule bg-surface hover:border-link block rounded-lg border p-4 transition-colors"
   >
-    <p v-if="result.before.length > 0" class="space-y-0.5">
-      <span
-        v-for="(line, index) in result.before"
-        :key="index"
-        class="text-ink-faint block text-sm"
-      >
-        {{ line.speaker }}: {{ line.text }}
-      </span>
-    </p>
-    <p class="text-ink" :class="{ 'mt-1': result.before.length > 0 }">
-      <span class="text-ink font-medium">{{ result.speaker }}: </span>
-      <template v-for="(segment, index) in segments" :key="index">
-        <mark v-if="segment.matched" class="bg-mark rounded-sm px-0.5 text-inherit">{{
-          segment.text
-        }}</mark>
-        <template v-else>{{ segment.text }}</template>
+    <div class="font-read grid gap-x-5 gap-y-1 sm:grid-cols-[8.5rem_1fr]">
+      <template v-for="(line, index) in result.before" :key="`b-${index}`">
+        <span class="text-ink-faint font-sans text-sm sm:text-right">{{ line.speaker }}</span>
+        <span class="text-ink-faint text-sm">{{ line.text }}</span>
       </template>
-    </p>
-    <p v-if="result.after.length > 0" class="mt-1 space-y-0.5">
-      <span v-for="(line, index) in result.after" :key="index" class="text-ink-faint block text-sm">
-        {{ line.speaker }}: {{ line.text }}
+
+      <span class="text-ink font-sans font-semibold sm:text-right">{{ result.speaker }}</span>
+      <span class="text-ink">
+        <template v-for="(segment, index) in segments" :key="index">
+          <mark v-if="segment.matched" class="bg-mark rounded-sm px-0.5 text-inherit">{{
+            segment.text
+          }}</mark>
+          <template v-else>{{ segment.text }}</template>
+        </template>
       </span>
-    </p>
-    <div class="text-ink-faint mt-2 flex items-center justify-between gap-3 text-xs">
+
+      <template v-for="(line, index) in result.after" :key="`a-${index}`">
+        <span class="text-ink-faint font-sans text-sm sm:text-right">{{ line.speaker }}</span>
+        <span class="text-ink-faint text-sm">{{ line.text }}</span>
+      </template>
+    </div>
+    <div class="text-ink-faint mt-3 flex items-center justify-between gap-3 text-sm">
       <span class="min-w-0 truncate">
         S{{ result.seasonNumber }}E{{ result.episodeNumber }} {{ result.episodeTitle }}
       </span>

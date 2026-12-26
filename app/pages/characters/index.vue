@@ -27,7 +27,7 @@ useSeoMeta({
   <div>
     <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: 'Characters' }]" />
     <div class="mx-auto max-w-6xl px-4 py-6">
-      <h1 class="font-display text-ink text-3xl">Characters</h1>
+      <h1 class="page-title">Characters</h1>
       <input
         v-model="query"
         type="text"

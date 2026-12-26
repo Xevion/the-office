@@ -33,17 +33,17 @@ useSeoMeta({
   <div>
     <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: `Season ${seasonNumber}` }]" />
     <div class="mx-auto max-w-4xl px-4 py-6">
-      <h1 class="font-display text-ink text-3xl">Season {{ seasonNumber }}</h1>
-      <p class="text-ink-muted mt-1 text-sm">
+      <p class="eyebrow">
         {{ season.episodeCount }} {{ season.episodeCount === 1 ? 'episode' : 'episodes' }}
       </p>
+      <h1 class="page-title mt-1">Season {{ seasonNumber }}</h1>
 
-      <div class="mt-6 flex flex-col gap-4">
+      <div class="divide-rule border-rule mt-6 flex flex-col divide-y border-y">
         <NuxtLink
           v-for="episode in season.episodes"
           :key="episode.slug"
           :to="`/episode/${episode.slug}`"
-          class="border-rule bg-surface flex gap-4 overflow-hidden rounded-lg border p-3 transition-shadow hover:shadow-md sm:p-4"
+          class="group hover:bg-hover flex gap-4 px-2 py-4 transition-colors sm:gap-6"
         >
           <div class="bg-sunken aspect-video w-28 shrink-0 overflow-hidden rounded-md sm:w-48">
             <img
@@ -54,11 +54,13 @@ useSeoMeta({
             />
           </div>
           <div class="flex min-w-0 flex-col gap-1">
-            <span class="text-ink-faint text-xs font-medium tabular-nums">
+            <span class="text-ink-faint text-sm tabular-nums">
               Episode {{ episode.episodeNumber }}
             </span>
-            <span class="font-display text-ink text-lg">{{ episode.title }}</span>
-            <p class="text-ink-muted line-clamp-2 text-sm sm:line-clamp-3">
+            <span class="font-display text-ink group-hover:text-link text-xl">{{
+              episode.title
+            }}</span>
+            <p class="prose-read line-clamp-2 sm:line-clamp-3">
               {{ episode.description }}
             </p>
           </div>

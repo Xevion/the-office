@@ -51,13 +51,13 @@ useSeoMeta({
           />
         </div>
         <div class="flex flex-col gap-2">
-          <h1 class="font-display text-ink text-3xl">{{ character.name }}</h1>
-          <p v-if="character.actor" class="text-ink-muted">{{ character.actor }}</p>
-          <p v-if="character.summary" class="text-ink">{{ character.summary }}</p>
-          <p class="text-ink-faint text-sm tabular-nums">
+          <p class="eyebrow">
             {{ formatCount(character.appearances) }}
-            {{ character.appearances === 1 ? 'line' : 'lines' }} total
+            {{ character.appearances === 1 ? 'line' : 'lines' }}
           </p>
+          <h1 class="page-title">{{ character.name }}</h1>
+          <p v-if="character.actor" class="text-ink-muted">Played by {{ character.actor }}</p>
+          <p v-if="character.summary" class="prose-read">{{ character.summary }}</p>
         </div>
       </div>
 

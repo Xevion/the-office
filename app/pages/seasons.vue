@@ -20,7 +20,7 @@ useSeoMeta({
   <div>
     <Breadcrumb :items="[{ text: 'Home', to: '/' }, { text: 'Seasons' }]" />
     <div class="mx-auto max-w-6xl px-4 py-6">
-      <h1 class="font-display text-ink text-3xl">Seasons</h1>
+      <h1 class="page-title">Seasons</h1>
 
       <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <NuxtLink

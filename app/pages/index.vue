@@ -1,8 +1,20 @@
 <script setup lang="ts">
+import { computed } from 'vue';
 import { formatCount } from '@/lib/utils';
 import type { SiteStats } from '@/types';
 
 const { data: stats } = await useFetch<SiteStats>('/api/stats', { key: 'stats' });
+
+const totals = computed(() => {
+  if (!stats.value) return [];
+  const { seasons, episodes, quotes, characters } = stats.value;
+  return [
+    { name: 'Seasons', count: seasons },
+    { name: 'Episodes', count: episodes },
+    { name: 'Quotes', count: quotes },
+    { name: 'Characters', count: characters },
+  ];
+});
 
 const sections = [
   {
@@ -26,31 +38,22 @@ const sections = [
 <template>
   <div class="mx-auto max-w-5xl px-4 py-6">
     <section class="mb-10">
-      <h1 class="font-display text-ink text-3xl sm:text-4xl">The Office Quotes</h1>
-      <p class="text-ink-muted mt-4 max-w-2xl">
+      <h1 class="page-title">The Office Quotes</h1>
+      <p class="prose-read mt-4 max-w-2xl">
         A searchable archive of dialogue from every episode of The Office (US). Browse by season or
         episode, look up a character's appearances, or use the search bar to find a quote.
       </p>
     </section>
 
-    <section v-if="stats" class="mb-10 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
-      <div class="border-rule bg-surface rounded-lg border p-4 text-center">
-        <div class="text-link text-2xl font-semibold">{{ stats.seasons }}</div>
-        <div class="text-ink-muted text-sm">Seasons</div>
+    <dl
+      v-if="stats"
+      class="border-rule mb-10 grid grid-cols-2 gap-y-6 border-y py-6 sm:grid-cols-4"
+    >
+      <div v-for="total in totals" :key="total.name" class="flex flex-col-reverse">
+        <dt class="text-ink-muted text-sm">{{ total.name }}</dt>
+        <dd class="font-display text-ink text-3xl">{{ formatCount(total.count) }}</dd>
       </div>
-      <div class="border-rule bg-surface rounded-lg border p-4 text-center">
-        <div class="text-link text-2xl font-semibold">{{ stats.episodes }}</div>
-        <div class="text-ink-muted text-sm">Episodes</div>
-      </div>
-      <div class="border-rule bg-surface rounded-lg border p-4 text-center">
-        <div class="text-link text-2xl font-semibold">{{ formatCount(stats.quotes) }}</div>
-        <div class="text-ink-muted text-sm">Quotes</div>
-      </div>
-      <div class="border-rule bg-surface rounded-lg border p-4 text-center">
-        <div class="text-link text-2xl font-semibold">{{ stats.characters }}</div>
-        <div class="text-ink-muted text-sm">Characters</div>
-      </div>
-    </section>
+    </dl>
 
     <section class="grid gap-4 sm:grid-cols-3">
       <NuxtLink

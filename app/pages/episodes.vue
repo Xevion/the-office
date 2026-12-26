@@ -12,7 +12,7 @@ const breadcrumbs = [{ text: 'Home', to: '/' }, { text: 'Episodes' }];
   <div>
     <Breadcrumb :items="breadcrumbs" />
     <div class="mx-auto max-w-4xl px-4 py-6">
-      <h1 class="font-display text-ink text-3xl">Episodes</h1>
+      <h1 class="page-title">Episodes</h1>
 
       <section v-for="season in seasons" :key="season.seasonNumber" class="mt-8">
         <h2 class="font-display text-ink mb-3 text-xl">
