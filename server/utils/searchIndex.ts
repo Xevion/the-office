@@ -17,7 +17,7 @@ import { defaultDataDir } from './office/load';
 
 /** Underscore-prefixed so it cannot collide with the /search page route during prerender. */
 export const SEARCH_DIR = '_search';
-export const SEARCH_FORMAT = 7;
+export const SEARCH_FORMAT = 8;
 
 const TERM_SHARDS = 64;
 const DOC_BLOCK = 128;

@@ -148,6 +148,16 @@ describe('accessor tolerance and referential integrity', () => {
 describe('legacy-DTO adapter', () => {
   const office = loadOffice(dataDir);
 
+  it('keeps the display label of a line with a single speaker', () => {
+    const labels = office
+      .episode('02-02')!
+      .scenes()
+      .flatMap((scene) => scene.quotes)
+      .filter((quote) => quote.isAnnotated && 'kevin' in quote.characters)
+      .map((quote) => quote.speaker);
+    expect(labels).toContain("{kevin}'s Computer");
+  });
+
   it('flattens a bracketed line back to its original dialogue text', () => {
     const scenes = office.episode('01-01')!.scenes();
     const quote = scenes[0]!.quotes[5]!;

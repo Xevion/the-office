@@ -69,7 +69,7 @@ function rosterName(characters: CharactersFile, slug: string): string {
 
 function lineToQuote(characters: CharactersFile, line: LineRecord): Quote {
   const text = flattenSay(line.say);
-  if (typeof line.who === 'string') {
+  if (typeof line.who === 'string' && line.as === undefined) {
     return {
       isAnnotated: false,
       speaker: rosterName(characters, line.who),
@@ -77,11 +77,12 @@ function lineToQuote(characters: CharactersFile, line: LineRecord): Quote {
       character: line.who,
     };
   }
+  const slugs = whoSlugs(line);
   return {
     isAnnotated: true,
-    speaker: line.as ?? line.who.map((slug) => rosterName(characters, slug)).join(' and '),
+    speaker: line.as ?? slugs.map((slug) => rosterName(characters, slug)).join(' and '),
     text,
-    characters: Object.fromEntries(line.who.map((slug) => [slug, rosterName(characters, slug)])),
+    characters: Object.fromEntries(slugs.map((slug) => [slug, rosterName(characters, slug)])),
   };
 }
 
