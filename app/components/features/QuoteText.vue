@@ -1,16 +1,17 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { buildSnippet } from '@/lib/snippet';
+import type { QueryWord } from '@/lib/searchMatch';
 
 const props = withDefaults(
   defineProps<{
     text: string;
-    /** Encoded search terms to highlight. */
-    terms?: string[];
+    /** Searched words to highlight. */
+    words?: QueryWord[];
     /** Cuts longer text down to an excerpt around the first match. */
     maxChars?: number;
   }>(),
-  { terms: () => [], maxChars: Infinity },
+  { words: () => [], maxChars: Infinity },
 );
 
 interface Piece {
@@ -20,7 +21,7 @@ interface Piece {
   act: boolean;
 }
 
-const snippet = computed(() => buildSnippet(props.text, props.terms, props.maxChars));
+const snippet = computed(() => buildSnippet(props.text, props.words, props.maxChars));
 
 const pieces = computed<Piece[]>(() => {
   let act = false;

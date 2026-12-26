@@ -1,4 +1,6 @@
 import { encodeSearchTerms } from '@/composables/useQuoteSearch';
+import { plainWord, WORD_BOUNDARY } from '@/lib/searchMatch';
+import type { QueryWord } from '@/lib/searchMatch';
 
 export interface SnippetSegment {
   text: string;
@@ -11,26 +13,73 @@ export interface Snippet {
   trailingEllipsis: boolean;
 }
 
-const WORD_BOUNDARY = /([^\p{L}\p{N}']+)/u;
-const IS_WORD = /[\p{L}\p{N}']/u;
+const IS_WORD = /[\p{L}\p{N}]/u;
+
+/** Merges neighbors of a kind, so a phrase is highlighted in one piece. */
+function joinSegments(segments: SnippetSegment[]): SnippetSegment[] {
+  const joined: SnippetSegment[] = [];
+  for (const { text, matched } of segments) {
+    const last = joined.at(-1);
+    if (last?.matched === matched) last.text += text;
+    else joined.push({ text, matched });
+  }
+  return joined;
+}
+
+/** Marks every run of parts that spells out the whole query, spaces included. */
+function findPhrase(plain: string[], words: QueryWord[]): boolean[] | null {
+  const matched = plain.map(() => false);
+  // Words and the gaps between them alternate, so the next word is always two parts on.
+  const span = (words.length - 1) * 2;
+  plain.forEach((_, start) => {
+    const spelled = words.every(({ word }, i) => {
+      const part = plain[start + i * 2];
+      return word !== '' && (i < words.length - 1 ? part === word : part?.startsWith(word));
+    });
+    if (spelled) matched.fill(true, start, start + span + 1);
+  });
+  return matched.includes(true) ? matched : null;
+}
+
+/** Marks each query word as written, or by sound where the text never spells it that way. */
+function findMatches(parts: string[], words: QueryWord[]): boolean[] {
+  const plain = parts.map((part) => (IS_WORD.test(part) ? plainWord(part) : ''));
+  const phrase = words.length > 1 ? findPhrase(plain, words) : null;
+  if (phrase) return phrase;
+  const matched = parts.map(() => false);
+  for (const { word, terms } of words) {
+    const spelled = plain.map((part) => word !== '' && part.startsWith(word));
+    // A lone letter is what is left of `'s`, and would match half the text.
+    const sounds = terms.filter((term) => term.length > 1 || terms.length === 1);
+    const found = spelled.includes(true)
+      ? spelled
+      : plain.map(
+          (part, i) =>
+            part !== '' &&
+            encodeSearchTerms(parts[i]!).some((token) =>
+              sounds.some((term) => token.startsWith(term)),
+            ),
+        );
+    found.forEach((hit, i) => {
+      if (hit) matched[i] = true;
+    });
+  }
+  return matched;
+}
 
 /**
  * Builds a highlighted excerpt centred on the first matching word. When the text
  * is longer than `maxChars`, it windows around the match instead of clipping the
  * start, so the useful part stays visible; ellipsis flags mark where it was cut.
  */
-export function buildSnippet(text: string, terms: string[], maxChars = 100): Snippet {
+export function buildSnippet(text: string, words: QueryWord[], maxChars = 100): Snippet {
   const parts = text.split(WORD_BOUNDARY).filter((part) => part.length > 0);
-  // The index matches a term against the start of each word, never the other way around.
-  const matches = (token: string) => terms.some((term) => token.startsWith(term));
-  const isMatch = (part: string) => IS_WORD.test(part) && encodeSearchTerms(part).some(matches);
-
-  const matched = terms.length > 0 ? parts.map(isMatch) : parts.map(() => false);
+  const matched = findMatches(parts, words);
   const firstMatch = matched.indexOf(true);
 
   if (text.length <= maxChars || firstMatch === -1) {
     return {
-      segments: parts.map((text, i) => ({ text, matched: matched[i]! })),
+      segments: joinSegments(parts.map((text, i) => ({ text, matched: matched[i]! }))),
       leadingEllipsis: false,
       trailingEllipsis: false,
     };
@@ -57,7 +106,7 @@ export function buildSnippet(text: string, terms: string[], maxChars = 100): Sni
   }
 
   return {
-    segments,
+    segments: joinSegments(segments),
     leadingEllipsis: windowStart > 0,
     trailingEllipsis: windowEnd < text.length,
   };

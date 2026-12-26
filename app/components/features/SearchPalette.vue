@@ -267,7 +267,7 @@ defineExpose({ open });
             <template v-else>
               <QuoteText
                 :text="option.quote.text"
-                :terms="response?.terms"
+                :words="response?.words"
                 :max-chars="130"
                 class="said"
               />

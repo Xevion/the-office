@@ -2,31 +2,41 @@ import { computed, readonly, ref } from 'vue';
 import type { Encoder, Index } from 'flexsearch';
 import { countBySeason, decodeIds, filterBySeason } from '@/lib/searchFilters';
 import type { EpisodeRange } from '@/lib/searchFilters';
+import {
+  plainWord,
+  plainWords,
+  rankByCloseness,
+  toPassages,
+  WORD_BOUNDARY,
+} from '@/lib/searchMatch';
+import type { QueryWord } from '@/lib/searchMatch';
 import { formatCount } from '@/lib/utils';
 
-export interface ContextLine {
+export interface QuoteLine {
+  id: number;
   speaker: string;
   /** The speaker's hand-picked hue, when they have one. */
   color?: string;
   text: string;
+  href: string;
 }
 
-export interface QuoteSearchResult {
+export interface QuoteSearchResult extends QuoteLine {
+  episodeTitle: string;
+  seasonNumber: number;
+  episodeNumber: number;
+}
+
+/** Nearby matches from one scene, with the lines around them. */
+export interface Passage {
   id: number;
   episodeSlug: string;
   episodeTitle: string;
   seasonNumber: number;
   episodeNumber: number;
-  sceneIndex: number;
-  quoteIndex: number;
-  speaker: string;
-  color?: string;
-  text: string;
-  href: string;
   /** Rough minutes into the episode, estimated from the line's position and dialogue density. */
   minutesIn: number;
-  before: ContextLine[];
-  after: ContextLine[];
+  lines: (QuoteLine & { hit: boolean })[];
 }
 
 /** A character or episode matched by name, shown above quote results. */
@@ -39,6 +49,8 @@ export interface EntityResult {
 
 export interface QuoteSearchResponse {
   results: QuoteSearchResult[];
+  /** The same quotes as `results`, gathered into the conversations they come from. */
+  passages: Passage[];
   /** Matches after every filter, of which `results` is the first page. */
   total: number;
   /** Matches per season, ignoring the season filter itself. */
@@ -47,8 +59,8 @@ export interface QuoteSearchResponse {
   speakerCounts: Record<string, number>;
   characters: EntityResult[];
   episodes: EntityResult[];
-  /** Encoded query terms, the only form that can be compared against encoded quote tokens. */
-  terms: string[];
+  /** The words that were searched for, for highlighting. */
+  words: QueryWord[];
   /** True when a newer query started before this one resolved; the caller must discard it. */
   stale: boolean;
 }
@@ -101,6 +113,10 @@ const MAX_LIMIT = 1000;
 /** Cap on loose matches, where any one word of the query is enough. */
 const SUGGEST_LIMIT = 100;
 const CONTEXT_LINES = 1;
+/** How many of the first matches are read and reordered by how closely they match as written. */
+const RANK_POOL = 120;
+/** Parts at least this big are known by first name alone. */
+const FIRST_NAME_LINES = 400;
 /** The biggest parts, offered as one-tap filters. */
 const CAST_SIZE = 12;
 /** Rough series-wide dialogue pace, used to turn a line's index into an estimated timestamp. */
@@ -123,13 +139,8 @@ const speakerOptions = computed<SpeakerOption[]>(() =>
 const cast = computed(() =>
   [...speakerOptions.value].sort((a, b) => b.lines - a.lines).slice(0, CAST_SIZE),
 );
-const colorByName = computed(
-  () =>
-    new Map(
-      (manifest.value?.characters ?? []).flatMap(([, name, , color]) =>
-        color ? [[name, color] as const] : [],
-      ),
-    ),
+const optionByName = computed(
+  () => new Map(speakerOptions.value.map((option) => [option.name, option])),
 );
 
 let base = '/';
@@ -445,14 +456,18 @@ function matchEntities(
   return { characters, episodes };
 }
 
-/** Every quote id matching the text, best first, with the terms that produced the match. */
+/** Every quote id matching the text, best first, with the words that produced the match. */
 async function matchText(
   loaded: Manifest,
   query: string,
-): Promise<{ ids: number[]; terms: string[] }> {
-  if (!encoder || !index) return { ids: [], terms: [] };
+): Promise<{ ids: number[]; words: QueryWord[] }> {
+  if (!encoder || !index) return { ids: [], words: [] };
   const terms = [...new Set(encoder.encode(query))].filter(Boolean);
-  if (terms.length === 0) return { ids: [], terms };
+  const words = query
+    .split(WORD_BOUNDARY)
+    .map((word) => ({ word: plainWord(word), terms: encodeSearchTerms(word) }))
+    .filter(({ terms }) => terms.length > 0);
+  if (terms.length === 0) return { ids: [], words };
 
   const attempt = (text: string, words: number): number[] => {
     const exact = index!.search(text, { limit: loaded.quotes }) as number[];
@@ -462,13 +477,15 @@ async function matchText(
 
   await ensureShards(loaded, terms);
   const ids = attempt(query, terms.length);
-  if (ids.length > 0) return { ids, terms };
+  if (ids.length > 0) return { ids, words };
 
   const corrected = await correctTerms(loaded, terms);
-  if (!corrected) return { ids, terms };
+  if (!corrected) return { ids, words };
   await ensureShards(loaded, corrected);
   const retried = attempt(corrected.join(' '), corrected.length);
-  return retried.length > 0 ? { ids: retried, terms: corrected } : { ids, terms };
+  return retried.length > 0
+    ? { ids: retried, words: corrected.map((term) => ({ word: '', terms: [term] })) }
+    : { ids, words };
 }
 
 /** Lines each of the cast speaks, among `allowed` or, when null, all of them. */
@@ -497,7 +514,7 @@ async function runSearch(
   const ranges = rangesOf(loaded);
 
   const hasText = query.trim().length > 0;
-  const text = hasText ? await matchText(loaded, query) : { ids: [], terms: [] };
+  const text = hasText ? await matchText(loaded, query) : { ids: [], words: [] };
   const speakerCounts = countSpeakers
     ? await countByCast(loaded, hasText ? new Set(text.ids) : null, season)
     : {};
@@ -514,78 +531,76 @@ async function runSearch(
   const seasonCounts = countBySeason(matches, ranges);
   if (season) matches = filterBySeason(matches, ranges, season);
   const total = matches.length;
-  const ids = matches.slice(0, limit);
-
-  const quotesPerMinute = loaded.quotes / (loaded.episodes.length * AVG_EPISODE_MINUTES);
-
-  const blocks = new Set<number>();
-  for (const id of ids) {
-    for (let n = id - CONTEXT_LINES; n <= id + CONTEXT_LINES; n += 1) {
-      if (n < 0 || n >= loaded.quotes) continue;
-      blocks.add(Math.floor(n / loaded.docBlock));
-    }
-  }
-  await Promise.all([...blocks].map((block) => loadDocBlock(loaded, block)));
 
   const docAt = (docId: number): DocTuple | undefined => {
     if (docId < 0 || docId >= loaded.quotes) return undefined;
     return docBlocks.get(Math.floor(docId / loaded.docBlock))?.[docId % loaded.docBlock];
   };
-
-  /** Walks away from `id` one step at a time, stopping at the first doc outside the same scene. */
-  const collectContext = (
-    id: number,
-    episodeIndex: number,
-    sceneIndex: number,
-    direction: -1 | 1,
-  ): ContextLine[] => {
-    const lines: ContextLine[] = [];
-    for (let step = 1; step <= CONTEXT_LINES; step += 1) {
-      const neighbor = docAt(id + direction * step);
-      if (!neighbor) break;
-      const [nEpisodeIndex, nSceneIndex, , nSpeakerIndex, nText] = neighbor;
-      if (nEpisodeIndex !== episodeIndex || nSceneIndex !== sceneIndex) break;
-      const speaker = loaded.speakers[nSpeakerIndex] ?? '';
-      lines.push({ speaker, color: colorByName.value.get(speaker), text: nText });
-    }
-    return lines;
+  const loadDocs = async (wanted: number[]) => {
+    const blocks = new Set(
+      wanted
+        .filter((id) => id >= 0 && id < loaded.quotes)
+        .map((id) => Math.floor(id / loaded.docBlock)),
+    );
+    await Promise.all([...blocks].map((block) => loadDocBlock(loaded, block)));
   };
 
-  const results = ids.flatMap<QuoteSearchResult>((id) => {
-    const doc = docAt(id);
-    if (!doc) return [];
-    const [episodeIndex, sceneIndex, quoteIndex, speakerIndex, text] = doc;
-    const episode = loaded.episodes[episodeIndex];
-    if (!episode) return [];
-    const minutesIn = Math.round((id - ranges[episodeIndex]!.start) / quotesPerMinute);
-    const speaker = loaded.speakers[speakerIndex] ?? '';
-    return [
-      {
-        id,
-        episodeSlug: episode[0],
-        episodeTitle: episode[1],
-        seasonNumber: episode[2],
-        episodeNumber: episode[3],
-        sceneIndex,
-        quoteIndex,
-        speaker,
-        color: colorByName.value.get(speaker),
-        text,
-        minutesIn,
-        href: `/episode/${episode[0]}#q-${sceneIndex}-${quoteIndex}`,
-        before: collectContext(id, episodeIndex, sceneIndex, -1).reverse(),
-        after: collectContext(id, episodeIndex, sceneIndex, 1),
-      },
-    ];
+  // A corrected query has no spelling of its own to compare with.
+  const spelled = text.words.every(({ word }) => word !== '');
+  if (hasText && spelled) {
+    const pool = matches.slice(0, RANK_POOL);
+    await loadDocs(pool);
+    const ranked = rankByCloseness(pool, (id) => docAt(id)?.[4] ?? '', plainWords(query));
+    matches = [...ranked, ...matches.slice(RANK_POOL)];
+  }
+
+  const ids = matches.slice(0, limit);
+  await loadDocs(ids.flatMap((id) => [id - CONTEXT_LINES, id, id + CONTEXT_LINES]));
+
+  const quotesPerMinute = loaded.quotes / (loaded.episodes.length * AVG_EPISODE_MINUTES);
+  const lineAt = (id: number): QuoteLine => {
+    const [episodeIndex, sceneIndex, quoteIndex, speakerIndex, text] = docAt(id)!;
+    const name = loaded.speakers[speakerIndex] ?? '';
+    const option = optionByName.value.get(name);
+    return {
+      id,
+      speaker: option && option.lines >= FIRST_NAME_LINES ? option.label : name,
+      color: option?.color,
+      text,
+      href: `/episode/${loaded.episodes[episodeIndex]![0]}#q-${sceneIndex}-${quoteIndex}`,
+    };
+  };
+
+  const results = ids.map<QuoteSearchResult>((id) => {
+    const [, episodeTitle, seasonNumber, episodeNumber] = loaded.episodes[docAt(id)![0]]!;
+    return { ...lineAt(id), episodeTitle, seasonNumber, episodeNumber };
+  });
+
+  const matched = new Set(matches);
+  const sceneOf = (id: number) => docAt(id)?.slice(0, 2).join('-');
+  const passages = toPassages(ids, CONTEXT_LINES, sceneOf).map<Passage>((covered) => {
+    const id = covered[0]!;
+    const episodeIndex = docAt(id)![0];
+    const [episodeSlug, episodeTitle, seasonNumber, episodeNumber] = loaded.episodes[episodeIndex]!;
+    return {
+      id,
+      episodeSlug,
+      episodeTitle,
+      seasonNumber,
+      episodeNumber,
+      minutesIn: Math.round((id - ranges[episodeIndex]!.start) / quotesPerMinute),
+      lines: covered.map((line) => ({ ...lineAt(line), hit: matched.has(line) })),
+    };
   });
 
   return {
     results,
+    passages,
     total,
     seasonCounts,
     speakerCounts,
     ...entities,
-    terms: text.terms,
+    words: text.words,
     stale: false,
   };
 }
@@ -605,12 +620,13 @@ async function runSearchAcrossDeploys(
 
 const EMPTY: QuoteSearchResponse = {
   results: [],
+  passages: [],
   total: 0,
   seasonCounts: {},
   speakerCounts: {},
   characters: [],
   episodes: [],
-  terms: [],
+  words: [],
   stale: false,
 };
 

@@ -6,7 +6,8 @@ import Breadcrumb from '@/components/common/Breadcrumb.vue';
 import SearchResult from '@/components/features/SearchResult.vue';
 import SpeakerPicker from '@/components/features/SpeakerPicker.vue';
 import { formatCount } from '@/lib/utils';
-import type { EntityResult, QuoteSearchResult } from '@/composables/useQuoteSearch';
+import type { EntityResult, Passage } from '@/composables/useQuoteSearch';
+import type { QueryWord } from '@/lib/searchMatch';
 
 const PAGE_SIZE = 30;
 const EXAMPLES = [
@@ -32,13 +33,15 @@ const who = ref('');
 const season = ref(0);
 const limit = ref(PAGE_SIZE);
 
-const results = ref<QuoteSearchResult[]>([]);
+const passages = ref<Passage[]>([]);
+/** How many quotes the passages hold so far. */
+const shown = ref(0);
 const total = ref(0);
 const seasonCounts = ref<Record<number, number>>({});
 const speakerCounts = ref<Record<string, number>>({});
 const characters = ref<EntityResult[]>([]);
 const episodes = ref<EntityResult[]>([]);
-const terms = ref<string[]>([]);
+const words = ref<QueryWord[]>([]);
 /** True once results on screen belong to a finished search, so refining never blanks the page. */
 const settled = ref(false);
 
@@ -46,6 +49,17 @@ const active = computed(() => query.value.trim() !== '' || who.value !== '');
 const entities = computed(() =>
   who.value || season.value ? [] : [...characters.value, ...episodes.value],
 );
+
+/** Passages under one heading for as long as the episode stays the same. */
+const groups = computed(() => {
+  const list: Passage[][] = [];
+  for (const passage of passages.value) {
+    const current = list.at(-1);
+    if (current?.[0]?.episodeSlug === passage.episodeSlug) current.push(passage);
+    else list.push([passage]);
+  }
+  return list;
+});
 
 const counted = computed(() => settled.value && active.value);
 const seasons = computed(() => {
@@ -94,13 +108,14 @@ async function runSearch() {
     countSpeakers: true,
   });
   if (response.stale) return;
-  results.value = response.results;
+  passages.value = response.passages;
+  shown.value = response.results.length;
   total.value = response.total;
   seasonCounts.value = response.seasonCounts;
   speakerCounts.value = response.speakerCounts;
   characters.value = response.characters;
   episodes.value = response.episodes;
-  terms.value = response.terms;
+  words.value = response.words;
   settled.value = true;
 }
 
@@ -305,15 +320,15 @@ usePageMeta({
 
         <div class="results">
           <SearchResult
-            v-for="result in results"
-            :key="result.id"
-            :result="result"
-            :terms="terms"
+            v-for="group in groups"
+            :key="group[0]!.id"
+            :passages="group"
+            :words="words"
           />
         </div>
-        <button v-if="results.length < total" type="button" class="more" @click="showMore">
-          Show {{ formatCount(Math.min(PAGE_SIZE, total - results.length)) }} more
-          <span class="count">{{ formatCount(total - results.length) }} left</span>
+        <button v-if="shown < total" type="button" class="more" @click="showMore">
+          Show {{ formatCount(Math.min(PAGE_SIZE, total - shown)) }} more
+          <span class="count">{{ formatCount(total - shown) }} left</span>
         </button>
       </div>
     </div>
@@ -460,12 +475,6 @@ usePageMeta({
   margin-top: 0.25rem;
 }
 .results > * + * {
-  position: relative;
-}
-.results > * + *::before {
-  content: '';
-  position: absolute;
-  inset: 0 0.75rem auto;
   border-top: 1px solid var(--sc-rule);
 }
 .more {

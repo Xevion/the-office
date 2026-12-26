@@ -1,74 +1,105 @@
 <script setup lang="ts">
+import { computed } from 'vue';
 import QuoteText from '@/components/features/QuoteText.vue';
-import type { QuoteSearchResult } from '@/composables/useQuoteSearch';
+import type { Passage } from '@/composables/useQuoteSearch';
+import type { QueryWord } from '@/lib/searchMatch';
 
-defineProps<{ result: QuoteSearchResult; terms: string[] }>();
+/** Passages from one episode, in order. */
+const props = defineProps<{ passages: Passage[]; words: QueryWord[] }>();
+
+const episode = computed(() => props.passages[0]!);
+
+function timeOf({ minutesIn }: Passage): string {
+  return minutesIn < 1 ? 'near the start' : `~${minutesIn} min in`;
+}
+
+const blocks = computed(() =>
+  props.passages.map((passage, index) => {
+    const previous = props.passages[index - 1];
+    return {
+      ...passage,
+      time: previous && timeOf(previous) !== timeOf(passage) ? timeOf(passage) : null,
+      lines: passage.lines.map((line, i) => ({
+        ...line,
+        named: line.speaker !== passage.lines[i - 1]?.speaker,
+      })),
+    };
+  }),
+);
 </script>
 
 <template>
-  <NuxtLink :to="result.href" class="hit-row">
-    <span class="where">
-      <span class="font-display text-ink">{{ result.episodeTitle }}</span>
-      <span>S{{ result.seasonNumber }}E{{ result.episodeNumber }}</span>
-      <span title="Estimated from where this line falls in the episode">
-        {{ result.minutesIn < 1 ? 'near the start' : `~${result.minutesIn} min in` }}
-      </span>
-    </span>
+  <section class="episode">
+    <h2 class="where">
+      <NuxtLink :to="`/episode/${episode.episodeSlug}`" class="title">{{
+        episode.episodeTitle
+      }}</NuxtLink>
+      <span>S{{ episode.seasonNumber }}E{{ episode.episodeNumber }}</span>
+      <span title="Estimated from where this line falls in the episode">{{ timeOf(episode) }}</span>
+    </h2>
 
-    <span v-for="(line, index) in result.before" :key="`b-${index}`" class="line context">
-      <span class="name speaker-ink" :style="{ '--speaker': line.color }">{{ line.speaker }}</span>
-      <QuoteText :text="line.text" class="said" />
-    </span>
-    <span class="line">
-      <span class="name speaker-ink" :style="{ '--speaker': result.color }">{{
-        result.speaker
-      }}</span>
-      <QuoteText :text="result.text" :terms="terms" class="said" />
-    </span>
-    <span v-for="(line, index) in result.after" :key="`a-${index}`" class="line context">
-      <span class="name speaker-ink" :style="{ '--speaker': line.color }">{{ line.speaker }}</span>
-      <QuoteText :text="line.text" class="said" />
-    </span>
-  </NuxtLink>
+    <div v-for="block in blocks" :key="block.id" class="passage">
+      <p v-if="block.time" class="where">{{ block.time }}</p>
+      <NuxtLink
+        v-for="line in block.lines"
+        :key="line.id"
+        :to="line.href"
+        class="line"
+        :class="{ context: !line.hit }"
+        :tabindex="line.hit ? undefined : -1"
+      >
+        <span
+          class="name speaker-ink"
+          :class="{ 'sr-only': !line.named }"
+          :style="{ '--speaker': line.color }"
+          >{{ line.speaker }}</span
+        >
+        <QuoteText :text="line.text" :words="line.hit ? words : undefined" class="said" />
+      </NuxtLink>
+    </div>
+  </section>
 </template>
 
 <style scoped>
-.hit-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0.3rem;
-  margin: 0 -0.75rem;
-  padding: 1.1rem 0.75rem;
-  border-radius: 0.5rem;
-  transition: background-color 0.15s;
-}
-.hit-row:hover {
-  background: var(--sc-surface);
-}
-.hit-row:focus-visible {
-  outline: 2px solid var(--sc-link);
-  outline-offset: -2px;
+.episode {
+  padding: 1.25rem 0;
 }
 .where {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0 0.75rem;
-  margin-bottom: 0.15rem;
+  margin-bottom: 0.25rem;
   font-size: 0.85rem;
   color: var(--sc-faint);
 }
-.where > :first-child {
-  font-size: 1rem;
+.title {
+  font-family: var(--sc-type);
+  font-size: 1.05rem;
+  color: var(--sc-ink);
 }
-.hit-row:hover .where > :first-child {
+.title:hover {
   color: var(--sc-link);
+}
+.passage + .passage {
+  margin-top: 1.25rem;
 }
 .line {
   display: grid;
-  grid-template-columns: 8.5rem minmax(0, 1fr);
+  grid-template-columns: 8rem minmax(0, 1fr);
   align-items: baseline;
   gap: 0 1.25rem;
+  margin: 0 -0.75rem;
+  padding: 0.15rem 0.75rem;
+  border-radius: 0.375rem;
+}
+.line:hover {
+  background: var(--sc-hover);
+}
+.line:focus-visible,
+.title:focus-visible {
+  outline: 2px solid var(--sc-link);
+  outline-offset: -1px;
 }
 .name {
   font-size: 0.92rem;
@@ -77,6 +108,7 @@ defineProps<{ result: QuoteSearchResult; terms: string[] }>();
   text-align: right;
 }
 .said {
+  grid-column: 2;
   font-family: var(--sc-read);
   font-size: 1.05rem;
   line-height: 1.55;
@@ -91,19 +123,19 @@ defineProps<{ result: QuoteSearchResult; terms: string[] }>();
   font-size: 0.95rem;
   white-space: nowrap;
   text-overflow: ellipsis;
-  color: var(--sc-faint);
+  color: var(--sc-muted);
 }
 @media (min-width: 34.01rem) {
   .where {
-    padding-left: 9.75rem;
+    padding-left: 9.25rem;
   }
 }
 @media (max-width: 34rem) {
   .line {
-    grid-template-columns: minmax(0, 1fr);
+    display: block;
   }
-  .name {
-    text-align: left;
+  .line:not(.context) .name {
+    margin-right: 0.5rem;
   }
   .context {
     display: flex;
