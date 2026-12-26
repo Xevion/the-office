@@ -2,6 +2,12 @@
 import Breadcrumb from '@/components/common/Breadcrumb.vue';
 
 const breadcrumbs = [{ text: 'Home', to: '/' }, { text: 'About' }];
+
+usePageMeta({
+  title: 'About',
+  description:
+    'What this archive of The Office quotes is, how it works, and where its data comes from.',
+});
 </script>
 
 <template>

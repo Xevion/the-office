@@ -18,8 +18,8 @@ const characters = computed(() => {
   return list.filter((character) => character.name.toLowerCase().includes(term));
 });
 
-useSeoMeta({
-  title: 'Characters - The Office',
+usePageMeta({
+  title: 'Characters',
   description: 'Browse every character from The Office, sorted by number of lines spoken.',
 });
 </script>

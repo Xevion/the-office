@@ -13,7 +13,8 @@ const { data } = await useFetch<EpisodeDetail>(() => `/api/episodes/${route.para
   key: () => `episode:${route.params.id}`,
 });
 
-if (!data.value) throw createError({ statusCode: 404, statusMessage: 'Episode not found' });
+if (!data.value)
+  throw createError({ statusCode: 404, statusMessage: 'Episode not found', fatal: true });
 
 const episode = computed(() => data.value?.episode ?? null);
 const scriptWrap = ref<HTMLElement | null>(null);
@@ -23,6 +24,7 @@ const breadcrumbs = computed(() => {
   if (!current) return [{ text: 'Home', to: '/' }];
   return [
     { text: 'Home', to: '/' },
+    { text: 'Episodes', to: '/episodes' },
     { text: `Season ${current.seasonNumber}`, to: `/season/${current.seasonNumber}` },
     { text: current.title },
   ];
@@ -49,16 +51,10 @@ const speakerWidth = computed(() => {
   return `${Math.min(Math.max(percentile + 1, 6), 14)}ch`;
 });
 
-// Resolved here because Nuxt Image needs the Nuxt context, which is gone once head tags render.
-const ogImage = episode.value
-  ? useImage()(episode.value.still.src, { width: 1200, format: 'jpeg' })
-  : undefined;
-useSeoMeta({
-  title: () => (episode.value ? `${episode.value.title} | The Office Quotes` : 'The Office Quotes'),
+usePageMeta({
+  title: () => episode.value?.title ?? 'Episode',
   description: () => episode.value?.description ?? '',
-  ogTitle: () => episode.value?.title ?? '',
-  ogDescription: () => episode.value?.description ?? '',
-  ogImage,
+  image: episode.value ? { ref: episode.value.still, shape: 'wide' } : undefined,
 });
 </script>
 
