@@ -16,11 +16,7 @@ const project = [
       <div class="col-span-2 sm:col-span-1">
         <p class="font-display text-ink text-xl">the office</p>
         <p class="mt-2 max-w-xs leading-relaxed">
-          A searchable archive of dialogue from every episode of The Office (US). Quotes from
-          <a href="https://www.officequotes.net/" class="text-link hover:underline"
-            >officequotes.net</a
-          >, descriptions from
-          <a href="https://www.imdb.com/" class="text-link hover:underline">IMDb</a>.
+          A searchable archive of dialogue from every episode of The Office (US).
         </p>
       </div>
       <nav aria-labelledby="footer-browse">

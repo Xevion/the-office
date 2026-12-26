@@ -78,6 +78,4 @@ The search index is built from the same data into `public/_search/` whenever Nux
 
 ## Credit
 
-Credit to [officequotes.net](https://www.officequotes.net/) for providing all quote data.
-
-Credit to [imdb.com](https://www.imdb.com/title/tt0386676/) for episode descriptions.
+The quotes started from transcripts on officequotes.net (now offline) and have been heavily reworked since. Some episode descriptions come from IMDb.

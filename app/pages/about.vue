@@ -37,14 +37,10 @@ usePageMeta({
       </section>
 
       <section class="mt-6">
-        <h2 class="font-display text-ink text-xl">Data and credits</h2>
+        <h2 class="font-display text-ink text-xl">Where the data comes from</h2>
         <p class="prose-read mt-2">
-          Quote data comes from
-          <a href="https://www.officequotes.net/" class="text-link hover:underline"
-            >officequotes.net</a
-          >. Episode descriptions come from
-          <a href="https://www.imdb.com/" class="text-link hover:underline">imdb.com</a>. Neither
-          site is affiliated with this project.
+          The quotes started from transcripts on officequotes.net, which is now offline, and have
+          been heavily reworked since. Some episode descriptions come from IMDb.
         </p>
       </section>
 
