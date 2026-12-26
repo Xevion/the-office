@@ -1,5 +1,12 @@
-export type ImageVariant = 'full' | 'thumbnail';
-export type PortraitVariant = 'face' | 'face_thumb' | 'full' | 'full_thumb';
+/** A source image; size and preview are absent until Nuxt has processed it once. */
+export interface ImageRef {
+  /** Path under `app/assets/images`, for Nuxt Image. */
+  src: string;
+  width?: number;
+  height?: number;
+  /** Tiny inline preview, shown until the image loads. */
+  placeholder?: string;
+}
 
 export interface CharacterAppearance {
   name: string;
@@ -17,12 +24,13 @@ export interface EpisodeListItem {
 
 export interface SeasonEpisode extends EpisodeListItem {
   description: string;
+  still: ImageRef;
 }
 
 export interface SeasonListItem {
   seasonNumber: number;
   episodeCount: number;
-  firstEpisode: EpisodeListItem | null;
+  still: ImageRef;
 }
 
 export interface SeasonDetail {
@@ -86,12 +94,17 @@ export interface EpisodeDetail {
   colors: Record<string, string>;
 }
 
+export interface Portrait extends ImageRef {
+  /** Point to keep in view when cropped, as fractions of width and height. */
+  focus?: { x: number; y: number };
+}
+
 export interface CharacterListEntry {
   slug: string;
   name: string;
   actor: string;
   appearances: number;
-  hasPortrait: boolean;
+  portrait: Portrait | null;
 }
 
 export type CharacterProfile = CharacterListEntry & {

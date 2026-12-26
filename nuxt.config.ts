@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite';
+import { ensureImageMeta } from './server/utils/imageMeta';
 import { ensureQuoteSearchIndex } from './server/utils/searchIndex';
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
@@ -26,7 +27,8 @@ export default defineNuxtConfig({
     },
   },
   hooks: {
-    'build:before': () => {
+    'build:before': async () => {
+      await ensureImageMeta(process.cwd());
       ensureQuoteSearchIndex(process.cwd());
     },
   },
@@ -42,6 +44,10 @@ export default defineNuxtConfig({
     '@nuxtjs/sitemap',
     '@pinia/nuxt',
   ],
+  image: {
+    dir: 'assets/images',
+    quality: 75,
+  },
   shadcn: {
     prefix: '',
     componentDir: './app/components/ui',

@@ -1,6 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parse as parseToml } from 'smol-toml';
+import { readImageMeta } from './images';
+import type { ImageMetaFile } from './images';
 import { charactersFileSchema, episodesFileSchema, parseJsonlLine } from './schema';
 import type { CharactersFile, EpisodeMetaRecord, EpisodesFile, JsonlRecord } from './schema';
 
@@ -13,6 +15,7 @@ export interface RawEpisode {
 
 /** Parsed and schema-validated contents of data/, not yet indexed or derived. */
 export interface RawOffice {
+  images: ImageMetaFile;
   dataDir: string;
   characters: CharactersFile;
   episodes: RawEpisode[];
@@ -77,5 +80,5 @@ export function loadOfficeData(dataDir: string): RawOffice {
     .map(([key, meta]) => ({ key, meta, records: readEpisodeJsonl(dataDir, key) }))
     .sort((a, b) => a.meta.season - b.meta.season || a.meta.number - b.meta.number);
 
-  return { dataDir, characters, episodes };
+  return { dataDir, images: readImageMeta(dirname(dataDir)), characters, episodes };
 }

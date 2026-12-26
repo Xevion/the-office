@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import Breadcrumb from '@/components/common/Breadcrumb.vue';
+import CharacterPortrait from '@/components/features/CharacterPortrait.vue';
 import type { CharacterListEntry } from '@/types';
-import { characterPortrait, formatCount } from '@/lib/utils';
+import { formatCount } from '@/lib/utils';
 
 const { data } = await useFetch<CharacterListEntry[]>('/api/characters', {
   key: 'characters',
@@ -45,15 +46,7 @@ useSeoMeta({
           :to="`/characters/${character.slug}`"
           class="border-rule bg-surface flex flex-col overflow-hidden rounded-lg border transition-shadow hover:shadow-md"
         >
-          <div class="bg-sunken aspect-square w-full">
-            <img
-              v-if="character.hasPortrait"
-              :src="characterPortrait(character.slug)"
-              :alt="character.name"
-              class="h-full w-full object-cover"
-              loading="lazy"
-            />
-          </div>
+          <CharacterPortrait :portrait="character.portrait" :name="character.name" />
           <div class="flex flex-1 flex-col gap-0.5 p-3">
             <span class="text-ink font-semibold">{{ character.name }}</span>
             <span v-if="character.actor" class="text-ink-muted text-sm">{{ character.actor }}</span>

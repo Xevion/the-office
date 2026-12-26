@@ -22,6 +22,8 @@ import type {
   SayRecord,
   SceneHeaderRecord,
 } from './schema';
+import { toImageRef } from './images';
+import type { ImageMetaFile } from './images';
 import type { RawEpisode, RawOffice } from './load';
 
 /** Kept in sync with slugify() in app/lib/utils.ts. */
@@ -222,8 +224,12 @@ export function toListItem(episode: RawEpisode): EpisodeListItem {
   };
 }
 
-export function toSeasonEpisode(episode: RawEpisode): SeasonEpisode {
-  return { ...toListItem(episode), description: episode.meta.description };
+export function toSeasonEpisode(images: ImageMetaFile, episode: RawEpisode): SeasonEpisode {
+  return {
+    ...toListItem(episode),
+    description: episode.meta.description,
+    still: toImageRef(images, `/episodes/${episode.key}.jpg`),
+  };
 }
 
 function toNeighbor(episode: RawEpisode | undefined): EpisodeNeighbor | null {
@@ -238,6 +244,7 @@ function toNeighbor(episode: RawEpisode | undefined): EpisodeNeighbor | null {
 }
 
 export function toListEntry(
+  images: ImageMetaFile,
   slug: string,
   profile: CharacterProfileRecord,
   appearances: number,
@@ -247,16 +254,19 @@ export function toListEntry(
     name: profile.name,
     actor: profile.actor ?? '',
     appearances,
-    hasPortrait: profile.portrait !== undefined,
+    portrait: profile.portrait
+      ? { ...profile.portrait, ...toImageRef(images, profile.portrait.src) }
+      : null,
   };
 }
 
 function toProfile(
+  images: ImageMetaFile,
   slug: string,
   profile: CharacterProfileRecord,
   appearances: number,
 ): CharacterProfile {
-  return { ...toListEntry(slug, profile, appearances), summary: profile.summary ?? '' };
+  return { ...toListEntry(images, slug, profile, appearances), summary: profile.summary ?? '' };
 }
 
 function characterEpisodeAppearance(
@@ -305,7 +315,7 @@ export function createCharacterView(raw: RawOffice, slug: string): CharacterView
       .sort((a, b) => a.seasonNumber - b.seasonNumber || a.episodeNumber - b.episodeNumber),
   );
 
-  const profile = memo(() => toProfile(slug, profileRecord, lineCount()));
+  const profile = memo(() => toProfile(raw.images, slug, profileRecord, lineCount()));
 
   const toEpisodeListItem = (entry: CharacterEpisodeAppearance): EpisodeListItem => ({
     slug: entry.slug,
@@ -362,7 +372,7 @@ export function createEpisodeView(
   episode: RawEpisode,
   neighbors: EpisodeNeighbors,
 ): EpisodeView {
-  const meta = memo(() => toSeasonEpisode(episode));
+  const meta = memo(() => toSeasonEpisode(raw.images, episode));
   const quoteCount = memo(() => episodeQuoteCount(episode));
   const scenes = memo(() => buildScenes(raw.characters, episode.records));
   const appearances = memo(() => episodeAppearances(raw.characters, episode));

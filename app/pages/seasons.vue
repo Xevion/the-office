@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Breadcrumb from '@/components/common/Breadcrumb.vue';
-import { episodeImage } from '@/lib/utils';
+import AppImage from '@/components/common/AppImage.vue';
 import type { SeasonListItem } from '@/types';
 import { computed } from 'vue';
 
@@ -29,17 +29,12 @@ useSeoMeta({
           :to="`/season/${season.seasonNumber}`"
           class="border-rule bg-surface flex flex-col overflow-hidden rounded-lg border transition-shadow hover:shadow-md"
         >
-          <div class="bg-sunken aspect-video w-full">
-            <img
-              v-if="season.firstEpisode"
-              :src="
-                episodeImage(season.seasonNumber, season.firstEpisode.episodeNumber, 'thumbnail')
-              "
-              :alt="`Season ${season.seasonNumber}`"
-              class="h-full w-full object-cover"
-              loading="lazy"
-            />
-          </div>
+          <AppImage
+            :image="season.still"
+            :alt="`Season ${season.seasonNumber}`"
+            sizes="xs:100vw sm:380px"
+            class="aspect-video"
+          />
           <div class="flex flex-col gap-1 p-4">
             <span class="font-display text-ink text-xl">Season {{ season.seasonNumber }}</span>
             <span class="text-ink-muted text-sm">

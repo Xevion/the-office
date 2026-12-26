@@ -86,7 +86,9 @@ export function loadOffice(dataDir: string = defaultDataDir()): Office {
 
   const characters = memo((): CharacterListEntry[] =>
     Object.entries(raw.characters)
-      .map(([slug, profile]) => toListEntry(slug, profile, countCharacterLines(raw.episodes, slug)))
+      .map(([slug, profile]) =>
+        toListEntry(raw.images, slug, profile, countCharacterLines(raw.episodes, slug)),
+      )
       .sort((a, b) => b.appearances - a.appearances || a.name.localeCompare(b.name)),
   );
 
@@ -116,7 +118,7 @@ export function loadOffice(dataDir: string = defaultDataDir()): Office {
         return {
           seasonNumber,
           episodeCount: sorted.length,
-          firstEpisode: sorted.length > 0 ? toListItem(sorted[0]!) : null,
+          still: toSeasonEpisode(raw.images, sorted[0]!).still,
         };
       });
   });
@@ -125,7 +127,7 @@ export function loadOffice(dataDir: string = defaultDataDir()): Office {
     const seasonEpisodes = raw.episodes
       .filter((ep) => ep.meta.season === seasonNumber)
       .sort((a, b) => a.meta.number - b.meta.number)
-      .map(toSeasonEpisode);
+      .map((ep) => toSeasonEpisode(raw.images, ep));
     if (seasonEpisodes.length === 0) return undefined;
     return { seasonNumber, episodeCount: seasonEpisodes.length, episodes: seasonEpisodes };
   }

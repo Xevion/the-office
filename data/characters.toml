@@ -12,7 +12,8 @@ summary = "Andy joined the sales staff at Dunder Mifflin after spending time at 
 color = "#7a5aa8"
 
 [andy.portrait]
-src = "/img/andy/full.jpeg"
+src = "/characters/andy.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [angela]
 name = "Angela Martin"
@@ -22,7 +23,8 @@ summary = "Angela is one of the lead accountants in The Office who has a tremend
 color = "#9a4f86"
 
 [angela.portrait]
-src = "/img/angela/full.jpeg"
+src = "/characters/angela.webp"
+focus = { x = 0.5, y = 0.1 }
 
 [ben-franklin]
 name = "Ben Franklin"
@@ -134,7 +136,8 @@ summary = "Creed is ostensibly in charge of quality control for Dunder Mifflin p
 color = "#6f7a34"
 
 [creed.portrait]
-src = "/img/creed/full.jpeg"
+src = "/characters/creed.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [darryl]
 name = "Darryl Philbin"
@@ -144,7 +147,8 @@ summary = "Darryl Philbin is a warehouse worker at Dunder Mifflin who becomes th
 color = "#3a6f9a"
 
 [darryl.portrait]
-src = "/img/darryl/full.jpeg"
+src = "/characters/darryl.png"
+focus = { x = 0.5, y = 0.1 }
 
 [david-brent]
 name = "David Brent"
@@ -159,7 +163,7 @@ actor = "Andy Buckley"
 summary = "David Wallace is the chief financial officer of Dunder Mifflin and later becomes CEO after purchasing the company from Sabre. He is generally a fair and reasonable executive who genuinely likes Michael, even after firing him during a round of corporate downsizing. After a failed business venture leaves him broke, he rebounds by co-founding a successful company and eventually buys Dunder Mifflin outright."
 
 [david-wallace.portrait]
-src = "/img/david-wallace/full.jpeg"
+src = "/characters/david-wallace.jpg"
 
 [deangelo]
 name = "Deangelo Vickers"
@@ -198,7 +202,8 @@ summary = "Dwight is unofficially the assistant (to the) regional manager at Dun
 color = "#8a7414"
 
 [dwight.portrait]
-src = "/img/dwight/full.jpeg"
+src = "/characters/dwight.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [erin]
 name = "Erin Hannon"
@@ -208,7 +213,8 @@ summary = "Erin Hannon replaces Pam Beasley (Halpert) as the receptionist at Dun
 color = "#d38a3a"
 
 [erin.portrait]
-src = "/img/erin/full.jpeg"
+src = "/characters/erin.webp"
+focus = { x = 0.5, y = 0.2 }
 
 [ernesto]
 name = "Ernesto"
@@ -278,7 +284,8 @@ summary = "Holly Flax is the human resources representative who eventually repla
 color = "#3f9a70"
 
 [holly.portrait]
-src = "/img/holly/full.jpeg"
+src = "/characters/holly.jpg"
+focus = { x = 1, y = 0.5 }
 
 [irene]
 name = "Irene"
@@ -306,7 +313,8 @@ summary = "Jan Levinson is Michael's boss as Vice President of Northeast Sales a
 color = "#a5385e"
 
 [jan.portrait]
-src = "/img/jan/full.jpeg"
+src = "/characters/jan.jpg"
+focus = { x = 0.5, y = 0.2 }
 
 [jim]
 name = "Jim Halpert"
@@ -316,7 +324,8 @@ summary = "Jim is also in sales and is considered to be one of the \"heroes\" of
 color = "#2f8f76"
 
 [jim.portrait]
-src = "/img/jim/full.jpeg"
+src = "/characters/jim.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [jo]
 name = "Jo Bennett"
@@ -343,7 +352,8 @@ actor = "Amy Adams"
 summary = "Katy Moore is a traveling handbag saleswoman who sets up shop in the Dunder Mifflin conference room in the Season 1 finale, \"Hot Girl.\" Michael and Dwight both awkwardly try to win her attention, but she instead starts dating Jim, a brief relationship that ends by \"Booze Cruise\" once Jim admits his feelings for Pam."
 
 [katy.portrait]
-src = "/img/katy/full.jpeg"
+src = "/characters/katy.jpg"
+focus = { x = 0.75, y = 0.5 }
 
 [kelly]
 name = "Kelly Kapoor"
@@ -353,7 +363,8 @@ summary = "Kelly Kapoor is in charge of customer relations at Dunder Mifflin Scr
 color = "#cc4a54"
 
 [kelly.portrait]
-src = "/img/kelly/full.jpeg"
+src = "/characters/kelly.jpg"
+focus = { x = 0.6, y = 0.5 }
 
 [kevin]
 name = "Kevin Malone"
@@ -363,7 +374,8 @@ summary = "Kevin is the third accountant in the office and he is less adept at a
 color = "#b06a2e"
 
 [kevin.portrait]
-src = "/img/kevin/full.jpeg"
+src = "/characters/kevin.webp"
+focus = { x = 0.5, y = 0.1 }
 
 [lester]
 name = "Lester Schneider"
@@ -403,7 +415,8 @@ summary = "Meredith is in \"supplier relations\" for Dunder Mifflin although she
 color = "#b0563f"
 
 [meredith.portrait]
-src = "/img/meredith/full.jpeg"
+src = "/characters/meredith.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [michael]
 name = "Michael Scott"
@@ -413,7 +426,8 @@ summary = "Michael is the regional manager of Dunder Mifflin Paper Company in Sc
 color = "#2f6fb0"
 
 [michael.portrait]
-src = "/img/michael/full.jpeg"
+src = "/characters/michael.jpg"
+focus = { x = 0.5, y = 0.3 }
 
 [mose]
 name = "Mose Schrute"
@@ -446,7 +460,8 @@ actor = "Catherine Tate"
 summary = "Nellie Bertram is a brash, eccentric British executive who first appears interviewing to replace Michael Scott as regional manager before later returning to take over as Scranton's manager. Pushy and unapologetically self-interested, she frequently clashes with Andy, whose job she effectively takes, but gradually warms up to and befriends most of the rest of the office."
 
 [nellie.portrait]
-src = "/img/nellie/full.jpeg"
+src = "/characters/nellie.webp"
+focus = { x = 0.5, y = 0.1 }
 
 [nick]
 name = "Nick"
@@ -462,7 +477,8 @@ summary = "Oscar is the other lead accountant in the office. Oscar and Angela fr
 color = "#1f8296"
 
 [oscar.portrait]
-src = "/img/oscar/full.jpeg"
+src = "/characters/oscar.webp"
+focus = { x = 0.5, y = 0.1 }
 
 [pam]
 name = "Pam Beasley"
@@ -472,7 +488,8 @@ summary = "Pam is the secretary at Dunder Mifflin and tries to keep Michael some
 color = "#c0507e"
 
 [pam.portrait]
-src = "/img/pam/full.jpeg"
+src = "/characters/pam.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [pete]
 name = "Pete Miller"
@@ -493,7 +510,8 @@ actor = "Phyllis Smith"
 summary = "Phyllis is also a Dunder Mifflin salesperson. While Phyllis is typically very laid back and quiet she is very protective of her position in the company and her sales commissions."
 
 [phyllis.portrait]
-src = "/img/phyllis/full.jpeg"
+src = "/characters/phyllis.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [randy]
 name = "Randy"
@@ -545,7 +563,8 @@ summary = "Ryan Howard is a former temp and later, a Dunder Mifflin employee who
 color = "#4657a6"
 
 [ryan.portrait]
-src = "/img/ryan/full.jpeg"
+src = "/characters/ryan.webp"
+focus = { x = 0.5, y = 0.1 }
 
 [senator-lipton]
 name = "Rob Lipton"
@@ -573,7 +592,8 @@ summary = "Stanley is a fairly successful salesman who resents spending time in 
 color = "#6f5a3a"
 
 [stanley.portrait]
-src = "/img/stanley/full.jpeg"
+src = "/characters/stanley.jpg"
+focus = { x = 0.5, y = 0.1 }
 
 [sweeney-todd]
 name = "Sweeney Todd"
@@ -595,7 +615,7 @@ summary = "Toby is the head of human resources and he and Michael do not get alo
 color = "#5f7a88"
 
 [toby.portrait]
-src = "/img/toby/full.jpeg"
+src = "/characters/toby.webp"
 
 [todd-packer]
 name = "Todd Packer"

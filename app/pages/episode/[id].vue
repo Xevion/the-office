@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/common/Breadcrumb.vue';
 import CharacterBadges from '@/components/features/CharacterBadges.vue';
 import ScriptView from '@/components/features/ScriptView.vue';
 import ScriptMinimap from '@/components/features/ScriptMinimap.vue';
-import { episodeImage } from '@/lib/utils';
+import AppImage from '@/components/common/AppImage.vue';
 import type { EpisodeDetail } from '@/types';
 
 const route = useRoute();
@@ -49,13 +49,16 @@ const speakerWidth = computed(() => {
   return `${Math.min(Math.max(percentile + 1, 6), 14)}ch`;
 });
 
+// Resolved here because Nuxt Image needs the Nuxt context, which is gone once head tags render.
+const ogImage = episode.value
+  ? useImage()(episode.value.still.src, { width: 1200, format: 'jpeg' })
+  : undefined;
 useSeoMeta({
   title: () => (episode.value ? `${episode.value.title} | The Office Quotes` : 'The Office Quotes'),
   description: () => episode.value?.description ?? '',
   ogTitle: () => episode.value?.title ?? '',
   ogDescription: () => episode.value?.description ?? '',
-  ogImage: () =>
-    episode.value ? episodeImage(episode.value.seasonNumber, episode.value.episodeNumber) : '',
+  ogImage,
 });
 </script>
 
@@ -65,10 +68,11 @@ useSeoMeta({
 
     <div class="mx-auto max-w-4xl px-4 py-6">
       <header class="ep-head">
-        <img
-          :src="episodeImage(episode.seasonNumber, episode.episodeNumber)"
+        <AppImage
+          :image="episode.still"
           :alt="episode.title"
-          loading="lazy"
+          sizes="xs:100vw sm:320px"
+          priority
           class="ep-still"
         />
         <div class="min-w-0">
@@ -133,11 +137,11 @@ useSeoMeta({
   width: 100%;
   border-radius: 0.5rem;
   border: 1px solid var(--sc-rule);
-  object-fit: cover;
+  aspect-ratio: 16 / 9;
 }
 @media (min-width: 40rem) {
   .ep-still {
-    width: 17rem;
+    width: 20rem;
     flex-shrink: 0;
   }
 }

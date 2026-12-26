@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import Breadcrumb from '@/components/common/Breadcrumb.vue';
+import ImageViewer from '@/components/common/ImageViewer.vue';
+import CharacterPortrait from '@/components/features/CharacterPortrait.vue';
 import type { CharacterDetail, CharacterEpisodeAppearance } from '@/types';
-import { characterPortrait, formatCount } from '@/lib/utils';
+import { formatCount } from '@/lib/utils';
 
 const route = useRoute();
 const { data } = await useFetch<CharacterDetail>(() => `/api/characters/${route.params.id}`, {
@@ -40,16 +42,18 @@ useSeoMeta({
     <Breadcrumb :items="breadcrumbs" />
     <div class="mx-auto max-w-4xl px-4 py-6">
       <div class="flex flex-col gap-6 sm:flex-row">
-        <div
-          class="bg-sunken h-40 w-40 shrink-0 self-center overflow-hidden rounded-lg sm:self-start"
+        <component
+          :is="character.portrait ? ImageViewer : 'div'"
+          v-bind="character.portrait ? { image: character.portrait, alt: character.name } : {}"
+          class="w-40 shrink-0 self-center sm:self-start"
         >
-          <img
-            v-if="character.hasPortrait"
-            :src="characterPortrait(character.slug)"
-            :alt="character.name"
-            class="h-full w-full object-cover"
+          <CharacterPortrait
+            :portrait="character.portrait"
+            :name="character.name"
+            priority
+            class="rounded-lg"
           />
-        </div>
+        </component>
         <div class="flex flex-col gap-2">
           <p class="eyebrow">
             {{ formatCount(character.appearances) }}

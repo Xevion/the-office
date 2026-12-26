@@ -56,7 +56,7 @@ Two optional fields describe a whole line: `manner` is how it is delivered, and 
 
 The schemas live in `server/utils/office/schema.ts`, and every file is validated on load. Counts, appearances and neighbors are computed by the accessor in `server/utils/office/`, never stored.
 
-Episode and character images live under `public/img/`.
+Original images live in `app/assets/images/`: one still per episode (`episodes/01-05.jpg`) and one portrait per character. Nuxt Image generates the sizes the site serves. A portrait's `focus` in `characters.toml` sets which part survives a square crop.
 
 ## Search
 
