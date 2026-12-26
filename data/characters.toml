@@ -249,6 +249,7 @@ name = "David Wallace"
 type = "main"
 actor = "Andy Buckley"
 summary = "David Wallace is the chief financial officer of Dunder Mifflin and later becomes CEO after purchasing the company from Sabre. He is generally a fair and reasonable executive who genuinely likes Michael, even after firing him during a round of corporate downsizing. After a failed business venture leaves him broke, he rebounds by co-founding a successful company and eventually buys Dunder Mifflin outright."
+color = "#5f6a94"
 
 [david-wallace.portrait]
 src = "/characters/david-wallace.jpg"
@@ -258,6 +259,7 @@ name = "Deangelo Vickers"
 type = "main"
 actor = "Will Ferrell"
 summary = "DeAngelo Vickers is Michael Scott's immediate replacement as regional manager of the Scranton branch. Awkward, incompetent, and prone to playing favorites with a clique of young male employees he calls his \"inner circle,\" his brief tenure as manager comes to an end after a Nerf-basketball injury leaves him hospitalized."
+color = "#9a52a8"
 
 [deangelo.portrait]
 src = "/characters/deangelo.png"
@@ -385,6 +387,7 @@ name = "Gabe Lewis"
 type = "main"
 actor = "Zach Woods"
 summary = "After Dunder Mifflin was taken over by Sabre Corporation, Gabe was assigned by the corporate headquarters to report on the activities at Scranton."
+color = "#2b8787"
 
 [gabe.portrait]
 src = "/characters/gabe.jpg"
@@ -435,6 +438,7 @@ name = "Helene Beesly"
 type = "main"
 actor = "Linda Purl"
 summary = "Helene Beesly is Pam's mother, who appears periodically throughout the series. Her relationship with Pam grows strained after Helene begins dating Michael following an encounter at Pam and Jim's wedding, an arrangement that makes for considerable awkwardness in the office."
+color = "#7468a8"
 
 [helene.portrait]
 src = "/characters/helene.jpg"
@@ -544,6 +548,7 @@ name = "Jo Bennett"
 type = "main"
 actor = "Kathy Bates"
 summary = "Jo Bennett is the folksy, no-nonsense CEO of Sabre, the company that acquires Dunder Mifflin. Stubborn and set in her ways but generally well-meaning, she steps down as CEO in favor of Robert California, a decision she comes to regret as his erratic leadership drives Sabre into trouble. She eventually returns to liquidate the failing company and sell Dunder Mifflin back to David Wallace."
+color = "#6a8a34"
 
 [jo.portrait]
 src = "/characters/jo.jpg"
@@ -574,6 +579,7 @@ name = "Karen Filippelli"
 type = "main"
 actor = "Rashida Jones"
 summary = "Karen Filippelli is a sales representative who works alongside Jim at the Stamford branch and later transfers to Scranton after the branches merge. She and Jim date for a time, but she senses his lingering feelings for Pam and eventually leaves both Jim and Scranton behind, later becoming regional manager of the Utica branch."
+color = "#8f4fa0"
 
 [karen.portrait]
 src = "/characters/karen.jpg"
@@ -758,6 +764,7 @@ name = "Nellie Bertram"
 type = "main"
 actor = "Catherine Tate"
 summary = "Nellie Bertram is a brash, eccentric British executive who first appears interviewing to replace Michael Scott as regional manager before later returning to take over as Scranton's manager. Pushy and unapologetically self-interested, she frequently clashes with Andy, whose job she effectively takes, but gradually warms up to and befriends most of the rest of the office."
+color = "#a2559f"
 
 [nellie.portrait]
 src = "/characters/nellie.webp"
@@ -826,6 +833,7 @@ name = "Phyllis Lapin"
 type = "main"
 actor = "Phyllis Smith"
 summary = "Phyllis is also a Dunder Mifflin salesperson. While Phyllis is typically very laid back and quiet she is very protective of her position in the company and her sales commissions."
+color = "#4f8a3c"
 
 [phyllis.portrait]
 src = "/characters/phyllis.jpg"
@@ -856,6 +864,7 @@ name = "Robert California"
 type = "main"
 actor = "James Spader"
 summary = "Robert California is a strange, magnetic businessman who is hired to be the new Scranton branch manager but instead talks his way into replacing Jo Bennett as CEO of Sabre on his very first day. Enigmatic and unpredictable, he alternates between charming and unsettling the Scranton staff during his visits and eventually drives Sabre into financial ruin before departing after David Wallace buys back Dunder Mifflin."
+color = "#8a3f3f"
 
 [robert.portrait]
 src = "/characters/robert.jpg"
@@ -984,7 +993,7 @@ name = "Toby Flenderson"
 type = "main"
 actor = "Paul Lieberstein"
 summary = "Toby is the head of human resources and he and Michael do not get along well. Toby frequently tries (with little success) to prevent Michael from violating corporate policy. As a result, Michael develops a strong grudge against Toby."
-color = "#5f7a88"
+color = "#4a7f95"
 
 [toby.portrait]
 src = "/characters/toby.webp"
@@ -994,6 +1003,7 @@ name = "Todd Packer"
 type = "main"
 actor = "David Koechner"
 summary = "Todd Packer is a traveling salesman for Dunder Mifflin and Michael's self-proclaimed best friend, known for his crude, offensive sense of humor. Most of the office finds him obnoxious and dreads his visits, but Michael is usually the only one laughing at his jokes. He later returns looking for a desk job in Scranton, a stint that briefly displaces Dwight from his own desk."
+color = "#7f8a20"
 
 [todd-packer.portrait]
 src = "/characters/todd-packer.jpg"
