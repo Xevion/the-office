@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue';
+import { computed, onMounted, ref } from 'vue';
 import { SearchIcon } from '@lucide/vue';
 import type { NuxtError } from '#app';
 import Footer from '@/components/layout/Footer.vue';
@@ -26,10 +26,16 @@ const quote = computed(() =>
 const route = useRoute();
 const router = useRouter();
 
-/** The last part of a mistyped address is usually the name of what they wanted. */
-const query = ref(
-  missing.value ? (route.path.split('/').filter(Boolean).pop() ?? '').replace(/[-_]+/g, ' ') : '',
-);
+// One built page answers every bad address, so it must not carry the address it was built from.
+if (import.meta.prerender) delete useNuxtApp().payload.path;
+
+const query = ref('');
+
+onMounted(() => {
+  // The last part of a mistyped address is usually the name of what they wanted.
+  if (missing.value)
+    query.value = (route.path.split('/').filter(Boolean).pop() ?? '').replace(/[-_]+/g, ' ');
+});
 
 function onSearch() {
   const q = query.value.trim();

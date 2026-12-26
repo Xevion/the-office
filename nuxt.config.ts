@@ -2,6 +2,9 @@ import tailwindcss from '@tailwindcss/vite';
 import { ensureImageMeta } from './server/utils/imageMeta';
 import { ensureQuoteSearchIndex } from './server/utils/searchIndex';
 
+/** Matches no page, so prerendering it yields the finished error page. */
+const ERROR_ROUTE = '/page-not-found';
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
@@ -37,7 +40,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/sitemap.xml'],
+      routes: ['/', '/sitemap.xml', ERROR_ROUTE],
     },
   },
   hooks: {
@@ -50,6 +53,13 @@ export default defineNuxtConfig({
       nitro.options.publicAssets = nitro.options.publicAssets.filter(
         ({ dir }) => !dir.endsWith('assets/images'),
       );
+      // Nuxt's own 404.html is blank until its scripts run, so the rendered error page replaces it.
+      nitro.hooks.hook('prerender:generate', (route) => {
+        if (route.route === '/404.html') route.skip = true;
+        if (route.route !== ERROR_ROUTE || route.error?.statusCode !== 404) return;
+        route.fileName = '/404.html';
+        delete route.error;
+      });
     },
   },
   vite: {
